@@ -19,7 +19,9 @@
 
 ## Attachments
 
-- [wifimodem1.png](https://archive.org/download/ts2068-groupsio-attachments/40/4003f859f98542fd87d2cd8ea5520aba10844159.png) — image/png, 18 KB (msg [9006](https://ts2068.groups.io/g/main/message/9006))
+View/download on the original groups.io message (group membership required).
+
+- [wifimodem1.png](https://ts2068.groups.io/g/main/message/9006) — image/png, 18 KB (groups.io #9006)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

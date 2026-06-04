@@ -17,8 +17,10 @@
 
 ## Attachments
 
-- [Reemplazo_RomS_por_eprom_27c256.zip](https://archive.org/download/ts2068-groupsio-attachments/5d/5d296c03007c782595d26454e5a283ebe8f2d6f1.zip) — application/x-zip-compressed, 6499 KB (msg [1198](https://ts2068.groups.io/g/main/message/1198))
-- [ts2068_firmware_27c156_27c128.zip](https://archive.org/download/ts2068-groupsio-attachments/78/782b72ea39782edaf86904cfd9cf4dbc5b64738d.zip) — application/x-zip-compressed, 37 KB (msg [1198](https://ts2068.groups.io/g/main/message/1198))
+View/download on the original groups.io message (group membership required).
+
+- [Reemplazo_RomS_por_eprom_27c256.zip](https://ts2068.groups.io/g/main/message/1198) — application/x-zip-compressed, 6499 KB (groups.io #1198)
+- [ts2068_firmware_27c156_27c128.zip](https://ts2068.groups.io/g/main/message/1198) — application/x-zip-compressed, 37 KB (groups.io #1198)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

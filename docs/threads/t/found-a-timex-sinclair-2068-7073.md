@@ -32,7 +32,9 @@
 
 ## Attachments
 
-- [SDCard.zip](https://archive.org/download/ts2068-groupsio-attachments/97/97bbace8d5711fa6d83c6dd76f25e6c853a46d76.zip) — application/octet-stream, 902 KB (msg [7108](https://ts2068.groups.io/g/main/message/7108))
+View/download on the original groups.io message (group membership required).
+
+- [SDCard.zip](https://ts2068.groups.io/g/main/message/7108) — application/octet-stream, 902 KB (groups.io #7108)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

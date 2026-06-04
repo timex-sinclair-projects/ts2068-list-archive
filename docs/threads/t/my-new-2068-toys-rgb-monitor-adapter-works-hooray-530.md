@@ -39,16 +39,18 @@
 
 ## Attachments
 
-- [Timex_2068_RGB.jpg](https://archive.org/download/ts2068-groupsio-attachments/b8/b86a67812da0dac1deee9e5ef498876a61996b20.jpg) — image/jpeg, 3302 KB (msg [530](https://ts2068.groups.io/g/main/message/530))
-- [Timex_Sinclair_2068_RGB_on_Eyoyo _Monitor_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/d3/d356c8d27ac918185f53489342e6411317cc4c87.jpg) — image/jpeg, 3029 KB (msg [587](https://ts2068.groups.io/g/main/message/587))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [588](https://ts2068.groups.io/g/main/message/588))
-- [Timex_Sinclair_2068_RGB_on_Eyoyo _Monitor_03.jpg](https://archive.org/download/ts2068-groupsio-attachments/6e/6e325220a1dc96b30572f2baccea7f044f8078f7.jpg) — image/jpeg, 2987 KB (msg [589](https://ts2068.groups.io/g/main/message/589))
-- [Timex_Sinclair_2068_RGB_on_Eyoyo  _Monitor_05-MScript_64-Columns_on_C](https://archive.org/download/ts2068-groupsio-attachments/e5/e50040dab53f33d3e112c68e783c894fec3af1dc.jpg) — image/jpeg, 6192 KB (msg [590](https://ts2068.groups.io/g/main/message/590))
-- [Timex_Sinclair_2068_RGB_on_Eyoyo  _Monitor_06-MScript_64-Columns_on_R](https://archive.org/download/ts2068-groupsio-attachments/33/33ffe3ae2bec62f4bdfe7f97b8aefc6370b8d934.jpg) — image/jpeg, 4507 KB (msg [590](https://ts2068.groups.io/g/main/message/590))
-- [Timex_Sinclair_2068_RGB_with_Avermedia_Live_Gamer_Portable-Screen_Roll](https://archive.org/download/ts2068-groupsio-attachments/b3/b385ddb865aa6977d0bf75330e11bb24f8164987.jpg) — image/jpeg, 106 KB (msg [591](https://ts2068.groups.io/g/main/message/591))
-- [Timex_Sinclair_2068_RGB_with_Avermedia_Live_Gamer_Portable-Screen_Roll](https://archive.org/download/ts2068-groupsio-attachments/a1/a15afee6f8d7e30b25dcf4b9a613c52830dd3d4f.jpg) — image/jpeg, 106 KB (msg [591](https://ts2068.groups.io/g/main/message/591))
-- [Timex_Sinclair_2068_RGB_with_Avermedia_Live_Gamer_Portable-Screen_Roll](https://archive.org/download/ts2068-groupsio-attachments/9f/9f61822acb8644c46616e4d853a283fb7802e880.jpg) — image/jpeg, 105 KB (msg [591](https://ts2068.groups.io/g/main/message/591))
-- [Eyoyo Em12A Monitor user manual.pdf](https://archive.org/download/ts2068-groupsio-attachments/ca/ca9aa71383402eb591247e98eb9533267616c65e.pdf) — application/pdf, 190 KB (msg [6583](https://ts2068.groups.io/g/main/message/6583))
+View/download on the original groups.io message (group membership required).
+
+- [Timex_2068_RGB.jpg](https://ts2068.groups.io/g/main/message/530) — image/jpeg, 3302 KB (groups.io #530)
+- [Timex_Sinclair_2068_RGB_on_Eyoyo _Monitor_01.jpg](https://ts2068.groups.io/g/main/message/587) — image/jpeg, 3029 KB (groups.io #587)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/588) — image/png, 0 KB (groups.io #588)
+- [Timex_Sinclair_2068_RGB_on_Eyoyo _Monitor_03.jpg](https://ts2068.groups.io/g/main/message/589) — image/jpeg, 2987 KB (groups.io #589)
+- [Timex_Sinclair_2068_RGB_on_Eyoyo  _Monitor_05-MScript_64-Columns_on_C](https://ts2068.groups.io/g/main/message/590) — image/jpeg, 6192 KB (groups.io #590)
+- [Timex_Sinclair_2068_RGB_on_Eyoyo  _Monitor_06-MScript_64-Columns_on_R](https://ts2068.groups.io/g/main/message/590) — image/jpeg, 4507 KB (groups.io #590)
+- [Timex_Sinclair_2068_RGB_with_Avermedia_Live_Gamer_Portable-Screen_Roll](https://ts2068.groups.io/g/main/message/591) — image/jpeg, 106 KB (groups.io #591)
+- [Timex_Sinclair_2068_RGB_with_Avermedia_Live_Gamer_Portable-Screen_Roll](https://ts2068.groups.io/g/main/message/591) — image/jpeg, 106 KB (groups.io #591)
+- [Timex_Sinclair_2068_RGB_with_Avermedia_Live_Gamer_Portable-Screen_Roll](https://ts2068.groups.io/g/main/message/591) — image/jpeg, 105 KB (groups.io #591)
+- [Eyoyo Em12A Monitor user manual.pdf](https://ts2068.groups.io/g/main/message/6583) — application/pdf, 190 KB (groups.io #6583)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

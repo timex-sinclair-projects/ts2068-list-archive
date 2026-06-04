@@ -25,9 +25,11 @@
 
 ## Attachments
 
-- [Sync_(Jan-Feb)(1984)_Page_66.jpg](https://archive.org/download/ts2068-groupsio-attachments/f5/f52ca4fa74586545c8a8c08f5e6ba74d1cee8452.jpg) — image/jpeg, 220 KB (msg [8844](https://ts2068.groups.io/g/main/message/8844))
-- [Sync_(Jan-Feb)(1984)_Page_00_(Cover).jpg](https://archive.org/download/ts2068-groupsio-attachments/57/576802df71758379d5bff4c9ecd5b45fbdfc9f68.jpg) — image/jpeg, 144 KB (msg [8844](https://ts2068.groups.io/g/main/message/8844))
-- [Bubbles.tap](https://archive.org/download/ts2068-groupsio-attachments/61/61617e6d99d611c724988363d5f6bc742bfed876.tap) — application/octet-stream, 0 KB (msg [8865](https://ts2068.groups.io/g/main/message/8865))
+View/download on the original groups.io message (group membership required).
+
+- [Sync_(Jan-Feb)(1984)_Page_66.jpg](https://ts2068.groups.io/g/main/message/8844) — image/jpeg, 220 KB (groups.io #8844)
+- [Sync_(Jan-Feb)(1984)_Page_00_(Cover).jpg](https://ts2068.groups.io/g/main/message/8844) — image/jpeg, 144 KB (groups.io #8844)
+- [Bubbles.tap](https://ts2068.groups.io/g/main/message/8865) — application/octet-stream, 0 KB (groups.io #8865)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

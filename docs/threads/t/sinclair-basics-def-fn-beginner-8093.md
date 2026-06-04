@@ -27,9 +27,11 @@
 
 ## Attachments
 
-- [Beginner-FNs.tap](https://archive.org/download/ts2068-groupsio-attachments/e9/e97681051f6343a7b0db19c9fc3d4a3ae6852feb.tap) — application/x-spectrum-tap, 0 KB (msg [8093](https://ts2068.groups.io/g/main/message/8093))
-- [Sinclair.pdf](https://archive.org/download/ts2068-groupsio-attachments/ac/ac16c61350490057dc2ea1182d24bf72f39962c0.pdf) — application/pdf, 885 KB (msg [8095](https://ts2068.groups.io/g/main/message/8095))
-- [Sinclair.pdf](https://archive.org/download/ts2068-groupsio-attachments/ac/ac16c61350490057dc2ea1182d24bf72f39962c0.pdf) — application/pdf, 885 KB (msg [8096](https://ts2068.groups.io/g/main/message/8096))
+View/download on the original groups.io message (group membership required).
+
+- [Beginner-FNs.tap](https://ts2068.groups.io/g/main/message/8093) — application/x-spectrum-tap, 0 KB (groups.io #8093)
+- [Sinclair.pdf](https://ts2068.groups.io/g/main/message/8095) — application/pdf, 885 KB (groups.io #8095)
+- [Sinclair.pdf](https://ts2068.groups.io/g/main/message/8096) — application/pdf, 885 KB (groups.io #8096)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

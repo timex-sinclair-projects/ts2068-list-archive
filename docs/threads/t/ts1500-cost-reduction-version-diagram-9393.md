@@ -16,7 +16,9 @@
 
 ## Attachments
 
-- [Esquema TS1500 Cost Reduction NET.pdf](https://archive.org/download/ts2068-groupsio-attachments/c5/c5ad2039c2c19b394a99ff9ccd8e7d874be97bce.pdf) — application/pdf, 5692 KB (msg [9393](https://ts2068.groups.io/g/main/message/9393))
+View/download on the original groups.io message (group membership required).
+
+- [Esquema TS1500 Cost Reduction NET.pdf](https://ts2068.groups.io/g/main/message/9393) — application/pdf, 5692 KB (groups.io #9393)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -18,7 +18,9 @@
 
 ## Attachments
 
-- [YUVtoRGB.png](https://archive.org/download/ts2068-groupsio-attachments/07/076d9df7d1aef3460adb32671d90034b4567d686.png) — image/png, 278 KB (msg [2033](https://ts2068.groups.io/g/main/message/2033))
+View/download on the original groups.io message (group membership required).
+
+- [YUVtoRGB.png](https://ts2068.groups.io/g/main/message/2033) — image/png, 278 KB (groups.io #2033)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

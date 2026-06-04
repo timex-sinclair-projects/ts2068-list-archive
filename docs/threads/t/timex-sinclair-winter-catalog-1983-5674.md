@@ -15,8 +15,10 @@
 
 ## Attachments
 
-- [Edge View.png](https://archive.org/download/ts2068-groupsio-attachments/80/805b29132da42b9080ca59a3118fb3eac4201a41.png) — image/png, 287 KB (msg [5674](https://ts2068.groups.io/g/main/message/5674))
-- [Timex Sinclair Winter Catalog 1983.pdf](https://archive.org/download/ts2068-groupsio-attachments/67/67469dee96a81bd326e93aadd21d69dce1654667.pdf) — application/pdf, 22897 KB (msg [5674](https://ts2068.groups.io/g/main/message/5674))
+View/download on the original groups.io message (group membership required).
+
+- [Edge View.png](https://ts2068.groups.io/g/main/message/5674) — image/png, 287 KB (groups.io #5674)
+- [Timex Sinclair Winter Catalog 1983.pdf](https://ts2068.groups.io/g/main/message/5674) — application/pdf, 22897 KB (groups.io #5674)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

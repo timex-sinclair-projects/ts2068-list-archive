@@ -18,8 +18,10 @@
 
 ## Attachments
 
-- [TS 2040 Schematic.pdf](https://archive.org/download/ts2068-groupsio-attachments/5a/5a14ce231c8aa8ea0b11493fcad8c31ec6f6f3fb.pdf) — application/pdf, 1831 KB (msg [1886](https://ts2068.groups.io/g/main/message/1886))
-- [TS 2040 Schematic.pdf](https://archive.org/download/ts2068-groupsio-attachments/5a/5a14ce231c8aa8ea0b11493fcad8c31ec6f6f3fb.pdf) — application/pdf, 1831 KB (msg [1889](https://ts2068.groups.io/g/main/message/1889))
+View/download on the original groups.io message (group membership required).
+
+- [TS 2040 Schematic.pdf](https://ts2068.groups.io/g/main/message/1886) — application/pdf, 1831 KB (groups.io #1886)
+- [TS 2040 Schematic.pdf](https://ts2068.groups.io/g/main/message/1889) — application/pdf, 1831 KB (groups.io #1889)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

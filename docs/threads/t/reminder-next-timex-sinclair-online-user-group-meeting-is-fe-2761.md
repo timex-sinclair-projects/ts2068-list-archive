@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [TS_2068_Zoom_Meeting_Possible_Topics_for_2023_02_06.pdf](https://archive.org/download/ts2068-groupsio-attachments/a1/a10e9c9758fab9c2e59b3aa292cb7f056e7d99d5.pdf) — application/pdf, 1454 KB (msg [2802](https://ts2068.groups.io/g/main/message/2802))
+View/download on the original groups.io message (group membership required).
+
+- [TS_2068_Zoom_Meeting_Possible_Topics_for_2023_02_06.pdf](https://ts2068.groups.io/g/main/message/2802) — application/pdf, 1454 KB (groups.io #2802)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

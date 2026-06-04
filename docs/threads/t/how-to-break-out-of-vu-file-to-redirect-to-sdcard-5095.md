@@ -22,7 +22,9 @@
 
 ## Attachments
 
-- [VU-File-noautorun.tap](https://archive.org/download/ts2068-groupsio-attachments/fa/fa8e01b6959d80850e56673028b04638c332a070.tap) — application/x-spectrum-tap, 31 KB (msg [5116](https://ts2068.groups.io/g/main/message/5116))
+View/download on the original groups.io message (group membership required).
+
+- [VU-File-noautorun.tap](https://ts2068.groups.io/g/main/message/5116) — application/x-spectrum-tap, 31 KB (groups.io #5116)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

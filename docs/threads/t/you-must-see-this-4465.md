@@ -38,12 +38,14 @@
 
 ## Attachments
 
-- [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/31/3101a62c5ac6a0842b81e5d023493d5c03954c8c.jpeg) — image/jpeg, 355 KB (msg [4465](https://ts2068.groups.io/g/main/message/4465))
-- [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/8d/8d7a0c63366c3d3f0e9d5c189d5534f34055b51f.jpeg) — image/jpeg, 358 KB (msg [4473](https://ts2068.groups.io/g/main/message/4473))
-- [image1.jpeg](https://archive.org/download/ts2068-groupsio-attachments/c3/c31ab38038bba70f3131268a1c57a3d6a57a2151.jpeg) — image/jpeg, 516 KB (msg [4473](https://ts2068.groups.io/g/main/message/4473))
-- [image2.jpeg](https://archive.org/download/ts2068-groupsio-attachments/56/5647d86505bb175e8fc87c22017b11e52c48e39a.jpeg) — image/jpeg, 452 KB (msg [4473](https://ts2068.groups.io/g/main/message/4473))
-- [image3.jpeg](https://archive.org/download/ts2068-groupsio-attachments/af/af02eeadc763630e3fd3574f639927ba6e11a696.jpeg) — image/jpeg, 417 KB (msg [4473](https://ts2068.groups.io/g/main/message/4473))
-- [image4.jpeg](https://archive.org/download/ts2068-groupsio-attachments/53/531d95fceaa1ecf266e91e6f9eb75c7a6d13f880.jpeg) — image/jpeg, 477 KB (msg [4473](https://ts2068.groups.io/g/main/message/4473))
+View/download on the original groups.io message (group membership required).
+
+- [image0.jpeg](https://ts2068.groups.io/g/main/message/4465) — image/jpeg, 355 KB (groups.io #4465)
+- [image0.jpeg](https://ts2068.groups.io/g/main/message/4473) — image/jpeg, 358 KB (groups.io #4473)
+- [image1.jpeg](https://ts2068.groups.io/g/main/message/4473) — image/jpeg, 516 KB (groups.io #4473)
+- [image2.jpeg](https://ts2068.groups.io/g/main/message/4473) — image/jpeg, 452 KB (groups.io #4473)
+- [image3.jpeg](https://ts2068.groups.io/g/main/message/4473) — image/jpeg, 417 KB (groups.io #4473)
+- [image4.jpeg](https://ts2068.groups.io/g/main/message/4473) — image/jpeg, 477 KB (groups.io #4473)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

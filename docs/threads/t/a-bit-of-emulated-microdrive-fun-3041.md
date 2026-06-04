@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [MDR on a floppy.jpeg](https://archive.org/download/ts2068-groupsio-attachments/96/9633f37df6e286cee3e9f01af5ac083a46b231aa.jpeg) — image/jpeg, 821 KB (msg [3041](https://ts2068.groups.io/g/main/message/3041))
+View/download on the original groups.io message (group membership required).
+
+- [MDR on a floppy.jpeg](https://ts2068.groups.io/g/main/message/3041) — image/jpeg, 821 KB (groups.io #3041)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

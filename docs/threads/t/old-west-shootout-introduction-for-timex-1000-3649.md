@@ -14,7 +14,9 @@
 
 ## Attachments
 
-- [Old_West_Shootout_(1983)(Edward_Page)(Timex_1000)(Introduction)(Narrat](https://archive.org/download/ts2068-groupsio-attachments/df/dfc12e7f1043622e3b99e913da2cbf3b96e8fa7c.mp3) — audio/mpeg, 1116 KB (msg [3649](https://ts2068.groups.io/g/main/message/3649))
+View/download on the original groups.io message (group membership required).
+
+- [Old_West_Shootout_(1983)(Edward_Page)(Timex_1000)(Introduction)(Narrat](https://ts2068.groups.io/g/main/message/3649) — audio/mpeg, 1116 KB (groups.io #3649)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

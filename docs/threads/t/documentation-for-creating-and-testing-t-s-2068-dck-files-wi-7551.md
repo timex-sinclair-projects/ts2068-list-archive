@@ -15,8 +15,10 @@
 
 ## Attachments
 
-- [Creating_and_Testing_TS2068_AROS_8K_MC_Emulator_Cartridge_Using_DOS_To](https://archive.org/download/ts2068-groupsio-attachments/81/81258672ba5960725f19b7b612cb860f5cfe1110.pdf) — application/pdf, 153 KB (msg [7551](https://ts2068.groups.io/g/main/message/7551))
-- [Creating_and_Testing_TS2068_AROS_8K_MC_Emulator_Cartridge_Using_DOS_To](https://archive.org/download/ts2068-groupsio-attachments/b4/b4403542c93b45f7ea2f2ef2775c6ca7c88fb1d3.odt) — application/vnd.oasis.opendocument.text, 31 KB (msg [7551](https://ts2068.groups.io/g/main/message/7551))
+View/download on the original groups.io message (group membership required).
+
+- [Creating_and_Testing_TS2068_AROS_8K_MC_Emulator_Cartridge_Using_DOS_To](https://ts2068.groups.io/g/main/message/7551) — application/pdf, 153 KB (groups.io #7551)
+- [Creating_and_Testing_TS2068_AROS_8K_MC_Emulator_Cartridge_Using_DOS_To](https://ts2068.groups.io/g/main/message/7551) — application/vnd.oasis.opendocument.text, 31 KB (groups.io #7551)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

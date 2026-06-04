@@ -18,9 +18,11 @@
 
 ## Attachments
 
-- [Space War intro screen.png](https://archive.org/download/ts2068-groupsio-attachments/42/423b1a713b2d26665f2e294b72d509ce6be57235.png) — image/png, 63 KB (msg [2239](https://ts2068.groups.io/g/main/message/2239))
-- [spacewar.tap.zip](https://archive.org/download/ts2068-groupsio-attachments/aa/aa673bc53f3d5436def972f0a30841a3b171998e.zip) — application/octet-stream, 5 KB (msg [2239](https://ts2068.groups.io/g/main/message/2239))
-- [startrek.tap.zip](https://archive.org/download/ts2068-groupsio-attachments/1c/1cb294469ff052dc2c49b35b1d6bc59498613c3c.zip) — application/octet-stream, 14 KB (msg [2239](https://ts2068.groups.io/g/main/message/2239))
+View/download on the original groups.io message (group membership required).
+
+- [Space War intro screen.png](https://ts2068.groups.io/g/main/message/2239) — image/png, 63 KB (groups.io #2239)
+- [spacewar.tap.zip](https://ts2068.groups.io/g/main/message/2239) — application/octet-stream, 5 KB (groups.io #2239)
+- [startrek.tap.zip](https://ts2068.groups.io/g/main/message/2239) — application/octet-stream, 14 KB (groups.io #2239)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

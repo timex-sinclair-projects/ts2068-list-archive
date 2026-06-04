@@ -18,9 +18,11 @@
 
 ## Attachments
 
-- [Death Castle loading screen.png](https://archive.org/download/ts2068-groupsio-attachments/7f/7ffc56756f6e104a6aa32430399d42580c6086b6.png) — image/png, 85 KB (msg [3409](https://ts2068.groups.io/g/main/message/3409))
-- [K-Power NovDec 1984 p16.png](https://archive.org/download/ts2068-groupsio-attachments/df/df5e96b00de19a78e9337574698075ef93e215e5.png) — image/png, 636 KB (msg [3409](https://ts2068.groups.io/g/main/message/3409))
-- [Death_Castle_Read_by_Adam.mp3](https://archive.org/download/ts2068-groupsio-attachments/d1/d10718b9e6d88768b961bc69a2fd40a63e31f1a7.mp3) — audio/mpeg, 938 KB (msg [3410](https://ts2068.groups.io/g/main/message/3410))
+View/download on the original groups.io message (group membership required).
+
+- [Death Castle loading screen.png](https://ts2068.groups.io/g/main/message/3409) — image/png, 85 KB (groups.io #3409)
+- [K-Power NovDec 1984 p16.png](https://ts2068.groups.io/g/main/message/3409) — image/png, 636 KB (groups.io #3409)
+- [Death_Castle_Read_by_Adam.mp3](https://ts2068.groups.io/g/main/message/3410) — audio/mpeg, 938 KB (groups.io #3410)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

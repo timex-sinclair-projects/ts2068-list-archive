@@ -27,13 +27,15 @@
 
 ## Attachments
 
-- [tilez.p](https://archive.org/download/ts2068-groupsio-attachments/d1/d15e5cba6c34b9dd7c205f7736b5ae2506cfe70d.p) — text/x-pascal, 2 KB (msg [2627](https://ts2068.groups.io/g/main/message/2627))
-- [tilez_2068.bas](https://archive.org/download/ts2068-groupsio-attachments/9e/9e3abea6a9fb5b1dba8afa1abf055df2e54f359d.bas) — application/octet-stream, 2 KB (msg [3000](https://ts2068.groups.io/g/main/message/3000))
-- [tilez_2068.tap](https://archive.org/download/ts2068-groupsio-attachments/e1/e1ed7ec21e1378826d5def992412c3518537ba07.tap) — application/x-spectrum-tap, 2 KB (msg [3000](https://ts2068.groups.io/g/main/message/3000))
-- [tilez_1000.p](https://archive.org/download/ts2068-groupsio-attachments/79/79fb0ae1df20a0484277e54d6548bc7f9a18a7ad.p) — text/x-pascal, 2 KB (msg [3000](https://ts2068.groups.io/g/main/message/3000))
-- [tilez_1000.bas](https://archive.org/download/ts2068-groupsio-attachments/0c/0c3d86d038c808f24752f9476a7ce6d94c03b9f0.bas) — application/octet-stream, 2 KB (msg [3000](https://ts2068.groups.io/g/main/message/3000))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/8a/8a5ff3e7f4f7b94a2313eac5bd15b74f28e78e7e.part) — image/jpeg, 69 KB (msg [3004](https://ts2068.groups.io/g/main/message/3004))
-- [dummyfile.1.part](https://archive.org/download/ts2068-groupsio-attachments/e4/e48e2bea2564940d84c1bbfc2598bfbea5b82ba3.part) — image/jpeg, 2270 KB (msg [3004](https://ts2068.groups.io/g/main/message/3004))
+View/download on the original groups.io message (group membership required).
+
+- [tilez.p](https://ts2068.groups.io/g/main/message/2627) — text/x-pascal, 2 KB (groups.io #2627)
+- [tilez_2068.bas](https://ts2068.groups.io/g/main/message/3000) — application/octet-stream, 2 KB (groups.io #3000)
+- [tilez_2068.tap](https://ts2068.groups.io/g/main/message/3000) — application/x-spectrum-tap, 2 KB (groups.io #3000)
+- [tilez_1000.p](https://ts2068.groups.io/g/main/message/3000) — text/x-pascal, 2 KB (groups.io #3000)
+- [tilez_1000.bas](https://ts2068.groups.io/g/main/message/3000) — application/octet-stream, 2 KB (groups.io #3000)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/3004) — image/jpeg, 69 KB (groups.io #3004)
+- [dummyfile.1.part](https://ts2068.groups.io/g/main/message/3004) — image/jpeg, 2270 KB (groups.io #3004)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

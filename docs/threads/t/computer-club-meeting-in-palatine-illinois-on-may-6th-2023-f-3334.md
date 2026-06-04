@@ -18,7 +18,9 @@
 
 ## Attachments
 
-- [PhotosHotDog.jpg](https://archive.org/download/ts2068-groupsio-attachments/d8/d8cf055f0f99b0ea5614d85d393a4fc549e3409b.jpg) — image/jpeg, 233 KB (msg [3460](https://ts2068.groups.io/g/main/message/3460))
+View/download on the original groups.io message (group membership required).
+
+- [PhotosHotDog.jpg](https://ts2068.groups.io/g/main/message/3460) — image/jpeg, 233 KB (groups.io #3460)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

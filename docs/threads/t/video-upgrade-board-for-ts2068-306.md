@@ -49,10 +49,12 @@
 
 ## Attachments
 
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/52/52fa1fff2b1732a087b2dab1eaad05ad9fe289b5.part) — image/png, 109 KB (msg [310](https://ts2068.groups.io/g/main/message/310))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/82/82a7a16aec5f8871800b6910b738a55d48b983df.part) — image/png, 166 KB (msg [328](https://ts2068.groups.io/g/main/message/328))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/82/82a7a16aec5f8871800b6910b738a55d48b983df.part) — application/octet-stream, 166 KB (msg [329](https://ts2068.groups.io/g/main/message/329))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/57/57cecfb9a3f5ab9fcf6ed591f4f38679e7fd4466.part) — image/png, 987 KB (msg [364](https://ts2068.groups.io/g/main/message/364))
+View/download on the original groups.io message (group membership required).
+
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/310) — image/png, 109 KB (groups.io #310)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/328) — image/png, 166 KB (groups.io #328)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/329) — application/octet-stream, 166 KB (groups.io #329)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/364) — image/png, 987 KB (groups.io #364)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

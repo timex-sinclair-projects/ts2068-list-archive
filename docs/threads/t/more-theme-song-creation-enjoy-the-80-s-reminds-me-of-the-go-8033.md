@@ -25,7 +25,9 @@
 
 ## Attachments
 
-- [Oh That Silver Case.mp4](https://archive.org/download/ts2068-groupsio-attachments/ee/ee723f332b115fb6c3ad30885d142b4bac89564c.mp4) — video/mp4, 9239 KB (msg [8033](https://ts2068.groups.io/g/main/message/8033))
+View/download on the original groups.io message (group membership required).
+
+- [Oh That Silver Case.mp4](https://ts2068.groups.io/g/main/message/8033) — video/mp4, 9239 KB (groups.io #8033)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

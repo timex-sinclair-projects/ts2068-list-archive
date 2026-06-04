@@ -33,11 +33,13 @@
 
 ## Attachments
 
-- [Graphics_One_Liner_01_April_1984-Emulator_Screenshot_02_RUN.png](https://archive.org/download/ts2068-groupsio-attachments/0b/0bd2aa1bf95f7a5efc89dd7ed25330f342c18582.png) — image/png, 8 KB (msg [977](https://ts2068.groups.io/g/main/message/977))
-- [Graphics_One_Liner_01_April_1984-Emulator_Screenshot_02_RUN.png](https://archive.org/download/ts2068-groupsio-attachments/0b/0bd2aa1bf95f7a5efc89dd7ed25330f342c18582.png) — image/png, 8 KB (msg [977](https://ts2068.groups.io/g/main/message/977))
-- [Graphics_One_Liner_01_April_1984-Cleaned.tzx](https://archive.org/download/ts2068-groupsio-attachments/7a/7aa078e9b218e338f8eca536c15bd635c111e8f5.tzx) — application/octet-stream, 0 KB (msg [977](https://ts2068.groups.io/g/main/message/977))
-- [Graphics_One_Liner_01_April_1984-Emulator_Screenshot_02_RUN.png](https://archive.org/download/ts2068-groupsio-attachments/0b/0bd2aa1bf95f7a5efc89dd7ed25330f342c18582.png) — image/png, 8 KB (msg [979](https://ts2068.groups.io/g/main/message/979))
-- [Graphics_One_Liner_01_April_1984-Emulator_Screenshot_02_RUN.png](https://archive.org/download/ts2068-groupsio-attachments/0b/0bd2aa1bf95f7a5efc89dd7ed25330f342c18582.png) — image/png, 8 KB (msg [981](https://ts2068.groups.io/g/main/message/981))
+View/download on the original groups.io message (group membership required).
+
+- [Graphics_One_Liner_01_April_1984-Emulator_Screenshot_02_RUN.png](https://ts2068.groups.io/g/main/message/977) — image/png, 8 KB (groups.io #977)
+- [Graphics_One_Liner_01_April_1984-Emulator_Screenshot_02_RUN.png](https://ts2068.groups.io/g/main/message/977) — image/png, 8 KB (groups.io #977)
+- [Graphics_One_Liner_01_April_1984-Cleaned.tzx](https://ts2068.groups.io/g/main/message/977) — application/octet-stream, 0 KB (groups.io #977)
+- [Graphics_One_Liner_01_April_1984-Emulator_Screenshot_02_RUN.png](https://ts2068.groups.io/g/main/message/979) — image/png, 8 KB (groups.io #979)
+- [Graphics_One_Liner_01_April_1984-Emulator_Screenshot_02_RUN.png](https://ts2068.groups.io/g/main/message/981) — image/png, 8 KB (groups.io #981)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

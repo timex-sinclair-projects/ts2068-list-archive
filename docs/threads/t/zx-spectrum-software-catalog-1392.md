@@ -21,7 +21,9 @@
 
 ## Attachments
 
-- [ZX Spectrum Software Catalog.pdf](https://archive.org/download/ts2068-groupsio-attachments/02/0221a0c739efec6319c64e019fbde7998eaeaeef.pdf) — application/pdf, 6794 KB (msg [1392](https://ts2068.groups.io/g/main/message/1392))
+View/download on the original groups.io message (group membership required).
+
+- [ZX Spectrum Software Catalog.pdf](https://ts2068.groups.io/g/main/message/1392) — application/pdf, 6794 KB (groups.io #1392)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

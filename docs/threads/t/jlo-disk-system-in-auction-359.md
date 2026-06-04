@@ -18,7 +18,9 @@
 
 ## Attachments
 
-- [2021-09-09 at 9.03.23 AM.png](https://archive.org/download/ts2068-groupsio-attachments/1c/1ce9094496fe7d3c0854250f7eda5c88da1ae9ea.png) — image/png, 8214 KB (msg [363](https://ts2068.groups.io/g/main/message/363))
+View/download on the original groups.io message (group membership required).
+
+- [2021-09-09 at 9.03.23 AM.png](https://ts2068.groups.io/g/main/message/363) — image/png, 8214 KB (groups.io #363)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

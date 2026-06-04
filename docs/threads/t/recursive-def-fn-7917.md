@@ -17,8 +17,10 @@
 
 ## Attachments
 
-- [factorial.tap](https://archive.org/download/ts2068-groupsio-attachments/e3/e3df66c4b3fb0ac88d188fa96bdbbe4ec55a707e.tap) — application/x-spectrum-tap, 0 KB (msg [7917](https://ts2068.groups.io/g/main/message/7917))
-- [palindrome.tap](https://archive.org/download/ts2068-groupsio-attachments/fb/fbcf023dcf79d742e3e94460da9511f0d0f2df94.tap) — application/x-spectrum-tap, 0 KB (msg [7917](https://ts2068.groups.io/g/main/message/7917))
+View/download on the original groups.io message (group membership required).
+
+- [factorial.tap](https://ts2068.groups.io/g/main/message/7917) — application/x-spectrum-tap, 0 KB (groups.io #7917)
+- [palindrome.tap](https://ts2068.groups.io/g/main/message/7917) — application/x-spectrum-tap, 0 KB (groups.io #7917)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

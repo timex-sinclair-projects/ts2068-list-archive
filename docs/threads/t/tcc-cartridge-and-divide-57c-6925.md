@@ -20,10 +20,12 @@
 
 ## Attachments
 
-- [IMG_2828.JPG](https://archive.org/download/ts2068-groupsio-attachments/6e/6eb9ab65f87a4a9d02ea36afc617b581d246072d.JPG) — image/jpeg, 2038 KB (msg [6925](https://ts2068.groups.io/g/main/message/6925))
-- [IMG_2829.JPG](https://archive.org/download/ts2068-groupsio-attachments/01/017fe45864f270b42163bda0a6a71ef88e406d31.JPG) — image/jpeg, 2091 KB (msg [6925](https://ts2068.groups.io/g/main/message/6925))
-- [IMG_2828.JPG](https://archive.org/download/ts2068-groupsio-attachments/6e/6eb9ab65f87a4a9d02ea36afc617b581d246072d.JPG) — image/jpeg, 2038 KB (msg [6926](https://ts2068.groups.io/g/main/message/6926))
-- [IMG_2829.JPG](https://archive.org/download/ts2068-groupsio-attachments/01/017fe45864f270b42163bda0a6a71ef88e406d31.JPG) — image/jpeg, 2091 KB (msg [6926](https://ts2068.groups.io/g/main/message/6926))
+View/download on the original groups.io message (group membership required).
+
+- [IMG_2828.JPG](https://ts2068.groups.io/g/main/message/6925) — image/jpeg, 2038 KB (groups.io #6925)
+- [IMG_2829.JPG](https://ts2068.groups.io/g/main/message/6925) — image/jpeg, 2091 KB (groups.io #6925)
+- [IMG_2828.JPG](https://ts2068.groups.io/g/main/message/6926) — image/jpeg, 2038 KB (groups.io #6926)
+- [IMG_2829.JPG](https://ts2068.groups.io/g/main/message/6926) — image/jpeg, 2091 KB (groups.io #6926)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

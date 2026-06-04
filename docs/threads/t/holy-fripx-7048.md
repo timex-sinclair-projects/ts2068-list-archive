@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [cropped-ico-180x180.png](https://archive.org/download/ts2068-groupsio-attachments/65/65840db9580e66e0c611ff88fa2a042751e5dbdc.png) — image/png, 15 KB (msg [7049](https://ts2068.groups.io/g/main/message/7049))
+View/download on the original groups.io message (group membership required).
+
+- [cropped-ico-180x180.png](https://ts2068.groups.io/g/main/message/7049) — image/png, 15 KB (groups.io #7049)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

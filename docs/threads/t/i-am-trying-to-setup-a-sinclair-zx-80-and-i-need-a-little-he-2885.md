@@ -33,13 +33,15 @@
 
 ## Attachments
 
-- [PXL_20230225_045125828.jpg](https://archive.org/download/ts2068-groupsio-attachments/dd/dde0cd0b5810bec46c10c8d2efaee4c98d858db2.jpg) — image/jpeg, 1108 KB (msg [2892](https://ts2068.groups.io/g/main/message/2892))
-- [IMG_20230212_125603161.jpg](https://archive.org/download/ts2068-groupsio-attachments/2c/2c420b1e38b4fa9e6611db6000846056f0c169eb.jpg) — image/jpeg, 205 KB (msg [2917](https://ts2068.groups.io/g/main/message/2917))
-- [20210629_082551.jpg](https://archive.org/download/ts2068-groupsio-attachments/25/25f8a58a4fcd953ef9d746b91a4b25115cf4d39c.jpg) — image/jpeg, 168 KB (msg [2917](https://ts2068.groups.io/g/main/message/2917))
-- [ZX81_TS1000_Video_Mod.jpg](https://archive.org/download/ts2068-groupsio-attachments/e1/e19f964ee623450047819a1b45980841c270e350.jpg) — image/jpeg, 181 KB (msg [2919](https://ts2068.groups.io/g/main/message/2919))
-- [ZX81_TS100_Video_Mod-2.jpg](https://archive.org/download/ts2068-groupsio-attachments/35/35e2e8e62d035f90ce76974c77fe014898370372.jpg) — image/jpeg, 172 KB (msg [2919](https://ts2068.groups.io/g/main/message/2919))
-- [TS1000_Video_Test.jpg](https://archive.org/download/ts2068-groupsio-attachments/db/db766960679a7f48cfb7c5296325220d87e17217.jpg) — image/jpeg, 147 KB (msg [2919](https://ts2068.groups.io/g/main/message/2919))
-- [TS1000_RF_Output.jpg](https://archive.org/download/ts2068-groupsio-attachments/d0/d0c6fe430070bd49397e81e0aac6c8132c7cbf39.jpg) — image/jpeg, 184 KB (msg [2920](https://ts2068.groups.io/g/main/message/2920))
+View/download on the original groups.io message (group membership required).
+
+- [PXL_20230225_045125828.jpg](https://ts2068.groups.io/g/main/message/2892) — image/jpeg, 1108 KB (groups.io #2892)
+- [IMG_20230212_125603161.jpg](https://ts2068.groups.io/g/main/message/2917) — image/jpeg, 205 KB (groups.io #2917)
+- [20210629_082551.jpg](https://ts2068.groups.io/g/main/message/2917) — image/jpeg, 168 KB (groups.io #2917)
+- [ZX81_TS1000_Video_Mod.jpg](https://ts2068.groups.io/g/main/message/2919) — image/jpeg, 181 KB (groups.io #2919)
+- [ZX81_TS100_Video_Mod-2.jpg](https://ts2068.groups.io/g/main/message/2919) — image/jpeg, 172 KB (groups.io #2919)
+- [TS1000_Video_Test.jpg](https://ts2068.groups.io/g/main/message/2919) — image/jpeg, 147 KB (groups.io #2919)
+- [TS1000_RF_Output.jpg](https://ts2068.groups.io/g/main/message/2920) — image/jpeg, 184 KB (groups.io #2920)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -25,8 +25,10 @@
 
 ## Attachments
 
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/3a/3a4b4eb65fe110163a0968366e71b7832bc2e5c1.ico) — image/vnd.microsoft.icon, 1 KB (msg [7952](https://ts2068.groups.io/g/main/message/7952))
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/3a/3a4b4eb65fe110163a0968366e71b7832bc2e5c1.ico) — image/vnd.microsoft.icon, 1 KB (msg [7953](https://ts2068.groups.io/g/main/message/7953))
+View/download on the original groups.io message (group membership required).
+
+- [favicon.ico](https://ts2068.groups.io/g/main/message/7952) — image/vnd.microsoft.icon, 1 KB (groups.io #7952)
+- [favicon.ico](https://ts2068.groups.io/g/main/message/7953) — image/vnd.microsoft.icon, 1 KB (groups.io #7953)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

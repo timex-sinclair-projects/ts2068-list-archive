@@ -25,7 +25,9 @@
 
 ## Attachments
 
-- [SpeakBasic.zip](https://archive.org/download/ts2068-groupsio-attachments/a8/a825b22892c46a54d1b725d6bb7d2c829f5eeee1.zip) — application/x-zip-compressed, 5 KB (msg [2416](https://ts2068.groups.io/g/main/message/2416))
+View/download on the original groups.io message (group membership required).
+
+- [SpeakBasic.zip](https://ts2068.groups.io/g/main/message/2416) — application/x-zip-compressed, 5 KB (groups.io #2416)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

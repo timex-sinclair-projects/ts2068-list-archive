@@ -14,8 +14,10 @@
 
 ## Attachments
 
-- [SinclairUser00200025.jpg](https://archive.org/download/ts2068-groupsio-attachments/30/30916fc48cedc3cfb7579e00776e1ec9202c6d0c.jpg) — image/jpeg, 203 KB (msg [6856](https://ts2068.groups.io/g/main/message/6856))
-- [Z-AID.tzx](https://archive.org/download/ts2068-groupsio-attachments/12/129037622994893864d2568427d26551cc66720b.tzx) — application/octet-stream, 4 KB (msg [6856](https://ts2068.groups.io/g/main/message/6856))
+View/download on the original groups.io message (group membership required).
+
+- [SinclairUser00200025.jpg](https://ts2068.groups.io/g/main/message/6856) — image/jpeg, 203 KB (groups.io #6856)
+- [Z-AID.tzx](https://ts2068.groups.io/g/main/message/6856) — application/octet-stream, 4 KB (groups.io #6856)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

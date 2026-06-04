@@ -25,7 +25,9 @@
 
 ## Attachments
 
-- [specrs232ports.png](https://archive.org/download/ts2068-groupsio-attachments/6e/6e81725cb523609f01f3954c81bf44358bc6a411.png) — image/png, 64 KB (msg [6293](https://ts2068.groups.io/g/main/message/6293))
+View/download on the original groups.io message (group membership required).
+
+- [specrs232ports.png](https://ts2068.groups.io/g/main/message/6293) — image/png, 64 KB (groups.io #6293)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

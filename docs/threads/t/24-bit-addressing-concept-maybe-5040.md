@@ -14,7 +14,9 @@
 
 ## Attachments
 
-- [Memory Expansion Rev 03.jpg](https://archive.org/download/ts2068-groupsio-attachments/be/be1469a5c6c8a9d3c3bc6539dcb71b619a669a26.jpg) — image/jpeg, 138 KB (msg [5040](https://ts2068.groups.io/g/main/message/5040))
+View/download on the original groups.io message (group membership required).
+
+- [Memory Expansion Rev 03.jpg](https://ts2068.groups.io/g/main/message/5040) — image/jpeg, 138 KB (groups.io #5040)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

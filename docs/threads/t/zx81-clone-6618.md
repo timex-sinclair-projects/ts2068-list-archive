@@ -20,10 +20,12 @@
 
 ## Attachments
 
-- [ZX81 PCB from a TS1000.png](https://archive.org/download/ts2068-groupsio-attachments/17/172f04d8970736260b3afa06e43a319d29001855.png) — image/png, 388 KB (msg [6618](https://ts2068.groups.io/g/main/message/6618))
-- [TS1000 PCB.jpg](https://archive.org/download/ts2068-groupsio-attachments/3e/3e1a573758a68388717cf47c5e28b54398de2f3c.jpg) — image/jpeg, 68 KB (msg [6618](https://ts2068.groups.io/g/main/message/6618))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/10/1093905fb343db3e3867afa70f9c9f2617156782.png) — image/png, 519 KB (msg [6633](https://ts2068.groups.io/g/main/message/6633))
-- [Outlook-c4r1ciaz.png](https://archive.org/download/ts2068-groupsio-attachments/8d/8de143afaba394ced412c94af7de88538c19f264.png) — image/png, 1998 KB (msg [6633](https://ts2068.groups.io/g/main/message/6633))
+View/download on the original groups.io message (group membership required).
+
+- [ZX81 PCB from a TS1000.png](https://ts2068.groups.io/g/main/message/6618) — image/png, 388 KB (groups.io #6618)
+- [TS1000 PCB.jpg](https://ts2068.groups.io/g/main/message/6618) — image/jpeg, 68 KB (groups.io #6618)
+- [image.png](https://ts2068.groups.io/g/main/message/6633) — image/png, 519 KB (groups.io #6633)
+- [Outlook-c4r1ciaz.png](https://ts2068.groups.io/g/main/message/6633) — image/png, 1998 KB (groups.io #6633)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

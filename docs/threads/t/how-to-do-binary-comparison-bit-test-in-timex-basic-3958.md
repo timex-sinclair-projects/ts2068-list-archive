@@ -35,8 +35,10 @@
 
 ## Attachments
 
-- [bitwise.z80](https://archive.org/download/ts2068-groupsio-attachments/51/5107adfa089dcd33381d7ef30fd7f78f23ab2e4b.z80) — application/octet-stream, 6 KB (msg [3962](https://ts2068.groups.io/g/main/message/3962))
-- [and_or.tap](https://archive.org/download/ts2068-groupsio-attachments/0b/0bf3d7500df639fa27fa22debdb0f9b2afc4f190.tap) — application/x-spectrum-tap, 0 KB (msg [3979](https://ts2068.groups.io/g/main/message/3979))
+View/download on the original groups.io message (group membership required).
+
+- [bitwise.z80](https://ts2068.groups.io/g/main/message/3962) — application/octet-stream, 6 KB (groups.io #3962)
+- [and_or.tap](https://ts2068.groups.io/g/main/message/3979) — application/x-spectrum-tap, 0 KB (groups.io #3979)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

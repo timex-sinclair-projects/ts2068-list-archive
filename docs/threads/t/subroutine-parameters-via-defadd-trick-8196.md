@@ -18,8 +18,10 @@
 
 ## Attachments
 
-- [sub_args.tap](https://archive.org/download/ts2068-groupsio-attachments/72/72e27590682bd86467a2910223186d92733f0561.tap) — application/x-spectrum-tap, 1 KB (msg [8196](https://ts2068.groups.io/g/main/message/8196))
-- [sub_args.bas](https://archive.org/download/ts2068-groupsio-attachments/e4/e433478fa1c32c14542cc5213657e0973ab9762a.bas) — application/octet-stream, 2 KB (msg [8196](https://ts2068.groups.io/g/main/message/8196))
+View/download on the original groups.io message (group membership required).
+
+- [sub_args.tap](https://ts2068.groups.io/g/main/message/8196) — application/x-spectrum-tap, 1 KB (groups.io #8196)
+- [sub_args.bas](https://ts2068.groups.io/g/main/message/8196) — application/octet-stream, 2 KB (groups.io #8196)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

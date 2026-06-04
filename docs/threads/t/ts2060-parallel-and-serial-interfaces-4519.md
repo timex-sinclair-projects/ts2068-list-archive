@@ -42,15 +42,17 @@
 
 ## Attachments
 
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [4522](https://ts2068.groups.io/g/main/message/4522))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — application/octet-stream, 8 KB (msg [4530](https://ts2068.groups.io/g/main/message/4530))
-- [Serial Port Preamble.htm](https://archive.org/download/ts2068-groupsio-attachments/bf/bfa13e298d836e822fe9d2ed1f92929aa34803c2.htm) — text/html, 39 KB (msg [4535](https://ts2068.groups.io/g/main/message/4535))
-- [Transmit_Disassembly_2023-07-18_1130.docx](https://archive.org/download/ts2068-groupsio-attachments/91/91b7cf961e9c33f519221906ef5ceb59b946b4b6.docx) — application/vnd.openxmlformats-officedocument.wordprocessingml.document, 14 KB (msg [4535](https://ts2068.groups.io/g/main/message/4535))
-- [TS2068 Serial Port 2.pdf](https://archive.org/download/ts2068-groupsio-attachments/3b/3ba8782dccf07aad2dab3f0deaae853e75129178.pdf) — application/pdf, 124 KB (msg [4535](https://ts2068.groups.io/g/main/message/4535))
-- [Serial Port Corrected.pdf](https://archive.org/download/ts2068-groupsio-attachments/82/82cc936ef9b575fa93440b69fc9d51608e3fc116.pdf) — application/pdf, 132 KB (msg [4535](https://ts2068.groups.io/g/main/message/4535))
-- [Serial Port Corrected.jpg](https://archive.org/download/ts2068-groupsio-attachments/a3/a3661d9ac674648f6f38a2342647604035908f95.jpg) — image/jpeg, 174 KB (msg [4535](https://ts2068.groups.io/g/main/message/4535))
-- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/82/82ab4412c7b4b627ce296061acad315cb7fd2fe9.jpg) — image/jpeg, 6 KB (msg [4555](https://ts2068.groups.io/g/main/message/4555))
-- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/82/82ab4412c7b4b627ce296061acad315cb7fd2fe9.jpg) — image/jpeg, 6 KB (msg [4563](https://ts2068.groups.io/g/main/message/4563))
+View/download on the original groups.io message (group membership required).
+
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/4522) — image/jpeg, 8 KB (groups.io #4522)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/4530) — application/octet-stream, 8 KB (groups.io #4530)
+- [Serial Port Preamble.htm](https://ts2068.groups.io/g/main/message/4535) — text/html, 39 KB (groups.io #4535)
+- [Transmit_Disassembly_2023-07-18_1130.docx](https://ts2068.groups.io/g/main/message/4535) — application/vnd.openxmlformats-officedocument.wordprocessingml.document, 14 KB (groups.io #4535)
+- [TS2068 Serial Port 2.pdf](https://ts2068.groups.io/g/main/message/4535) — application/pdf, 124 KB (groups.io #4535)
+- [Serial Port Corrected.pdf](https://ts2068.groups.io/g/main/message/4535) — application/pdf, 132 KB (groups.io #4535)
+- [Serial Port Corrected.jpg](https://ts2068.groups.io/g/main/message/4535) — image/jpeg, 174 KB (groups.io #4535)
+- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://ts2068.groups.io/g/main/message/4555) — image/jpeg, 6 KB (groups.io #4555)
+- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://ts2068.groups.io/g/main/message/4563) — image/jpeg, 6 KB (groups.io #4563)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [ZX-Compiler_Silversoft_-Instructions.pdf](https://archive.org/download/ts2068-groupsio-attachments/09/0963672a80e5cfe1b2cd1ed377efafcbcfc6cc5e.pdf) — application/pdf, 7369 KB (msg [7668](https://ts2068.groups.io/g/main/message/7668))
+View/download on the original groups.io message (group membership required).
+
+- [ZX-Compiler_Silversoft_-Instructions.pdf](https://ts2068.groups.io/g/main/message/7668) — application/pdf, 7369 KB (groups.io #7668)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

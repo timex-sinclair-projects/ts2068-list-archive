@@ -19,10 +19,12 @@
 
 ## Attachments
 
-- [Timex.jpg](https://archive.org/download/ts2068-groupsio-attachments/18/18d3447741d226ab475885fef501604c553e245c.jpg) — image/jpeg, 1285 KB (msg [8252](https://ts2068.groups.io/g/main/message/8252))
-- [Timex.jpg](https://archive.org/download/ts2068-groupsio-attachments/18/18d3447741d226ab475885fef501604c553e245c.jpg) — image/jpeg, 1285 KB (msg [8253](https://ts2068.groups.io/g/main/message/8253))
-- [Timex.jpg](https://archive.org/download/ts2068-groupsio-attachments/18/18d3447741d226ab475885fef501604c553e245c.jpg) — image/jpeg, 1285 KB (msg [8254](https://ts2068.groups.io/g/main/message/8254))
-- [Timex.jpg](https://archive.org/download/ts2068-groupsio-attachments/18/18d3447741d226ab475885fef501604c553e245c.jpg) — image/jpeg, 1285 KB (msg [8256](https://ts2068.groups.io/g/main/message/8256))
+View/download on the original groups.io message (group membership required).
+
+- [Timex.jpg](https://ts2068.groups.io/g/main/message/8252) — image/jpeg, 1285 KB (groups.io #8252)
+- [Timex.jpg](https://ts2068.groups.io/g/main/message/8253) — image/jpeg, 1285 KB (groups.io #8253)
+- [Timex.jpg](https://ts2068.groups.io/g/main/message/8254) — image/jpeg, 1285 KB (groups.io #8254)
+- [Timex.jpg](https://ts2068.groups.io/g/main/message/8256) — image/jpeg, 1285 KB (groups.io #8256)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

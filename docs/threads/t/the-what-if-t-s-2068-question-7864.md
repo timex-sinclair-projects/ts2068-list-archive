@@ -33,10 +33,12 @@
 
 ## Attachments
 
-- [ts2065shot.png](https://archive.org/download/ts2068-groupsio-attachments/4a/4a63238d9bd67064456d806e1a0204d773ac8e48.png) — image/png, 879 KB (msg [7872](https://ts2068.groups.io/g/main/message/7872))
-- [tcw-2400-red_1200x628.jpg](https://archive.org/download/ts2068-groupsio-attachments/b8/b86034771153704a5e590dcd3b2eb024701b2343.jpg) — image/png, 113 KB (msg [7877](https://ts2068.groups.io/g/main/message/7877))
-- [tcw-2400-red_1200x628.jpg](https://archive.org/download/ts2068-groupsio-attachments/b8/b86034771153704a5e590dcd3b2eb024701b2343.jpg) — image/png, 113 KB (msg [7878](https://ts2068.groups.io/g/main/message/7878))
-- [tcw-2400-red_1200x628.jpg](https://archive.org/download/ts2068-groupsio-attachments/b8/b86034771153704a5e590dcd3b2eb024701b2343.jpg) — image/jpeg, 113 KB (msg [7879](https://ts2068.groups.io/g/main/message/7879))
+View/download on the original groups.io message (group membership required).
+
+- [ts2065shot.png](https://ts2068.groups.io/g/main/message/7872) — image/png, 879 KB (groups.io #7872)
+- [tcw-2400-red_1200x628.jpg](https://ts2068.groups.io/g/main/message/7877) — image/png, 113 KB (groups.io #7877)
+- [tcw-2400-red_1200x628.jpg](https://ts2068.groups.io/g/main/message/7878) — image/png, 113 KB (groups.io #7878)
+- [tcw-2400-red_1200x628.jpg](https://ts2068.groups.io/g/main/message/7879) — image/jpeg, 113 KB (groups.io #7879)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

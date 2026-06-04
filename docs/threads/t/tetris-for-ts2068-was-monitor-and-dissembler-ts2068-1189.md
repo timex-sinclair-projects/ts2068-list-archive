@@ -67,26 +67,28 @@
 
 ## Attachments
 
-- [Outlook-1qraiygu.jpg](https://archive.org/download/ts2068-groupsio-attachments/43/4364cf4e5efdc600dd7ec3af1dab54d825275c52.jpg) — image/jpeg, 15 KB (msg [1202](https://ts2068.groups.io/g/main/message/1202))
-- [Tetris 2.3.z80](https://archive.org/download/ts2068-groupsio-attachments/d7/d75d344d5620e638bf21a867186f55feae5178ee.z80) — application/octet-stream, 48 KB (msg [1212](https://ts2068.groups.io/g/main/message/1212))
-- [Tetris_(1989)(Francois_Lanciault)(Spectrum)_01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/bc/bc47ffb50456bef3f305182e3ed2272688f01b30.jpg) — image/jpeg, 231 KB (msg [1235](https://ts2068.groups.io/g/main/message/1235))
-- [Tetris.gif](https://archive.org/download/ts2068-groupsio-attachments/75/75b8b45aab80b1330ad2ab5e083315a228bedf81.gif) — image/gif, 30 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris.pdf](https://archive.org/download/ts2068-groupsio-attachments/6d/6dd9a451227d812385ee993b44688113e386b80e.pdf) — application/pdf, 37 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris.rtf](https://archive.org/download/ts2068-groupsio-attachments/9c/9c3544561a69ed4a84c5f578b239cda77d130c6a.rtf) — application/msword, 45 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris.txt](https://archive.org/download/ts2068-groupsio-attachments/82/8275e46bdf3777b478cb175ad3d069b959613f8b.txt) — text/plain, 8 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris_Block_Data_FBF4_(500_Bytes).bin](https://archive.org/download/ts2068-groupsio-attachments/39/390ab343aae65934529ac4952fda725a656600d0.bin) — application/octet-stream, 0 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris_Code_FA00_(500_Bytes).bin](https://archive.org/download/ts2068-groupsio-attachments/f5/f597454e8c29449303680f34f157e29073556205.bin) — application/octet-stream, 0 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris_Screenshot_Emulator_Debugger_Address_FA00-tetriscode.gif](https://archive.org/download/ts2068-groupsio-attachments/bc/bcd491901a1063eac5a6c990730cc8a967dafe95.gif) — image/gif, 17 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris_Screenshot_Emulator_Debugger_Address_FBF0-Blockdata.gif](https://archive.org/download/ts2068-groupsio-attachments/cd/cd1f01169cb56118f3c535ef9115f43de1d6afc2.gif) — image/gif, 17 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris_Tetriscode_CODE_64000.asm](https://archive.org/download/ts2068-groupsio-attachments/cd/cd7f7e1302b2e24f78faa48e2f4be44c356d66d5.asm) — text/plain, 8 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris_Tetriscode_CODE_64000.lst](https://archive.org/download/ts2068-groupsio-attachments/f0/f08a24f2505edb801b87dd22dcd82340c634aaa0.lst) — application/octet-stream, 18 KB (msg [1286](https://ts2068.groups.io/g/main/message/1286))
-- [Tetris_01_ZEsarUX_Spectrum_Emulation.gif](https://archive.org/download/ts2068-groupsio-attachments/a4/a4c088896e9af67240a8c6f0b43321bffda65f45.gif) — image/gif, 6 KB (msg [1292](https://ts2068.groups.io/g/main/message/1292))
-- [Tetris_01_ZEsarUX_Timex_2068_Emulation.gif](https://archive.org/download/ts2068-groupsio-attachments/70/70aaf98e288a209dfc85938148809595af975987.gif) — image/gif, 6 KB (msg [1292](https://ts2068.groups.io/g/main/message/1292))
-- [Tetris_02_ZEsarUX_Spectrum_Emulation.gif](https://archive.org/download/ts2068-groupsio-attachments/a5/a5ff1a8f8c347ea1212c1d93798e79528dcd2650.gif) — image/gif, 11 KB (msg [1292](https://ts2068.groups.io/g/main/message/1292))
-- [Tetris_02_ZEsarUX_Timex_2068_Emulation.gif](https://archive.org/download/ts2068-groupsio-attachments/4a/4a9f5af6f37c30982fcf19cc20f80c721e21de76.gif) — image/gif, 11 KB (msg [1292](https://ts2068.groups.io/g/main/message/1292))
-- [Tetris_Speccy_Cleaned.tzx](https://archive.org/download/ts2068-groupsio-attachments/f9/f9487d16a0f281a90b73cfccb418bad5bd692f8c.tzx) — application/octet-stream, 11 KB (msg [1292](https://ts2068.groups.io/g/main/message/1292))
-- [Tetris_Speccy_Cleaned.zip](https://archive.org/download/ts2068-groupsio-attachments/f6/f63cb4ad59d552ee163a6a5b44f323e1a8457b7b.zip) — application/x-zip-compressed, 43 KB (msg [1292](https://ts2068.groups.io/g/main/message/1292))
-- [Tetris_BASIC_Printout-TS2068_(François_Lanciault)(BasinC-177).pdf](https://archive.org/download/ts2068-groupsio-attachments/b9/b938520fddb9a54b142c399daeb392cb96f1e6d3.pdf) — application/pdf, 100 KB (msg [1383](https://ts2068.groups.io/g/main/message/1383))
+View/download on the original groups.io message (group membership required).
+
+- [Outlook-1qraiygu.jpg](https://ts2068.groups.io/g/main/message/1202) — image/jpeg, 15 KB (groups.io #1202)
+- [Tetris 2.3.z80](https://ts2068.groups.io/g/main/message/1212) — application/octet-stream, 48 KB (groups.io #1212)
+- [Tetris_(1989)(Francois_Lanciault)(Spectrum)_01_Cropped.jpg](https://ts2068.groups.io/g/main/message/1235) — image/jpeg, 231 KB (groups.io #1235)
+- [Tetris.gif](https://ts2068.groups.io/g/main/message/1286) — image/gif, 30 KB (groups.io #1286)
+- [Tetris.pdf](https://ts2068.groups.io/g/main/message/1286) — application/pdf, 37 KB (groups.io #1286)
+- [Tetris.rtf](https://ts2068.groups.io/g/main/message/1286) — application/msword, 45 KB (groups.io #1286)
+- [Tetris.txt](https://ts2068.groups.io/g/main/message/1286) — text/plain, 8 KB (groups.io #1286)
+- [Tetris_Block_Data_FBF4_(500_Bytes).bin](https://ts2068.groups.io/g/main/message/1286) — application/octet-stream, 0 KB (groups.io #1286)
+- [Tetris_Code_FA00_(500_Bytes).bin](https://ts2068.groups.io/g/main/message/1286) — application/octet-stream, 0 KB (groups.io #1286)
+- [Tetris_Screenshot_Emulator_Debugger_Address_FA00-tetriscode.gif](https://ts2068.groups.io/g/main/message/1286) — image/gif, 17 KB (groups.io #1286)
+- [Tetris_Screenshot_Emulator_Debugger_Address_FBF0-Blockdata.gif](https://ts2068.groups.io/g/main/message/1286) — image/gif, 17 KB (groups.io #1286)
+- [Tetris_Tetriscode_CODE_64000.asm](https://ts2068.groups.io/g/main/message/1286) — text/plain, 8 KB (groups.io #1286)
+- [Tetris_Tetriscode_CODE_64000.lst](https://ts2068.groups.io/g/main/message/1286) — application/octet-stream, 18 KB (groups.io #1286)
+- [Tetris_01_ZEsarUX_Spectrum_Emulation.gif](https://ts2068.groups.io/g/main/message/1292) — image/gif, 6 KB (groups.io #1292)
+- [Tetris_01_ZEsarUX_Timex_2068_Emulation.gif](https://ts2068.groups.io/g/main/message/1292) — image/gif, 6 KB (groups.io #1292)
+- [Tetris_02_ZEsarUX_Spectrum_Emulation.gif](https://ts2068.groups.io/g/main/message/1292) — image/gif, 11 KB (groups.io #1292)
+- [Tetris_02_ZEsarUX_Timex_2068_Emulation.gif](https://ts2068.groups.io/g/main/message/1292) — image/gif, 11 KB (groups.io #1292)
+- [Tetris_Speccy_Cleaned.tzx](https://ts2068.groups.io/g/main/message/1292) — application/octet-stream, 11 KB (groups.io #1292)
+- [Tetris_Speccy_Cleaned.zip](https://ts2068.groups.io/g/main/message/1292) — application/x-zip-compressed, 43 KB (groups.io #1292)
+- [Tetris_BASIC_Printout-TS2068_(François_Lanciault)(BasinC-177).pdf](https://ts2068.groups.io/g/main/message/1383) — application/pdf, 100 KB (groups.io #1383)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

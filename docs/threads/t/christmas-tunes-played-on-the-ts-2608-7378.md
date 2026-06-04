@@ -30,9 +30,11 @@
 
 ## Attachments
 
-- [Byte_Power_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/d1/d104be45689a93343ea038e737e57028036f2151.jpg) — image/jpeg, 5562 KB (msg [7382](https://ts2068.groups.io/g/main/message/7382))
-- [ymail-tmp-6579813131308676925.jpg](https://archive.org/download/ts2068-groupsio-attachments/7e/7ed22c6704eb1e3e2e8b09d804bd91a22a035e4a.jpg) — image/jpeg, 4812 KB (msg [7388](https://ts2068.groups.io/g/main/message/7388))
-- [ymail-tmp-6579813131308676925.jpg](https://archive.org/download/ts2068-groupsio-attachments/7e/7ed22c6704eb1e3e2e8b09d804bd91a22a035e4a.jpg) — image/jpeg, 4812 KB (msg [7389](https://ts2068.groups.io/g/main/message/7389))
+View/download on the original groups.io message (group membership required).
+
+- [Byte_Power_Cropped.jpg](https://ts2068.groups.io/g/main/message/7382) — image/jpeg, 5562 KB (groups.io #7382)
+- [ymail-tmp-6579813131308676925.jpg](https://ts2068.groups.io/g/main/message/7388) — image/jpeg, 4812 KB (groups.io #7388)
+- [ymail-tmp-6579813131308676925.jpg](https://ts2068.groups.io/g/main/message/7389) — image/jpeg, 4812 KB (groups.io #7389)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

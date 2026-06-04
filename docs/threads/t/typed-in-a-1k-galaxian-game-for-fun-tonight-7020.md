@@ -25,10 +25,12 @@
 
 ## Attachments
 
-- [IMG_20240911_193734847.jpg](https://archive.org/download/ts2068-groupsio-attachments/ea/ea784d6300a13f6c6548c67ff45d200e7fbc47e6.jpg) — image/jpeg, 75 KB (msg [7020](https://ts2068.groups.io/g/main/message/7020))
-- [IMG_20240911_193739928.jpg](https://archive.org/download/ts2068-groupsio-attachments/4b/4bf0789280449f81409147c16ab7b99bbc0c00c0.jpg) — image/jpeg, 25 KB (msg [7020](https://ts2068.groups.io/g/main/message/7020))
-- [IMG_20240912_191013377.jpg](https://archive.org/download/ts2068-groupsio-attachments/95/95296187ba951edefc52ab5f03b98857c72a287b.jpg) — image/jpeg, 77 KB (msg [7020](https://ts2068.groups.io/g/main/message/7020))
-- [1K Galaxian Listing.jpg](https://archive.org/download/ts2068-groupsio-attachments/4c/4c109c15f61c91a9b9651f599b875a9e51bb0aae.jpg) — image/jpeg, 84 KB (msg [7035](https://ts2068.groups.io/g/main/message/7035))
+View/download on the original groups.io message (group membership required).
+
+- [IMG_20240911_193734847.jpg](https://ts2068.groups.io/g/main/message/7020) — image/jpeg, 75 KB (groups.io #7020)
+- [IMG_20240911_193739928.jpg](https://ts2068.groups.io/g/main/message/7020) — image/jpeg, 25 KB (groups.io #7020)
+- [IMG_20240912_191013377.jpg](https://ts2068.groups.io/g/main/message/7020) — image/jpeg, 77 KB (groups.io #7020)
+- [1K Galaxian Listing.jpg](https://ts2068.groups.io/g/main/message/7035) — image/jpeg, 84 KB (groups.io #7035)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

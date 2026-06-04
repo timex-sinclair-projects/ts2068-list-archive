@@ -27,22 +27,24 @@
 
 ## Attachments
 
-- [TS2050_4.jpg](https://archive.org/download/ts2068-groupsio-attachments/eb/ebbf368822c9e22f9b3c9d117ad81642a965ff94.jpg) — image/jpeg, 92 KB (msg [5054](https://ts2068.groups.io/g/main/message/5054))
-- [TS2050_3.jpg](https://archive.org/download/ts2068-groupsio-attachments/f6/f6d90b49f381b2b31d403993da34cd1210737804.jpg) — image/jpeg, 75 KB (msg [5054](https://ts2068.groups.io/g/main/message/5054))
-- [TS2050_2.jpg](https://archive.org/download/ts2068-groupsio-attachments/a5/a5d664c1fcde63d749ec5a9cc24d39d42a5dc0a9.jpg) — image/jpeg, 81 KB (msg [5054](https://ts2068.groups.io/g/main/message/5054))
-- [TS2050_1.jpg](https://archive.org/download/ts2068-groupsio-attachments/cb/cb5eb3f40f761d1e246f4564a6533f827c025add.jpg) — image/jpeg, 102 KB (msg [5054](https://ts2068.groups.io/g/main/message/5054))
-- [TS2050_2.jpg](https://archive.org/download/ts2068-groupsio-attachments/a5/a5d664c1fcde63d749ec5a9cc24d39d42a5dc0a9.jpg) — image/jpeg, 81 KB (msg [5056](https://ts2068.groups.io/g/main/message/5056))
-- [TS2050_4.jpg](https://archive.org/download/ts2068-groupsio-attachments/eb/ebbf368822c9e22f9b3c9d117ad81642a965ff94.jpg) — image/jpeg, 92 KB (msg [5056](https://ts2068.groups.io/g/main/message/5056))
-- [TS2050_3.jpg](https://archive.org/download/ts2068-groupsio-attachments/f6/f6d90b49f381b2b31d403993da34cd1210737804.jpg) — image/jpeg, 75 KB (msg [5056](https://ts2068.groups.io/g/main/message/5056))
-- [TS2050_1.jpg](https://archive.org/download/ts2068-groupsio-attachments/cb/cb5eb3f40f761d1e246f4564a6533f827c025add.jpg) — image/jpeg, 102 KB (msg [5056](https://ts2068.groups.io/g/main/message/5056))
-- [TS2050_2.jpg](https://archive.org/download/ts2068-groupsio-attachments/a5/a5d664c1fcde63d749ec5a9cc24d39d42a5dc0a9.jpg) — image/jpeg, 81 KB (msg [5057](https://ts2068.groups.io/g/main/message/5057))
-- [IMG_2630.jpg](https://archive.org/download/ts2068-groupsio-attachments/d4/d426a12caa29d23fb619c5fa4f6e5cc4de2ed005.jpg) — image/jpg, 217 KB (msg [5057](https://ts2068.groups.io/g/main/message/5057))
-- [IMG_2628.jpg](https://archive.org/download/ts2068-groupsio-attachments/f4/f4f24ab0d2b56f4d6e38bf90e2074e1e4be70d9e.jpg) — image/jpg, 276 KB (msg [5057](https://ts2068.groups.io/g/main/message/5057))
-- [TS2050_4.jpg](https://archive.org/download/ts2068-groupsio-attachments/eb/ebbf368822c9e22f9b3c9d117ad81642a965ff94.jpg) — image/jpeg, 92 KB (msg [5057](https://ts2068.groups.io/g/main/message/5057))
-- [TS2050_3.jpg](https://archive.org/download/ts2068-groupsio-attachments/f6/f6d90b49f381b2b31d403993da34cd1210737804.jpg) — image/jpeg, 75 KB (msg [5057](https://ts2068.groups.io/g/main/message/5057))
-- [TS2050_1.jpg](https://archive.org/download/ts2068-groupsio-attachments/cb/cb5eb3f40f761d1e246f4564a6533f827c025add.jpg) — image/jpeg, 102 KB (msg [5057](https://ts2068.groups.io/g/main/message/5057))
-- [Modem_Love_Book.jpg](https://archive.org/download/ts2068-groupsio-attachments/e3/e37a36379a4bce166dfc4063ccf0dc7079e45bde.jpg) — image/jpeg, 43 KB (msg [5063](https://ts2068.groups.io/g/main/message/5063))
-- [maxresdefault.jpg](https://archive.org/download/ts2068-groupsio-attachments/5b/5bf69c0389973085df3b48caf55141fa27afef6a.jpg) — image/png, 69 KB (msg [5064](https://ts2068.groups.io/g/main/message/5064))
+View/download on the original groups.io message (group membership required).
+
+- [TS2050_4.jpg](https://ts2068.groups.io/g/main/message/5054) — image/jpeg, 92 KB (groups.io #5054)
+- [TS2050_3.jpg](https://ts2068.groups.io/g/main/message/5054) — image/jpeg, 75 KB (groups.io #5054)
+- [TS2050_2.jpg](https://ts2068.groups.io/g/main/message/5054) — image/jpeg, 81 KB (groups.io #5054)
+- [TS2050_1.jpg](https://ts2068.groups.io/g/main/message/5054) — image/jpeg, 102 KB (groups.io #5054)
+- [TS2050_2.jpg](https://ts2068.groups.io/g/main/message/5056) — image/jpeg, 81 KB (groups.io #5056)
+- [TS2050_4.jpg](https://ts2068.groups.io/g/main/message/5056) — image/jpeg, 92 KB (groups.io #5056)
+- [TS2050_3.jpg](https://ts2068.groups.io/g/main/message/5056) — image/jpeg, 75 KB (groups.io #5056)
+- [TS2050_1.jpg](https://ts2068.groups.io/g/main/message/5056) — image/jpeg, 102 KB (groups.io #5056)
+- [TS2050_2.jpg](https://ts2068.groups.io/g/main/message/5057) — image/jpeg, 81 KB (groups.io #5057)
+- [IMG_2630.jpg](https://ts2068.groups.io/g/main/message/5057) — image/jpg, 217 KB (groups.io #5057)
+- [IMG_2628.jpg](https://ts2068.groups.io/g/main/message/5057) — image/jpg, 276 KB (groups.io #5057)
+- [TS2050_4.jpg](https://ts2068.groups.io/g/main/message/5057) — image/jpeg, 92 KB (groups.io #5057)
+- [TS2050_3.jpg](https://ts2068.groups.io/g/main/message/5057) — image/jpeg, 75 KB (groups.io #5057)
+- [TS2050_1.jpg](https://ts2068.groups.io/g/main/message/5057) — image/jpeg, 102 KB (groups.io #5057)
+- [Modem_Love_Book.jpg](https://ts2068.groups.io/g/main/message/5063) — image/jpeg, 43 KB (groups.io #5063)
+- [maxresdefault.jpg](https://ts2068.groups.io/g/main/message/5064) — image/png, 69 KB (groups.io #5064)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

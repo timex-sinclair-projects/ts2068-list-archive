@@ -15,8 +15,10 @@
 
 ## Attachments
 
-- [TimeBlasters.zip](https://archive.org/download/ts2068-groupsio-attachments/fb/fb6a66e0fa28b47fa63a16f3ca8f53f9151d85f9.zip) — application/x-zip-compressed, 6 KB (msg [3142](https://ts2068.groups.io/g/main/message/3142))
-- [MetaGraphics.zip](https://archive.org/download/ts2068-groupsio-attachments/59/596ecaedf6aed4e056e5c55864529579e8efaeea.zip) — application/x-zip-compressed, 4 KB (msg [3142](https://ts2068.groups.io/g/main/message/3142))
+View/download on the original groups.io message (group membership required).
+
+- [TimeBlasters.zip](https://ts2068.groups.io/g/main/message/3142) — application/x-zip-compressed, 6 KB (groups.io #3142)
+- [MetaGraphics.zip](https://ts2068.groups.io/g/main/message/3142) — application/x-zip-compressed, 4 KB (groups.io #3142)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

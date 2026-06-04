@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [SinclairQL-OnePerDesk.png](https://archive.org/download/ts2068-groupsio-attachments/27/278e937de954d23f014defdfccce9d68e23d8141.png) — image/png, 1497 KB (msg [5420](https://ts2068.groups.io/g/main/message/5420))
+View/download on the original groups.io message (group membership required).
+
+- [SinclairQL-OnePerDesk.png](https://ts2068.groups.io/g/main/message/5420) — image/png, 1497 KB (groups.io #5420)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

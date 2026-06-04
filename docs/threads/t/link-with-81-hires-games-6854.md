@@ -20,9 +20,11 @@
 
 ## Attachments
 
-- [01-Wiwo_(ZX81)(Screenshot).png](https://archive.org/download/ts2068-groupsio-attachments/1d/1db510294b20c694f2c4184b2dc4bcfccee04a12.png) — image/png, 5 KB (msg [6901](https://ts2068.groups.io/g/main/message/6901))
-- [01-Wiwo_(Maze)(In-Progress)(100dpi).gif](https://archive.org/download/ts2068-groupsio-attachments/ac/acee090c8cf0579921e6a7a0379bde42a99f835f.gif) — image/gif, 310 KB (msg [6902](https://ts2068.groups.io/g/main/message/6902))
-- [Wiwo_Dido_and_the_Case_of_Mazeddy's_Castle_(2011)(Johan_Koelman)(ZX81)](https://archive.org/download/ts2068-groupsio-attachments/2f/2f63fcc5e2038e1928a46e40aa28b18f5c54a6b0.png) — image/png, 2074 KB (msg [6905](https://ts2068.groups.io/g/main/message/6905))
+View/download on the original groups.io message (group membership required).
+
+- [01-Wiwo_(ZX81)(Screenshot).png](https://ts2068.groups.io/g/main/message/6901) — image/png, 5 KB (groups.io #6901)
+- [01-Wiwo_(Maze)(In-Progress)(100dpi).gif](https://ts2068.groups.io/g/main/message/6902) — image/gif, 310 KB (groups.io #6902)
+- [Wiwo_Dido_and_the_Case_of_Mazeddy's_Castle_(2011)(Johan_Koelman)(ZX81)](https://ts2068.groups.io/g/main/message/6905) — image/png, 2074 KB (groups.io #6905)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

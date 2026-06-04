@@ -15,6 +15,8 @@
 
 ## Attachments
 
-- [They Stick keep on ticking.mp4](https://archive.org/download/ts2068-groupsio-attachments/38/38d40fdc0297589d1a281d49afebf0871f5e6add.mp4) — video/mp4, 7370 KB (msg [8848](https://ts2068.groups.io/g/main/message/8848))
+View/download on the original groups.io message (group membership required).
+
+- [They Stick keep on ticking.mp4](https://ts2068.groups.io/g/main/message/8848) — video/mp4, 7370 KB (groups.io #8848)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

@@ -54,22 +54,24 @@
 
 ## Attachments
 
-- [QBert_Screenshot_01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/91/91b1fac9eead412490e044c07ca7e9e7abdf7352.jpg) — image/jpeg, 152 KB (msg [2025](https://ts2068.groups.io/g/main/message/2025))
-- [QBert_TS2068_8K_Cart_Hex_Listing.png](https://archive.org/download/ts2068-groupsio-attachments/10/10cc23d6651a6b90535bd7d776dacaf36f4b6375.png) — image/png, 70 KB (msg [2041](https://ts2068.groups.io/g/main/message/2041))
-- [QBert_TS2068_8K_Cart_Notes_01.pdf](https://archive.org/download/ts2068-groupsio-attachments/5a/5a8024b7b312383a9b162e881c206fc9c148f9d6.pdf) — application/pdf, 1377 KB (msg [2041](https://ts2068.groups.io/g/main/message/2041))
-- [2068inc.asm](https://archive.org/download/ts2068-groupsio-attachments/03/0363b95294c30b9c8dd9dbbcf023af1784db92fe.asm) — application/octet-stream, 26 KB (msg [2042](https://ts2068.groups.io/g/main/message/2042))
-- [QBert_TS2068_Cart_Disassembly_Ver_02_(2022_09_30).asm](https://archive.org/download/ts2068-groupsio-attachments/af/afb6870534c44bf8372cb51cf857b10317a2df2c.asm) — text/plain, 153 KB (msg [2051](https://ts2068.groups.io/g/main/message/2051))
-- [QBert_TS2068_Cart_Disassembly_Ver_023_(2022_10_03).asm](https://archive.org/download/ts2068-groupsio-attachments/f5/f518864d4b379cb812bd8af0e6aa2bdb83a57315.asm) — text/plain, 125 KB (msg [2081](https://ts2068.groups.io/g/main/message/2081))
-- [Q-Bert_Graphic_TS_2068.gif](https://archive.org/download/ts2068-groupsio-attachments/23/23972e58e67cfbfe84b0b65611e8fb97192df5f2.gif) — image/gif, 2 KB (msg [2144](https://ts2068.groups.io/g/main/message/2144))
-- [Q_Bert_Sprites_ZEsarUX_Screenshot-Memory_0063H.png](https://archive.org/download/ts2068-groupsio-attachments/04/04271754ebf9a1b35d1ec11fc3db6156ca5e7c17.png) — image/png, 12 KB (msg [2151](https://ts2068.groups.io/g/main/message/2151))
-- [Q_Bert_Sprites_ZEsarUX_Screenshot-Memory_1966H.png](https://archive.org/download/ts2068-groupsio-attachments/c1/c1dd21d0eb8feb74f6fc6adb9af1b9b0721021c1.png) — image/png, 12 KB (msg [2151](https://ts2068.groups.io/g/main/message/2151))
-- [TS0268_Q-Bert-Character-User-Defined-Graphics.pdf](https://archive.org/download/ts2068-groupsio-attachments/b8/b8e7d3470c3a5789141cc8033c66468200217528.pdf) — application/pdf, 140 KB (msg [2161](https://ts2068.groups.io/g/main/message/2161))
-- [Q_Bert_Prototype_ROM_TS2068_Disassembly.pdf](https://archive.org/download/ts2068-groupsio-attachments/06/06014b0431dacb15280f27cbd981dbc160d7b20c.pdf) — application/pdf, 2364 KB (msg [2236](https://ts2068.groups.io/g/main/message/2236))
-- [Q_Bert-Non-DOCK_File-8192-Bytes.bin](https://archive.org/download/ts2068-groupsio-attachments/d7/d748e5b504f3ea4e0cf472dca1746c2654361863.bin) — application/octet-stream, 8 KB (msg [2236](https://ts2068.groups.io/g/main/message/2236))
-- [QBertDis.asm](https://archive.org/download/ts2068-groupsio-attachments/9d/9d9d8d18b151b6119890d3779af007353a1dc986.asm) — text/plain, 124 KB (msg [2236](https://ts2068.groups.io/g/main/message/2236))
-- [Q_Bert_Prototype_ROM_TS2068_Disassembly.pdf](https://archive.org/download/ts2068-groupsio-attachments/d5/d5cb0a73b49f9bfdfb109c572063b2a1cc776598.pdf) — application/pdf, 2378 KB (msg [2237](https://ts2068.groups.io/g/main/message/2237))
-- [Q_Bert-Non-DOCK_File-8192-Bytes.bin](https://archive.org/download/ts2068-groupsio-attachments/d7/d748e5b504f3ea4e0cf472dca1746c2654361863.bin) — application/macbinary, 8 KB (msg [2237](https://ts2068.groups.io/g/main/message/2237))
-- [QBertDis.asm](https://archive.org/download/ts2068-groupsio-attachments/12/12bd81a6e37168dbb3eb089000d48ad7e02f8576.asm) — text/plain, 134 KB (msg [2237](https://ts2068.groups.io/g/main/message/2237))
+View/download on the original groups.io message (group membership required).
+
+- [QBert_Screenshot_01_Cropped.jpg](https://ts2068.groups.io/g/main/message/2025) — image/jpeg, 152 KB (groups.io #2025)
+- [QBert_TS2068_8K_Cart_Hex_Listing.png](https://ts2068.groups.io/g/main/message/2041) — image/png, 70 KB (groups.io #2041)
+- [QBert_TS2068_8K_Cart_Notes_01.pdf](https://ts2068.groups.io/g/main/message/2041) — application/pdf, 1377 KB (groups.io #2041)
+- [2068inc.asm](https://ts2068.groups.io/g/main/message/2042) — application/octet-stream, 26 KB (groups.io #2042)
+- [QBert_TS2068_Cart_Disassembly_Ver_02_(2022_09_30).asm](https://ts2068.groups.io/g/main/message/2051) — text/plain, 153 KB (groups.io #2051)
+- [QBert_TS2068_Cart_Disassembly_Ver_023_(2022_10_03).asm](https://ts2068.groups.io/g/main/message/2081) — text/plain, 125 KB (groups.io #2081)
+- [Q-Bert_Graphic_TS_2068.gif](https://ts2068.groups.io/g/main/message/2144) — image/gif, 2 KB (groups.io #2144)
+- [Q_Bert_Sprites_ZEsarUX_Screenshot-Memory_0063H.png](https://ts2068.groups.io/g/main/message/2151) — image/png, 12 KB (groups.io #2151)
+- [Q_Bert_Sprites_ZEsarUX_Screenshot-Memory_1966H.png](https://ts2068.groups.io/g/main/message/2151) — image/png, 12 KB (groups.io #2151)
+- [TS0268_Q-Bert-Character-User-Defined-Graphics.pdf](https://ts2068.groups.io/g/main/message/2161) — application/pdf, 140 KB (groups.io #2161)
+- [Q_Bert_Prototype_ROM_TS2068_Disassembly.pdf](https://ts2068.groups.io/g/main/message/2236) — application/pdf, 2364 KB (groups.io #2236)
+- [Q_Bert-Non-DOCK_File-8192-Bytes.bin](https://ts2068.groups.io/g/main/message/2236) — application/octet-stream, 8 KB (groups.io #2236)
+- [QBertDis.asm](https://ts2068.groups.io/g/main/message/2236) — text/plain, 124 KB (groups.io #2236)
+- [Q_Bert_Prototype_ROM_TS2068_Disassembly.pdf](https://ts2068.groups.io/g/main/message/2237) — application/pdf, 2378 KB (groups.io #2237)
+- [Q_Bert-Non-DOCK_File-8192-Bytes.bin](https://ts2068.groups.io/g/main/message/2237) — application/macbinary, 8 KB (groups.io #2237)
+- [QBertDis.asm](https://ts2068.groups.io/g/main/message/2237) — text/plain, 134 KB (groups.io #2237)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

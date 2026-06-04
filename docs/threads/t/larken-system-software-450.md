@@ -40,12 +40,14 @@
 
 ## Attachments
 
-- [larken-01.jpg](https://archive.org/download/ts2068-groupsio-attachments/8e/8ea329fc0ea69955d9ad9a421bfbd93eb3d4b57b.jpg) — image/jpeg, 217 KB (msg [484](https://ts2068.groups.io/g/main/message/484))
-- [larken-02.jpg](https://archive.org/download/ts2068-groupsio-attachments/04/0435a6c5a3009a722531a1ddee06d17852e02476.jpg) — image/jpeg, 144 KB (msg [484](https://ts2068.groups.io/g/main/message/484))
-- [larken.pdf](https://archive.org/download/ts2068-groupsio-attachments/45/457413e3c1a3e6726549a0600de08cfcf0ce4bf6.pdf) — application/pdf, 1917 KB (msg [484](https://ts2068.groups.io/g/main/message/484))
-- [larken-01.jpg](https://archive.org/download/ts2068-groupsio-attachments/b5/b5368b9bb744033c46ac83a1f1785c06a809d482.jpg) — image/jpeg, 218 KB (msg [486](https://ts2068.groups.io/g/main/message/486))
-- [larken-02.jpg](https://archive.org/download/ts2068-groupsio-attachments/f2/f27783e1e7a35e3ba969d48e8d7813b3b1b05f34.jpg) — image/jpeg, 145 KB (msg [486](https://ts2068.groups.io/g/main/message/486))
-- [larken.pdf](https://archive.org/download/ts2068-groupsio-attachments/45/457413e3c1a3e6726549a0600de08cfcf0ce4bf6.pdf) — application/pdf, 1917 KB (msg [486](https://ts2068.groups.io/g/main/message/486))
+View/download on the original groups.io message (group membership required).
+
+- [larken-01.jpg](https://ts2068.groups.io/g/main/message/484) — image/jpeg, 217 KB (groups.io #484)
+- [larken-02.jpg](https://ts2068.groups.io/g/main/message/484) — image/jpeg, 144 KB (groups.io #484)
+- [larken.pdf](https://ts2068.groups.io/g/main/message/484) — application/pdf, 1917 KB (groups.io #484)
+- [larken-01.jpg](https://ts2068.groups.io/g/main/message/486) — image/jpeg, 218 KB (groups.io #486)
+- [larken-02.jpg](https://ts2068.groups.io/g/main/message/486) — image/jpeg, 145 KB (groups.io #486)
+- [larken.pdf](https://ts2068.groups.io/g/main/message/486) — application/pdf, 1917 KB (groups.io #486)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -19,8 +19,10 @@
 
 ## Attachments
 
-- [Ideas for a 2060.pdf](https://archive.org/download/ts2068-groupsio-attachments/44/4467f9c1494e73fcd190a9a8f4f1741073953bbe.pdf) — application/pdf, 31 KB (msg [4719](https://ts2068.groups.io/g/main/message/4719))
-- [2023_10_28_Albuquerque_Timex_User_Group.jpg](https://archive.org/download/ts2068-groupsio-attachments/ed/ed5ad4ab36e37ce0440dbaf50bb368672d5d32f8.jpg) — image/jpeg, 612 KB (msg [4720](https://ts2068.groups.io/g/main/message/4720))
+View/download on the original groups.io message (group membership required).
+
+- [Ideas for a 2060.pdf](https://ts2068.groups.io/g/main/message/4719) — application/pdf, 31 KB (groups.io #4719)
+- [2023_10_28_Albuquerque_Timex_User_Group.jpg](https://ts2068.groups.io/g/main/message/4720) — image/jpeg, 612 KB (groups.io #4720)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -38,12 +38,14 @@
 
 ## Attachments
 
-- [TS_2068_with_DIVMMC_001_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/29/293291f64708d555b41b3e5dde9aac04daeb8147.jpg) — image/jpeg, 810 KB (msg [639](https://ts2068.groups.io/g/main/message/639))
-- [TS_2068_with_DIVMMC_002_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/f1/f1935df0b73db7ee5b865f6e186c7d274ee1d3f9.jpg) — image/jpeg, 874 KB (msg [639](https://ts2068.groups.io/g/main/message/639))
-- [TS_2068_with_DIVMMC_003_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/17/174daa4beacad82686c1a360be746cad115901f6.jpg) — image/jpeg, 919 KB (msg [639](https://ts2068.groups.io/g/main/message/639))
-- [IMG_1176.jpeg](https://archive.org/download/ts2068-groupsio-attachments/7d/7d0ebfe292b157ddbf490b89fdabf45232fb1c24.jpeg) — image/jpeg, 70 KB (msg [682](https://ts2068.groups.io/g/main/message/682))
-- [IMG_1176.jpeg](https://archive.org/download/ts2068-groupsio-attachments/6e/6e8456ff5b7479e604cddc859e38cee3f40d9b66.jpeg) — image/jpeg, 71 KB (msg [683](https://ts2068.groups.io/g/main/message/683))
-- [Timex_Sinclair_2068_Power_Supply.jpg](https://archive.org/download/ts2068-groupsio-attachments/39/39fbaf7e1d0e830de42979321560a9a898d9c7c3.jpg) — image/jpeg, 142 KB (msg [697](https://ts2068.groups.io/g/main/message/697))
+View/download on the original groups.io message (group membership required).
+
+- [TS_2068_with_DIVMMC_001_Cropped.jpg](https://ts2068.groups.io/g/main/message/639) — image/jpeg, 810 KB (groups.io #639)
+- [TS_2068_with_DIVMMC_002_Cropped.jpg](https://ts2068.groups.io/g/main/message/639) — image/jpeg, 874 KB (groups.io #639)
+- [TS_2068_with_DIVMMC_003_Cropped.jpg](https://ts2068.groups.io/g/main/message/639) — image/jpeg, 919 KB (groups.io #639)
+- [IMG_1176.jpeg](https://ts2068.groups.io/g/main/message/682) — image/jpeg, 70 KB (groups.io #682)
+- [IMG_1176.jpeg](https://ts2068.groups.io/g/main/message/683) — image/jpeg, 71 KB (groups.io #683)
+- [Timex_Sinclair_2068_Power_Supply.jpg](https://ts2068.groups.io/g/main/message/697) — image/jpeg, 142 KB (groups.io #697)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

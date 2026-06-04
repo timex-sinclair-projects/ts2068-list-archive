@@ -17,8 +17,10 @@
 
 ## Attachments
 
-- [Byte-Back-Modem_(Timex_1000)_01.gif](https://archive.org/download/ts2068-groupsio-attachments/d0/d00977a4f9ed2aa5473840376dfef2d9feb73aa9.gif) — image/gif, 717 KB (msg [7081](https://ts2068.groups.io/g/main/message/7081))
-- [Byte-Back-Modem_(Timex_1000)_02.gif](https://archive.org/download/ts2068-groupsio-attachments/f0/f0d8093f5dcdf85b4b4f676e2fb11b8a4ce3413f.gif) — image/gif, 255 KB (msg [7081](https://ts2068.groups.io/g/main/message/7081))
+View/download on the original groups.io message (group membership required).
+
+- [Byte-Back-Modem_(Timex_1000)_01.gif](https://ts2068.groups.io/g/main/message/7081) — image/gif, 717 KB (groups.io #7081)
+- [Byte-Back-Modem_(Timex_1000)_02.gif](https://ts2068.groups.io/g/main/message/7081) — image/gif, 255 KB (groups.io #7081)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

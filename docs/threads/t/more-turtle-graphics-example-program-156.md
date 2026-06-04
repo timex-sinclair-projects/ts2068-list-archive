@@ -21,9 +21,11 @@
 
 ## Attachments
 
-- [Timex_2068_Turtle_Graphics_05.jpg](https://archive.org/download/ts2068-groupsio-attachments/97/97b38f680461b29569d81e20ed451560c7dd3011.jpg) — image/jpeg, 400 KB (msg [156](https://ts2068.groups.io/g/main/message/156))
-- [Timex_2068_Turtle_Graphics_05_Cropped.png](https://archive.org/download/ts2068-groupsio-attachments/3d/3d227baeb8ce7f69a1797235152c209cfecc5ce6.png) — image/png, 112 KB (msg [156](https://ts2068.groups.io/g/main/message/156))
-- [Timex_2068_Turtle_Graphics_05_Screenshot.jpg](https://archive.org/download/ts2068-groupsio-attachments/e4/e416d19e70dd7fa8ffc758a0ef1cedd8a61be483.jpg) — image/jpeg, 686 KB (msg [156](https://ts2068.groups.io/g/main/message/156))
+View/download on the original groups.io message (group membership required).
+
+- [Timex_2068_Turtle_Graphics_05.jpg](https://ts2068.groups.io/g/main/message/156) — image/jpeg, 400 KB (groups.io #156)
+- [Timex_2068_Turtle_Graphics_05_Cropped.png](https://ts2068.groups.io/g/main/message/156) — image/png, 112 KB (groups.io #156)
+- [Timex_2068_Turtle_Graphics_05_Screenshot.jpg](https://ts2068.groups.io/g/main/message/156) — image/jpeg, 686 KB (groups.io #156)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

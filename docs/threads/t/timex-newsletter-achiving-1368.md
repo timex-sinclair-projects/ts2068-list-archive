@@ -28,7 +28,9 @@
 
 ## Attachments
 
-- [ZXir QLive Alive Vol 04 No  1_(Spring_1994)_Page_25_Moire_Patterns.pd](https://archive.org/download/ts2068-groupsio-attachments/12/125ea0e61efdd92dc57faa44196d3ed188133281.pdf) — application/pdf, 341 KB (msg [1378](https://ts2068.groups.io/g/main/message/1378))
+View/download on the original groups.io message (group membership required).
+
+- [ZXir QLive Alive Vol 04 No  1_(Spring_1994)_Page_25_Moire_Patterns.pd](https://ts2068.groups.io/g/main/message/1378) — application/pdf, 341 KB (groups.io #1378)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

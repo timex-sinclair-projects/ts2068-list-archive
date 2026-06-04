@@ -15,8 +15,10 @@
 
 ## Attachments
 
-- [tildebar.bas](https://archive.org/download/ts2068-groupsio-attachments/54/54869a0ff1209952fdaddb1da6963435794ce0d7.bas) — application/octet-stream, 0 KB (msg [2713](https://ts2068.groups.io/g/main/message/2713))
-- [tildebar.tap](https://archive.org/download/ts2068-groupsio-attachments/72/725548ce885284751a49569ca955d9b6aa5f443d.tap) — application/x-spectrum-tap, 0 KB (msg [2713](https://ts2068.groups.io/g/main/message/2713))
+View/download on the original groups.io message (group membership required).
+
+- [tildebar.bas](https://ts2068.groups.io/g/main/message/2713) — application/octet-stream, 0 KB (groups.io #2713)
+- [tildebar.tap](https://ts2068.groups.io/g/main/message/2713) — application/x-spectrum-tap, 0 KB (groups.io #2713)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

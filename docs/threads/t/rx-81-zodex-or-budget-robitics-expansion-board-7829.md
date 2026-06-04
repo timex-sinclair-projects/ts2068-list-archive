@@ -18,11 +18,13 @@
 
 ## Attachments
 
-- [OriginalSchematic.png](https://archive.org/download/ts2068-groupsio-attachments/be/be94a6ec7f299e7f707b137807b3a5540a8c7c7c.png) — image/png, 671 KB (msg [7839](https://ts2068.groups.io/g/main/message/7839))
-- [OriginalLayout.png](https://archive.org/download/ts2068-groupsio-attachments/a0/a02f5cc5847e7a5ccf60f83a89a79562657146b2.png) — image/png, 318 KB (msg [7839](https://ts2068.groups.io/g/main/message/7839))
-- [Schematic_RX81_2025-03-20.pdf](https://archive.org/download/ts2068-groupsio-attachments/5f/5f866053396c1e03549958aa55f813bc9bd6a0f9.pdf) — application/pdf, 142 KB (msg [7839](https://ts2068.groups.io/g/main/message/7839))
-- [New3DPCB.png](https://archive.org/download/ts2068-groupsio-attachments/c7/c724222858fa9ed716fbb64dfbb434cb86168240.png) — image/png, 114 KB (msg [7839](https://ts2068.groups.io/g/main/message/7839))
-- [Gerber_RX81_PCB_RX81_2025-03-20.zip](https://archive.org/download/ts2068-groupsio-attachments/20/20df9015d77dee76a0d9f885cfaff651fae984a2.zip) — application/x-zip-compressed, 118 KB (msg [7839](https://ts2068.groups.io/g/main/message/7839))
+View/download on the original groups.io message (group membership required).
+
+- [OriginalSchematic.png](https://ts2068.groups.io/g/main/message/7839) — image/png, 671 KB (groups.io #7839)
+- [OriginalLayout.png](https://ts2068.groups.io/g/main/message/7839) — image/png, 318 KB (groups.io #7839)
+- [Schematic_RX81_2025-03-20.pdf](https://ts2068.groups.io/g/main/message/7839) — application/pdf, 142 KB (groups.io #7839)
+- [New3DPCB.png](https://ts2068.groups.io/g/main/message/7839) — image/png, 114 KB (groups.io #7839)
+- [Gerber_RX81_PCB_RX81_2025-03-20.zip](https://ts2068.groups.io/g/main/message/7839) — application/x-zip-compressed, 118 KB (groups.io #7839)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

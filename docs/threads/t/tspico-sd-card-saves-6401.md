@@ -32,7 +32,9 @@
 
 ## Attachments
 
-- [screenshot.jpg](https://archive.org/download/ts2068-groupsio-attachments/04/043fdd6c904b7e67ff4f5cbe3f538384d762e3d9.jpg) — image/jpeg, 71 KB (msg [6409](https://ts2068.groups.io/g/main/message/6409))
+View/download on the original groups.io message (group membership required).
+
+- [screenshot.jpg](https://ts2068.groups.io/g/main/message/6409) — image/jpeg, 71 KB (groups.io #6409)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

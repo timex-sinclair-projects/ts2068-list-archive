@@ -21,7 +21,9 @@
 
 ## Attachments
 
-- [TSPico Save and Load cheat sheets.jpeg](https://archive.org/download/ts2068-groupsio-attachments/47/476ad1b5e17833d3c85d67bcdfbade3d75ed4b92.jpeg) — image/jpeg, 611 KB (msg [7496](https://ts2068.groups.io/g/main/message/7496))
+View/download on the original groups.io message (group membership required).
+
+- [TSPico Save and Load cheat sheets.jpeg](https://ts2068.groups.io/g/main/message/7496) — image/jpeg, 611 KB (groups.io #7496)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

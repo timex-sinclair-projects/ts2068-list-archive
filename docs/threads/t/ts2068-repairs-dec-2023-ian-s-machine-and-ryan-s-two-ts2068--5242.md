@@ -43,12 +43,14 @@
 
 ## Attachments
 
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/9d/9d7b4c0f9c9e292a0a08b9250955b73e5f38aee6.png) — image/png, 553 KB (msg [5308](https://ts2068.groups.io/g/main/message/5308))
-- [image5.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ac/ac2dc56bb68f3b286f0a6833d4e25f499c3863d9.jpeg) — image/jpeg, 129 KB (msg [5544](https://ts2068.groups.io/g/main/message/5544))
-- [image6.jpeg](https://archive.org/download/ts2068-groupsio-attachments/25/258b0825d433c1b3763eeb3eed7efa9e9e900ee0.jpeg) — image/jpeg, 157 KB (msg [5544](https://ts2068.groups.io/g/main/message/5544))
-- [image7.jpeg](https://archive.org/download/ts2068-groupsio-attachments/5b/5b5ce553e33327c18fafaa2c4820322f1059452a.jpeg) — image/jpeg, 133 KB (msg [5544](https://ts2068.groups.io/g/main/message/5544))
-- [image8.jpeg](https://archive.org/download/ts2068-groupsio-attachments/42/42b50cfdf3dae50b8601220e664acf0cef6aa5c9.jpeg) — image/jpeg, 139 KB (msg [5544](https://ts2068.groups.io/g/main/message/5544))
-- [image9.jpeg](https://archive.org/download/ts2068-groupsio-attachments/e4/e41466d25c4a3e5248767c1d1f1adc482a01c713.jpeg) — image/jpeg, 130 KB (msg [5544](https://ts2068.groups.io/g/main/message/5544))
+View/download on the original groups.io message (group membership required).
+
+- [image.png](https://ts2068.groups.io/g/main/message/5308) — image/png, 553 KB (groups.io #5308)
+- [image5.jpeg](https://ts2068.groups.io/g/main/message/5544) — image/jpeg, 129 KB (groups.io #5544)
+- [image6.jpeg](https://ts2068.groups.io/g/main/message/5544) — image/jpeg, 157 KB (groups.io #5544)
+- [image7.jpeg](https://ts2068.groups.io/g/main/message/5544) — image/jpeg, 133 KB (groups.io #5544)
+- [image8.jpeg](https://ts2068.groups.io/g/main/message/5544) — image/jpeg, 139 KB (groups.io #5544)
+- [image9.jpeg](https://ts2068.groups.io/g/main/message/5544) — image/jpeg, 130 KB (groups.io #5544)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

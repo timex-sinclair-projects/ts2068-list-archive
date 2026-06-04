@@ -20,10 +20,12 @@
 
 ## Attachments
 
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/4c/4cf742ffb5968a460c42ec8802751f4d75edf0ec.ico) — image/vnd.microsoft.icon, 0 KB (msg [4122](https://ts2068.groups.io/g/main/message/4122))
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/4c/4cf742ffb5968a460c42ec8802751f4d75edf0ec.ico) — image/x-icon, 0 KB (msg [4123](https://ts2068.groups.io/g/main/message/4123))
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/4c/4cf742ffb5968a460c42ec8802751f4d75edf0ec.ico) — application/octet-stream, 0 KB (msg [4124](https://ts2068.groups.io/g/main/message/4124))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/8e/8ec49f24c5f97fba2a685dc006f0f8ce3273c2dd.part) — image/png, 41 KB (msg [4220](https://ts2068.groups.io/g/main/message/4220))
+View/download on the original groups.io message (group membership required).
+
+- [favicon.ico](https://ts2068.groups.io/g/main/message/4122) — image/vnd.microsoft.icon, 0 KB (groups.io #4122)
+- [favicon.ico](https://ts2068.groups.io/g/main/message/4123) — image/x-icon, 0 KB (groups.io #4123)
+- [favicon.ico](https://ts2068.groups.io/g/main/message/4124) — application/octet-stream, 0 KB (groups.io #4124)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/4220) — image/png, 41 KB (groups.io #4220)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

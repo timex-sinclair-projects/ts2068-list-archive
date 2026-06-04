@@ -40,12 +40,14 @@
 
 ## Attachments
 
-- [VCF_Midwest_2025_(Pick-Ups)_01_Books.jpg](https://archive.org/download/ts2068-groupsio-attachments/e5/e53da1015c0b48b574cec6022c28b9fb21658ead.jpg) — image/jpeg, 3875 KB (msg [8500](https://ts2068.groups.io/g/main/message/8500))
-- [VCF_Midwest_2025_(Pick-Ups)_02_Tapes.jpg](https://archive.org/download/ts2068-groupsio-attachments/44/44d77d4748b69f8dfcb8877cc4f1dbd9bd76a64a.jpg) — image/jpeg, 4134 KB (msg [8501](https://ts2068.groups.io/g/main/message/8501))
-- [1000074848.jpg](https://archive.org/download/ts2068-groupsio-attachments/cd/cdcea4339398cfb8bc1a2f47a54c71140472e597.jpg) — image/jpeg, 1005 KB (msg [8505](https://ts2068.groups.io/g/main/message/8505))
-- [1000074848.jpg](https://archive.org/download/ts2068-groupsio-attachments/cd/cdcea4339398cfb8bc1a2f47a54c71140472e597.jpg) — image/jpeg, 1005 KB (msg [8508](https://ts2068.groups.io/g/main/message/8508))
-- [VCF_Midwest_2025_(Pick-Ups)_03_Magazine_and_Book.jpg](https://archive.org/download/ts2068-groupsio-attachments/8c/8c168d7d8bbc27ed02eb3620cfa772f606569f96.jpg) — image/jpeg, 3680 KB (msg [8507](https://ts2068.groups.io/g/main/message/8507))
-- [1000074848.jpg](https://archive.org/download/ts2068-groupsio-attachments/cd/cdcea4339398cfb8bc1a2f47a54c71140472e597.jpg) — image/jpeg, 1005 KB (msg [8512](https://ts2068.groups.io/g/main/message/8512))
+View/download on the original groups.io message (group membership required).
+
+- [VCF_Midwest_2025_(Pick-Ups)_01_Books.jpg](https://ts2068.groups.io/g/main/message/8500) — image/jpeg, 3875 KB (groups.io #8500)
+- [VCF_Midwest_2025_(Pick-Ups)_02_Tapes.jpg](https://ts2068.groups.io/g/main/message/8501) — image/jpeg, 4134 KB (groups.io #8501)
+- [1000074848.jpg](https://ts2068.groups.io/g/main/message/8505) — image/jpeg, 1005 KB (groups.io #8505)
+- [1000074848.jpg](https://ts2068.groups.io/g/main/message/8508) — image/jpeg, 1005 KB (groups.io #8508)
+- [VCF_Midwest_2025_(Pick-Ups)_03_Magazine_and_Book.jpg](https://ts2068.groups.io/g/main/message/8507) — image/jpeg, 3680 KB (groups.io #8507)
+- [1000074848.jpg](https://ts2068.groups.io/g/main/message/8512) — image/jpeg, 1005 KB (groups.io #8512)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -16,8 +16,10 @@
 
 ## Attachments
 
-- [fdd1.png](https://archive.org/download/ts2068-groupsio-attachments/a4/a4cd8ab46cf6f06d3f32edf4aaa7991384775914.png) — image/png, 4 KB (msg [2220](https://ts2068.groups.io/g/main/message/2220))
-- [timex disk cleve pd.png](https://archive.org/download/ts2068-groupsio-attachments/74/74c7043e0dcd30c688a66e5e60f38debcf68c28f.png) — image/png, 3 KB (msg [2220](https://ts2068.groups.io/g/main/message/2220))
+View/download on the original groups.io message (group membership required).
+
+- [fdd1.png](https://ts2068.groups.io/g/main/message/2220) — image/png, 4 KB (groups.io #2220)
+- [timex disk cleve pd.png](https://ts2068.groups.io/g/main/message/2220) — image/png, 3 KB (groups.io #2220)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

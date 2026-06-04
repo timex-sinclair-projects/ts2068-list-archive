@@ -17,9 +17,11 @@
 
 ## Attachments
 
-- [Ryan_Timex_Collection_2022_11_18_06.jpg](https://archive.org/download/ts2068-groupsio-attachments/b6/b61992ed038375716a8895be6397c690fa45ade8.jpg) — image/jpeg, 1885 KB (msg [2337](https://ts2068.groups.io/g/main/message/2337))
-- [Ryan_Timex_Collection_2022_11_18_08.jpg](https://archive.org/download/ts2068-groupsio-attachments/2f/2fe59e030f7609b968060f9fe403e055e60ddc96.jpg) — image/jpeg, 2041 KB (msg [2337](https://ts2068.groups.io/g/main/message/2337))
-- [Ryan_Timex_Collection_2022_11_18_09.jpg](https://archive.org/download/ts2068-groupsio-attachments/cd/cd50b2400aa8b9e68fc75b9c07fed603926beb8e.jpg) — image/jpeg, 2016 KB (msg [2337](https://ts2068.groups.io/g/main/message/2337))
+View/download on the original groups.io message (group membership required).
+
+- [Ryan_Timex_Collection_2022_11_18_06.jpg](https://ts2068.groups.io/g/main/message/2337) — image/jpeg, 1885 KB (groups.io #2337)
+- [Ryan_Timex_Collection_2022_11_18_08.jpg](https://ts2068.groups.io/g/main/message/2337) — image/jpeg, 2041 KB (groups.io #2337)
+- [Ryan_Timex_Collection_2022_11_18_09.jpg](https://ts2068.groups.io/g/main/message/2337) — image/jpeg, 2016 KB (groups.io #2337)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

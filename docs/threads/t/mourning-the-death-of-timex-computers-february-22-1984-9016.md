@@ -22,8 +22,10 @@
 
 ## Attachments
 
-- [defaultCrop.png](https://archive.org/download/ts2068-groupsio-attachments/e1/e161dd3a08eea8af6a4340f2923a867ac728299a.png) — image/png, 22 KB (msg [9019](https://ts2068.groups.io/g/main/message/9019))
-- [Adam_with_Pontiac_Ventura_(1992-ish).jpg](https://archive.org/download/ts2068-groupsio-attachments/36/36a51bc2dc5048d6a2f05c1cbd4790910e06d034.jpg) — image/jpeg, 1050 KB (msg [9020](https://ts2068.groups.io/g/main/message/9020))
+View/download on the original groups.io message (group membership required).
+
+- [defaultCrop.png](https://ts2068.groups.io/g/main/message/9019) — image/png, 22 KB (groups.io #9019)
+- [Adam_with_Pontiac_Ventura_(1992-ish).jpg](https://ts2068.groups.io/g/main/message/9020) — image/jpeg, 1050 KB (groups.io #9020)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

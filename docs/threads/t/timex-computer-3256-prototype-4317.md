@@ -60,15 +60,17 @@
 
 ## Attachments
 
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/85/85539bc76441c8fc62312d264f379881d4d1a0f5.png) — image/png, 204 KB (msg [4319](https://ts2068.groups.io/g/main/message/4319))
-- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/82/82ab4412c7b4b627ce296061acad315cb7fd2fe9.jpg) — image/jpeg, 6 KB (msg [5106](https://ts2068.groups.io/g/main/message/5106))
-- [20220331_144924.PDF](https://archive.org/download/ts2068-groupsio-attachments/21/21fdc88c3a0a1fe0d20b3766fbee045d28631bf1.PDF) — application/pdf, 1975 KB (msg [5128](https://ts2068.groups.io/g/main/message/5128))
-- [Endiel 1985 - FDD TIMEX e INESC.pdf](https://archive.org/download/ts2068-groupsio-attachments/36/3697b893ff992106b343f7561d33e2cbcda76966.pdf) — application/pdf, 9270 KB (msg [5128](https://ts2068.groups.io/g/main/message/5128))
-- [20220331_144705.PDF](https://archive.org/download/ts2068-groupsio-attachments/a7/a7c9de1371669f33cf7ac365637d32229c49a502.PDF) — application/pdf, 1336 KB (msg [5128](https://ts2068.groups.io/g/main/message/5128))
-- [20220331_144351.PDF](https://archive.org/download/ts2068-groupsio-attachments/b6/b66312731544a582524fab507102a570647021db.PDF) — application/pdf, 683 KB (msg [5128](https://ts2068.groups.io/g/main/message/5128))
-- [Newspaper_Page_in_Portuguese_(pubtc3256)(Translated).png](https://archive.org/download/ts2068-groupsio-attachments/92/9232b0e1dcd709f0106b330aa01ae6e86f794fe4.png) — image/png, 1336 KB (msg [5151](https://ts2068.groups.io/g/main/message/5151))
-- [TC_3256-The_Timex_Proposal_in_the_World_of_Professional_Applications_(](https://archive.org/download/ts2068-groupsio-attachments/0d/0d84994009949010c84032eaa820141847254a73.png) — image/png, 2882 KB (msg [5152](https://ts2068.groups.io/g/main/message/5152))
-- [TC_3256-The_Timex_Proposal_in_the_World_of_Professional_Applications_(](https://archive.org/download/ts2068-groupsio-attachments/0f/0fba769187026f68b7700c10a8b6d0e593c07f4e.png) — image/png, 2317 KB (msg [5152](https://ts2068.groups.io/g/main/message/5152))
+View/download on the original groups.io message (group membership required).
+
+- [image.png](https://ts2068.groups.io/g/main/message/4319) — image/png, 204 KB (groups.io #4319)
+- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://ts2068.groups.io/g/main/message/5106) — image/jpeg, 6 KB (groups.io #5106)
+- [20220331_144924.PDF](https://ts2068.groups.io/g/main/message/5128) — application/pdf, 1975 KB (groups.io #5128)
+- [Endiel 1985 - FDD TIMEX e INESC.pdf](https://ts2068.groups.io/g/main/message/5128) — application/pdf, 9270 KB (groups.io #5128)
+- [20220331_144705.PDF](https://ts2068.groups.io/g/main/message/5128) — application/pdf, 1336 KB (groups.io #5128)
+- [20220331_144351.PDF](https://ts2068.groups.io/g/main/message/5128) — application/pdf, 683 KB (groups.io #5128)
+- [Newspaper_Page_in_Portuguese_(pubtc3256)(Translated).png](https://ts2068.groups.io/g/main/message/5151) — image/png, 1336 KB (groups.io #5151)
+- [TC_3256-The_Timex_Proposal_in_the_World_of_Professional_Applications_(](https://ts2068.groups.io/g/main/message/5152) — image/png, 2882 KB (groups.io #5152)
+- [TC_3256-The_Timex_Proposal_in_the_World_of_Professional_Applications_(](https://ts2068.groups.io/g/main/message/5152) — image/png, 2317 KB (groups.io #5152)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

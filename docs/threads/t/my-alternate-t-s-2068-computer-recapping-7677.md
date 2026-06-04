@@ -35,21 +35,23 @@
 
 ## Attachments
 
-- [2025-02-08 06_06_30-EasyEDA_Standard_ - A Simple and Powerful Electron](https://archive.org/download/ts2068-groupsio-attachments/6d/6d2f38275e987d4e2f50b68608e4261d18d80c04.jpg) — image/jpeg, 83 KB (msg [7707](https://ts2068.groups.io/g/main/message/7707))
-- [2025-02-08 06_07_13-EasyEDA_Standard_ - A Simple and Powerful Electron](https://archive.org/download/ts2068-groupsio-attachments/2a/2a2c0061c71833f72ce558d8b195921c523b52b5.jpg) — image/jpeg, 79 KB (msg [7707](https://ts2068.groups.io/g/main/message/7707))
-- [2025-02-08 06_27_43-EasyEDA_Standard_ - A Simple and Powerful Electron](https://archive.org/download/ts2068-groupsio-attachments/38/385847d6a42a3199e2da25134d10f268da627a7e.jpg) — image/jpeg, 48 KB (msg [7707](https://ts2068.groups.io/g/main/message/7707))
-- [2025-02-08 06_03_10-Adams TS2068 Capacitor Readings.xlsx - Excel.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ad/ad45cc353bcb5869a1d8fd1c6e3b2a5c2eccc480.jpeg) — image/jpeg, 58 KB (msg [7707](https://ts2068.groups.io/g/main/message/7707))
-- [2025-02-08 06_06_30-EasyEDA_Standard_ - A Simple and Powerful Electron](https://archive.org/download/ts2068-groupsio-attachments/6d/6d2f38275e987d4e2f50b68608e4261d18d80c04.jpg) — image/jpeg, 83 KB (msg [7708](https://ts2068.groups.io/g/main/message/7708))
-- [2025-02-08 06_07_13-EasyEDA_Standard_ - A Simple and Powerful Electron](https://archive.org/download/ts2068-groupsio-attachments/2a/2a2c0061c71833f72ce558d8b195921c523b52b5.jpg) — image/jpeg, 79 KB (msg [7708](https://ts2068.groups.io/g/main/message/7708))
-- [2025-02-08 06_27_43-EasyEDA_Standard_ - A Simple and Powerful Electron](https://archive.org/download/ts2068-groupsio-attachments/38/385847d6a42a3199e2da25134d10f268da627a7e.jpg) — image/jpeg, 48 KB (msg [7708](https://ts2068.groups.io/g/main/message/7708))
-- [2025-02-08 06_03_10-Adams TS2068 Capacitor Readings.xlsx - Excel.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ad/ad45cc353bcb5869a1d8fd1c6e3b2a5c2eccc480.jpeg) — image/jpeg, 58 KB (msg [7708](https://ts2068.groups.io/g/main/message/7708))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/49/49b79a595a6df979caba5e9482743c99b63ebb44.png) — image/jpeg, 641 KB (msg [7708](https://ts2068.groups.io/g/main/message/7708))
-- [inline.0.part](https://archive.org/download/ts2068-groupsio-attachments/3a/3a0444eec47ca8dfe831bc7ab2d1c17fb4a43c4b.part) — image/png, 1222 KB (msg [7772](https://ts2068.groups.io/g/main/message/7772))
-- [inline.1.part](https://archive.org/download/ts2068-groupsio-attachments/f7/f7ba2658e084c7bef99f951a5e90ab69b7253d1d.part) — image/png, 1423 KB (msg [7772](https://ts2068.groups.io/g/main/message/7772))
-- [inline.2.part](https://archive.org/download/ts2068-groupsio-attachments/06/061a007a6994b531d62659ab7b8527771d45e234.part) — image/png, 2953 KB (msg [7772](https://ts2068.groups.io/g/main/message/7772))
-- [mceclip0.png](https://archive.org/download/ts2068-groupsio-attachments/5a/5a813e74bd22cdccb7c6885d155fb4d8d8559e9e.png) — image/png, 1516 KB (msg [8979](https://ts2068.groups.io/g/main/message/8979))
-- [mceclip1.png](https://archive.org/download/ts2068-groupsio-attachments/cf/cfa94c9531ae09ba4cfc0212cd30d653c01d7d09.png) — image/png, 1821 KB (msg [8979](https://ts2068.groups.io/g/main/message/8979))
-- [mceclip2.png](https://archive.org/download/ts2068-groupsio-attachments/e7/e752752326fecec7d408dc68ad20b83172381632.png) — image/png, 2198 KB (msg [8979](https://ts2068.groups.io/g/main/message/8979))
+View/download on the original groups.io message (group membership required).
+
+- [2025-02-08 06_06_30-EasyEDA_Standard_ - A Simple and Powerful Electron](https://ts2068.groups.io/g/main/message/7707) — image/jpeg, 83 KB (groups.io #7707)
+- [2025-02-08 06_07_13-EasyEDA_Standard_ - A Simple and Powerful Electron](https://ts2068.groups.io/g/main/message/7707) — image/jpeg, 79 KB (groups.io #7707)
+- [2025-02-08 06_27_43-EasyEDA_Standard_ - A Simple and Powerful Electron](https://ts2068.groups.io/g/main/message/7707) — image/jpeg, 48 KB (groups.io #7707)
+- [2025-02-08 06_03_10-Adams TS2068 Capacitor Readings.xlsx - Excel.jpeg](https://ts2068.groups.io/g/main/message/7707) — image/jpeg, 58 KB (groups.io #7707)
+- [2025-02-08 06_06_30-EasyEDA_Standard_ - A Simple and Powerful Electron](https://ts2068.groups.io/g/main/message/7708) — image/jpeg, 83 KB (groups.io #7708)
+- [2025-02-08 06_07_13-EasyEDA_Standard_ - A Simple and Powerful Electron](https://ts2068.groups.io/g/main/message/7708) — image/jpeg, 79 KB (groups.io #7708)
+- [2025-02-08 06_27_43-EasyEDA_Standard_ - A Simple and Powerful Electron](https://ts2068.groups.io/g/main/message/7708) — image/jpeg, 48 KB (groups.io #7708)
+- [2025-02-08 06_03_10-Adams TS2068 Capacitor Readings.xlsx - Excel.jpeg](https://ts2068.groups.io/g/main/message/7708) — image/jpeg, 58 KB (groups.io #7708)
+- [image.png](https://ts2068.groups.io/g/main/message/7708) — image/jpeg, 641 KB (groups.io #7708)
+- [inline.0.part](https://ts2068.groups.io/g/main/message/7772) — image/png, 1222 KB (groups.io #7772)
+- [inline.1.part](https://ts2068.groups.io/g/main/message/7772) — image/png, 1423 KB (groups.io #7772)
+- [inline.2.part](https://ts2068.groups.io/g/main/message/7772) — image/png, 2953 KB (groups.io #7772)
+- [mceclip0.png](https://ts2068.groups.io/g/main/message/8979) — image/png, 1516 KB (groups.io #8979)
+- [mceclip1.png](https://ts2068.groups.io/g/main/message/8979) — image/png, 1821 KB (groups.io #8979)
+- [mceclip2.png](https://ts2068.groups.io/g/main/message/8979) — image/png, 2198 KB (groups.io #8979)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -15,9 +15,11 @@
 
 ## Attachments
 
-- [Tape_Recorder_and_Tapes_01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/b3/b3b4b168076a85a23ecab490cef8b0412ce05776.jpg) — image/jpeg, 405 KB (msg [1040](https://ts2068.groups.io/g/main/message/1040))
-- [Tape_Recorder_and_Tapes_02_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/0b/0b1704a244f4e01ec3283c963c9aa5f432f87471.jpg) — image/jpeg, 176 KB (msg [1040](https://ts2068.groups.io/g/main/message/1040))
-- [Tape_Recorder_and_Tapes_03_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/df/df555aae1bed7b2431a11fead538644a85da0fff.jpg) — image/jpeg, 207 KB (msg [1040](https://ts2068.groups.io/g/main/message/1040))
+View/download on the original groups.io message (group membership required).
+
+- [Tape_Recorder_and_Tapes_01_Cropped.jpg](https://ts2068.groups.io/g/main/message/1040) — image/jpeg, 405 KB (groups.io #1040)
+- [Tape_Recorder_and_Tapes_02_Cropped.jpg](https://ts2068.groups.io/g/main/message/1040) — image/jpeg, 176 KB (groups.io #1040)
+- [Tape_Recorder_and_Tapes_03_Cropped.jpg](https://ts2068.groups.io/g/main/message/1040) — image/jpeg, 207 KB (groups.io #1040)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

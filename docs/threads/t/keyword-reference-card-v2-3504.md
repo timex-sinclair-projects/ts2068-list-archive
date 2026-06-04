@@ -16,7 +16,9 @@
 
 ## Attachments
 
-- [TS 2068 Keyword Ref V2.pdf](https://archive.org/download/ts2068-groupsio-attachments/a2/a28a7a13c50277fae5dda30c648371a26a0edb6c.pdf) — application/octet-stream, 149 KB (msg [3504](https://ts2068.groups.io/g/main/message/3504))
+View/download on the original groups.io message (group membership required).
+
+- [TS 2068 Keyword Ref V2.pdf](https://ts2068.groups.io/g/main/message/3504) — application/octet-stream, 149 KB (groups.io #3504)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -21,11 +21,13 @@
 
 ## Attachments
 
-- [Song_in_Five_Lines_5th_Version_01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/bc/bc4b2867b3df649e0e2c398d1b09370e8919f8bb.jpg) — image/jpeg, 373 KB (msg [1187](https://ts2068.groups.io/g/main/message/1187))
-- [Song_in_Five_Lines_5th_Version_02_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/31/31ed048848d92d44e7359ee2c9e39f373ea84a1b.jpg) — image/jpeg, 404 KB (msg [1187](https://ts2068.groups.io/g/main/message/1187))
-- [Song_in_Five_Lines_5th_Version_03_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/35/35369ad5a2746380d70c3e8abf623e5b5a549376.jpg) — image/jpeg, 415 KB (msg [1187](https://ts2068.groups.io/g/main/message/1187))
-- [Song_in_Five_Lines_2022_04_08.zip](https://archive.org/download/ts2068-groupsio-attachments/fa/fadb055ccd442091784f2cfb732f58f23a18ff1b.zip) — application/x-zip-compressed, 203 KB (msg [1187](https://ts2068.groups.io/g/main/message/1187))
-- [Song_in_Lines_5_(Sil5xFx)(Example_Music).mp3](https://archive.org/download/ts2068-groupsio-attachments/c7/c70fcc3db87aaf98ed45211c06e829744cf37120.mp3) — audio/mpeg, 4338 KB (msg [1188](https://ts2068.groups.io/g/main/message/1188))
+View/download on the original groups.io message (group membership required).
+
+- [Song_in_Five_Lines_5th_Version_01_Cropped.jpg](https://ts2068.groups.io/g/main/message/1187) — image/jpeg, 373 KB (groups.io #1187)
+- [Song_in_Five_Lines_5th_Version_02_Cropped.jpg](https://ts2068.groups.io/g/main/message/1187) — image/jpeg, 404 KB (groups.io #1187)
+- [Song_in_Five_Lines_5th_Version_03_Cropped.jpg](https://ts2068.groups.io/g/main/message/1187) — image/jpeg, 415 KB (groups.io #1187)
+- [Song_in_Five_Lines_2022_04_08.zip](https://ts2068.groups.io/g/main/message/1187) — application/x-zip-compressed, 203 KB (groups.io #1187)
+- [Song_in_Lines_5_(Sil5xFx)(Example_Music).mp3](https://ts2068.groups.io/g/main/message/1188) — audio/mpeg, 4338 KB (groups.io #1188)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

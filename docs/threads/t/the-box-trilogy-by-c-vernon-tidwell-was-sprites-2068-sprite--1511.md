@@ -20,13 +20,15 @@
 
 ## Attachments
 
-- [The_Box_Trilogy_C_Vernon_Tidwell_TS_Horizons_1986_Feb-Mar_Page_09.pdf](https://archive.org/download/ts2068-groupsio-attachments/f9/f9c8bb37fd1da180daf5ab267467b4d3121a0b7d.pdf) — application/pdf, 1121 KB (msg [1511](https://ts2068.groups.io/g/main/message/1511))
-- [The_Box_Trilogy_C_Vernon_Tidwell_Z80_ML_Routine_Disassembly.txt](https://archive.org/download/ts2068-groupsio-attachments/d4/d447e512d9ecc1e16b381cd1b2af265b2e2c41b3.txt) — text/plain, 1 KB (msg [1512](https://ts2068.groups.io/g/main/message/1512))
-- [The_Box_Trilogy_C_Vernon_Tidwell_Z80_ML_Routine-Assembly.asm](https://archive.org/download/ts2068-groupsio-attachments/fb/fba5fc125cfeda8ea5b7355d08b986d0a1e969be.asm) — text/plain, 1 KB (msg [1512](https://ts2068.groups.io/g/main/message/1512))
-- [The_Box_Trilogy_C_Vernon_Tidwell_Z80_ML_Routine-Assembly.bin](https://archive.org/download/ts2068-groupsio-attachments/9b/9bf88a352414635e1e0ef7fc5a11becd1cde9ecb.bin) — application/octet-stream, 0 KB (msg [1512](https://ts2068.groups.io/g/main/message/1512))
-- [The_Box_Trilogy_C_Vernon_Tidwell_Z80_ML_Routine-Assembly.lst](https://archive.org/download/ts2068-groupsio-attachments/7b/7b976d7830ebee81aeb486ec997821edd5b29a63.lst) — application/octet-stream, 2 KB (msg [1512](https://ts2068.groups.io/g/main/message/1512))
-- [The_Box_Trilogy_ML_Routine.png](https://archive.org/download/ts2068-groupsio-attachments/04/04cfe826be19d400c84f1087f917a0505ccba6f0.png) — image/png, 285 KB (msg [1517](https://ts2068.groups.io/g/main/message/1517))
-- [The_Box_Trilogy_ML_Routine.png](https://archive.org/download/ts2068-groupsio-attachments/04/04cfe826be19d400c84f1087f917a0505ccba6f0.png) — image/png, 285 KB (msg [1517](https://ts2068.groups.io/g/main/message/1517))
+View/download on the original groups.io message (group membership required).
+
+- [The_Box_Trilogy_C_Vernon_Tidwell_TS_Horizons_1986_Feb-Mar_Page_09.pdf](https://ts2068.groups.io/g/main/message/1511) — application/pdf, 1121 KB (groups.io #1511)
+- [The_Box_Trilogy_C_Vernon_Tidwell_Z80_ML_Routine_Disassembly.txt](https://ts2068.groups.io/g/main/message/1512) — text/plain, 1 KB (groups.io #1512)
+- [The_Box_Trilogy_C_Vernon_Tidwell_Z80_ML_Routine-Assembly.asm](https://ts2068.groups.io/g/main/message/1512) — text/plain, 1 KB (groups.io #1512)
+- [The_Box_Trilogy_C_Vernon_Tidwell_Z80_ML_Routine-Assembly.bin](https://ts2068.groups.io/g/main/message/1512) — application/octet-stream, 0 KB (groups.io #1512)
+- [The_Box_Trilogy_C_Vernon_Tidwell_Z80_ML_Routine-Assembly.lst](https://ts2068.groups.io/g/main/message/1512) — application/octet-stream, 2 KB (groups.io #1512)
+- [The_Box_Trilogy_ML_Routine.png](https://ts2068.groups.io/g/main/message/1517) — image/png, 285 KB (groups.io #1517)
+- [The_Box_Trilogy_ML_Routine.png](https://ts2068.groups.io/g/main/message/1517) — image/png, 285 KB (groups.io #1517)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -25,8 +25,10 @@
 
 ## Attachments
 
-- [HPIM1954.JPG](https://archive.org/download/ts2068-groupsio-attachments/40/405f596b6866698fcca976767c960f73755e1b68.JPG) — image/jpeg, 1317 KB (msg [5566](https://ts2068.groups.io/g/main/message/5566))
-- [HPIM1955.JPG](https://archive.org/download/ts2068-groupsio-attachments/1c/1cba4d7fe44dcbb962d64328675f2ba48122f690.JPG) — image/jpeg, 1316 KB (msg [5566](https://ts2068.groups.io/g/main/message/5566))
+View/download on the original groups.io message (group membership required).
+
+- [HPIM1954.JPG](https://ts2068.groups.io/g/main/message/5566) — image/jpeg, 1317 KB (groups.io #5566)
+- [HPIM1955.JPG](https://ts2068.groups.io/g/main/message/5566) — image/jpeg, 1316 KB (groups.io #5566)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

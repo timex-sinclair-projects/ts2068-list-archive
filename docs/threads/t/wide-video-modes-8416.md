@@ -23,7 +23,9 @@
 
 ## Attachments
 
-- [timex2068_pico_interface.png](https://archive.org/download/ts2068-groupsio-attachments/c9/c9709f4ef9cb542765076beeb2fc5a834c994f0e.png) — image/png, 682 KB (msg [8416](https://ts2068.groups.io/g/main/message/8416))
+View/download on the original groups.io message (group membership required).
+
+- [timex2068_pico_interface.png](https://ts2068.groups.io/g/main/message/8416) — image/png, 682 KB (groups.io #8416)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

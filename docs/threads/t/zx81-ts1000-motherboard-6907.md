@@ -38,25 +38,27 @@
 
 ## Attachments
 
-- [TimeSync.ttf](https://archive.org/download/ts2068-groupsio-attachments/96/965bcbcb82400f9f8a065e2289055b5282afab66.ttf) — font/ttf, 11 KB (msg [7830](https://ts2068.groups.io/g/main/message/7830))
-- [TimeSync.sfd](https://archive.org/download/ts2068-groupsio-attachments/cb/cb1d8e63259f93ac5a018555fb2e78fa9a7a388c.sfd) — application/vnd.font-fontforge-sfd, 50 KB (msg [7830](https://ts2068.groups.io/g/main/message/7830))
-- [TimeSyncMono.otf](https://archive.org/download/ts2068-groupsio-attachments/90/90377f96a1f740bd57fd95a43c876d75846273f1.otf) — application/vnd.oasis.opendocument.formula-template, 11 KB (msg [7835](https://ts2068.groups.io/g/main/message/7835))
-- [TimeSyncMono.sfd](https://archive.org/download/ts2068-groupsio-attachments/e7/e7539cfaec37cd5dd3160a6e4e2c223bd1bd6b39.sfd) — application/vnd.font-fontforge-sfd, 55 KB (msg [7835](https://ts2068.groups.io/g/main/message/7835))
-- [TimeSyncMono.ttf](https://archive.org/download/ts2068-groupsio-attachments/b8/b8be097b23fc57d1823517682025896265e0e7e4.ttf) — font/ttf, 12 KB (msg [7835](https://ts2068.groups.io/g/main/message/7835))
-- [spectrumfonts.jpg](https://archive.org/download/ts2068-groupsio-attachments/f9/f9911e95d0ab0380fc2ea05d4fc3e0e713da1622.jpg) — image/jpeg, 19 KB (msg [7844](https://ts2068.groups.io/g/main/message/7844))
-- [ZXSpectrumNext.ttf](https://archive.org/download/ts2068-groupsio-attachments/36/3646368a6e2f0d3dcdf889560440c5a119476a70.ttf) — application/octet-stream, 11 KB (msg [7844](https://ts2068.groups.io/g/main/message/7844))
-- [20250321_191202_2_.jpg](https://archive.org/download/ts2068-groupsio-attachments/c8/c8b9efb3d20a86822628f7a9cb8c1d28d0decfcc.jpg) — image/jpeg, 2339 KB (msg [7846](https://ts2068.groups.io/g/main/message/7846))
-- [20250321_191417_1_.jpg](https://archive.org/download/ts2068-groupsio-attachments/72/72a00610dcf35880fe88ffefcd3efa5b205f169e.jpg) — image/jpeg, 1772 KB (msg [7846](https://ts2068.groups.io/g/main/message/7846))
-- [20250321_191314_1_.jpg](https://archive.org/download/ts2068-groupsio-attachments/de/de4966ac099f7cbe7e4f251ed625c2f4907da59b.jpg) — image/jpeg, 1987 KB (msg [7846](https://ts2068.groups.io/g/main/message/7846))
-- [20250321_191324_1_.jpg](https://archive.org/download/ts2068-groupsio-attachments/a7/a7bd1e0f629547777d88a4e09ad894ce1549293a.jpg) — image/jpeg, 2408 KB (msg [7846](https://ts2068.groups.io/g/main/message/7846))
-- [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/6c/6c8b8c730f71eadeb2c01872db95dc5db71c34c5.jpeg) — image/jpeg, 998 KB (msg [7850](https://ts2068.groups.io/g/main/message/7850))
-- [TimeSyncMono.otf](https://archive.org/download/ts2068-groupsio-attachments/96/961a509aca66cde4b6e730a0c05fde0bb7032444.otf) — application/vnd.oasis.opendocument.formula-template, 8 KB (msg [7885](https://ts2068.groups.io/g/main/message/7885))
-- [TimeSyncMono.ttf](https://archive.org/download/ts2068-groupsio-attachments/08/08fa141aef32f75892201b24a332b7c795710866.ttf) — font/ttf, 9 KB (msg [7885](https://ts2068.groups.io/g/main/message/7885))
-- [TimeSyncMonoAligned.otf](https://archive.org/download/ts2068-groupsio-attachments/df/df35184d14fd41cd3fc525f2e377faca816ecff7.otf) — application/vnd.oasis.opendocument.formula-template, 8 KB (msg [7885](https://ts2068.groups.io/g/main/message/7885))
-- [TimeSyncMonoAligned.ttf](https://archive.org/download/ts2068-groupsio-attachments/d2/d2cab8c27d41ecac2cd542600988e82bc40f1ffc.ttf) — font/ttf, 9 KB (msg [7885](https://ts2068.groups.io/g/main/message/7885))
-- [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/6c/6c8b8c730f71eadeb2c01872db95dc5db71c34c5.jpeg) — image/jpeg, 998 KB (msg [7907](https://ts2068.groups.io/g/main/message/7907))
-- [image1.jpeg](https://archive.org/download/ts2068-groupsio-attachments/fa/fa9d063f6663b51a0f54f556ba54d30909772b6c.jpeg) — image/jpeg, 1184 KB (msg [7907](https://ts2068.groups.io/g/main/message/7907))
-- [image3.jpeg](https://archive.org/download/ts2068-groupsio-attachments/4d/4dbf09b9f1a2e46834da597e0bf5a2c4246808c8.jpeg) — image/jpeg, 864 KB (msg [7907](https://ts2068.groups.io/g/main/message/7907))
+View/download on the original groups.io message (group membership required).
+
+- [TimeSync.ttf](https://ts2068.groups.io/g/main/message/7830) — font/ttf, 11 KB (groups.io #7830)
+- [TimeSync.sfd](https://ts2068.groups.io/g/main/message/7830) — application/vnd.font-fontforge-sfd, 50 KB (groups.io #7830)
+- [TimeSyncMono.otf](https://ts2068.groups.io/g/main/message/7835) — application/vnd.oasis.opendocument.formula-template, 11 KB (groups.io #7835)
+- [TimeSyncMono.sfd](https://ts2068.groups.io/g/main/message/7835) — application/vnd.font-fontforge-sfd, 55 KB (groups.io #7835)
+- [TimeSyncMono.ttf](https://ts2068.groups.io/g/main/message/7835) — font/ttf, 12 KB (groups.io #7835)
+- [spectrumfonts.jpg](https://ts2068.groups.io/g/main/message/7844) — image/jpeg, 19 KB (groups.io #7844)
+- [ZXSpectrumNext.ttf](https://ts2068.groups.io/g/main/message/7844) — application/octet-stream, 11 KB (groups.io #7844)
+- [20250321_191202_2_.jpg](https://ts2068.groups.io/g/main/message/7846) — image/jpeg, 2339 KB (groups.io #7846)
+- [20250321_191417_1_.jpg](https://ts2068.groups.io/g/main/message/7846) — image/jpeg, 1772 KB (groups.io #7846)
+- [20250321_191314_1_.jpg](https://ts2068.groups.io/g/main/message/7846) — image/jpeg, 1987 KB (groups.io #7846)
+- [20250321_191324_1_.jpg](https://ts2068.groups.io/g/main/message/7846) — image/jpeg, 2408 KB (groups.io #7846)
+- [image0.jpeg](https://ts2068.groups.io/g/main/message/7850) — image/jpeg, 998 KB (groups.io #7850)
+- [TimeSyncMono.otf](https://ts2068.groups.io/g/main/message/7885) — application/vnd.oasis.opendocument.formula-template, 8 KB (groups.io #7885)
+- [TimeSyncMono.ttf](https://ts2068.groups.io/g/main/message/7885) — font/ttf, 9 KB (groups.io #7885)
+- [TimeSyncMonoAligned.otf](https://ts2068.groups.io/g/main/message/7885) — application/vnd.oasis.opendocument.formula-template, 8 KB (groups.io #7885)
+- [TimeSyncMonoAligned.ttf](https://ts2068.groups.io/g/main/message/7885) — font/ttf, 9 KB (groups.io #7885)
+- [image0.jpeg](https://ts2068.groups.io/g/main/message/7907) — image/jpeg, 998 KB (groups.io #7907)
+- [image1.jpeg](https://ts2068.groups.io/g/main/message/7907) — image/jpeg, 1184 KB (groups.io #7907)
+- [image3.jpeg](https://ts2068.groups.io/g/main/message/7907) — image/jpeg, 864 KB (groups.io #7907)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

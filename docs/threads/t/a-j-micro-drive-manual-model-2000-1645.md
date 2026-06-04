@@ -14,7 +14,9 @@
 
 ## Attachments
 
-- [A_J Micro Drive Model 2000 and Printer Interface.pdf](https://archive.org/download/ts2068-groupsio-attachments/e7/e71430c723171a6983f61153fb819c482f26885a.pdf) — application/pdf, 6342 KB (msg [1645](https://ts2068.groups.io/g/main/message/1645))
+View/download on the original groups.io message (group membership required).
+
+- [A_J Micro Drive Model 2000 and Printer Interface.pdf](https://ts2068.groups.io/g/main/message/1645) — application/pdf, 6342 KB (groups.io #1645)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

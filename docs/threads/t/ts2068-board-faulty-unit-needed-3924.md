@@ -18,7 +18,9 @@
 
 ## Attachments
 
-- [TS2048_PCBv5_dims_01.png](https://archive.org/download/ts2068-groupsio-attachments/2e/2efa13e54385572ea43913284f57c0a8f5f8dc99.png) — image/png, 1353 KB (msg [4073](https://ts2068.groups.io/g/main/message/4073))
+View/download on the original groups.io message (group membership required).
+
+- [TS2048_PCBv5_dims_01.png](https://ts2068.groups.io/g/main/message/4073) — image/png, 1353 KB (groups.io #4073)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

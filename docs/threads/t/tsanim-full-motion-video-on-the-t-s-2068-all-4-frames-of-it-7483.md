@@ -33,15 +33,17 @@
 
 ## Attachments
 
-- [jugglerscreencap.png](https://archive.org/download/ts2068-groupsio-attachments/b6/b6a06ca5494f808a01dfdc7242cacf6f8b38e019.png) — image/png, 153 KB (msg [7483](https://ts2068.groups.io/g/main/message/7483))
-- [TSAnim.pdf](https://archive.org/download/ts2068-groupsio-attachments/27/27220a57b824b4048558570e2f3948fed1679ad6.pdf) — application/pdf, 410 KB (msg [7483](https://ts2068.groups.io/g/main/message/7483))
-- [tsanim-release.zip](https://archive.org/download/ts2068-groupsio-attachments/1b/1b7cd5e8aaca77dc8c48c794e04f8db1339ccef2.zip) — application/x-zip-compressed, 6761 KB (msg [7483](https://ts2068.groups.io/g/main/message/7483))
-- [grid.tzx](https://archive.org/download/ts2068-groupsio-attachments/5c/5c40527eacbd84e42414cbbe7e24518120df823a.tzx) — application/octet-stream, 27 KB (msg [7500](https://ts2068.groups.io/g/main/message/7500))
-- [snake.tzx](https://archive.org/download/ts2068-groupsio-attachments/15/1523fefc2bd6478dfc2b24c71ca4ae5055ece077.tzx) — application/octet-stream, 27 KB (msg [7500](https://ts2068.groups.io/g/main/message/7500))
-- [c3p0.tzx](https://archive.org/download/ts2068-groupsio-attachments/a5/a5858b8d5b16d7cfd67c433a7d3d110bb5f1103b.tzx) — application/octet-stream, 27 KB (msg [7519](https://ts2068.groups.io/g/main/message/7519))
-- [tsanim-bounce.asm](https://archive.org/download/ts2068-groupsio-attachments/e4/e475b7246240bf1554555fb44946b5d6984f561a.asm) — application/octet-stream, 5 KB (msg [7519](https://ts2068.groups.io/g/main/message/7519))
-- [fractal.tzx](https://archive.org/download/ts2068-groupsio-attachments/20/20919963c585b68c748a3e5ef035cc130ea71e21.tzx) — application/octet-stream, 27 KB (msg [7521](https://ts2068.groups.io/g/main/message/7521))
-- [tsanim-qui.asm](https://archive.org/download/ts2068-groupsio-attachments/b3/b3330dd84727725b2d361f00ddbb7fb2fa244e58.asm) — application/octet-stream, 5 KB (msg [7521](https://ts2068.groups.io/g/main/message/7521))
+View/download on the original groups.io message (group membership required).
+
+- [jugglerscreencap.png](https://ts2068.groups.io/g/main/message/7483) — image/png, 153 KB (groups.io #7483)
+- [TSAnim.pdf](https://ts2068.groups.io/g/main/message/7483) — application/pdf, 410 KB (groups.io #7483)
+- [tsanim-release.zip](https://ts2068.groups.io/g/main/message/7483) — application/x-zip-compressed, 6761 KB (groups.io #7483)
+- [grid.tzx](https://ts2068.groups.io/g/main/message/7500) — application/octet-stream, 27 KB (groups.io #7500)
+- [snake.tzx](https://ts2068.groups.io/g/main/message/7500) — application/octet-stream, 27 KB (groups.io #7500)
+- [c3p0.tzx](https://ts2068.groups.io/g/main/message/7519) — application/octet-stream, 27 KB (groups.io #7519)
+- [tsanim-bounce.asm](https://ts2068.groups.io/g/main/message/7519) — application/octet-stream, 5 KB (groups.io #7519)
+- [fractal.tzx](https://ts2068.groups.io/g/main/message/7521) — application/octet-stream, 27 KB (groups.io #7521)
+- [tsanim-qui.asm](https://ts2068.groups.io/g/main/message/7521) — application/octet-stream, 5 KB (groups.io #7521)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

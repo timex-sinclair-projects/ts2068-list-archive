@@ -36,7 +36,9 @@
 
 ## Attachments
 
-- [COMB_Liquidating_Videobrain_in_1979_(Popular_Mechanics)(Dec_1979)_151.](https://archive.org/download/ts2068-groupsio-attachments/b0/b01686a605d09744805155ca52304f84a4820aac.jpg) — image/jpeg, 3742 KB (msg [8995](https://ts2068.groups.io/g/main/message/8995))
+View/download on the original groups.io message (group membership required).
+
+- [COMB_Liquidating_Videobrain_in_1979_(Popular_Mechanics)(Dec_1979)_151.](https://ts2068.groups.io/g/main/message/8995) — image/jpeg, 3742 KB (groups.io #8995)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

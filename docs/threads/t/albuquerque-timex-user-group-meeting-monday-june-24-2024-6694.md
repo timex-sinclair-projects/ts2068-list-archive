@@ -27,8 +27,10 @@
 
 ## Attachments
 
-- [Chess_(1983)(Timex)(03-4000).pdf](https://archive.org/download/ts2068-groupsio-attachments/4b/4be2e695bf9b282f3df0ded40000601809517799.pdf) — application/pdf, 689 KB (msg [6701](https://ts2068.groups.io/g/main/message/6701))
-- [2068chess.jpg](https://archive.org/download/ts2068-groupsio-attachments/ba/ba25b936e820a601f40bb263490e9a1fab7d1b6c.jpg) — image/jpeg, 67 KB (msg [6711](https://ts2068.groups.io/g/main/message/6711))
+View/download on the original groups.io message (group membership required).
+
+- [Chess_(1983)(Timex)(03-4000).pdf](https://ts2068.groups.io/g/main/message/6701) — application/pdf, 689 KB (groups.io #6701)
+- [2068chess.jpg](https://ts2068.groups.io/g/main/message/6711) — image/jpeg, 67 KB (groups.io #6711)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -18,12 +18,14 @@
 
 ## Attachments
 
-- [zmakebas.zip](https://archive.org/download/ts2068-groupsio-attachments/ea/ea0c4ba5533ad0d0e3f9a0f8913e5a3d238254cc.zip) — application/x-zip-compressed, 90 KB (msg [1667](https://ts2068.groups.io/g/main/message/1667))
-- [zmakebas.tar.gz](https://archive.org/download/ts2068-groupsio-attachments/8b/8b29732d5efb985e32c084e982c4a784c2e1d1c3.gz) — application/x-gzip, 18 KB (msg [1667](https://ts2068.groups.io/g/main/message/1667))
-- [PATTERNS_I_Screenshot_TS_2068.png](https://archive.org/download/ts2068-groupsio-attachments/86/86dd1d3f7e66fa80c0322d4efb9eaf86a453eeae.png) — image/png, 5 KB (msg [1669](https://ts2068.groups.io/g/main/message/1669))
-- [Patterns_1.TAP](https://archive.org/download/ts2068-groupsio-attachments/c9/c9384401bedd36683b4b6ccf16b1c1f1b4f7f706.TAP) — application/octet-stream, 0 KB (msg [1670](https://ts2068.groups.io/g/main/message/1670))
-- [Sound_Example_TS_2068_BASIC.txt](https://archive.org/download/ts2068-groupsio-attachments/5b/5beb8b35e03394a4e37f97aad8088e8bac0a3744.txt) — text/plain, 0 KB (msg [1670](https://ts2068.groups.io/g/main/message/1670))
-- [Sound_Example_TS_2068_BASIC_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/46/462f724e3aac875900d5391d46e39bc9043af71c.png) — image/png, 4 KB (msg [1670](https://ts2068.groups.io/g/main/message/1670))
+View/download on the original groups.io message (group membership required).
+
+- [zmakebas.zip](https://ts2068.groups.io/g/main/message/1667) — application/x-zip-compressed, 90 KB (groups.io #1667)
+- [zmakebas.tar.gz](https://ts2068.groups.io/g/main/message/1667) — application/x-gzip, 18 KB (groups.io #1667)
+- [PATTERNS_I_Screenshot_TS_2068.png](https://ts2068.groups.io/g/main/message/1669) — image/png, 5 KB (groups.io #1669)
+- [Patterns_1.TAP](https://ts2068.groups.io/g/main/message/1670) — application/octet-stream, 0 KB (groups.io #1670)
+- [Sound_Example_TS_2068_BASIC.txt](https://ts2068.groups.io/g/main/message/1670) — text/plain, 0 KB (groups.io #1670)
+- [Sound_Example_TS_2068_BASIC_Screenshot.png](https://ts2068.groups.io/g/main/message/1670) — image/png, 4 KB (groups.io #1670)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

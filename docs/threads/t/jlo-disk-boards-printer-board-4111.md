@@ -30,8 +30,10 @@
 
 ## Attachments
 
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/d1/d1f997dab174118ebeb4ced5ecc1c07ad1f026c2.part) — image/png, 982 KB (msg [4111](https://ts2068.groups.io/g/main/message/4111))
-- [JLO Clones.png](https://archive.org/download/ts2068-groupsio-attachments/41/41fd3398a6bd34f5bd020e367526e96a448174b6.png) — image/png, 690 KB (msg [4111](https://ts2068.groups.io/g/main/message/4111))
+View/download on the original groups.io message (group membership required).
+
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/4111) — image/png, 982 KB (groups.io #4111)
+- [JLO Clones.png](https://ts2068.groups.io/g/main/message/4111) — image/png, 690 KB (groups.io #4111)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

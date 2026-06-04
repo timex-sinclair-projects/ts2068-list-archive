@@ -19,7 +19,9 @@
 
 ## Attachments
 
-- [Build_a_Microcomputer-Controlled_Robot_(Most_Entertaining_Award).png](https://archive.org/download/ts2068-groupsio-attachments/18/184e8c832d5343e0871ebc38bdc17df47b14de14.png) — image/png, 1226 KB (msg [7561](https://ts2068.groups.io/g/main/message/7561))
+View/download on the original groups.io message (group membership required).
+
+- [Build_a_Microcomputer-Controlled_Robot_(Most_Entertaining_Award).png](https://ts2068.groups.io/g/main/message/7561) — image/png, 1226 KB (groups.io #7561)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

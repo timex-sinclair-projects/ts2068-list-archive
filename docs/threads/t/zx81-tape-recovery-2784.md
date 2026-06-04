@@ -36,7 +36,9 @@
 
 ## Attachments
 
-- [app.txt](https://archive.org/download/ts2068-groupsio-attachments/78/7872528510ebc2412d79c27af2917e3c4bebb31c.txt) — text/plain, 10 KB (msg [6787](https://ts2068.groups.io/g/main/message/6787))
+View/download on the original groups.io message (group membership required).
+
+- [app.txt](https://ts2068.groups.io/g/main/message/6787) — text/plain, 10 KB (groups.io #6787)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -16,12 +16,14 @@
 
 ## Attachments
 
-- [Box 0 Blank Label 1_(img)(Text_at_3010h).txt](https://archive.org/download/ts2068-groupsio-attachments/36/3641ec47fd6195eddb33b4eda1818cde56486e4e.txt) — text/plain, 0 KB (msg [3671](https://ts2068.groups.io/g/main/message/3671))
-- [Box 0 Blank Label 1_(img)_Hex_Editor_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/49/49a36c11644f3b0d10ed031ea93fd73dd409a3c7.png) — image/png, 79 KB (msg [3671](https://ts2068.groups.io/g/main/message/3671))
-- [Box 0 Blank Label 1_scp.img.bin](https://archive.org/download/ts2068-groupsio-attachments/b5/b53b3aa87cba069e24e724569ac3f5aedc04b4fc.bin) — application/octet-stream, 200 KB (msg [3671](https://ts2068.groups.io/g/main/message/3671))
-- [Box 0 Blank Label 1_scp.img.html](https://archive.org/download/ts2068-groupsio-attachments/6f/6f8904146f2eab951d97a914181e20ac52cbf536.html) — text/html, 2125 KB (msg [3671](https://ts2068.groups.io/g/main/message/3671))
-- [Box 0 Blank Label 1_scp.img.txt](https://archive.org/download/ts2068-groupsio-attachments/16/16de2e60d87e2f0ee21266208b553998dea3f574.txt) — text/plain, 3 KB (msg [3671](https://ts2068.groups.io/g/main/message/3671))
-- [HxCFloppyEmulator_Windows_Screenshot_01.png](https://archive.org/download/ts2068-groupsio-attachments/0e/0e408a03654c4311c270366d7a0bd98387496a4e.png) — image/png, 48 KB (msg [3671](https://ts2068.groups.io/g/main/message/3671))
+View/download on the original groups.io message (group membership required).
+
+- [Box 0 Blank Label 1_(img)(Text_at_3010h).txt](https://ts2068.groups.io/g/main/message/3671) — text/plain, 0 KB (groups.io #3671)
+- [Box 0 Blank Label 1_(img)_Hex_Editor_Screenshot.png](https://ts2068.groups.io/g/main/message/3671) — image/png, 79 KB (groups.io #3671)
+- [Box 0 Blank Label 1_scp.img.bin](https://ts2068.groups.io/g/main/message/3671) — application/octet-stream, 200 KB (groups.io #3671)
+- [Box 0 Blank Label 1_scp.img.html](https://ts2068.groups.io/g/main/message/3671) — text/html, 2125 KB (groups.io #3671)
+- [Box 0 Blank Label 1_scp.img.txt](https://ts2068.groups.io/g/main/message/3671) — text/plain, 3 KB (groups.io #3671)
+- [HxCFloppyEmulator_Windows_Screenshot_01.png](https://ts2068.groups.io/g/main/message/3671) — image/png, 48 KB (groups.io #3671)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

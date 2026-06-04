@@ -32,10 +32,12 @@
 
 ## Attachments
 
-- [mouse.zip](https://archive.org/download/ts2068-groupsio-attachments/11/11e24819310406ecf9206ebb4bcb2541b8b66407.zip) — application/zip, 5 KB (msg [4233](https://ts2068.groups.io/g/main/message/4233))
-- [Oliger Disk Format info2.xlsx](https://archive.org/download/ts2068-groupsio-attachments/7c/7c50cc23c88c304952d9e8a9f2462888ff06aa4f.xlsx) — application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 12 KB (msg [4242](https://ts2068.groups.io/g/main/message/4242))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/11/11a60e9852508f321fed849b9a8e922729b57e3a.png) — image/png, 28 KB (msg [4246](https://ts2068.groups.io/g/main/message/4246))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/11/11a60e9852508f321fed849b9a8e922729b57e3a.png) — image/png, 28 KB (msg [4248](https://ts2068.groups.io/g/main/message/4248))
+View/download on the original groups.io message (group membership required).
+
+- [mouse.zip](https://ts2068.groups.io/g/main/message/4233) — application/zip, 5 KB (groups.io #4233)
+- [Oliger Disk Format info2.xlsx](https://ts2068.groups.io/g/main/message/4242) — application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 12 KB (groups.io #4242)
+- [image.png](https://ts2068.groups.io/g/main/message/4246) — image/png, 28 KB (groups.io #4246)
+- [image.png](https://ts2068.groups.io/g/main/message/4248) — image/png, 28 KB (groups.io #4248)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

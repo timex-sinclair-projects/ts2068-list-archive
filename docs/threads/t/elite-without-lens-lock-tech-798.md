@@ -23,9 +23,11 @@
 
 ## Attachments
 
-- [Elite_for_Apple_II_cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/ed/ed0e0a3a58893628e552cec65a03b9899e8ae0ca.jpg) — image/jpeg, 260 KB (msg [835](https://ts2068.groups.io/g/main/message/835))
-- [Elite_with_Adam.JPG](https://archive.org/download/ts2068-groupsio-attachments/8a/8a2bcdc28a2ab48f240b38545fe9319d323a4273.JPG) — image/jpeg, 601 KB (msg [835](https://ts2068.groups.io/g/main/message/835))
-- [Elite-Three_Games_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/a2/a24b732dc0033d9542a0f39c16e42df9b81da7eb.jpg) — image/jpeg, 219 KB (msg [835](https://ts2068.groups.io/g/main/message/835))
+View/download on the original groups.io message (group membership required).
+
+- [Elite_for_Apple_II_cropped.jpg](https://ts2068.groups.io/g/main/message/835) — image/jpeg, 260 KB (groups.io #835)
+- [Elite_with_Adam.JPG](https://ts2068.groups.io/g/main/message/835) — image/jpeg, 601 KB (groups.io #835)
+- [Elite-Three_Games_Cropped.jpg](https://ts2068.groups.io/g/main/message/835) — image/jpeg, 219 KB (groups.io #835)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

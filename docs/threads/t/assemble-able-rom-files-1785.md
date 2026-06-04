@@ -16,7 +16,9 @@
 
 ## Attachments
 
-- [romsDaveA.zip](https://archive.org/download/ts2068-groupsio-attachments/e0/e0950b5799cb3097c8ba89a2251e89852bacbb4a.zip) — application/x-zip-compressed, 932 KB (msg [1785](https://ts2068.groups.io/g/main/message/1785))
+View/download on the original groups.io message (group membership required).
+
+- [romsDaveA.zip](https://ts2068.groups.io/g/main/message/1785) — application/x-zip-compressed, 932 KB (groups.io #1785)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

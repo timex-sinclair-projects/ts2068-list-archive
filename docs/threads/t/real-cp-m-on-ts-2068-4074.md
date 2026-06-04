@@ -47,16 +47,18 @@
 
 ## Attachments
 
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/eb/eb56ed5ced6e1409f167597e8a4c6c86ac2b571d.part) — image/png, 14 KB (msg [4074](https://ts2068.groups.io/g/main/message/4074))
-- [dummyfile.1.part](https://archive.org/download/ts2068-groupsio-attachments/a5/a508c2186ada9c415f1141905156a040aa114f6e.part) — image/png, 17 KB (msg [4074](https://ts2068.groups.io/g/main/message/4074))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/49/49eead6a80d312af8abc063815ee89a7de127615.png) — image/png, 16 KB (msg [4092](https://ts2068.groups.io/g/main/message/4092))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/49/49eead6a80d312af8abc063815ee89a7de127615.png) — image/png, 16 KB (msg [4093](https://ts2068.groups.io/g/main/message/4093))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/49/49eead6a80d312af8abc063815ee89a7de127615.png) — application/octet-stream, 16 KB (msg [4094](https://ts2068.groups.io/g/main/message/4094))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/49/49eead6a80d312af8abc063815ee89a7de127615.png) — image/png, 16 KB (msg [4095](https://ts2068.groups.io/g/main/message/4095))
-- [TS2068_MMU.png](https://archive.org/download/ts2068-groupsio-attachments/ea/ea217930e56f620805df93ba18adebbf344d209b.png) — image/png, 291 KB (msg [4096](https://ts2068.groups.io/g/main/message/4096))
-- [CPM_BOOT_304KB_RAM.png](https://archive.org/download/ts2068-groupsio-attachments/6d/6d2b0bbf5ce90e18046b01679d08abb777693f55.png) — image/png, 110 KB (msg [6384](https://ts2068.groups.io/g/main/message/6384))
-- [LS138.png](https://archive.org/download/ts2068-groupsio-attachments/36/366dccec3f9d82b6b314b334710ba719ea5e32d8.png) — image/png, 49 KB (msg [6388](https://ts2068.groups.io/g/main/message/6388))
-- [CPM 1024KB.png](https://archive.org/download/ts2068-groupsio-attachments/e5/e562192144570d7317686a9118184659f2d3821d.png) — image/png, 74 KB (msg [6389](https://ts2068.groups.io/g/main/message/6389))
+View/download on the original groups.io message (group membership required).
+
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/4074) — image/png, 14 KB (groups.io #4074)
+- [dummyfile.1.part](https://ts2068.groups.io/g/main/message/4074) — image/png, 17 KB (groups.io #4074)
+- [image.png](https://ts2068.groups.io/g/main/message/4092) — image/png, 16 KB (groups.io #4092)
+- [image.png](https://ts2068.groups.io/g/main/message/4093) — image/png, 16 KB (groups.io #4093)
+- [image.png](https://ts2068.groups.io/g/main/message/4094) — application/octet-stream, 16 KB (groups.io #4094)
+- [image.png](https://ts2068.groups.io/g/main/message/4095) — image/png, 16 KB (groups.io #4095)
+- [TS2068_MMU.png](https://ts2068.groups.io/g/main/message/4096) — image/png, 291 KB (groups.io #4096)
+- [CPM_BOOT_304KB_RAM.png](https://ts2068.groups.io/g/main/message/6384) — image/png, 110 KB (groups.io #6384)
+- [LS138.png](https://ts2068.groups.io/g/main/message/6388) — image/png, 49 KB (groups.io #6388)
+- [CPM 1024KB.png](https://ts2068.groups.io/g/main/message/6389) — image/png, 74 KB (groups.io #6389)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -97,23 +97,25 @@
 
 ## Attachments
 
-- [Operations_Manual_Model_2050_Telecommunications_Modem_MTerm-T_Software](https://archive.org/download/ts2068-groupsio-attachments/65/65b590ca16c5115381352a36f89cd72bb75dd813.jpg) — image/jpeg, 1498 KB (msg [5867](https://ts2068.groups.io/g/main/message/5867))
-- [The_Guide_to_T_S_Telecommunications_(Cover)(Color).jpg](https://archive.org/download/ts2068-groupsio-attachments/c8/c875f4945052927e2f24d5c440d2f1c7fb295fc8.jpg) — image/jpeg, 1636 KB (msg [5934](https://ts2068.groups.io/g/main/message/5934))
-- [ts telecom.pdf](https://archive.org/download/ts2068-groupsio-attachments/05/0516179c763575b8bfc17b3228a7cfc7302d439a.pdf) — application/pdf, 6923 KB (msg [5945](https://ts2068.groups.io/g/main/message/5945))
-- [The_Guide_to_T_S_Telecommunications_(TOC).txt](https://archive.org/download/ts2068-groupsio-attachments/02/02aea97bef0cf924db9e2bad092742269eef50c2.txt) — text/plain, 0 KB (msg [5963](https://ts2068.groups.io/g/main/message/5963))
-- [2050 RS232guide pages.7z](https://archive.org/download/ts2068-groupsio-attachments/31/3123e030c793b9f0eca84c18442822380148ee1d.7z) — application/octet-stream, 1132 KB (msg [5987](https://ts2068.groups.io/g/main/message/5987))
-- [ISTUG BBS docs pages.7z](https://archive.org/download/ts2068-groupsio-attachments/ce/ce5007864bf3f75193723d6be32eced0f3f49e12.7z) — application/octet-stream, 727 KB (msg [5987](https://ts2068.groups.io/g/main/message/5987))
-- [ISTUG BBS docs.pdf](https://archive.org/download/ts2068-groupsio-attachments/b1/b12ca3dd00eea5685409fbb58ded7a8d6f135788.pdf) — application/pdf, 759 KB (msg [5987](https://ts2068.groups.io/g/main/message/5987))
-- [2050 RS232guide.pdf](https://archive.org/download/ts2068-groupsio-attachments/f7/f766080f055532249072671cb41466a1a8b18576.pdf) — application/pdf, 1173 KB (msg [5987](https://ts2068.groups.io/g/main/message/5987))
-- [MTERM_II_(1986)(Westridge  Communications)(US)(TS2068)(Tape)_01_Front](https://archive.org/download/ts2068-groupsio-attachments/04/04d9b74fa1aca044de22ef6dee89b95fcb88b3ca.jpg) — image/jpeg, 1457 KB (msg [6032](https://ts2068.groups.io/g/main/message/6032))
-- [MTERM_II_(1986)(Westridge  Communications)(US)(TS2068)(Tape)_02_Back.](https://archive.org/download/ts2068-groupsio-attachments/0a/0a1e80ad9951fe2da51f9a6b3172add1b9c65a62.jpg) — image/jpeg, 1349 KB (msg [6032](https://ts2068.groups.io/g/main/message/6032))
-- [MTERM_II_(1986)(Westridge  Communications)(US)(TS2068)(Tape)_03_Front](https://archive.org/download/ts2068-groupsio-attachments/f9/f9a2724bb2d9f2b49258f700afb3bc5983ae483f.jpg) — image/jpeg, 1430 KB (msg [6032](https://ts2068.groups.io/g/main/message/6032))
-- [MTERM_II_(1986)(Westridge  Communications)(US)(TS2068)(Tape_Case).jpg](https://archive.org/download/ts2068-groupsio-attachments/c2/c2d69553c0be6a5e7e94c167c72c8f417c01ff7f.jpg) — image/jpeg, 627 KB (msg [6032](https://ts2068.groups.io/g/main/message/6032))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/f8/f8078a613559b2590433fef6838c2c9063395205.png) — image/png, 132 KB (msg [6066](https://ts2068.groups.io/g/main/message/6066))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/96/966d202d805494387550e782c91bb6f29ac270f6.png) — image/png, 56 KB (msg [6066](https://ts2068.groups.io/g/main/message/6066))
-- [MTerm_II_(Side_1)(Screenshot)_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/b4/b4c8d9a04cfcde6d0953158d513d31c73a81ec89.jpg) — image/jpeg, 2216 KB (msg [6067](https://ts2068.groups.io/g/main/message/6067))
-- [MTerm_II_(Side_1)(Screenshot)_02.jpg](https://archive.org/download/ts2068-groupsio-attachments/e5/e5522431765553e4ec3dfc59baf8e8ab44a92590.jpg) — image/jpeg, 1292 KB (msg [6067](https://ts2068.groups.io/g/main/message/6067))
-- [wifi_modem.zip](https://archive.org/download/ts2068-groupsio-attachments/33/33323c43db49312f7c87eed3ba8d7391b69aafd7.zip) — application/x-zip-compressed, 249 KB (msg [6308](https://ts2068.groups.io/g/main/message/6308))
+View/download on the original groups.io message (group membership required).
+
+- [Operations_Manual_Model_2050_Telecommunications_Modem_MTerm-T_Software](https://ts2068.groups.io/g/main/message/5867) — image/jpeg, 1498 KB (groups.io #5867)
+- [The_Guide_to_T_S_Telecommunications_(Cover)(Color).jpg](https://ts2068.groups.io/g/main/message/5934) — image/jpeg, 1636 KB (groups.io #5934)
+- [ts telecom.pdf](https://ts2068.groups.io/g/main/message/5945) — application/pdf, 6923 KB (groups.io #5945)
+- [The_Guide_to_T_S_Telecommunications_(TOC).txt](https://ts2068.groups.io/g/main/message/5963) — text/plain, 0 KB (groups.io #5963)
+- [2050 RS232guide pages.7z](https://ts2068.groups.io/g/main/message/5987) — application/octet-stream, 1132 KB (groups.io #5987)
+- [ISTUG BBS docs pages.7z](https://ts2068.groups.io/g/main/message/5987) — application/octet-stream, 727 KB (groups.io #5987)
+- [ISTUG BBS docs.pdf](https://ts2068.groups.io/g/main/message/5987) — application/pdf, 759 KB (groups.io #5987)
+- [2050 RS232guide.pdf](https://ts2068.groups.io/g/main/message/5987) — application/pdf, 1173 KB (groups.io #5987)
+- [MTERM_II_(1986)(Westridge  Communications)(US)(TS2068)(Tape)_01_Front](https://ts2068.groups.io/g/main/message/6032) — image/jpeg, 1457 KB (groups.io #6032)
+- [MTERM_II_(1986)(Westridge  Communications)(US)(TS2068)(Tape)_02_Back.](https://ts2068.groups.io/g/main/message/6032) — image/jpeg, 1349 KB (groups.io #6032)
+- [MTERM_II_(1986)(Westridge  Communications)(US)(TS2068)(Tape)_03_Front](https://ts2068.groups.io/g/main/message/6032) — image/jpeg, 1430 KB (groups.io #6032)
+- [MTERM_II_(1986)(Westridge  Communications)(US)(TS2068)(Tape_Case).jpg](https://ts2068.groups.io/g/main/message/6032) — image/jpeg, 627 KB (groups.io #6032)
+- [image.png](https://ts2068.groups.io/g/main/message/6066) — image/png, 132 KB (groups.io #6066)
+- [image.png](https://ts2068.groups.io/g/main/message/6066) — image/png, 56 KB (groups.io #6066)
+- [MTerm_II_(Side_1)(Screenshot)_01.jpg](https://ts2068.groups.io/g/main/message/6067) — image/jpeg, 2216 KB (groups.io #6067)
+- [MTerm_II_(Side_1)(Screenshot)_02.jpg](https://ts2068.groups.io/g/main/message/6067) — image/jpeg, 1292 KB (groups.io #6067)
+- [wifi_modem.zip](https://ts2068.groups.io/g/main/message/6308) — application/x-zip-compressed, 249 KB (groups.io #6308)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -23,10 +23,12 @@
 
 ## Attachments
 
-- [yuv2rgb.png](https://archive.org/download/ts2068-groupsio-attachments/d2/d27845f20f7e3db0ec99d2db8c93fb8b160adc2b.png) — image/png, 219 KB (msg [2852](https://ts2068.groups.io/g/main/message/2852))
-- [1412356518.1676998219929.jpeg](https://archive.org/download/ts2068-groupsio-attachments/af/aff8b0635ef8c1a58cfa9a0dd1d0e3d8d0d34dc9.jpeg) — image/jpeg, 62 KB (msg [2853](https://ts2068.groups.io/g/main/message/2853))
-- [Screenshot 2023-02-21 at 1.49.31 PM.png](https://archive.org/download/ts2068-groupsio-attachments/ab/ab7bbf326896eedd73145d7f881140adbbddaca6.png) — image/png, 26 KB (msg [2855](https://ts2068.groups.io/g/main/message/2855))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [2862](https://ts2068.groups.io/g/main/message/2862))
+View/download on the original groups.io message (group membership required).
+
+- [yuv2rgb.png](https://ts2068.groups.io/g/main/message/2852) — image/png, 219 KB (groups.io #2852)
+- [1412356518.1676998219929.jpeg](https://ts2068.groups.io/g/main/message/2853) — image/jpeg, 62 KB (groups.io #2853)
+- [Screenshot 2023-02-21 at 1.49.31 PM.png](https://ts2068.groups.io/g/main/message/2855) — image/png, 26 KB (groups.io #2855)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/2862) — image/png, 0 KB (groups.io #2862)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

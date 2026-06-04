@@ -46,7 +46,9 @@
 
 ## Attachments
 
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [4667](https://ts2068.groups.io/g/main/message/4667))
+View/download on the original groups.io message (group membership required).
+
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/4667) — image/jpeg, 8 KB (groups.io #4667)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

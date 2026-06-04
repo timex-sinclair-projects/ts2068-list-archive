@@ -24,8 +24,10 @@
 
 ## Attachments
 
-- [20241109_190908.jpg](https://archive.org/download/ts2068-groupsio-attachments/98/98b0bc74947d46876155bf726274642174c4f13f.jpg) — image/jpeg, 221 KB (msg [7290](https://ts2068.groups.io/g/main/message/7290))
-- [20241109_190908.jpg](https://archive.org/download/ts2068-groupsio-attachments/e8/e8ed9e8c8fed29341d57113b6068d758b482f340.jpg) — image/jpeg, 95 KB (msg [7291](https://ts2068.groups.io/g/main/message/7291))
+View/download on the original groups.io message (group membership required).
+
+- [20241109_190908.jpg](https://ts2068.groups.io/g/main/message/7290) — image/jpeg, 221 KB (groups.io #7290)
+- [20241109_190908.jpg](https://ts2068.groups.io/g/main/message/7291) — image/jpeg, 95 KB (groups.io #7291)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

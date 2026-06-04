@@ -42,15 +42,17 @@
 
 ## Attachments
 
-- [Diamond-Mike-1.png](https://archive.org/download/ts2068-groupsio-attachments/b4/b4379f939353a8b8d7f7ff7d855bacdd9375d45f.png) — image/png, 9 KB (msg [3368](https://ts2068.groups.io/g/main/message/3368))
-- [Diamond-Mike-2.png](https://archive.org/download/ts2068-groupsio-attachments/dd/dd69f696a7960305bb4609c80c4568888ed94baa.png) — image/png, 16 KB (msg [3368](https://ts2068.groups.io/g/main/message/3368))
-- [Diamond-Mike-3.png](https://archive.org/download/ts2068-groupsio-attachments/f5/f531ea505beadb263b379482108361db4dbe847e.png) — image/png, 24 KB (msg [3368](https://ts2068.groups.io/g/main/message/3368))
-- [Diamond_Mike_(1985)(JRC Software)(John  Coffey)_Screenshot_01_(Adam_S](https://archive.org/download/ts2068-groupsio-attachments/a3/a3b83904ec0a80a5e2d1241112100535b1d568f3.jpg) — image/jpeg, 339 KB (msg [3381](https://ts2068.groups.io/g/main/message/3381))
-- [Diamond_Mike_(1985)(JRC Software)(John  Coffey)_Screenshot_02_(Garble](https://archive.org/download/ts2068-groupsio-attachments/75/7550cbccd5091b4659ec1e8274bcc12fa7e39de8.jpg) — image/jpeg, 449 KB (msg [3381](https://ts2068.groups.io/g/main/message/3381))
-- [Diamond_Mike_(1985)(JRC Software)(John Coffey)(TS2068).zip](https://archive.org/download/ts2068-groupsio-attachments/c4/c4fe42a1ab7ba764e4644bd96c4cd624cc4a77a5.zip) — application/x-zip-compressed, 122 KB (msg [3381](https://ts2068.groups.io/g/main/message/3381))
-- [Diamond_Mike_(1985)(JRC Software)(John  Coffey)_Screenshot_03_(Adam_S](https://archive.org/download/ts2068-groupsio-attachments/64/643d617d6d10d0249af050cf2d70a69ce5d30ed5.jpg) — image/jpeg, 273 KB (msg [3384](https://ts2068.groups.io/g/main/message/3384))
-- [Diamond_Mike_(1985)(JRC Software)(John Coffey)(Instructions).rtf](https://archive.org/download/ts2068-groupsio-attachments/d8/d8b6a4169a6d95f79f12c351d54938190c9893e4.rtf) — application/msword, 47 KB (msg [3385](https://ts2068.groups.io/g/main/message/3385))
-- [screen.jpg](https://archive.org/download/ts2068-groupsio-attachments/6e/6ec95de28bed0d79c9b20fee177c8d31f7ddd3b0.jpg) — image/jpeg, 79 KB (msg [3388](https://ts2068.groups.io/g/main/message/3388))
+View/download on the original groups.io message (group membership required).
+
+- [Diamond-Mike-1.png](https://ts2068.groups.io/g/main/message/3368) — image/png, 9 KB (groups.io #3368)
+- [Diamond-Mike-2.png](https://ts2068.groups.io/g/main/message/3368) — image/png, 16 KB (groups.io #3368)
+- [Diamond-Mike-3.png](https://ts2068.groups.io/g/main/message/3368) — image/png, 24 KB (groups.io #3368)
+- [Diamond_Mike_(1985)(JRC Software)(John  Coffey)_Screenshot_01_(Adam_S](https://ts2068.groups.io/g/main/message/3381) — image/jpeg, 339 KB (groups.io #3381)
+- [Diamond_Mike_(1985)(JRC Software)(John  Coffey)_Screenshot_02_(Garble](https://ts2068.groups.io/g/main/message/3381) — image/jpeg, 449 KB (groups.io #3381)
+- [Diamond_Mike_(1985)(JRC Software)(John Coffey)(TS2068).zip](https://ts2068.groups.io/g/main/message/3381) — application/x-zip-compressed, 122 KB (groups.io #3381)
+- [Diamond_Mike_(1985)(JRC Software)(John  Coffey)_Screenshot_03_(Adam_S](https://ts2068.groups.io/g/main/message/3384) — image/jpeg, 273 KB (groups.io #3384)
+- [Diamond_Mike_(1985)(JRC Software)(John Coffey)(Instructions).rtf](https://ts2068.groups.io/g/main/message/3385) — application/msword, 47 KB (groups.io #3385)
+- [screen.jpg](https://ts2068.groups.io/g/main/message/3388) — image/jpeg, 79 KB (groups.io #3388)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

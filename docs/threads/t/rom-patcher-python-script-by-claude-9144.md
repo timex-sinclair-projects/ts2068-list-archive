@@ -22,10 +22,12 @@
 
 ## Attachments
 
-- [patch.py](https://archive.org/download/ts2068-groupsio-attachments/58/580d1ad19f4c4c9c93063cb332687056ec50fa6d.py) — text/x-python, 37 KB (msg [9144](https://ts2068.groups.io/g/main/message/9144))
-- [bin2tap.py](https://archive.org/download/ts2068-groupsio-attachments/7e/7edd1f5f05aecf05c7823eee4ccedd773b7da4fa.py) — text/x-python, 3 KB (msg [9160](https://ts2068.groups.io/g/main/message/9160))
-- [CLAUDE.md](https://archive.org/download/ts2068-groupsio-attachments/c3/c3e07b21f9e63730dffd51a35a7487533da3da09.md) — application/octet-stream, 1 KB (msg [9160](https://ts2068.groups.io/g/main/message/9160))
-- [patch.py](https://archive.org/download/ts2068-groupsio-attachments/f5/f58923a5182ba4af6e1b84427f16dcb2ecb5a866.py) — text/x-python, 38 KB (msg [9160](https://ts2068.groups.io/g/main/message/9160))
+View/download on the original groups.io message (group membership required).
+
+- [patch.py](https://ts2068.groups.io/g/main/message/9144) — text/x-python, 37 KB (groups.io #9144)
+- [bin2tap.py](https://ts2068.groups.io/g/main/message/9160) — text/x-python, 3 KB (groups.io #9160)
+- [CLAUDE.md](https://ts2068.groups.io/g/main/message/9160) — application/octet-stream, 1 KB (groups.io #9160)
+- [patch.py](https://ts2068.groups.io/g/main/message/9160) — text/x-python, 38 KB (groups.io #9160)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

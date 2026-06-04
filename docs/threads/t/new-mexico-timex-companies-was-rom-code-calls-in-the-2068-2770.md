@@ -35,8 +35,10 @@
 
 ## Attachments
 
-- [MACHINE CODE TOPICS - 2068 BASIC ROM CALLS.docx](https://archive.org/download/ts2068-groupsio-attachments/2a/2a8c57a93a6911bfddf918823267ec29e5918296.docx) — application/vnd.openxmlformats-officedocument.wordprocessingml.document, 30 KB (msg [2786](https://ts2068.groups.io/g/main/message/2786))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [2790](https://ts2068.groups.io/g/main/message/2790))
+View/download on the original groups.io message (group membership required).
+
+- [MACHINE CODE TOPICS - 2068 BASIC ROM CALLS.docx](https://ts2068.groups.io/g/main/message/2786) — application/vnd.openxmlformats-officedocument.wordprocessingml.document, 30 KB (groups.io #2786)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/2790) — image/png, 0 KB (groups.io #2790)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

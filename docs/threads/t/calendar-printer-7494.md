@@ -15,9 +15,11 @@
 
 ## Attachments
 
-- [calprint2_1_1.tap](https://archive.org/download/ts2068-groupsio-attachments/96/96e29b977460dc19c95caaa24783d46679759424.tap) — application/x-spectrum-tap, 8 KB (msg [7494](https://ts2068.groups.io/g/main/message/7494))
-- [readme.txt](https://archive.org/download/ts2068-groupsio-attachments/22/2293ff12a6ce6bf539ea790525c1764fe6800f13.txt) — text/plain, 3 KB (msg [7494](https://ts2068.groups.io/g/main/message/7494))
-- [2025_pattern-4up.pdf](https://archive.org/download/ts2068-groupsio-attachments/aa/aa3bfe18937533fd05806097747ca73dbd9f5774.pdf) — application/pdf, 210 KB (msg [7494](https://ts2068.groups.io/g/main/message/7494))
+View/download on the original groups.io message (group membership required).
+
+- [calprint2_1_1.tap](https://ts2068.groups.io/g/main/message/7494) — application/x-spectrum-tap, 8 KB (groups.io #7494)
+- [readme.txt](https://ts2068.groups.io/g/main/message/7494) — text/plain, 3 KB (groups.io #7494)
+- [2025_pattern-4up.pdf](https://ts2068.groups.io/g/main/message/7494) — application/pdf, 210 KB (groups.io #7494)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

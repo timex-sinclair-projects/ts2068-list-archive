@@ -14,12 +14,14 @@
 
 ## Attachments
 
-- [STARS_Screenshot_Real_Timex_2068_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/81/81915d370cca234dc1d5930fd215121394bfd11f.jpg) — image/jpeg, 139 KB (msg [177](https://ts2068.groups.io/g/main/message/177))
-- [STARS_Screenshot_Real_Timex_2068_02.jpg](https://archive.org/download/ts2068-groupsio-attachments/07/07a5ba7dcdf6e42270762734b1c1bdb5b92fd564.jpg) — image/jpeg, 316 KB (msg [177](https://ts2068.groups.io/g/main/message/177))
-- [STARS_Timex_2068_Manual_Page_176.jpg](https://archive.org/download/ts2068-groupsio-attachments/e1/e13a6c0f857d329276340b89470509a0607483dd.jpg) — image/jpeg, 503 KB (msg [177](https://ts2068.groups.io/g/main/message/177))
-- [STARS_Timex_Sinclair_2068_User_Manual_Page_176.tzx](https://archive.org/download/ts2068-groupsio-attachments/4b/4b0a7544af58470c267db10fdd76a8ef2e2fc4ac.tzx) — application/octet-stream, 0 KB (msg [177](https://ts2068.groups.io/g/main/message/177))
-- [STARS_Timex_Sinclair_2068_User_Manual_Page_176_WAV.zip](https://archive.org/download/ts2068-groupsio-attachments/b4/b4ce385b663e9e9496969255969397f1d5aff835.zip) — application/x-zip-compressed, 2 KB (msg [177](https://ts2068.groups.io/g/main/message/177))
-- [STARS_Screenshot_ZEsarUX_Emulation.png](https://archive.org/download/ts2068-groupsio-attachments/0b/0b34edf9dbd770902ced555b42a85bd8b7f1bd18.png) — image/png, 12 KB (msg [177](https://ts2068.groups.io/g/main/message/177))
+View/download on the original groups.io message (group membership required).
+
+- [STARS_Screenshot_Real_Timex_2068_01.jpg](https://ts2068.groups.io/g/main/message/177) — image/jpeg, 139 KB (groups.io #177)
+- [STARS_Screenshot_Real_Timex_2068_02.jpg](https://ts2068.groups.io/g/main/message/177) — image/jpeg, 316 KB (groups.io #177)
+- [STARS_Timex_2068_Manual_Page_176.jpg](https://ts2068.groups.io/g/main/message/177) — image/jpeg, 503 KB (groups.io #177)
+- [STARS_Timex_Sinclair_2068_User_Manual_Page_176.tzx](https://ts2068.groups.io/g/main/message/177) — application/octet-stream, 0 KB (groups.io #177)
+- [STARS_Timex_Sinclair_2068_User_Manual_Page_176_WAV.zip](https://ts2068.groups.io/g/main/message/177) — application/x-zip-compressed, 2 KB (groups.io #177)
+- [STARS_Screenshot_ZEsarUX_Emulation.png](https://ts2068.groups.io/g/main/message/177) — image/png, 12 KB (groups.io #177)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

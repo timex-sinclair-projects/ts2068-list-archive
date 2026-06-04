@@ -68,25 +68,27 @@
 
 ## Attachments
 
-- [tapExtract.EEE](https://archive.org/download/ts2068-groupsio-attachments/96/964f1d5a8ebd7b8a09e81dbe6141c1938f43d4ea.EEE) — application/octet-stream, 23 KB (msg [2155](https://ts2068.groups.io/g/main/message/2155))
-- [tapExtract.EEE](https://archive.org/download/ts2068-groupsio-attachments/96/964f1d5a8ebd7b8a09e81dbe6141c1938f43d4ea.EEE) — application/octet-stream, 23 KB (msg [2158](https://ts2068.groups.io/g/main/message/2158))
-- [tapExtract.EEE](https://archive.org/download/ts2068-groupsio-attachments/96/964f1d5a8ebd7b8a09e81dbe6141c1938f43d4ea.EEE) — application/octet-stream, 23 KB (msg [2160](https://ts2068.groups.io/g/main/message/2160))
-- [tapExtract.bas](https://archive.org/download/ts2068-groupsio-attachments/d9/d99dcec9c3d291c6e57e0f2f8614ccb5a9c3bff0.bas) — application/octet-stream, 11 KB (msg [2162](https://ts2068.groups.io/g/main/message/2162))
-- [cmdLine.zip](https://archive.org/download/ts2068-groupsio-attachments/90/909ba302fd818313db283cf3c9d96a1fe26e8334.zip) — application/x-zip-compressed, 16 KB (msg [2168](https://ts2068.groups.io/g/main/message/2168))
-- [2068_Art_on_BackBit_Cart_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/00/004100dbdd78541c957ba7acaf432cbd5158f319.jpg) — image/jpeg, 636 KB (msg [2186](https://ts2068.groups.io/g/main/message/2186))
-- [2068_Art_on_BackBit_Cart_02.jpg](https://archive.org/download/ts2068-groupsio-attachments/f1/f1153a156e39624730d8bca9d79fede0ef401b71.jpg) — image/jpeg, 695 KB (msg [2186](https://ts2068.groups.io/g/main/message/2186))
-- [2068art.dck](https://archive.org/download/ts2068-groupsio-attachments/1b/1b20d6b2e1c47746faeeb81b0e3b7026f69abc51.dck) — application/octet-stream, 8 KB (msg [2186](https://ts2068.groups.io/g/main/message/2186))
-- [2068art.zip](https://archive.org/download/ts2068-groupsio-attachments/1a/1a1690a6c65b2fe3c29d177a36ed6b74da71774d.zip) — application/x-zip-compressed, 1 KB (msg [2186](https://ts2068.groups.io/g/main/message/2186))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/e9/e99f44074609ef275a48abdc26afcb9d7c605018.png) — image/png, 30 KB (msg [2196](https://ts2068.groups.io/g/main/message/2196))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/e9/e99f44074609ef275a48abdc26afcb9d7c605018.png) — image/png, 30 KB (msg [2199](https://ts2068.groups.io/g/main/message/2199))
-- [cmdLineV2.zip](https://archive.org/download/ts2068-groupsio-attachments/0d/0d2540e4d7be3f3e23570433eb121adca344b4f7.zip) — application/x-zip-compressed, 38 KB (msg [2200](https://ts2068.groups.io/g/main/message/2200))
-- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/82/82ab4412c7b4b627ce296061acad315cb7fd2fe9.jpg) — image/jpeg, 6 KB (msg [2231](https://ts2068.groups.io/g/main/message/2231))
-- [GESSO-rWP32-Cartridge.jpg](https://archive.org/download/ts2068-groupsio-attachments/31/319958e53ea5946455eeb0852b3879d1142407d5.jpg) — image/jpeg, 63 KB (msg [2231](https://ts2068.groups.io/g/main/message/2231))
-- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/82/82ab4412c7b4b627ce296061acad315cb7fd2fe9.jpg) — image/jpeg, 6 KB (msg [2231](https://ts2068.groups.io/g/main/message/2231))
-- [tapToCart.zip](https://archive.org/download/ts2068-groupsio-attachments/4d/4df3d0ee66077c26dd1898bab31aa503641bb514.zip) — application/x-zip-compressed, 21 KB (msg [2248](https://ts2068.groups.io/g/main/message/2248))
-- [tapToCart.zip](https://archive.org/download/ts2068-groupsio-attachments/6e/6ee895308627f2196f46ed96fbd124ad67a83a61.zip) — application/x-zip-compressed, 21 KB (msg [2273](https://ts2068.groups.io/g/main/message/2273))
-- [QF2_3.dck](https://archive.org/download/ts2068-groupsio-attachments/cb/cb06b03e33db5b30709b5d7b0c0b0ddfbe9698fd.dck) — application/x-spectrum-dck, 16 KB (msg [2281](https://ts2068.groups.io/g/main/message/2281))
-- [QF2_3.tap](https://archive.org/download/ts2068-groupsio-attachments/18/182cb0272c5426c3a9d1f5fcd7c340d0807a5abe.tap) — application/x-spectrum-tap, 14 KB (msg [2281](https://ts2068.groups.io/g/main/message/2281))
+View/download on the original groups.io message (group membership required).
+
+- [tapExtract.EEE](https://ts2068.groups.io/g/main/message/2155) — application/octet-stream, 23 KB (groups.io #2155)
+- [tapExtract.EEE](https://ts2068.groups.io/g/main/message/2158) — application/octet-stream, 23 KB (groups.io #2158)
+- [tapExtract.EEE](https://ts2068.groups.io/g/main/message/2160) — application/octet-stream, 23 KB (groups.io #2160)
+- [tapExtract.bas](https://ts2068.groups.io/g/main/message/2162) — application/octet-stream, 11 KB (groups.io #2162)
+- [cmdLine.zip](https://ts2068.groups.io/g/main/message/2168) — application/x-zip-compressed, 16 KB (groups.io #2168)
+- [2068_Art_on_BackBit_Cart_01.jpg](https://ts2068.groups.io/g/main/message/2186) — image/jpeg, 636 KB (groups.io #2186)
+- [2068_Art_on_BackBit_Cart_02.jpg](https://ts2068.groups.io/g/main/message/2186) — image/jpeg, 695 KB (groups.io #2186)
+- [2068art.dck](https://ts2068.groups.io/g/main/message/2186) — application/octet-stream, 8 KB (groups.io #2186)
+- [2068art.zip](https://ts2068.groups.io/g/main/message/2186) — application/x-zip-compressed, 1 KB (groups.io #2186)
+- [image.png](https://ts2068.groups.io/g/main/message/2196) — image/png, 30 KB (groups.io #2196)
+- [image.png](https://ts2068.groups.io/g/main/message/2199) — image/png, 30 KB (groups.io #2199)
+- [cmdLineV2.zip](https://ts2068.groups.io/g/main/message/2200) — application/x-zip-compressed, 38 KB (groups.io #2200)
+- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://ts2068.groups.io/g/main/message/2231) — image/jpeg, 6 KB (groups.io #2231)
+- [GESSO-rWP32-Cartridge.jpg](https://ts2068.groups.io/g/main/message/2231) — image/jpeg, 63 KB (groups.io #2231)
+- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://ts2068.groups.io/g/main/message/2231) — image/jpeg, 6 KB (groups.io #2231)
+- [tapToCart.zip](https://ts2068.groups.io/g/main/message/2248) — application/x-zip-compressed, 21 KB (groups.io #2248)
+- [tapToCart.zip](https://ts2068.groups.io/g/main/message/2273) — application/x-zip-compressed, 21 KB (groups.io #2273)
+- [QF2_3.dck](https://ts2068.groups.io/g/main/message/2281) — application/x-spectrum-dck, 16 KB (groups.io #2281)
+- [QF2_3.tap](https://ts2068.groups.io/g/main/message/2281) — application/x-spectrum-tap, 14 KB (groups.io #2281)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

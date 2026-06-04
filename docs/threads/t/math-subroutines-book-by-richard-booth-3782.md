@@ -36,24 +36,26 @@
 
 ## Attachments
 
-- [maths1.tap](https://archive.org/download/ts2068-groupsio-attachments/eb/eb95736f3d80c83002cbd950fdaacd8d6b2f4112.tap) — application/octet-stream, 13 KB (msg [3783](https://ts2068.groups.io/g/main/message/3783))
-- [maths1.wav](https://archive.org/download/ts2068-groupsio-attachments/83/832dfd3cdda044572c27dfcef5554779e19a0bfd.wav) — audio/wav, 6818 KB (msg [3783](https://ts2068.groups.io/g/main/message/3783))
-- [maths2.TAP](https://archive.org/download/ts2068-groupsio-attachments/5f/5f7124117ce72ea9d19627de97f73722b31dbf21.TAP) — application/octet-stream, 13 KB (msg [3786](https://ts2068.groups.io/g/main/message/3786))
-- [952004805_Screenshot2023-06-01at7_13_54PM.png.744ee632ef45e0033551c33b](https://archive.org/download/ts2068-groupsio-attachments/7e/7ea4106e215d1987f7f4a6d2cca3fa58470ee85d.png) — image/png, 587 KB (msg [3799](https://ts2068.groups.io/g/main/message/3799))
-- [Page_032.png](https://archive.org/download/ts2068-groupsio-attachments/a2/a27ea6cefd1050e304a1c41efb3def5e28e732a5.png) — image/png, 12 KB (msg [3809](https://ts2068.groups.io/g/main/message/3809))
-- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_01_(01-Plot_Entry](https://archive.org/download/ts2068-groupsio-attachments/0a/0a53dc81636565f9782334a4b57f98f125957fd0.png) — image/png, 13 KB (msg [3819](https://ts2068.groups.io/g/main/message/3819))
-- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_01_(02-Finished_P](https://archive.org/download/ts2068-groupsio-attachments/23/2331d2cb2a83d84f06dc1e428fab058a62c2e3eb.png) — image/png, 12 KB (msg [3819](https://ts2068.groups.io/g/main/message/3819))
-- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_02_(01-Plot_Entry](https://archive.org/download/ts2068-groupsio-attachments/27/2774f7f0f142535436dd4e14e863f5380969e846.png) — image/png, 13 KB (msg [3819](https://ts2068.groups.io/g/main/message/3819))
-- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_02_(02-Finished_P](https://archive.org/download/ts2068-groupsio-attachments/a3/a3e25d15a9c756ae5082e523d6753c4f8bfd39d6.png) — image/png, 13 KB (msg [3819](https://ts2068.groups.io/g/main/message/3819))
-- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_03_(01-Plot_Entry](https://archive.org/download/ts2068-groupsio-attachments/7e/7e0a7abd432cd1a05baf59c1d1ffeb5b02d81690.png) — image/png, 13 KB (msg [3819](https://ts2068.groups.io/g/main/message/3819))
-- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_03_(02-Finished_P](https://archive.org/download/ts2068-groupsio-attachments/d9/d909c36f2f95a82dedfac333ea01c4cfad90072b.png) — image/png, 13 KB (msg [3819](https://ts2068.groups.io/g/main/message/3819))
-- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_04_(01-Plot_Entry](https://archive.org/download/ts2068-groupsio-attachments/6f/6f943d488e1aec3790011345e0f8110778085a2f.png) — image/png, 13 KB (msg [3819](https://ts2068.groups.io/g/main/message/3819))
-- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_04_(02-Finished_P](https://archive.org/download/ts2068-groupsio-attachments/2c/2c5e50bc017da4de2cfd1d639cac861e0896f939.png) — image/png, 13 KB (msg [3819](https://ts2068.groups.io/g/main/message/3819))
-- [math-c.zip](https://archive.org/download/ts2068-groupsio-attachments/0c/0ce7e4a25df87501f5615f9e8bdddce6dcd12344.zip) — application/x-zip-compressed, 10 KB (msg [3824](https://ts2068.groups.io/g/main/message/3824))
-- [screen1.jpg](https://archive.org/download/ts2068-groupsio-attachments/3f/3f6e310262f78993928bd841bd139528bd49c5f9.jpg) — image/jpeg, 42 KB (msg [3867](https://ts2068.groups.io/g/main/message/3867))
-- [screen2.jpg](https://archive.org/download/ts2068-groupsio-attachments/65/656f933fdbb1ec4b6fac15890b2533f56e4fc645.jpg) — image/jpeg, 56 KB (msg [3867](https://ts2068.groups.io/g/main/message/3867))
-- [TimeDesigns.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ac/acf57f7ef47a7e19f131948422769868ab62944a.jpeg) — image/jpeg, 12 KB (msg [3873](https://ts2068.groups.io/g/main/message/3873))
-- [TimeDesigns.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ac/acf57f7ef47a7e19f131948422769868ab62944a.jpeg) — image/jpeg, 12 KB (msg [3874](https://ts2068.groups.io/g/main/message/3874))
+View/download on the original groups.io message (group membership required).
+
+- [maths1.tap](https://ts2068.groups.io/g/main/message/3783) — application/octet-stream, 13 KB (groups.io #3783)
+- [maths1.wav](https://ts2068.groups.io/g/main/message/3783) — audio/wav, 6818 KB (groups.io #3783)
+- [maths2.TAP](https://ts2068.groups.io/g/main/message/3786) — application/octet-stream, 13 KB (groups.io #3786)
+- [952004805_Screenshot2023-06-01at7_13_54PM.png.744ee632ef45e0033551c33b](https://ts2068.groups.io/g/main/message/3799) — image/png, 587 KB (groups.io #3799)
+- [Page_032.png](https://ts2068.groups.io/g/main/message/3809) — image/png, 12 KB (groups.io #3809)
+- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_01_(01-Plot_Entry](https://ts2068.groups.io/g/main/message/3819) — image/png, 13 KB (groups.io #3819)
+- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_01_(02-Finished_P](https://ts2068.groups.io/g/main/message/3819) — image/png, 12 KB (groups.io #3819)
+- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_02_(01-Plot_Entry](https://ts2068.groups.io/g/main/message/3819) — image/png, 13 KB (groups.io #3819)
+- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_02_(02-Finished_P](https://ts2068.groups.io/g/main/message/3819) — image/png, 13 KB (groups.io #3819)
+- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_03_(01-Plot_Entry](https://ts2068.groups.io/g/main/message/3819) — image/png, 13 KB (groups.io #3819)
+- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_03_(02-Finished_P](https://ts2068.groups.io/g/main/message/3819) — image/png, 13 KB (groups.io #3819)
+- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_04_(01-Plot_Entry](https://ts2068.groups.io/g/main/message/3819) — image/png, 13 KB (groups.io #3819)
+- [Demonstration_2-4_Plot_Curves_from_Table_2-1_Problem_04_(02-Finished_P](https://ts2068.groups.io/g/main/message/3819) — image/png, 13 KB (groups.io #3819)
+- [math-c.zip](https://ts2068.groups.io/g/main/message/3824) — application/x-zip-compressed, 10 KB (groups.io #3824)
+- [screen1.jpg](https://ts2068.groups.io/g/main/message/3867) — image/jpeg, 42 KB (groups.io #3867)
+- [screen2.jpg](https://ts2068.groups.io/g/main/message/3867) — image/jpeg, 56 KB (groups.io #3867)
+- [TimeDesigns.jpeg](https://ts2068.groups.io/g/main/message/3873) — image/jpeg, 12 KB (groups.io #3873)
+- [TimeDesigns.jpeg](https://ts2068.groups.io/g/main/message/3874) — image/jpeg, 12 KB (groups.io #3874)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [Tape-Recorder_Size_Comparison.jpg](https://archive.org/download/ts2068-groupsio-attachments/25/250d19a66a6a00e41f6d9a444793f92b1d60d919.jpg) — image/jpeg, 53 KB (msg [1124](https://ts2068.groups.io/g/main/message/1124))
+View/download on the original groups.io message (group membership required).
+
+- [Tape-Recorder_Size_Comparison.jpg](https://ts2068.groups.io/g/main/message/1124) — image/jpeg, 53 KB (groups.io #1124)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

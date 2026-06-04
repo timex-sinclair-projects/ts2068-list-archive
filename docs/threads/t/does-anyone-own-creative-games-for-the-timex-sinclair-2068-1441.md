@@ -32,15 +32,17 @@
 
 ## Attachments
 
-- [Creative_Games_for_the_TS_2068_000-Cover-Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/9f/9f754f43a0840a360e01875da1a1d0de0407ef24.jpg) — image/jpeg, 1142 KB (msg [1441](https://ts2068.groups.io/g/main/message/1441))
-- [Creative_Games_for_the_TS_2068_000-Cover-Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/9f/9f754f43a0840a360e01875da1a1d0de0407ef24.jpg) — image/jpeg, 1142 KB (msg [1441](https://ts2068.groups.io/g/main/message/1441))
-- [Creative_Games_for_the_TS_2068_000-Cover-Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/14/14f5bc6f3edfe63427d7226cd4e5403aee9d56f1.jpg) — image/jpeg, 1145 KB (msg [1442](https://ts2068.groups.io/g/main/message/1442))
-- [1982-CreativeGamesForTheTimexSinclair2068-Maunder.pdf](https://archive.org/download/ts2068-groupsio-attachments/62/62108569123b00f02c3af9f63d5be3693c194fbd.pdf) — application/pdf, 4483 KB (msg [1460](https://ts2068.groups.io/g/main/message/1460))
-- [Creative_Games_for_the_TS_2068.txt](https://archive.org/download/ts2068-groupsio-attachments/2a/2a984092cfa7ec5d8ab2377a4c9273866c595768.txt) — text/plain, 3 KB (msg [1463](https://ts2068.groups.io/g/main/message/1463))
-- [Creative_Games_for_the_TS_2068_000-Cover-Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/9f/9f754f43a0840a360e01875da1a1d0de0407ef24.jpg) — image/jpeg, 1142 KB (msg [1463](https://ts2068.groups.io/g/main/message/1463))
-- [Creative_Games_for_the_TS_2068-176x300.jpg](https://archive.org/download/ts2068-groupsio-attachments/05/05a0748e1fd604851a66d76dc8f7c04536c6b33f.jpg) — image/jpeg, 60 KB (msg [1463](https://ts2068.groups.io/g/main/message/1463))
-- [PDS_8000_Development_System_1980_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/95/95294eba62cb6deb729b892ee3b7cf14661e55f9.jpg) — image/jpeg, 715 KB (msg [1470](https://ts2068.groups.io/g/main/message/1470))
-- [PDS_8000_Development_System_1980_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/6a/6a500afb5b6dbdb6ea86317424f6b06a9cb49142.jpg) — image/jpeg, 21 KB (msg [1471](https://ts2068.groups.io/g/main/message/1471))
+View/download on the original groups.io message (group membership required).
+
+- [Creative_Games_for_the_TS_2068_000-Cover-Cropped.jpg](https://ts2068.groups.io/g/main/message/1441) — image/jpeg, 1142 KB (groups.io #1441)
+- [Creative_Games_for_the_TS_2068_000-Cover-Cropped.jpg](https://ts2068.groups.io/g/main/message/1441) — image/jpeg, 1142 KB (groups.io #1441)
+- [Creative_Games_for_the_TS_2068_000-Cover-Cropped.jpg](https://ts2068.groups.io/g/main/message/1442) — image/jpeg, 1145 KB (groups.io #1442)
+- [1982-CreativeGamesForTheTimexSinclair2068-Maunder.pdf](https://ts2068.groups.io/g/main/message/1460) — application/pdf, 4483 KB (groups.io #1460)
+- [Creative_Games_for_the_TS_2068.txt](https://ts2068.groups.io/g/main/message/1463) — text/plain, 3 KB (groups.io #1463)
+- [Creative_Games_for_the_TS_2068_000-Cover-Cropped.jpg](https://ts2068.groups.io/g/main/message/1463) — image/jpeg, 1142 KB (groups.io #1463)
+- [Creative_Games_for_the_TS_2068-176x300.jpg](https://ts2068.groups.io/g/main/message/1463) — image/jpeg, 60 KB (groups.io #1463)
+- [PDS_8000_Development_System_1980_01.jpg](https://ts2068.groups.io/g/main/message/1470) — image/jpeg, 715 KB (groups.io #1470)
+- [PDS_8000_Development_System_1980_01.jpg](https://ts2068.groups.io/g/main/message/1471) — image/jpeg, 21 KB (groups.io #1471)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

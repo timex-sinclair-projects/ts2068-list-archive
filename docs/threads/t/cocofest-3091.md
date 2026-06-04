@@ -21,8 +21,10 @@
 
 ## Attachments
 
-- [CoCoFESTSinclairTable.jpg](https://archive.org/download/ts2068-groupsio-attachments/69/695d4305b2f08a67923f0ec2c01e9f7e7524d12c.jpg) — image/jpeg, 1674 KB (msg [3328](https://ts2068.groups.io/g/main/message/3328))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [3331](https://ts2068.groups.io/g/main/message/3331))
+View/download on the original groups.io message (group membership required).
+
+- [CoCoFESTSinclairTable.jpg](https://ts2068.groups.io/g/main/message/3328) — image/jpeg, 1674 KB (groups.io #3328)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/3331) — image/png, 0 KB (groups.io #3331)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

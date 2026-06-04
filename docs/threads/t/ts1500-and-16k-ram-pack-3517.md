@@ -21,10 +21,12 @@
 
 ## Attachments
 
-- [Syntax v4n11_0013.jpg](https://archive.org/download/ts2068-groupsio-attachments/13/138139ab9ca37ee4a528e917f9cac77e42c6252d.jpg) — image/jpeg, 595 KB (msg [3521](https://ts2068.groups.io/g/main/message/3521))
-- [Sync Volume 4 Number 2_0057.jpg](https://archive.org/download/ts2068-groupsio-attachments/7c/7c3fbdf09941ab5f02f8593c241a78979e832211.jpg) — image/jpeg, 287 KB (msg [3521](https://ts2068.groups.io/g/main/message/3521))
-- [Sync Volume 4 Number 2_0058.jpg](https://archive.org/download/ts2068-groupsio-attachments/b7/b73258e0f5d2bfb78371897959af2f80f66670dc.jpg) — image/jpeg, 346 KB (msg [3521](https://ts2068.groups.io/g/main/message/3521))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [3523](https://ts2068.groups.io/g/main/message/3523))
+View/download on the original groups.io message (group membership required).
+
+- [Syntax v4n11_0013.jpg](https://ts2068.groups.io/g/main/message/3521) — image/jpeg, 595 KB (groups.io #3521)
+- [Sync Volume 4 Number 2_0057.jpg](https://ts2068.groups.io/g/main/message/3521) — image/jpeg, 287 KB (groups.io #3521)
+- [Sync Volume 4 Number 2_0058.jpg](https://ts2068.groups.io/g/main/message/3521) — image/jpeg, 346 KB (groups.io #3521)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/3523) — image/png, 0 KB (groups.io #3523)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

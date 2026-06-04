@@ -47,25 +47,27 @@
 
 ## Attachments
 
-- [fireplace.tap](https://archive.org/download/ts2068-groupsio-attachments/8a/8a009e767978f6cb756a12a4f872431d21e60ccb.tap) — application/octet-stream, 2 KB (msg [5238](https://ts2068.groups.io/g/main/message/5238))
-- [fireplace.png](https://archive.org/download/ts2068-groupsio-attachments/0e/0e0cc31ceb5cd173de731064d9aef5a97d4347ae.png) — image/png, 3 KB (msg [5239](https://ts2068.groups.io/g/main/message/5239))
-- [xmasmusic.tap](https://archive.org/download/ts2068-groupsio-attachments/7b/7bee1459978b54609f79b2a729c034de3b15f90c.tap) — application/octet-stream, 4 KB (msg [5241](https://ts2068.groups.io/g/main/message/5241))
-- [fireplace_RG.tap](https://archive.org/download/ts2068-groupsio-attachments/85/851b4f64609bcaf0ceb520cf1b5cf6f0397f0b3e.tap) — application/x-spectrum-tap, 2 KB (msg [5243](https://ts2068.groups.io/g/main/message/5243))
-- [SLED2.tap](https://archive.org/download/ts2068-groupsio-attachments/84/8411641d7949f10285fe06e9fccd98e634e86580.tap) — application/x-spectrum-tap, 2 KB (msg [5245](https://ts2068.groups.io/g/main/message/5245))
-- [SLED.png](https://archive.org/download/ts2068-groupsio-attachments/2c/2c49d81389532afe5275377ced50853441cd6880.png) — image/png, 3 KB (msg [5245](https://ts2068.groups.io/g/main/message/5245))
-- [xmasmusic_(Screenshot)_01.png](https://archive.org/download/ts2068-groupsio-attachments/9c/9ccd6d1233ad16c2ac7653f956d0257cd6dd9465.png) — image/png, 2 KB (msg [5250](https://ts2068.groups.io/g/main/message/5250))
-- [42774767-e406-4413-be40-a724782b1ac5.gif](https://archive.org/download/ts2068-groupsio-attachments/08/08e1aab0f5228bb2906d5e27b8608ee8b5b73e47.gif) — image/gif, 25 KB (msg [5263](https://ts2068.groups.io/g/main/message/5263))
-- [42774767-e406-4413-be40-a724782b1ac5.gif](https://archive.org/download/ts2068-groupsio-attachments/08/08e1aab0f5228bb2906d5e27b8608ee8b5b73e47.gif) — image/gif, 25 KB (msg [5264](https://ts2068.groups.io/g/main/message/5264))
-- [Koledy2023TC_en_(Running_on_Real_TS2068)_01.png](https://archive.org/download/ts2068-groupsio-attachments/43/4382b9db607cda8d72dd08ab3f34ea0360fa6972.png) — image/png, 3763 KB (msg [5266](https://ts2068.groups.io/g/main/message/5266))
-- [Koledy2023TC_en_(Running_on_Real_TS2068)_02.png](https://archive.org/download/ts2068-groupsio-attachments/82/82c9532519004b3a0cf8a2597ff6a7671a8646c5.png) — image/png, 4169 KB (msg [5266](https://ts2068.groups.io/g/main/message/5266))
-- [MarryChristmas.png](https://archive.org/download/ts2068-groupsio-attachments/e1/e1b5848db0054ec98da2622402d1a433ef9b5462.png) — image/png, 23 KB (msg [5271](https://ts2068.groups.io/g/main/message/5271))
-- [MerryChristmas.sh.txt](https://archive.org/download/ts2068-groupsio-attachments/b1/b1b39724d701eb903c6f06268350441143c4bd4c.txt) — text/plain, 0 KB (msg [5271](https://ts2068.groups.io/g/main/message/5271))
-- [HappyFestivus.sh](https://archive.org/download/ts2068-groupsio-attachments/21/216ca5dd74a246c4ef10c4d066d3ebde8025c22c.sh) — text/x-sh, 0 KB (msg [5283](https://ts2068.groups.io/g/main/message/5283))
-- [HappyFestivus.sh](https://archive.org/download/ts2068-groupsio-attachments/21/216ca5dd74a246c4ef10c4d066d3ebde8025c22c.sh) — text/plain, 0 KB (msg [5283](https://ts2068.groups.io/g/main/message/5283))
-- [MarryChristmas.sh](https://archive.org/download/ts2068-groupsio-attachments/0a/0a2529d65ed786192294d5aebe4e9190a6a69be0.sh) — text/x-sh, 0 KB (msg [5283](https://ts2068.groups.io/g/main/message/5283))
-- [MarryChristmas.sh](https://archive.org/download/ts2068-groupsio-attachments/0a/0a2529d65ed786192294d5aebe4e9190a6a69be0.sh) — text/plain, 0 KB (msg [5283](https://ts2068.groups.io/g/main/message/5283))
-- [Koledy2023-2-crt.png](https://archive.org/download/ts2068-groupsio-attachments/12/12901a080896531b235cdd6979792836a5320a04.png) — image/png, 35 KB (msg [5334](https://ts2068.groups.io/g/main/message/5334))
-- [Koledy2023-2-lcd.png](https://archive.org/download/ts2068-groupsio-attachments/fe/fe5caa57e926cd13695debf4ea572b4b80760f16.png) — image/png, 10 KB (msg [5334](https://ts2068.groups.io/g/main/message/5334))
+View/download on the original groups.io message (group membership required).
+
+- [fireplace.tap](https://ts2068.groups.io/g/main/message/5238) — application/octet-stream, 2 KB (groups.io #5238)
+- [fireplace.png](https://ts2068.groups.io/g/main/message/5239) — image/png, 3 KB (groups.io #5239)
+- [xmasmusic.tap](https://ts2068.groups.io/g/main/message/5241) — application/octet-stream, 4 KB (groups.io #5241)
+- [fireplace_RG.tap](https://ts2068.groups.io/g/main/message/5243) — application/x-spectrum-tap, 2 KB (groups.io #5243)
+- [SLED2.tap](https://ts2068.groups.io/g/main/message/5245) — application/x-spectrum-tap, 2 KB (groups.io #5245)
+- [SLED.png](https://ts2068.groups.io/g/main/message/5245) — image/png, 3 KB (groups.io #5245)
+- [xmasmusic_(Screenshot)_01.png](https://ts2068.groups.io/g/main/message/5250) — image/png, 2 KB (groups.io #5250)
+- [42774767-e406-4413-be40-a724782b1ac5.gif](https://ts2068.groups.io/g/main/message/5263) — image/gif, 25 KB (groups.io #5263)
+- [42774767-e406-4413-be40-a724782b1ac5.gif](https://ts2068.groups.io/g/main/message/5264) — image/gif, 25 KB (groups.io #5264)
+- [Koledy2023TC_en_(Running_on_Real_TS2068)_01.png](https://ts2068.groups.io/g/main/message/5266) — image/png, 3763 KB (groups.io #5266)
+- [Koledy2023TC_en_(Running_on_Real_TS2068)_02.png](https://ts2068.groups.io/g/main/message/5266) — image/png, 4169 KB (groups.io #5266)
+- [MarryChristmas.png](https://ts2068.groups.io/g/main/message/5271) — image/png, 23 KB (groups.io #5271)
+- [MerryChristmas.sh.txt](https://ts2068.groups.io/g/main/message/5271) — text/plain, 0 KB (groups.io #5271)
+- [HappyFestivus.sh](https://ts2068.groups.io/g/main/message/5283) — text/x-sh, 0 KB (groups.io #5283)
+- [HappyFestivus.sh](https://ts2068.groups.io/g/main/message/5283) — text/plain, 0 KB (groups.io #5283)
+- [MarryChristmas.sh](https://ts2068.groups.io/g/main/message/5283) — text/x-sh, 0 KB (groups.io #5283)
+- [MarryChristmas.sh](https://ts2068.groups.io/g/main/message/5283) — text/plain, 0 KB (groups.io #5283)
+- [Koledy2023-2-crt.png](https://ts2068.groups.io/g/main/message/5334) — image/png, 35 KB (groups.io #5334)
+- [Koledy2023-2-lcd.png](https://ts2068.groups.io/g/main/message/5334) — image/png, 10 KB (groups.io #5334)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

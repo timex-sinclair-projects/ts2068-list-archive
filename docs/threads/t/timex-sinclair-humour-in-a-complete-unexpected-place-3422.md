@@ -16,6 +16,8 @@
 
 ## Attachments
 
-- [Screenshot from 2023-05-08 08-25-43.png](https://archive.org/download/ts2068-groupsio-attachments/02/0266d53c38cce7121ae77e2d6662610ba69cbf6b.png) — image/png, 24 KB (msg [3422](https://ts2068.groups.io/g/main/message/3422))
+View/download on the original groups.io message (group membership required).
+
+- [Screenshot from 2023-05-08 08-25-43.png](https://ts2068.groups.io/g/main/message/3422) — image/png, 24 KB (groups.io #3422)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

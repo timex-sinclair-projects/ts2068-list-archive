@@ -62,18 +62,20 @@
 
 ## Attachments
 
-- [1698138648573blob.jpg](https://archive.org/download/ts2068-groupsio-attachments/69/69e6f941c56b4c8d66499761a6bd99f6cc8e9abf.jpg) — image/png, 2032 KB (msg [4525](https://ts2068.groups.io/g/main/message/4525))
-- [TS-2068-MD-VARS-STD.pdf](https://archive.org/download/ts2068-groupsio-attachments/98/982c33d579035571ca82d61e3c8ed8f83db5c850.pdf) — application/pdf, 120 KB (msg [4525](https://ts2068.groups.io/g/main/message/4525))
-- [1698138648573blob.jpg](https://archive.org/download/ts2068-groupsio-attachments/69/69e6f941c56b4c8d66499761a6bd99f6cc8e9abf.jpg) — image/jpeg, 2032 KB (msg [4527](https://ts2068.groups.io/g/main/message/4527))
-- [col64.bas](https://archive.org/download/ts2068-groupsio-attachments/ca/ca10196ce4e78b46954315f703f74090e5341b8e.bas) — text/plain, 0 KB (msg [5016](https://ts2068.groups.io/g/main/message/5016))
-- [col64.tap](https://archive.org/download/ts2068-groupsio-attachments/89/8913594d3f280d461d3a28eed0eb102c3519061b.tap) — application/x-spectrum-tap, 0 KB (msg [5016](https://ts2068.groups.io/g/main/message/5016))
-- [trianglesinclairusersgroup.jpeg](https://archive.org/download/ts2068-groupsio-attachments/8b/8b4631c4328e04e64b9937c06239fd127023d305.jpeg) — image/jpeg, 21 KB (msg [5027](https://ts2068.groups.io/g/main/message/5027))
-- [trianglesinclairusersgroup.jpeg](https://archive.org/download/ts2068-groupsio-attachments/8b/8b4631c4328e04e64b9937c06239fd127023d305.jpeg) — image/jpeg, 21 KB (msg [5029](https://ts2068.groups.io/g/main/message/5029))
-- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/82/82ab4412c7b4b627ce296061acad315cb7fd2fe9.jpg) — image/jpeg, 6 KB (msg [5031](https://ts2068.groups.io/g/main/message/5031))
-- [Zebra-OS-64-Utilities.jpg](https://archive.org/download/ts2068-groupsio-attachments/b7/b791e6087f8e13145241df3dfd5ce34ae2ee5d09.jpg) — image/jpeg, 118 KB (msg [5036](https://ts2068.groups.io/g/main/message/5036))
-- [OS-64 Utilities _1_1986__Zebra Systems__TS2068__US__Program_ - OPTBOLD](https://archive.org/download/ts2068-groupsio-attachments/e0/e01b4197e1fc439a3c73cb775fec9f7ae8c14876.png) — image/png, 8 KB (msg [5037](https://ts2068.groups.io/g/main/message/5037))
-- [OS-64 Utilities _1_1986__Zebra Systems__TS2068__US__Program_ - OPTBOLD](https://archive.org/download/ts2068-groupsio-attachments/b9/b9367df0b3e6a0397d3aa19022ec2f6c021902a1.png) — image/png, 7 KB (msg [5037](https://ts2068.groups.io/g/main/message/5037))
-- [zebrasystems.jpeg](https://archive.org/download/ts2068-groupsio-attachments/0b/0bad05bd9af0443dfc81f4781d5817ff13df1c0b.jpeg) — image/jpeg, 8 KB (msg [5043](https://ts2068.groups.io/g/main/message/5043))
+View/download on the original groups.io message (group membership required).
+
+- [1698138648573blob.jpg](https://ts2068.groups.io/g/main/message/4525) — image/png, 2032 KB (groups.io #4525)
+- [TS-2068-MD-VARS-STD.pdf](https://ts2068.groups.io/g/main/message/4525) — application/pdf, 120 KB (groups.io #4525)
+- [1698138648573blob.jpg](https://ts2068.groups.io/g/main/message/4527) — image/jpeg, 2032 KB (groups.io #4527)
+- [col64.bas](https://ts2068.groups.io/g/main/message/5016) — text/plain, 0 KB (groups.io #5016)
+- [col64.tap](https://ts2068.groups.io/g/main/message/5016) — application/x-spectrum-tap, 0 KB (groups.io #5016)
+- [trianglesinclairusersgroup.jpeg](https://ts2068.groups.io/g/main/message/5027) — image/jpeg, 21 KB (groups.io #5027)
+- [trianglesinclairusersgroup.jpeg](https://ts2068.groups.io/g/main/message/5029) — image/jpeg, 21 KB (groups.io #5029)
+- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://ts2068.groups.io/g/main/message/5031) — image/jpeg, 6 KB (groups.io #5031)
+- [Zebra-OS-64-Utilities.jpg](https://ts2068.groups.io/g/main/message/5036) — image/jpeg, 118 KB (groups.io #5036)
+- [OS-64 Utilities _1_1986__Zebra Systems__TS2068__US__Program_ - OPTBOLD](https://ts2068.groups.io/g/main/message/5037) — image/png, 8 KB (groups.io #5037)
+- [OS-64 Utilities _1_1986__Zebra Systems__TS2068__US__Program_ - OPTBOLD](https://ts2068.groups.io/g/main/message/5037) — image/png, 7 KB (groups.io #5037)
+- [zebrasystems.jpeg](https://ts2068.groups.io/g/main/message/5043) — image/jpeg, 8 KB (groups.io #5043)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

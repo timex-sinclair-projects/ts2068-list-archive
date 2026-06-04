@@ -36,7 +36,9 @@
 
 ## Attachments
 
-- [05Dyw52olJKrbBCbDjRdSaj-1.fit_lim.size_1200x630.v1569492910.jpg](https://archive.org/download/ts2068-groupsio-attachments/cc/cce10ddd69c59832f3e8c59947229e9086aaf2ef.jpg) — image/jpeg, 103 KB (msg [5360](https://ts2068.groups.io/g/main/message/5360))
+View/download on the original groups.io message (group membership required).
+
+- [05Dyw52olJKrbBCbDjRdSaj-1.fit_lim.size_1200x630.v1569492910.jpg](https://ts2068.groups.io/g/main/message/5360) — image/jpeg, 103 KB (groups.io #5360)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

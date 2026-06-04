@@ -20,7 +20,9 @@
 
 ## Attachments
 
-- [20241216_195945.jpg](https://archive.org/download/ts2068-groupsio-attachments/4a/4a59c1b11a01d00ca9376ca5873efd9e298f9966.jpg) — image/jpeg, 4438 KB (msg [7518](https://ts2068.groups.io/g/main/message/7518))
+View/download on the original groups.io message (group membership required).
+
+- [20241216_195945.jpg](https://ts2068.groups.io/g/main/message/7518) — image/jpeg, 4438 KB (groups.io #7518)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

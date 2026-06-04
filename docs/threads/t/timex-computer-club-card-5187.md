@@ -20,9 +20,11 @@
 
 ## Attachments
 
-- [timex-computer-club-back.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ab/ab1415f229d7c987775c119f9e49cbc951a174d9.jpeg) — image/jpeg, 158 KB (msg [5187](https://ts2068.groups.io/g/main/message/5187))
-- [timex-computer-club-front.jpeg](https://archive.org/download/ts2068-groupsio-attachments/8c/8c8f0f5f300758217edf294464ba65496d26cae5.jpeg) — image/jpeg, 142 KB (msg [5187](https://ts2068.groups.io/g/main/message/5187))
-- [richard-mesic-receipt.jpeg](https://archive.org/download/ts2068-groupsio-attachments/e7/e76a944801f68177e20af09acb823e102d03e4ba.jpeg) — image/jpeg, 201 KB (msg [5187](https://ts2068.groups.io/g/main/message/5187))
+View/download on the original groups.io message (group membership required).
+
+- [timex-computer-club-back.jpeg](https://ts2068.groups.io/g/main/message/5187) — image/jpeg, 158 KB (groups.io #5187)
+- [timex-computer-club-front.jpeg](https://ts2068.groups.io/g/main/message/5187) — image/jpeg, 142 KB (groups.io #5187)
+- [richard-mesic-receipt.jpeg](https://ts2068.groups.io/g/main/message/5187) — image/jpeg, 201 KB (groups.io #5187)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

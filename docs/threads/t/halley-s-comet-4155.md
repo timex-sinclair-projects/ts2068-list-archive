@@ -19,8 +19,10 @@
 
 ## Attachments
 
-- [halley.bas](https://archive.org/download/ts2068-groupsio-attachments/1c/1cddb02f8201c870ec006a5051fcf5df6d145e37.bas) — text/plain, 0 KB (msg [4161](https://ts2068.groups.io/g/main/message/4161))
-- [halley.tap](https://archive.org/download/ts2068-groupsio-attachments/28/28b72fbfd9d253a1ffc9a91b30884f4b1f8cdabc.tap) — application/x-spectrum-tap, 0 KB (msg [4161](https://ts2068.groups.io/g/main/message/4161))
+View/download on the original groups.io message (group membership required).
+
+- [halley.bas](https://ts2068.groups.io/g/main/message/4161) — text/plain, 0 KB (groups.io #4161)
+- [halley.tap](https://ts2068.groups.io/g/main/message/4161) — application/x-spectrum-tap, 0 KB (groups.io #4161)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

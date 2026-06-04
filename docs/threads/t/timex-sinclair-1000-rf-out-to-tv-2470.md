@@ -23,9 +23,11 @@
 
 ## Attachments
 
-- [Connect a Monitor to the TS1000.pdf](https://archive.org/download/ts2068-groupsio-attachments/cc/cc9bbb704bac49e1e89b44f7117d518754cd4b7a.pdf) — application/pdf, 703 KB (msg [2529](https://ts2068.groups.io/g/main/message/2529))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/c5/c5dd5c3e7102d49fd6b5f88b0ca9f60befbc23be.png) — image/png, 230 KB (msg [2530](https://ts2068.groups.io/g/main/message/2530))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/c5/c5dd5c3e7102d49fd6b5f88b0ca9f60befbc23be.png) — image/png, 230 KB (msg [2535](https://ts2068.groups.io/g/main/message/2535))
+View/download on the original groups.io message (group membership required).
+
+- [Connect a Monitor to the TS1000.pdf](https://ts2068.groups.io/g/main/message/2529) — application/pdf, 703 KB (groups.io #2529)
+- [image.png](https://ts2068.groups.io/g/main/message/2530) — image/png, 230 KB (groups.io #2530)
+- [image.png](https://ts2068.groups.io/g/main/message/2535) — image/png, 230 KB (groups.io #2535)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

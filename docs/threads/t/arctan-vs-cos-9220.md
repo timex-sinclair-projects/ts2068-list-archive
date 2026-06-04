@@ -18,8 +18,10 @@
 
 ## Attachments
 
-- [cropped-580px-Timex_Sinclair_1000_Top-300x300.jpg](https://archive.org/download/ts2068-groupsio-attachments/fe/fe391ed7d7662cb697c05f38378c2ac3e7cfccf8.jpg) — image/jpeg, 15 KB (msg [9222](https://ts2068.groups.io/g/main/message/9222))
-- [cropped-580px-Timex_Sinclair_1000_Top-300x300.jpg](https://archive.org/download/ts2068-groupsio-attachments/fe/fe391ed7d7662cb697c05f38378c2ac3e7cfccf8.jpg) — image/jpeg, 15 KB (msg [9223](https://ts2068.groups.io/g/main/message/9223))
+View/download on the original groups.io message (group membership required).
+
+- [cropped-580px-Timex_Sinclair_1000_Top-300x300.jpg](https://ts2068.groups.io/g/main/message/9222) — image/jpeg, 15 KB (groups.io #9222)
+- [cropped-580px-Timex_Sinclair_1000_Top-300x300.jpg](https://ts2068.groups.io/g/main/message/9223) — image/jpeg, 15 KB (groups.io #9223)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

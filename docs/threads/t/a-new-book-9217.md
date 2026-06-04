@@ -31,11 +31,13 @@
 
 ## Attachments
 
-- [inline.0.part](https://archive.org/download/ts2068-groupsio-attachments/af/afab7be84833918264721531ae08ee755ee7410f.part) — image/png, 7 KB (msg [9217](https://ts2068.groups.io/g/main/message/9217))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/a6/a6c59449587dbafe4330c26c003a6561ffe3fc8e.png) — image/png, 23 KB (msg [9242](https://ts2068.groups.io/g/main/message/9242))
-- [MCSPRITE.TAP](https://archive.org/download/ts2068-groupsio-attachments/53/5385465f728417f4cf9b07e14dca3d690ae30881.TAP) — application/octet-stream, 1 KB (msg [9242](https://ts2068.groups.io/g/main/message/9242))
-- [TS2068-Disk-Explorer.png](https://archive.org/download/ts2068-groupsio-attachments/86/8672165dc16da31eab5aee36c9de581c0739ae5f.png) — image/png, 157 KB (msg [9245](https://ts2068.groups.io/g/main/message/9245))
-- [sprite_bin.tap](https://archive.org/download/ts2068-groupsio-attachments/e9/e976991cff7db8bca81a092ace3424773ec3b2e9.tap) — image/vnd.tencent.tap, 2 KB (msg [9254](https://ts2068.groups.io/g/main/message/9254))
+View/download on the original groups.io message (group membership required).
+
+- [inline.0.part](https://ts2068.groups.io/g/main/message/9217) — image/png, 7 KB (groups.io #9217)
+- [image.png](https://ts2068.groups.io/g/main/message/9242) — image/png, 23 KB (groups.io #9242)
+- [MCSPRITE.TAP](https://ts2068.groups.io/g/main/message/9242) — application/octet-stream, 1 KB (groups.io #9242)
+- [TS2068-Disk-Explorer.png](https://ts2068.groups.io/g/main/message/9245) — image/png, 157 KB (groups.io #9245)
+- [sprite_bin.tap](https://ts2068.groups.io/g/main/message/9254) — image/vnd.tencent.tap, 2 KB (groups.io #9254)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

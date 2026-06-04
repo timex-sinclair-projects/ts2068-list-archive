@@ -19,7 +19,9 @@
 
 ## Attachments
 
-- [tpi.tap](https://archive.org/download/ts2068-groupsio-attachments/42/42246ca62595f74d1dcf36c9d13ad9373e4b100a.tap) — application/x-spectrum-tap, 2 KB (msg [6976](https://ts2068.groups.io/g/main/message/6976))
+View/download on the original groups.io message (group membership required).
+
+- [tpi.tap](https://ts2068.groups.io/g/main/message/6976) — application/x-spectrum-tap, 2 KB (groups.io #6976)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

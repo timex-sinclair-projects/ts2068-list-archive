@@ -17,10 +17,12 @@
 
 ## Attachments
 
-- [GrayBlocks.bas](https://archive.org/download/ts2068-groupsio-attachments/01/01e09bf75d33fffe633f989d2cf922f6ab47ba77.bas) — application/octet-stream, 0 KB (msg [2712](https://ts2068.groups.io/g/main/message/2712))
-- [GrayBlocks.tap](https://archive.org/download/ts2068-groupsio-attachments/06/06d499c226087dfa69c323f32a65f6fa1a28ba38.tap) — application/x-spectrum-tap, 0 KB (msg [2712](https://ts2068.groups.io/g/main/message/2712))
-- [GrayBlocks.bas](https://archive.org/download/ts2068-groupsio-attachments/d5/d54256ad88382ac58f3cceda8f14525c2442752b.bas) — application/octet-stream, 0 KB (msg [2714](https://ts2068.groups.io/g/main/message/2714))
-- [GrayBlocks.tap](https://archive.org/download/ts2068-groupsio-attachments/06/06d499c226087dfa69c323f32a65f6fa1a28ba38.tap) — application/octet-stream, 0 KB (msg [2714](https://ts2068.groups.io/g/main/message/2714))
+View/download on the original groups.io message (group membership required).
+
+- [GrayBlocks.bas](https://ts2068.groups.io/g/main/message/2712) — application/octet-stream, 0 KB (groups.io #2712)
+- [GrayBlocks.tap](https://ts2068.groups.io/g/main/message/2712) — application/x-spectrum-tap, 0 KB (groups.io #2712)
+- [GrayBlocks.bas](https://ts2068.groups.io/g/main/message/2714) — application/octet-stream, 0 KB (groups.io #2714)
+- [GrayBlocks.tap](https://ts2068.groups.io/g/main/message/2714) — application/octet-stream, 0 KB (groups.io #2714)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

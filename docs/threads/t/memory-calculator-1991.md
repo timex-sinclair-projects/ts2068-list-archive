@@ -14,7 +14,9 @@
 
 ## Attachments
 
-- [memory calculator - willie jones.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ad/ad816b35c7f98e7f90f1558d5063224f5f415305.jpeg) — image/jpeg, 33 KB (msg [1991](https://ts2068.groups.io/g/main/message/1991))
+View/download on the original groups.io message (group membership required).
+
+- [memory calculator - willie jones.jpeg](https://ts2068.groups.io/g/main/message/1991) — image/jpeg, 33 KB (groups.io #1991)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

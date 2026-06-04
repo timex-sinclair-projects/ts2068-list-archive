@@ -38,9 +38,11 @@
 
 ## Attachments
 
-- [Timex-Harlequin-2048.png](https://archive.org/download/ts2068-groupsio-attachments/e9/e95cf13013d617128775d04c8de1e04f44d890fd.png) — image/png, 50 KB (msg [6943](https://ts2068.groups.io/g/main/message/6943))
-- [timex_scld.png](https://archive.org/download/ts2068-groupsio-attachments/07/0768df9d8c25c3764ffab295f01eb77f0c0b3d80.png) — image/png, 70 KB (msg [6943](https://ts2068.groups.io/g/main/message/6943))
-- [TS2068_clone_draft.pdf](https://archive.org/download/ts2068-groupsio-attachments/32/320aead8e5528e7c1afd8e5a40d3e6d2ad3ac33e.pdf) — application/pdf, 561 KB (msg [6952](https://ts2068.groups.io/g/main/message/6952))
+View/download on the original groups.io message (group membership required).
+
+- [Timex-Harlequin-2048.png](https://ts2068.groups.io/g/main/message/6943) — image/png, 50 KB (groups.io #6943)
+- [timex_scld.png](https://ts2068.groups.io/g/main/message/6943) — image/png, 70 KB (groups.io #6943)
+- [TS2068_clone_draft.pdf](https://ts2068.groups.io/g/main/message/6952) — application/pdf, 561 KB (groups.io #6952)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

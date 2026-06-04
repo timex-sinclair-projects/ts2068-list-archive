@@ -34,9 +34,11 @@
 
 ## Attachments
 
-- [open-graph.jpg](https://archive.org/download/ts2068-groupsio-attachments/cb/cb339651bd597706dba218c864e7db399a2a9af9.jpg) — image/jpeg, 43 KB (msg [5136](https://ts2068.groups.io/g/main/message/5136))
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/cb/cb0f33991b8f4800e87a7121f7033e240e4efaaf.ico) — image/vnd.microsoft.icon, 361 KB (msg [5136](https://ts2068.groups.io/g/main/message/5136))
-- [Outlook-2mq43ejo.jpg](https://archive.org/download/ts2068-groupsio-attachments/98/98fe7386296b4d80776c9b62eeb04d6420037e34.jpg) — image/jpeg, 21 KB (msg [5197](https://ts2068.groups.io/g/main/message/5197))
+View/download on the original groups.io message (group membership required).
+
+- [open-graph.jpg](https://ts2068.groups.io/g/main/message/5136) — image/jpeg, 43 KB (groups.io #5136)
+- [favicon.ico](https://ts2068.groups.io/g/main/message/5136) — image/vnd.microsoft.icon, 361 KB (groups.io #5136)
+- [Outlook-2mq43ejo.jpg](https://ts2068.groups.io/g/main/message/5197) — image/jpeg, 21 KB (groups.io #5197)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

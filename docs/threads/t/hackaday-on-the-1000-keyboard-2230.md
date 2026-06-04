@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [zxkeys-arduino-featured.jpg](https://archive.org/download/ts2068-groupsio-attachments/35/351ff53975c461be287fdc321284b011ef7d5da1.jpg) — image/jpeg, 69 KB (msg [2230](https://ts2068.groups.io/g/main/message/2230))
+View/download on the original groups.io message (group membership required).
+
+- [zxkeys-arduino-featured.jpg](https://ts2068.groups.io/g/main/message/2230) — image/jpeg, 69 KB (groups.io #2230)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -19,8 +19,10 @@
 
 ## Attachments
 
-- [TS-calendar-2026-a.pdf](https://archive.org/download/ts2068-groupsio-attachments/80/801683c36806746d55adf458d2115c7af38e31eb.pdf) — application/pdf, 468 KB (msg [8907](https://ts2068.groups.io/g/main/message/8907))
-- [TS-calendar-2026-b.pdf](https://archive.org/download/ts2068-groupsio-attachments/1a/1a4274cafe2a5acd829c8d121fcf32193d400547.pdf) — application/pdf, 642 KB (msg [8917](https://ts2068.groups.io/g/main/message/8917))
+View/download on the original groups.io message (group membership required).
+
+- [TS-calendar-2026-a.pdf](https://ts2068.groups.io/g/main/message/8907) — application/pdf, 468 KB (groups.io #8907)
+- [TS-calendar-2026-b.pdf](https://ts2068.groups.io/g/main/message/8917) — application/pdf, 642 KB (groups.io #8917)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

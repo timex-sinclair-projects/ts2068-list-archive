@@ -19,7 +19,9 @@
 
 ## Attachments
 
-- [IMG_9776.jpeg](https://archive.org/download/ts2068-groupsio-attachments/d9/d991b2ef7b41fc1f19f499b63e07ee9fb84afd5c.jpeg) — image/jpeg, 1286 KB (msg [9355](https://ts2068.groups.io/g/main/message/9355))
+View/download on the original groups.io message (group membership required).
+
+- [IMG_9776.jpeg](https://ts2068.groups.io/g/main/message/9355) — image/jpeg, 1286 KB (groups.io #9355)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

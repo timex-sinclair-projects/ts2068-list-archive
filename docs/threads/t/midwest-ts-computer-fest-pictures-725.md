@@ -19,11 +19,13 @@
 
 ## Attachments
 
-- [1987-fest-t-shirt-b.jpg](https://archive.org/download/ts2068-groupsio-attachments/03/037b98259798ab4cb5ed81bec9630d584ad1cd89.jpg) — image/jpeg, 92 KB (msg [727](https://ts2068.groups.io/g/main/message/727))
-- [1987-fest-t-shirt-b.jpg](https://archive.org/download/ts2068-groupsio-attachments/ce/ce375b1308df5f64f86f6db7c32de2545dc3b5a3.jpg) — image/jpeg, 93 KB (msg [732](https://ts2068.groups.io/g/main/message/732))
-- [1987-fest-t-shirt-b.jpg](https://archive.org/download/ts2068-groupsio-attachments/ce/ce375b1308df5f64f86f6db7c32de2545dc3b5a3.jpg) — image/jpeg, 93 KB (msg [732](https://ts2068.groups.io/g/main/message/732))
-- [1987-fest-t-shirt-b.jpg](https://archive.org/download/ts2068-groupsio-attachments/1b/1b990d2546c610f539bab7791450c762ec335a6f.jpg) — image/jpeg, 93 KB (msg [733](https://ts2068.groups.io/g/main/message/733))
-- [1987-fest-t-shirt-b.jpg](https://archive.org/download/ts2068-groupsio-attachments/1b/1b990d2546c610f539bab7791450c762ec335a6f.jpg) — image/jpeg, 93 KB (msg [733](https://ts2068.groups.io/g/main/message/733))
+View/download on the original groups.io message (group membership required).
+
+- [1987-fest-t-shirt-b.jpg](https://ts2068.groups.io/g/main/message/727) — image/jpeg, 92 KB (groups.io #727)
+- [1987-fest-t-shirt-b.jpg](https://ts2068.groups.io/g/main/message/732) — image/jpeg, 93 KB (groups.io #732)
+- [1987-fest-t-shirt-b.jpg](https://ts2068.groups.io/g/main/message/732) — image/jpeg, 93 KB (groups.io #732)
+- [1987-fest-t-shirt-b.jpg](https://ts2068.groups.io/g/main/message/733) — image/jpeg, 93 KB (groups.io #733)
+- [1987-fest-t-shirt-b.jpg](https://ts2068.groups.io/g/main/message/733) — image/jpeg, 93 KB (groups.io #733)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

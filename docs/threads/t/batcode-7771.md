@@ -26,9 +26,11 @@
 
 ## Attachments
 
-- [stplay.tap](https://archive.org/download/ts2068-groupsio-attachments/b9/b90518877af0e91710ddad3a32ba72ca4214fc8b.tap) — application/octet-stream, 63 KB (msg [7776](https://ts2068.groups.io/g/main/message/7776))
-- [BATCODE2068_EN.TAP](https://archive.org/download/ts2068-groupsio-attachments/62/6276a922cfc97a53a1a50b9d6c1ff3ee1452d84f.TAP) — application/octet-stream, 10 KB (msg [7782](https://ts2068.groups.io/g/main/message/7782))
-- [BATCODE2068_EN.TAP](https://archive.org/download/ts2068-groupsio-attachments/35/35183bc6a5dab70fa7059d470018a2ee072f2b21.TAP) — application/octet-stream, 10 KB (msg [7787](https://ts2068.groups.io/g/main/message/7787))
+View/download on the original groups.io message (group membership required).
+
+- [stplay.tap](https://ts2068.groups.io/g/main/message/7776) — application/octet-stream, 63 KB (groups.io #7776)
+- [BATCODE2068_EN.TAP](https://ts2068.groups.io/g/main/message/7782) — application/octet-stream, 10 KB (groups.io #7782)
+- [BATCODE2068_EN.TAP](https://ts2068.groups.io/g/main/message/7787) — application/octet-stream, 10 KB (groups.io #7787)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

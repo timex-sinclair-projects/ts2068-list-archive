@@ -35,8 +35,10 @@
 
 ## Attachments
 
-- [SSTV_CorsoSerra.tzx](https://archive.org/download/ts2068-groupsio-attachments/fb/fbb68b270d8962eb41888b77cd981ede3999ad21.tzx) — application/octet-stream, 8 KB (msg [5708](https://ts2068.groups.io/g/main/message/5708))
-- [RTTY_CorsoSerra.tzx](https://archive.org/download/ts2068-groupsio-attachments/e0/e049bb1293f57f501e034adce88cbd1bfc0b2aa5.tzx) — application/octet-stream, 14 KB (msg [5708](https://ts2068.groups.io/g/main/message/5708))
+View/download on the original groups.io message (group membership required).
+
+- [SSTV_CorsoSerra.tzx](https://ts2068.groups.io/g/main/message/5708) — application/octet-stream, 8 KB (groups.io #5708)
+- [RTTY_CorsoSerra.tzx](https://ts2068.groups.io/g/main/message/5708) — application/octet-stream, 14 KB (groups.io #5708)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

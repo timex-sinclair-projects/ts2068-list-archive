@@ -22,13 +22,15 @@
 
 ## Attachments
 
-- [packman_cartridge-16K.bin](https://archive.org/download/ts2068-groupsio-attachments/c8/c82e96dd8b4701a592cfdb041663e280bd33235c.bin) — application/octet-stream, 16 KB (msg [629](https://ts2068.groups.io/g/main/message/629))
-- [packman_cartridge-64K.bin](https://archive.org/download/ts2068-groupsio-attachments/48/481d4b57ff09f0a13c8bd5cc41ca09a6294df048.bin) — application/octet-stream, 64 KB (msg [629](https://ts2068.groups.io/g/main/message/629))
-- [TS_2068_with_64K_27C512_EPROM_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/c4/c48beb465a732004f2ba1b33be5f9e3704c783ce.jpg) — image/jpeg, 1725 KB (msg [629](https://ts2068.groups.io/g/main/message/629))
-- [packman_cartridge-16K.bin](https://archive.org/download/ts2068-groupsio-attachments/c8/c82e96dd8b4701a592cfdb041663e280bd33235c.bin) — application/macbinary, 16 KB (msg [631](https://ts2068.groups.io/g/main/message/631))
-- [packman_cartridge-64K.bin](https://archive.org/download/ts2068-groupsio-attachments/48/481d4b57ff09f0a13c8bd5cc41ca09a6294df048.bin) — application/macbinary, 64 KB (msg [631](https://ts2068.groups.io/g/main/message/631))
-- [TS_2068_with_64K_27C512_EPROM_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/3f/3f261c8f7e963367b808c0fe8e1310981fbdceee.jpg) — image/jpeg, 461 KB (msg [631](https://ts2068.groups.io/g/main/message/631))
-- [packman_cart-English 27c128.bin](https://archive.org/download/ts2068-groupsio-attachments/34/343c8ae1c2f07c563f09d181c59439753407a9c6.bin) — application/macbinary, 16 KB (msg [638](https://ts2068.groups.io/g/main/message/638))
+View/download on the original groups.io message (group membership required).
+
+- [packman_cartridge-16K.bin](https://ts2068.groups.io/g/main/message/629) — application/octet-stream, 16 KB (groups.io #629)
+- [packman_cartridge-64K.bin](https://ts2068.groups.io/g/main/message/629) — application/octet-stream, 64 KB (groups.io #629)
+- [TS_2068_with_64K_27C512_EPROM_Cropped.jpg](https://ts2068.groups.io/g/main/message/629) — image/jpeg, 1725 KB (groups.io #629)
+- [packman_cartridge-16K.bin](https://ts2068.groups.io/g/main/message/631) — application/macbinary, 16 KB (groups.io #631)
+- [packman_cartridge-64K.bin](https://ts2068.groups.io/g/main/message/631) — application/macbinary, 64 KB (groups.io #631)
+- [TS_2068_with_64K_27C512_EPROM_Cropped.jpg](https://ts2068.groups.io/g/main/message/631) — image/jpeg, 461 KB (groups.io #631)
+- [packman_cart-English 27c128.bin](https://ts2068.groups.io/g/main/message/638) — application/macbinary, 16 KB (groups.io #638)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

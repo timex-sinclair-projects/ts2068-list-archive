@@ -22,8 +22,10 @@
 
 ## Attachments
 
-- [Z80-Code-Tricks.txt](https://archive.org/download/ts2068-groupsio-attachments/24/2495d05f8efa0deb7722beed9435902951a1619d.txt) — text/plain, 0 KB (msg [8937](https://ts2068.groups.io/g/main/message/8937))
-- [Z80-Code-Tricks-2.txt](https://archive.org/download/ts2068-groupsio-attachments/27/27d606bfceee9c73f2f845ae93acb64f5a830c1a.txt) — text/plain, 3 KB (msg [8944](https://ts2068.groups.io/g/main/message/8944))
+View/download on the original groups.io message (group membership required).
+
+- [Z80-Code-Tricks.txt](https://ts2068.groups.io/g/main/message/8937) — text/plain, 0 KB (groups.io #8937)
+- [Z80-Code-Tricks-2.txt](https://ts2068.groups.io/g/main/message/8944) — text/plain, 3 KB (groups.io #8944)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

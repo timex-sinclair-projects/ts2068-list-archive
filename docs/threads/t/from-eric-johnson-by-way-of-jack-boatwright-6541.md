@@ -28,10 +28,12 @@
 
 ## Attachments
 
-- [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/8a/8a03e01ebfa4f49b2cd18ee486dc13b0b867a3cd.jpeg) — image/jpeg, 943 KB (msg [6541](https://ts2068.groups.io/g/main/message/6541))
-- [image1.jpeg](https://archive.org/download/ts2068-groupsio-attachments/eb/eb66b420b633d2a16e39941af88ce43d7b1ea6a0.jpeg) — image/jpeg, 888 KB (msg [6541](https://ts2068.groups.io/g/main/message/6541))
-- [Area51TS.zip](https://archive.org/download/ts2068-groupsio-attachments/b8/b86a0fc840c7da32fc464f77d6c1a815e6bd7181.zip) — application/zip, 30 KB (msg [6546](https://ts2068.groups.io/g/main/message/6546))
-- [turbomaniaTS.zip](https://archive.org/download/ts2068-groupsio-attachments/1e/1e3f79275e3424904cf12ef85c58a59a29bf86ad.zip) — application/zip, 35 KB (msg [6546](https://ts2068.groups.io/g/main/message/6546))
+View/download on the original groups.io message (group membership required).
+
+- [image0.jpeg](https://ts2068.groups.io/g/main/message/6541) — image/jpeg, 943 KB (groups.io #6541)
+- [image1.jpeg](https://ts2068.groups.io/g/main/message/6541) — image/jpeg, 888 KB (groups.io #6541)
+- [Area51TS.zip](https://ts2068.groups.io/g/main/message/6546) — application/zip, 30 KB (groups.io #6546)
+- [turbomaniaTS.zip](https://ts2068.groups.io/g/main/message/6546) — application/zip, 35 KB (groups.io #6546)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

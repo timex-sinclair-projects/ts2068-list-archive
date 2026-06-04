@@ -30,7 +30,9 @@
 
 ## Attachments
 
-- [mrr-generic-fanzine.jpeg](https://archive.org/download/ts2068-groupsio-attachments/9f/9fc6e5bf7d97f59cf18fa27a004b8a0659b8977a.jpeg) — image/jpeg, 140 KB (msg [3547](https://ts2068.groups.io/g/main/message/3547))
+View/download on the original groups.io message (group membership required).
+
+- [mrr-generic-fanzine.jpeg](https://ts2068.groups.io/g/main/message/3547) — image/jpeg, 140 KB (groups.io #3547)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

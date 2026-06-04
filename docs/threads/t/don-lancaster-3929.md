@@ -18,7 +18,9 @@
 
 ## Attachments
 
-- [Don-Lancaster-obit.jpg](https://archive.org/download/ts2068-groupsio-attachments/aa/aa529883ec180fffd857834e5228639caceed9a6.jpg) — image/jpeg, 79 KB (msg [3929](https://ts2068.groups.io/g/main/message/3929))
-- [Don-Lancaster-obit.jpg](https://archive.org/download/ts2068-groupsio-attachments/aa/aa529883ec180fffd857834e5228639caceed9a6.jpg) — image/jpeg, 79 KB (msg [3947](https://ts2068.groups.io/g/main/message/3947))
+View/download on the original groups.io message (group membership required).
+
+- [Don-Lancaster-obit.jpg](https://ts2068.groups.io/g/main/message/3929) — image/jpeg, 79 KB (groups.io #3929)
+- [Don-Lancaster-obit.jpg](https://ts2068.groups.io/g/main/message/3947) — image/jpeg, 79 KB (groups.io #3947)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

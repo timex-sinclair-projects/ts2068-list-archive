@@ -19,8 +19,10 @@
 
 ## Attachments
 
-- [TS 2068 Keyword Ref V2.pdf](https://archive.org/download/ts2068-groupsio-attachments/2b/2b1a9729ffba94fbd4e9b60ebe7758440d2532ae.pdf) — application/octet-stream, 61 KB (msg [3450](https://ts2068.groups.io/g/main/message/3450))
-- [TS2068 Keyboard.jpg](https://archive.org/download/ts2068-groupsio-attachments/d3/d31b2e440550f3b8b3e2f1196a985db6607954a4.jpg) — image/jpeg, 681 KB (msg [3457](https://ts2068.groups.io/g/main/message/3457))
+View/download on the original groups.io message (group membership required).
+
+- [TS 2068 Keyword Ref V2.pdf](https://ts2068.groups.io/g/main/message/3450) — application/octet-stream, 61 KB (groups.io #3450)
+- [TS2068 Keyboard.jpg](https://ts2068.groups.io/g/main/message/3457) — image/jpeg, 681 KB (groups.io #3457)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

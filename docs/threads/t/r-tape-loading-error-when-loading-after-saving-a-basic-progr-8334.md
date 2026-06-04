@@ -22,10 +22,12 @@
 
 ## Attachments
 
-- [jmbas1.tap](https://archive.org/download/ts2068-groupsio-attachments/28/2801a225a687f72d22211d1b9306faaa18e2261b.tap) — application/octet-stream, 0 KB (msg [8337](https://ts2068.groups.io/g/main/message/8337))
-- [jmbas2.tap](https://archive.org/download/ts2068-groupsio-attachments/66/66aa807a5e6036556a7b9c52b1c814ab66ccce88.tap) — application/octet-stream, 0 KB (msg [8337](https://ts2068.groups.io/g/main/message/8337))
-- [jmbas3.tap](https://archive.org/download/ts2068-groupsio-attachments/5f/5fed6f452c2b18aaf13f196965a77b9a6492ad09.tap) — application/octet-stream, 0 KB (msg [8337](https://ts2068.groups.io/g/main/message/8337))
-- [jmbas4.tap](https://archive.org/download/ts2068-groupsio-attachments/d0/d090b47cde164872305fbefe767f7ce716c0bfe4.tap) — application/octet-stream, 0 KB (msg [8337](https://ts2068.groups.io/g/main/message/8337))
+View/download on the original groups.io message (group membership required).
+
+- [jmbas1.tap](https://ts2068.groups.io/g/main/message/8337) — application/octet-stream, 0 KB (groups.io #8337)
+- [jmbas2.tap](https://ts2068.groups.io/g/main/message/8337) — application/octet-stream, 0 KB (groups.io #8337)
+- [jmbas3.tap](https://ts2068.groups.io/g/main/message/8337) — application/octet-stream, 0 KB (groups.io #8337)
+- [jmbas4.tap](https://ts2068.groups.io/g/main/message/8337) — application/octet-stream, 0 KB (groups.io #8337)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

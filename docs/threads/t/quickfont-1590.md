@@ -29,20 +29,22 @@
 
 ## Attachments
 
-- [QuickFont2_1.png](https://archive.org/download/ts2068-groupsio-attachments/f3/f348f2628b82a4f08a6010678b193e673b1db57e.png) — image/png, 10 KB (msg [1590](https://ts2068.groups.io/g/main/message/1590))
-- [QuickFont2_1_dist.tap](https://archive.org/download/ts2068-groupsio-attachments/02/0226d43901e937fea8dd5ab6a0c61a44e73403ef.tap) — application/octet-stream, 9 KB (msg [1590](https://ts2068.groups.io/g/main/message/1590))
-- [QuickFont2_1_dist.tap](https://archive.org/download/ts2068-groupsio-attachments/db/db5c2f052a9b07d7e0dc1217934b180dc641584b.tap) — application/octet-stream, 9 KB (msg [1591](https://ts2068.groups.io/g/main/message/1591))
-- [QuickFont2_1_dist.tap](https://archive.org/download/ts2068-groupsio-attachments/db/db5c2f052a9b07d7e0dc1217934b180dc641584b.tap) — application/octet-stream, 9 KB (msg [1592](https://ts2068.groups.io/g/main/message/1592))
-- [QuickFont_Face_Example.png](https://archive.org/download/ts2068-groupsio-attachments/ce/cec1cbd6667008d63c57154eba37ef8b9d2780a2.png) — image/png, 6 KB (msg [1632](https://ts2068.groups.io/g/main/message/1632))
-- [QuickFont_(Ryan_Gray)_BASIC_Listing.pdf](https://archive.org/download/ts2068-groupsio-attachments/a1/a1ed7a272617b9d01c2423afba9ff9c706ead3c7.pdf) — application/pdf, 538 KB (msg [1632](https://ts2068.groups.io/g/main/message/1632))
-- [QuickFont_(Ryan_Gray)_BASIC_Listing.png](https://archive.org/download/ts2068-groupsio-attachments/fc/fcb40e0295e3144eef09fb4347eca3b316cf14c8.png) — image/png, 41 KB (msg [1632](https://ts2068.groups.io/g/main/message/1632))
-- [QuickFont2_1a_dist.tap](https://archive.org/download/ts2068-groupsio-attachments/2b/2bc6aa762a91dca4ba4da5fd15a70d90f4b2c2c1.tap) — application/octet-stream, 9 KB (msg [1772](https://ts2068.groups.io/g/main/message/1772))
-- [QuickFont2_2_dist.tap](https://archive.org/download/ts2068-groupsio-attachments/d0/d005b7b654a5c5ccd6db5b108e76ae98cee099d0.tap) — application/octet-stream, 12 KB (msg [1865](https://ts2068.groups.io/g/main/message/1865))
-- [QuickFont2_2.png](https://archive.org/download/ts2068-groupsio-attachments/68/6800597ba9f60b3ffb3f25fd5c7f8615cb8517d9.png) — image/png, 10 KB (msg [1865](https://ts2068.groups.io/g/main/message/1865))
-- [QuickFont2_2d.tap](https://archive.org/download/ts2068-groupsio-attachments/7d/7dc46b6bc4dff7d8fd306d1a3c9bd9b8f1fd930e.tap) — application/octet-stream, 12 KB (msg [1880](https://ts2068.groups.io/g/main/message/1880))
-- [QF2_2d.png](https://archive.org/download/ts2068-groupsio-attachments/c9/c96a78377e17c31ac4dc0536a9bfc9d9e238b752.png) — image/png, 10 KB (msg [1880](https://ts2068.groups.io/g/main/message/1880))
-- [QuickFont2_2e.tap](https://archive.org/download/ts2068-groupsio-attachments/e9/e972c8eaf1f773900fdfb47cc1f296890c79b6e7.tap) — application/octet-stream, 13 KB (msg [2039](https://ts2068.groups.io/g/main/message/2039))
-- [QuickFont2_4.zip](https://archive.org/download/ts2068-groupsio-attachments/d3/d3a083c82a71ba0531b9acf3eae8c8b32a0ae4e2.zip) — application/zip, 72 KB (msg [6038](https://ts2068.groups.io/g/main/message/6038))
+View/download on the original groups.io message (group membership required).
+
+- [QuickFont2_1.png](https://ts2068.groups.io/g/main/message/1590) — image/png, 10 KB (groups.io #1590)
+- [QuickFont2_1_dist.tap](https://ts2068.groups.io/g/main/message/1590) — application/octet-stream, 9 KB (groups.io #1590)
+- [QuickFont2_1_dist.tap](https://ts2068.groups.io/g/main/message/1591) — application/octet-stream, 9 KB (groups.io #1591)
+- [QuickFont2_1_dist.tap](https://ts2068.groups.io/g/main/message/1592) — application/octet-stream, 9 KB (groups.io #1592)
+- [QuickFont_Face_Example.png](https://ts2068.groups.io/g/main/message/1632) — image/png, 6 KB (groups.io #1632)
+- [QuickFont_(Ryan_Gray)_BASIC_Listing.pdf](https://ts2068.groups.io/g/main/message/1632) — application/pdf, 538 KB (groups.io #1632)
+- [QuickFont_(Ryan_Gray)_BASIC_Listing.png](https://ts2068.groups.io/g/main/message/1632) — image/png, 41 KB (groups.io #1632)
+- [QuickFont2_1a_dist.tap](https://ts2068.groups.io/g/main/message/1772) — application/octet-stream, 9 KB (groups.io #1772)
+- [QuickFont2_2_dist.tap](https://ts2068.groups.io/g/main/message/1865) — application/octet-stream, 12 KB (groups.io #1865)
+- [QuickFont2_2.png](https://ts2068.groups.io/g/main/message/1865) — image/png, 10 KB (groups.io #1865)
+- [QuickFont2_2d.tap](https://ts2068.groups.io/g/main/message/1880) — application/octet-stream, 12 KB (groups.io #1880)
+- [QF2_2d.png](https://ts2068.groups.io/g/main/message/1880) — image/png, 10 KB (groups.io #1880)
+- [QuickFont2_2e.tap](https://ts2068.groups.io/g/main/message/2039) — application/octet-stream, 13 KB (groups.io #2039)
+- [QuickFont2_4.zip](https://ts2068.groups.io/g/main/message/6038) — application/zip, 72 KB (groups.io #6038)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

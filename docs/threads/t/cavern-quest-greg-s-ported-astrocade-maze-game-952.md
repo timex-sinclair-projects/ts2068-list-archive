@@ -21,10 +21,12 @@
 
 ## Attachments
 
-- [cavern_zx81.zip](https://archive.org/download/ts2068-groupsio-attachments/c8/c8940b407a4d1405903ad7e1f7b0994bca25e712.zip) — application/x-zip-compressed, 1696 KB (msg [2082](https://ts2068.groups.io/g/main/message/2082))
-- [Castle_Quest_Screenshot_00-Title_Screen.gif](https://archive.org/download/ts2068-groupsio-attachments/8e/8edf23930cb2b4ba74759635b33b9cc40b541254.gif) — image/gif, 2 KB (msg [2093](https://ts2068.groups.io/g/main/message/2093))
-- [Castle_Quest_Screenshot_01-Entrance.gif](https://archive.org/download/ts2068-groupsio-attachments/4d/4d31e421882d2cdb41b5b3ef951495c67c4fb99b.gif) — image/gif, 1 KB (msg [2093](https://ts2068.groups.io/g/main/message/2093))
-- [Castle_Quest_Screenshot_Map.gif](https://archive.org/download/ts2068-groupsio-attachments/47/47e66c9054ae205c7504c8036cb8cc5319c70f82.gif) — image/gif, 314 KB (msg [2093](https://ts2068.groups.io/g/main/message/2093))
+View/download on the original groups.io message (group membership required).
+
+- [cavern_zx81.zip](https://ts2068.groups.io/g/main/message/2082) — application/x-zip-compressed, 1696 KB (groups.io #2082)
+- [Castle_Quest_Screenshot_00-Title_Screen.gif](https://ts2068.groups.io/g/main/message/2093) — image/gif, 2 KB (groups.io #2093)
+- [Castle_Quest_Screenshot_01-Entrance.gif](https://ts2068.groups.io/g/main/message/2093) — image/gif, 1 KB (groups.io #2093)
+- [Castle_Quest_Screenshot_Map.gif](https://ts2068.groups.io/g/main/message/2093) — image/gif, 314 KB (groups.io #2093)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

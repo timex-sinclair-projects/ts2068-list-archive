@@ -17,17 +17,19 @@
 
 ## Attachments
 
-- [inline.0.part](https://archive.org/download/ts2068-groupsio-attachments/63/63bc774281282b4da6e369091384f416b0794fd1.part) — image/jpeg, 612 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [inline.1.part](https://archive.org/download/ts2068-groupsio-attachments/bd/bd00658b297dd3675c1064d6bcb3c4cea76a19c9.part) — image/jpeg, 650 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [inline.2.part](https://archive.org/download/ts2068-groupsio-attachments/00/006b7936e046b84165320c280f3ceda4d5b1414f.part) — image/jpeg, 654 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [20241220_170023.jpg](https://archive.org/download/ts2068-groupsio-attachments/39/397fd5bf8ec72344e35db8a0fb8ce7948beb3ac0.jpg) — image/jpeg, 85 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [20241220_170541.jpg](https://archive.org/download/ts2068-groupsio-attachments/a4/a46f0fe25e1631b8810cb2d4d9f86f42598ccd7a.jpg) — image/jpeg, 53 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [20241220_171140.jpg](https://archive.org/download/ts2068-groupsio-attachments/fc/fc1af726e25308d6e7d7a9e18aae0590c341a474.jpg) — image/jpeg, 99 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [20241220_171157.jpg](https://archive.org/download/ts2068-groupsio-attachments/d5/d5abc0a1828e14542290d677729c9dd56a139f03.jpg) — image/jpeg, 60 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [20241219_212322.jpg](https://archive.org/download/ts2068-groupsio-attachments/de/de9784b8ac9e2deb8536479dc60d73dea6b5dc18.jpg) — image/jpeg, 93 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [20241219_212330.jpg](https://archive.org/download/ts2068-groupsio-attachments/1e/1e600fb93f79ba336d54d47c5ff22d86c757bf13.jpg) — image/jpeg, 76 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [20241220_171107.jpg](https://archive.org/download/ts2068-groupsio-attachments/db/dbc4c0fdab213aa0c70953342a584881142b3784.jpg) — image/jpeg, 84 KB (msg [7465](https://ts2068.groups.io/g/main/message/7465))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/09/091a01365f4b0ded9d0d547570690576585fb570.png) — image/jpeg, 221 KB (msg [7468](https://ts2068.groups.io/g/main/message/7468))
+View/download on the original groups.io message (group membership required).
+
+- [inline.0.part](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 612 KB (groups.io #7465)
+- [inline.1.part](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 650 KB (groups.io #7465)
+- [inline.2.part](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 654 KB (groups.io #7465)
+- [20241220_170023.jpg](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 85 KB (groups.io #7465)
+- [20241220_170541.jpg](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 53 KB (groups.io #7465)
+- [20241220_171140.jpg](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 99 KB (groups.io #7465)
+- [20241220_171157.jpg](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 60 KB (groups.io #7465)
+- [20241219_212322.jpg](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 93 KB (groups.io #7465)
+- [20241219_212330.jpg](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 76 KB (groups.io #7465)
+- [20241220_171107.jpg](https://ts2068.groups.io/g/main/message/7465) — image/jpeg, 84 KB (groups.io #7465)
+- [image.png](https://ts2068.groups.io/g/main/message/7468) — image/jpeg, 221 KB (groups.io #7468)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -31,8 +31,10 @@
 
 ## Attachments
 
-- [TMX_PAL_NTSC_modes.png](https://archive.org/download/ts2068-groupsio-attachments/81/81dd5367b2f8556defa393f6e68f7418c50731c9.png) — image/png, 160 KB (msg [4669](https://ts2068.groups.io/g/main/message/4669))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/57/57c2a362732e4cf7bf14c8ded52c03fbc417d0ba.part) — image/png, 73 KB (msg [4702](https://ts2068.groups.io/g/main/message/4702))
+View/download on the original groups.io message (group membership required).
+
+- [TMX_PAL_NTSC_modes.png](https://ts2068.groups.io/g/main/message/4669) — image/png, 160 KB (groups.io #4669)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/4702) — image/png, 73 KB (groups.io #4702)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

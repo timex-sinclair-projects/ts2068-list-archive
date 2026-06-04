@@ -27,9 +27,11 @@
 
 ## Attachments
 
-- [Aerco 90 Component.jpg](https://archive.org/download/ts2068-groupsio-attachments/04/0445dc7064fc0d27062d3036478245b97ad0724a.jpg) — image/jpeg, 2485 KB (msg [3500](https://ts2068.groups.io/g/main/message/3500))
-- [Aerco 90 Etch.jpg](https://archive.org/download/ts2068-groupsio-attachments/9a/9ac290f73f3d3dae335a312d82ffa85c68d5401b.jpg) — image/jpeg, 3020 KB (msg [3500](https://ts2068.groups.io/g/main/message/3500))
-- [Aerco Edge Connectors.jpg](https://archive.org/download/ts2068-groupsio-attachments/03/03825b73ebd9f45c92ee46cae3e389e48e61f609.jpg) — image/jpeg, 581 KB (msg [3500](https://ts2068.groups.io/g/main/message/3500))
+View/download on the original groups.io message (group membership required).
+
+- [Aerco 90 Component.jpg](https://ts2068.groups.io/g/main/message/3500) — image/jpeg, 2485 KB (groups.io #3500)
+- [Aerco 90 Etch.jpg](https://ts2068.groups.io/g/main/message/3500) — image/jpeg, 3020 KB (groups.io #3500)
+- [Aerco Edge Connectors.jpg](https://ts2068.groups.io/g/main/message/3500) — image/jpeg, 581 KB (groups.io #3500)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

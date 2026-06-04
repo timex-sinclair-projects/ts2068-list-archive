@@ -58,10 +58,12 @@
 
 ## Attachments
 
-- [Digital Imagizing - Part I - Eric Michaud - CATS v5 n1 Apr  1987.pdf](https://archive.org/download/ts2068-groupsio-attachments/21/21e9bde72ad8fd6857034b67151857413bed19e5.pdf) — application/pdf, 5231 KB (msg [1658](https://ts2068.groups.io/g/main/message/1658))
-- [Screen Shot 2022-06-26 at 9.13.59 AM.png](https://archive.org/download/ts2068-groupsio-attachments/7a/7a5672e9c266e7b403e2558235271e9f4c974632.png) — image/png, 738 KB (msg [1676](https://ts2068.groups.io/g/main/message/1676))
-- [20220629_203502.jpg](https://archive.org/download/ts2068-groupsio-attachments/75/757a8cdca22659ae2690eb986e5d7392c9f8894e.jpg) — image/jpeg, 1116 KB (msg [1714](https://ts2068.groups.io/g/main/message/1714))
-- [20220629_203509.jpg](https://archive.org/download/ts2068-groupsio-attachments/03/03716e252d43750f0fde2b457451cb0f4eebea8f.jpg) — image/jpeg, 1011 KB (msg [1714](https://ts2068.groups.io/g/main/message/1714))
+View/download on the original groups.io message (group membership required).
+
+- [Digital Imagizing - Part I - Eric Michaud - CATS v5 n1 Apr  1987.pdf](https://ts2068.groups.io/g/main/message/1658) — application/pdf, 5231 KB (groups.io #1658)
+- [Screen Shot 2022-06-26 at 9.13.59 AM.png](https://ts2068.groups.io/g/main/message/1676) — image/png, 738 KB (groups.io #1676)
+- [20220629_203502.jpg](https://ts2068.groups.io/g/main/message/1714) — image/jpeg, 1116 KB (groups.io #1714)
+- [20220629_203509.jpg](https://ts2068.groups.io/g/main/message/1714) — image/jpeg, 1011 KB (groups.io #1714)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

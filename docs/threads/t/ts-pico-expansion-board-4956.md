@@ -25,10 +25,12 @@
 
 ## Attachments
 
-- [dock.jpg](https://archive.org/download/ts2068-groupsio-attachments/1b/1b72b17309eae62d0049ee99b2b066d08e782581.jpg) — image/jpeg, 43 KB (msg [4968](https://ts2068.groups.io/g/main/message/4968))
-- [dock.jpg](https://archive.org/download/ts2068-groupsio-attachments/1b/1b72b17309eae62d0049ee99b2b066d08e782581.jpg) — image/jpeg, 43 KB (msg [4969](https://ts2068.groups.io/g/main/message/4969))
-- [dock.jpg](https://archive.org/download/ts2068-groupsio-attachments/1b/1b72b17309eae62d0049ee99b2b066d08e782581.jpg) — application/octet-stream, 43 KB (msg [4970](https://ts2068.groups.io/g/main/message/4970))
-- [dock.jpg](https://archive.org/download/ts2068-groupsio-attachments/1b/1b72b17309eae62d0049ee99b2b066d08e782581.jpg) — image/jpeg, 43 KB (msg [4974](https://ts2068.groups.io/g/main/message/4974))
+View/download on the original groups.io message (group membership required).
+
+- [dock.jpg](https://ts2068.groups.io/g/main/message/4968) — image/jpeg, 43 KB (groups.io #4968)
+- [dock.jpg](https://ts2068.groups.io/g/main/message/4969) — image/jpeg, 43 KB (groups.io #4969)
+- [dock.jpg](https://ts2068.groups.io/g/main/message/4970) — application/octet-stream, 43 KB (groups.io #4970)
+- [dock.jpg](https://ts2068.groups.io/g/main/message/4974) — image/jpeg, 43 KB (groups.io #4974)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

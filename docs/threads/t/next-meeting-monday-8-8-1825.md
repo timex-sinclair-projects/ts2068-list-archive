@@ -34,18 +34,20 @@
 
 ## Attachments
 
-- [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/9d/9d71ae8eb6fd68551052e71e27bad5a64122a042.jpeg) — image/jpeg, 94 KB (msg [1839](https://ts2068.groups.io/g/main/message/1839))
-- [image1.jpeg](https://archive.org/download/ts2068-groupsio-attachments/2c/2caecce19c3d7638c9b3fcd91f82f1f457149ba9.jpeg) — image/jpeg, 89 KB (msg [1839](https://ts2068.groups.io/g/main/message/1839))
-- [image2.jpeg](https://archive.org/download/ts2068-groupsio-attachments/59/59957a119d44630c737064108da421feb5bc1648.jpeg) — image/jpeg, 98 KB (msg [1839](https://ts2068.groups.io/g/main/message/1839))
-- [walker1.jpeg](https://archive.org/download/ts2068-groupsio-attachments/67/673df5e2cc8ba4a86279c5d620a847b12a5c9129.jpeg) — image/jpeg, 106 KB (msg [1844](https://ts2068.groups.io/g/main/message/1844))
-- [walker2.jpeg](https://archive.org/download/ts2068-groupsio-attachments/b0/b0d1d70ff411cbc23957959227d48268ac897257.jpeg) — image/jpeg, 110 KB (msg [1844](https://ts2068.groups.io/g/main/message/1844))
-- [walker3.jpeg](https://archive.org/download/ts2068-groupsio-attachments/b2/b274a7ac646ebda9abbfdfe446373b9ea3d3040d.jpeg) — image/jpeg, 172 KB (msg [1844](https://ts2068.groups.io/g/main/message/1844))
-- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter).pdf](https://archive.org/download/ts2068-groupsio-attachments/c2/c20f71732b92626149ecdbf617733b9f5590d2ef.pdf) — application/pdf, 2172 KB (msg [1848](https://ts2068.groups.io/g/main/message/1848))
-- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter)_01_Cropped.gif](https://archive.org/download/ts2068-groupsio-attachments/ce/ce6c95308ec617b10162a0256e7401f8b184ab5e.gif) — image/gif, 433 KB (msg [1848](https://ts2068.groups.io/g/main/message/1848))
-- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter)_02_Cropped.png](https://archive.org/download/ts2068-groupsio-attachments/34/348144eeb935013779e3238482ed2fcf46197c8b.png) — image/png, 330 KB (msg [1848](https://ts2068.groups.io/g/main/message/1848))
-- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter).pdf](https://archive.org/download/ts2068-groupsio-attachments/c2/c20f71732b92626149ecdbf617733b9f5590d2ef.pdf) — application/pdf, 2172 KB (msg [1850](https://ts2068.groups.io/g/main/message/1850))
-- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter)_01_Cropped.gif](https://archive.org/download/ts2068-groupsio-attachments/c5/c5b28f4d4db891e9498f0185a821e1fbc510bc4b.gif) — image/gif, 4 KB (msg [1850](https://ts2068.groups.io/g/main/message/1850))
-- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter)_02_Cropped.png](https://archive.org/download/ts2068-groupsio-attachments/34/348144eeb935013779e3238482ed2fcf46197c8b.png) — image/png, 330 KB (msg [1850](https://ts2068.groups.io/g/main/message/1850))
+View/download on the original groups.io message (group membership required).
+
+- [image0.jpeg](https://ts2068.groups.io/g/main/message/1839) — image/jpeg, 94 KB (groups.io #1839)
+- [image1.jpeg](https://ts2068.groups.io/g/main/message/1839) — image/jpeg, 89 KB (groups.io #1839)
+- [image2.jpeg](https://ts2068.groups.io/g/main/message/1839) — image/jpeg, 98 KB (groups.io #1839)
+- [walker1.jpeg](https://ts2068.groups.io/g/main/message/1844) — image/jpeg, 106 KB (groups.io #1844)
+- [walker2.jpeg](https://ts2068.groups.io/g/main/message/1844) — image/jpeg, 110 KB (groups.io #1844)
+- [walker3.jpeg](https://ts2068.groups.io/g/main/message/1844) — image/jpeg, 172 KB (groups.io #1844)
+- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter).pdf](https://ts2068.groups.io/g/main/message/1848) — application/pdf, 2172 KB (groups.io #1848)
+- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter)_01_Cropped.gif](https://ts2068.groups.io/g/main/message/1848) — image/gif, 433 KB (groups.io #1848)
+- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter)_02_Cropped.png](https://ts2068.groups.io/g/main/message/1848) — image/png, 330 KB (groups.io #1848)
+- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter).pdf](https://ts2068.groups.io/g/main/message/1850) — application/pdf, 2172 KB (groups.io #1850)
+- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter)_01_Cropped.gif](https://ts2068.groups.io/g/main/message/1850) — image/gif, 4 KB (groups.io #1850)
+- [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter)_02_Cropped.png](https://ts2068.groups.io/g/main/message/1850) — image/png, 330 KB (groups.io #1850)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

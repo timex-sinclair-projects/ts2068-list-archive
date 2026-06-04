@@ -18,7 +18,9 @@
 
 ## Attachments
 
-- [2025_-_[07]_July_26_-_ABQ_Retro_Meet-Up_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/0d/0d4f3e319531ddfc272fdaddf1dc7deb1fd300c4.jpg) — image/jpeg, 3556 KB (msg [8363](https://ts2068.groups.io/g/main/message/8363))
+View/download on the original groups.io message (group membership required).
+
+- [2025_-_[07]_July_26_-_ABQ_Retro_Meet-Up_01.jpg](https://ts2068.groups.io/g/main/message/8363) — image/jpeg, 3556 KB (groups.io #8363)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

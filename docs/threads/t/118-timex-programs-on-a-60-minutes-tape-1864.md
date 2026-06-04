@@ -15,8 +15,10 @@
 
 ## Attachments
 
-- [LISTing Newsletter Dec 1990_Page_03.jpg](https://archive.org/download/ts2068-groupsio-attachments/25/2559fe4fc05cbd144dee333cdec25ecfc6bc7236.jpg) — image/jpeg, 599 KB (msg [1864](https://ts2068.groups.io/g/main/message/1864))
-- [LISTing Newsletter Dec 1990_Page_03.pdf](https://archive.org/download/ts2068-groupsio-attachments/4f/4f987b9fcd5741bf0e0286b73d12d3881b74bb0d.pdf) — application/pdf, 2422 KB (msg [1864](https://ts2068.groups.io/g/main/message/1864))
+View/download on the original groups.io message (group membership required).
+
+- [LISTing Newsletter Dec 1990_Page_03.jpg](https://ts2068.groups.io/g/main/message/1864) — image/jpeg, 599 KB (groups.io #1864)
+- [LISTing Newsletter Dec 1990_Page_03.pdf](https://ts2068.groups.io/g/main/message/1864) — application/pdf, 2422 KB (groups.io #1864)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

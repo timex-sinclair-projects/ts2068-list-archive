@@ -53,19 +53,21 @@
 
 ## Attachments
 
-- [GrimmsFairyTrails.p](https://archive.org/download/ts2068-groupsio-attachments/ee/ee1b726655bfd5e897da2af3888f3c8545d85b99.p) — application/octet-stream, 9 KB (msg [2722](https://ts2068.groups.io/g/main/message/2722))
-- [GrimmsFairyTrails_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/dc/dc48b109fd0f63ac44a522614d29a3e772d275d1.png) — image/png, 9 KB (msg [2727](https://ts2068.groups.io/g/main/message/2727))
-- [Grimm's_Fairy_Trails_250_Points.png](https://archive.org/download/ts2068-groupsio-attachments/76/76a3751e744056ae9b4d1a4953d7b8822bc968c1.png) — image/png, 10 KB (msg [2733](https://ts2068.groups.io/g/main/message/2733))
-- [GrimmsFairyTrails.Instructions.1.jpg](https://archive.org/download/ts2068-groupsio-attachments/78/783a1100b731d3d27a3f847027543703222e2be8.jpg) — image/jpeg, 65 KB (msg [2733](https://ts2068.groups.io/g/main/message/2733))
-- [Grimm's_Fairy_Trails_(TS1000_Printout)(2023_01_27).pdf](https://archive.org/download/ts2068-groupsio-attachments/84/843c2c44c3135a97f13f1ae64e51cd324b58269a.pdf) — application/pdf, 47 KB (msg [2734](https://ts2068.groups.io/g/main/message/2734))
-- [Adam_Holds_TS2068_ROM_Disassembly_Book_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/96/968c81b57bcc1749c2e3f25e0c753df858625637.jpg) — image/jpeg, 580 KB (msg [2735](https://ts2068.groups.io/g/main/message/2735))
-- [Adam_Holds_TS2068_ROM_Disassembly_Book_02.jpg](https://archive.org/download/ts2068-groupsio-attachments/c7/c70898f6ac6d33219b5ba3f98062cb23d1acb3fd.jpg) — image/jpeg, 576 KB (msg [2735](https://ts2068.groups.io/g/main/message/2735))
-- [GrimmsFairyTrails.txt](https://archive.org/download/ts2068-groupsio-attachments/97/978e440c87f7182176e6cc9c2c591284192c08f6.txt) — text/plain, 11 KB (msg [2736](https://ts2068.groups.io/g/main/message/2736))
-- [Adam_Holds_TS2068_ROM_Disassembly_Book_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/0d/0dba96bf38649802c2b0644875bfff9df2e7331e.jpg) — image/jpeg, 22 KB (msg [2738](https://ts2068.groups.io/g/main/message/2738))
-- [Adam_Holds_TS2068_ROM_Disassembly_Book_02.jpg](https://archive.org/download/ts2068-groupsio-attachments/32/328a193feaa40f1e1625c26ac193bc3459ea5440.jpg) — image/jpeg, 23 KB (msg [2738](https://ts2068.groups.io/g/main/message/2738))
-- [IMG_2546.HEIC](https://archive.org/download/ts2068-groupsio-attachments/95/95b97a720c52d103124cdf14d29a8a2a2f11e7d7.HEIC) — image/heic, 1954 KB (msg [2750](https://ts2068.groups.io/g/main/message/2750))
-- [IMG_2547.HEIC](https://archive.org/download/ts2068-groupsio-attachments/0b/0be61b088c08e01cf5ed902157513df78e0bf51f.HEIC) — image/heic, 2030 KB (msg [2750](https://ts2068.groups.io/g/main/message/2750))
-- [zx81list.c](https://archive.org/download/ts2068-groupsio-attachments/97/9723656435f6c88b54aa5f85926535f2b86458d7.c) — text/x-csrc, 5 KB (msg [2777](https://ts2068.groups.io/g/main/message/2777))
+View/download on the original groups.io message (group membership required).
+
+- [GrimmsFairyTrails.p](https://ts2068.groups.io/g/main/message/2722) — application/octet-stream, 9 KB (groups.io #2722)
+- [GrimmsFairyTrails_Screenshot.png](https://ts2068.groups.io/g/main/message/2727) — image/png, 9 KB (groups.io #2727)
+- [Grimm's_Fairy_Trails_250_Points.png](https://ts2068.groups.io/g/main/message/2733) — image/png, 10 KB (groups.io #2733)
+- [GrimmsFairyTrails.Instructions.1.jpg](https://ts2068.groups.io/g/main/message/2733) — image/jpeg, 65 KB (groups.io #2733)
+- [Grimm's_Fairy_Trails_(TS1000_Printout)(2023_01_27).pdf](https://ts2068.groups.io/g/main/message/2734) — application/pdf, 47 KB (groups.io #2734)
+- [Adam_Holds_TS2068_ROM_Disassembly_Book_01.jpg](https://ts2068.groups.io/g/main/message/2735) — image/jpeg, 580 KB (groups.io #2735)
+- [Adam_Holds_TS2068_ROM_Disassembly_Book_02.jpg](https://ts2068.groups.io/g/main/message/2735) — image/jpeg, 576 KB (groups.io #2735)
+- [GrimmsFairyTrails.txt](https://ts2068.groups.io/g/main/message/2736) — text/plain, 11 KB (groups.io #2736)
+- [Adam_Holds_TS2068_ROM_Disassembly_Book_01.jpg](https://ts2068.groups.io/g/main/message/2738) — image/jpeg, 22 KB (groups.io #2738)
+- [Adam_Holds_TS2068_ROM_Disassembly_Book_02.jpg](https://ts2068.groups.io/g/main/message/2738) — image/jpeg, 23 KB (groups.io #2738)
+- [IMG_2546.HEIC](https://ts2068.groups.io/g/main/message/2750) — image/heic, 1954 KB (groups.io #2750)
+- [IMG_2547.HEIC](https://ts2068.groups.io/g/main/message/2750) — image/heic, 2030 KB (groups.io #2750)
+- [zx81list.c](https://ts2068.groups.io/g/main/message/2777) — text/x-csrc, 5 KB (groups.io #2777)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

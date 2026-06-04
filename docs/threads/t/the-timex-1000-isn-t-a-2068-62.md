@@ -28,10 +28,12 @@
 
 ## Attachments
 
-- [LIGHTS.P](https://archive.org/download/ts2068-groupsio-attachments/e8/e801b2d76e315779ee8ca734498d86b0542a8d3b.P) — application/octet-stream, 1 KB (msg [217](https://ts2068.groups.io/g/main/message/217))
-- [lights.tap](https://archive.org/download/ts2068-groupsio-attachments/d5/d5f7f7e09de980869d94daf110c44b0933388242.tap) — application/octet-stream, 0 KB (msg [217](https://ts2068.groups.io/g/main/message/217))
-- [Future_History-2068_SYNTAX_Newsletter_Nov_1983_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/47/473902413897da2faece40263f4fb8b3137b43e1.png) — image/png, 10 KB (msg [219](https://ts2068.groups.io/g/main/message/219))
-- [Lights_of_the_City_ZX81_SYNTAX_ZX80_Newsletter_Jan_1981_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/02/02143f421859402ca765cd92f2c719dfd04cda6a.png) — image/png, 9 KB (msg [219](https://ts2068.groups.io/g/main/message/219))
+View/download on the original groups.io message (group membership required).
+
+- [LIGHTS.P](https://ts2068.groups.io/g/main/message/217) — application/octet-stream, 1 KB (groups.io #217)
+- [lights.tap](https://ts2068.groups.io/g/main/message/217) — application/octet-stream, 0 KB (groups.io #217)
+- [Future_History-2068_SYNTAX_Newsletter_Nov_1983_Screenshot.png](https://ts2068.groups.io/g/main/message/219) — image/png, 10 KB (groups.io #219)
+- [Lights_of_the_City_ZX81_SYNTAX_ZX80_Newsletter_Jan_1981_Screenshot.png](https://ts2068.groups.io/g/main/message/219) — image/png, 9 KB (groups.io #219)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -18,9 +18,11 @@
 
 ## Attachments
 
-- [West Los Angeles ZX Computer Users  Group_Newsletter_1984_01_18.pdf](https://archive.org/download/ts2068-groupsio-attachments/a7/a73841a2d6c0ecf4ff4246f5dcc89be37f9d4757.pdf) — application/pdf, 1075 KB (msg [201](https://ts2068.groups.io/g/main/message/201))
-- [West Los Angeles ZX Computer Users  Group_Newsletter_1984_01_18.txt](https://archive.org/download/ts2068-groupsio-attachments/0f/0f8f067675325d055e66da22183ab897e9e52541.txt) — text/plain, 1 KB (msg [201](https://ts2068.groups.io/g/main/message/201))
-- [Timex_Shows_New_Peripherals_at_1984_CES.txt](https://archive.org/download/ts2068-groupsio-attachments/7c/7c9f7307dd46144a96b60a269fdde9a0f23dc2c2.txt) — text/plain, 2 KB (msg [205](https://ts2068.groups.io/g/main/message/205))
+View/download on the original groups.io message (group membership required).
+
+- [West Los Angeles ZX Computer Users  Group_Newsletter_1984_01_18.pdf](https://ts2068.groups.io/g/main/message/201) — application/pdf, 1075 KB (groups.io #201)
+- [West Los Angeles ZX Computer Users  Group_Newsletter_1984_01_18.txt](https://ts2068.groups.io/g/main/message/201) — text/plain, 1 KB (groups.io #201)
+- [Timex_Shows_New_Peripherals_at_1984_CES.txt](https://ts2068.groups.io/g/main/message/205) — text/plain, 2 KB (groups.io #205)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -30,12 +30,14 @@
 
 ## Attachments
 
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/d5/d54034023aba68ef797b92e069661eeced32e0e0.part) — image/png, 1159 KB (msg [854](https://ts2068.groups.io/g/main/message/854))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/d5/d54034023aba68ef797b92e069661eeced32e0e0.part) — application/octet-stream, 1159 KB (msg [855](https://ts2068.groups.io/g/main/message/855))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/d5/d54034023aba68ef797b92e069661eeced32e0e0.part) — application/octet-stream, 1159 KB (msg [856](https://ts2068.groups.io/g/main/message/856))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/d5/d5fceb6532643d0d84ffe09c40c481ecdf59e15a.part) — image/gif, 0 KB (msg [863](https://ts2068.groups.io/g/main/message/863))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/d5/d5fceb6532643d0d84ffe09c40c481ecdf59e15a.part) — image/gif, 0 KB (msg [864](https://ts2068.groups.io/g/main/message/864))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/d5/d5fceb6532643d0d84ffe09c40c481ecdf59e15a.part) — image/gif, 0 KB (msg [865](https://ts2068.groups.io/g/main/message/865))
+View/download on the original groups.io message (group membership required).
+
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/854) — image/png, 1159 KB (groups.io #854)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/855) — application/octet-stream, 1159 KB (groups.io #855)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/856) — application/octet-stream, 1159 KB (groups.io #856)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/863) — image/gif, 0 KB (groups.io #863)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/864) — image/gif, 0 KB (groups.io #864)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/865) — image/gif, 0 KB (groups.io #865)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

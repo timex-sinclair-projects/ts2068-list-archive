@@ -33,16 +33,18 @@
 
 ## Attachments
 
-- [Spectrum color bars and Y.png](https://archive.org/download/ts2068-groupsio-attachments/ce/ceafc2d7825e989c5e7f266a5de2d915ef59f176.png) — image/png, 180 KB (msg [249](https://ts2068.groups.io/g/main/message/249))
-- [Spectrum color bars and Y.png](https://archive.org/download/ts2068-groupsio-attachments/ce/ceafc2d7825e989c5e7f266a5de2d915ef59f176.png) — image/png, 180 KB (msg [253](https://ts2068.groups.io/g/main/message/253))
-- [Spectrum color bars and Y.png](https://archive.org/download/ts2068-groupsio-attachments/ce/ceafc2d7825e989c5e7f266a5de2d915ef59f176.png) — application/octet-stream, 180 KB (msg [256](https://ts2068.groups.io/g/main/message/256))
-- [BrightTest.png](https://archive.org/download/ts2068-groupsio-attachments/dc/dc96afa3730107fa0cfc4c6a0338a569ecc43ac6.png) — image/png, 51 KB (msg [259](https://ts2068.groups.io/g/main/message/259))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/be/becac381a2ddad1ae35b6fd2fe250275373248f9.png) — image/png, 144 KB (msg [259](https://ts2068.groups.io/g/main/message/259))
-- [BrightTest.png](https://archive.org/download/ts2068-groupsio-attachments/dc/dc96afa3730107fa0cfc4c6a0338a569ecc43ac6.png) — image/png, 51 KB (msg [259](https://ts2068.groups.io/g/main/message/259))
-- [BrightTestWave.svg](https://archive.org/download/ts2068-groupsio-attachments/25/2597ea4ae43b07084e190c128711d6111bfe9a66.svg) — image/svg+xml, 96 KB (msg [259](https://ts2068.groups.io/g/main/message/259))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/73/73b12e7dedec21dda6d952f3efce63910a924dbf.png) — image/png, 204 KB (msg [261](https://ts2068.groups.io/g/main/message/261))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/72/725235963f91b470326e7339fa99eadc242a2be2.png) — image/png, 122 KB (msg [261](https://ts2068.groups.io/g/main/message/261))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/30/3006f84cd30f857474e5cd7b82f83296ab0b1eea.png) — image/png, 350 KB (msg [263](https://ts2068.groups.io/g/main/message/263))
+View/download on the original groups.io message (group membership required).
+
+- [Spectrum color bars and Y.png](https://ts2068.groups.io/g/main/message/249) — image/png, 180 KB (groups.io #249)
+- [Spectrum color bars and Y.png](https://ts2068.groups.io/g/main/message/253) — image/png, 180 KB (groups.io #253)
+- [Spectrum color bars and Y.png](https://ts2068.groups.io/g/main/message/256) — application/octet-stream, 180 KB (groups.io #256)
+- [BrightTest.png](https://ts2068.groups.io/g/main/message/259) — image/png, 51 KB (groups.io #259)
+- [image.png](https://ts2068.groups.io/g/main/message/259) — image/png, 144 KB (groups.io #259)
+- [BrightTest.png](https://ts2068.groups.io/g/main/message/259) — image/png, 51 KB (groups.io #259)
+- [BrightTestWave.svg](https://ts2068.groups.io/g/main/message/259) — image/svg+xml, 96 KB (groups.io #259)
+- [image.png](https://ts2068.groups.io/g/main/message/261) — image/png, 204 KB (groups.io #261)
+- [image.png](https://ts2068.groups.io/g/main/message/261) — image/png, 122 KB (groups.io #261)
+- [image.png](https://ts2068.groups.io/g/main/message/263) — image/png, 350 KB (groups.io #263)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

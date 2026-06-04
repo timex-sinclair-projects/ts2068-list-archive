@@ -15,8 +15,10 @@
 
 ## Attachments
 
-- [TS1500_video_mod.png](https://archive.org/download/ts2068-groupsio-attachments/7d/7d1117977316e8d4bf4fda46fe2a7b15d0345f4d.png) — image/png, 115 KB (msg [3012](https://ts2068.groups.io/g/main/message/3012))
-- [red_TS1500.jpg](https://archive.org/download/ts2068-groupsio-attachments/da/dad3c99013cd7df33e53b8971b18eef4fb668455.jpg) — image/jpeg, 171 KB (msg [3012](https://ts2068.groups.io/g/main/message/3012))
+View/download on the original groups.io message (group membership required).
+
+- [TS1500_video_mod.png](https://ts2068.groups.io/g/main/message/3012) — image/png, 115 KB (groups.io #3012)
+- [red_TS1500.jpg](https://ts2068.groups.io/g/main/message/3012) — image/jpeg, 171 KB (groups.io #3012)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

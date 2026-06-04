@@ -21,8 +21,10 @@
 
 ## Attachments
 
-- [Mazeball_(1982)(Calliope Software)_Tape_01.png](https://archive.org/download/ts2068-groupsio-attachments/43/43f88df22970f0635c24e7d410a8fc4be47fea19.png) — image/png, 1029 KB (msg [3159](https://ts2068.groups.io/g/main/message/3159))
-- [Mazeball_(1982)(Calliope Software)_Tape_02.png](https://archive.org/download/ts2068-groupsio-attachments/96/96a3dd5a638e004d729d2bc6eb770a58f9b0eaeb.png) — image/png, 1070 KB (msg [3159](https://ts2068.groups.io/g/main/message/3159))
+View/download on the original groups.io message (group membership required).
+
+- [Mazeball_(1982)(Calliope Software)_Tape_01.png](https://ts2068.groups.io/g/main/message/3159) — image/png, 1029 KB (groups.io #3159)
+- [Mazeball_(1982)(Calliope Software)_Tape_02.png](https://ts2068.groups.io/g/main/message/3159) — image/png, 1070 KB (groups.io #3159)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

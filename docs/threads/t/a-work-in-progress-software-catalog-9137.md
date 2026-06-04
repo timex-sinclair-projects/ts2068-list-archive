@@ -28,8 +28,10 @@
 
 ## Attachments
 
-- [catalog.pdf](https://archive.org/download/ts2068-groupsio-attachments/37/37505b7faeb6ac6c35788ddecc5563c2f3976462.pdf) — application/pdf, 3305 KB (msg [9137](https://ts2068.groups.io/g/main/message/9137))
-- [mceclip1.png](https://archive.org/download/ts2068-groupsio-attachments/0e/0ea2febc8ac5a560b9a1ec0fc951dd5e25a7b17d.png) — image/png, 128 KB (msg [9154](https://ts2068.groups.io/g/main/message/9154))
+View/download on the original groups.io message (group membership required).
+
+- [catalog.pdf](https://ts2068.groups.io/g/main/message/9137) — application/pdf, 3305 KB (groups.io #9137)
+- [mceclip1.png](https://ts2068.groups.io/g/main/message/9154) — image/png, 128 KB (groups.io #9154)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

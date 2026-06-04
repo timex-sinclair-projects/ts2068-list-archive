@@ -16,9 +16,11 @@
 
 ## Attachments
 
-- [ZXComputing861200068.jpg](https://archive.org/download/ts2068-groupsio-attachments/4b/4ba895eaafcb717c76be60c52e06fb8d0a57b2a1.jpg) — image/jpeg, 208 KB (msg [8627](https://ts2068.groups.io/g/main/message/8627))
-- [ZXComputing861200069.jpg](https://archive.org/download/ts2068-groupsio-attachments/d4/d4e9a1e6def2dc93efc63443ed551de98f0ec597.jpg) — image/jpeg, 200 KB (msg [8627](https://ts2068.groups.io/g/main/message/8627))
-- [ZXComputing861200070.jpg](https://archive.org/download/ts2068-groupsio-attachments/fe/fe199844d2a39f6b9ed7d6105eb53f24c5881631.jpg) — image/jpeg, 209 KB (msg [8627](https://ts2068.groups.io/g/main/message/8627))
+View/download on the original groups.io message (group membership required).
+
+- [ZXComputing861200068.jpg](https://ts2068.groups.io/g/main/message/8627) — image/jpeg, 208 KB (groups.io #8627)
+- [ZXComputing861200069.jpg](https://ts2068.groups.io/g/main/message/8627) — image/jpeg, 200 KB (groups.io #8627)
+- [ZXComputing861200070.jpg](https://ts2068.groups.io/g/main/message/8627) — image/jpeg, 209 KB (groups.io #8627)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

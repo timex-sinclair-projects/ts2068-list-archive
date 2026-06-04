@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [bell_ts2000_system.jpg](https://archive.org/download/ts2068-groupsio-attachments/30/304ce28148dba61892763fdd7908da41ebccf6f8.jpg) — image/jpeg, 128 KB (msg [482](https://ts2068.groups.io/g/main/message/482))
+View/download on the original groups.io message (group membership required).
+
+- [bell_ts2000_system.jpg](https://ts2068.groups.io/g/main/message/482) — image/jpeg, 128 KB (groups.io #482)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

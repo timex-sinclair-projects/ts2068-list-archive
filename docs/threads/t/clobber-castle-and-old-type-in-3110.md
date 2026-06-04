@@ -19,11 +19,13 @@
 
 ## Attachments
 
-- [clobber2.tap](https://archive.org/download/ts2068-groupsio-attachments/d7/d72153a093013bb8607fd6e4a273416a518bea8f.tap) — application/x-spectrum-tap, 3 KB (msg [3110](https://ts2068.groups.io/g/main/message/3110))
-- [clobber2.bas](https://archive.org/download/ts2068-groupsio-attachments/cd/cdf96db091686c7280d473e215272713c2709d1b.bas) — application/octet-stream, 3 KB (msg [3110](https://ts2068.groups.io/g/main/message/3110))
-- [clobber2.png](https://archive.org/download/ts2068-groupsio-attachments/5b/5b9b3c48a43ae4d0bffdbecfc8a087150d4021a5.png) — image/png, 4 KB (msg [3110](https://ts2068.groups.io/g/main/message/3110))
-- [clobber2.tap](https://archive.org/download/ts2068-groupsio-attachments/1d/1d81360e9ef00deeec3c024378c2788f97f0e24f.tap) — application/x-spectrum-tap, 3 KB (msg [3116](https://ts2068.groups.io/g/main/message/3116))
-- [Clobber_Castle_(Dec_1983)(Sinclair_Programs(Vol_14)_Cropped_Picture.pn](https://archive.org/download/ts2068-groupsio-attachments/f6/f6f6cd9e34bf9dc55d03e2e8db7dd3c5a5c10aba.png) — image/png, 624 KB (msg [3122](https://ts2068.groups.io/g/main/message/3122))
+View/download on the original groups.io message (group membership required).
+
+- [clobber2.tap](https://ts2068.groups.io/g/main/message/3110) — application/x-spectrum-tap, 3 KB (groups.io #3110)
+- [clobber2.bas](https://ts2068.groups.io/g/main/message/3110) — application/octet-stream, 3 KB (groups.io #3110)
+- [clobber2.png](https://ts2068.groups.io/g/main/message/3110) — image/png, 4 KB (groups.io #3110)
+- [clobber2.tap](https://ts2068.groups.io/g/main/message/3116) — application/x-spectrum-tap, 3 KB (groups.io #3116)
+- [Clobber_Castle_(Dec_1983)(Sinclair_Programs(Vol_14)_Cropped_Picture.pn](https://ts2068.groups.io/g/main/message/3122) — image/png, 624 KB (groups.io #3122)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

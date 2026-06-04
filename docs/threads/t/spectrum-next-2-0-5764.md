@@ -34,10 +34,12 @@
 
 ## Attachments
 
-- [apple-touch-icon.png](https://archive.org/download/ts2068-groupsio-attachments/53/53d3152b96994eb82e5d57c16637ca536625a946.png) — image/png, 17 KB (msg [6017](https://ts2068.groups.io/g/main/message/6017))
-- [apple-touch-icon.png](https://archive.org/download/ts2068-groupsio-attachments/53/53d3152b96994eb82e5d57c16637ca536625a946.png) — image/png, 17 KB (msg [6017](https://ts2068.groups.io/g/main/message/6017))
-- [apple-touch-icon.png](https://archive.org/download/ts2068-groupsio-attachments/53/53d3152b96994eb82e5d57c16637ca536625a946.png) — image/png, 17 KB (msg [6018](https://ts2068.groups.io/g/main/message/6018))
-- [apple-touch-icon.png](https://archive.org/download/ts2068-groupsio-attachments/53/53d3152b96994eb82e5d57c16637ca536625a946.png) — image/png, 17 KB (msg [6018](https://ts2068.groups.io/g/main/message/6018))
+View/download on the original groups.io message (group membership required).
+
+- [apple-touch-icon.png](https://ts2068.groups.io/g/main/message/6017) — image/png, 17 KB (groups.io #6017)
+- [apple-touch-icon.png](https://ts2068.groups.io/g/main/message/6017) — image/png, 17 KB (groups.io #6017)
+- [apple-touch-icon.png](https://ts2068.groups.io/g/main/message/6018) — image/png, 17 KB (groups.io #6018)
+- [apple-touch-icon.png](https://ts2068.groups.io/g/main/message/6018) — image/png, 17 KB (groups.io #6018)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

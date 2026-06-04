@@ -22,9 +22,11 @@
 
 ## Attachments
 
-- [2068_Crater_2B_By_Paul_Bingham_1985_Image-Only.jpg](https://archive.org/download/ts2068-groupsio-attachments/12/126b8df925128fa26b3e4e1b248776651b62cc76.jpg) — image/jpeg, 259 KB (msg [934](https://ts2068.groups.io/g/main/message/934))
-- [2068_Crater_2B_By_Paul_Bingham_1985.jpg](https://archive.org/download/ts2068-groupsio-attachments/dd/dd51c8e3fe7edc76c28ab28b40ae51c2a1523d1d.jpg) — image/jpeg, 574 KB (msg [934](https://ts2068.groups.io/g/main/message/934))
-- [2068_Crater_2B_By_Paul_Bingham_1985.pdf](https://archive.org/download/ts2068-groupsio-attachments/96/96a0f06c8a6c956ea7eae01bec4100a6b6b3dcc4.pdf) — application/pdf, 1456 KB (msg [934](https://ts2068.groups.io/g/main/message/934))
+View/download on the original groups.io message (group membership required).
+
+- [2068_Crater_2B_By_Paul_Bingham_1985_Image-Only.jpg](https://ts2068.groups.io/g/main/message/934) — image/jpeg, 259 KB (groups.io #934)
+- [2068_Crater_2B_By_Paul_Bingham_1985.jpg](https://ts2068.groups.io/g/main/message/934) — image/jpeg, 574 KB (groups.io #934)
+- [2068_Crater_2B_By_Paul_Bingham_1985.pdf](https://ts2068.groups.io/g/main/message/934) — application/pdf, 1456 KB (groups.io #934)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -21,12 +21,14 @@
 
 ## Attachments
 
-- [Login-prompt.png](https://archive.org/download/ts2068-groupsio-attachments/29/29acf5e8943a2391d1833cd0ea5007db46b18732.png) — image/png, 27 KB (msg [5647](https://ts2068.groups.io/g/main/message/5647))
-- [Logged-in-screen1.png](https://archive.org/download/ts2068-groupsio-attachments/7b/7b845744ddf7788f87d765bc1a12fca08c1720ae.png) — image/png, 32 KB (msg [5647](https://ts2068.groups.io/g/main/message/5647))
-- [Logged-in-screen2.png](https://archive.org/download/ts2068-groupsio-attachments/af/af4245ca2d2899dc05de9a48ca91d9ee492c00d2.png) — image/png, 19 KB (msg [5647](https://ts2068.groups.io/g/main/message/5647))
-- [fuse-running-platoterm.png](https://archive.org/download/ts2068-groupsio-attachments/2c/2c59a303e8b878dd89573b7f3884a33b5cc1f0b1.png) — image/png, 25 KB (msg [5660](https://ts2068.groups.io/g/main/message/5660))
-- [socat-setup.png](https://archive.org/download/ts2068-groupsio-attachments/ab/ab217eca95206fb6122f3fc7a9780a8268d46775.png) — image/png, 83 KB (msg [5660](https://ts2068.groups.io/g/main/message/5660))
-- [fuse-setup.png](https://archive.org/download/ts2068-groupsio-attachments/f5/f5d419df3d2124a937fa0fb4b2d343198496a942.png) — image/png, 44 KB (msg [5660](https://ts2068.groups.io/g/main/message/5660))
+View/download on the original groups.io message (group membership required).
+
+- [Login-prompt.png](https://ts2068.groups.io/g/main/message/5647) — image/png, 27 KB (groups.io #5647)
+- [Logged-in-screen1.png](https://ts2068.groups.io/g/main/message/5647) — image/png, 32 KB (groups.io #5647)
+- [Logged-in-screen2.png](https://ts2068.groups.io/g/main/message/5647) — image/png, 19 KB (groups.io #5647)
+- [fuse-running-platoterm.png](https://ts2068.groups.io/g/main/message/5660) — image/png, 25 KB (groups.io #5660)
+- [socat-setup.png](https://ts2068.groups.io/g/main/message/5660) — image/png, 83 KB (groups.io #5660)
+- [fuse-setup.png](https://ts2068.groups.io/g/main/message/5660) — image/png, 44 KB (groups.io #5660)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

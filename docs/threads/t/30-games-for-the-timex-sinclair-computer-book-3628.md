@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [30_Games_for_the_Timex-Sinclair_Computer_(1983)(Bill_L_Behrendt)(Revie](https://archive.org/download/ts2068-groupsio-attachments/21/211bf53aff9cd1af8c3fc01ce9aedc17578c7ae2.rtf) — application/msword, 35 KB (msg [3628](https://ts2068.groups.io/g/main/message/3628))
+View/download on the original groups.io message (group membership required).
+
+- [30_Games_for_the_Timex-Sinclair_Computer_(1983)(Bill_L_Behrendt)(Revie](https://ts2068.groups.io/g/main/message/3628) — application/msword, 35 KB (groups.io #3628)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -22,9 +22,11 @@
 
 ## Attachments
 
-- [Byte-Back Keyboard.png](https://archive.org/download/ts2068-groupsio-attachments/ba/babf36468bd5d44a3a1e3430332e48bde46af94c.png) — image/png, 565 KB (msg [4416](https://ts2068.groups.io/g/main/message/4416))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/51/511e4a8d2393c7d5db3f6cf9dd8935bdd5a9ec06.png) — image/png, 655 KB (msg [4427](https://ts2068.groups.io/g/main/message/4427))
-- [image.png](https://archive.org/download/ts2068-groupsio-attachments/51/511e4a8d2393c7d5db3f6cf9dd8935bdd5a9ec06.png) — image/png, 655 KB (msg [4428](https://ts2068.groups.io/g/main/message/4428))
+View/download on the original groups.io message (group membership required).
+
+- [Byte-Back Keyboard.png](https://ts2068.groups.io/g/main/message/4416) — image/png, 565 KB (groups.io #4416)
+- [image.png](https://ts2068.groups.io/g/main/message/4427) — image/png, 655 KB (groups.io #4427)
+- [image.png](https://ts2068.groups.io/g/main/message/4428) — image/png, 655 KB (groups.io #4428)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -16,7 +16,9 @@
 
 ## Attachments
 
-- [TSUG 2-18-24.jpg](https://archive.org/download/ts2068-groupsio-attachments/0f/0f394d2f447da027810633de11137b6e545f0feb.jpg) — image/jpeg, 268 KB (msg [6111](https://ts2068.groups.io/g/main/message/6111))
+View/download on the original groups.io message (group membership required).
+
+- [TSUG 2-18-24.jpg](https://ts2068.groups.io/g/main/message/6111) — image/jpeg, 268 KB (groups.io #6111)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

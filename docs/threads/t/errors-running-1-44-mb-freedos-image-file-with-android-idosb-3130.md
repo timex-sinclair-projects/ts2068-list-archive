@@ -17,9 +17,11 @@
 
 ## Attachments
 
-- [WarajevoTS2068ErrsOnAndroidDOSEmulators.png](https://archive.org/download/ts2068-groupsio-attachments/70/703222557c4ea99ad7faa210ebb6d50785ce3a95.png) — image/png, 659 KB (msg [3130](https://ts2068.groups.io/g/main/message/3130))
-- [AndroidPhoneIDOSBoxWarajevoSetup.png](https://archive.org/download/ts2068-groupsio-attachments/72/72d5c2c4b626e60cab108db4a851a21e859a1d0d.png) — image/png, 48 KB (msg [3147](https://ts2068.groups.io/g/main/message/3147))
-- [AndroidPhone_lDosBox_WarejevoTS2068-exe.jpg](https://archive.org/download/ts2068-groupsio-attachments/da/daa83cff2680866f8da47e20bb0111438335936d.jpg) — image/jpeg, 825 KB (msg [3147](https://ts2068.groups.io/g/main/message/3147))
+View/download on the original groups.io message (group membership required).
+
+- [WarajevoTS2068ErrsOnAndroidDOSEmulators.png](https://ts2068.groups.io/g/main/message/3130) — image/png, 659 KB (groups.io #3130)
+- [AndroidPhoneIDOSBoxWarajevoSetup.png](https://ts2068.groups.io/g/main/message/3147) — image/png, 48 KB (groups.io #3147)
+- [AndroidPhone_lDosBox_WarejevoTS2068-exe.jpg](https://ts2068.groups.io/g/main/message/3147) — image/jpeg, 825 KB (groups.io #3147)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

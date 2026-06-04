@@ -18,7 +18,9 @@
 
 ## Attachments
 
-- [Lost_Safari_(1983)(Edward_Page)(Timex_1000)(Introduction)(Narration).m](https://archive.org/download/ts2068-groupsio-attachments/c0/c094d7b64792b2133df905795e19da128e7fc1a3.mp3) — audio/mpeg, 1532 KB (msg [3648](https://ts2068.groups.io/g/main/message/3648))
+View/download on the original groups.io message (group membership required).
+
+- [Lost_Safari_(1983)(Edward_Page)(Timex_1000)(Introduction)(Narration).m](https://ts2068.groups.io/g/main/message/3648) — audio/mpeg, 1532 KB (groups.io #3648)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

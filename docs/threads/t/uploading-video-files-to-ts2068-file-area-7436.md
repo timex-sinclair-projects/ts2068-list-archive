@@ -21,8 +21,10 @@
 
 ## Attachments
 
-- [The_Spectrum_(New_AACE_Meeting)(2024_12_07)(Video)_01_Snap_01.png](https://archive.org/download/ts2068-groupsio-attachments/2a/2acce9faca63001f9be41ba48a4b2bc2866749ce.png) — image/png, 1364 KB (msg [7438](https://ts2068.groups.io/g/main/message/7438))
-- [The_Spectrum_(New_AACE_Meeting)(2024_12_07)(Video)_02_Snap_01.png](https://archive.org/download/ts2068-groupsio-attachments/91/917302b8822026c79f36245fa172542598d56971.png) — image/png, 1346 KB (msg [7438](https://ts2068.groups.io/g/main/message/7438))
+View/download on the original groups.io message (group membership required).
+
+- [The_Spectrum_(New_AACE_Meeting)(2024_12_07)(Video)_01_Snap_01.png](https://ts2068.groups.io/g/main/message/7438) — image/png, 1364 KB (groups.io #7438)
+- [The_Spectrum_(New_AACE_Meeting)(2024_12_07)(Video)_02_Snap_01.png](https://ts2068.groups.io/g/main/message/7438) — image/png, 1346 KB (groups.io #7438)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [exp_memory.pdf](https://archive.org/download/ts2068-groupsio-attachments/4e/4e756d57bc0827da5f443a400a40b47588e4ca9a.pdf) — application/pdf, 101 KB (msg [7996](https://ts2068.groups.io/g/main/message/7996))
+View/download on the original groups.io message (group membership required).
+
+- [exp_memory.pdf](https://ts2068.groups.io/g/main/message/7996) — application/pdf, 101 KB (groups.io #7996)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

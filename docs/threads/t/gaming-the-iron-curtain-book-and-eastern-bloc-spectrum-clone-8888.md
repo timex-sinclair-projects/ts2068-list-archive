@@ -23,9 +23,11 @@
 
 ## Attachments
 
-- [TCE Video Index.txt](https://archive.org/download/ts2068-groupsio-attachments/a5/a5ecb93fda170811c0d493e162636383d7deefb8.txt) — text/plain, 44 KB (msg [8893](https://ts2068.groups.io/g/main/message/8893))
-- [apple-touch-icon.png](https://archive.org/download/ts2068-groupsio-attachments/67/67ba7ae9b36115430650c00bb62edfd16d4a2e41.png) — image/png, 4 KB (msg [8902](https://ts2068.groups.io/g/main/message/8902))
-- [maxresdefault.jpeg](https://archive.org/download/ts2068-groupsio-attachments/65/659bfd7450344d8516c056a798dfda0fb3cfb60c.jpeg) — image/jpeg, 49 KB (msg [8902](https://ts2068.groups.io/g/main/message/8902))
+View/download on the original groups.io message (group membership required).
+
+- [TCE Video Index.txt](https://ts2068.groups.io/g/main/message/8893) — text/plain, 44 KB (groups.io #8893)
+- [apple-touch-icon.png](https://ts2068.groups.io/g/main/message/8902) — image/png, 4 KB (groups.io #8902)
+- [maxresdefault.jpeg](https://ts2068.groups.io/g/main/message/8902) — image/jpeg, 49 KB (groups.io #8902)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

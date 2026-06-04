@@ -34,10 +34,12 @@
 
 ## Attachments
 
-- [TS2068 HDMI Output.jpg](https://archive.org/download/ts2068-groupsio-attachments/36/368ca81720b58421c07170fb6b5ee90c39543d7f.jpg) — image/jpeg, 223 KB (msg [43](https://ts2068.groups.io/g/main/message/43))
-- [TS2068 Composite Output.jpg](https://archive.org/download/ts2068-groupsio-attachments/32/32bb7e0ba5a22e62e4934d98df7f3fca53ab994f.jpg) — image/jpeg, 264 KB (msg [43](https://ts2068.groups.io/g/main/message/43))
-- [TS2068 HDMI Converter.jpg](https://archive.org/download/ts2068-groupsio-attachments/15/153f00bffb3cc0537637a10425a11d6ed077aff2.jpg) — image/jpeg, 383 KB (msg [43](https://ts2068.groups.io/g/main/message/43))
-- [TS2068 Hyperkin Sega Genesis Adapter Cable.jpg](https://archive.org/download/ts2068-groupsio-attachments/e0/e092d2d722868c34c8037f67cb894ae5e72e3719.jpg) — image/jpeg, 204 KB (msg [43](https://ts2068.groups.io/g/main/message/43))
+View/download on the original groups.io message (group membership required).
+
+- [TS2068 HDMI Output.jpg](https://ts2068.groups.io/g/main/message/43) — image/jpeg, 223 KB (groups.io #43)
+- [TS2068 Composite Output.jpg](https://ts2068.groups.io/g/main/message/43) — image/jpeg, 264 KB (groups.io #43)
+- [TS2068 HDMI Converter.jpg](https://ts2068.groups.io/g/main/message/43) — image/jpeg, 383 KB (groups.io #43)
+- [TS2068 Hyperkin Sega Genesis Adapter Cable.jpg](https://ts2068.groups.io/g/main/message/43) — image/jpeg, 204 KB (groups.io #43)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -18,6 +18,8 @@
 
 ## Attachments
 
-- [Unemployable.pdf](https://archive.org/download/ts2068-groupsio-attachments/7d/7dc1d1a7906f50e6bc679e7f00edd0ba34e75655.pdf) — application/pdf, 52 KB (msg [8851](https://ts2068.groups.io/g/main/message/8851))
+View/download on the original groups.io message (group membership required).
+
+- [Unemployable.pdf](https://ts2068.groups.io/g/main/message/8851) — application/pdf, 52 KB (groups.io #8851)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

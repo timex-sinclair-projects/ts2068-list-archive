@@ -30,14 +30,16 @@
 
 ## Attachments
 
-- [Resized-TimexInterface3.jpg](https://archive.org/download/ts2068-groupsio-attachments/67/67c988667182bd54e9b22422a209ba0eea5b95fd.jpg) — image/jpeg, 78 KB (msg [379](https://ts2068.groups.io/g/main/message/379))
-- [Resized-TimexInterface1.jpg](https://archive.org/download/ts2068-groupsio-attachments/e5/e5c31ddb82319f91adc37b2fd30b177920ff961c.jpg) — image/jpeg, 330 KB (msg [379](https://ts2068.groups.io/g/main/message/379))
-- [Resized-TimexInterface2.jpg](https://archive.org/download/ts2068-groupsio-attachments/8f/8fef65ecb2dcc343cea44ec16933fb96bb8da354.jpg) — image/jpeg, 300 KB (msg [379](https://ts2068.groups.io/g/main/message/379))
-- [Resized_TimexJoysticks.jpg](https://archive.org/download/ts2068-groupsio-attachments/60/6050393d437b40f87ceb145de4a31acddcc9e359.jpg) — image/jpeg, 320 KB (msg [379](https://ts2068.groups.io/g/main/message/379))
-- [Resized_Larken256kRAM.jpeg](https://archive.org/download/ts2068-groupsio-attachments/2d/2dc4847cab89648b0dab94c80f5b662cb3bf3423.jpeg) — image/jpeg, 193 KB (msg [379](https://ts2068.groups.io/g/main/message/379))
-- [Resized_OligerBoard1.jpg](https://archive.org/download/ts2068-groupsio-attachments/3b/3be8c67976a4a886586c4b3f3064a91aa9424419.jpg) — image/jpeg, 80 KB (msg [379](https://ts2068.groups.io/g/main/message/379))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [380](https://ts2068.groups.io/g/main/message/380))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [541](https://ts2068.groups.io/g/main/message/541))
+View/download on the original groups.io message (group membership required).
+
+- [Resized-TimexInterface3.jpg](https://ts2068.groups.io/g/main/message/379) — image/jpeg, 78 KB (groups.io #379)
+- [Resized-TimexInterface1.jpg](https://ts2068.groups.io/g/main/message/379) — image/jpeg, 330 KB (groups.io #379)
+- [Resized-TimexInterface2.jpg](https://ts2068.groups.io/g/main/message/379) — image/jpeg, 300 KB (groups.io #379)
+- [Resized_TimexJoysticks.jpg](https://ts2068.groups.io/g/main/message/379) — image/jpeg, 320 KB (groups.io #379)
+- [Resized_Larken256kRAM.jpeg](https://ts2068.groups.io/g/main/message/379) — image/jpeg, 193 KB (groups.io #379)
+- [Resized_OligerBoard1.jpg](https://ts2068.groups.io/g/main/message/379) — image/jpeg, 80 KB (groups.io #379)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/380) — image/png, 0 KB (groups.io #380)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/541) — image/png, 0 KB (groups.io #541)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

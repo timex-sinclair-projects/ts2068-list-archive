@@ -17,12 +17,14 @@
 
 ## Attachments
 
-- [TASWIDE.txt](https://archive.org/download/ts2068-groupsio-attachments/bd/bd585079277f59f6a3e5850a139dd7fd7f5311e6.txt) — text/plain, 0 KB (msg [2546](https://ts2068.groups.io/g/main/message/2546))
-- [TASWIDE_code.tap](https://archive.org/download/ts2068-groupsio-attachments/5c/5ca6b04a5472af21a9b4452b77b5490706f7edd6.tap) — application/x-spectrum-tap, 2 KB (msg [2546](https://ts2068.groups.io/g/main/message/2546))
-- [TASWIDEuse.tap](https://archive.org/download/ts2068-groupsio-attachments/4d/4d3ccc7f476c11a3f68c6f243d629a4b926fa042.tap) — application/x-spectrum-tap, 2 KB (msg [2546](https://ts2068.groups.io/g/main/message/2546))
-- [TASWIDEuse.tap](https://archive.org/download/ts2068-groupsio-attachments/43/435b78947a9b1d7a3ebf3d55ea2f298cf2af904c.tap) — application/x-spectrum-tap, 2 KB (msg [2563](https://ts2068.groups.io/g/main/message/2563))
-- [TASWIDEuse.png](https://archive.org/download/ts2068-groupsio-attachments/63/633c28a8ec38ba25556ccba88c9f1de6735fce7a.png) — image/png, 3 KB (msg [2563](https://ts2068.groups.io/g/main/message/2563))
-- [TASWIDE.txt](https://archive.org/download/ts2068-groupsio-attachments/17/1702bc065860d0a11a54f19dc957bcad69b2c5fe.txt) — text/plain, 0 KB (msg [2563](https://ts2068.groups.io/g/main/message/2563))
+View/download on the original groups.io message (group membership required).
+
+- [TASWIDE.txt](https://ts2068.groups.io/g/main/message/2546) — text/plain, 0 KB (groups.io #2546)
+- [TASWIDE_code.tap](https://ts2068.groups.io/g/main/message/2546) — application/x-spectrum-tap, 2 KB (groups.io #2546)
+- [TASWIDEuse.tap](https://ts2068.groups.io/g/main/message/2546) — application/x-spectrum-tap, 2 KB (groups.io #2546)
+- [TASWIDEuse.tap](https://ts2068.groups.io/g/main/message/2563) — application/x-spectrum-tap, 2 KB (groups.io #2563)
+- [TASWIDEuse.png](https://ts2068.groups.io/g/main/message/2563) — image/png, 3 KB (groups.io #2563)
+- [TASWIDE.txt](https://ts2068.groups.io/g/main/message/2563) — text/plain, 0 KB (groups.io #2563)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

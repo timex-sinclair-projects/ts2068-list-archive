@@ -16,7 +16,9 @@
 
 ## Attachments
 
-- [tspico-expansion-1-e1703253645769.png](https://archive.org/download/ts2068-groupsio-attachments/bd/bd4e0723020bc7a4aeb3258131772623def8c994.png) — image/png, 517 KB (msg [5371](https://ts2068.groups.io/g/main/message/5371))
+View/download on the original groups.io message (group membership required).
+
+- [tspico-expansion-1-e1703253645769.png](https://ts2068.groups.io/g/main/message/5371) — image/png, 517 KB (groups.io #5371)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

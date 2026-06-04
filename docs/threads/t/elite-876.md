@@ -38,12 +38,14 @@
 
 ## Attachments
 
-- [Elite-zx-spectrum-Keyboard_Overlay.jpg](https://archive.org/download/ts2068-groupsio-attachments/45/45216022d2be24db119fcae80f2424fdacf989fe.jpg) — image/jpeg, 40 KB (msg [2745](https://ts2068.groups.io/g/main/message/2745))
-- [Elite_KeyboardOverlay_TS2068_Cropped_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/0e/0e892ab2701b936e3842112b4166fb2f73286ef0.jpg) — image/jpeg, 262 KB (msg [4313](https://ts2068.groups.io/g/main/message/4313))
-- [Elite_KeyboardOverlay_TS2068_Cropped_02.jpg](https://archive.org/download/ts2068-groupsio-attachments/d7/d7039cd35c91f6d8373c9b55d370b9776a546933.jpg) — image/jpeg, 1542 KB (msg [4313](https://ts2068.groups.io/g/main/message/4313))
-- [Outlook-izjgnttr.jpg](https://archive.org/download/ts2068-groupsio-attachments/b0/b0ae0ca9bbc42079ec2618a245b38ce63a08d547.jpg) — image/jpeg, 32 KB (msg [4316](https://ts2068.groups.io/g/main/message/4316))
-- [Supreme Challenge Tape 1 - Side  2_(Elite_128K_Version)(Seems_to_work](https://archive.org/download/ts2068-groupsio-attachments/49/497de56e6c34fde4b38b05cdf9451e7dd1d30aa3.jpg) — image/jpeg, 506 KB (msg [4330](https://ts2068.groups.io/g/main/message/4330))
-- [Elite_on_TS2068_and_RGB_HDMI_monitor.jpg](https://archive.org/download/ts2068-groupsio-attachments/48/483fdbd193ac591c96b6723557d3d1df2285becb.jpg) — image/jpeg, 3968 KB (msg [4560](https://ts2068.groups.io/g/main/message/4560))
+View/download on the original groups.io message (group membership required).
+
+- [Elite-zx-spectrum-Keyboard_Overlay.jpg](https://ts2068.groups.io/g/main/message/2745) — image/jpeg, 40 KB (groups.io #2745)
+- [Elite_KeyboardOverlay_TS2068_Cropped_01.jpg](https://ts2068.groups.io/g/main/message/4313) — image/jpeg, 262 KB (groups.io #4313)
+- [Elite_KeyboardOverlay_TS2068_Cropped_02.jpg](https://ts2068.groups.io/g/main/message/4313) — image/jpeg, 1542 KB (groups.io #4313)
+- [Outlook-izjgnttr.jpg](https://ts2068.groups.io/g/main/message/4316) — image/jpeg, 32 KB (groups.io #4316)
+- [Supreme Challenge Tape 1 - Side  2_(Elite_128K_Version)(Seems_to_work](https://ts2068.groups.io/g/main/message/4330) — image/jpeg, 506 KB (groups.io #4330)
+- [Elite_on_TS2068_and_RGB_HDMI_monitor.jpg](https://ts2068.groups.io/g/main/message/4560) — image/jpeg, 3968 KB (groups.io #4560)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

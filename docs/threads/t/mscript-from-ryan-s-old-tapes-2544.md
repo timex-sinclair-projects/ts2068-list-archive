@@ -17,8 +17,10 @@
 
 ## Attachments
 
-- [mscript.tap](https://archive.org/download/ts2068-groupsio-attachments/e9/e942f002883035cb5ec553b6d23b937c12bc46b4.tap) — application/x-spectrum-tap, 11 KB (msg [2544](https://ts2068.groups.io/g/main/message/2544))
-- [mscript.png](https://archive.org/download/ts2068-groupsio-attachments/ef/eff93af0a2b7da3dfbc12fa26638e359bba5bc5b.png) — image/png, 2 KB (msg [2544](https://ts2068.groups.io/g/main/message/2544))
+View/download on the original groups.io message (group membership required).
+
+- [mscript.tap](https://ts2068.groups.io/g/main/message/2544) — application/x-spectrum-tap, 11 KB (groups.io #2544)
+- [mscript.png](https://ts2068.groups.io/g/main/message/2544) — image/png, 2 KB (groups.io #2544)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

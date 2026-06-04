@@ -23,20 +23,6 @@ os.makedirs(os.path.join(DOCS, "threads", "t"), exist_ok=True)
 with open(os.path.join(DATA, "threads.json"), encoding="utf-8") as f:
     threads = json.load(f)
 
-# attachment hosting config + sha1->path map (for archive.org links)
-cfg_path = os.path.join(DATA, "config.json")
-ATT_BASE = ""
-if os.path.exists(cfg_path):
-    ATT_BASE = json.load(open(cfg_path)).get("attachment_base_url", "")
-sha1_path = {}
-man_path = os.path.join(ROOT, "attachments", "manifest.json")
-if os.path.exists(man_path):
-    for sha1, meta in json.load(open(man_path)).items():
-        sha1_path[sha1] = meta["path"].split("attachments/", 1)[-1]
-
-def att_url(sha1):
-    return (ATT_BASE + sha1_path[sha1]) if (ATT_BASE and sha1 in sha1_path) else None
-
 def has_page(t):
     return t["count"] >= 2 or t["attachment_count"] > 0
 
@@ -90,18 +76,15 @@ for t in threads:
     if t["attachment_count"]:
         lines.append("## Attachments")
         lines.append("")
+        lines.append("View/download on the original groups.io message "
+                     "(group membership required).")
+        lines.append("")
         for m in t["messages"]:
             for a in m["attachments"]:
                 kb = a["size"] // 1024
-                u = att_url(a["sha1"])
                 name = md_escape(a["filename"])[:70]
-                label = f"[{name}]({u})" if u else name
-                lines.append(f"- {label} — {a['content_type']}, {kb} KB "
-                             f"(msg [{m['num']}]({m['url']}))")
-        if not ATT_BASE:
-            lines.append("")
-            lines.append("> Attachment files are archived; links activate once the "
-                         "attachment set is hosted.")
+                lines.append(f"- [{name}]({m['url']}) — {a['content_type']}, "
+                             f"{kb} KB (groups.io #{m['num']})")
         lines.append("")
     lines.append("> ⚠️ = groups.io message number interpolated near a deleted "
                  "message; may be off by 1–2. All others are exact.")

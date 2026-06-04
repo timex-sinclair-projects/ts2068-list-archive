@@ -18,11 +18,13 @@
 
 ## Attachments
 
-- [7B2F5B2D-44A0-4807-84FF-36E33F3D19EB.jpeg](https://archive.org/download/ts2068-groupsio-attachments/30/308239c8539e39fbe52eb187fce71c87bf3fce0a.jpeg) — image/jpeg, 64 KB (msg [472](https://ts2068.groups.io/g/main/message/472))
-- [7B2F5B2D-44A0-4807-84FF-36E33F3D19EB.jpeg](https://archive.org/download/ts2068-groupsio-attachments/cd/cd8e0837394ae5e82885cc3f0a0601e867df1d3f.jpeg) — image/jpeg, 64 KB (msg [473](https://ts2068.groups.io/g/main/message/473))
-- [7B2F5B2D-44A0-4807-84FF-36E33F3D19EB.jpeg](https://archive.org/download/ts2068-groupsio-attachments/67/67435f620037f4b82998065c6d9e6fad4800d665.jpeg) — image/jpeg, 64 KB (msg [474](https://ts2068.groups.io/g/main/message/474))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [474](https://ts2068.groups.io/g/main/message/474))
-- [IMG_0195.jpeg](https://archive.org/download/ts2068-groupsio-attachments/9d/9dfb2b39684642184e3b9f7c66bf80b993282c7b.jpeg) — image/jpeg, 387 KB (msg [539](https://ts2068.groups.io/g/main/message/539))
+View/download on the original groups.io message (group membership required).
+
+- [7B2F5B2D-44A0-4807-84FF-36E33F3D19EB.jpeg](https://ts2068.groups.io/g/main/message/472) — image/jpeg, 64 KB (groups.io #472)
+- [7B2F5B2D-44A0-4807-84FF-36E33F3D19EB.jpeg](https://ts2068.groups.io/g/main/message/473) — image/jpeg, 64 KB (groups.io #473)
+- [7B2F5B2D-44A0-4807-84FF-36E33F3D19EB.jpeg](https://ts2068.groups.io/g/main/message/474) — image/jpeg, 64 KB (groups.io #474)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/474) — image/png, 0 KB (groups.io #474)
+- [IMG_0195.jpeg](https://ts2068.groups.io/g/main/message/539) — image/jpeg, 387 KB (groups.io #539)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

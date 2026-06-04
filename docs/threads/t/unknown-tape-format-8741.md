@@ -16,7 +16,9 @@
 
 ## Attachments
 
-- [mystery_tape.wav](https://archive.org/download/ts2068-groupsio-attachments/32/320745273516f8c461005621e978d9e294c21f13.wav) — audio/x-wav, 27045 KB (msg [8742](https://ts2068.groups.io/g/main/message/8742))
+View/download on the original groups.io message (group membership required).
+
+- [mystery_tape.wav](https://ts2068.groups.io/g/main/message/8742) — audio/x-wav, 27045 KB (groups.io #8742)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -23,7 +23,9 @@
 
 ## Attachments
 
-- [tenebra_cartridge_2068.rar](https://archive.org/download/ts2068-groupsio-attachments/3d/3dd267e1b82e35ff2d6771685f87ef12b70493fd.rar) — application/octet-stream, 23 KB (msg [4343](https://ts2068.groups.io/g/main/message/4343))
+View/download on the original groups.io message (group membership required).
+
+- [tenebra_cartridge_2068.rar](https://ts2068.groups.io/g/main/message/4343) — application/octet-stream, 23 KB (groups.io #4343)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

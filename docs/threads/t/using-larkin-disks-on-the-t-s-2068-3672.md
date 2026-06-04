@@ -46,11 +46,13 @@
 
 ## Attachments
 
-- [LarKen1.JPG](https://archive.org/download/ts2068-groupsio-attachments/d0/d092f986b79c61d190c8dc64a5a99e93ec6c67ee.JPG) — image/jpeg, 63 KB (msg [3691](https://ts2068.groups.io/g/main/message/3691))
-- [twisandcart.jpg](https://archive.org/download/ts2068-groupsio-attachments/cf/cf3ccb1c2b45b492cecd604bf007acac758bbfd0.jpg) — image/jpeg, 20 KB (msg [3691](https://ts2068.groups.io/g/main/message/3691))
-- [Twisterbrd1.jpg](https://archive.org/download/ts2068-groupsio-attachments/e6/e632488155685079017cfc1ac3948ef7ec85ccc6.jpg) — image/jpeg, 21 KB (msg [3691](https://ts2068.groups.io/g/main/message/3691))
-- [Article_Larken_Disk_Menu_(David_Solly).pdf](https://archive.org/download/ts2068-groupsio-attachments/fc/fc779573599be47dc62dbbd6303d01ed3fb3865e.pdf) — application/pdf, 60 KB (msg [3692](https://ts2068.groups.io/g/main/message/3692))
-- [LARKEN DOS version L3F operating manual.htm](https://archive.org/download/ts2068-groupsio-attachments/a5/a5984d22a4f912df40755f2f25e70f04b2b537f4.htm) — text/html, 41 KB (msg [3695](https://ts2068.groups.io/g/main/message/3695))
+View/download on the original groups.io message (group membership required).
+
+- [LarKen1.JPG](https://ts2068.groups.io/g/main/message/3691) — image/jpeg, 63 KB (groups.io #3691)
+- [twisandcart.jpg](https://ts2068.groups.io/g/main/message/3691) — image/jpeg, 20 KB (groups.io #3691)
+- [Twisterbrd1.jpg](https://ts2068.groups.io/g/main/message/3691) — image/jpeg, 21 KB (groups.io #3691)
+- [Article_Larken_Disk_Menu_(David_Solly).pdf](https://ts2068.groups.io/g/main/message/3692) — application/pdf, 60 KB (groups.io #3692)
+- [LARKEN DOS version L3F operating manual.htm](https://ts2068.groups.io/g/main/message/3695) — text/html, 41 KB (groups.io #3695)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

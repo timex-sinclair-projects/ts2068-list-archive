@@ -35,10 +35,12 @@
 
 ## Attachments
 
-- [image.jpeg](https://archive.org/download/ts2068-groupsio-attachments/e6/e605e163257ed30225cf2637c78a0176b23f007b.jpeg) — image/jpeg, 28 KB (msg [8766](https://ts2068.groups.io/g/main/message/8766))
-- [image.jpeg](https://archive.org/download/ts2068-groupsio-attachments/e6/e605e163257ed30225cf2637c78a0176b23f007b.jpeg) — image/jpeg, 28 KB (msg [8778](https://ts2068.groups.io/g/main/message/8778))
-- [Fusion_Book_Next_Magazine.gif](https://archive.org/download/ts2068-groupsio-attachments/29/29ce1427f7daeabde50036973d3dd2947f7e50e6.gif) — image/gif, 470 KB (msg [8943](https://ts2068.groups.io/g/main/message/8943))
-- [IMG_20260109_181419_243.jpg](https://archive.org/download/ts2068-groupsio-attachments/c5/c5290e8086446d06e3df71ad6659a2f13ae26a0e.jpg) — image/jpeg, 8077 KB (msg [8945](https://ts2068.groups.io/g/main/message/8945))
+View/download on the original groups.io message (group membership required).
+
+- [image.jpeg](https://ts2068.groups.io/g/main/message/8766) — image/jpeg, 28 KB (groups.io #8766)
+- [image.jpeg](https://ts2068.groups.io/g/main/message/8778) — image/jpeg, 28 KB (groups.io #8778)
+- [Fusion_Book_Next_Magazine.gif](https://ts2068.groups.io/g/main/message/8943) — image/gif, 470 KB (groups.io #8943)
+- [IMG_20260109_181419_243.jpg](https://ts2068.groups.io/g/main/message/8945) — image/jpeg, 8077 KB (groups.io #8945)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

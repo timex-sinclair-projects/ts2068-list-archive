@@ -69,19 +69,21 @@
 
 ## Attachments
 
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [107](https://ts2068.groups.io/g/main/message/107))
-- [Timex_Sinclair_Books_2021_06_22-01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/8d/8d79f87f93024d8c0815a310e4511c69da1720fe.jpg) — image/jpeg, 283 KB (msg [113](https://ts2068.groups.io/g/main/message/113))
-- [Timex_Sinclair_Books_2021_06_22-02_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/d9/d905644d866ed6388843e80338b8cad0cd504b9b.jpg) — image/jpeg, 315 KB (msg [113](https://ts2068.groups.io/g/main/message/113))
-- [Timex_Sinclair_Books_2021_06_22-03_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/cf/cf2855244c0171f3715fdc6f28254c04bef20bf3.jpg) — image/jpeg, 358 KB (msg [113](https://ts2068.groups.io/g/main/message/113))
-- [Timex_Sinclair_Books_2021_06_22-04_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/aa/aa33e54964022c576996c1563ac6d353777f9373.jpg) — image/jpeg, 286 KB (msg [113](https://ts2068.groups.io/g/main/message/113))
-- [Timex_Sinclair_Books_2021_06_22-05_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/a4/a4585af5931685cd6b766f4c8dcf1d420eb3fd71.jpg) — image/jpeg, 296 KB (msg [113](https://ts2068.groups.io/g/main/message/113))
-- [Timex_Sinclair_Books_2021_06_22-06_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/05/05a733d5ed9b8a5223124290a27c79edc68ca52e.jpg) — image/jpeg, 306 KB (msg [113](https://ts2068.groups.io/g/main/message/113))
-- [Timex_Sinclair_Books_2021_06_22-07_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/9d/9dba1b5bbd24e2cedb7a67ed25edc854725def88.jpg) — image/jpeg, 269 KB (msg [113](https://ts2068.groups.io/g/main/message/113))
-- [Timex_Sinclair_Books_2021_06_22-08_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/6e/6e12a16e397cb4792a319a09b0b03a1252640d9e.jpg) — image/jpeg, 133 KB (msg [113](https://ts2068.groups.io/g/main/message/113))
-- [Timex_Sinclair_Books_2021_06_22-09-Writing_in_Book_Example_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/8f/8f417767dbf68f0059df8b802190e133df05fa39.jpg) — image/jpeg, 338 KB (msg [113](https://ts2068.groups.io/g/main/message/113))
-- [3D_Drawing_3.png](https://archive.org/download/ts2068-groupsio-attachments/be/be9026a34175a26ba9cab15331a46f4748f922bc.png) — image/png, 4 KB (msg [1548](https://ts2068.groups.io/g/main/message/1548))
-- [3D_Drawing_3.png](https://archive.org/download/ts2068-groupsio-attachments/be/be9026a34175a26ba9cab15331a46f4748f922bc.png) — image/png, 4 KB (msg [1548](https://ts2068.groups.io/g/main/message/1548))
-- [3D_Drawing_3.TAP](https://archive.org/download/ts2068-groupsio-attachments/c7/c7881e620e6c02c36df2ef76404bab2e2ab1919c.TAP) — application/octet-stream, 6 KB (msg [1548](https://ts2068.groups.io/g/main/message/1548))
+View/download on the original groups.io message (group membership required).
+
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/107) — image/png, 0 KB (groups.io #107)
+- [Timex_Sinclair_Books_2021_06_22-01_Cropped.jpg](https://ts2068.groups.io/g/main/message/113) — image/jpeg, 283 KB (groups.io #113)
+- [Timex_Sinclair_Books_2021_06_22-02_Cropped.jpg](https://ts2068.groups.io/g/main/message/113) — image/jpeg, 315 KB (groups.io #113)
+- [Timex_Sinclair_Books_2021_06_22-03_Cropped.jpg](https://ts2068.groups.io/g/main/message/113) — image/jpeg, 358 KB (groups.io #113)
+- [Timex_Sinclair_Books_2021_06_22-04_Cropped.jpg](https://ts2068.groups.io/g/main/message/113) — image/jpeg, 286 KB (groups.io #113)
+- [Timex_Sinclair_Books_2021_06_22-05_Cropped.jpg](https://ts2068.groups.io/g/main/message/113) — image/jpeg, 296 KB (groups.io #113)
+- [Timex_Sinclair_Books_2021_06_22-06_Cropped.jpg](https://ts2068.groups.io/g/main/message/113) — image/jpeg, 306 KB (groups.io #113)
+- [Timex_Sinclair_Books_2021_06_22-07_Cropped.jpg](https://ts2068.groups.io/g/main/message/113) — image/jpeg, 269 KB (groups.io #113)
+- [Timex_Sinclair_Books_2021_06_22-08_Cropped.jpg](https://ts2068.groups.io/g/main/message/113) — image/jpeg, 133 KB (groups.io #113)
+- [Timex_Sinclair_Books_2021_06_22-09-Writing_in_Book_Example_Cropped.jpg](https://ts2068.groups.io/g/main/message/113) — image/jpeg, 338 KB (groups.io #113)
+- [3D_Drawing_3.png](https://ts2068.groups.io/g/main/message/1548) — image/png, 4 KB (groups.io #1548)
+- [3D_Drawing_3.png](https://ts2068.groups.io/g/main/message/1548) — image/png, 4 KB (groups.io #1548)
+- [3D_Drawing_3.TAP](https://ts2068.groups.io/g/main/message/1548) — application/octet-stream, 6 KB (groups.io #1548)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

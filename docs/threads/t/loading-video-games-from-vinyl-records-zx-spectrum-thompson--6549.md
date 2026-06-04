@@ -22,10 +22,12 @@
 
 ## Attachments
 
-- [Pete_Shelley_XL1_LP.jpg](https://archive.org/download/ts2068-groupsio-attachments/12/12b22475ee2d2803c68b0a5e6bc42d35d0ee3453.jpg) — image/jpeg, 1260 KB (msg [6552](https://ts2068.groups.io/g/main/message/6552))
-- [Pete_Shelley_XL1_Back.jpg](https://archive.org/download/ts2068-groupsio-attachments/93/938c2e534081f040c0acfa832ed62959017ba57b.jpg) — image/jpeg, 2269 KB (msg [6552](https://ts2068.groups.io/g/main/message/6552))
-- [Pete_Shelley_XL1_Front.jpg](https://archive.org/download/ts2068-groupsio-attachments/f2/f261702403d0cdb36658ac6804d4c527ecac0a5b.jpg) — image/jpeg, 4091 KB (msg [6552](https://ts2068.groups.io/g/main/message/6552))
-- [Outlook-r2rxmuie.jpg](https://archive.org/download/ts2068-groupsio-attachments/f9/f928556518dd98e2a38948b3d57f9e92c684264d.jpg) — image/jpeg, 17 KB (msg [6588](https://ts2068.groups.io/g/main/message/6588))
+View/download on the original groups.io message (group membership required).
+
+- [Pete_Shelley_XL1_LP.jpg](https://ts2068.groups.io/g/main/message/6552) — image/jpeg, 1260 KB (groups.io #6552)
+- [Pete_Shelley_XL1_Back.jpg](https://ts2068.groups.io/g/main/message/6552) — image/jpeg, 2269 KB (groups.io #6552)
+- [Pete_Shelley_XL1_Front.jpg](https://ts2068.groups.io/g/main/message/6552) — image/jpeg, 4091 KB (groups.io #6552)
+- [Outlook-r2rxmuie.jpg](https://ts2068.groups.io/g/main/message/6588) — image/jpeg, 17 KB (groups.io #6588)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

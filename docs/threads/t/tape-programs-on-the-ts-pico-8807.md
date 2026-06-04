@@ -47,9 +47,11 @@
 
 ## Attachments
 
-- [Tomahawk.tap](https://archive.org/download/ts2068-groupsio-attachments/c8/c81a6db6e8d997c107de75dc6810f3fbd56d3be8.tap) — application/octet-stream, 42 KB (msg [8809](https://ts2068.groups.io/g/main/message/8809))
-- [HI-Z.P](https://archive.org/download/ts2068-groupsio-attachments/a9/a9ab7c9849fa1f199ce1b3b6e327ab23b47170f6.P) — text/x-pascal, 14 KB (msg [8825](https://ts2068.groups.io/g/main/message/8825))
-- [Tomahawk.mp4](https://archive.org/download/ts2068-groupsio-attachments/e9/e90e8e53e7d0db2cb8dc48f6e9ea5f1fdd4315ea.mp4) — video/mp4, 8452 KB (msg [8826](https://ts2068.groups.io/g/main/message/8826))
+View/download on the original groups.io message (group membership required).
+
+- [Tomahawk.tap](https://ts2068.groups.io/g/main/message/8809) — application/octet-stream, 42 KB (groups.io #8809)
+- [HI-Z.P](https://ts2068.groups.io/g/main/message/8825) — text/x-pascal, 14 KB (groups.io #8825)
+- [Tomahawk.mp4](https://ts2068.groups.io/g/main/message/8826) — video/mp4, 8452 KB (groups.io #8826)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

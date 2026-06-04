@@ -17,8 +17,10 @@
 
 ## Attachments
 
-- [Two_ZX81_Sickers_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/7d/7d6fc34ee895aee822d50fa6db8948e7d6482188.jpg) — image/jpeg, 135 KB (msg [2758](https://ts2068.groups.io/g/main/message/2758))
-- [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/da/dae31a9a3cf0db461a36e8d678a8e269b83d710e.jpeg) — image/jpeg, 123 KB (msg [2764](https://ts2068.groups.io/g/main/message/2764))
+View/download on the original groups.io message (group membership required).
+
+- [Two_ZX81_Sickers_Cropped.jpg](https://ts2068.groups.io/g/main/message/2758) — image/jpeg, 135 KB (groups.io #2758)
+- [image0.jpeg](https://ts2068.groups.io/g/main/message/2764) — image/jpeg, 123 KB (groups.io #2764)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

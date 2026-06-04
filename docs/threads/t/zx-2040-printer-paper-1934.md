@@ -22,8 +22,10 @@
 
 ## Attachments
 
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [1936](https://ts2068.groups.io/g/main/message/1936))
-- [JLO printer card.docx](https://archive.org/download/ts2068-groupsio-attachments/a1/a173a8ad96a2f3087ef1223bf369adad1ec6071c.docx) — application/vnd.openxmlformats-officedocument.wordprocessingml.document, 700 KB (msg [1941](https://ts2068.groups.io/g/main/message/1941))
+View/download on the original groups.io message (group membership required).
+
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/1936) — image/png, 0 KB (groups.io #1936)
+- [JLO printer card.docx](https://ts2068.groups.io/g/main/message/1941) — application/vnd.openxmlformats-officedocument.wordprocessingml.document, 700 KB (groups.io #1941)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

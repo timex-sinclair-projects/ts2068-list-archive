@@ -17,7 +17,9 @@
 
 ## Attachments
 
-- [TS2068 TSPico SAVING and LOADING to sd card.doc](https://archive.org/download/ts2068-groupsio-attachments/9a/9a93c1904af700e67989f9f620a6c8b8289c37c6.doc) — application/msword, 24 KB (msg [6445](https://ts2068.groups.io/g/main/message/6445))
+View/download on the original groups.io message (group membership required).
+
+- [TS2068 TSPico SAVING and LOADING to sd card.doc](https://ts2068.groups.io/g/main/message/6445) — application/msword, 24 KB (groups.io #6445)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

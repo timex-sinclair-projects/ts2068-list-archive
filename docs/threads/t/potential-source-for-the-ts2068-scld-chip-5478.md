@@ -27,9 +27,11 @@
 
 ## Attachments
 
-- [Pages from CATS v4 n1 Apr 1986-2.jpg](https://archive.org/download/ts2068-groupsio-attachments/a5/a5208c5a7ed9f31a5b546e301728bd25560f1a19.jpg) — image/jpeg, 112 KB (msg [5478](https://ts2068.groups.io/g/main/message/5478))
-- [Pages from CATS v4 n1 Apr 1986-2.jpg](https://archive.org/download/ts2068-groupsio-attachments/a5/a5208c5a7ed9f31a5b546e301728bd25560f1a19.jpg) — image/jpeg, 112 KB (msg [5479](https://ts2068.groups.io/g/main/message/5479))
-- [Pages from CATS v4 n1 Apr 1986-2.jpg](https://archive.org/download/ts2068-groupsio-attachments/a5/a5208c5a7ed9f31a5b546e301728bd25560f1a19.jpg) — application/octet-stream, 112 KB (msg [5483](https://ts2068.groups.io/g/main/message/5483))
+View/download on the original groups.io message (group membership required).
+
+- [Pages from CATS v4 n1 Apr 1986-2.jpg](https://ts2068.groups.io/g/main/message/5478) — image/jpeg, 112 KB (groups.io #5478)
+- [Pages from CATS v4 n1 Apr 1986-2.jpg](https://ts2068.groups.io/g/main/message/5479) — image/jpeg, 112 KB (groups.io #5479)
+- [Pages from CATS v4 n1 Apr 1986-2.jpg](https://ts2068.groups.io/g/main/message/5483) — application/octet-stream, 112 KB (groups.io #5483)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

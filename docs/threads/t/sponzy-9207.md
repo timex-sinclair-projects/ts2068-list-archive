@@ -16,8 +16,10 @@
 
 ## Attachments
 
-- [SponzyKBD_2.svg](https://archive.org/download/ts2068-groupsio-attachments/44/441273f8e9ff5f44a3a4cab7ed8f8c03f5be55d1.svg) — image/svg+xml, 94 KB (msg [9212](https://ts2068.groups.io/g/main/message/9212))
-- [SponzyKBD_2.pdf](https://archive.org/download/ts2068-groupsio-attachments/9e/9e1d1b837dd77451a2ff106d36deb8711ff91624.pdf) — application/pdf, 63 KB (msg [9212](https://ts2068.groups.io/g/main/message/9212))
+View/download on the original groups.io message (group membership required).
+
+- [SponzyKBD_2.svg](https://ts2068.groups.io/g/main/message/9212) — image/svg+xml, 94 KB (groups.io #9212)
+- [SponzyKBD_2.pdf](https://ts2068.groups.io/g/main/message/9212) — application/pdf, 63 KB (groups.io #9212)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -23,10 +23,12 @@
 
 ## Attachments
 
-- [hfvU9t.jpg](https://archive.org/download/ts2068-groupsio-attachments/c9/c9b08d9d35e6da17ccb2800408c248983fe05508.jpg) — image/jpeg, 160 KB (msg [6996](https://ts2068.groups.io/g/main/message/6996))
-- [hfvU9t.jpg](https://archive.org/download/ts2068-groupsio-attachments/c9/c9b08d9d35e6da17ccb2800408c248983fe05508.jpg) — image/jpeg, 160 KB (msg [6997](https://ts2068.groups.io/g/main/message/6997))
-- [Zeddytron2081.zip](https://archive.org/download/ts2068-groupsio-attachments/ac/ac9dcc9105182e0bc1fa4980e618db5fce49fb46.zip) — application/zip, 0 KB (msg [6998](https://ts2068.groups.io/g/main/message/6998))
-- [zeddytron_2081_final.zip](https://archive.org/download/ts2068-groupsio-attachments/32/3251bc1972ffeb07df7af91b07dc2e23fb7a388a.zip) — application/zip, 8 KB (msg [7000](https://ts2068.groups.io/g/main/message/7000))
+View/download on the original groups.io message (group membership required).
+
+- [hfvU9t.jpg](https://ts2068.groups.io/g/main/message/6996) — image/jpeg, 160 KB (groups.io #6996)
+- [hfvU9t.jpg](https://ts2068.groups.io/g/main/message/6997) — image/jpeg, 160 KB (groups.io #6997)
+- [Zeddytron2081.zip](https://ts2068.groups.io/g/main/message/6998) — application/zip, 0 KB (groups.io #6998)
+- [zeddytron_2081_final.zip](https://ts2068.groups.io/g/main/message/7000) — application/zip, 8 KB (groups.io #7000)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

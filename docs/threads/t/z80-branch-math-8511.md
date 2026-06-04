@@ -21,7 +21,9 @@
 
 ## Attachments
 
-- [Z80-Branch-Signed-Greater-Than.txt](https://archive.org/download/ts2068-groupsio-attachments/f2/f220572f54afc383c497c75845852b1c1f0a8743.txt) — text/plain, 0 KB (msg [8515](https://ts2068.groups.io/g/main/message/8515))
+View/download on the original groups.io message (group membership required).
+
+- [Z80-Branch-Signed-Greater-Than.txt](https://ts2068.groups.io/g/main/message/8515) — text/plain, 0 KB (groups.io #8515)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

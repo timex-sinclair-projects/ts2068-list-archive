@@ -26,12 +26,14 @@
 
 ## Attachments
 
-- [magicsquare.asm](https://archive.org/download/ts2068-groupsio-attachments/e9/e939fdd35e0688d71c1617f0f66b8c5f7b5bef8e.asm) — application/octet-stream, 7 KB (msg [4429](https://ts2068.groups.io/g/main/message/4429))
-- [magicsquare.txt](https://archive.org/download/ts2068-groupsio-attachments/14/14b3f92f2e00a10e3b7a745819e13f5f4eef82c9.txt) — text/plain, 10 KB (msg [4429](https://ts2068.groups.io/g/main/message/4429))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [4430](https://ts2068.groups.io/g/main/message/4430))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [4431](https://ts2068.groups.io/g/main/message/4431))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [4431](https://ts2068.groups.io/g/main/message/4431))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — application/octet-stream, 8 KB (msg [4433](https://ts2068.groups.io/g/main/message/4433))
+View/download on the original groups.io message (group membership required).
+
+- [magicsquare.asm](https://ts2068.groups.io/g/main/message/4429) — application/octet-stream, 7 KB (groups.io #4429)
+- [magicsquare.txt](https://ts2068.groups.io/g/main/message/4429) — text/plain, 10 KB (groups.io #4429)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/4430) — image/jpeg, 8 KB (groups.io #4430)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/4431) — image/jpeg, 8 KB (groups.io #4431)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/4431) — image/jpeg, 8 KB (groups.io #4431)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/4433) — application/octet-stream, 8 KB (groups.io #4433)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

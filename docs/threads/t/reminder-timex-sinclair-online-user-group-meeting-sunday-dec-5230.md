@@ -19,9 +19,11 @@
 
 ## Attachments
 
-- [image0.png](https://archive.org/download/ts2068-groupsio-attachments/01/01464587d83bf81353cdf0e2abb86eb078c4bca6.png) — image/png, 135 KB (msg [5231](https://ts2068.groups.io/g/main/message/5231))
-- [image1.png](https://archive.org/download/ts2068-groupsio-attachments/b5/b5e787bdb15b3a4d369f780343da53d12ee2677c.png) — image/png, 156 KB (msg [5231](https://ts2068.groups.io/g/main/message/5231))
-- [Xmas Star 3.z81](https://archive.org/download/ts2068-groupsio-attachments/b6/b699464a96f37f2924bf904ee8ac0888e908fca8.z81) — application/octet-stream, 4 KB (msg [5231](https://ts2068.groups.io/g/main/message/5231))
+View/download on the original groups.io message (group membership required).
+
+- [image0.png](https://ts2068.groups.io/g/main/message/5231) — image/png, 135 KB (groups.io #5231)
+- [image1.png](https://ts2068.groups.io/g/main/message/5231) — image/png, 156 KB (groups.io #5231)
+- [Xmas Star 3.z81](https://ts2068.groups.io/g/main/message/5231) — application/octet-stream, 4 KB (groups.io #5231)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

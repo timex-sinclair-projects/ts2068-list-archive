@@ -47,17 +47,19 @@
 
 ## Attachments
 
-- [Timeblasters_(1983)(Calliope  Software)(White_Label)(3-20-83)_Side_01](https://archive.org/download/ts2068-groupsio-attachments/de/deb08db3c54838f20199f4110f9bf370d69c88d8.png) — image/png, 1017 KB (msg [3167](https://ts2068.groups.io/g/main/message/3167))
-- [Timeblasters_(1983)(Calliope  Software)(White_Label)(3-20-83)_Side_02](https://archive.org/download/ts2068-groupsio-attachments/f1/f127b839029c9bd3cda98cc6bbc474b8ce9de9ce.png) — image/png, 993 KB (msg [3167](https://ts2068.groups.io/g/main/message/3167))
-- [tb32.p](https://archive.org/download/ts2068-groupsio-attachments/7b/7bbcc03f23644f830c6dd9f5bb426c60656d8fbe.p) — application/octet-stream, 4 KB (msg [3171](https://ts2068.groups.io/g/main/message/3171))
-- [tb32.tzx](https://archive.org/download/ts2068-groupsio-attachments/f8/f8164ee15cbef43018660bc62b8a27bcfad22cff.tzx) — application/octet-stream, 4 KB (msg [3171](https://ts2068.groups.io/g/main/message/3171))
-- [tb32.wav](https://archive.org/download/ts2068-groupsio-attachments/82/82b37fe6e67cca072589ced23d7478ac418d644e.wav) — audio/wav, 4979 KB (msg [3171](https://ts2068.groups.io/g/main/message/3171))
-- [hex2rem.c](https://archive.org/download/ts2068-groupsio-attachments/47/4756f6f094fcdfd55ffc6a31edcc0bf5e4b85825.c) — text/x-csrc, 2 KB (msg [3217](https://ts2068.groups.io/g/main/message/3217))
-- [hex2rem_(2023)(Ryan_Gray)(Windows_64-Bit).zip](https://archive.org/download/ts2068-groupsio-attachments/2a/2a3e6269af18b10a3fa58fb9a89b136d7a78f49d.zip) — application/x-zip-compressed, 22 KB (msg [3222](https://ts2068.groups.io/g/main/message/3222))
-- [Running_hex2rem_on_Windows7_01.png](https://archive.org/download/ts2068-groupsio-attachments/6b/6b8788553a72340dfe3decfb3ef1dccce3b4aa27.png) — image/png, 18 KB (msg [3225](https://ts2068.groups.io/g/main/message/3225))
-- [Running_hex2rem_on_Windows7_02.png](https://archive.org/download/ts2068-groupsio-attachments/0c/0ca81056b715c5da114f7fc56e8dc2f2cb0e3ec5.png) — image/png, 11 KB (msg [3225](https://ts2068.groups.io/g/main/message/3225))
-- [Running_hex2rem_on_Windows7_03.png](https://archive.org/download/ts2068-groupsio-attachments/75/755d50eac42b35ce63d7a236b4b02a1c5e8f6d77.png) — image/png, 19 KB (msg [3225](https://ts2068.groups.io/g/main/message/3225))
-- [Rampager_(1983)(Calliope Software)(Ad_Sync_Jan-Feb_1984).png](https://archive.org/download/ts2068-groupsio-attachments/3c/3c52c24d04060031d223b0d3bb864fa84d7e66ce.png) — image/png, 354 KB (msg [3329](https://ts2068.groups.io/g/main/message/3329))
+View/download on the original groups.io message (group membership required).
+
+- [Timeblasters_(1983)(Calliope  Software)(White_Label)(3-20-83)_Side_01](https://ts2068.groups.io/g/main/message/3167) — image/png, 1017 KB (groups.io #3167)
+- [Timeblasters_(1983)(Calliope  Software)(White_Label)(3-20-83)_Side_02](https://ts2068.groups.io/g/main/message/3167) — image/png, 993 KB (groups.io #3167)
+- [tb32.p](https://ts2068.groups.io/g/main/message/3171) — application/octet-stream, 4 KB (groups.io #3171)
+- [tb32.tzx](https://ts2068.groups.io/g/main/message/3171) — application/octet-stream, 4 KB (groups.io #3171)
+- [tb32.wav](https://ts2068.groups.io/g/main/message/3171) — audio/wav, 4979 KB (groups.io #3171)
+- [hex2rem.c](https://ts2068.groups.io/g/main/message/3217) — text/x-csrc, 2 KB (groups.io #3217)
+- [hex2rem_(2023)(Ryan_Gray)(Windows_64-Bit).zip](https://ts2068.groups.io/g/main/message/3222) — application/x-zip-compressed, 22 KB (groups.io #3222)
+- [Running_hex2rem_on_Windows7_01.png](https://ts2068.groups.io/g/main/message/3225) — image/png, 18 KB (groups.io #3225)
+- [Running_hex2rem_on_Windows7_02.png](https://ts2068.groups.io/g/main/message/3225) — image/png, 11 KB (groups.io #3225)
+- [Running_hex2rem_on_Windows7_03.png](https://ts2068.groups.io/g/main/message/3225) — image/png, 19 KB (groups.io #3225)
+- [Rampager_(1983)(Calliope Software)(Ad_Sync_Jan-Feb_1984).png](https://ts2068.groups.io/g/main/message/3329) — image/png, 354 KB (groups.io #3329)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

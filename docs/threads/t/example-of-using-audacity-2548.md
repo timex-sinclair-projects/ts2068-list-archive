@@ -18,7 +18,9 @@
 
 ## Attachments
 
-- [Example using Audacity to repair a Timex Sinclair 2068 data audio file](https://archive.org/download/ts2068-groupsio-attachments/5b/5b304e18817b392e3ce82c15fc477097e8047331.pdf) — application/pdf, 1177 KB (msg [2548](https://ts2068.groups.io/g/main/message/2548))
+View/download on the original groups.io message (group membership required).
+
+- [Example using Audacity to repair a Timex Sinclair 2068 data audio file](https://ts2068.groups.io/g/main/message/2548) — application/pdf, 1177 KB (groups.io #2548)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

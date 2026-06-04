@@ -24,9 +24,11 @@
 
 ## Attachments
 
-- [Baud_Day_(2024_03_12)_Pic_02.jpeg](https://archive.org/download/ts2068-groupsio-attachments/05/05c2433b7a153efff7ddd154cbd8dad6c1a7f68e.jpeg) — image/jpeg, 683 KB (msg [6349](https://ts2068.groups.io/g/main/message/6349))
-- [Basement_Mail_from_Rick.png](https://archive.org/download/ts2068-groupsio-attachments/57/57b9ac835b74dfc0e71596c45bc86ab0f8897dab.png) — image/png, 13 KB (msg [6349](https://ts2068.groups.io/g/main/message/6349))
-- [Chroma-Soft.p](https://archive.org/download/ts2068-groupsio-attachments/07/0730a7366a6c40e65d785830f22958ec9732c000.p) — application/octet-stream, 14 KB (msg [6426](https://ts2068.groups.io/g/main/message/6426))
+View/download on the original groups.io message (group membership required).
+
+- [Baud_Day_(2024_03_12)_Pic_02.jpeg](https://ts2068.groups.io/g/main/message/6349) — image/jpeg, 683 KB (groups.io #6349)
+- [Basement_Mail_from_Rick.png](https://ts2068.groups.io/g/main/message/6349) — image/png, 13 KB (groups.io #6349)
+- [Chroma-Soft.p](https://ts2068.groups.io/g/main/message/6426) — application/octet-stream, 14 KB (groups.io #6426)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

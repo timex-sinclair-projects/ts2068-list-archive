@@ -17,10 +17,12 @@
 
 ## Attachments
 
-- [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/56/561abaf376f5a2ac8b6f42f6529f276a2dca54da.jpeg) — image/jpeg, 454 KB (msg [7801](https://ts2068.groups.io/g/main/message/7801))
-- [ppaint01.jpg](https://archive.org/download/ts2068-groupsio-attachments/3a/3a9896f6db77590fbe28776c3ddb5073b6072503.jpg) — image/jpeg, 114 KB (msg [7803](https://ts2068.groups.io/g/main/message/7803))
-- [Byte_Power_(Two_Tapes).jpg](https://archive.org/download/ts2068-groupsio-attachments/fd/fd6c1f9dd5c850d02bd7ada00638b337ca968f9e.jpg) — image/jpeg, 260 KB (msg [7803](https://ts2068.groups.io/g/main/message/7803))
-- [Byte_Power_(Two_Tapes)_02.jpg](https://archive.org/download/ts2068-groupsio-attachments/1e/1e6cc475cc4a1c03882345df1f93ea537b6609a5.jpg) — image/jpeg, 186 KB (msg [7803](https://ts2068.groups.io/g/main/message/7803))
+View/download on the original groups.io message (group membership required).
+
+- [image0.jpeg](https://ts2068.groups.io/g/main/message/7801) — image/jpeg, 454 KB (groups.io #7801)
+- [ppaint01.jpg](https://ts2068.groups.io/g/main/message/7803) — image/jpeg, 114 KB (groups.io #7803)
+- [Byte_Power_(Two_Tapes).jpg](https://ts2068.groups.io/g/main/message/7803) — image/jpeg, 260 KB (groups.io #7803)
+- [Byte_Power_(Two_Tapes)_02.jpg](https://ts2068.groups.io/g/main/message/7803) — image/jpeg, 186 KB (groups.io #7803)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

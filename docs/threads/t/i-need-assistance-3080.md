@@ -36,16 +36,18 @@
 
 ## Attachments
 
-- [BC097973D40F4242BCDFFDEC18DBF362.png](https://archive.org/download/ts2068-groupsio-attachments/50/50c00f4852d7269ffbcad69cafef22c231eeb77c.png) — image/png, 0 KB (msg [3083](https://ts2068.groups.io/g/main/message/3083))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [3083](https://ts2068.groups.io/g/main/message/3083))
-- [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/f1/f1054da1b2dcd1752ca2e7ba699155adeefc1976.part) — image/png, 5 KB (msg [3084](https://ts2068.groups.io/g/main/message/3084))
-- [D85B49589F0A4AD7954108C96653A4C7.png](https://archive.org/download/ts2068-groupsio-attachments/45/45491c60245d868055404780dbf8d9a8f5a6ef55.png) — image/png, 0 KB (msg [3086](https://ts2068.groups.io/g/main/message/3086))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [3086](https://ts2068.groups.io/g/main/message/3086))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [3087](https://ts2068.groups.io/g/main/message/3087))
-- [D85B49589F0A4AD7954108C96653A4C7.png](https://archive.org/download/ts2068-groupsio-attachments/45/45491c60245d868055404780dbf8d9a8f5a6ef55.png) — image/png, 0 KB (msg [3087](https://ts2068.groups.io/g/main/message/3087))
-- [D85B49589F0A4AD7954108C96653A4C7.png](https://archive.org/download/ts2068-groupsio-attachments/45/45491c60245d868055404780dbf8d9a8f5a6ef55.png) — application/octet-stream, 0 KB (msg [3088](https://ts2068.groups.io/g/main/message/3088))
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/55/554129eb76eb6aa4da1cff3d05d1e3e16f89cc8c.ico) — image/vnd.microsoft.icon, 6 KB (msg [3097](https://ts2068.groups.io/g/main/message/3097))
-- [emulators.pdf](https://archive.org/download/ts2068-groupsio-attachments/2e/2e3db8b9a61405c40c79b88735a5bd3cef2f1363.pdf) — application/pdf, 43 KB (msg [3103](https://ts2068.groups.io/g/main/message/3103))
+View/download on the original groups.io message (group membership required).
+
+- [BC097973D40F4242BCDFFDEC18DBF362.png](https://ts2068.groups.io/g/main/message/3083) — image/png, 0 KB (groups.io #3083)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/3083) — image/png, 0 KB (groups.io #3083)
+- [dummyfile.0.part](https://ts2068.groups.io/g/main/message/3084) — image/png, 5 KB (groups.io #3084)
+- [D85B49589F0A4AD7954108C96653A4C7.png](https://ts2068.groups.io/g/main/message/3086) — image/png, 0 KB (groups.io #3086)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/3086) — image/png, 0 KB (groups.io #3086)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/3087) — image/png, 0 KB (groups.io #3087)
+- [D85B49589F0A4AD7954108C96653A4C7.png](https://ts2068.groups.io/g/main/message/3087) — image/png, 0 KB (groups.io #3087)
+- [D85B49589F0A4AD7954108C96653A4C7.png](https://ts2068.groups.io/g/main/message/3088) — application/octet-stream, 0 KB (groups.io #3088)
+- [favicon.ico](https://ts2068.groups.io/g/main/message/3097) — image/vnd.microsoft.icon, 6 KB (groups.io #3097)
+- [emulators.pdf](https://ts2068.groups.io/g/main/message/3103) — application/pdf, 43 KB (groups.io #3103)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -17,10 +17,12 @@
 
 ## Attachments
 
-- [Timex-Sinclair-2068-Cartridge-ARASYSTEM-V4-V5.png](https://archive.org/download/ts2068-groupsio-attachments/a7/a7ebf0b109e4a6aac0304cb792971d65f54f719c.png) — image/png, 97 KB (msg [2355](https://ts2068.groups.io/g/main/message/2355))
-- [Timex-Sinclair-2068-Cartridge-ARASYSTEM-V4-V5.png](https://archive.org/download/ts2068-groupsio-attachments/a7/a7ebf0b109e4a6aac0304cb792971d65f54f719c.png) — image/png, 97 KB (msg [2356](https://ts2068.groups.io/g/main/message/2356))
-- [Timex-Sinclair-2068-Cartridge-ARASYSTEM-V4-V5.png](https://archive.org/download/ts2068-groupsio-attachments/a7/a7ebf0b109e4a6aac0304cb792971d65f54f719c.png) — application/octet-stream, 97 KB (msg [2361](https://ts2068.groups.io/g/main/message/2361))
-- [Timex-Sinclair-2068-Cartridge-ARASYSTEM-V4-V5.png](https://archive.org/download/ts2068-groupsio-attachments/a7/a7ebf0b109e4a6aac0304cb792971d65f54f719c.png) — image/png, 97 KB (msg [2359](https://ts2068.groups.io/g/main/message/2359))
+View/download on the original groups.io message (group membership required).
+
+- [Timex-Sinclair-2068-Cartridge-ARASYSTEM-V4-V5.png](https://ts2068.groups.io/g/main/message/2355) — image/png, 97 KB (groups.io #2355)
+- [Timex-Sinclair-2068-Cartridge-ARASYSTEM-V4-V5.png](https://ts2068.groups.io/g/main/message/2356) — image/png, 97 KB (groups.io #2356)
+- [Timex-Sinclair-2068-Cartridge-ARASYSTEM-V4-V5.png](https://ts2068.groups.io/g/main/message/2361) — application/octet-stream, 97 KB (groups.io #2361)
+- [Timex-Sinclair-2068-Cartridge-ARASYSTEM-V4-V5.png](https://ts2068.groups.io/g/main/message/2359) — image/png, 97 KB (groups.io #2359)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

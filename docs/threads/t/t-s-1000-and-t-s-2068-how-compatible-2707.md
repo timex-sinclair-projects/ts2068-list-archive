@@ -26,11 +26,13 @@
 
 ## Attachments
 
-- [TS 2068 Quick Reference Card.pdf](https://archive.org/download/ts2068-groupsio-attachments/ce/ce255ed2db6be51bca05caf8740b05e3a6b2f5bd.pdf) — application/octet-stream, 9391 KB (msg [2748](https://ts2068.groups.io/g/main/message/2748))
-- [TS_2068_Reference_Card_01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/41/41d7f75d0a032518b474e7c684a794e3ecd1a582.jpg) — image/jpeg, 1727 KB (msg [2753](https://ts2068.groups.io/g/main/message/2753))
-- [TS_2068_Reference_Card_02_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/8a/8af36a688929deb9309c971c286579b022008365.jpg) — image/jpeg, 1880 KB (msg [2753](https://ts2068.groups.io/g/main/message/2753))
-- [Ref Card side 1.pdf](https://archive.org/download/ts2068-groupsio-attachments/10/10bb3d398ad25cb8709c9297b48d388d18c10dff.pdf) — application/pdf, 5039 KB (msg [2756](https://ts2068.groups.io/g/main/message/2756))
-- [Ref Card side 2.pdf](https://archive.org/download/ts2068-groupsio-attachments/85/851e6625f55778add54015b7a33d681352626318.pdf) — application/pdf, 4072 KB (msg [2756](https://ts2068.groups.io/g/main/message/2756))
+View/download on the original groups.io message (group membership required).
+
+- [TS 2068 Quick Reference Card.pdf](https://ts2068.groups.io/g/main/message/2748) — application/octet-stream, 9391 KB (groups.io #2748)
+- [TS_2068_Reference_Card_01_Cropped.jpg](https://ts2068.groups.io/g/main/message/2753) — image/jpeg, 1727 KB (groups.io #2753)
+- [TS_2068_Reference_Card_02_Cropped.jpg](https://ts2068.groups.io/g/main/message/2753) — image/jpeg, 1880 KB (groups.io #2753)
+- [Ref Card side 1.pdf](https://ts2068.groups.io/g/main/message/2756) — application/pdf, 5039 KB (groups.io #2756)
+- [Ref Card side 2.pdf](https://ts2068.groups.io/g/main/message/2756) — application/pdf, 4072 KB (groups.io #2756)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -17,7 +17,9 @@
 
 ## Attachments
 
-- [Digital_Clock_(TS2068)(Sinc-Link_Vol_09_No_5_Pg_27).pdf](https://archive.org/download/ts2068-groupsio-attachments/0f/0ff5bf696389475b8517c803e1e024009dda780b.pdf) — application/pdf, 326 KB (msg [2867](https://ts2068.groups.io/g/main/message/2867))
+View/download on the original groups.io message (group membership required).
+
+- [Digital_Clock_(TS2068)(Sinc-Link_Vol_09_No_5_Pg_27).pdf](https://ts2068.groups.io/g/main/message/2867) — application/pdf, 326 KB (groups.io #2867)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -27,11 +27,13 @@
 
 ## Attachments
 
-- [Creating a work space for Machine Code in a Basic Line.pdf](https://archive.org/download/ts2068-groupsio-attachments/c3/c336bdb690cd9efc83d593dacec72465c5eae82f.pdf) — application/pdf, 422 KB (msg [3301](https://ts2068.groups.io/g/main/message/3301))
-- [Mikies_Logo_25.jpg](https://archive.org/download/ts2068-groupsio-attachments/58/58e12005c412fa1a8d709c513f84ed37037f2148.jpg) — image/jpeg, 10 KB (msg [3311](https://ts2068.groups.io/g/main/message/3311))
-- [Mikies_Logo_25.jpg](https://archive.org/download/ts2068-groupsio-attachments/58/58e12005c412fa1a8d709c513f84ed37037f2148.jpg) — application/octet-stream, 10 KB (msg [3312](https://ts2068.groups.io/g/main/message/3312))
-- [Mikies_Logo_25.jpg](https://archive.org/download/ts2068-groupsio-attachments/58/58e12005c412fa1a8d709c513f84ed37037f2148.jpg) — image/png, 10 KB (msg [3315](https://ts2068.groups.io/g/main/message/3315))
-- [Mikies_Logo_25.jpg](https://archive.org/download/ts2068-groupsio-attachments/58/58e12005c412fa1a8d709c513f84ed37037f2148.jpg) — application/octet-stream, 10 KB (msg [3317](https://ts2068.groups.io/g/main/message/3317))
+View/download on the original groups.io message (group membership required).
+
+- [Creating a work space for Machine Code in a Basic Line.pdf](https://ts2068.groups.io/g/main/message/3301) — application/pdf, 422 KB (groups.io #3301)
+- [Mikies_Logo_25.jpg](https://ts2068.groups.io/g/main/message/3311) — image/jpeg, 10 KB (groups.io #3311)
+- [Mikies_Logo_25.jpg](https://ts2068.groups.io/g/main/message/3312) — application/octet-stream, 10 KB (groups.io #3312)
+- [Mikies_Logo_25.jpg](https://ts2068.groups.io/g/main/message/3315) — image/png, 10 KB (groups.io #3315)
+- [Mikies_Logo_25.jpg](https://ts2068.groups.io/g/main/message/3317) — application/octet-stream, 10 KB (groups.io #3317)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -26,8 +26,10 @@
 
 ## Attachments
 
-- [Adam_Contemplates_ZXzine_Issue_11_(Cropped).JPG](https://archive.org/download/ts2068-groupsio-attachments/f8/f8cd5bb009ab5e995b970f42c7ce0d45d598c6e8.JPG) — image/jpeg, 1483 KB (msg [7537](https://ts2068.groups.io/g/main/message/7537))
-- [Adam_Holds_ZXzine_Issue_11_(Cropped).jpg](https://archive.org/download/ts2068-groupsio-attachments/5f/5f47795b67bba67578dbd571066a0643c50e2986.jpg) — image/jpeg, 1843 KB (msg [7537](https://ts2068.groups.io/g/main/message/7537))
+View/download on the original groups.io message (group membership required).
+
+- [Adam_Contemplates_ZXzine_Issue_11_(Cropped).JPG](https://ts2068.groups.io/g/main/message/7537) — image/jpeg, 1483 KB (groups.io #7537)
+- [Adam_Holds_ZXzine_Issue_11_(Cropped).jpg](https://ts2068.groups.io/g/main/message/7537) — image/jpeg, 1843 KB (groups.io #7537)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

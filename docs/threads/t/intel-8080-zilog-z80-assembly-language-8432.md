@@ -23,10 +23,12 @@
 
 ## Attachments
 
-- [Outlook-zbgrzycq.jpg](https://archive.org/download/ts2068-groupsio-attachments/09/097b00fb07e3f826c623ff41b5bee6e5e3b08981.jpg) — image/jpeg, 14 KB (msg [8443](https://ts2068.groups.io/g/main/message/8443))
-- [Astro_Battle_(Z80_Disassembley).txt](https://archive.org/download/ts2068-groupsio-attachments/23/23802bb99438d16681ac4b5ff5c88cc9ca9a0de9.txt) — text/plain, 91 KB (msg [8443](https://ts2068.groups.io/g/main/message/8443))
-- [Outlook-zbgrzycq.jpg](https://archive.org/download/ts2068-groupsio-attachments/09/097b00fb07e3f826c623ff41b5bee6e5e3b08981.jpg) — image/jpeg, 14 KB (msg [8444](https://ts2068.groups.io/g/main/message/8444))
-- [Outlook-zbgrzycq.jpg](https://archive.org/download/ts2068-groupsio-attachments/09/097b00fb07e3f826c623ff41b5bee6e5e3b08981.jpg) — image/jpeg, 14 KB (msg [8444](https://ts2068.groups.io/g/main/message/8444))
+View/download on the original groups.io message (group membership required).
+
+- [Outlook-zbgrzycq.jpg](https://ts2068.groups.io/g/main/message/8443) — image/jpeg, 14 KB (groups.io #8443)
+- [Astro_Battle_(Z80_Disassembley).txt](https://ts2068.groups.io/g/main/message/8443) — text/plain, 91 KB (groups.io #8443)
+- [Outlook-zbgrzycq.jpg](https://ts2068.groups.io/g/main/message/8444) — image/jpeg, 14 KB (groups.io #8444)
+- [Outlook-zbgrzycq.jpg](https://ts2068.groups.io/g/main/message/8444) — image/jpeg, 14 KB (groups.io #8444)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

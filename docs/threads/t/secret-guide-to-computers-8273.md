@@ -15,7 +15,9 @@
 
 ## Attachments
 
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/b1/b18786d77997511ab0f6e5c9d3c5b9e1bff164be.ico) — image/x-icon, 4 KB (msg [8273](https://ts2068.groups.io/g/main/message/8273))
+View/download on the original groups.io message (group membership required).
+
+- [favicon.ico](https://ts2068.groups.io/g/main/message/8273) — image/x-icon, 4 KB (groups.io #8273)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

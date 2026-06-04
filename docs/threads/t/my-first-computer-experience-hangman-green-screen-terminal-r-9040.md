@@ -16,8 +16,10 @@
 
 ## Attachments
 
-- [acousticmodem.png](https://archive.org/download/ts2068-groupsio-attachments/b4/b4889d1ad8f4835db9a2b382dbd6827bfbf105a3.png) — image/png, 625 KB (msg [9040](https://ts2068.groups.io/g/main/message/9040))
-- [hangman.zip](https://archive.org/download/ts2068-groupsio-attachments/27/275ebb8f96948f8b5c190aee94d0ceb7e008d8f9.zip) — application/x-zip-compressed, 177 KB (msg [9040](https://ts2068.groups.io/g/main/message/9040))
+View/download on the original groups.io message (group membership required).
+
+- [acousticmodem.png](https://ts2068.groups.io/g/main/message/9040) — image/png, 625 KB (groups.io #9040)
+- [hangman.zip](https://ts2068.groups.io/g/main/message/9040) — application/x-zip-compressed, 177 KB (groups.io #9040)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

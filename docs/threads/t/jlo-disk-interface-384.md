@@ -27,12 +27,14 @@
 
 ## Attachments
 
-- [20211028_160749.jpg](https://archive.org/download/ts2068-groupsio-attachments/66/669180e3d02572d7b08688c390134c0a1ec02ba1.jpg) — image/jpeg, 324 KB (msg [414](https://ts2068.groups.io/g/main/message/414))
-- [20211028_160759.jpg](https://archive.org/download/ts2068-groupsio-attachments/39/3985d87fc6a0908e970acf790a27dd2446e891ca.jpg) — image/jpeg, 386 KB (msg [414](https://ts2068.groups.io/g/main/message/414))
-- [20211028_160819.jpg](https://archive.org/download/ts2068-groupsio-attachments/e5/e5bf11185287990a648728383cba3963cabb7160.jpg) — image/jpeg, 219 KB (msg [414](https://ts2068.groups.io/g/main/message/414))
-- [20211028_160850.jpg](https://archive.org/download/ts2068-groupsio-attachments/ca/ca102bf19054049a35ce15ca5ca5674aa4558a39.jpg) — image/jpeg, 328 KB (msg [414](https://ts2068.groups.io/g/main/message/414))
-- [20211028_160854.jpg](https://archive.org/download/ts2068-groupsio-attachments/30/309c1778eb8ccf7d76acb86cd34427ba65e5ed26.jpg) — image/jpeg, 332 KB (msg [414](https://ts2068.groups.io/g/main/message/414))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [419](https://ts2068.groups.io/g/main/message/419))
+View/download on the original groups.io message (group membership required).
+
+- [20211028_160749.jpg](https://ts2068.groups.io/g/main/message/414) — image/jpeg, 324 KB (groups.io #414)
+- [20211028_160759.jpg](https://ts2068.groups.io/g/main/message/414) — image/jpeg, 386 KB (groups.io #414)
+- [20211028_160819.jpg](https://ts2068.groups.io/g/main/message/414) — image/jpeg, 219 KB (groups.io #414)
+- [20211028_160850.jpg](https://ts2068.groups.io/g/main/message/414) — image/jpeg, 328 KB (groups.io #414)
+- [20211028_160854.jpg](https://ts2068.groups.io/g/main/message/414) — image/jpeg, 332 KB (groups.io #414)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/419) — image/png, 0 KB (groups.io #419)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

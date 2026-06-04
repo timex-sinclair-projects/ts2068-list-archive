@@ -20,7 +20,9 @@
 
 ## Attachments
 
-- [Two_Timex-Sinclair_Books_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/44/440c75411d270aebe86c5cca5e57740d29f9abca.jpg) — image/jpeg, 261 KB (msg [808](https://ts2068.groups.io/g/main/message/808))
+View/download on the original groups.io message (group membership required).
+
+- [Two_Timex-Sinclair_Books_Cropped.jpg](https://ts2068.groups.io/g/main/message/808) — image/jpeg, 261 KB (groups.io #808)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

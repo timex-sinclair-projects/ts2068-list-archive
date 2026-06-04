@@ -21,7 +21,9 @@
 
 ## Attachments
 
-- [Jim-Howell.jpg](https://archive.org/download/ts2068-groupsio-attachments/a4/a439dab3ea153e4a3b0f818bdf68817b38c6bd27.jpg) — image/jpeg, 54 KB (msg [3952](https://ts2068.groups.io/g/main/message/3952))
+View/download on the original groups.io message (group membership required).
+
+- [Jim-Howell.jpg](https://ts2068.groups.io/g/main/message/3952) — image/jpeg, 54 KB (groups.io #3952)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

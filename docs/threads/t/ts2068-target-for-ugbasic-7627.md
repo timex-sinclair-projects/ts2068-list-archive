@@ -14,7 +14,9 @@
 
 ## Attachments
 
-- [signature.asc](https://archive.org/download/ts2068-groupsio-attachments/5b/5b40acd4cfe5c3550727c623663c59a0925558c2.asc) — application/pgp-signature, 0 KB (msg [7627](https://ts2068.groups.io/g/main/message/7627))
+View/download on the original groups.io message (group membership required).
+
+- [signature.asc](https://ts2068.groups.io/g/main/message/7627) — application/pgp-signature, 0 KB (groups.io #7627)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

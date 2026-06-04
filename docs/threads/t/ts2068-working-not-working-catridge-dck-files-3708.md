@@ -28,11 +28,13 @@
 
 ## Attachments
 
-- [Cartridge2068 Top.jpg](https://archive.org/download/ts2068-groupsio-attachments/50/500f01c028c679c90d642f8ff9db41eb2359bba1.jpg) — image/jpeg, 63 KB (msg [3708](https://ts2068.groups.io/g/main/message/3708))
-- [Cartridge2068 Top.jpg](https://archive.org/download/ts2068-groupsio-attachments/50/500f01c028c679c90d642f8ff9db41eb2359bba1.jpg) — application/octet-stream, 63 KB (msg [3709](https://ts2068.groups.io/g/main/message/3709))
-- [Cartridge2068 Top.jpg](https://archive.org/download/ts2068-groupsio-attachments/50/500f01c028c679c90d642f8ff9db41eb2359bba1.jpg) — image/jpeg, 63 KB (msg [3710](https://ts2068.groups.io/g/main/message/3710))
-- [Cartridge2068 Top.jpg](https://archive.org/download/ts2068-groupsio-attachments/50/500f01c028c679c90d642f8ff9db41eb2359bba1.jpg) — image/jpeg, 63 KB (msg [3713](https://ts2068.groups.io/g/main/message/3713))
-- [dck.rar](https://archive.org/download/ts2068-groupsio-attachments/22/227930e59c04b7e1c6ba70c546029aacb795f216.rar) — application/octet-stream, 110 KB (msg [3734](https://ts2068.groups.io/g/main/message/3734))
+View/download on the original groups.io message (group membership required).
+
+- [Cartridge2068 Top.jpg](https://ts2068.groups.io/g/main/message/3708) — image/jpeg, 63 KB (groups.io #3708)
+- [Cartridge2068 Top.jpg](https://ts2068.groups.io/g/main/message/3709) — application/octet-stream, 63 KB (groups.io #3709)
+- [Cartridge2068 Top.jpg](https://ts2068.groups.io/g/main/message/3710) — image/jpeg, 63 KB (groups.io #3710)
+- [Cartridge2068 Top.jpg](https://ts2068.groups.io/g/main/message/3713) — image/jpeg, 63 KB (groups.io #3713)
+- [dck.rar](https://ts2068.groups.io/g/main/message/3734) — application/octet-stream, 110 KB (groups.io #3734)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

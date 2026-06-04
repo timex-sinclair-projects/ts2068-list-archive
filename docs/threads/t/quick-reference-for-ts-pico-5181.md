@@ -23,8 +23,10 @@
 
 ## Attachments
 
-- [TSPico Quick Reference v1.0.pdf](https://archive.org/download/ts2068-groupsio-attachments/59/5950102fa5c9fc8f1cd518baf5abc57c776d29db.pdf) — application/pdf, 87 KB (msg [5181](https://ts2068.groups.io/g/main/message/5181))
-- [TSPico Quick Reference v1.1 by Randy Kindig.pdf](https://archive.org/download/ts2068-groupsio-attachments/b3/b323422a7df6d1904c7f91064b61bd0fcfc8d8ad.pdf) — application/pdf, 89 KB (msg [5209](https://ts2068.groups.io/g/main/message/5209))
+View/download on the original groups.io message (group membership required).
+
+- [TSPico Quick Reference v1.0.pdf](https://ts2068.groups.io/g/main/message/5181) — application/pdf, 87 KB (groups.io #5181)
+- [TSPico Quick Reference v1.1 by Randy Kindig.pdf](https://ts2068.groups.io/g/main/message/5209) — application/pdf, 89 KB (groups.io #5209)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

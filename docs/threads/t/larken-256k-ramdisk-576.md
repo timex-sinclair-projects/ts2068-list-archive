@@ -53,22 +53,24 @@
 
 ## Attachments
 
-- [JLO-files-Ramdisk1.jpg](https://archive.org/download/ts2068-groupsio-attachments/92/929d5e8a90ca917972ca5154a179f603c612ef93.jpg) — image/jpeg, 172 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Ramdisk2.jpg](https://archive.org/download/ts2068-groupsio-attachments/08/08a6ab3d50a35fd3d71d57887d9b1505bc072fd1.jpg) — image/jpeg, 161 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Rom install-7.jpg](https://archive.org/download/ts2068-groupsio-attachments/cd/cda1b9f31f9aaf546be69d743f9632c6d4b7dc44.jpg) — image/jpeg, 92 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Rom install-8.jpg](https://archive.org/download/ts2068-groupsio-attachments/a7/a71e3bfb3b27f11b39a973834abebe97194e9842.jpg) — image/jpeg, 87 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Ramdisk3.jpg](https://archive.org/download/ts2068-groupsio-attachments/71/71edf64a26d8f32d35c84136fbc616b0205de38b.jpg) — image/jpeg, 107 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Ramdisk4.jpg](https://archive.org/download/ts2068-groupsio-attachments/60/603812dedbf42e54c0e96caf375a3b6aa488644d.jpg) — image/jpeg, 111 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Rom install-1.jpg](https://archive.org/download/ts2068-groupsio-attachments/bd/bdc287db48d804c87981204a4f867f2aedb25402.jpg) — image/jpeg, 89 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Rom install-2.jpg](https://archive.org/download/ts2068-groupsio-attachments/ac/acff9c6f88195a68a52bfce6bc8f51e40a3f8a97.jpg) — image/jpeg, 93 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Rom install-3.jpg](https://archive.org/download/ts2068-groupsio-attachments/8c/8c89d69d596731cb395ebcf39c6395d2a564c601.jpg) — image/jpeg, 99 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Rom install-4.jpg](https://archive.org/download/ts2068-groupsio-attachments/a0/a059b902a405804c497870fad47509b81823b133.jpg) — image/jpeg, 93 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Rom install-5.jpg](https://archive.org/download/ts2068-groupsio-attachments/79/795b430f394ea412c67ecbbc66346f3abdfcd482.jpg) — image/jpeg, 94 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [JLO-files-Rom install-6.jpg](https://archive.org/download/ts2068-groupsio-attachments/88/88cd2f59ced37708ada7e6c89e61eb063038e63e.jpg) — image/jpeg, 98 KB (msg [576](https://ts2068.groups.io/g/main/message/576))
-- [Wireframe_Printout_ZX_Printer.pdf](https://archive.org/download/ts2068-groupsio-attachments/37/379abe2fa7d9a2c948e23c27fcfff90bcad58de1.pdf) — application/pdf, 152 KB (msg [1536](https://ts2068.groups.io/g/main/message/1536))
-- [Galilean_Moons_2022_06_02.png](https://archive.org/download/ts2068-groupsio-attachments/3a/3af6fe27daa0b6a76c0389a4560307830e2958c0.png) — image/png, 72 KB (msg [1537](https://ts2068.groups.io/g/main/message/1537))
-- [Jupiter_Screenshot_TS_2068.png](https://archive.org/download/ts2068-groupsio-attachments/28/2868eeec907ff2ef8b30ca62e75f8f0a69db3170.png) — image/png, 4 KB (msg [1537](https://ts2068.groups.io/g/main/message/1537))
-- [Larken RamDrive Schematic.pdf](https://archive.org/download/ts2068-groupsio-attachments/1e/1efba2a30a7ef23df09deccf487a6edf519e2132.pdf) — application/pdf, 250 KB (msg [1683](https://ts2068.groups.io/g/main/message/1683))
+View/download on the original groups.io message (group membership required).
+
+- [JLO-files-Ramdisk1.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 172 KB (groups.io #576)
+- [JLO-files-Ramdisk2.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 161 KB (groups.io #576)
+- [JLO-files-Rom install-7.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 92 KB (groups.io #576)
+- [JLO-files-Rom install-8.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 87 KB (groups.io #576)
+- [JLO-files-Ramdisk3.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 107 KB (groups.io #576)
+- [JLO-files-Ramdisk4.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 111 KB (groups.io #576)
+- [JLO-files-Rom install-1.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 89 KB (groups.io #576)
+- [JLO-files-Rom install-2.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 93 KB (groups.io #576)
+- [JLO-files-Rom install-3.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 99 KB (groups.io #576)
+- [JLO-files-Rom install-4.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 93 KB (groups.io #576)
+- [JLO-files-Rom install-5.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 94 KB (groups.io #576)
+- [JLO-files-Rom install-6.jpg](https://ts2068.groups.io/g/main/message/576) — image/jpeg, 98 KB (groups.io #576)
+- [Wireframe_Printout_ZX_Printer.pdf](https://ts2068.groups.io/g/main/message/1536) — application/pdf, 152 KB (groups.io #1536)
+- [Galilean_Moons_2022_06_02.png](https://ts2068.groups.io/g/main/message/1537) — image/png, 72 KB (groups.io #1537)
+- [Jupiter_Screenshot_TS_2068.png](https://ts2068.groups.io/g/main/message/1537) — image/png, 4 KB (groups.io #1537)
+- [Larken RamDrive Schematic.pdf](https://ts2068.groups.io/g/main/message/1683) — application/pdf, 250 KB (groups.io #1683)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

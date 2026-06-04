@@ -19,10 +19,12 @@
 
 ## Attachments
 
-- [Aerco Edge Connectors.jpg](https://archive.org/download/ts2068-groupsio-attachments/03/03825b73ebd9f45c92ee46cae3e389e48e61f609.jpg) — image/jpeg, 581 KB (msg [3507](https://ts2068.groups.io/g/main/message/3507))
-- [Aerco Etch xRay.jpg](https://archive.org/download/ts2068-groupsio-attachments/f0/f014844579e457a5a70c867e79cecdf4d2d4b1c8.jpg) — image/jpeg, 1880 KB (msg [3507](https://ts2068.groups.io/g/main/message/3507))
-- [Aerco 90 Component.jpg](https://archive.org/download/ts2068-groupsio-attachments/04/0445dc7064fc0d27062d3036478245b97ad0724a.jpg) — image/jpeg, 2485 KB (msg [3507](https://ts2068.groups.io/g/main/message/3507))
-- [Aerco Etch.jpg](https://archive.org/download/ts2068-groupsio-attachments/71/71242e56240d0c5cbe091f9f131e3726d7e74ef0.jpg) — image/jpeg, 3045 KB (msg [3507](https://ts2068.groups.io/g/main/message/3507))
+View/download on the original groups.io message (group membership required).
+
+- [Aerco Edge Connectors.jpg](https://ts2068.groups.io/g/main/message/3507) — image/jpeg, 581 KB (groups.io #3507)
+- [Aerco Etch xRay.jpg](https://ts2068.groups.io/g/main/message/3507) — image/jpeg, 1880 KB (groups.io #3507)
+- [Aerco 90 Component.jpg](https://ts2068.groups.io/g/main/message/3507) — image/jpeg, 2485 KB (groups.io #3507)
+- [Aerco Etch.jpg](https://ts2068.groups.io/g/main/message/3507) — image/jpeg, 3045 KB (groups.io #3507)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

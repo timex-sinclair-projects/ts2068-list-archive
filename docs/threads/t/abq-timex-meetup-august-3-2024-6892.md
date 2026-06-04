@@ -14,9 +14,11 @@
 
 ## Attachments
 
-- [CroZXy_Road_(2024_08_03)(High_Scores)_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/ff/ff5f1c63c5202a2278e08e988e752d5c62b73079.jpg) — image/jpeg, 3045 KB (msg [6892](https://ts2068.groups.io/g/main/message/6892))
-- [Timex_1500_Proto_Reproduction)(2024_08_03)_01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/83/83b22a3bbcae3b7a2b6eef2484320534b721cbd3.jpg) — image/jpeg, 2206 KB (msg [6892](https://ts2068.groups.io/g/main/message/6892))
-- [Timex_1500_Proto_Reproduction)(2024_08_03)_03_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/6f/6fc0ad3c02a4914b34eef95043a01595c2b504a8.jpg) — image/jpeg, 3198 KB (msg [6892](https://ts2068.groups.io/g/main/message/6892))
+View/download on the original groups.io message (group membership required).
+
+- [CroZXy_Road_(2024_08_03)(High_Scores)_Cropped.jpg](https://ts2068.groups.io/g/main/message/6892) — image/jpeg, 3045 KB (groups.io #6892)
+- [Timex_1500_Proto_Reproduction)(2024_08_03)_01_Cropped.jpg](https://ts2068.groups.io/g/main/message/6892) — image/jpeg, 2206 KB (groups.io #6892)
+- [Timex_1500_Proto_Reproduction)(2024_08_03)_03_Cropped.jpg](https://ts2068.groups.io/g/main/message/6892) — image/jpeg, 3198 KB (groups.io #6892)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

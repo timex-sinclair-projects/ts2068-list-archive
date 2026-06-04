@@ -15,8 +15,10 @@
 
 ## Attachments
 
-- [jeffandcosmo1978.jpg](https://archive.org/download/ts2068-groupsio-attachments/1f/1fd044ad3808bf4e79c5ff5af59704e3f89eba5b.jpg) — image/jpeg, 19 KB (msg [8722](https://ts2068.groups.io/g/main/message/8722))
-- [jeffandcosmo1978.jpg](https://archive.org/download/ts2068-groupsio-attachments/1f/1fd044ad3808bf4e79c5ff5af59704e3f89eba5b.jpg) — image/jpeg, 19 KB (msg [8722](https://ts2068.groups.io/g/main/message/8722))
+View/download on the original groups.io message (group membership required).
+
+- [jeffandcosmo1978.jpg](https://ts2068.groups.io/g/main/message/8722) — image/jpeg, 19 KB (groups.io #8722)
+- [jeffandcosmo1978.jpg](https://ts2068.groups.io/g/main/message/8722) — image/jpeg, 19 KB (groups.io #8722)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -26,12 +26,14 @@
 
 ## Attachments
 
-- [20230423_084424.jpg](https://archive.org/download/ts2068-groupsio-attachments/9a/9af204e21f33b03c03dcbb4953cfdeb3c5aac1de.jpg) — image/jpeg, 8906 KB (msg [3274](https://ts2068.groups.io/g/main/message/3274))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [3402](https://ts2068.groups.io/g/main/message/3402))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [3473](https://ts2068.groups.io/g/main/message/3473))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [3482](https://ts2068.groups.io/g/main/message/3482))
-- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/82/82ab4412c7b4b627ce296061acad315cb7fd2fe9.jpg) — image/jpeg, 6 KB (msg [3487](https://ts2068.groups.io/g/main/message/3487))
-- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/82/82ab4412c7b4b627ce296061acad315cb7fd2fe9.jpg) — image/jpeg, 6 KB (msg [3488](https://ts2068.groups.io/g/main/message/3488))
+View/download on the original groups.io message (group membership required).
+
+- [20230423_084424.jpg](https://ts2068.groups.io/g/main/message/3274) — image/jpeg, 8906 KB (groups.io #3274)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/3402) — image/png, 0 KB (groups.io #3402)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/3473) — image/png, 0 KB (groups.io #3473)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/3482) — image/png, 0 KB (groups.io #3482)
+- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://ts2068.groups.io/g/main/message/3487) — image/jpeg, 6 KB (groups.io #3487)
+- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://ts2068.groups.io/g/main/message/3488) — image/jpeg, 6 KB (groups.io #3488)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

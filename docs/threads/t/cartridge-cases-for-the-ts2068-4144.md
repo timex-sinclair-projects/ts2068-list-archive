@@ -39,10 +39,12 @@
 
 ## Attachments
 
-- [TC2068_cart_stl.zip](https://archive.org/download/ts2068-groupsio-attachments/5e/5ef4f13abac0f656c63d6d4c0b78ee27fb7ab457.zip) — application/zip, 21 KB (msg [4157](https://ts2068.groups.io/g/main/message/4157))
-- [TC2068_cart_stl.zip](https://archive.org/download/ts2068-groupsio-attachments/5e/5ef4f13abac0f656c63d6d4c0b78ee27fb7ab457.zip) — application/octet-stream, 21 KB (msg [4163](https://ts2068.groups.io/g/main/message/4163))
-- [2021-10-19.jpg](https://archive.org/download/ts2068-groupsio-attachments/da/da698e8e60270473b5d9f104b1200a602f82f1e4.jpg) — image/jpeg, 2051 KB (msg [4197](https://ts2068.groups.io/g/main/message/4197))
-- [TC2068_cart.png](https://archive.org/download/ts2068-groupsio-attachments/1a/1a4374e20c2efaa9c1dee446180d306d0114a330.png) — image/png, 38 KB (msg [4197](https://ts2068.groups.io/g/main/message/4197))
+View/download on the original groups.io message (group membership required).
+
+- [TC2068_cart_stl.zip](https://ts2068.groups.io/g/main/message/4157) — application/zip, 21 KB (groups.io #4157)
+- [TC2068_cart_stl.zip](https://ts2068.groups.io/g/main/message/4163) — application/octet-stream, 21 KB (groups.io #4163)
+- [2021-10-19.jpg](https://ts2068.groups.io/g/main/message/4197) — image/jpeg, 2051 KB (groups.io #4197)
+- [TC2068_cart.png](https://ts2068.groups.io/g/main/message/4197) — image/png, 38 KB (groups.io #4197)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -16,7 +16,9 @@
 
 ## Attachments
 
-- [Introduction_to_2068_Machine_Code_(1986)(Dr_Lloyd_Dreger)_Introduction](https://archive.org/download/ts2068-groupsio-attachments/ef/ef1fc718324fe226e1b13f52d241a3b81a592116.rtf) — application/msword, 44 KB (msg [3490](https://ts2068.groups.io/g/main/message/3490))
+View/download on the original groups.io message (group membership required).
+
+- [Introduction_to_2068_Machine_Code_(1986)(Dr_Lloyd_Dreger)_Introduction](https://ts2068.groups.io/g/main/message/3490) — application/msword, 44 KB (groups.io #3490)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

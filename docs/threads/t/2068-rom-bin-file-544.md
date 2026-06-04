@@ -20,8 +20,10 @@
 
 ## Attachments
 
-- [EXTEN.rom](https://archive.org/download/ts2068-groupsio-attachments/7e/7e265a2c1f621ed365ea23bdcafdedbc79c1299c.rom) — application/octet-stream, 8 KB (msg [545](https://ts2068.groups.io/g/main/message/545))
-- [HOME.rom](https://archive.org/download/ts2068-groupsio-attachments/14/1446cb2780a9dedf640404a639fa3ae518b2d8aa.rom) — application/octet-stream, 16 KB (msg [545](https://ts2068.groups.io/g/main/message/545))
+View/download on the original groups.io message (group membership required).
+
+- [EXTEN.rom](https://ts2068.groups.io/g/main/message/545) — application/octet-stream, 8 KB (groups.io #545)
+- [HOME.rom](https://ts2068.groups.io/g/main/message/545) — application/octet-stream, 16 KB (groups.io #545)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

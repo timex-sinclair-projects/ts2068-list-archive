@@ -17,8 +17,10 @@
 
 ## Attachments
 
-- [checkflicker.tap](https://archive.org/download/ts2068-groupsio-attachments/0f/0feebb1d2145e98d8cce763298b2488d1c863098.tap) — application/octet-stream, 0 KB (msg [7473](https://ts2068.groups.io/g/main/message/7473))
-- [checkflicker.asm](https://archive.org/download/ts2068-groupsio-attachments/6b/6bbe9e8d5cdacd130fe2b0345e07173ac978738a.asm) — application/octet-stream, 9 KB (msg [7473](https://ts2068.groups.io/g/main/message/7473))
+View/download on the original groups.io message (group membership required).
+
+- [checkflicker.tap](https://ts2068.groups.io/g/main/message/7473) — application/octet-stream, 0 KB (groups.io #7473)
+- [checkflicker.asm](https://ts2068.groups.io/g/main/message/7473) — application/octet-stream, 9 KB (groups.io #7473)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

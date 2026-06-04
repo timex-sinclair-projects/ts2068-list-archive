@@ -25,17 +25,19 @@
 
 ## Attachments
 
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [1037](https://ts2068.groups.io/g/main/message/1037))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — application/octet-stream, 0 KB (msg [1038](https://ts2068.groups.io/g/main/message/1038))
-- [TS2068_Carls_Timex_Collection_01_Screenshot_01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/d5/d520a089f974fd16cf2d71f6e16a0a91d78cded7.jpg) — image/jpeg, 96 KB (msg [1065](https://ts2068.groups.io/g/main/message/1065))
-- [TS2068_Carls_Timex_Collection_01_Screenshot_02_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/97/979034da77b6bc3f7d1c5afdf847e6593a2d2ab2.jpg) — image/jpeg, 117 KB (msg [1065](https://ts2068.groups.io/g/main/message/1065))
-- [TS2068_Carls_Timex_Collection_01_Screenshot_03_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/0a/0a25ba74f35f3d4c9ae06ab1abc59de2bea283d3.jpg) — image/jpeg, 109 KB (msg [1065](https://ts2068.groups.io/g/main/message/1065))
-- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://archive.org/download/ts2068-groupsio-attachments/be/bede3c3fc0abad682da6577f158c3fd69b8af9ed.jpg) — image/jpeg, 386 KB (msg [1072](https://ts2068.groups.io/g/main/message/1072))
-- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://archive.org/download/ts2068-groupsio-attachments/da/dafb54c3eb6d054997f0a6492a101977820dc87f.jpg) — image/jpeg, 17 KB (msg [1073](https://ts2068.groups.io/g/main/message/1073))
-- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://archive.org/download/ts2068-groupsio-attachments/a8/a80466d656ed098368205c2e5244b51c2f64bbd1.jpg) — image/jpeg, 17 KB (msg [1076](https://ts2068.groups.io/g/main/message/1076))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [1076](https://ts2068.groups.io/g/main/message/1076))
-- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://archive.org/download/ts2068-groupsio-attachments/da/dafb54c3eb6d054997f0a6492a101977820dc87f.jpg) — image/jpeg, 17 KB (msg [1082](https://ts2068.groups.io/g/main/message/1082))
-- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://archive.org/download/ts2068-groupsio-attachments/a8/a80466d656ed098368205c2e5244b51c2f64bbd1.jpg) — image/jpeg, 17 KB (msg [1088](https://ts2068.groups.io/g/main/message/1088))
+View/download on the original groups.io message (group membership required).
+
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/1037) — image/png, 0 KB (groups.io #1037)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/1038) — application/octet-stream, 0 KB (groups.io #1038)
+- [TS2068_Carls_Timex_Collection_01_Screenshot_01_Cropped.jpg](https://ts2068.groups.io/g/main/message/1065) — image/jpeg, 96 KB (groups.io #1065)
+- [TS2068_Carls_Timex_Collection_01_Screenshot_02_Cropped.jpg](https://ts2068.groups.io/g/main/message/1065) — image/jpeg, 117 KB (groups.io #1065)
+- [TS2068_Carls_Timex_Collection_01_Screenshot_03_Cropped.jpg](https://ts2068.groups.io/g/main/message/1065) — image/jpeg, 109 KB (groups.io #1065)
+- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://ts2068.groups.io/g/main/message/1072) — image/jpeg, 386 KB (groups.io #1072)
+- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://ts2068.groups.io/g/main/message/1073) — image/jpeg, 17 KB (groups.io #1073)
+- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://ts2068.groups.io/g/main/message/1076) — image/jpeg, 17 KB (groups.io #1076)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/1076) — image/png, 0 KB (groups.io #1076)
+- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://ts2068.groups.io/g/main/message/1082) — image/jpeg, 17 KB (groups.io #1082)
+- [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://ts2068.groups.io/g/main/message/1088) — image/jpeg, 17 KB (groups.io #1088)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

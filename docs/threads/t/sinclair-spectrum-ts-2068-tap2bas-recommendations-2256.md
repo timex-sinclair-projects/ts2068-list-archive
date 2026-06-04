@@ -28,10 +28,12 @@
 
 ## Attachments
 
-- [github-logo.png](https://archive.org/download/ts2068-groupsio-attachments/ba/ba7921b84660cb1981ee4dd1b70c234824b6e94b.png) — image/png, 48 KB (msg [2259](https://ts2068.groups.io/g/main/message/2259))
-- [guiTest.zip](https://archive.org/download/ts2068-groupsio-attachments/e9/e930243cb0c4a3a3d0f465c32be2f6b921864d34.zip) — application/x-zip-compressed, 9 KB (msg [2266](https://ts2068.groups.io/g/main/message/2266))
-- [guiTest.zip](https://archive.org/download/ts2068-groupsio-attachments/74/742a49f15ae7328cdd7a0b6366c95fe562fa1351.zip) — application/x-zip-compressed, 122 KB (msg [2279](https://ts2068.groups.io/g/main/message/2279))
-- [tapToCartV3.zip](https://archive.org/download/ts2068-groupsio-attachments/73/734f7274593c7a3532563550b1ba89ab09b194ca.zip) — application/x-zip-compressed, 387 KB (msg [2282](https://ts2068.groups.io/g/main/message/2282))
+View/download on the original groups.io message (group membership required).
+
+- [github-logo.png](https://ts2068.groups.io/g/main/message/2259) — image/png, 48 KB (groups.io #2259)
+- [guiTest.zip](https://ts2068.groups.io/g/main/message/2266) — application/x-zip-compressed, 9 KB (groups.io #2266)
+- [guiTest.zip](https://ts2068.groups.io/g/main/message/2279) — application/x-zip-compressed, 122 KB (groups.io #2279)
+- [tapToCartV3.zip](https://ts2068.groups.io/g/main/message/2282) — application/x-zip-compressed, 387 KB (groups.io #2282)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

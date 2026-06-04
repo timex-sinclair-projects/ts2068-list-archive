@@ -20,7 +20,9 @@
 
 ## Attachments
 
-- [fp.pdf](https://archive.org/download/ts2068-groupsio-attachments/cd/cdf1df292f958132d45409a7c7ab3052629a162c.pdf) — application/pdf, 104 KB (msg [1855](https://ts2068.groups.io/g/main/message/1855))
+View/download on the original groups.io message (group membership required).
+
+- [fp.pdf](https://ts2068.groups.io/g/main/message/1855) — application/pdf, 104 KB (groups.io #1855)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -25,13 +25,15 @@
 
 ## Attachments
 
-- [Thief_all.tap](https://archive.org/download/ts2068-groupsio-attachments/1b/1b491d602193ea4ebd6ce33882b1baac26f26b45.tap) — application/x-spectrum-tap, 15 KB (msg [2454](https://ts2068.groups.io/g/main/message/2454))
-- [LoadScreen.png](https://archive.org/download/ts2068-groupsio-attachments/97/97c9d31c670e06a006136dcf8981b6146e6fe92d.png) — image/png, 6 KB (msg [2454](https://ts2068.groups.io/g/main/message/2454))
-- [CASTLE.png](https://archive.org/download/ts2068-groupsio-attachments/26/261d8442f6cc702a8550b285e6a5b4e164bafc86.png) — image/png, 6 KB (msg [2454](https://ts2068.groups.io/g/main/message/2454))
-- [readme.txt](https://archive.org/download/ts2068-groupsio-attachments/59/59d443d63c8bb3bc8f795a93bfb301f45cf94f6c.txt) — text/plain, 1 KB (msg [2454](https://ts2068.groups.io/g/main/message/2454))
-- [Thief_all.tap](https://archive.org/download/ts2068-groupsio-attachments/a0/a0acd8275878adb231e386923e623a4ddf481e0d.tap) — application/x-spectrum-tap, 14 KB (msg [2507](https://ts2068.groups.io/g/main/message/2507))
-- [Thief_Video_(2022_12_14)_01_Audio.mp3](https://archive.org/download/ts2068-groupsio-attachments/6c/6c97edc4e01a4423b7b0cd7ada94f0e84b34cf1c.mp3) — audio/mpeg, 413 KB (msg [2518](https://ts2068.groups.io/g/main/message/2518))
-- [Thief_Video_(2022_12_14)_Screenshot_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/10/109133a1e250d2caf13f30e6d1b4fa94ff678222.jpg) — image/jpeg, 401 KB (msg [2518](https://ts2068.groups.io/g/main/message/2518))
+View/download on the original groups.io message (group membership required).
+
+- [Thief_all.tap](https://ts2068.groups.io/g/main/message/2454) — application/x-spectrum-tap, 15 KB (groups.io #2454)
+- [LoadScreen.png](https://ts2068.groups.io/g/main/message/2454) — image/png, 6 KB (groups.io #2454)
+- [CASTLE.png](https://ts2068.groups.io/g/main/message/2454) — image/png, 6 KB (groups.io #2454)
+- [readme.txt](https://ts2068.groups.io/g/main/message/2454) — text/plain, 1 KB (groups.io #2454)
+- [Thief_all.tap](https://ts2068.groups.io/g/main/message/2507) — application/x-spectrum-tap, 14 KB (groups.io #2507)
+- [Thief_Video_(2022_12_14)_01_Audio.mp3](https://ts2068.groups.io/g/main/message/2518) — audio/mpeg, 413 KB (groups.io #2518)
+- [Thief_Video_(2022_12_14)_Screenshot_01.jpg](https://ts2068.groups.io/g/main/message/2518) — image/jpeg, 401 KB (groups.io #2518)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

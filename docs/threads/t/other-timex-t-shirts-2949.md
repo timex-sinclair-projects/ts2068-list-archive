@@ -21,9 +21,11 @@
 
 ## Attachments
 
-- [ssrco,slim_fit_t_shirt,mens,101010:01c5ca27c6,front,square_product,600](https://archive.org/download/ts2068-groupsio-attachments/57/57182d5d92ac998eadca4c40a3568796a4739960.jpg) — image/jpeg, 48 KB (msg [2951](https://ts2068.groups.io/g/main/message/2951))
-- [ssrco,slim_fit_t_shirt,mens,101010:01c5ca27c6,front,square_product,600](https://archive.org/download/ts2068-groupsio-attachments/57/57182d5d92ac998eadca4c40a3568796a4739960.jpg) — application/octet-stream, 48 KB (msg [2952](https://ts2068.groups.io/g/main/message/2952))
-- [ssrco,slim_fit_t_shirt,mens,101010:01c5ca27c6,front,square_product,600](https://archive.org/download/ts2068-groupsio-attachments/57/57182d5d92ac998eadca4c40a3568796a4739960.jpg) — application/octet-stream, 48 KB (msg [2953](https://ts2068.groups.io/g/main/message/2953))
+View/download on the original groups.io message (group membership required).
+
+- [ssrco,slim_fit_t_shirt,mens,101010:01c5ca27c6,front,square_product,600](https://ts2068.groups.io/g/main/message/2951) — image/jpeg, 48 KB (groups.io #2951)
+- [ssrco,slim_fit_t_shirt,mens,101010:01c5ca27c6,front,square_product,600](https://ts2068.groups.io/g/main/message/2952) — application/octet-stream, 48 KB (groups.io #2952)
+- [ssrco,slim_fit_t_shirt,mens,101010:01c5ca27c6,front,square_product,600](https://ts2068.groups.io/g/main/message/2953) — application/octet-stream, 48 KB (groups.io #2953)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

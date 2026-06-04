@@ -25,8 +25,10 @@
 
 ## Attachments
 
-- [tap2068Top.zip](https://archive.org/download/ts2068-groupsio-attachments/41/41b890e0608990135d2b397b2c9b1185e3d933fe.zip) — application/x-zip-compressed, 1079 KB (msg [3748](https://ts2068.groups.io/g/main/message/3748))
-- [tapPgm.pdf](https://archive.org/download/ts2068-groupsio-attachments/aa/aa302ef853ac51621ffb29a590cee1a4f6c11808.pdf) — application/pdf, 47 KB (msg [3748](https://ts2068.groups.io/g/main/message/3748))
+View/download on the original groups.io message (group membership required).
+
+- [tap2068Top.zip](https://ts2068.groups.io/g/main/message/3748) — application/x-zip-compressed, 1079 KB (groups.io #3748)
+- [tapPgm.pdf](https://ts2068.groups.io/g/main/message/3748) — application/pdf, 47 KB (groups.io #3748)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

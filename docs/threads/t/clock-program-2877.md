@@ -38,15 +38,17 @@
 
 ## Attachments
 
-- [clock.bas](https://archive.org/download/ts2068-groupsio-attachments/64/649b615d3f1f43aa4ee83f4ffecd5caeed661bae.bas) — application/octet-stream, 1 KB (msg [2877](https://ts2068.groups.io/g/main/message/2877))
-- [clock.tap](https://archive.org/download/ts2068-groupsio-attachments/cd/cd14ee6c8f725155407513bcf39760969c6362d6.tap) — application/octet-stream, 3 KB (msg [2877](https://ts2068.groups.io/g/main/message/2877))
-- [Digital_Clock_for_TS2068_(1991)(Bob_Mitchell)(Sample_Clock_with_Omnibu](https://archive.org/download/ts2068-groupsio-attachments/71/71c9bcca63a291dfc71ab4edc0211ab0c96805a7.gif) — image/gif, 41 KB (msg [2891](https://ts2068.groups.io/g/main/message/2891))
-- [Digital_Clock_for_TS2068_(1991)(Bob_Mitchell)_Screenshot_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/9c/9c00a0f89202a1fcdbe04a70fac87b42ac98fe4e.jpg) — image/jpeg, 642 KB (msg [2903](https://ts2068.groups.io/g/main/message/2903))
-- [adamphone.zip](https://archive.org/download/ts2068-groupsio-attachments/4c/4c0ef0b7fa89b3cddb74d9504645ef6a3a191127.zip) — application/octet-stream, 5 KB (msg [2905](https://ts2068.groups.io/g/main/message/2905))
-- [adamphone.png](https://archive.org/download/ts2068-groupsio-attachments/30/30ed056d962974bc1f9582a91c2f1e73babb613f.png) — image/png, 15 KB (msg [2905](https://ts2068.groups.io/g/main/message/2905))
-- [dialer.zip](https://archive.org/download/ts2068-groupsio-attachments/72/724cfc324b2b1f95bd2b05d6c780d15effc397f8.zip) — application/octet-stream, 3 KB (msg [2905](https://ts2068.groups.io/g/main/message/2905))
-- [Clocking_On_(Oct-Nov_1985)(Carol_Brooksbank)(ZX_Computing).pdf](https://archive.org/download/ts2068-groupsio-attachments/ab/abe870b55480d3768f18a7d28ce656caa9886a7e.pdf) — application/pdf, 1481 KB (msg [2943](https://ts2068.groups.io/g/main/message/2943))
-- [Adam_Phone_(2023_02_25)(David_Anderson)_Screenshot_01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/e5/e5510470f1741b3508bb941831db5c49f91607c9.jpg) — image/jpeg, 815 KB (msg [2959](https://ts2068.groups.io/g/main/message/2959))
+View/download on the original groups.io message (group membership required).
+
+- [clock.bas](https://ts2068.groups.io/g/main/message/2877) — application/octet-stream, 1 KB (groups.io #2877)
+- [clock.tap](https://ts2068.groups.io/g/main/message/2877) — application/octet-stream, 3 KB (groups.io #2877)
+- [Digital_Clock_for_TS2068_(1991)(Bob_Mitchell)(Sample_Clock_with_Omnibu](https://ts2068.groups.io/g/main/message/2891) — image/gif, 41 KB (groups.io #2891)
+- [Digital_Clock_for_TS2068_(1991)(Bob_Mitchell)_Screenshot_01.jpg](https://ts2068.groups.io/g/main/message/2903) — image/jpeg, 642 KB (groups.io #2903)
+- [adamphone.zip](https://ts2068.groups.io/g/main/message/2905) — application/octet-stream, 5 KB (groups.io #2905)
+- [adamphone.png](https://ts2068.groups.io/g/main/message/2905) — image/png, 15 KB (groups.io #2905)
+- [dialer.zip](https://ts2068.groups.io/g/main/message/2905) — application/octet-stream, 3 KB (groups.io #2905)
+- [Clocking_On_(Oct-Nov_1985)(Carol_Brooksbank)(ZX_Computing).pdf](https://ts2068.groups.io/g/main/message/2943) — application/pdf, 1481 KB (groups.io #2943)
+- [Adam_Phone_(2023_02_25)(David_Anderson)_Screenshot_01_Cropped.jpg](https://ts2068.groups.io/g/main/message/2959) — image/jpeg, 815 KB (groups.io #2959)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

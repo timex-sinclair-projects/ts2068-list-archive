@@ -17,7 +17,9 @@
 
 ## Attachments
 
-- [keyboardTS.png](https://archive.org/download/ts2068-groupsio-attachments/55/55b72c89a769aeb0bddc7473c0bd97db9ad2605c.png) — image/png, 749 KB (msg [8222](https://ts2068.groups.io/g/main/message/8222))
+View/download on the original groups.io message (group membership required).
+
+- [keyboardTS.png](https://ts2068.groups.io/g/main/message/8222) — image/png, 749 KB (groups.io #8222)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

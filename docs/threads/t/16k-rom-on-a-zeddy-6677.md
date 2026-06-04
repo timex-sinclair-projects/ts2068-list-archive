@@ -19,13 +19,15 @@
 
 ## Attachments
 
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/3a/3a4b4eb65fe110163a0968366e71b7832bc2e5c1.ico) — image/vnd.microsoft.icon, 1 KB (msg [6677](https://ts2068.groups.io/g/main/message/6677))
-- [1c9s2rx.png](https://archive.org/download/ts2068-groupsio-attachments/e0/e0d13eb7fd11dc39b3acc9d3b7f549989e815f95.png) — image/png, 233 KB (msg [6677](https://ts2068.groups.io/g/main/message/6677))
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/3a/3a4b4eb65fe110163a0968366e71b7832bc2e5c1.ico) — image/vnd.microsoft.icon, 1 KB (msg [6682](https://ts2068.groups.io/g/main/message/6682))
-- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/80/80c45d56edfc191aad35ea3bd870381806dd93b2.jpg) — image/jpeg, 6 KB (msg [6683](https://ts2068.groups.io/g/main/message/6683))
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/3a/3a4b4eb65fe110163a0968366e71b7832bc2e5c1.ico) — application/octet-stream, 1 KB (msg [6684](https://ts2068.groups.io/g/main/message/6684))
-- [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/3a/3a4b4eb65fe110163a0968366e71b7832bc2e5c1.ico) — application/octet-stream, 1 KB (msg [6684](https://ts2068.groups.io/g/main/message/6684))
-- [32K_74HC251_WR.pdf](https://archive.org/download/ts2068-groupsio-attachments/39/3905a48f047a01f2c2e6f71fd8a17d0b17aa227c.pdf) — application/pdf, 1209 KB (msg [6686](https://ts2068.groups.io/g/main/message/6686))
+View/download on the original groups.io message (group membership required).
+
+- [favicon.ico](https://ts2068.groups.io/g/main/message/6677) — image/vnd.microsoft.icon, 1 KB (groups.io #6677)
+- [1c9s2rx.png](https://ts2068.groups.io/g/main/message/6677) — image/png, 233 KB (groups.io #6677)
+- [favicon.ico](https://ts2068.groups.io/g/main/message/6682) — image/vnd.microsoft.icon, 1 KB (groups.io #6682)
+- [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://ts2068.groups.io/g/main/message/6683) — image/jpeg, 6 KB (groups.io #6683)
+- [favicon.ico](https://ts2068.groups.io/g/main/message/6684) — application/octet-stream, 1 KB (groups.io #6684)
+- [favicon.ico](https://ts2068.groups.io/g/main/message/6684) — application/octet-stream, 1 KB (groups.io #6684)
+- [32K_74HC251_WR.pdf](https://ts2068.groups.io/g/main/message/6686) — application/pdf, 1209 KB (groups.io #6686)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

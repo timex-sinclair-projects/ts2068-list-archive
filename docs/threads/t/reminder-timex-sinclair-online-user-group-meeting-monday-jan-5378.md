@@ -21,7 +21,9 @@
 
 ## Attachments
 
-- [BF03202087.pdf](https://archive.org/download/ts2068-groupsio-attachments/9b/9be7288071b9e38183e21c31222f5830ff6644b1.pdf) — application/pdf, 447 KB (msg [5393](https://ts2068.groups.io/g/main/message/5393))
+View/download on the original groups.io message (group membership required).
+
+- [BF03202087.pdf](https://ts2068.groups.io/g/main/message/5393) — application/pdf, 447 KB (groups.io #5393)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

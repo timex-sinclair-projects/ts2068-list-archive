@@ -26,8 +26,10 @@
 
 ## Attachments
 
-- [VCF_Midwest_2025_04_Pizza_at_Lou_Malnati's_in_Chicago.jpg](https://archive.org/download/ts2068-groupsio-attachments/f9/f9f89b6470f656a5a90002fa1d00590fbbe57f61.jpg) — image/jpeg, 4144 KB (msg [8528](https://ts2068.groups.io/g/main/message/8528))
-- [VCF_Midwest_2025_05_Pizza_at_Lou_Malnati's_in_Chicago.jpg](https://archive.org/download/ts2068-groupsio-attachments/38/383b5d4b6dfeda8abe573e71c26c7f75322a383d.jpg) — image/jpeg, 4135 KB (msg [8528](https://ts2068.groups.io/g/main/message/8528))
+View/download on the original groups.io message (group membership required).
+
+- [VCF_Midwest_2025_04_Pizza_at_Lou_Malnati's_in_Chicago.jpg](https://ts2068.groups.io/g/main/message/8528) — image/jpeg, 4144 KB (groups.io #8528)
+- [VCF_Midwest_2025_05_Pizza_at_Lou_Malnati's_in_Chicago.jpg](https://ts2068.groups.io/g/main/message/8528) — image/jpeg, 4135 KB (groups.io #8528)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

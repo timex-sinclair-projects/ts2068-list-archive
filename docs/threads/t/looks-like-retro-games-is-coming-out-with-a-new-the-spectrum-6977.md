@@ -19,8 +19,10 @@
 
 ## Attachments
 
-- [ZX_Spectrum_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/65/65f7ba338d08cb7f0ca7c9935c4ca7f2844da6c3.jpg) — image/jpeg, 35 KB (msg [6980](https://ts2068.groups.io/g/main/message/6980))
-- [ZX_Spectrum_02.jpg](https://archive.org/download/ts2068-groupsio-attachments/a6/a68ad8167e4c141481a09254921248bd08b17ac4.jpg) — image/jpeg, 45 KB (msg [6980](https://ts2068.groups.io/g/main/message/6980))
+View/download on the original groups.io message (group membership required).
+
+- [ZX_Spectrum_01.jpg](https://ts2068.groups.io/g/main/message/6980) — image/jpeg, 35 KB (groups.io #6980)
+- [ZX_Spectrum_02.jpg](https://ts2068.groups.io/g/main/message/6980) — image/jpeg, 45 KB (groups.io #6980)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

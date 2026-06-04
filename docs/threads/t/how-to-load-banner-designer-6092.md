@@ -23,11 +23,13 @@
 
 ## Attachments
 
-- [BANNER2.bas](https://archive.org/download/ts2068-groupsio-attachments/c0/c0695a6369bc09edaf6d51235ebbcc5ab610618b.bas) — application/octet-stream, 1 KB (msg [6136](https://ts2068.groups.io/g/main/message/6136))
-- [BANNER2.tap](https://archive.org/download/ts2068-groupsio-attachments/a5/a579a719f35d6d3133dc2981f649d0cde57af2a8.tap) — application/x-spectrum-tap, 1 KB (msg [6136](https://ts2068.groups.io/g/main/message/6136))
-- [banner3.png](https://archive.org/download/ts2068-groupsio-attachments/b9/b96692696d725aacb42d3827d9a6302d717963d9.png) — image/png, 9 KB (msg [6136](https://ts2068.groups.io/g/main/message/6136))
-- [banner3.bas](https://archive.org/download/ts2068-groupsio-attachments/50/5012c704a8c0f4c125314448bb14447ab6c39f5b.bas) — application/octet-stream, 1 KB (msg [6136](https://ts2068.groups.io/g/main/message/6136))
-- [banner3.tap](https://archive.org/download/ts2068-groupsio-attachments/bc/bcf498948badfc0fd01e7130e9c927aca3b08a88.tap) — application/x-spectrum-tap, 1 KB (msg [6136](https://ts2068.groups.io/g/main/message/6136))
+View/download on the original groups.io message (group membership required).
+
+- [BANNER2.bas](https://ts2068.groups.io/g/main/message/6136) — application/octet-stream, 1 KB (groups.io #6136)
+- [BANNER2.tap](https://ts2068.groups.io/g/main/message/6136) — application/x-spectrum-tap, 1 KB (groups.io #6136)
+- [banner3.png](https://ts2068.groups.io/g/main/message/6136) — image/png, 9 KB (groups.io #6136)
+- [banner3.bas](https://ts2068.groups.io/g/main/message/6136) — application/octet-stream, 1 KB (groups.io #6136)
+- [banner3.tap](https://ts2068.groups.io/g/main/message/6136) — application/x-spectrum-tap, 1 KB (groups.io #6136)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

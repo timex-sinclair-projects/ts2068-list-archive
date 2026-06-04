@@ -19,8 +19,10 @@
 
 ## Attachments
 
-- [Plastic Keys and Silver Dreams.mp4](https://archive.org/download/ts2068-groupsio-attachments/af/af720da90bf7b92e72921d7a3cbd7b4d016d08e5.mp4) — video/mp4, 7391 KB (msg [8127](https://ts2068.groups.io/g/main/message/8127))
-- [1000057029.jpg](https://archive.org/download/ts2068-groupsio-attachments/f4/f4cd8b7cc0e99181692fe43209bce360fccb9faf.jpg) — image/jpeg, 94 KB (msg [8134](https://ts2068.groups.io/g/main/message/8134))
+View/download on the original groups.io message (group membership required).
+
+- [Plastic Keys and Silver Dreams.mp4](https://ts2068.groups.io/g/main/message/8127) — video/mp4, 7391 KB (groups.io #8127)
+- [1000057029.jpg](https://ts2068.groups.io/g/main/message/8134) — image/jpeg, 94 KB (groups.io #8134)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

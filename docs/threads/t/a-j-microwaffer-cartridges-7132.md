@@ -16,8 +16,10 @@
 
 ## Attachments
 
-- [a-j-microdrive.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ec/ecde635201663ecd63b7d7d3431815684b6e6319.jpeg) — image/jpeg, 6 KB (msg [7134](https://ts2068.groups.io/g/main/message/7134))
-- [a-j-microdrive.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ec/ecde635201663ecd63b7d7d3431815684b6e6319.jpeg) — image/jpeg, 6 KB (msg [7136](https://ts2068.groups.io/g/main/message/7136))
+View/download on the original groups.io message (group membership required).
+
+- [a-j-microdrive.jpeg](https://ts2068.groups.io/g/main/message/7134) — image/jpeg, 6 KB (groups.io #7134)
+- [a-j-microdrive.jpeg](https://ts2068.groups.io/g/main/message/7136) — image/jpeg, 6 KB (groups.io #7136)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

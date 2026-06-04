@@ -28,17 +28,19 @@
 
 ## Attachments
 
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [3633](https://ts2068.groups.io/g/main/message/3633))
-- [Aerco Boards.zip](https://archive.org/download/ts2068-groupsio-attachments/ab/ab7da78801fee37cda1a9f91cb976b3aed644a60.zip) — application/zip, 20168 KB (msg [3633](https://ts2068.groups.io/g/main/message/3633))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [3634](https://ts2068.groups.io/g/main/message/3634))
-- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [3634](https://ts2068.groups.io/g/main/message/3634))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [3637](https://ts2068.groups.io/g/main/message/3637))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [3638](https://ts2068.groups.io/g/main/message/3638))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — application/octet-stream, 8 KB (msg [3640](https://ts2068.groups.io/g/main/message/3640))
-- [IMG_2612[1].JPG](https://archive.org/download/ts2068-groupsio-attachments/00/00269c6f58357da582010a32e6629c5e97f668fb.JPG) — image/jpeg, 2226 KB (msg [3642](https://ts2068.groups.io/g/main/message/3642))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [3656](https://ts2068.groups.io/g/main/message/3656))
-- [Aerco Boards.zip](https://archive.org/download/ts2068-groupsio-attachments/21/2125164c240563619c43ef6f1b7b975180ed349a.zip) — application/zip, 15159 KB (msg [3656](https://ts2068.groups.io/g/main/message/3656))
-- [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [3667](https://ts2068.groups.io/g/main/message/3667))
+View/download on the original groups.io message (group membership required).
+
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/3633) — image/jpeg, 8 KB (groups.io #3633)
+- [Aerco Boards.zip](https://ts2068.groups.io/g/main/message/3633) — application/zip, 20168 KB (groups.io #3633)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/3634) — image/jpeg, 8 KB (groups.io #3634)
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://ts2068.groups.io/g/main/message/3634) — image/png, 0 KB (groups.io #3634)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/3637) — image/jpeg, 8 KB (groups.io #3637)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/3638) — image/jpeg, 8 KB (groups.io #3638)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/3640) — application/octet-stream, 8 KB (groups.io #3640)
+- [IMG_2612[1].JPG](https://ts2068.groups.io/g/main/message/3642) — image/jpeg, 2226 KB (groups.io #3642)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/3656) — image/jpeg, 8 KB (groups.io #3656)
+- [Aerco Boards.zip](https://ts2068.groups.io/g/main/message/3656) — application/zip, 15159 KB (groups.io #3656)
+- [Logocolor_25 Text.jpg](https://ts2068.groups.io/g/main/message/3667) — image/jpeg, 8 KB (groups.io #3667)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

@@ -20,11 +20,13 @@
 
 ## Attachments
 
-- [Screenshot 2023-11-20 at 7.48.24 PM.png](https://archive.org/download/ts2068-groupsio-attachments/77/7757fb7cf6667a1adda33f3bf99c0cdc7dc357db.png) — image/png, 206 KB (msg [4924](https://ts2068.groups.io/g/main/message/4924))
-- [Adam_Trionfo_2023_11_21_(B-W_ErrDiff)(FUSE_Screenshot).png](https://archive.org/download/ts2068-groupsio-attachments/59/59f6df98d060c8bdcdeda6b1b71710008da7e550.png) — image/png, 15 KB (msg [4945](https://ts2068.groups.io/g/main/message/4945))
-- [Adam_Trionfo_2023_11_21_(B-W_ErrDiff)(Real_TS_2068_Screenshot).jpg](https://archive.org/download/ts2068-groupsio-attachments/46/4650205da057ab70fbda1285d88a8d8a48663b76.jpg) — image/jpeg, 109 KB (msg [4945](https://ts2068.groups.io/g/main/message/4945))
-- [Adam_Trionfo_2023_11_21_(B-W_ErrDiff).tap](https://archive.org/download/ts2068-groupsio-attachments/3d/3df0c5ad671f9a8fd4a320adf79840714adc1fae.tap) — application/octet-stream, 6 KB (msg [4945](https://ts2068.groups.io/g/main/message/4945))
-- [bmp2scr_exp_2_11a_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/6b/6ba69665ae013c2a9af445f4d0c3235aab58e823.png) — image/png, 155 KB (msg [4945](https://ts2068.groups.io/g/main/message/4945))
+View/download on the original groups.io message (group membership required).
+
+- [Screenshot 2023-11-20 at 7.48.24 PM.png](https://ts2068.groups.io/g/main/message/4924) — image/png, 206 KB (groups.io #4924)
+- [Adam_Trionfo_2023_11_21_(B-W_ErrDiff)(FUSE_Screenshot).png](https://ts2068.groups.io/g/main/message/4945) — image/png, 15 KB (groups.io #4945)
+- [Adam_Trionfo_2023_11_21_(B-W_ErrDiff)(Real_TS_2068_Screenshot).jpg](https://ts2068.groups.io/g/main/message/4945) — image/jpeg, 109 KB (groups.io #4945)
+- [Adam_Trionfo_2023_11_21_(B-W_ErrDiff).tap](https://ts2068.groups.io/g/main/message/4945) — application/octet-stream, 6 KB (groups.io #4945)
+- [bmp2scr_exp_2_11a_Screenshot.png](https://ts2068.groups.io/g/main/message/4945) — image/png, 155 KB (groups.io #4945)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

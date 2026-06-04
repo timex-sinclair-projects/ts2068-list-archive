@@ -21,8 +21,10 @@
 
 ## Attachments
 
-- [Parallel Interface.jpg](https://archive.org/download/ts2068-groupsio-attachments/68/687367ef1e8cfba68168eed8c107259c1ed5dde3.jpg) — image/jpeg, 313 KB (msg [302](https://ts2068.groups.io/g/main/message/302))
-- [relay circuit.gif](https://archive.org/download/ts2068-groupsio-attachments/ea/eac50f398d18653c4497a3a462368c11e5bed069.gif) — image/gif, 13 KB (msg [302](https://ts2068.groups.io/g/main/message/302))
+View/download on the original groups.io message (group membership required).
+
+- [Parallel Interface.jpg](https://ts2068.groups.io/g/main/message/302) — image/jpeg, 313 KB (groups.io #302)
+- [relay circuit.gif](https://ts2068.groups.io/g/main/message/302) — image/gif, 13 KB (groups.io #302)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

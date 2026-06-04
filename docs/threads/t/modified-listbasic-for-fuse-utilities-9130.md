@@ -14,7 +14,9 @@
 
 ## Attachments
 
-- [fuse-emulator-fuse-utils.zip](https://archive.org/download/ts2068-groupsio-attachments/d9/d90165ae71273d7bc346d0c998978206414392bf.zip) — application/zip, 3046 KB (msg [9130](https://ts2068.groups.io/g/main/message/9130))
+View/download on the original groups.io message (group membership required).
+
+- [fuse-emulator-fuse-utils.zip](https://ts2068.groups.io/g/main/message/9130) — application/zip, 3046 KB (groups.io #9130)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 
