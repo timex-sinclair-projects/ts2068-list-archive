@@ -12,3 +12,7 @@
 | [8074](https://ts2068.groups.io/g/main/message/8074) | Mon, 19 May 2025 | Adam Trionfo | Re: [TS2068] Thief game in color |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

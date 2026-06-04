@@ -29,3 +29,7 @@
 - [HPIM1955.JPG](https://archive.org/download/ts2068-groupsio-attachments/1c/1cba4d7fe44dcbb962d64328675f2ba48122f690.JPG) — image/jpeg, 1316 KB (msg [5566](https://ts2068.groups.io/g/main/message/5566))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -35,3 +35,7 @@
 - [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/57/57c2a362732e4cf7bf14c8ded52c03fbc417d0ba.part) — image/png, 73 KB (msg [4702](https://ts2068.groups.io/g/main/message/4702))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

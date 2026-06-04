@@ -17,3 +17,7 @@
 - [64col_dist.tap](https://archive.org/download/ts2068-groupsio-attachments/43/43e6362bff396cf1af51c45e86867ac3b90df9ed.tap) — application/x-spectrum-tap, 3 KB (msg [2547](https://ts2068.groups.io/g/main/message/2547))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

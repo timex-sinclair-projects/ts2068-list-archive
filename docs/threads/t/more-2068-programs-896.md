@@ -15,3 +15,7 @@
 | [923](https://ts2068.groups.io/g/main/message/923) | Fri, 4 Mar 2022  | Adam Trionfo | Re: [TS2068] More 2068 programs |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

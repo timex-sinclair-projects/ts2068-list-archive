@@ -15,3 +15,7 @@
 | [3175](https://ts2068.groups.io/g/main/message/3175) | Wed, 19 Apr 2023 | David Anderson | Re: [TS2068] Timex Sinclair User Group Meeting: Sunday, April 16 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md)

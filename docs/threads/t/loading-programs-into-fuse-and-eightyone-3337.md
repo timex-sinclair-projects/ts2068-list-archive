@@ -15,3 +15,7 @@
 | [3354](https://ts2068.groups.io/g/main/message/3354) | Sun, 30 Apr 2023 | Ryan Gray | Re: Loading programs into Fuse and Eightyone |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

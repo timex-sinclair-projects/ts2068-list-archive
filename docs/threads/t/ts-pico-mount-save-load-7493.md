@@ -24,3 +24,7 @@
 - [TSPico Save and Load cheat sheets.jpeg](https://archive.org/download/ts2068-groupsio-attachments/47/476ad1b5e17833d3c85d67bcdfbade3d75ed4b92.jpeg) — image/jpeg, 611 KB (msg [7496](https://ts2068.groups.io/g/main/message/7496))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

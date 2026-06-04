@@ -31,3 +31,7 @@
 - [2068chess.jpg](https://archive.org/download/ts2068-groupsio-attachments/ba/ba25b936e820a601f40bb263490e9a1fab7d1b6c.jpg) — image/jpeg, 67 KB (msg [6711](https://ts2068.groups.io/g/main/message/6711))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1510 cartridge interface](../../topics/ts1510.md) · [Games](../../topics/games.md) · [Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md)

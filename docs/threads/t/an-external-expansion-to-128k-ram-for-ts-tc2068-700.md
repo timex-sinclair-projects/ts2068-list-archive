@@ -27,3 +27,7 @@
 - [4_in1__128K_TC2068.jpg](https://archive.org/download/ts2068-groupsio-attachments/86/863978460b338b8df4cced3b968f97d185c7ed0f.jpg) — image/jpeg, 48 KB (msg [702](https://ts2068.groups.io/g/main/message/702))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[RAM expansion & RAMdisk](../../topics/ram.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

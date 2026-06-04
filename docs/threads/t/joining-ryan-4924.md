@@ -27,3 +27,7 @@
 - [bmp2scr_exp_2_11a_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/6b/6ba69665ae013c2a9af445f4d0c3235aab58e823.png) — image/png, 155 KB (msg [4945](https://ts2068.groups.io/g/main/message/4945))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Other retro computers](../../topics/other-retro.md)

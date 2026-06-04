@@ -20,3 +20,7 @@
 - [DSCN1617.JPG](https://archive.org/download/ts2068-groupsio-attachments/5b/5b95133f861883633222274cabad289d486fdeb6.JPG) — image/jpeg, 136 KB (msg [8083](https://ts2068.groups.io/g/main/message/8083))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

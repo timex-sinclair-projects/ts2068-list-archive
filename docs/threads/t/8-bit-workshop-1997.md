@@ -13,3 +13,7 @@
 | [2008](https://ts2068.groups.io/g/main/message/2008) | Wed, 14 Sep 2022 | Adam Trionfo | Re: [TS2068] 8 Bit Workshop |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Other retro computers](../../topics/other-retro.md)

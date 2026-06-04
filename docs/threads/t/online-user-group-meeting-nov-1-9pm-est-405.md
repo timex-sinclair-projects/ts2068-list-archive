@@ -18,3 +18,7 @@
 | [432](https://ts2068.groups.io/g/main/message/432) ⚠️ | Mon, 1 Nov 2021  | Greg Bennett | Re: [TS2068] Online user group meeting Nov 1, 9pm EST |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

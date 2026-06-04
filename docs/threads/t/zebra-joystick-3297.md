@@ -13,3 +13,7 @@
 | [3327](https://ts2068.groups.io/g/main/message/3327) | Wed, 26 Apr 2023 | larry lorenson | Re: [TS2068] Zebra joystick |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Joysticks & controllers](../../topics/joysticks.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

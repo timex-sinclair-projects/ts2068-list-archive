@@ -12,3 +12,7 @@
 | [8341](https://ts2068.groups.io/g/main/message/8341) | Mon, 21 Jul 2025 | Juan Noc | Re: Pico loading error |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

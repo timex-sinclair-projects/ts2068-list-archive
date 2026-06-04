@@ -14,3 +14,7 @@
 | [6433](https://ts2068.groups.io/g/main/message/6433) | Wed, 03 Apr 2024 | Ricardo Calcagno | Re: My progress using the Pico |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

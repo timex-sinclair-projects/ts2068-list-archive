@@ -28,3 +28,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/90/90bf6c03608e61c019437066205db4fdc6e1e238.png) — image/png, 23 KB (msg [7150](https://ts2068.groups.io/g/main/message/7150))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

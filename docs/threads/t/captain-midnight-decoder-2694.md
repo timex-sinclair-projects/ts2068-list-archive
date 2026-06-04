@@ -14,3 +14,7 @@
 | [2699](https://ts2068.groups.io/g/main/message/2699) | Sun, 22 Jan 2023 | John Mobley | Re: Captain Midnight Decoder |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md)

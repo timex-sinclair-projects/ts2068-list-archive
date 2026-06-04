@@ -28,3 +28,7 @@
 - [Song_in_Lines_5_(Sil5xFx)(Example_Music).mp3](https://archive.org/download/ts2068-groupsio-attachments/c7/c70fcc3db87aaf98ed45211c06e829744cf37120.mp3) — audio/mpeg, 4338 KB (msg [1188](https://ts2068.groups.io/g/main/message/1188))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

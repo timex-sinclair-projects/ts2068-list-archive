@@ -16,3 +16,7 @@
 | [8063](https://ts2068.groups.io/g/main/message/8063) | Sun, 18 May 2025 | Joao Encarnado | Re: [TS2068] TS Online User Group Meeting Sunday May 18 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

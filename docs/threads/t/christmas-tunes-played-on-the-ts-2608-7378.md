@@ -35,3 +35,7 @@
 - [ymail-tmp-6579813131308676925.jpg](https://archive.org/download/ts2068-groupsio-attachments/7e/7ed22c6704eb1e3e2e8b09d804bd91a22a035e4a.jpg) — image/jpeg, 4812 KB (msg [7389](https://ts2068.groups.io/g/main/message/7389))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #7387](https://ts2068.groups.io/g/main/message/7387))

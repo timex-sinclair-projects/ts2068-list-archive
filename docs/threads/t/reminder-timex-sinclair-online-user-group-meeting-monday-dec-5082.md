@@ -31,3 +31,7 @@
 - [Atari-5200-Controller-BR.jpg](https://archive.org/download/ts2068-groupsio-attachments/06/06c9137216bbcba68b96c684adff53f562d9805a.jpg) — image/jpeg, 3351 KB (msg [5101](https://ts2068.groups.io/g/main/message/5101))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) ([↳ #5091](https://ts2068.groups.io/g/main/message/5091)) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #5091](https://ts2068.groups.io/g/main/message/5091)) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

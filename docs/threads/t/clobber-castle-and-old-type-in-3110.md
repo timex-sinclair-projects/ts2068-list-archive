@@ -26,3 +26,7 @@
 - [Clobber_Castle_(Dec_1983)(Sinclair_Programs(Vol_14)_Cropped_Picture.pn](https://archive.org/download/ts2068-groupsio-attachments/f6/f6f6cd9e34bf9dc55d03e2e8db7dd3c5a5c10aba.png) — image/png, 624 KB (msg [3122](https://ts2068.groups.io/g/main/message/3122))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

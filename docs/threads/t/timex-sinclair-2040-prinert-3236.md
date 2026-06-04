@@ -22,3 +22,7 @@
 | [3258](https://ts2068.groups.io/g/main/message/3258) | Sat, 22 Apr 2023 | David Anderson | Re: [TS2068] Timex Sinclair 2040 Prinert |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md)

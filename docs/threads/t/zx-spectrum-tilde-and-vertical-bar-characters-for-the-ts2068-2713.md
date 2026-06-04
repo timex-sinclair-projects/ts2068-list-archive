@@ -19,3 +19,7 @@
 - [tildebar.tap](https://archive.org/download/ts2068-groupsio-attachments/72/725548ce885284751a49569ca955d9b6aa5f443d.tap) — application/x-spectrum-tap, 0 KB (msg [2713](https://ts2068.groups.io/g/main/message/2713))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md)

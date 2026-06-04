@@ -16,3 +16,7 @@
 | [6396](https://ts2068.groups.io/g/main/message/6396) | Tue, 26 Mar 2024 | Ricardo Calcagno | Re: ts2068 Pico saving basic programs from cassette to micro SD card |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md)

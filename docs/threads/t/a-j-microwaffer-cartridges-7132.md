@@ -20,3 +20,7 @@
 - [a-j-microdrive.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ec/ecde635201663ecd63b7d7d3431815684b6e6319.jpeg) — image/jpeg, 6 KB (msg [7136](https://ts2068.groups.io/g/main/message/7136))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

@@ -24,3 +24,7 @@
 - [PetersWS-128_ 2007-03-14_114-50.jpg](https://archive.org/download/ts2068-groupsio-attachments/6b/6bbb2def5b980cfb89950b654bf0ad8327eb6256.jpg) — image/jpeg, 35 KB (msg [848](https://ts2068.groups.io/g/main/message/848))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md)

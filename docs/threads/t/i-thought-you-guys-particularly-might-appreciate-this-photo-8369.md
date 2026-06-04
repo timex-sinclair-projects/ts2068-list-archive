@@ -19,3 +19,7 @@
 - [PXL_20250801_164512144~2.jpg](https://archive.org/download/ts2068-groupsio-attachments/0e/0ea65cbea0174ec6406a413887ac6428fea68155.jpg) — image/jpeg, 80 KB (msg [8370](https://ts2068.groups.io/g/main/message/8370))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

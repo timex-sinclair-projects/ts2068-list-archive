@@ -13,3 +13,7 @@
 | [2432](https://ts2068.groups.io/g/main/message/2432) | Thu, 8 Dec 2022  | David Anderson | Re: [TS2068] Big tape collection on eBay |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [For sale, wanted & collections](../../topics/marketplace.md)

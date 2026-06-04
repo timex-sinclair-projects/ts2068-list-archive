@@ -14,3 +14,7 @@
 | [8410](https://ts2068.groups.io/g/main/message/8410) | Tue, 19 Aug 2025 | Paul Holmgren | Re: 5.25 floppy drive for a Tandy 1000 HX |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Other retro computers](../../topics/other-retro.md)

@@ -25,3 +25,7 @@
 - [Gerber_RX81_PCB_RX81_2025-03-20.zip](https://archive.org/download/ts2068-groupsio-attachments/20/20df9015d77dee76a0d9f885cfaff651fae984a2.zip) — application/x-zip-compressed, 118 KB (msg [7839](https://ts2068.groups.io/g/main/message/7839))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)

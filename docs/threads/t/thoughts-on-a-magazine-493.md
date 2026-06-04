@@ -21,3 +21,7 @@
 | [503](https://ts2068.groups.io/g/main/message/503) | Thu, 02 Dec 2021 | David Ellis | Re: Thoughts on a magazine? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

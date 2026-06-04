@@ -15,3 +15,7 @@
 | [8606](https://ts2068.groups.io/g/main/message/8606) | Sun, 12 Oct 2025 | Peter BetBasoo | Re: [TS2068] Assembler Code |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md)

@@ -22,3 +22,7 @@
 - [TimexSinclair2068_TechnicalManual_Searchable.pdf](https://archive.org/download/ts2068-groupsio-attachments/50/5098d434c99cf3a62ad335ed0d3e37369eac6de3.pdf) — application/pdf, 9868 KB (msg [1096](https://ts2068.groups.io/g/main/message/1096))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md)

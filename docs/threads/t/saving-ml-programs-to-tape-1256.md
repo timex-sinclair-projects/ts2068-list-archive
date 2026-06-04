@@ -18,3 +18,7 @@
 - [TS2068-IntermediateAdvancedGuide-194x300_Color.jpg](https://archive.org/download/ts2068-groupsio-attachments/43/4330024ced6efc0ff0eba01c48e35d6fe50a53bc.jpg) — image/jpeg, 55 KB (msg [1256](https://ts2068.groups.io/g/main/message/1256))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

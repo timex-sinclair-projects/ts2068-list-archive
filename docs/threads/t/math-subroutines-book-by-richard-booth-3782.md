@@ -56,3 +56,7 @@
 - [TimeDesigns.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ac/acf57f7ef47a7e19f131948422769868ab62944a.jpeg) — image/jpeg, 12 KB (msg [3874](https://ts2068.groups.io/g/main/message/3874))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

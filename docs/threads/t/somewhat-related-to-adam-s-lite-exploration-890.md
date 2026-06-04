@@ -21,3 +21,7 @@
 - [Radiolab_Secret_Message_ZX_Spectrum_Screenshot_03_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/2c/2cafa0b31d31a944a47dd15b832d1ff5c5475de0.jpg) — image/jpeg, 297 KB (msg [895](https://ts2068.groups.io/g/main/message/895))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Other retro computers](../../topics/other-retro.md)

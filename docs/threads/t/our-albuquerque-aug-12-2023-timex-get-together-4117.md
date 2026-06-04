@@ -14,3 +14,7 @@
 | [4142](https://ts2068.groups.io/g/main/message/4142) | Mon, 14 Aug 2023 | Floppy Days Podcast - Randy  | Re: Our Albuquerque Aug. 12, 2023 Timex Get Together |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

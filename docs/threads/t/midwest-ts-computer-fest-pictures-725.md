@@ -26,3 +26,7 @@
 - [1987-fest-t-shirt-b.jpg](https://archive.org/download/ts2068-groupsio-attachments/1b/1b990d2546c610f539bab7791450c762ec335a6f.jpg) — image/jpeg, 93 KB (msg [733](https://ts2068.groups.io/g/main/message/733))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

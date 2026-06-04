@@ -22,3 +22,7 @@
 - [rebateTS1000.jpg](https://archive.org/download/ts2068-groupsio-attachments/51/51717f653e8b0cb47bc7fc9d11c2e32dcdac1d08.jpg) — image/jpeg, 765 KB (msg [1020](https://ts2068.groups.io/g/main/message/1020))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

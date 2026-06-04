@@ -15,3 +15,7 @@
 | [8730](https://ts2068.groups.io/g/main/message/8730) | Thu, 6 Nov 2025  | Adam Trionfo | Re: [TS2068] T/S 1000 Turkey Holiday Program |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

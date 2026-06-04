@@ -15,3 +15,7 @@
 | [9432](https://ts2068.groups.io/g/main/message/9432) | Wed, 27 May 2026 | David Anderson | Re: [TS2068] Coming soon-ish: OpenSpand (ZXpand) for the ZX81/TS1000 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

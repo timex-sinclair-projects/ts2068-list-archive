@@ -14,3 +14,7 @@
 | [61](https://ts2068.groups.io/g/main/message/61) | Fri, 21 May 2021 | Luis Alberto D'Ardis | Re: [TS2068] A happy day! |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md)

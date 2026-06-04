@@ -67,3 +67,7 @@
 - [Hardware Documentation.pdf](https://archive.org/download/ts2068-groupsio-attachments/50/509a6289f6fa51382af8c04f17f3161f48e017c0.pdf) — application/pdf, 1469 KB (msg [3818](https://ts2068.groups.io/g/main/message/3818))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

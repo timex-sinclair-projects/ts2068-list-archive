@@ -16,3 +16,7 @@
 | [8394](https://ts2068.groups.io/g/main/message/8394) | Tue, 12 Aug 2025 | David Green | Re: [TS2068] VCFMW 2025 - My table was approved - The Presentation talk was also approved. |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

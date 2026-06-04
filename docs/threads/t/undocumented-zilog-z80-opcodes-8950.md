@@ -18,3 +18,7 @@
 | [8975](https://ts2068.groups.io/g/main/message/8975) | Mon, 12 Jan 2026 | Marc Kloosterman | Re: [TS2068] Undocumented Zilog Z80 Opcodes |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md)

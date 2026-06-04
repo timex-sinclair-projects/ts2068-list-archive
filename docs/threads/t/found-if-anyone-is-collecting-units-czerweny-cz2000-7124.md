@@ -13,3 +13,7 @@
 | [7138](https://ts2068.groups.io/g/main/message/7138) | Fri, 4 Oct 2024  | Eduardo Fuentes | Re: [TS2068] found if anyone is collecting units - CZERWENY CZ2000 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [For sale, wanted & collections](../../topics/marketplace.md)

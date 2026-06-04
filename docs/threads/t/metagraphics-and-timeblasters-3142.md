@@ -19,3 +19,7 @@
 - [MetaGraphics.zip](https://archive.org/download/ts2068-groupsio-attachments/59/596ecaedf6aed4e056e5c55864529579e8efaeea.zip) — application/x-zip-compressed, 4 KB (msg [3142](https://ts2068.groups.io/g/main/message/3142))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

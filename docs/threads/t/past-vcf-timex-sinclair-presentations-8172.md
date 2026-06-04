@@ -34,3 +34,7 @@
 - [Carl with TS 1000.png](https://archive.org/download/ts2068-groupsio-attachments/9d/9df7c8660b38505d0f0633e4694c51285d404217.png) — image/png, 3350 KB (msg [8182](https://ts2068.groups.io/g/main/message/8182))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

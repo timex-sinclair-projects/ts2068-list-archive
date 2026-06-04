@@ -14,3 +14,7 @@
 | [6037](https://ts2068.groups.io/g/main/message/6037) | Mon, 12 Feb 2024 | David Anderson | Re: [TS2068] BBS Newsletters Archive Progress |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -21,3 +21,7 @@
 | [654](https://ts2068.groups.io/g/main/message/654) | Wed, 12 Jan 2022 | Richard Burt | Re: [TS2068] ZX81 repairs |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)

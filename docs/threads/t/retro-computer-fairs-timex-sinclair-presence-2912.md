@@ -12,3 +12,7 @@
 | [2914](https://ts2068.groups.io/g/main/message/2914) | Sun, 26 Feb 2023 | Floppy Days Podcast - Randy  | Re: [TS2068] Retro computer fairs-Timex Sinclair presence |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

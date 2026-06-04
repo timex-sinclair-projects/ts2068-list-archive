@@ -29,3 +29,7 @@
 - [fuse-setup.png](https://archive.org/download/ts2068-groupsio-attachments/f5/f5d419df3d2124a937fa0fb4b2d343198496a942.png) — image/png, 44 KB (msg [5660](https://ts2068.groups.io/g/main/message/5660))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

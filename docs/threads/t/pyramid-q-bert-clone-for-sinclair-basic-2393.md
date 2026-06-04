@@ -22,3 +22,7 @@
 - [Pyramid_(Sept_1984)(David  Bradley)(Sinclair_User)(Sinclair_Spectrum)](https://archive.org/download/ts2068-groupsio-attachments/fa/fab4f8eb8c21b3e0ebb9006a8542b225d641f9e5.zip) — application/x-zip-compressed, 51 KB (msg [2400](https://ts2068.groups.io/g/main/message/2400))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

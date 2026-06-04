@@ -18,3 +18,7 @@
 - [Z-AID.tzx](https://archive.org/download/ts2068-groupsio-attachments/12/129037622994893864d2568427d26551cc66720b.tzx) — application/octet-stream, 4 KB (msg [6856](https://ts2068.groups.io/g/main/message/6856))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

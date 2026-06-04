@@ -68,3 +68,7 @@
 - [image_67511553.JPG](https://archive.org/download/ts2068-groupsio-attachments/22/22e13af6d8f24ac9a9bd9508def3196ccaeb1890.JPG) — image/jpeg, 3016 KB (msg [6750](https://ts2068.groups.io/g/main/message/6750))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

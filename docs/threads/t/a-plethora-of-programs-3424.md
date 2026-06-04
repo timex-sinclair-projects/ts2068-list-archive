@@ -83,3 +83,7 @@
 - [PixelPrintPlus_tzx.tzx](https://archive.org/download/ts2068-groupsio-attachments/ff/fff409b97b82a87221d9c65aed0801c2e7fabab0.tzx) — application/x-spectrum-tzx, 54 KB (msg [3475](https://ts2068.groups.io/g/main/message/3475))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

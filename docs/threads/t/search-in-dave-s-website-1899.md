@@ -17,3 +17,7 @@
 | [1935](https://ts2068.groups.io/g/main/message/1935) | Sat, 03 Sep 2022 | Willie Jones | Re: Search in Dave's Website |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

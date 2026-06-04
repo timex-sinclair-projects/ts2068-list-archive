@@ -22,3 +22,7 @@
 - [maxresdefault.jpeg](https://archive.org/download/ts2068-groupsio-attachments/05/05e53403d9d5a1e3532be65133f4cc6fc8c152f2.jpeg) — image/jpeg, 86 KB (msg [8064](https://ts2068.groups.io/g/main/message/8064))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Repair & restoration](../../topics/repair.md)

@@ -33,3 +33,7 @@
 - [Ref Card side 2.pdf](https://archive.org/download/ts2068-groupsio-attachments/85/851e6625f55778add54015b7a33d681352626318.pdf) — application/pdf, 4072 KB (msg [2756](https://ts2068.groups.io/g/main/message/2756))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Books & manuals](../../topics/books.md)

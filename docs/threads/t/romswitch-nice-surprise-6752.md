@@ -31,3 +31,7 @@
 - [image4.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ed/ed47f01f0f3d7078d98185c1c3c4e31962ec5526.jpeg) — image/jpeg, 1374 KB (msg [6756](https://ts2068.groups.io/g/main/message/6756))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -23,3 +23,7 @@
 - [Two_Timex-Sinclair_Books_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/44/440c75411d270aebe86c5cca5e57740d29f9abca.jpg) — image/jpeg, 261 KB (msg [808](https://ts2068.groups.io/g/main/message/808))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Books & manuals](../../topics/books.md)

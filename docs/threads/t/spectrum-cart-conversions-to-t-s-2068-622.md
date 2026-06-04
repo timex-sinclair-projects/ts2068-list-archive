@@ -17,3 +17,7 @@
 | [628](https://ts2068.groups.io/g/main/message/628) | Thu, 6 Jan 2022  | Kevin Steinhaus | Re: [TS2068] Spectrum Cart Conversions to T/S 2068? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

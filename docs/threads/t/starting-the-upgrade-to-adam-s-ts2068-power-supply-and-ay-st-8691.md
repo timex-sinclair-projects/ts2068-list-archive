@@ -25,3 +25,7 @@
 - [mceclip5.png](https://archive.org/download/ts2068-groupsio-attachments/40/40f6068059076cd997e31e2ba5dfe9c2f0821e92.png) — image/png, 1769 KB (msg [8692](https://ts2068.groups.io/g/main/message/8692))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

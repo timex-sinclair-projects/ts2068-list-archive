@@ -26,3 +26,7 @@
 - [Synchro-setteV3n2_Cover_Page.jpg](https://archive.org/download/ts2068-groupsio-attachments/b2/b289f9062041421275867292005d9ac04a8a53fb.jpg) — image/jpeg, 455 KB (msg [1566](https://ts2068.groups.io/g/main/message/1566))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -26,3 +26,7 @@
 - [Adam_with_Pontiac_Ventura_(1992-ish).jpg](https://archive.org/download/ts2068-groupsio-attachments/36/36a51bc2dc5048d6a2f05c1cbd4790910e06d034.jpg) — image/jpeg, 1050 KB (msg [9020](https://ts2068.groups.io/g/main/message/9020))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [Other retro computers](../../topics/other-retro.md)

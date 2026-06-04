@@ -33,3 +33,7 @@
 - [MiniPeeker_(198x)(Dan Tandberg)(Timex-Sinclair).pdf](https://archive.org/download/ts2068-groupsio-attachments/8e/8e52181b4aac80ac5e30717285b8ef29f6d79ecf.pdf) — application/pdf, 458 KB (msg [3603](https://ts2068.groups.io/g/main/message/3603))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #3595](https://ts2068.groups.io/g/main/message/3595)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) ([↳ #3610](https://ts2068.groups.io/g/main/message/3610)) · [User group meetings & events](../../topics/meetings.md)

@@ -25,3 +25,7 @@
 - [Mazeball_(1982)(Calliope Software)_Tape_02.png](https://archive.org/download/ts2068-groupsio-attachments/96/96a3dd5a638e004d729d2bc6eb770a58f9b0eaeb.png) — image/png, 1070 KB (msg [3159](https://ts2068.groups.io/g/main/message/3159))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

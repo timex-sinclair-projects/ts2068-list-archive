@@ -12,3 +12,7 @@
 | [4715](https://ts2068.groups.io/g/main/message/4715) | Sat, 4 Nov 2023  | Adam Trionfo | Re: [TS2068] Pinball cart for 2068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md) · [For sale, wanted & collections](../../topics/marketplace.md)

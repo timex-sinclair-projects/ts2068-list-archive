@@ -32,3 +32,7 @@
 - [Aerco Edge Connectors.jpg](https://archive.org/download/ts2068-groupsio-attachments/03/03825b73ebd9f45c92ee46cae3e389e48e61f609.jpg) — image/jpeg, 581 KB (msg [3500](https://ts2068.groups.io/g/main/message/3500))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3500](https://ts2068.groups.io/g/main/message/3500)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

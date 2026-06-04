@@ -19,3 +19,7 @@
 | [347](https://ts2068.groups.io/g/main/message/347) | Wed, 1 Sep 2021  | JEFFREY L BURRELL | Re: [TS2068] T/S 2068 Type-In's |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #344](https://ts2068.groups.io/g/main/message/344)) · [BASIC programming](../../topics/basic.md)

@@ -35,3 +35,7 @@
 - [Machine_Code_Graphics_Loop_Printout.txt](https://archive.org/download/ts2068-groupsio-attachments/bb/bbaa1230807f3c46729a69259174d42b67b1788c.txt) — text/plain, 0 KB (msg [1522](https://ts2068.groups.io/g/main/message/1522))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Newsletters & documentation](../../topics/newsletters.md)

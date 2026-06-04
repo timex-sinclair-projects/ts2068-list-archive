@@ -13,3 +13,7 @@
 | [5299](https://ts2068.groups.io/g/main/message/5299) | Thu, 21 Dec 2023 | Luis D'Ardis. | Re: [TS2068] BOXED science of Cambridge mk 14 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) · [For sale, wanted & collections](../../topics/marketplace.md)

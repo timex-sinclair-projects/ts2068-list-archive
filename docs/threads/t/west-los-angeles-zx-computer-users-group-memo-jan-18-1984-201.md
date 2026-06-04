@@ -23,3 +23,7 @@
 - [Timex_Shows_New_Peripherals_at_1984_CES.txt](https://archive.org/download/ts2068-groupsio-attachments/7c/7c9f7307dd46144a96b60a269fdde9a0f23dc2c2.txt) — text/plain, 2 KB (msg [205](https://ts2068.groups.io/g/main/message/205))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

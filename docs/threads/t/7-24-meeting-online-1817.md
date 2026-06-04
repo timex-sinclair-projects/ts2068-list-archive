@@ -16,3 +16,7 @@
 | [1824](https://ts2068.groups.io/g/main/message/1824) | Sat, 30 Jul 2022 | Willie Jones | Re: 7/24 meeting online! |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

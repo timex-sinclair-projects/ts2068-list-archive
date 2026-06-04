@@ -24,3 +24,7 @@
 - [20250129_212034.jpg](https://archive.org/download/ts2068-groupsio-attachments/fe/fee19403fce53e70410d4796a71d9d810f5d81c9.jpg) — image/jpeg, 1162 KB (msg [7643](https://ts2068.groups.io/g/main/message/7643))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Newsletters & documentation](../../topics/newsletters.md)

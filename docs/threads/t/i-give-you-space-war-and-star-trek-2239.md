@@ -23,3 +23,7 @@
 - [startrek.tap.zip](https://archive.org/download/ts2068-groupsio-attachments/1c/1cb294469ff052dc2c49b35b1d6bc59498613c3c.zip) — application/octet-stream, 14 KB (msg [2239](https://ts2068.groups.io/g/main/message/2239))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -21,3 +21,7 @@
 | [5180](https://ts2068.groups.io/g/main/message/5180) | Sun, 10 Dec 2023 | Joao Encarnado | Re: [TS2068] Olá amigos em Portugal! |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

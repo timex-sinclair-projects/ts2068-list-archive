@@ -16,3 +16,7 @@
 | [3621](https://ts2068.groups.io/g/main/message/3621) | Thu, 25 May 2023 | Adam Trionfo | Re: [TS2068] books listed on the site |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

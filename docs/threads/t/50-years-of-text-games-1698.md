@@ -22,3 +22,7 @@
 - [50_Years_of_Text_Games_03.jpg](https://archive.org/download/ts2068-groupsio-attachments/17/173dbb2ddd9198a2a915a79fd5458c385b7ef0c8.jpg) — image/jpeg, 83 KB (msg [1702](https://ts2068.groups.io/g/main/message/1702))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md)

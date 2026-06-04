@@ -18,3 +18,7 @@
 | [3985](https://ts2068.groups.io/g/main/message/3985) | Thu, 06 Jul 2023 | John Mobley | Re: Picnic Planning |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

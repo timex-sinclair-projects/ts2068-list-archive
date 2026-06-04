@@ -16,3 +16,7 @@
 | [6444](https://ts2068.groups.io/g/main/message/6444) | Fri, 5 Apr 2024  | David Anderson | Re: [TS2068] Pico SD card |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

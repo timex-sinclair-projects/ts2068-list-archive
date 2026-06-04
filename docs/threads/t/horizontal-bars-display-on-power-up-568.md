@@ -26,3 +26,7 @@
 - [IMG_20211215_124927010_HDR~2.jpg](https://archive.org/download/ts2068-groupsio-attachments/65/655fc1d8b65636b0c3b1ccd4485df4906f0dd341.jpg) — image/jpeg, 39 KB (msg [570](https://ts2068.groups.io/g/main/message/570))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md)

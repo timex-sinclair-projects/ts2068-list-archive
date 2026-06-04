@@ -18,3 +18,7 @@
 - [hqdefault.jpg](https://archive.org/download/ts2068-groupsio-attachments/69/697e43bd3a1d499b5eaa50646305f48e96d7ca27.jpg) — image/jpeg, 29 KB (msg [6221](https://ts2068.groups.io/g/main/message/6221))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)

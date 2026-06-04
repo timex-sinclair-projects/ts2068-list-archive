@@ -17,3 +17,7 @@
 | [2372](https://ts2068.groups.io/g/main/message/2372) | Sat, 19 Nov 2022 | Floppy Days Podcast - Randy  | Re: Interview with Chris Smith, Author of ZX Spectrum ULA Book |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Books & manuals](../../topics/books.md)

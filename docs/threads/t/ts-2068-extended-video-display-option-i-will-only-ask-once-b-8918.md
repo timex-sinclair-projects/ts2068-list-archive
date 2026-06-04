@@ -21,3 +21,7 @@
 | [8936](https://ts2068.groups.io/g/main/message/8936) | Thu, 8 Jan 2026  | Gustavo pane | Re: [TS2068] TS 2068 Extended Video Display Option: I will only ask ONCE but I think I kno |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

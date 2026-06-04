@@ -19,3 +19,7 @@
 - [ROM Diag test.mp4](https://archive.org/download/ts2068-groupsio-attachments/60/601696a048bff94c46fc64766dc29c92dc8e74ca.mp4) — video/mp4, 2661 KB (msg [5321](https://ts2068.groups.io/g/main/message/5321))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md)

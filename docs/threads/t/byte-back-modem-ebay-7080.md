@@ -21,3 +21,7 @@
 - [Byte-Back-Modem_(Timex_1000)_02.gif](https://archive.org/download/ts2068-groupsio-attachments/f0/f0d8093f5dcdf85b4b4f676e2fb11b8a4ce3413f.gif) — image/gif, 255 KB (msg [7081](https://ts2068.groups.io/g/main/message/7081))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [For sale, wanted & collections](../../topics/marketplace.md)

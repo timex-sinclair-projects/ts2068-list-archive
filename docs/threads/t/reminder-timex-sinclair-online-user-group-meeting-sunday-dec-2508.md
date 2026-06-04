@@ -13,3 +13,7 @@
 | [2512](https://ts2068.groups.io/g/main/message/2512) | Thu, 15 Dec 2022 | David Anderson | Re: [TS2068] Reminder: Timex/Sinclair Online User Group Meeting: Sunday, Dec 18 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

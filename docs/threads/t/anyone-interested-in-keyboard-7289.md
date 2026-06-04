@@ -28,3 +28,7 @@
 - [20241109_190908.jpg](https://archive.org/download/ts2068-groupsio-attachments/e8/e8ed9e8c8fed29341d57113b6068d758b482f340.jpg) — image/jpeg, 95 KB (msg [7291](https://ts2068.groups.io/g/main/message/7291))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

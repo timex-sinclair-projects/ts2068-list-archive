@@ -20,3 +20,7 @@
 | [6581](https://ts2068.groups.io/g/main/message/6581) | Wed, 15 May 2024 | Jack Boatwright | Re: [TS2068] Timex Sinclair Online User Group Meeting Sunday, May 19 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

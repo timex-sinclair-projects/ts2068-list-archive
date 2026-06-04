@@ -12,3 +12,7 @@
 | [5923](https://ts2068.groups.io/g/main/message/5923) | Wed, 7 Feb 2024  | Bruno Florindo | Re: [TS2068] Some TS1510 resources |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md)

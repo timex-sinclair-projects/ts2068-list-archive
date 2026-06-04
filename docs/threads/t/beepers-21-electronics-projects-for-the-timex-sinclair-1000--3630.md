@@ -41,3 +41,7 @@
 - [Logocolor_25 Text.jpg](https://archive.org/download/ts2068-groupsio-attachments/a9/a9c2ee6fcfa0a69fb1c46e5e57583918033e8a3c.jpg) — image/jpeg, 8 KB (msg [3667](https://ts2068.groups.io/g/main/message/3667))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #3634](https://ts2068.groups.io/g/main/message/3634)) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

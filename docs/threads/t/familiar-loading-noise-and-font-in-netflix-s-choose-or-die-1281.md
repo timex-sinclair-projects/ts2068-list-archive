@@ -13,3 +13,7 @@
 | [1283](https://ts2068.groups.io/g/main/message/1283) | Tue, 19 Apr 2022 | zxspectrum128 | Re: Familiar loading noise and font in Netflix's "Choose or Die" |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Other retro computers](../../topics/other-retro.md)

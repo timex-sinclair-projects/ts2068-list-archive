@@ -41,3 +41,7 @@
 - [IMG_20260109_181419_243.jpg](https://archive.org/download/ts2068-groupsio-attachments/c5/c5290e8086446d06e3df71ad6659a2f13ae26a0e.jpg) — image/jpeg, 8077 KB (msg [8945](https://ts2068.groups.io/g/main/message/8945))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #8783](https://ts2068.groups.io/g/main/message/8783))

@@ -32,3 +32,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/83/836dd41817e7114c5b1da2e6e161dca7c9524ef1.png) — image/png, 9 KB (msg [6831](https://ts2068.groups.io/g/main/message/6831))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #6828](https://ts2068.groups.io/g/main/message/6828)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

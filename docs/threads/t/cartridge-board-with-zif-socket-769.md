@@ -24,3 +24,7 @@
 - [image006.jpg](https://archive.org/download/ts2068-groupsio-attachments/cc/cc7cbcf3c3ca9c29adbdced9c97ce4399a7f3539.jpg) — image/jpeg, 25 KB (msg [772](https://ts2068.groups.io/g/main/message/772))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

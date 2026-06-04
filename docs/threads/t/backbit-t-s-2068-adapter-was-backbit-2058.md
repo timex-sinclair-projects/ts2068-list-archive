@@ -29,3 +29,7 @@
 - [TS2068_Screenshot_Pro_Pinball.jpg](https://archive.org/download/ts2068-groupsio-attachments/7e/7e8e5b623aa1563f6129b9af4754c36e84bc276c.jpg) — image/jpeg, 799 KB (msg [2184](https://ts2068.groups.io/g/main/message/2184))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Joysticks & controllers](../../topics/joysticks.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

@@ -14,3 +14,7 @@
 | [2178](https://ts2068.groups.io/g/main/message/2178) | Wed, 19 Oct 2022 | Bruno Florindo | Re: [TS2068] Chicago Classic Computing |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

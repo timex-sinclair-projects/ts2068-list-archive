@@ -14,3 +14,7 @@
 | [9334](https://ts2068.groups.io/g/main/message/9334) | Wed, 29 Apr 2026 | antonio vitor | Re: new CPLD working (only with z80 nmos cpu) |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

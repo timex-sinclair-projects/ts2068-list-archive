@@ -22,3 +22,7 @@
 | [1250](https://ts2068.groups.io/g/main/message/1250) | Thu, 14 Apr 2022 | François Lanciault | Re: [TS2068] What makes Z80 special? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [CP/M](../../topics/cpm.md) · [Other retro computers](../../topics/other-retro.md)

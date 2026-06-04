@@ -16,3 +16,7 @@
 | [7672](https://ts2068.groups.io/g/main/message/7672) | Sun, 2 Feb 2025  | Christian Mann | Re: [TS2068] Checking on you all. |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

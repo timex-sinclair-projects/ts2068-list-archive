@@ -31,3 +31,7 @@
 - [BATCODE2068_EN.TAP](https://archive.org/download/ts2068-groupsio-attachments/35/35183bc6a5dab70fa7059d470018a2ee072f2b21.TAP) — application/octet-stream, 10 KB (msg [7787](https://ts2068.groups.io/g/main/message/7787))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #7776](https://ts2068.groups.io/g/main/message/7776)) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [User group meetings & events](../../topics/meetings.md)

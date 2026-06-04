@@ -27,3 +27,7 @@
 - [2068_Crater_2B_By_Paul_Bingham_1985.pdf](https://archive.org/download/ts2068-groupsio-attachments/96/96a0f06c8a6c956ea7eae01bec4100a6b6b3dcc4.pdf) — application/pdf, 1456 KB (msg [934](https://ts2068.groups.io/g/main/message/934))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #1010](https://ts2068.groups.io/g/main/message/1010)) · [BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

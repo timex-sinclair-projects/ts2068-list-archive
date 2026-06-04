@@ -69,3 +69,7 @@
 - [IMG_0804.jpg](https://archive.org/download/ts2068-groupsio-attachments/d5/d5aa8d0c08e84f9eb60cd93bb962acb72cffc416.jpg) — image/jpeg, 118 KB (msg [2116](https://ts2068.groups.io/g/main/message/2116))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

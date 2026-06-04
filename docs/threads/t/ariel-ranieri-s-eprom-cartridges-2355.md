@@ -23,3 +23,7 @@
 - [Timex-Sinclair-2068-Cartridge-ARASYSTEM-V4-V5.png](https://archive.org/download/ts2068-groupsio-attachments/a7/a7ebf0b109e4a6aac0304cb792971d65f54f719c.png) — image/png, 97 KB (msg [2359](https://ts2068.groups.io/g/main/message/2359))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

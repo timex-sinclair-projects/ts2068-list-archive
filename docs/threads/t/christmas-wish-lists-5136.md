@@ -39,3 +39,7 @@
 - [Outlook-2mq43ejo.jpg](https://archive.org/download/ts2068-groupsio-attachments/98/98fe7386296b4d80776c9b62eeb04d6420037e34.jpg) — image/jpeg, 21 KB (msg [5197](https://ts2068.groups.io/g/main/message/5197))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md) · [Other retro computers](../../topics/other-retro.md)

@@ -25,3 +25,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/cc/cc51240fd6baad92e9063a49a47d85b2f911700e.png) — image/png, 43 KB (msg [5646](https://ts2068.groups.io/g/main/message/5646))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

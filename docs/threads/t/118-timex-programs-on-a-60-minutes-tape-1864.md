@@ -19,3 +19,7 @@
 - [LISTing Newsletter Dec 1990_Page_03.pdf](https://archive.org/download/ts2068-groupsio-attachments/4f/4f987b9fcd5741bf0e0286b73d12d3881b74bb0d.pdf) — application/pdf, 2422 KB (msg [1864](https://ts2068.groups.io/g/main/message/1864))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

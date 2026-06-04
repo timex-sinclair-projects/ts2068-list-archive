@@ -18,3 +18,7 @@
 | [8923](https://ts2068.groups.io/g/main/message/8923) | Wed, 7 Jan 2026  | David Anderson | Re: [TS2068] The Sinclair QL and HiSoft BASIC for the Atari ST and Amiga |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md) · [Other retro computers](../../topics/other-retro.md)

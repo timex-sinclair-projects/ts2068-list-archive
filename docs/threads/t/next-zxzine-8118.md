@@ -19,3 +19,7 @@
 | [8162](https://ts2068.groups.io/g/main/message/8162) | Sun, 1 Jun 2025  | Timothy Swenson | Re: [TS2068] Next ZXzine |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

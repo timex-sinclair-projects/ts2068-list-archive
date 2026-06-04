@@ -80,3 +80,7 @@
 - [PT TS1500 - TS1510 Flight Simulation_1.mp4](https://archive.org/download/ts2068-groupsio-attachments/3b/3b5710c72fb2e0e3d738f820e0f843b9551b0946.mp4) — video/mp4, 1196 KB (msg [6151](https://ts2068.groups.io/g/main/message/6151))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [ZX Spectrum](../../topics/zx-spectrum.md) ([↳ #5678](https://ts2068.groups.io/g/main/message/5678)) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #6145](https://ts2068.groups.io/g/main/message/6145)) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -19,3 +19,7 @@
 | [6467](https://ts2068.groups.io/g/main/message/6467) | Thu, 11 Apr 2024 | Paulo Leite | Re: [TS2068] old hardware |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md) ([↳ #6466](https://ts2068.groups.io/g/main/message/6466)) · [For sale, wanted & collections](../../topics/marketplace.md)

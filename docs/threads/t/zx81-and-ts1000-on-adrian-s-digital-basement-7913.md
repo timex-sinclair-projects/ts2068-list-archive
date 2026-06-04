@@ -27,3 +27,7 @@
 - [ZX81 ad  1982.webp](https://archive.org/download/ts2068-groupsio-attachments/c6/c6ba932a1c73486e70f05f14af1fdfa14dca7b2e.webp) — image/webp, 206 KB (msg [7922](https://ts2068.groups.io/g/main/message/7922))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) · [Other retro computers](../../topics/other-retro.md)

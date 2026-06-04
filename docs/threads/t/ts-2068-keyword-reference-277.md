@@ -20,3 +20,7 @@
 - [2068 keyword reference.pdf](https://archive.org/download/ts2068-groupsio-attachments/24/242b525bddf598989a411340711856ed6c97907a.pdf) — application/octet-stream, 418 KB (msg [277](https://ts2068.groups.io/g/main/message/277))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

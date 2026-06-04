@@ -13,3 +13,7 @@
 | [1446](https://ts2068.groups.io/g/main/message/1446) | Thu, 12 May 2022 | David Anderson | Re: [TS2068] New additions to archive.org |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -28,3 +28,7 @@
 - [patch.py](https://archive.org/download/ts2068-groupsio-attachments/f5/f58923a5182ba4af6e1b84427f16dcb2ecb5a866.py) — text/x-python, 38 KB (msg [9160](https://ts2068.groups.io/g/main/message/9160))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)

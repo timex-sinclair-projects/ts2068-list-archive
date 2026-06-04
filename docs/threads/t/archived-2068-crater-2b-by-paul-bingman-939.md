@@ -18,3 +18,7 @@
 - [2068_Crater_2B_(1985)(Paul_Bingman)(TS-2068).zip](https://archive.org/download/ts2068-groupsio-attachments/4d/4d4bc61c8bd0c6caa3d37ea6af76a3cb8e318c1c.zip) — application/x-zip-compressed, 900 KB (msg [939](https://ts2068.groups.io/g/main/message/939))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

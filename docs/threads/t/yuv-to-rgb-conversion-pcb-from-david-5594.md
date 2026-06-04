@@ -53,3 +53,7 @@
 - [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/7a/7a72411f46009152022fa3d4af264b9d6336faaf.ico) — image/x-icon, 1 KB (msg [5637](https://ts2068.groups.io/g/main/message/5637))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #5625](https://ts2068.groups.io/g/main/message/5625))

@@ -39,3 +39,7 @@
 - [Obstacle_Run_980_Points_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/85/856170a29260ba9f1ee53db3885a0bbc49011408.jpg) — image/jpeg, 326 KB (msg [811](https://ts2068.groups.io/g/main/message/811))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #795](https://ts2068.groups.io/g/main/message/795))

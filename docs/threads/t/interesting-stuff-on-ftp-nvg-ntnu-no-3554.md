@@ -20,3 +20,7 @@
 - [ramtop-newsletter.jpeg](https://archive.org/download/ts2068-groupsio-attachments/76/7608be8a425bd78356ed1b7041b08aa759ca54d6.jpeg) — image/jpeg, 21 KB (msg [3566](https://ts2068.groups.io/g/main/message/3566))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

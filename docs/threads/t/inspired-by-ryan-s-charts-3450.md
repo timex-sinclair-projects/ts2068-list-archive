@@ -23,3 +23,7 @@
 - [TS2068 Keyboard.jpg](https://archive.org/download/ts2068-groupsio-attachments/d3/d31b2e440550f3b8b3e2f1196a985db6607954a4.jpg) — image/jpeg, 681 KB (msg [3457](https://ts2068.groups.io/g/main/message/3457))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

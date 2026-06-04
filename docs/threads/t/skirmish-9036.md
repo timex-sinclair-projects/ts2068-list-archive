@@ -31,3 +31,7 @@
 - [Skirmish_(Screenshot)_12.png](https://archive.org/download/ts2068-groupsio-attachments/2a/2a8bb4b07db96c781fbfa3798265865e21b78881.png) — image/png, 26 KB (msg [9037](https://ts2068.groups.io/g/main/message/9037))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

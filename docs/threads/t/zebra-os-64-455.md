@@ -21,3 +21,7 @@
 - [Zebra_OS_64_Screenshot_Digital_RGB_Monitor_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/cf/cf0786ae03a6c16273b791ff55da8331e6460f0a.jpg) — image/jpeg, 687 KB (msg [2030](https://ts2068.groups.io/g/main/message/2030))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

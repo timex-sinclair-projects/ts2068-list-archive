@@ -15,3 +15,7 @@
 | [8325](https://ts2068.groups.io/g/main/message/8325) | Sun, 20 Jul 2025 | Christian Mann | Re: [TS2068] TS Online User Group Meeting Sunday July 20 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

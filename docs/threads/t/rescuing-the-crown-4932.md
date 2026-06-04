@@ -27,3 +27,7 @@
 - [TheCrownSnapshot.png](https://archive.org/download/ts2068-groupsio-attachments/61/6186547bde463419ed2a0786d4ba91c34c36e8b3.png) — image/png, 31 KB (msg [4953](https://ts2068.groups.io/g/main/message/4953))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

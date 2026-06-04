@@ -21,3 +21,7 @@
 | [6924](https://ts2068.groups.io/g/main/message/6924) | Sun, 11 Aug 2024 | David Anderson | Re: [TS2068] NVRAM PCB made by Tom Woods |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

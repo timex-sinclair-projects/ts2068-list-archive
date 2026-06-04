@@ -14,3 +14,7 @@
 | [9081](https://ts2068.groups.io/g/main/message/9081) | Sun, 15 Mar 2026 | qwertyfan2000 | Re: [TS2068] VCFSW |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [User group meetings & events](../../topics/meetings.md)

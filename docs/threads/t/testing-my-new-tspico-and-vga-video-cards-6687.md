@@ -17,3 +17,7 @@
 | [6699](https://ts2068.groups.io/g/main/message/6699) | Wed, 26 Jun 2024 | JEFFREY L BURRELL | Re: [TS2068] Testing my new TSPico and VGA video cards |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

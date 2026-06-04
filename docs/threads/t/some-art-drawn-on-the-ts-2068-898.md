@@ -41,3 +41,7 @@
 - [Tech_Draw_Jr_Zebra_Systems_Screenshot_10_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/56/5697c9a981642183322b1ddbd2f788c8f304d322.jpg) — application/octet-stream, 369 KB (msg [915](https://ts2068.groups.io/g/main/message/915))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)

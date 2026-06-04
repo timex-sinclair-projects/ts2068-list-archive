@@ -29,3 +29,7 @@
 - [Outlook-zbgrzycq.jpg](https://archive.org/download/ts2068-groupsio-attachments/09/097b00fb07e3f826c623ff41b5bee6e5e3b08981.jpg) — image/jpeg, 14 KB (msg [8444](https://ts2068.groups.io/g/main/message/8444))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md)

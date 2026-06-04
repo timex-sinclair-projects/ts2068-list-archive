@@ -53,3 +53,7 @@
 - [early TS1500 cartridge.png](https://archive.org/download/ts2068-groupsio-attachments/e8/e8d469d9196d5a9d64fff6dc4619f6e320ba3b7e.png) — image/png, 1063 KB (msg [7733](https://ts2068.groups.io/g/main/message/7733))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)

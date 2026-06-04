@@ -15,3 +15,7 @@
 | [2369](https://ts2068.groups.io/g/main/message/2369) | Sat, 19 Nov 2022 | David Anderson | Re: [TS2068] RPNZL Forth-like environment for 16K TS 1000/ZX-81 user manual - group purcha |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Utilities & applications](../../topics/utilities.md) · [Books & manuals](../../topics/books.md)

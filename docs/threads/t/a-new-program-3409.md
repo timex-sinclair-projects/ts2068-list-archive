@@ -23,3 +23,7 @@
 - [Death_Castle_Read_by_Adam.mp3](https://archive.org/download/ts2068-groupsio-attachments/d1/d10718b9e6d88768b961bc69a2fd40a63e31f1a7.mp3) — audio/mpeg, 938 KB (msg [3410](https://ts2068.groups.io/g/main/message/3410))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

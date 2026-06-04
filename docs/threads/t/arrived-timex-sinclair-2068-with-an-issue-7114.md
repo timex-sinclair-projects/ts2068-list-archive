@@ -37,3 +37,7 @@
 - [unnamed.jpg](https://archive.org/download/ts2068-groupsio-attachments/4f/4f6393ed14b3dc2807a82be2f5f2c09b3dbc95b3.jpg) — image/jpeg, 68 KB (msg [7116](https://ts2068.groups.io/g/main/message/7116))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)

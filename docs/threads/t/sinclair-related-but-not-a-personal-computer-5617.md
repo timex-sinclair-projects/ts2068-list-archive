@@ -31,3 +31,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/45/454070af7167f70ab2fb74b4675d29506ec09d53.png) — image/png, 497 KB (msg [5618](https://ts2068.groups.io/g/main/message/5618))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md)

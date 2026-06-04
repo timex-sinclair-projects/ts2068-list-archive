@@ -18,3 +18,7 @@
 | [7334](https://ts2068.groups.io/g/main/message/7334) | Wed, 20 Nov 2024 | Josef Jelinek | Re: AY-3 Sound Chip Article |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [Utilities & applications](../../topics/utilities.md)

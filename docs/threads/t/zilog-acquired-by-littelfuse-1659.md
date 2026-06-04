@@ -14,3 +14,7 @@
 | [1663](https://ts2068.groups.io/g/main/message/1663) | Wed, 22 Jun 2022 | Adam Trionfo | Re: [TS2068] Zilog Acquired by Littelfuse |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Other retro computers](../../topics/other-retro.md)

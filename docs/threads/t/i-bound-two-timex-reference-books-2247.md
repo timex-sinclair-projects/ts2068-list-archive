@@ -20,3 +20,7 @@
 - [TS2068_Bound_Books_03-Third-Party_Software_Guide_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/1e/1e1202c282c190e1cc61e3744c250fb837c279d7.jpg) — image/jpeg, 595 KB (msg [2247](https://ts2068.groups.io/g/main/message/2247))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Books & manuals](../../topics/books.md)

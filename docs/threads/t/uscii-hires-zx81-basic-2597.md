@@ -25,3 +25,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/2d/2de2e7b00c4c3081b810924a8621a6039117964f.png) — image/png, 22 KB (msg [2598](https://ts2068.groups.io/g/main/message/2598))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

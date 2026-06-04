@@ -26,3 +26,7 @@
 | [1301](https://ts2068.groups.io/g/main/message/1301) | Fri, 22 Apr 2022 | Adam Trionfo | Re: [TS2068] Starting from Zero... |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Books & manuals](../../topics/books.md)

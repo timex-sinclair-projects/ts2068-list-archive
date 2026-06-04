@@ -24,3 +24,7 @@
 - [RC 16x300_1.png](https://archive.org/download/ts2068-groupsio-attachments/ba/ba90bd7e4aff2895d1fda7f4f91613abb09ffde0.png) — image/png, 204 KB (msg [7285](https://ts2068.groups.io/g/main/message/7285))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

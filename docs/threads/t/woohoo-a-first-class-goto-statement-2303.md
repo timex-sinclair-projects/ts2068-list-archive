@@ -13,3 +13,7 @@
 | [2311](https://ts2068.groups.io/g/main/message/2311) ⚠️ | Thu, 10 Nov 2022 | tbaaron | Re: WOOHOO! A first-class GOTO statement!! |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md)

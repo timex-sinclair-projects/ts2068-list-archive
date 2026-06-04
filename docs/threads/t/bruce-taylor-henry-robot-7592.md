@@ -21,3 +21,7 @@
 - [HENRY_Robot-2.jpg](https://archive.org/download/ts2068-groupsio-attachments/b7/b753ce9dc60c8106880f538dd5fbbb4e5cabb591.jpg) — image/jpeg, 89 KB (msg [7597](https://ts2068.groups.io/g/main/message/7597))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Books & manuals](../../topics/books.md)

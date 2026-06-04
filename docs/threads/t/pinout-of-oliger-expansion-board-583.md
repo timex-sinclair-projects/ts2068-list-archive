@@ -29,3 +29,7 @@
 - [20211228_160848.jpg](https://archive.org/download/ts2068-groupsio-attachments/d4/d4e0cdf8a85ec1a2c3d0bb9f35e99a214faec0f7.jpg) — image/jpeg, 18 KB (msg [586](https://ts2068.groups.io/g/main/message/586))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

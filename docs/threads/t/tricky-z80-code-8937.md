@@ -26,3 +26,7 @@
 - [Z80-Code-Tricks-2.txt](https://archive.org/download/ts2068-groupsio-attachments/27/27d606bfceee9c73f2f845ae93acb64f5a830c1a.txt) — text/plain, 3 KB (msg [8944](https://ts2068.groups.io/g/main/message/8944))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md)

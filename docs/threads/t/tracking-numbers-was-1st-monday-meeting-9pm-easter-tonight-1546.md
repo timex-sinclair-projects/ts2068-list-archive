@@ -15,3 +15,7 @@
 | [1556](https://ts2068.groups.io/g/main/message/1556) | Wed, 8 Jun 2022  | Jack Boatwright | Re: [TS2068] Tracking Numbers (Was: 1st Monday meeting 9pm Easter tonight!) |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

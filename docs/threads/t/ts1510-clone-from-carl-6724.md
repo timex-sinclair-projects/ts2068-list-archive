@@ -33,3 +33,7 @@
 - [IMG_20240421_184754453_HDR.jpg](https://archive.org/download/ts2068-groupsio-attachments/99/993b2420c7b2258af318981c09eea737d6930fa2.jpg) — image/jpeg, 135 KB (msg [6726](https://ts2068.groups.io/g/main/message/6726))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1510 cartridge interface](../../topics/ts1510.md) · [Games](../../topics/games.md) · [For sale, wanted & collections](../../topics/marketplace.md)

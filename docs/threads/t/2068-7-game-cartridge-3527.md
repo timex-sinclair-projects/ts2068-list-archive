@@ -26,3 +26,7 @@
 - [t1.jpg](https://archive.org/download/ts2068-groupsio-attachments/56/56f25077dc0dfe100c66c27c9725c0f286b053cb.jpg) — application/octet-stream, 54 KB (msg [3532](https://ts2068.groups.io/g/main/message/3532))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Games](../../topics/games.md)

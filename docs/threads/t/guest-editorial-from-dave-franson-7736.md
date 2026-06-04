@@ -19,3 +19,7 @@
 - [Seen my ZX81?.png](https://archive.org/download/ts2068-groupsio-attachments/b8/b84b1d0e51393ef1d7576392716555137aff8e7b.png) — image/png, 112 KB (msg [7736](https://ts2068.groups.io/g/main/message/7736))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

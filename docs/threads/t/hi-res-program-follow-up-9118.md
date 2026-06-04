@@ -27,3 +27,7 @@
 - [vbdemo.asm](https://archive.org/download/ts2068-groupsio-attachments/54/544ae544d355ee9d6c9fd6161e69dc7e7a56630c.asm) — application/octet-stream, 47 KB (msg [9119](https://ts2068.groups.io/g/main/message/9119))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

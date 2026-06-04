@@ -23,3 +23,7 @@
 - [3D_Fractals_TS-2068_39-Minutes_into_Plotting_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/80/8064067ef2af4727b2d1be1e1309f9555c167c6c.jpg) — image/jpeg, 309 KB (msg [938](https://ts2068.groups.io/g/main/message/938))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md)

@@ -27,3 +27,7 @@
 - [ec2c34cadd4b5f4594415127380a85e6.ico](https://archive.org/download/ts2068-groupsio-attachments/e7/e7e129270da0153510ef04a148d08702b980b679.ico) — image/vnd.microsoft.icon, 23 KB (msg [4205](https://ts2068.groups.io/g/main/message/4205))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

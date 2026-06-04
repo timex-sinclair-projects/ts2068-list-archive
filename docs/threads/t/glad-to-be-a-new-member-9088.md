@@ -13,3 +13,7 @@
 | [9094](https://ts2068.groups.io/g/main/message/9094) | Tue, 17 Mar 2026 | Joao Diogo Ramos | Re: [TS2068] Glad to be a new member |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md)

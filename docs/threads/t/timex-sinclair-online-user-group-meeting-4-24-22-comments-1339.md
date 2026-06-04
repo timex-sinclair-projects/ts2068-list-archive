@@ -28,3 +28,7 @@
 - [Jeff_Mazur_Picture.jpg](https://archive.org/download/ts2068-groupsio-attachments/33/333833a3f7fbab4da0e334714c693590b5baf1a3.jpg) — image/jpeg, 101 KB (msg [1367](https://ts2068.groups.io/g/main/message/1367))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)

@@ -29,3 +29,7 @@
 | [7268](https://ts2068.groups.io/g/main/message/7268) | Sun, 27 Oct 2024 | RichJ | Re: [TS2068] My review of the Willie Jones 2068 JLO disk system clone |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #7245](https://ts2068.groups.io/g/main/message/7245))

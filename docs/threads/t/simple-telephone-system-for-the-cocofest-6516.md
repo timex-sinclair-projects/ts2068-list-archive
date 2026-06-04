@@ -12,3 +12,7 @@
 | [6522](https://ts2068.groups.io/g/main/message/6522) | Tue, 30 Apr 2024 | John Mobley | Re: Simple Telephone System for the CoCoFEST! |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Other retro computers](../../topics/other-retro.md)

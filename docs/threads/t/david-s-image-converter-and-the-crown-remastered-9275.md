@@ -40,3 +40,7 @@
 - [image_ecm_512x384 (3).png](https://archive.org/download/ts2068-groupsio-attachments/21/21ac936e5ac6aa9d3c76ac697a0b8aa2c00dcb5d.png) — image/png, 50 KB (msg [9290](https://ts2068.groups.io/g/main/message/9290))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

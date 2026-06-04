@@ -21,3 +21,7 @@
 - [Westridge_2050_Modem _04_(Five_Modem_PCBs)_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/01/011b48e323ad7fef04a687f52710d4c44b9f46ef.jpg) — image/jpeg, 1067 KB (msg [5724](https://ts2068.groups.io/g/main/message/5724))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

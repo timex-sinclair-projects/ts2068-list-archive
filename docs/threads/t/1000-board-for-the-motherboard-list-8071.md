@@ -19,3 +19,7 @@
 - [20250518_184457.jpg](https://archive.org/download/ts2068-groupsio-attachments/9a/9a165f8b94a974191d554c106af51e96d84f27f4.jpg) — image/jpeg, 3910 KB (msg [8071](https://ts2068.groups.io/g/main/message/8071))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)

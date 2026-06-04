@@ -34,3 +34,7 @@
 - [JLO Clones.png](https://archive.org/download/ts2068-groupsio-attachments/41/41fd3398a6bd34f5bd020e367526e96a448174b6.png) — image/png, 690 KB (msg [4111](https://ts2068.groups.io/g/main/message/4111))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Printers & plotters](../../topics/printers.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -17,3 +17,7 @@
 - [s-l400.jpg](https://archive.org/download/ts2068-groupsio-attachments/73/730054df963a6584bc01e1c8fcb1a7918e41aee2.jpg) — image/jpeg, 26 KB (msg [7890](https://ts2068.groups.io/g/main/message/7890))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [For sale, wanted & collections](../../topics/marketplace.md)

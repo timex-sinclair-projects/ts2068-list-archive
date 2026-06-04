@@ -19,3 +19,7 @@
 | [1275](https://ts2068.groups.io/g/main/message/1275) | Mon, 18 Apr 2022 | David Anderson | Re: [TS2068] 2068 with micro drive on ebay |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [CP/M](../../topics/cpm.md) ([↳ #1269](https://ts2068.groups.io/g/main/message/1269)) · [For sale, wanted & collections](../../topics/marketplace.md)

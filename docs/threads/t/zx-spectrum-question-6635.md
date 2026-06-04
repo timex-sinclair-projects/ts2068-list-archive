@@ -21,3 +21,7 @@
 - [RAM_Music_Machine_Schem_ZXSP.png](https://archive.org/download/ts2068-groupsio-attachments/ab/ab5ad9bbba2f3f368a578787e7f7604950f220a8.png) — image/png, 647 KB (msg [6647](https://ts2068.groups.io/g/main/message/6647))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Utilities & applications](../../topics/utilities.md)

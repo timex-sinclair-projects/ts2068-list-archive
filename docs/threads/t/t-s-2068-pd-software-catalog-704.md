@@ -23,3 +23,7 @@
 - [Joystick Tester (English).tzx](https://archive.org/download/ts2068-groupsio-attachments/77/77aff4ed5c43f9b3feb28f47494dd2131bd19bdb.tzx) — application/octet-stream, 3 KB (msg [711](https://ts2068.groups.io/g/main/message/711))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Joysticks & controllers](../../topics/joysticks.md) ([↳ #711](https://ts2068.groups.io/g/main/message/711)) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -22,3 +22,7 @@
 - [PG_Offline_Export_Options.png](https://archive.org/download/ts2068-groupsio-attachments/19/19c45c5010da367d4197009f5082c674390496c7.png) — image/png, 25 KB (msg [1106](https://ts2068.groups.io/g/main/message/1106))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

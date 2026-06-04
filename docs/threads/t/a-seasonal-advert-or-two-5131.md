@@ -25,3 +25,7 @@
 - [Montgomery_Ward_Ad_(Astrocade_for_30_Dollars)(The_Baytown_Sun)(1983_12](https://archive.org/download/ts2068-groupsio-attachments/c4/c40ce60a679e0ff30c15984e1443b97a278445c4.jpg) — image/jpeg, 1801 KB (msg [5133](https://ts2068.groups.io/g/main/message/5133))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)

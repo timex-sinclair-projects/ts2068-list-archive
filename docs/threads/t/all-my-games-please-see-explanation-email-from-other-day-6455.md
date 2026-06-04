@@ -22,3 +22,7 @@
 - [videos.tap](https://archive.org/download/ts2068-groupsio-attachments/e2/e2531cd3b284769bd9e456e3d906b045f9e02c64.tap) — application/octet-stream, 2 KB (msg [6455](https://ts2068.groups.io/g/main/message/6455))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Games](../../topics/games.md)

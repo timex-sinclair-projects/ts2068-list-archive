@@ -44,3 +44,7 @@
 - [Screenshot from 2026-04-18 16-09-35.png](https://archive.org/download/ts2068-groupsio-attachments/69/698d463409fe87793f0c10662e2b10adb01d5cc1.png) — image/png, 83 KB (msg [9289](https://ts2068.groups.io/g/main/message/9289))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #9262](https://ts2068.groups.io/g/main/message/9262)) · [Books & manuals](../../topics/books.md)

@@ -30,3 +30,7 @@
 - [TS1510 New - Old Cartridge - Interface Desgin.jpg](https://archive.org/download/ts2068-groupsio-attachments/2d/2de6849965272e9436bdac428961d43f0163deb0.jpg) — application/octet-stream, 154 KB (msg [7279](https://ts2068.groups.io/g/main/message/7279))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

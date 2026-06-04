@@ -21,3 +21,7 @@
 - [Outlook-vld0pd5q.jpg](https://archive.org/download/ts2068-groupsio-attachments/b2/b236fb16bfb806b2abdecc52e8b7224d0a9f2028.jpg) — image/jpeg, 64 KB (msg [2587](https://ts2068.groups.io/g/main/message/2587))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Books & manuals](../../topics/books.md) · [Other retro computers](../../topics/other-retro.md)

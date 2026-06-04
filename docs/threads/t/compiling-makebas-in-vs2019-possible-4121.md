@@ -26,3 +26,7 @@
 - [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/8e/8ec49f24c5f97fba2a685dc006f0f8ce3273c2dd.part) — image/png, 41 KB (msg [4220](https://ts2068.groups.io/g/main/message/4220))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

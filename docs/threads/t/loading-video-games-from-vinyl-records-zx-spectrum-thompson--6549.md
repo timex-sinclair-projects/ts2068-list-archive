@@ -28,3 +28,7 @@
 - [Outlook-r2rxmuie.jpg](https://archive.org/download/ts2068-groupsio-attachments/f9/f928556518dd98e2a38948b3d57f9e92c684264d.jpg) — image/jpeg, 17 KB (msg [6588](https://ts2068.groups.io/g/main/message/6588))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

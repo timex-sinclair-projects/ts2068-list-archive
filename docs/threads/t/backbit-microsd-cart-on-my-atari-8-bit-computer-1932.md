@@ -21,3 +21,7 @@
 - [BackBit_Cart_on_Atari_130XE_05_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/2a/2a80b5a1bc7a2ba5d4790487005eb1bc05777459.jpg) — image/jpeg, 209 KB (msg [1932](https://ts2068.groups.io/g/main/message/1932))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Other retro computers](../../topics/other-retro.md)

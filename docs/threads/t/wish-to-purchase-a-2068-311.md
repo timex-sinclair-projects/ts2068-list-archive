@@ -13,3 +13,7 @@
 | [330](https://ts2068.groups.io/g/main/message/330) | Sat, 21 Aug 2021 | JEFFREY L BURRELL | Re: Wish to Purchase a 2068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [For sale, wanted & collections](../../topics/marketplace.md)

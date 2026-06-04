@@ -27,3 +27,7 @@
 - [IMG20230925222753.jpg.5c3b38d75fa3cb27789a62a76b09b4f6.jpg](https://archive.org/download/ts2068-groupsio-attachments/d4/d45fd886fba114c627b779cb628c471e846e3897.jpg) — image/jpeg, 216 KB (msg [4365](https://ts2068.groups.io/g/main/message/4365))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Other retro computers](../../topics/other-retro.md)

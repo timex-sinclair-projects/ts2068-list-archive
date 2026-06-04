@@ -16,3 +16,7 @@
 | [853](https://ts2068.groups.io/g/main/message/853) | Wed, 23 Feb 2022 | Jimmy Ipock | Re: [TS2068] A&J Microdrive |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Tape, cassette & loading](../../topics/tape-loading.md)

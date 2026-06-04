@@ -24,3 +24,7 @@
 - [HOME.rom](https://archive.org/download/ts2068-groupsio-attachments/14/1446cb2780a9dedf640404a639fa3ae518b2d8aa.rom) — application/octet-stream, 16 KB (msg [545](https://ts2068.groups.io/g/main/message/545))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

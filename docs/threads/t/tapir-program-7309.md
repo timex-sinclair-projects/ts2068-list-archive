@@ -13,3 +13,7 @@
 | [7318](https://ts2068.groups.io/g/main/message/7318) | Fri, 15 Nov 2024 | David Anderson | Re: [TS2068] TAPir program |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

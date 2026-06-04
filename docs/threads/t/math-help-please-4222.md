@@ -38,3 +38,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/11/11a60e9852508f321fed849b9a8e922729b57e3a.png) — image/png, 28 KB (msg [4248](https://ts2068.groups.io/g/main/message/4248))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #4239](https://ts2068.groups.io/g/main/message/4239))

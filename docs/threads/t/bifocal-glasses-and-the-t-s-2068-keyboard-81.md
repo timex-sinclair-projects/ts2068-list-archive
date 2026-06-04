@@ -12,3 +12,7 @@
 | [83](https://ts2068.groups.io/g/main/message/83) | Tue, 8 Jun 2021  | David Anderson | Re: [TS2068] Bifocal Glasses and the T/S 2068 Keyboard |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md)

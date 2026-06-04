@@ -13,3 +13,7 @@
 | [1002](https://ts2068.groups.io/g/main/message/1002) | Sat, 12 Mar 2022 | Scott Hardin | Re: [TS2068] TS1000 Keyboard |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md)

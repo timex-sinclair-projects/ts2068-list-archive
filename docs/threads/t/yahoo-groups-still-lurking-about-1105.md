@@ -22,3 +22,7 @@
 - [Yahoo_Groups_Statistics.png](https://archive.org/download/ts2068-groupsio-attachments/24/249285569146c8b3fa78513dfe9301e07565e7f2.png) — image/png, 66 KB (msg [1105](https://ts2068.groups.io/g/main/message/1105))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[RAM expansion & RAMdisk](../../topics/ram.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

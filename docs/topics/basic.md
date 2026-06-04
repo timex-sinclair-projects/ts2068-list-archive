@@ -2,7 +2,7 @@
 
 *Sinclair/Timex BASIC programming — POKE/PEEK/USR, type-in listings, renumbering, BASIC techniques.*
 
-**153 threads · 934 messages · 2021-06-30 → 2026-04-12**
+**177 threads · 1388 messages · 2021-06-30 → 2026-05-22**
 
 BASIC programming on the list is overwhelmingly about **rescuing and re-entering type-in programs** from old newsletters and books, then preserving them in modern formats. Adam Trionfo and David Anderson drove a sustained campaign to type in classic listings (graphics one-liners, video art, sound demos, games) from sources like *Time Designs*, *TS Horizons*, the Boston Computer Society newsletter, and Jeff Mazur's *Intermediate/Advanced Guide*, testing them on real 2068 hardware and emulators (FUSE, ZEsarUX). The community consensus, voiced early by Edward Solly, is simple: grab any book of programs and just start typing, since re-entering and saving in TAP/TZX/P format may be the only way to preserve software rotting on old tapes. Contributors are encouraged to email finished programs to the list so they land in the files section and on David's site. There is no master list of what's already archived (a recurring request), though the T/S magazines on archive.org are the place to hunt for unarchived listings.
 
@@ -23,42 +23,52 @@ A distinct sub-thread is **putting BASIC programs onto cartridges (AROS/DCK)**, 
 - [Zmakebas fixed ON ERR and added DELETE](../threads/t/zmakebas-fixed-on-err-and-added-delete-8216.md) ([#8216 on groups.io](https://ts2068.groups.io/g/main/message/8216)) — Documents Ryan Gray's maintenance of zmakebas (ON ERR RESET fix, DELETE keyword), the de-facto current tool for the group.
 - [Type-In Program Suggestions (Master List?)](../threads/t/type-in-program-suggestions-master-list-185.md) ([#185 on groups.io](https://ts2068.groups.io/g/main/message/185)) — Captures the group's preservation philosophy and the still-open gap: no master list of which type-ins are already archived.
 
-## All threads (153)
+## All threads (177)
+
+↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.
 
 | Thread | Msgs | Activity | Started by |
 |--------|------|----------|-----------|
+| ⭐ [T/S 2068 Library Tape Archiving Process](../threads/t/t-s-2068-library-tape-archiving-process-2347.md) 📎 | [64 💬](https://ts2068.groups.io/g/main/message/2347) | 2026-05-22 | Adam Trionfo |
 | ⭐ [BASIC to cartidge](../threads/t/basic-to-cartidge-2138.md) 📎 | [55 💬](https://ts2068.groups.io/g/main/message/2138) | 2022-11-02 | JEFFREY L BURRELL |
-| ⭐ ["64 Column Mode Support" from T/S BASIC; was: New Timex documents uploaded](../threads/t/64-column-mode-support-from-t-s-basic-was-new-timex-document-4481.md) 📎 | [49 💬](https://ts2068.groups.io/g/main/message/4481) | 2023-11-30 | Adam Trionfo |
+| ⭐ ["64 Column Mode Support" from T/S BASIC; was: New Timex documents uploaded](../threads/t/64-column-mode-support-from-t-s-basic-was-new-timex-document-4481.md) [↳ #5016](https://ts2068.groups.io/g/main/message/5016) 📎 | [49 💬](https://ts2068.groups.io/g/main/message/4481) | 2023-11-30 | Adam Trionfo |
+| ⭐ [ABQ User Group "Meeting" - Sat. Feb. 25, 2023](../threads/t/abq-user-group-meeting-sat-feb-25-2023-2936.md) 📎 | [47 💬](https://ts2068.groups.io/g/main/message/2936) | 2023-05-16 | Adam Trionfo |
+| ⭐ [Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) by](../threads/t/timex-programming-tools-was-archiving-1983-timeblasters-3-20-3167.md) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/3167) | 2023-04-26 | Adam Trionfo |
 | ⭐ [Renumber Programs](../threads/t/renumber-programs-4663.md) 📎 | [33 💬](https://ts2068.groups.io/g/main/message/4663) | 2023-11-18 | Jay Carlson |
+| ⭐ [TS2060 parallel and serial interfaces](../threads/t/ts2060-parallel-and-serial-interfaces-4519.md) 📎 | [29 💬](https://ts2068.groups.io/g/main/message/4519) | 2023-10-24 | David Anderson |
+| ⭐ [Archived "Starblasters" by Dan Tandberg](../threads/t/archived-starblasters-by-dan-tandberg-3061.md) 📎 | [27 💬](https://ts2068.groups.io/g/main/message/3061) | 2023-05-16 | Adam Trionfo |
 | ⭐ [Clock program](../threads/t/clock-program-2877.md) 📎 | [25 💬](https://ts2068.groups.io/g/main/message/2877) | 2023-03-03 | Adam Trionfo |
+| ⭐ [I need assistance](../threads/t/i-need-assistance-3080.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/3080) | 2023-04-11 | David Anderson |
+| ⭐ [LOAD "" CODE with Zesarux](../threads/t/load-code-with-zesarux-5336.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/5336) | 2024-01-01 | David Anderson |
 | ⭐ [Math Subroutines Book by Richard Booth](../threads/t/math-subroutines-book-by-richard-booth-3782.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/3782) | 2023-06-22 | Adam Trionfo |
 | ⭐ [How to do Binary Comparison (BIT Test) in Timex Basic](../threads/t/how-to-do-binary-comparison-bit-test-in-timex-basic-3958.md) 📎 | [22 💬](https://ts2068.groups.io/g/main/message/3958) | 2023-07-26 | kevin.personal |
 | ⭐ [TS2068 Music Maker; was: Thank you, Tim Swenson!](../threads/t/ts2068-music-maker-was-thank-you-tim-swenson-736.md) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/736) | 2022-03-07 | Adam Trionfo |
 | ⭐ [Blank Tape Recommendations?; was: Graphics One Liner - Archiving Interest?](../threads/t/blank-tape-recommendations-was-graphics-one-liner-archiving--977.md) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/977) | 2022-03-14 | Adam Trionfo |
+| ⭐ [Core War](../threads/t/core-war-3900.md) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/3900) | 2023-07-29 | David Anderson |
 | ⭐ [Obstacle Run](../threads/t/obstacle-run-788.md) 📎 | [19 💬](https://ts2068.groups.io/g/main/message/788) | 2022-02-18 | Adam Trionfo |
 | ⭐ [QuickFont](../threads/t/quickfont-1590.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/1590) | 2024-02-12 | Ryan Gray |
-| ⭐ [Jeff Mazur's Four Sound Examples from his T/S 2068 Guide](../threads/t/jeff-mazur-s-four-sound-examples-from-his-t-s-2068-guide-1487.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/1487) | 2022-05-24 | Adam Trionfo |
+| ⭐ [A work in progress software catalog](../threads/t/a-work-in-progress-software-catalog-9137.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/9137) | 2026-04-04 | David Anderson |
 | ⭐ [Sinclair BASICs: DEF FN, Beginner](../threads/t/sinclair-basics-def-fn-beginner-8093.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/8093) | 2025-05-24 | Luis D'Ardis. |
 | ⭐ [Creating a work space for Machine Code in a Basic Line](../threads/t/creating-a-work-space-for-machine-code-in-a-basic-line-3301.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/3301) | 2023-04-25 | Michael A. Druckenmiller |
 | ⭐ [T/S 1000 and T/S 2068 - How Compatible?](../threads/t/t-s-1000-and-t-s-2068-how-compatible-2707.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/2707) | 2023-01-29 | Adam Trionfo |
 | ⭐ [Five more detailed questions about creating a TS2068 AROS cartridge image](../threads/t/five-more-detailed-questions-about-creating-a-ts2068-aros-ca-1797.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/1797) | 2022-09-15 | qwertyfan2000 |
-| ⭐ [On Typing In BASIC Games; was: 64 Column BASIC routines - TAP format - Update 1 ](../threads/t/on-typing-in-basic-games-was-64-column-basic-routines-tap-fo-2416.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/2416) | 2022-12-08 | David Anderson |
-| ⭐ ["Bubbles" T/S 2068 BASIC Program; was: TS Online User Group Meeting Sunday Decem](../threads/t/bubbles-t-s-2068-basic-program-was-ts-online-user-group-meet-8837.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/8837) | 2025-12-29 | Adam Trionfo |
+| ⭐ [Assembly Language Idea and Build Tools Example](../threads/t/assembly-language-idea-and-build-tools-example-4429.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/4429) | 2023-10-12 | John Mobley |
+| ⭐ [Typed in a 1K "Galaxian" game for fun tonight](../threads/t/typed-in-a-1k-galaxian-game-for-fun-tonight-7020.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/7020) | 2024-09-16 | andy |
+| ⭐ ["Bubbles" T/S 2068 BASIC Program; was: TS Online User Group Meeting Sunday Decem](../threads/t/bubbles-t-s-2068-basic-program-was-ts-online-user-group-meet-8837.md) [↳ #8865](https://ts2068.groups.io/g/main/message/8865) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/8837) | 2025-12-29 | Adam Trionfo |
 | ⭐ [zmakebas and BASIC Backslash?](../threads/t/zmakebas-and-basic-backslash-752.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/752) | 2022-02-14 | David Anderson |
-| ⭐ [Some art drawn on the TS 2068](../threads/t/some-art-drawn-on-the-ts-2068-898.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/898) | 2022-03-03 | David Anderson |
-| ⭐ [How to Load Banner Designer?](../threads/t/how-to-load-banner-designer-6092.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/6092) | 2024-02-21 | Ryan Gray |
-| ⭐ [IDE for Sinclair software development](../threads/t/ide-for-sinclair-software-development-4843.md) | [9 💬](https://ts2068.groups.io/g/main/message/4843) | 2023-11-16 | David Anderson |
-| ⭐ [T/S 2068 Type-In's](../threads/t/t-s-2068-type-in-s-20.md) | [9 💬](https://ts2068.groups.io/g/main/message/20) | 2021-09-01 | JEFFREY L BURRELL |
-| ⭐ [Hi-res in ZX81 Basic](../threads/t/hi-res-in-zx81-basic-2596.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2596) | 2023-01-05 | Greg Bennett |
-| ⭐ [TS PICO Mount, Save, Load](../threads/t/ts-pico-mount-save-load-7493.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7493) | 2025-01-22 | *** |
-| ⭐ [Ottawa-Hull usergroup newsletter indexed](../threads/t/ottawa-hull-usergroup-newsletter-indexed-135.md) | [8 💬](https://ts2068.groups.io/g/main/message/135) | 2021-07-01 | David Anderson |
+| ⭐ [WRX16 DEMO](../threads/t/wrx16-demo-3556.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/3556) | 2023-05-21 | Adam Trionfo |
+| ⭐ ["Machine Code Graphics Loop" by Bernard Bush](../threads/t/machine-code-graphics-loop-by-bernard-bush-1522.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/1522) | 2022-05-31 | Adam Trionfo |
+| ⭐ ["Cavern Quest:" Greg's Ported Astrocade Maze Game?](../threads/t/cavern-quest-greg-s-ported-astrocade-maze-game-952.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/952) | 2022-12-03 | Adam Trionfo |
+| ⭐ [Type-In Program Suggestions (Master List?)](../threads/t/type-in-program-suggestions-master-list-185.md) | [8 💬](https://ts2068.groups.io/g/main/message/185) | 2021-07-02 | Adam Trionfo |
+| ⭐ [Ottawa-Hull usergroup newsletter indexed](../threads/t/ottawa-hull-usergroup-newsletter-indexed-135.md) [↳ #151](https://ts2068.groups.io/g/main/message/151) | [8 💬](https://ts2068.groups.io/g/main/message/135) | 2021-07-01 | David Anderson |
+| ⭐ [Do T/S 2068-Exclusive Type-In Games Exist? ;was: "Sorting TimexSinclair.com Prog](../threads/t/do-t-s-2068-exclusive-type-in-games-exist-was-sorting-timexs-7072.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7072) | 2024-09-27 | Adam Trionfo |
 | ⭐ [Calendar Print](../threads/t/calendar-print-2570.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/2570) | 2023-01-04 | Ryan Gray |
+| ⭐ [The Box Trilogy by C. Vernon Tidwell ; was: Sprites 2068 - Sprite Development an](../threads/t/the-box-trilogy-by-c-vernon-tidwell-was-sprites-2068-sprite--1511.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1511) | 2022-05-24 | Adam Trionfo |
 | ⭐ [Zmakebas fixed ON ERR and added DELETE](../threads/t/zmakebas-fixed-on-err-and-added-delete-8216.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/8216) | 2025-06-22 | Ryan Gray |
-| ⭐ [compiling makebas in VS2019 Possible?](../threads/t/compiling-makebas-in-vs2019-possible-4121.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/4121) | 2023-08-29 | Michael A. Druckenmiller |
-| ⭐ [Timex 1000 BASIC Type-In Help](../threads/t/timex-1000-basic-type-in-help-3053.md) | [6 💬](https://ts2068.groups.io/g/main/message/3053) | 2023-04-04 | Adam Trionfo |
+| ⭐ [2068 Basic compiler / Assembler](../threads/t/2068-basic-compiler-assembler-663.md) | [7 💬](https://ts2068.groups.io/g/main/message/663) | 2022-01-18 | Willie Jones |
+| ⭐ [TS Pico Script](../threads/t/ts-pico-script-7588.md) | [7 💬](https://ts2068.groups.io/g/main/message/7588) | 2025-01-24 | Jay Carlson |
+| ⭐ [menu program for TSPico](../threads/t/menu-program-for-tspico-6968.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/6968) | 2024-08-26 | Floppy Days Podcast - Ra |
 | ⭐ [1000 and 2068 Character Cheatsheet](../threads/t/1000-and-2068-character-cheatsheet-2771.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/2771) | 2023-02-08 | Ryan Gray |
-| ⭐ [2026 TS Calendar](../threads/t/2026-ts-calendar-8907.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/8907) | 2026-01-07 | Ryan Gray |
-| ⭐ [Eightyone Emulator](../threads/t/eightyone-emulator-2129.md) | [6 💬](https://ts2068.groups.io/g/main/message/2129) | 2022-10-17 | JEFFREY L BURRELL |
 | ⭐ [DEF FuN](../threads/t/def-fun-8087.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/8087) | 2025-05-23 | Ryan Gray |
 | ⭐ [Sinclair BASIC question](../threads/t/sinclair-basic-question-5805.md) | [5 💬](https://ts2068.groups.io/g/main/message/5805) | 2024-01-29 | Ricardo Calcagno |
 | ⭐ [Support for TS2068 Basic in zmakebas](../threads/t/support-for-ts2068-basic-in-zmakebas-1667.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/1667) | 2022-06-30 | Adam Trionfo |
@@ -98,23 +108,38 @@ A distinct sub-thread is **putting BASIC programs onto cartridges (AROS/DCK)**, 
 | ⭐ [DEFADD trick](../threads/t/defadd-trick-7821.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7821) | 2025-03-09 | Ryan Gray |
 | ⭐ Using the divMMC to LOAD/SAVE a BASIC Program | [1 💬](https://ts2068.groups.io/g/main/message/675) | 2022-01-18 | Adam Trionfo |
 | ⭐ Sinclair BASIC Variables | [1 💬](https://ts2068.groups.io/g/main/message/3413) | 2023-05-06 | John Mobley |
-| [Sinclair Spectrum / TS 2068 TAP2BAS recommendations](../threads/t/sinclair-spectrum-ts-2068-tap2bas-recommendations-2256.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/2256) | 2022-11-02 | JEFFREY L BURRELL |
-| [Tilez [from Ryan's old tapes]](../threads/t/tilez-from-ryan-s-old-tapes-2627.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/2627) | 2023-03-20 | Ryan Gray |
-| [Typed in a 1K "Galaxian" game for fun tonight](../threads/t/typed-in-a-1k-galaxian-game-for-fun-tonight-7020.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/7020) | 2024-09-16 | andy |
+| [Spectrum and Times Christmas Demos](../threads/t/spectrum-and-times-christmas-demos-5237.md) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/5237) | 2023-12-24 | Adam Trionfo |
+| [RPGs on T/S 2068?](../threads/t/rpgs-on-t-s-2068-4733.md) | [25 💬](https://ts2068.groups.io/g/main/message/4733) | 2023-11-12 | Adam Trionfo |
+| [Jeff Mazur's Four Sound Examples from his T/S 2068 Guide](../threads/t/jeff-mazur-s-four-sound-examples-from-his-t-s-2068-guide-1487.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/1487) | 2022-05-24 | Adam Trionfo |
+| [The Timex 1000 isn't a 2068](../threads/t/the-timex-1000-isn-t-a-2068-62.md) [↳ #215](https://ts2068.groups.io/g/main/message/215) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/62) | 2024-02-02 | Adam Trionfo |
+| ["2068 Buggy Software" Archived](../threads/t/2068-buggy-software-archived-1573.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/1573) | 2022-06-10 | Adam Trionfo |
+| [TS Online User Group Meeting Sunday July 21](../threads/t/ts-online-user-group-meeting-sunday-july-21-6786.md) [↳ #6797](https://ts2068.groups.io/g/main/message/6797) | [12 💬](https://ts2068.groups.io/g/main/message/6786) | 2024-07-27 | Adam Trionfo |
 | [Forth Programming Language](../threads/t/forth-programming-language-2482.md) | [12 💬](https://ts2068.groups.io/g/main/message/2482) | 2022-12-13 | David Anderson |
-| ["Machine Code Graphics Loop" by Bernard Bush](../threads/t/machine-code-graphics-loop-by-bernard-bush-1522.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/1522) | 2022-05-31 | Adam Trionfo |
-| [Timex/Sinclair Yule Log](../threads/t/timex-sinclair-yule-log-7371.md) | [10 💬](https://ts2068.groups.io/g/main/message/7371) | 2024-12-04 | David Anderson |
+| [On Typing In BASIC Games; was: 64 Column BASIC routines - TAP format - Update 1 ](../threads/t/on-typing-in-basic-games-was-64-column-basic-routines-tap-fo-2416.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/2416) | 2022-12-08 | David Anderson |
+| [Time Machine 2068](../threads/t/time-machine-2068-3735.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/3735) | 2023-06-07 | David Anderson |
+| [Some art drawn on the TS 2068](../threads/t/some-art-drawn-on-the-ts-2068-898.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/898) | 2022-03-03 | David Anderson |
+| [How to Load Banner Designer?](../threads/t/how-to-load-banner-designer-6092.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/6092) | 2024-02-21 | Ryan Gray |
+| [A new game](../threads/t/a-new-game-4303.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/4303) | 2023-09-22 | David Anderson |
+| [ABQ User Group Meeting - Sat. Feb. 1, 2025](../threads/t/abq-user-group-meeting-sat-feb-1-2025-7673.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/7673) | 2025-02-12 | Adam Trionfo |
+| [R Tape loading error when loading after saving a basic program](../threads/t/r-tape-loading-error-when-loading-after-saving-a-basic-progr-8334.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/8334) | 2025-07-23 | Juan Noc |
+| [IDE for Sinclair software development](../threads/t/ide-for-sinclair-software-development-4843.md) | [9 💬](https://ts2068.groups.io/g/main/message/4843) | 2023-11-16 | David Anderson |
 | [Archiving: "More or Less" by Paul Bingham - Is it Archived?](../threads/t/archiving-more-or-less-by-paul-bingham-is-it-archived-931.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/931) | 2022-03-14 | Adam Trionfo |
+| [T/S 2068 Type-In's](../threads/t/t-s-2068-type-in-s-20.md) | [9 💬](https://ts2068.groups.io/g/main/message/20) | 2021-09-01 | JEFFREY L BURRELL |
+| [Reminder: Timex/Sinclair Online User Group Meeting Monday May 6](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-may-6520.md) | [8 💬](https://ts2068.groups.io/g/main/message/6520) | 2024-05-29 | David Anderson |
+| [Hi-res in ZX81 Basic](../threads/t/hi-res-in-zx81-basic-2596.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2596) | 2023-01-05 | Greg Bennett |
 | [The Sinclair QL and HiSoft BASIC for the Atari ST and Amiga](../threads/t/the-sinclair-ql-and-hisoft-basic-for-the-atari-st-and-amiga-8912.md) | [8 💬](https://ts2068.groups.io/g/main/message/8912) | 2026-01-07 | David Anderson |
-| [Type-In Program Suggestions (Master List?)](../threads/t/type-in-program-suggestions-master-list-185.md) | [8 💬](https://ts2068.groups.io/g/main/message/185) | 2021-07-02 | Adam Trionfo |
 | [More 'Turtle Graphics' Example Program?](../threads/t/more-turtle-graphics-example-program-156.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/156) | 2021-06-30 | Adam Trionfo |
-| [Do T/S 2068-Exclusive Type-In Games Exist? ;was: "Sorting TimexSinclair.com Prog](../threads/t/do-t-s-2068-exclusive-type-in-games-exist-was-sorting-timexs-7072.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7072) | 2024-09-27 | Adam Trionfo |
 | [A Novelty: Video Art for the T/S 2068; was: Re: [TS2068] Straight Arc Bug Progra](../threads/t/a-novelty-video-art-for-the-t-s-2068-was-re-ts2068-straight--1966.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1966) | 2022-09-10 | Adam Trionfo |
-| [ZX81 Floating Point Calculator](../threads/t/zx81-floating-point-calculator-1835.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1835) | 2022-08-11 | Ryan Gray |
-| [The Box Trilogy by C. Vernon Tidwell ; was: Sprites 2068 - Sprite Development an](../threads/t/the-box-trilogy-by-c-vernon-tidwell-was-sprites-2068-sprite--1511.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1511) | 2022-05-24 | Adam Trionfo |
-| [2068 Basic compiler / Assembler](../threads/t/2068-basic-compiler-assembler-663.md) | [7 💬](https://ts2068.groups.io/g/main/message/663) | 2022-01-18 | Willie Jones |
-| [menu program for TSPico](../threads/t/menu-program-for-tspico-6968.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/6968) | 2024-08-26 | Floppy Days Podcast - Ra |
+| [Greetings from a Brit](../threads/t/greetings-from-a-brit-8278.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/8278) | 2025-07-06 | paul |
+| [Bob Mitcheil Toolkit for the 2068](../threads/t/bob-mitcheil-toolkit-for-the-2068-4446.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/4446) | 2023-10-17 | paulholm |
+| [compiling makebas in VS2019 Possible?](../threads/t/compiling-makebas-in-vs2019-possible-4121.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/4121) | 2023-08-29 | Michael A. Druckenmiller |
 | [Clobber Castle, and old type-in](../threads/t/clobber-castle-and-old-type-in-3110.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/3110) | 2023-04-14 | Ryan Gray |
+| [Timex 1000 BASIC Type-In Help](../threads/t/timex-1000-basic-type-in-help-3053.md) | [6 💬](https://ts2068.groups.io/g/main/message/3053) | 2023-04-04 | Adam Trionfo |
+| [ts2068 Pico saving basic programs from cassette to micro SD card](../threads/t/ts2068-pico-saving-basic-programs-from-cassette-to-micro-sd--6390.md) | [6 💬](https://ts2068.groups.io/g/main/message/6390) | 2024-03-26 | Ricardo Calcagno |
+| [Eightyone Emulator](../threads/t/eightyone-emulator-2129.md) | [6 💬](https://ts2068.groups.io/g/main/message/2129) | 2022-10-17 | JEFFREY L BURRELL |
+| [Reminder: Timex Sinclair Online User Group Meeting Sunday, Dec 17](../threads/t/reminder-timex-sinclair-online-user-group-meeting-sunday-dec-5230.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/5230) | 2023-12-15 | Ryan Gray |
+| [Halley's Comet](../threads/t/halley-s-comet-4155.md) [↳ #4161](https://ts2068.groups.io/g/main/message/4161) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/4155) | 2023-08-25 | David Anderson |
+| [Inspired by Ryan’s charts](../threads/t/inspired-by-ryan-s-charts-3450.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/3450) | 2023-05-09 | David Anderson |
 | [Sinclair BASIC goto](../threads/t/sinclair-basic-goto-3118.md) | [5 💬](https://ts2068.groups.io/g/main/message/3118) | 2023-04-14 | Adam Trionfo |
 | [ARCTAN VS COS](../threads/t/arctan-vs-cos-9220.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/9220) | 2026-04-12 | Jungle Jim |
 | ["Dungeons of Ymir" Program Analysis](../threads/t/dungeons-of-ymir-program-analysis-9231.md) | [5 💬](https://ts2068.groups.io/g/main/message/9231) | 2026-04-11 | Adam Trionfo |
@@ -178,5 +203,6 @@ A distinct sub-thread is **putting BASIC programs onto cartridges (AROS/DCK)**, 
 | [BASIC Program: The Sound of Breaking Glass](../threads/t/basic-program-the-sound-of-breaking-glass-200.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/200) | 2021-07-02 | Adam Trionfo |
 | [STARS - My First BASIC Graphics Test Program](../threads/t/stars-my-first-basic-graphics-test-program-177.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/177) | 2021-07-01 | Adam Trionfo |
 | ZX Destroyer | [1 💬](https://ts2068.groups.io/g/main/message/3326) | 2023-04-26 | larry lorenson |
+| [TS Online User Group Meeting Sunday May 18](../threads/t/ts-online-user-group-meeting-sunday-may-18-8030.md) | [6 💬](https://ts2068.groups.io/g/main/message/8030) | 2025-05-17 | Adam Trionfo |
 | [Bally/Timex connection](../threads/t/bally-timex-connection-2097.md) | [5 💬](https://ts2068.groups.io/g/main/message/2097) | 2022-10-07 | David Anderson |
 | [A program modified by Willie](../threads/t/a-program-modified-by-willie-1163.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/1163) | 2022-03-31 | David Anderson |

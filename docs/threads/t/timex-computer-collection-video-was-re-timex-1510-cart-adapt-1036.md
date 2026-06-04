@@ -38,3 +38,7 @@
 - [TS2068_Carls_Timex_Collection_01_Logo.jpg](https://archive.org/download/ts2068-groupsio-attachments/a8/a80466d656ed098368205c2e5244b51c2f64bbd1.jpg) — image/jpeg, 17 KB (msg [1088](https://ts2068.groups.io/g/main/message/1088))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1510 cartridge interface](../../topics/ts1510.md) ([↳ #1065](https://ts2068.groups.io/g/main/message/1065)) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

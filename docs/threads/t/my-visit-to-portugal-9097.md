@@ -14,3 +14,7 @@
 | [9104](https://ts2068.groups.io/g/main/message/9104) | Fri, 20 Mar 2026 | Gus Lahoski | Re: [TS2068] My visit to Portugal |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

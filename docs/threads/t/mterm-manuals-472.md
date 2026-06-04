@@ -25,3 +25,7 @@
 - [IMG_0195.jpeg](https://archive.org/download/ts2068-groupsio-attachments/9d/9dfb2b39684642184e3b9f7c66bf80b993282c7b.jpeg) — image/jpeg, 387 KB (msg [539](https://ts2068.groups.io/g/main/message/539))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

@@ -12,3 +12,7 @@
 | [2613](https://ts2068.groups.io/g/main/message/2613) | Wed, 04 Jan 2023 | Ryan Gray | Re: ChatGPT and AI |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md)

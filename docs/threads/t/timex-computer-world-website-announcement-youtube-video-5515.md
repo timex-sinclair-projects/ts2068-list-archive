@@ -12,3 +12,7 @@
 | [5546](https://ts2068.groups.io/g/main/message/5546) | Sun, 7 Jan 2024  | Joao Diogo Ramos | Re: [TS2068] Timex Computer World - Website Announcement - YouTube Video... |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Newsletters & documentation](../../topics/newsletters.md)

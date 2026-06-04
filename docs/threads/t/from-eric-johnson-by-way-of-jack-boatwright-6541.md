@@ -34,3 +34,7 @@
 - [turbomaniaTS.zip](https://archive.org/download/ts2068-groupsio-attachments/1e/1e3f79275e3424904cf12ef85c58a59a29bf86ad.zip) — application/zip, 35 KB (msg [6546](https://ts2068.groups.io/g/main/message/6546))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

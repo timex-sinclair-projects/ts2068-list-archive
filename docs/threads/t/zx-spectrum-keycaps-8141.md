@@ -16,3 +16,7 @@
 | [8167](https://ts2068.groups.io/g/main/message/8167) | Tue, 03 Jun 2025 | Tim H | Re: ZX spectrum keycaps |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -29,3 +29,7 @@
 - [zeddytron_2081_final.zip](https://archive.org/download/ts2068-groupsio-attachments/32/3251bc1972ffeb07df7af91b07dc2e23fb7a388a.zip) — application/zip, 8 KB (msg [7000](https://ts2068.groups.io/g/main/message/7000))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md) · [Games](../../topics/games.md)

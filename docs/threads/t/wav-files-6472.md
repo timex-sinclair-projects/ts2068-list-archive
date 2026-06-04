@@ -14,3 +14,7 @@
 | [6477](https://ts2068.groups.io/g/main/message/6477) | Thu, 11 Apr 2024 | Jay Carlson | Re: [TS2068] ZX81 game written in Assembly |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

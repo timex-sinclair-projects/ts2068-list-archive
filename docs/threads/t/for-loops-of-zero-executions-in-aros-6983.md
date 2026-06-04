@@ -14,3 +14,7 @@
 | [6986](https://ts2068.groups.io/g/main/message/6986) | Fri, 30 Aug 2024 | Ricardo Calcagno | Re: For loops of zero executions in AROS |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [BASIC programming](../../topics/basic.md)

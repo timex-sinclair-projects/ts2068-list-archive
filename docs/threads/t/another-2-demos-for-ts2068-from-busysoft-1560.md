@@ -53,3 +53,7 @@
 - [LCD_Demo_TS_2068_2022_04_30_Screenshot_30_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/ab/ab0d1f4910efde891c6383e148159af5a428d5a3.jpg) — image/jpeg, 244 KB (msg [1673](https://ts2068.groups.io/g/main/message/1673))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

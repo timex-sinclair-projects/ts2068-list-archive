@@ -28,3 +28,7 @@
 - [Screenshot 2023-07-15 at 5.17.54 pm.png](https://archive.org/download/ts2068-groupsio-attachments/08/08c8b11b2eefdbd1a279ebd8feff6d47083e667c.png) — image/png, 83 KB (msg [4014](https://ts2068.groups.io/g/main/message/4014))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)

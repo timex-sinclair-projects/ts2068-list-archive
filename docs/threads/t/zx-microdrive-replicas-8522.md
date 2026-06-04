@@ -14,3 +14,7 @@
 | [8527](https://ts2068.groups.io/g/main/message/8527) | Sun, 21 Sep 2025 | Ryan Gray | Re: [TS2068] ZX Microdrive replicas |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

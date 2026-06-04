@@ -27,3 +27,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/50/50e72695ba3fb820836297e005c937d78a5419bd.png) — image/png, 1090 KB (msg [7903](https://ts2068.groups.io/g/main/message/7903))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #7871](https://ts2068.groups.io/g/main/message/7871)) · [User group meetings & events](../../topics/meetings.md)

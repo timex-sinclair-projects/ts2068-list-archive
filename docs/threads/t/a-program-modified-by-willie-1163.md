@@ -18,3 +18,7 @@
 - [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/e7/e7d49ab6655a2ba4a622ef9e52718e20380185df.jpeg) — image/jpeg, 215 KB (msg [1163](https://ts2068.groups.io/g/main/message/1163))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md)

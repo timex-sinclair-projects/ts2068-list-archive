@@ -15,3 +15,7 @@
 | [5809](https://ts2068.groups.io/g/main/message/5809) | Mon, 29 Jan 2024 | JEFFREY L BURRELL | Re: [TS2068] Sinclair BASIC question |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md)

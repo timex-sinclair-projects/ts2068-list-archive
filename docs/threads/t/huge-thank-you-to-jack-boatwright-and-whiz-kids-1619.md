@@ -26,3 +26,7 @@
 | [1809](https://ts2068.groups.io/g/main/message/1809) | Fri, 22 Jul 2022 | Mark Scheck | Re: Huge Thank You to Jack Boatwright and Whiz Kids |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

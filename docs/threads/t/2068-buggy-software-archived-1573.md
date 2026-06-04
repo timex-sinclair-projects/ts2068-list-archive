@@ -38,3 +38,7 @@
 - [2068_Buggy_Software_BASIC-Zmakebas.txt](https://archive.org/download/ts2068-groupsio-attachments/65/65e278a3162c0d90bf621aa3cacf531346f7d3e6.txt) — text/plain, 0 KB (msg [1584](https://ts2068.groups.io/g/main/message/1584))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #1585](https://ts2068.groups.io/g/main/message/1585)) · [Newsletters & documentation](../../topics/newsletters.md)

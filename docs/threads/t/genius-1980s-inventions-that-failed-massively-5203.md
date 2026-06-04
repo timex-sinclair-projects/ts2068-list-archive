@@ -16,3 +16,7 @@
 | [5236](https://ts2068.groups.io/g/main/message/5236) | Sat, 16 Dec 2023 | *** | Re: [TS2068] genius 1980s inventions that failed massively |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Other retro computers](../../topics/other-retro.md)

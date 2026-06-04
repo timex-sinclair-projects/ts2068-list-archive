@@ -14,3 +14,7 @@
 | [8801](https://ts2068.groups.io/g/main/message/8801) | Mon, 1 Dec 2025  | David Anderson | Re: [TS2068] 2026 Vintage Computer Fest attendance and coordination |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

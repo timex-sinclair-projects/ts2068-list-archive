@@ -20,3 +20,7 @@
 - [IMG_2937[1].JPG](https://archive.org/download/ts2068-groupsio-attachments/6d/6d403f96e7088f8d44e5d2ec810b0ab72a7f99f0.JPG) — image/jpeg, 1416 KB (msg [7497](https://ts2068.groups.io/g/main/message/7497))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1510 cartridge interface](../../topics/ts1510.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

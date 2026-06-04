@@ -46,3 +46,7 @@
 - [image4.jpeg](https://archive.org/download/ts2068-groupsio-attachments/53/531d95fceaa1ecf266e91e6f9eb75c7a6d13f880.jpeg) — image/jpeg, 477 KB (msg [4473](https://ts2068.groups.io/g/main/message/4473))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Newsletters & documentation](../../topics/newsletters.md)

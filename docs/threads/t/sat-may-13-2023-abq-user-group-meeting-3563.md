@@ -44,3 +44,7 @@
 - [ABQ_Timex_User_Group_2023_05_13_Bill_Cosby_Timex_Compact_Computer_40.j](https://archive.org/download/ts2068-groupsio-attachments/09/0919f25a7bac14381517d43ab404c53eac3e184d.jpg) — image/jpeg, 95 KB (msg [3612](https://ts2068.groups.io/g/main/message/3612))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #3613](https://ts2068.groups.io/g/main/message/3613))

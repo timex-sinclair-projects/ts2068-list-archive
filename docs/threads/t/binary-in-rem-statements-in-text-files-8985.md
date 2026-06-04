@@ -13,3 +13,7 @@
 | [8987](https://ts2068.groups.io/g/main/message/8987) | Sun, 18 Jan 2026 | Ryan Gray | Re: [TS2068] Binary in REM statements in text files |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

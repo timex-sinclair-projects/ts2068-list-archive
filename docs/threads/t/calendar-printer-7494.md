@@ -20,3 +20,7 @@
 - [2025_pattern-4up.pdf](https://archive.org/download/ts2068-groupsio-attachments/aa/aa3bfe18937533fd05806097747ca73dbd9f5774.pdf) — application/pdf, 210 KB (msg [7494](https://ts2068.groups.io/g/main/message/7494))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

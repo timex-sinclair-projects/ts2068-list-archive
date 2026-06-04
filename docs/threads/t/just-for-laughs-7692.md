@@ -22,3 +22,7 @@
 - [20250205_174110.jpg](https://archive.org/download/ts2068-groupsio-attachments/2c/2cb285fcb07e2a60627fbaf7d9d7f754712b2df0.jpg) — image/jpeg, 1730 KB (msg [7692](https://ts2068.groups.io/g/main/message/7692))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md)

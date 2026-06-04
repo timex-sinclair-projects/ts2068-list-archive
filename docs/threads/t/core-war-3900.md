@@ -41,3 +41,7 @@
 - [Batcode users guide.pdf](https://archive.org/download/ts2068-groupsio-attachments/f8/f83cf0ff2767cea3f599ebfc7d04a7697ea91a27.pdf) — application/pdf, 156 KB (msg [4069](https://ts2068.groups.io/g/main/message/4069))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #4045](https://ts2068.groups.io/g/main/message/4045)) · [Games](../../topics/games.md) ([↳ #4036](https://ts2068.groups.io/g/main/message/4036)) · [Newsletters & documentation](../../topics/newsletters.md)

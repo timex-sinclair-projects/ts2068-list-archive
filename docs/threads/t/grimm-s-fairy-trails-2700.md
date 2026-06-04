@@ -68,3 +68,7 @@
 - [zx81list.c](https://archive.org/download/ts2068-groupsio-attachments/97/9723656435f6c88b54aa5f85926535f2b86458d7.c) — text/x-csrc, 5 KB (msg [2777](https://ts2068.groups.io/g/main/message/2777))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) ([↳ #2719](https://ts2068.groups.io/g/main/message/2719)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #2754](https://ts2068.groups.io/g/main/message/2754))

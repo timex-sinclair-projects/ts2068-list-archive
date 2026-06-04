@@ -13,3 +13,7 @@
 | [1568](https://ts2068.groups.io/g/main/message/1568) | Thu, 9 Jun 2022  | David Anderson | Re: [TS2068] Synchro-Sette Tapes? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

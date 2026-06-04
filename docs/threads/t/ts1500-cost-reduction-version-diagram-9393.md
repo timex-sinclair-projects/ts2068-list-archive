@@ -19,3 +19,7 @@
 - [Esquema TS1500 Cost Reduction NET.pdf](https://archive.org/download/ts2068-groupsio-attachments/c5/c5ad2039c2c19b394a99ff9ccd8e7d874be97bce.pdf) — application/pdf, 5692 KB (msg [9393](https://ts2068.groups.io/g/main/message/9393))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

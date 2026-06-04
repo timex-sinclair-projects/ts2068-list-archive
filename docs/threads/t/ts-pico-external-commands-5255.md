@@ -20,3 +20,7 @@
 - [TS Pico Ext Cmd.mp4](https://archive.org/download/ts2068-groupsio-attachments/a1/a1538a3fdf320a1862c80cc5db7cda93341c1158.mp4) — video/mp4, 11635 KB (msg [5255](https://ts2068.groups.io/g/main/message/5255))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

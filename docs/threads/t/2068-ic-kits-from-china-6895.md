@@ -14,3 +14,7 @@
 | [6898](https://ts2068.groups.io/g/main/message/6898) | Tue, 6 Aug 2024  | Carl Miles | Re: [TS2068] 2068 IC kits from China? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

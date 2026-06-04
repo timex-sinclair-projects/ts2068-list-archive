@@ -12,3 +12,7 @@
 | [8301](https://ts2068.groups.io/g/main/message/8301) | Fri, 11 Jul 2025 | Timothy Swenson | Re: [TS2068] Printer |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md)

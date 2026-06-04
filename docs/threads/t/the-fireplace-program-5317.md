@@ -20,3 +20,7 @@
 - [ThePlotter.jpeg](https://archive.org/download/ts2068-groupsio-attachments/8f/8fa692d8b39abc0f9d91a8f61a1337e8b8e07a11.jpeg) — image/jpeg, 9 KB (msg [5329](https://ts2068.groups.io/g/main/message/5329))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

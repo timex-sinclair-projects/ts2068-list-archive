@@ -38,3 +38,7 @@
 - [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/d5/d5fceb6532643d0d84ffe09c40c481ecdf59e15a.part) — image/gif, 0 KB (msg [865](https://ts2068.groups.io/g/main/message/865))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)

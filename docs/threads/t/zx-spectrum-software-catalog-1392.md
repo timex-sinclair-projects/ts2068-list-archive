@@ -24,3 +24,7 @@
 - [ZX Spectrum Software Catalog.pdf](https://archive.org/download/ts2068-groupsio-attachments/02/0221a0c739efec6319c64e019fbde7998eaeaeef.pdf) — application/pdf, 6794 KB (msg [1392](https://ts2068.groups.io/g/main/message/1392))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

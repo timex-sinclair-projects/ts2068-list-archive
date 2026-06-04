@@ -18,3 +18,7 @@
 | [7755](https://ts2068.groups.io/g/main/message/7755) | Tue, 11 Feb 2025 | Mark Scheck | Re: [TS2068] Timex Portugal documentary now with English subtitles |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

@@ -25,3 +25,7 @@
 - [Notorious_Robot_Close-Up_(Composite_on_TS2068)(CR2).png](https://archive.org/download/ts2068-groupsio-attachments/ee/eec79c8a8bccd5afd83cb3b5eb6921d3b55f346e.png) — image/png, 3788 KB (msg [4930](https://ts2068.groups.io/g/main/message/4930))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

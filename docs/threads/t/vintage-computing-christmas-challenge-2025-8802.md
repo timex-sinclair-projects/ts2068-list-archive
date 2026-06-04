@@ -13,3 +13,7 @@
 | [8804](https://ts2068.groups.io/g/main/message/8804) | Thu, 11 Dec 2025 | Adam Trionfo | Re: [TS2068] Vintage Computing Christmas Challenge 2025 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md)

@@ -31,3 +31,7 @@
 - [ZX8-CCB_V13_manual.pdf](https://archive.org/download/ts2068-groupsio-attachments/8d/8d0eef953f76a6a450db06451079360652c3318b.pdf) — application/pdf, 422 KB (msg [3001](https://ts2068.groups.io/g/main/message/3001))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

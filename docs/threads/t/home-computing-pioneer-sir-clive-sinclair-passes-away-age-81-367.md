@@ -16,3 +16,7 @@
 | [372](https://ts2068.groups.io/g/main/message/372) | Fri, 17 Sep 2021 | Bobby Avi | Re: [TS2068] Home Computing Pioneer Sir Clive Sinclair passes away Age 81 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Other retro computers](../../topics/other-retro.md)

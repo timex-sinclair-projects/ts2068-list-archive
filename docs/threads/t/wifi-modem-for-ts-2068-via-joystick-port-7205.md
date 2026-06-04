@@ -38,3 +38,7 @@
 - [WhatsApp Image 2024-10-10 at 13.53.42.jpeg](https://archive.org/download/ts2068-groupsio-attachments/ad/ad2634e1119e373b50c9f8da841d78e2a3011919.jpeg) — image/jpeg, 75 KB (msg [7225](https://ts2068.groups.io/g/main/message/7225))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

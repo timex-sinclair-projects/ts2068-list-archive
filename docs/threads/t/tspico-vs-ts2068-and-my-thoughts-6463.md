@@ -15,3 +15,7 @@
 | [6474](https://ts2068.groups.io/g/main/message/6474) | Thu, 11 Apr 2024 | Ricardo Calcagno | Re: tsPico vs. ts2068, and my thoughts |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

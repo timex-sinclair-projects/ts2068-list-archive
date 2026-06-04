@@ -12,3 +12,7 @@
 | [3611](https://ts2068.groups.io/g/main/message/3611) | Mon, 22 May 2023 | David Anderson | Re: [TS2068] SyncWare News |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

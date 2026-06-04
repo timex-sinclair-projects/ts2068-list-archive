@@ -25,3 +25,7 @@
 - [Aerco Etch.jpg](https://archive.org/download/ts2068-groupsio-attachments/71/71242e56240d0c5cbe091f9f131e3726d7e74ef0.jpg) — image/jpeg, 3045 KB (msg [3507](https://ts2068.groups.io/g/main/message/3507))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3507](https://ts2068.groups.io/g/main/message/3507)) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #3507](https://ts2068.groups.io/g/main/message/3507)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

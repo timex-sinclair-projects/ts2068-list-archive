@@ -12,3 +12,7 @@
 | [6372](https://ts2068.groups.io/g/main/message/6372) | Mon, 18 Mar 2024 | Paul Holmgren | Re: a bit of modem history |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md)

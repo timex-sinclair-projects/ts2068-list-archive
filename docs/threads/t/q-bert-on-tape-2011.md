@@ -72,3 +72,7 @@
 - [QBertDis.asm](https://archive.org/download/ts2068-groupsio-attachments/12/12bd81a6e37168dbb3eb089000d48ad7e02f8576.asm) — text/plain, 134 KB (msg [2237](https://ts2068.groups.io/g/main/message/2237))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #2044](https://ts2068.groups.io/g/main/message/2044)) · [Games](../../topics/games.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #2240](https://ts2068.groups.io/g/main/message/2240))

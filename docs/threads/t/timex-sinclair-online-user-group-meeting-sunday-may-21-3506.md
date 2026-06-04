@@ -15,3 +15,7 @@
 | [8491](https://ts2068.groups.io/g/main/message/8491) | Thu, 18 Sep 2025 | Joao Encarnado | Re: [TS2068] Timex Sinclair Online User Group Meeting Sunday, May 21 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

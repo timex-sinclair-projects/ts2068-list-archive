@@ -12,3 +12,7 @@
 | [8133](https://ts2068.groups.io/g/main/message/8133) | Thu, 29 May 2025 | Adam Trionfo | Re: [TS2068] 40 Keys: Remembering where everything is |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md)

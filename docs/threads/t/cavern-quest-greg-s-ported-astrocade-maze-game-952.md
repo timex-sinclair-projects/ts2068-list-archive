@@ -27,3 +27,7 @@
 - [Castle_Quest_Screenshot_Map.gif](https://archive.org/download/ts2068-groupsio-attachments/47/47e66c9054ae205c7504c8036cb8cc5319c70f82.gif) — image/gif, 314 KB (msg [2093](https://ts2068.groups.io/g/main/message/2093))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

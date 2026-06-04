@@ -22,3 +22,7 @@
 - [signature.asc](https://archive.org/download/ts2068-groupsio-attachments/39/39f41570c74ec881ade7bb8ab05133f6c887af57.asc) — application/pgp-signature, 0 KB (msg [7626](https://ts2068.groups.io/g/main/message/7626))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md)

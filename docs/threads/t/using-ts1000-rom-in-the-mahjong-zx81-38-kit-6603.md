@@ -13,3 +13,7 @@
 | [6605](https://ts2068.groups.io/g/main/message/6605) | Tue, 28 May 2024 | David Anderson | Re: [TS2068] using ts1000 ROM in the mahjong zx81 +38 kit |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -16,3 +16,7 @@
 | [4299](https://ts2068.groups.io/g/main/message/4299) | Sat, 16 Sep 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] Timex Sinclair Online User Group Meeting Sunday, Sept 17 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)

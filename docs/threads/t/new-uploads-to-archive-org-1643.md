@@ -13,3 +13,7 @@
 | [1646](https://ts2068.groups.io/g/main/message/1646) | Mon, 20 Jun 2022 | Adam Trionfo | Re: [TS2068] New uploads to Archive.org |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

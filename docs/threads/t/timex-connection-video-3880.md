@@ -18,3 +18,7 @@
 | [3894](https://ts2068.groups.io/g/main/message/3894) | Fri, 23 Jun 2023 | David Anderson | Re: [TS2068] Timex Connection video |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Prototypes & rarities](../../topics/prototypes.md) · [CP/M](../../topics/cpm.md) ([↳ #3890](https://ts2068.groups.io/g/main/message/3890))

@@ -26,3 +26,7 @@
 - [Sound_Example_TS_2068_BASIC_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/46/462f724e3aac875900d5391d46e39bc9043af71c.png) — image/png, 4 KB (msg [1670](https://ts2068.groups.io/g/main/message/1670))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

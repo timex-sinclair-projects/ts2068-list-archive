@@ -13,3 +13,7 @@
 | [7007](https://ts2068.groups.io/g/main/message/7007) | Tue, 10 Sep 2024 | SuperMikeNJ | Re: [TS2068] Phone Line Simulators |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md)

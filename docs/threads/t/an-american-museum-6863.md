@@ -37,3 +37,7 @@
 | [6945](https://ts2068.groups.io/g/main/message/6945) | Mon, 19 Aug 2024 | Timothy Swenson | Re: [TS2068] An American museum? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

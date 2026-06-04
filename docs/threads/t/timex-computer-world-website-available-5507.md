@@ -13,3 +13,7 @@
 | [5545](https://ts2068.groups.io/g/main/message/5545) | Sun, 7 Jan 2024  | Joao Diogo Ramos | Re: [TS2068] TIMEX COMPUTER WORLD WEBSITE AVAILABLE |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

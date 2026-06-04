@@ -40,3 +40,7 @@
 - [hackaday-logo-with-text-opengraph-default-image.jpg](https://archive.org/download/ts2068-groupsio-attachments/5d/5d4bde00ab84b25b6b92349ee405eb747d069b86.jpg) — image/png, 15 KB (msg [2205](https://ts2068.groups.io/g/main/message/2205))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

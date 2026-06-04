@@ -2,7 +2,7 @@
 
 *For sale / wanted / free items, eBay finds, and collections changing hands.*
 
-**149 threads · 1053 messages · 2021-05-11 → 2026-06-03**
+**166 threads · 1260 messages · 2021-07-01 → 2026-06-03**
 
 The marketplace topic is where the group buys, sells, gives away, and rehomes Timex/Sinclair gear, ephemera, and adjacent Sinclair-family machines (QL, Z88, Spectrum Next). The dominant recurring pattern is collections changing hands, often from estates or people downsizing. The single largest event is the **Bill Miller Collection** (#4564), which started when Nicholas Schroeder offered a deceased relative's hoard of Timex Sinclair computers, literature, and software out of Silicon Valley. The group coordinated to acquire it, with David Anderson taking literature/software for the archive and Tim Swenson handling distribution; it seeded later sales (2050 modems, TS1510 key rings) and even a standing **Bill Miller Fund** that the group can tap to buy future collections (#9441). The clear takeaway: when a collection appears, the community organizes collectively rather than competing — archive-worthy paper goes to David, hardware gets parceled out, and a fund exists to rescue large lots.
 
@@ -23,44 +23,65 @@ The topic also covers **group-buys of newly-made hardware**, blurring into the h
 - [Huge Thank You to Jack Boatwright and Whiz Kids](../threads/t/huge-thank-you-to-jack-boatwright-and-whiz-kids-1619.md) ([#1619 on groups.io](https://ts2068.groups.io/g/main/message/1619)) — The 80 lbs of newsletters reaching David Anderson — a landmark donation tracing the RMG/FWD/ZXir Clive Alive preservation lineage.
 - [Christmas wish lists (1983 catalogs)](../threads/t/christmas-wish-lists-5136.md) ([#5136 on groups.io](https://ts2068.groups.io/g/main/message/5136)) — Lighter community thread with vintage Sears/Radio Shack pricing context (TS2068 at $180 vs Atari 800XL at $250).
 
-## All threads (149)
+## All threads (166)
+
+↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.
 
 | Thread | Msgs | Activity | Started by |
 |--------|------|----------|-----------|
-| ⭐ [Timex 2050 Modem and Serial Port Conversion](../threads/t/timex-2050-modem-and-serial-port-conversion-5417.md) 📎 | [53 💬](https://ts2068.groups.io/g/main/message/5417) | 2026-02-10 | Adam Trionfo |
+| ⭐ [Bill Miller Collection](../threads/t/bill-miller-collection-4564.md) 📎 | [169 💬](https://ts2068.groups.io/g/main/message/4564) | 2024-01-13 | Timothy Swenson |
+| ⭐ [TS1510 on ebay](../threads/t/ts1510-on-ebay-5854.md) 📎 | [81 💬](https://ts2068.groups.io/g/main/message/5854) | 2024-03-18 | Carl Miles |
+| ⭐ [Local Timex Users; was: I Have Unscanned Timex/Sinclair Books](../threads/t/local-timex-users-was-i-have-unscanned-timex-sinclair-books-87.md) [↳ #1024](https://ts2068.groups.io/g/main/message/1024) 📎 | [56 💬](https://ts2068.groups.io/g/main/message/87) | 2022-06-07 | Adam Trionfo |
 | ⭐ [New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase...](../threads/t/new-batch-of-redesigned-ts1510-clone-interface-and-cartridge-7339.md) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/7339) | 2026-03-09 | Carl Miles |
-| ⭐ [Serial Port Cards for TS2068 - 10 Ordered](../threads/t/serial-port-cards-for-ts2068-10-ordered-3762.md) 📎 | [22 💬](https://ts2068.groups.io/g/main/message/3762) | 2023-06-20 | Michael A. Druckenmiller |
+| ⭐ [My review of the Willie Jones 2068 JLO disk system clone](../threads/t/my-review-of-the-willie-jones-2068-jlo-disk-system-clone-7242.md) [↳ #7245](https://ts2068.groups.io/g/main/message/7245) | [19 💬](https://ts2068.groups.io/g/main/message/7242) | 2024-10-27 | RichJ |
+| ⭐ [JLO Disk Boards & Printer Board](../threads/t/jlo-disk-boards-printer-board-4111.md) 📎 | [17 💬](https://ts2068.groups.io/g/main/message/4111) | 2024-09-13 | Adam Trionfo |
 | ⭐ [Picked these up recently from Argentina...](../threads/t/picked-these-up-recently-from-argentina-6736.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/6736) | 2024-07-09 | Carl Miles |
-| ⭐ [Games to Learn By Inc. Catalog](../threads/t/games-to-learn-by-inc-catalog-7792.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/7792) | 2025-03-03 | Jon |
+| ⭐ [Sinclair BASICs: DEF FN, Beginner](../threads/t/sinclair-basics-def-fn-beginner-8093.md) [↳ #8096](https://ts2068.groups.io/g/main/message/8096) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/8093) | 2025-05-24 | Luis D'Ardis. |
+| ⭐ [Composite TVs and Monitors](../threads/t/composite-tvs-and-monitors-5508.md) [↳ #5547](https://ts2068.groups.io/g/main/message/5547) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/5508) | 2024-01-17 | andy |
+| ⭐ [Timex Computer Collection Video; was: Re: Timex 1510 Cart Adapter](../threads/t/timex-computer-collection-video-was-re-timex-1510-cart-adapt-1036.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/1036) | 2022-03-22 | Adam Trionfo |
 | ⭐ [Software Collection](../threads/t/software-collection-7582.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7582) | 2025-01-22 | Jackson |
-| [Bill Miller Collection](../threads/t/bill-miller-collection-4564.md) 📎 | [169 💬](https://ts2068.groups.io/g/main/message/4564) | 2024-01-13 | Timothy Swenson |
-| [TS1510 on ebay](../threads/t/ts1510-on-ebay-5854.md) 📎 | [81 💬](https://ts2068.groups.io/g/main/message/5854) | 2024-03-18 | Carl Miles |
-| [Spectrum Next Availability?](../threads/t/spectrum-next-availability-8764.md) 📎 | [22 💬](https://ts2068.groups.io/g/main/message/8764) | 2026-01-11 | Adam Trionfo |
-| [Christmas wish lists](../threads/t/christmas-wish-lists-5136.md) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/5136) | 2023-12-11 | Adam Trionfo |
+| [The Spectrum from Retro Games is now available...just not in North America - But](../threads/t/the-spectrum-from-retro-games-is-now-available-just-not-in-n-7340.md) 📎 | [44 💬](https://ts2068.groups.io/g/main/message/7340) | 2024-12-23 | Adam Trionfo |
+| [Hello!](../threads/t/hello-4355.md) | [30 💬](https://ts2068.groups.io/g/main/message/4355) | 2023-10-02 | *** |
+| [MCF Midwest 2025](../threads/t/mcf-midwest-2025-8477.md) 📎 | [27 💬](https://ts2068.groups.io/g/main/message/8477) | 2025-09-21 | Adam Trionfo |
+| [In person meet up for 2025](../threads/t/in-person-meet-up-for-2025-7544.md) | [21 💬](https://ts2068.groups.io/g/main/message/7544) | 2025-01-28 | Z |
 | [QL](../threads/t/ql-3357.md) 📎 | [19 💬](https://ts2068.groups.io/g/main/message/3357) | 2023-05-27 | Mark Scheck |
-| [Huge Thank You to Jack Boatwright and Whiz Kids](../threads/t/huge-thank-you-to-jack-boatwright-and-whiz-kids-1619.md) | [16 💬](https://ts2068.groups.io/g/main/message/1619) | 2022-07-22 | Jack Boatwright |
-| [From Eric Johnson, by way of Jack Boatwright](../threads/t/from-eric-johnson-by-way-of-jack-boatwright-6541.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/6541) | 2024-05-16 | David Anderson |
+| [Timex/Sinclair 2020 Cassette Recorder clones](../threads/t/timex-sinclair-2020-cassette-recorder-clones-6247.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/6247) | 2024-03-07 | Adam Trionfo |
+| [Timex Sinclair key thing](../threads/t/timex-sinclair-key-thing-8542.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/8542) | 2025-10-30 | Joao Diogo Ramos |
+| [VCF Midwest 2025 Pictures at Lou Malnati's in Chicago](../threads/t/vcf-midwest-2025-pictures-at-lou-malnati-s-in-chicago-8528.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/8528) | 2025-10-08 | David Anderson |
 | [Random hardware](../threads/t/random-hardware-3274.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/3274) | 2023-05-10 | Michael A. Druckenmiller |
 | [Well I finally added the Z88 to my collection...](../threads/t/well-i-finally-added-the-z88-to-my-collection-7053.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/7053) | 2024-09-26 | Carl Miles |
-| [Tell us the story of getting your first (or 2nd or 3rd...) Timex Sinclair comput](../threads/t/tell-us-the-story-of-getting-your-first-or-2nd-or-3rd-timex--8183.md) | [12 💬](https://ts2068.groups.io/g/main/message/8183) | 2025-07-27 | David Anderson |
-| [Timex Sinclair display at VCFMW](../threads/t/timex-sinclair-display-at-vcfmw-4257.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/4257) | 2023-11-04 | Floppy Days Podcast - Ra |
-| [Finally found an emulator](../threads/t/finally-found-an-emulator-4502.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/4502) | 2023-10-27 | thatoldnerd |
+| [TS Online User Group Meeting Monday June 2](../threads/t/ts-online-user-group-meeting-monday-june-2-8153.md) [↳ #8281](https://ts2068.groups.io/g/main/message/8281) | [12 💬](https://ts2068.groups.io/g/main/message/8153) | 2025-07-18 | David Anderson |
+| [I've asked this before but don't remember the response](../threads/t/i-ve-asked-this-before-but-don-t-remember-the-response-4357.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/4357) | 2023-09-27 | Mark Scheck |
+| [Games to Learn By Inc. Catalog](../threads/t/games-to-learn-by-inc-catalog-7792.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/7792) | 2025-03-03 | Jon |
+| [ZX80 Ad in Scientific American Magazine?](../threads/t/zx80-ad-in-scientific-american-magazine-2832.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/2832) | 2023-02-21 | Adam Trionfo |
+| [Reminder: Timex/Sinclair Online User Group Meeting Monday Dec 4](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-dec-5082.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/5082) | 2023-12-06 | Adam Trionfo |
 | [COM210: Telephone Modem](../threads/t/com210-telephone-modem-4126.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/4126) | 2023-08-14 | Senen Rački |
+| [Brother, can you spare a disk drive?](../threads/t/brother-can-you-spare-a-disk-drive-3396.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/3396) | 2023-05-11 | David Anderson |
 | [VCFSW - Timex/Sinclair documentation and hardware](../threads/t/vcfsw-timex-sinclair-documentation-and-hardware-9441.md) | [10 💬](https://ts2068.groups.io/g/main/message/9441) | 2026-06-02 | David Anderson |
-| [To Carl re: TS1510 games](../threads/t/to-carl-re-ts1510-games-6987.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/6987) | 2024-09-26 | Ryan Gray |
+| [Wanted: SINCLAIR ZX SPECTRUM BASIC Programming, By Steven Vickers](../threads/t/wanted-sinclair-zx-spectrum-basic-programming-by-steven-vick-8765.md) | [9 💬](https://ts2068.groups.io/g/main/message/8765) | 2025-11-26 | Adam Trionfo |
+| [Byte-Back Keyboard / Zebra Keyboard](../threads/t/byte-back-keyboard-zebra-keyboard-4416.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/4416) | 2025-06-01 | Mitchell Sharkey |
 | [Interesting EBay auction](../threads/t/interesting-ebay-auction-1308.md) | [9 💬](https://ts2068.groups.io/g/main/message/1308) | 2022-04-26 | Greg Skuza |
 | [2068 with micro drive on ebay](../threads/t/2068-with-micro-drive-on-ebay-1259.md) | [9 💬](https://ts2068.groups.io/g/main/message/1259) | 2022-04-18 | David Anderson |
-| [Other Timex T-Shirts?](../threads/t/other-timex-t-shirts-2949.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2949) | 2023-03-07 | Adam Trionfo |
-| [Timex Sinclair PROM Burner](../threads/t/timex-sinclair-prom-burner-6089.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/6089) | 2024-02-21 | andy |
-| [E-Z Key 60 on ebay](../threads/t/e-z-key-60-on-ebay-7912.md) | [8 💬](https://ts2068.groups.io/g/main/message/7912) | 2025-04-06 | andy |
-| [Looking for 2068 Escape (game)](../threads/t/looking-for-2068-escape-game-28.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/28) | 2021-05-11 | mr.ratwell |
+| [TIMEX SINCLAIR 1000 INTERFACES AT EBAY?](../threads/t/timex-sinclair-1000-interfaces-at-ebay-2107.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2107) | 2022-10-18 | Luis Alberto D'Ardis |
+| [A seasonal advert or two](../threads/t/a-seasonal-advert-or-two-5131.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/5131) | 2023-12-07 | David Anderson |
+| [Those Russian Sinclair Computers](../threads/t/those-russian-sinclair-computers-838.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/838) | 2022-02-23 | Adam Trionfo |
 | [CoCoFEST!](../threads/t/cocofest-3091.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/3091) | 2023-05-16 | John Mobley |
+| [Still lookng for a power source 2068](../threads/t/still-lookng-for-a-power-source-2068-7142.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7142) | 2024-10-06 | Thomas Hynes |
 | [tzxduino tape player emulator](../threads/t/tzxduino-tape-player-emulator-9105.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/9105) | 2026-04-05 | Scott Baker |
+| [TS1510 Clone from Carl](../threads/t/ts1510-clone-from-carl-6724.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6724) | 2024-07-05 | andy |
 | [Westridge 2050 Modems](../threads/t/westridge-2050-modems-5823.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/5823) | 2024-02-26 | Paulo Leite |
-| [Timex/Sinclair t-shirts, stickers… offee mugs?](../threads/t/timex-sinclair-t-shirts-stickers-offee-mugs-2661.md) | [6 💬](https://ts2068.groups.io/g/main/message/2661) | 2023-01-16 | David Anderson |
-| [VCFMW 2025 - My table was approved - The Presentation talk was also approved...](../threads/t/vcfmw-2025-my-table-was-approved-the-presentation-talk-was-a-8388.md) | [6 💬](https://ts2068.groups.io/g/main/message/8388) | 2025-08-12 | Carl Miles |
-| [VCF West](../threads/t/vcf-west-1812.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1812) | 2022-07-27 | Evie |
+| [TS1000 and ZX-81 stuff looking for a good home](../threads/t/ts1000-and-zx-81-stuff-looking-for-a-good-home-5354.md) | [7 💬](https://ts2068.groups.io/g/main/message/5354) | 2023-12-30 | wayjowhitney |
+| [Timex Computer Club card!](../threads/t/timex-computer-club-card-5187.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/5187) | 2023-12-11 | David Anderson |
+| [Out of Curiosity - TS 2068 Peripheral](../threads/t/out-of-curiosity-ts-2068-peripheral-7109.md) | [7 💬](https://ts2068.groups.io/g/main/message/7109) | 2024-10-02 | Thomas Hynes |
+| [Romswitch - nice surprise](../threads/t/romswitch-nice-surprise-6752.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/6752) | 2024-07-10 | John Lech |
+| [Video inverter for TS1000](../threads/t/video-inverter-for-ts1000-6640.md) | [6 💬](https://ts2068.groups.io/g/main/message/6640) | 2024-06-14 | Greg Skuza |
+| [Prices on Ebay](../threads/t/prices-on-ebay-2536.md) | [6 💬](https://ts2068.groups.io/g/main/message/2536) | 2022-12-24 | Mark Scheck |
+| [Bad TS2068](../threads/t/bad-ts2068-7980.md) [↳ #7986](https://ts2068.groups.io/g/main/message/7986) | [6 💬](https://ts2068.groups.io/g/main/message/7980) | 2025-04-28 | Paul Holmgren |
+| [TS 1500 Computer Padded Case](../threads/t/ts-1500-computer-padded-case-7955.md) | [6 💬](https://ts2068.groups.io/g/main/message/7955) | 2025-04-19 | SuperMikeNJ |
 | [New (and old) stuff for your TS computer(s)](../threads/t/new-and-old-stuff-for-your-ts-computer-s-4387.md) | [6 💬](https://ts2068.groups.io/g/main/message/4387) | 2023-09-29 | David Anderson |
+| [Midwest TS Computer Fest Pictures?](../threads/t/midwest-ts-computer-fest-pictures-725.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/725) | 2022-02-08 | David Anderson |
+| [Landscape design software](../threads/t/landscape-design-software-3859.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/3859) | 2023-06-20 | Mark Scheck |
+| [Found this on eBay](../threads/t/found-this-on-ebay-7307.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/7307) | 2024-11-20 | Greg Skuza |
 | [TS1500](../threads/t/ts1500-165.md) | [6 💬](https://ts2068.groups.io/g/main/message/165) | 2021-07-01 | toyer1 |
 | [Hardwar Picture](../threads/t/hardwar-picture-3282.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/3282) | 2023-04-23 | panderson1196 |
 | [rx-81 zodex (or Budget robitics) expansion board](../threads/t/rx-81-zodex-or-budget-robitics-expansion-board-7829.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/7829) | 2025-10-08 | Richard Rowland |
@@ -97,22 +118,20 @@ The topic also covers **group-buys of newly-made hardware**, blurring into the h
 | RGB adapter | [1 💬](https://ts2068.groups.io/g/main/message/543) | 2021-12-11 | Willie Jones |
 | Andertone email list | [1 💬](https://ts2068.groups.io/g/main/message/3730) | 2023-06-06 | David Anderson |
 | Original ZX-81 US version w/shipping box on ebay | [1 💬](https://ts2068.groups.io/g/main/message/3363) | 2023-05-02 | Greg Bennett |
-| [Timex Sinclair key thing](../threads/t/timex-sinclair-key-thing-8542.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/8542) | 2025-10-30 | Joao Diogo Ramos |
-| [I've asked this before but don't remember the response](../threads/t/i-ve-asked-this-before-but-don-t-remember-the-response-4357.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/4357) | 2023-09-27 | Mark Scheck |
 | [Anyone interested in keyboard?](../threads/t/anyone-interested-in-keyboard-7289.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/7289) | 2024-11-21 | Paul Holmgren |
 | [old hardware](../threads/t/old-hardware-5654.md) | [9 💬](https://ts2068.groups.io/g/main/message/5654) | 2024-04-11 | Paul Holmgren |
-| [ZX / 2040 Printer Paper](../threads/t/zx-2040-printer-paper-1934.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/1934) | 2022-09-05 | Willie Jones |
-| [TIMEX SINCLAIR 1000 INTERFACES AT EBAY?](../threads/t/timex-sinclair-1000-interfaces-at-ebay-2107.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2107) | 2022-10-18 | Luis Alberto D'Ardis |
+| [Other Timex T-Shirts?](../threads/t/other-timex-t-shirts-2949.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2949) | 2023-03-07 | Adam Trionfo |
+| [E-Z Key 60 on ebay](../threads/t/e-z-key-60-on-ebay-7912.md) | [8 💬](https://ts2068.groups.io/g/main/message/7912) | 2025-04-06 | andy |
+| [Introduction](../threads/t/introduction-7051.md) | [8 💬](https://ts2068.groups.io/g/main/message/7051) | 2024-09-25 | thhynes |
 | [A terrible mistake..](../threads/t/a-terrible-mistake-9043.md) | [7 💬](https://ts2068.groups.io/g/main/message/9043) | 2026-02-28 | Christian Mann |
-| [TS1000 and ZX-81 stuff looking for a good home](../threads/t/ts1000-and-zx-81-stuff-looking-for-a-good-home-5354.md) | [7 💬](https://ts2068.groups.io/g/main/message/5354) | 2023-12-30 | wayjowhitney |
-| [Timex Computer Club card!](../threads/t/timex-computer-club-card-5187.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/5187) | 2023-12-11 | David Anderson |
 | [Update on the 8 bit game consoles.](../threads/t/update-on-the-8-bit-game-consoles-7999.md) | [7 💬](https://ts2068.groups.io/g/main/message/7999) | 2025-05-03 | Christian Mann |
 | [ZX 81 Keyboard on Ebay](../threads/t/zx-81-keyboard-on-ebay-4511.md) | [7 💬](https://ts2068.groups.io/g/main/message/4511) | 2023-10-23 | *** |
 | [any T/S 2068's for sale?](../threads/t/any-t-s-2068-s-for-sale-3777.md) | [7 💬](https://ts2068.groups.io/g/main/message/3777) | 2023-06-21 | Floppy Days Podcast - Ra |
-| [VCF MW](../threads/t/vcf-mw-9418.md) | [6 💬](https://ts2068.groups.io/g/main/message/9418) | 2026-05-25 | David Anderson |
-| [New Aquisition](../threads/t/new-aquisition-9355.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/9355) | 2026-05-12 | Floppy Days Podcast - Ra |
-| [Prices on Ebay](../threads/t/prices-on-ebay-2536.md) | [6 💬](https://ts2068.groups.io/g/main/message/2536) | 2022-12-24 | Mark Scheck |
-| [TS 1500 Computer Padded Case](../threads/t/ts-1500-computer-padded-case-7955.md) | [6 💬](https://ts2068.groups.io/g/main/message/7955) | 2025-04-19 | SuperMikeNJ |
+| [New Aquisition](../threads/t/new-aquisition-9355.md) [↳ #9359](https://ts2068.groups.io/g/main/message/9359) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/9355) | 2026-05-12 | Floppy Days Podcast - Ra |
+| [Timex/Sinclair t-shirts, stickers… offee mugs?](../threads/t/timex-sinclair-t-shirts-stickers-offee-mugs-2661.md) | [6 💬](https://ts2068.groups.io/g/main/message/2661) | 2023-01-16 | David Anderson |
+| [VCF West](../threads/t/vcf-west-1812.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1812) | 2022-07-27 | Evie |
+| [Timex set up pic](../threads/t/timex-set-up-pic-8252.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/8252) | 2025-06-24 | Paul Anderson |
+| [Just found the group](../threads/t/just-found-the-group-234.md) [↳ #239](https://ts2068.groups.io/g/main/message/239) | [6 💬](https://ts2068.groups.io/g/main/message/234) | 2021-07-08 | Bobby Avi |
 | [Found this on ebay.](../threads/t/found-this-on-ebay-1018.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/1018) | 2022-03-18 | Greg Bennett |
 | [zx81 ts1000 (I/O Card and unidentified card.) at ebay](../threads/t/zx81-ts1000-i-o-card-and-unidentified-card-at-ebay-4250.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/4250) | 2023-09-06 | Luis Alberto D'Ardis |
 | [Timex 2068 Twister board](../threads/t/timex-2068-twister-board-287.md) | [5 💬](https://ts2068.groups.io/g/main/message/287) | 2021-08-05 | Willie Jones |

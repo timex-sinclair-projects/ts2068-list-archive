@@ -28,3 +28,7 @@
 - [IMG_4010.jpg](https://archive.org/download/ts2068-groupsio-attachments/34/34d8b2326e9bef7837b86ca3e54a1dad8bc276fe.jpg) — image/jpeg, 2970 KB (msg [564](https://ts2068.groups.io/g/main/message/564))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

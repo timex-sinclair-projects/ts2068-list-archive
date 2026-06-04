@@ -16,3 +16,7 @@
 | [2134](https://ts2068.groups.io/g/main/message/2134) | Mon, 17 Oct 2022 | Greg Bennett | Re: [TS2068] Eightyone Emulator |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

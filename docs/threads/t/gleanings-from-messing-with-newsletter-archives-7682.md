@@ -12,3 +12,7 @@
 | [7683](https://ts2068.groups.io/g/main/message/7683) | Mon, 03 Feb 2025 | Paul Holmgren | Re: gleanings from messing with newsletter archives |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -21,3 +21,7 @@
 - [DE_es.tap](https://archive.org/download/ts2068-groupsio-attachments/69/6999acc4a19aba5b9f0f5791036c190b7ed06e47.tap) — application/x-spectrum-tap, 24 KB (msg [7820](https://ts2068.groups.io/g/main/message/7820))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

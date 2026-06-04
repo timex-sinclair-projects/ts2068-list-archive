@@ -26,3 +26,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/ae/ae11915580c9f5882c6bfa55be6cd9184480066b.png) — image/png, 2709 KB (msg [7766](https://ts2068.groups.io/g/main/message/7766))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Joysticks & controllers](../../topics/joysticks.md) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

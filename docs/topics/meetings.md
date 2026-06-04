@@ -2,69 +2,107 @@
 
 *User-group meetings and events — online/Zoom meets, the ABQ group, VCF and other vintage-computing shows.*
 
-**285 threads · 1266 messages · 2021-06-27 → 2026-06-03**
+**304 threads · 1497 messages · 2021-06-27 → 2026-06-03**
 
-The group's social life runs on two complementary tracks: a **recurring online meeting** and **in-person get-togethers**, both heavily documented on the list. The online "Timex/Sinclair Online User Group Meeting" has run since the first Zoom call on June 29, 2021, organized by **David Anderson** (timexsinclair.com). It settled into a roughly monthly cadence (originally 3rd-Sunday/Monday, 2pm EST, with a standing Google Calendar event and a Discord), and David sends a Mailchimp reminder before each one — those reminder emails account for many of the threads here. Meetings frequently feature **guest speakers and presentations**: former Timex programmer Will Collum on the TS1500 cartridge-probe code, math-book author Richard Booth, Gary Grimes, and member talks like Greg Bennett's ZX-Wordle/Astrocade ports and the TS-Pico documentation walkthrough. A recurring practical question — does the 2pm slot shift with Daylight Saving? — was answered: the meeting tracks Eastern time (2pm EST/EDT, ~6pm GMT). Topics for upcoming meetings are crowd-sourced on the list, and a "Book Nook" segment was floated for regular inclusion.
+The group's social life runs on two complementary tracks, both heavily documented on the list. The first is the **TS Online User Group meeting**, a roughly monthly Zoom call organized by **David Anderson** (timexsinclair.com) that has run since the first session on June 29, 2021. It settled into a low-pressure format alternating between a featured topic/guest and open "show-and-tell and gab time," announced via Mailchimp reminders (with the running joke that it's "more fun than a barrel of monkeys") and backed by a standing calendar of Zoom links and a Discord. Topic ideas are crowd-sourced between sessions — David at one point gathered them into a Google Doc/spreadsheet — and agendas have featured Timex-Portugal documentaries, VCF planning, TS-Pico updates, and member talks. Adam Trionfo repeatedly credits these meetings as the reason the community cohered, noting he'd never have met Carl Miles and Ryan Gray otherwise.
 
-The other anchor is the **Albuquerque (ABQ) Timex User Group** — really Adam Trionfo, Carl Miles, and Ryan Gray meeting at Adam's house in New Mexico. Adam writes lively, detailed multi-post recaps of these all-day sessions (Feb 2023, May 2023, June 2024, Feb 2024, Feb 2025, plus smaller two-person meets), covering repairs (TS2050 modems, a restored Kaypro II CP/M machine), hardware demos, and Timex lore. These reports are a model others enjoy, and there are repeated (half-joking) calls for Northeast members to fly out.
+The second anchor is the **Albuquerque (ABQ) Timex User Group** — really Adam, Carl, and Ryan meeting at Adam's house in New Mexico, half-jokingly debating whether three people in a room counts as a "group." Adam writes lively, detailed multi-post "minutes" of these all-day sessions (Feb/May 2023, Jan/Feb/June 2024, Feb 2025, plus smaller two-person meets watching *Micro Men* with Ryan's commentary). These recaps reliably drift from the gathering into whatever hardware was on the bench: a dying ZX8-CCB composite mod in Adam's TS1000, a repaired and repainted TS2050 modem, a Kaypro II CP/M machine that misbehaved at 5MHz but ran fine at 2.5MHz. The write-ups are a model others enjoy, prompting repeated (half-joking) calls for Northeast members to fly out.
 
-For real conventions, the consensus annual gathering is **VCF Midwest (VCFMW)** near Chicago in September — free to attend, with the largest vintage-computer turnout. The group coordinates tables via a shared Google form, submits Timex history presentations (Carl Miles got both a table and a talk approved for 2025), and the 2025 show drew a large Timex/Sinclair contingent (photos and a Lou Malnati's pizza dinner organized by David Green). Hotel booking for VCFMW21 (Sept 12-13, 2026) was being arranged as of late 2025. Other events surface periodically: VCF SoCal/Southwest, CoCoFEST! in Chicago (where John Mark Mobley sells/auctions Sinclair gear at a Tandy show — TS2068s went for $100-180), and Randy Kindig's Floppy Days podcast coverage. People also use the list to find old local clubs and discuss a possible **American Timex museum** — the latter remains an open, unresolved idea (debated over location, cost, and limited interest).
+The meetings constantly seed follow-up email threads — a member's text-adventure book, a HAM-radio tangent (David urged Adam to get licensed; the group recalled 1980s stations broadcasting loadable ZX Spectrum programs over the air), Mowgli Assor's "Sektor 2068" disk editor, emulator-printing experiments, AY sound players, and recurring pushes to make "tape preservation" a formal agenda item. For real conventions, the consensus annual gathering is **VCF Midwest (VCFMW)** near Chicago each September — the biggest Timex/Sinclair turnout, where members coordinate tables via a shared Google form and demo the TS-Pico, PicoVideo, the 1510 cart, Carl's super cart, and the newsletter. The 2025 show produced a large group photo and a Lou Malnati's pizza dinner organized by David Green (attendees included both Davids, Adam, Ryan, Stewart Newfeld of Zebra Systems, Joe VandeZande, the Burrells, the Bennetts and Jeff Kuhlmann); hotel booking for VCFMW21 (Sept 12-13, 2026) was already underway by year-end. Floppy Days/ANTIC podcaster Randy Kindig became a regular would-be attendee.
+
+One recurring open question is whether to build an **American Timex museum**, prompted by an inherited Toronto collection seeking a home. The group raised but did not resolve the hard problems: a huge country with no critical mass for in-person gathering, the cost and security of housing priceless hardware, and limited public interest. Tim Swenson, drawing on 25 years with two small local history museums, warned that they live or die on shared governance (one of his failed when its founder wouldn't share "ownership"). The consensus leaned toward informal or home-based spaces as a middle ground, with Portugal's existing Timex-museum effort noted as a parallel.
 
 ## Key threads
 
-- [Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)](https://ts2068.groups.io/g/main/message/1477) ([#1477 on groups.io](https://ts2068.groups.io/g/main/message/1477)) — Documents the start of the recurring online meeting (first call June 29, 2021) and how meeting topics get crowd-sourced.
-- [TS User Group Meeting on Sunday, 2pm EST with special guest Will Collum](../threads/t/timex-computer-collection-video-was-re-timex-1510-cart-adapt-1036.md) ([#1036 on groups.io](https://ts2068.groups.io/g/main/message/1036)) — Shows the meeting logistics (recurring Google Calendar + Zoom) and the guest-speaker format; answers the recurring Daylight-Saving time question.
-- [ABQ User Group "Meeting" - Sat. Feb. 25, 2023](https://ts2068.groups.io/g/main/message/991) ([#991 on groups.io](https://ts2068.groups.io/g/main/message/991)) — Best example of Adam's in-person ABQ meeting recaps — the social heart of the New Mexico group.
-- [VCF Midwest 2025](../threads/t/basic-program-the-sound-of-breaking-glass-200.md) ([#200 on groups.io](https://ts2068.groups.io/g/main/message/200)) — The main in-person convention thread; VCFMW is the group's consensus annual gathering with the biggest Timex turnout.
-- [In person meet up for 2025](https://ts2068.groups.io/g/main/message/396) ([#396 on groups.io](https://ts2068.groups.io/g/main/message/396)) — Captures how the group picks and coordinates a yearly in-person meetup, settling on VCF Midwest and table sign-ups.
-- [An American museum?](https://ts2068.groups.io/g/main/message/532) ([#532 on groups.io](https://ts2068.groups.io/g/main/message/532)) — The still-open question of creating a US Timex museum, with the practical obstacles (location, cost, interest) laid out.
-- [CoCoFEST!](https://ts2068.groups.io/g/main/message/988) ([#988 on groups.io](https://ts2068.groups.io/g/main/message/988)) — John Mark Mobley's report of selling/auctioning Sinclair gear at a Tandy show, with concrete TS2068/TS1000 price data.
-- [Discord](../threads/t/elite-876.md) ([#876 on groups.io](https://ts2068.groups.io/g/main/message/876)) — Answers the recurring 'is there a Discord?' question and points to the dedicated TS2068 server.
+- [Next meeting Monday, 8/8](../threads/t/next-meeting-monday-8-8-1825.md) ([#1825 on groups.io](https://ts2068.groups.io/g/main/message/1825)) — Shows how the online Zoom meetings run: open show-and-tell format, calendar of Zoom links, and crowd-sourced topic ideas.
+- [ABQ User Group Meeting - Sat. Feb. 3, 2024](../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879.md) ([#5879 on groups.io](https://ts2068.groups.io/g/main/message/5879)) — The canonical in-person ABQ recap in Adam's 'minutes' format, which Carl praises as a great overview of the day.
+- [ABQ User Group "Meeting" - Sat. Feb. 25, 2023](https://ts2068.groups.io/g/main/message/991) ([#991 on groups.io](https://ts2068.groups.io/g/main/message/991)) — Best early example of the New Mexico group's social heart, drifting into hands-on repairs like the dead ZX8-CCB composite mod.
+- [MCF Midwest 2025](../threads/t/mcf-midwest-2025-8477.md) ([#8477 on groups.io](https://ts2068.groups.io/g/main/message/8477)) — The official VCF Midwest 2025 photo/recap thread — the group's main annual in-person reunion and demo showcase.
+- [VCF Midwest 2025 Pictures at Lou Malnati's in Chicago](../threads/t/vcf-midwest-2025-pictures-at-lou-malnati-s-in-chicago-8528.md) ([#8528 on groups.io](https://ts2068.groups.io/g/main/message/8528)) — Names the full roster of attendees at the group's Chicago pizza dinner, capturing who's who in the community.
+- [An American museum?](https://ts2068.groups.io/g/main/message/6945) ([#6945 on groups.io](https://ts2068.groups.io/g/main/message/6945)) — Fullest discussion of a US Timex museum; Tim Swenson's experience frames the consensus that it's impractical and unresolved.
+- [In person meet up for 2025](../threads/t/in-person-meet-up-for-2025-7544.md) ([#7544 on groups.io](https://ts2068.groups.io/g/main/message/7544)) — Captures how the group picks and coordinates a yearly meetup, settling on VCF Midwest with table sign-ups.
+- [HAM License?](../threads/t/ham-license-5419.md) ([#5419 on groups.io](https://ts2068.groups.io/g/main/message/5419)) — A clear case of a Zoom-meeting tangent spawning its own thread — HAM radio, including 1980s over-the-air ZX Spectrum broadcasts.
 
-## All threads (285)
+## All threads (304)
+
+↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.
 
 | Thread | Msgs | Activity | Started by |
 |--------|------|----------|-----------|
-| ⭐ [MCF Midwest 2025](../threads/t/mcf-midwest-2025-8477.md) 📎 | [27 💬](https://ts2068.groups.io/g/main/message/8477) | 2025-09-21 | Adam Trionfo |
-| ⭐ [Math Subroutines Book by Richard Booth](../threads/t/math-subroutines-book-by-richard-booth-3782.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/3782) | 2023-06-22 | Adam Trionfo |
+| ⭐ [ABQ User Group "Meeting" - Sat. Feb. 25, 2023](../threads/t/abq-user-group-meeting-sat-feb-25-2023-2936.md) 📎 | [47 💬](https://ts2068.groups.io/g/main/message/2936) | 2023-05-16 | Adam Trionfo |
+| ⭐ [Q*Bert on tape?](../threads/t/q-bert-on-tape-2011.md) [↳ #2240](https://ts2068.groups.io/g/main/message/2240) 📎 | [41 💬](https://ts2068.groups.io/g/main/message/2011) | 2022-10-26 | Adam Trionfo |
+| ⭐ [ABQ User Group Meeting - Sat. Feb. 3, 2024](../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879.md) 📎 | [40 💬](https://ts2068.groups.io/g/main/message/5879) | 2024-02-08 | Adam Trionfo |
+| ⭐ [Who is Bob Swoger?](../threads/t/who-is-bob-swoger-2197.md) 📎 | [24 💬](https://ts2068.groups.io/g/main/message/2197) | 2022-12-20 | David Anderson |
+| ⭐ [Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)](../threads/t/topics-for-next-timex-sinclair-zoom-meeting-end-of-july-242.md) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/242) | 2021-07-20 | Eduardo Fuentes |
+| ⭐ [YUV to RGB conversion PCB from David...](../threads/t/yuv-to-rgb-conversion-pcb-from-david-5594.md) [↳ #5625](https://ts2068.groups.io/g/main/message/5625) 📎 | [17 💬](https://ts2068.groups.io/g/main/message/5594) | 2024-01-14 | Carl Miles |
+| ⭐ [Print "Byte Power" to from T/S 2068 Emulator?](../threads/t/print-byte-power-to-from-t-s-2068-emulator-961.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/961) | 2022-03-16 | Adam Trionfo |
+| ⭐ [BATCODE](../threads/t/batcode-7771.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/7771) | 2025-02-17 | Timothy Swenson |
 | ⭐ ["Bubbles" T/S 2068 BASIC Program; was: TS Online User Group Meeting Sunday Decem](../threads/t/bubbles-t-s-2068-basic-program-was-ts-online-user-group-meet-8837.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/8837) | 2025-12-29 | Adam Trionfo |
-| ⭐ [ABQ User Group Meeting - Sat. Feb. 1, 2025](../threads/t/abq-user-group-meeting-sat-feb-1-2025-7673.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/7673) | 2025-02-12 | Adam Trionfo |
+| ⭐ [Timex Computer Collection Video; was: Re: Timex 1510 Cart Adapter](../threads/t/timex-computer-collection-video-was-re-timex-1510-cart-adapt-1036.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/1036) | 2022-03-22 | Adam Trionfo |
+| ⭐ [Those New Mexico Timex Fans](../threads/t/those-new-mexico-timex-fans-3585.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/3585) | 2023-05-22 | Carl Miles |
+| ⭐ [VCF Southwest](../threads/t/vcf-southwest-9396.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/9396) | 2026-05-24 | Don Crawford |
 | ⭐ [Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting Mon](../threads/t/clark-calkins-cp-m-like-os-was-updated-timex-sinclair-user-g-3949.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/3949) | 2023-07-03 | Adam Trionfo |
-| [ABQ User Group "Meeting" - Sat. Feb. 25, 2023](../threads/t/abq-user-group-meeting-sat-feb-25-2023-2936.md) 📎 | [47 💬](https://ts2068.groups.io/g/main/message/2936) | 2023-05-16 | Adam Trionfo |
-| [ABQ User Group Meeting - Sat. Feb. 3, 2024](../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879.md) 📎 | [40 💬](https://ts2068.groups.io/g/main/message/5879) | 2024-02-08 | Adam Trionfo |
+| ⭐ [Timex Sinclair Online User Group Meeting Sunday, Sept 17](../threads/t/timex-sinclair-online-user-group-meeting-sunday-sept-17-4268.md) | [6 💬](https://ts2068.groups.io/g/main/message/4268) | 2023-09-16 | David Anderson |
 | [An American museum?](../threads/t/an-american-museum-6863.md) | [27 💬](https://ts2068.groups.io/g/main/message/6863) | 2024-08-19 | David Anderson |
+| [MCF Midwest 2025](../threads/t/mcf-midwest-2025-8477.md) 📎 | [27 💬](https://ts2068.groups.io/g/main/message/8477) | 2025-09-21 | Adam Trionfo |
+| [New Text Adventure Game Book?](../threads/t/new-text-adventure-game-book-3966.md) 📎 | [25 💬](https://ts2068.groups.io/g/main/message/3966) | 2023-07-12 | Adam Trionfo |
+| [HAM License?](../threads/t/ham-license-5419.md) 📎 | [22 💬](https://ts2068.groups.io/g/main/message/5419) | 2024-01-30 | Adam Trionfo |
+| [Next meeting Monday, 8/8](../threads/t/next-meeting-monday-8-8-1825.md) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/1825) | 2022-08-08 | David Anderson |
 | [In person meet up for 2025](../threads/t/in-person-meet-up-for-2025-7544.md) | [21 💬](https://ts2068.groups.io/g/main/message/7544) | 2025-01-28 | Z |
-| [Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)](../threads/t/topics-for-next-timex-sinclair-zoom-meeting-end-of-july-242.md) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/242) | 2021-07-20 | Eduardo Fuentes |
-| [Timex One-Shot "Newsletter" Page?](../threads/t/timex-one-shot-newsletter-page-3508.md) 📎 | [17 💬](https://ts2068.groups.io/g/main/message/3508) | 2023-05-16 | Adam Trionfo |
 | [VCFMW21 (2026) Hotel Booking opening up Sunday, January 4th, 2026!!!](../threads/t/vcfmw21-2026-hotel-booking-opening-up-sunday-january-4th-202-8869.md) | [16 💬](https://ts2068.groups.io/g/main/message/8869) | 2026-01-01 | Adam Trionfo |
+| [Storage reaching capacity](../threads/t/storage-reaching-capacity-3752.md) | [15 💬](https://ts2068.groups.io/g/main/message/3752) | 2023-06-22 | Michael A. Druckenmiller |
 | [Albuquerque Timex User Group Meeting (Monday, June 24, 2024)](../threads/t/albuquerque-timex-user-group-meeting-monday-june-24-2024-6694.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/6694) | 2024-07-07 | Adam Trionfo |
+| [Happy New Year!](../threads/t/happy-new-year-2573.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/2573) | 2023-01-04 | David Anderson |
+| [Potential source for the TS2068 SCLD Chip?](../threads/t/potential-source-for-the-ts2068-scld-chip-5478.md) [↳ #5503](https://ts2068.groups.io/g/main/message/5503) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/5478) | 2024-01-05 | David Anderson |
 | [VCF Midwest 2025 Pictures at Lou Malnati's in Chicago](../threads/t/vcf-midwest-2025-pictures-at-lou-malnati-s-in-chicago-8528.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/8528) | 2025-10-08 | David Anderson |
+| [TS Online User Group Meeting Sunday July 21](../threads/t/ts-online-user-group-meeting-sunday-july-21-6786.md) | [12 💬](https://ts2068.groups.io/g/main/message/6786) | 2024-07-27 | Adam Trionfo |
+| [TS Online User Group Meeting Monday June 2](../threads/t/ts-online-user-group-meeting-monday-june-2-8153.md) | [12 💬](https://ts2068.groups.io/g/main/message/8153) | 2025-07-18 | David Anderson |
 | [VCF Midwest in September 2025 - Tables](../threads/t/vcf-midwest-in-september-2025-tables-8135.md) | [12 💬](https://ts2068.groups.io/g/main/message/8135) | 2025-05-30 | David Anderson |
 | [Timex Sinclair display at VCFMW](../threads/t/timex-sinclair-display-at-vcfmw-4257.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/4257) | 2023-11-04 | Floppy Days Podcast - Ra |
-| [Timex Computer Collection Video; was: Re: Timex 1510 Cart Adapter](../threads/t/timex-computer-collection-video-was-re-timex-1510-cart-adapt-1036.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/1036) | 2022-03-22 | Adam Trionfo |
-| [Those New Mexico Timex Fans](../threads/t/those-new-mexico-timex-fans-3585.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/3585) | 2023-05-22 | Carl Miles |
+| [Online meeting this Tuesday, 8pm](../threads/t/online-meeting-this-tuesday-8pm-116.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/116) | 2021-06-27 | Adam Trionfo |
 | ["Baud Day" Celebration on 3/12/24](../threads/t/baud-day-celebration-on-3-12-24-6223.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/6223) | 2024-04-01 | Adam Trionfo |
+| [Topics for March 4 Zoom meeting](../threads/t/topics-for-march-4-zoom-meeting-6174.md) | [11 💬](https://ts2068.groups.io/g/main/message/6174) | 2024-02-28 | David Anderson |
 | [VCF SoCal](../threads/t/vcf-socal-5587.md) | [11 💬](https://ts2068.groups.io/g/main/message/5587) | 2024-02-19 | Ryan Gray |
+| [Reminder: Timex/Sinclair Online User Group Meeting Monday Dec 4](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-dec-5082.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/5082) | 2023-12-06 | Adam Trionfo |
 | [Past VCF Timex/Sinclair Presentations](../threads/t/past-vcf-timex-sinclair-presentations-8172.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/8172) | 2025-06-04 | Adam Trionfo |
+| [Timex/Sinclair Online User Group meeting 4/24/22 Comments](../threads/t/timex-sinclair-online-user-group-meeting-4-24-22-comments-1339.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/1339) | 2022-05-06 | David Anderson |
 | [Discord](../threads/t/discord-4145.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/4145) | 2023-08-24 | Louis Florit |
+| [New Member](../threads/t/new-member-267.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/267) | 2021-08-04 | willie46151 |
+| [Timex Sinclair Online User Group Meeting Sunday, May 19](../threads/t/timex-sinclair-online-user-group-meeting-sunday-may-19-6558.md) | [10 💬](https://ts2068.groups.io/g/main/message/6558) | 2024-05-15 | David Anderson |
 | [TS Online User Group Meeting Monday October 6](../threads/t/ts-online-user-group-meeting-monday-october-6-8568.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/8568) | 2025-10-05 | Adam Trionfo |
-| [TS Pico documentation](../threads/t/ts-pico-documentation-4896.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/4896) | 2023-11-20 | David Anderson |
 | [Timex/Sinclair Book Nook Segments on TS Online User Group Meetings?](../threads/t/timex-sinclair-book-nook-segments-on-ts-online-user-group-me-8007.md) | [10 💬](https://ts2068.groups.io/g/main/message/8007) | 2025-05-05 | David Anderson |
-| [VCF Southwest](../threads/t/vcf-southwest-9396.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/9396) | 2026-05-24 | Don Crawford |
+| [TS Online User Group Meeting Monday March 31⚠️](../threads/t/ts-online-user-group-meeting-monday-march-31-7856.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/7856) | 2025-03-31 | David Anderson |
+| [ABQ User Group Meeting - Sat. Feb. 1, 2025](../threads/t/abq-user-group-meeting-sat-feb-1-2025-7673.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/7673) | 2025-02-12 | Adam Trionfo |
+| [Timex Sinclair Zoom mtg Tues, 8pm EST](../threads/t/timex-sinclair-zoom-mtg-tues-8pm-est-155.md) | [10 💬](https://ts2068.groups.io/g/main/message/155) | 2021-07-01 | Adam Trionfo |
 | [A Difficult Way to Load a BASIC Program](../threads/t/a-difficult-way-to-load-a-basic-program-9106.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/9106) | 2026-03-26 | Adam Trionfo |
 | [Events and Organzations](../threads/t/events-and-organzations-5644.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/5644) | 2024-02-26 | John Mobley |
+| [Next ZXzine](../threads/t/next-zxzine-8118.md) | [9 💬](https://ts2068.groups.io/g/main/message/8118) | 2025-06-01 | Timothy Swenson |
 | [T/S 2068 Meeting with Gary Grimes](../threads/t/t-s-2068-meeting-with-gary-grimes-485.md) | [9 💬](https://ts2068.groups.io/g/main/message/485) | 2021-12-09 | David Anderson |
 | [VCFSW](../threads/t/vcfsw-9340.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/9340) | 2026-05-05 | Floppy Days Podcast - Ra |
-| ["Cavern Quest:" Greg's Ported Astrocade Maze Game?](../threads/t/cavern-quest-greg-s-ported-astrocade-maze-game-952.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/952) | 2022-12-03 | Adam Trionfo |
+| [Zoom meeting check-in](../threads/t/zoom-meeting-check-in-2979.md) | [8 💬](https://ts2068.groups.io/g/main/message/2979) | 2023-03-08 | David Anderson |
+| [Reminder: Timex/Sinclair Online User Group Meeting Monday May 6](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-may-6520.md) | [8 💬](https://ts2068.groups.io/g/main/message/6520) | 2024-05-29 | David Anderson |
+| [Reminder: Timex/Sinclair Online User Group Meeting Monday Jan 1](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-jan-5378.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/5378) | 2024-01-01 | David Anderson |
+| [Zoom meeting this Sunday, May 15, 2pm EDT](../threads/t/zoom-meeting-this-sunday-may-15-2pm-edt-1447.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/1447) | 2022-05-16 | David Anderson |
+| [Timex Portugal documentary now with English subtitles](../threads/t/timex-portugal-documentary-now-with-english-subtitles-7702.md) | [8 💬](https://ts2068.groups.io/g/main/message/7702) | 2025-02-11 | David Anderson |
+| [Online User Group Meeting Feb 7 9pm EST](../threads/t/online-user-group-meeting-feb-7-9pm-est-705.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/705) | 2022-02-08 | David Anderson |
 | [CoCoFEST!](../threads/t/cocofest-3091.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/3091) | 2023-05-16 | John Mobley |
+| [VCF East](../threads/t/vcf-east-9286.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/9286) | 2026-04-21 | SuperMikeNJ |
 | [Looking for a user's group](../threads/t/looking-for-a-user-s-group-6415.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6415) | 2024-04-05 | kurth |
+| [Reminder: Timex/Sinclair Online User Group Meeting Monday Mar 4](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-mar-6175.md) | [7 💬](https://ts2068.groups.io/g/main/message/6175) | 2024-03-08 | David Anderson |
+| [A Novelty: Video Art for the T/S 2068; was: Re: [TS2068] Straight Arc Bug Progra](../threads/t/a-novelty-video-art-for-the-t-s-2068-was-re-ts2068-straight--1966.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1966) | 2022-09-10 | Adam Trionfo |
+| [Greetings from a Brit](../threads/t/greetings-from-a-brit-8278.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/8278) | 2025-07-06 | paul |
 | [Sat. May 13, 2023: ABQ User Group Meeting](../threads/t/sat-may-13-2023-abq-user-group-meeting-3563.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/3563) | 2023-05-23 | Adam Trionfo |
+| [VCF MW](../threads/t/vcf-mw-9418.md) | [6 💬](https://ts2068.groups.io/g/main/message/9418) | 2026-05-25 | David Anderson |
 | [Timex/Sinclair Online User Group Meeting: Sunday, March 19](../threads/t/timex-sinclair-online-user-group-meeting-sunday-march-19-2996.md) | [6 💬](https://ts2068.groups.io/g/main/message/2996) | 2023-03-20 | David Anderson |
-| [VCFMW 2025 - My table was approved - The Presentation talk was also approved...](../threads/t/vcfmw-2025-my-table-was-approved-the-presentation-talk-was-a-8388.md) | [6 💬](https://ts2068.groups.io/g/main/message/8388) | 2025-08-12 | Carl Miles |
+| [Timex and States and Capitals](../threads/t/timex-and-states-and-capitals-9180.md) | [6 💬](https://ts2068.groups.io/g/main/message/9180) | 2026-04-03 | David Anderson |
+| [Timex/Sinclair Online User Group Meeting: Sunday, Jan 15](../threads/t/timex-sinclair-online-user-group-meeting-sunday-jan-15-2651.md) | [6 💬](https://ts2068.groups.io/g/main/message/2651) | 2023-01-16 | David Anderson |
+| [Feb 5 meeting call for topics](../threads/t/feb-5-meeting-call-for-topics-5725.md) | [6 💬](https://ts2068.groups.io/g/main/message/5725) | 2024-02-02 | Adam Trionfo |
 | [7/24 meeting online!](../threads/t/7-24-meeting-online-1817.md) | [6 💬](https://ts2068.groups.io/g/main/message/1817) | 2022-07-30 | David Anderson |
-| [VCF West](../threads/t/vcf-west-1812.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1812) | 2022-07-27 | Evie |
+| [Reminder: Timex Sinclair Online User Group Meeting Sunday, Dec 17](../threads/t/reminder-timex-sinclair-online-user-group-meeting-sunday-dec-5230.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/5230) | 2023-12-15 | Ryan Gray |
+| [2060-like expansion unit ideas](../threads/t/2060-like-expansion-unit-ideas-4719.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/4719) | 2023-11-06 | David Anderson |
 | [Halley's Comet](../threads/t/halley-s-comet-4155.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/4155) | 2023-08-25 | David Anderson |
 | [Midwest TS Computer Fest Pictures?](../threads/t/midwest-ts-computer-fest-pictures-725.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/725) | 2022-02-08 | David Anderson |
+| [Robots and Timex Computers](../threads/t/robots-and-timex-computers-7549.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/7549) | 2025-01-29 | Adam Trionfo |
 | [VCFSW reflections](../threads/t/vcfsw-reflections-9451.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/9451) | 2026-06-02 | Floppy Days Podcast - Ra |
 | [Timex Sinclair User Group Meeting: Sunday, April 16](../threads/t/timex-sinclair-user-group-meeting-sunday-april-16-3067.md) | [5 💬](https://ts2068.groups.io/g/main/message/3067) | 2023-04-19 | David Anderson |
 | [VCF exhibiting](../threads/t/vcf-exhibiting-8988.md) | [5 💬](https://ts2068.groups.io/g/main/message/8988) | 2026-01-20 | David Anderson |
@@ -112,40 +150,25 @@ For real conventions, the consensus annual gathering is **VCF Midwest (VCFMW)** 
 | TS Online User Group Meeting Sunday December 15 | [1 💬](https://ts2068.groups.io/g/main/message/7420) | 2024-12-08 | David Anderson |
 | Reminder: Live stream from the Load ZX Spectrum Museum Sunday Oct 27 4pm Easter | [1 💬](https://ts2068.groups.io/g/main/message/7251) | 2024-10-24 | David Anderson |
 | [Premiering Monday: Timex Connection](../threads/t/premiering-monday-timex-connection-3336.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3336) | 2023-04-28 | David Anderson |
-| [Next meeting Monday, 8/8](../threads/t/next-meeting-monday-8-8-1825.md) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/1825) | 2022-08-08 | David Anderson |
-| [BATCODE](../threads/t/batcode-7771.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/7771) | 2025-02-17 | Timothy Swenson |
-| [TS Online User Group Meeting Sunday July 21](../threads/t/ts-online-user-group-meeting-sunday-july-21-6786.md) | [12 💬](https://ts2068.groups.io/g/main/message/6786) | 2024-07-27 | Adam Trionfo |
-| [TS Online User Group Meeting Monday June 2](../threads/t/ts-online-user-group-meeting-monday-june-2-8153.md) | [12 💬](https://ts2068.groups.io/g/main/message/8153) | 2025-07-18 | David Anderson |
-| [Online meeting this Tuesday, 8pm](../threads/t/online-meeting-this-tuesday-8pm-116.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/116) | 2021-06-27 | Adam Trionfo |
-| [Topics for March 4 Zoom meeting](../threads/t/topics-for-march-4-zoom-meeting-6174.md) | [11 💬](https://ts2068.groups.io/g/main/message/6174) | 2024-02-28 | David Anderson |
-| [Reminder: Timex/Sinclair Online User Group Meeting Monday Dec 4](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-dec-5082.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/5082) | 2023-12-06 | Adam Trionfo |
-| [Timex/Sinclair Online User Group meeting 4/24/22 Comments](../threads/t/timex-sinclair-online-user-group-meeting-4-24-22-comments-1339.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/1339) | 2022-05-06 | David Anderson |
-| [Timex Sinclair Online User Group Meeting Sunday, May 19](../threads/t/timex-sinclair-online-user-group-meeting-sunday-may-19-6558.md) | [10 💬](https://ts2068.groups.io/g/main/message/6558) | 2024-05-15 | David Anderson |
+| [More Theme Song Creation - Enjoy the 80's - Reminds me of the Go-Go's perhaps Ba](../threads/t/more-theme-song-creation-enjoy-the-80-s-reminds-me-of-the-go-8033.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/8033) | 2025-05-17 | Thomas Hynes |
 | [Dinner for Saturday at VCF Midwest](../threads/t/dinner-for-saturday-at-vcf-midwest-8296.md) | [10 💬](https://ts2068.groups.io/g/main/message/8296) | 2025-09-11 | David Green |
-| [TS Online User Group Meeting Monday March 31⚠️](../threads/t/ts-online-user-group-meeting-monday-march-31-7856.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/7856) | 2025-03-31 | David Anderson |
-| [Timex Sinclair Zoom mtg Tues, 8pm EST](../threads/t/timex-sinclair-zoom-mtg-tues-8pm-est-155.md) | [10 💬](https://ts2068.groups.io/g/main/message/155) | 2021-07-01 | Adam Trionfo |
-| [Next ZXzine](../threads/t/next-zxzine-8118.md) | [9 💬](https://ts2068.groups.io/g/main/message/8118) | 2025-06-01 | Timothy Swenson |
-| [Zoom meeting check-in](../threads/t/zoom-meeting-check-in-2979.md) | [8 💬](https://ts2068.groups.io/g/main/message/2979) | 2023-03-08 | David Anderson |
-| [Reminder: Timex/Sinclair Online User Group Meeting Monday May 6](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-may-6520.md) | [8 💬](https://ts2068.groups.io/g/main/message/6520) | 2024-05-29 | David Anderson |
-| [Reminder: Timex/Sinclair Online User Group Meeting Monday Jan 1](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-jan-5378.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/5378) | 2024-01-01 | David Anderson |
-| [Zoom meeting this Sunday, May 15, 2pm EDT](../threads/t/zoom-meeting-this-sunday-may-15-2pm-edt-1447.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/1447) | 2022-05-16 | David Anderson |
-| [Online User Group Meeting Feb 7 9pm EST](../threads/t/online-user-group-meeting-feb-7-9pm-est-705.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/705) | 2022-02-08 | David Anderson |
 | [Picnic Planning](../threads/t/picnic-planning-3914.md) | [8 💬](https://ts2068.groups.io/g/main/message/3914) | 2023-07-06 | Adam Trionfo |
 | [Online user group meeting Nov 1, 9pm EST](../threads/t/online-user-group-meeting-nov-1-9pm-est-405.md) | [8 💬](https://ts2068.groups.io/g/main/message/405) | 2021-11-01 | David Anderson |
 | [Uploading Video Files to TS2068 File Area?](../threads/t/uploading-video-files-to-ts2068-file-area-7436.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7436) | 2024-12-12 | Adam Trionfo |
-| [VCF East](../threads/t/vcf-east-9286.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/9286) | 2026-04-21 | SuperMikeNJ |
-| [Reminder: Timex/Sinclair Online User Group Meeting Monday Mar 4](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-mar-6175.md) | [7 💬](https://ts2068.groups.io/g/main/message/6175) | 2024-03-08 | David Anderson |
+| [Introduction](../threads/t/introduction-7051.md) | [8 💬](https://ts2068.groups.io/g/main/message/7051) | 2024-09-25 | thhynes |
 | [Zoom meeting](../threads/t/zoom-meeting-599.md) | [7 💬](https://ts2068.groups.io/g/main/message/599) | 2022-06-19 | Richard Burt |
 | [VCF MW Table requests.](../threads/t/vcf-mw-table-requests-8264.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/8264) | 2025-06-27 | Christian Mann |
-| [VCF MW](../threads/t/vcf-mw-9418.md) | [6 💬](https://ts2068.groups.io/g/main/message/9418) | 2026-05-25 | David Anderson |
-| [Timex/Sinclair Online User Group Meeting: Sunday, Jan 15](../threads/t/timex-sinclair-online-user-group-meeting-sunday-jan-15-2651.md) | [6 💬](https://ts2068.groups.io/g/main/message/2651) | 2023-01-16 | David Anderson |
-| [Feb 5 meeting call for topics](../threads/t/feb-5-meeting-call-for-topics-5725.md) | [6 💬](https://ts2068.groups.io/g/main/message/5725) | 2024-02-02 | Adam Trionfo |
-| [Reminder: Timex Sinclair Online User Group Meeting Sunday, Dec 17](../threads/t/reminder-timex-sinclair-online-user-group-meeting-sunday-dec-5230.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/5230) | 2023-12-15 | Ryan Gray |
+| [Sign up for a monthly(ish) email/newsletter](../threads/t/sign-up-for-a-monthly-ish-email-newsletter-1433.md) | [7 💬](https://ts2068.groups.io/g/main/message/1433) | 2022-05-09 | David Anderson |
+| [Test message](../threads/t/test-message-2847.md) | [6 💬](https://ts2068.groups.io/g/main/message/2847) | 2023-02-21 | David Anderson |
+| [VCFMW 2025 - My table was approved - The Presentation talk was also approved...](../threads/t/vcfmw-2025-my-table-was-approved-the-presentation-talk-was-a-8388.md) | [6 💬](https://ts2068.groups.io/g/main/message/8388) | 2025-08-12 | Carl Miles |
+| [VCF West](../threads/t/vcf-west-1812.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1812) | 2022-07-27 | Evie |
 | [TS Online User Group Meeting Sunday May 18](../threads/t/ts-online-user-group-meeting-sunday-may-18-8030.md) | [6 💬](https://ts2068.groups.io/g/main/message/8030) | 2025-05-17 | Adam Trionfo |
+| [New Theme Song for the Group - Oh yeah I couldn't help myself](../threads/t/new-theme-song-for-the-group-oh-yeah-i-couldn-t-help-myself-8018.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/8018) | 2025-05-05 | Thomas Hynes |
 | [Glenside Picnic/Gathering/Outing Sept 23](../threads/t/glenside-picnic-gathering-outing-sept-23-4234.md) | [6 💬](https://ts2068.groups.io/g/main/message/4234) | 2023-09-24 | John Mobley |
-| [Timex Sinclair Online User Group Meeting Sunday, Sept 17](../threads/t/timex-sinclair-online-user-group-meeting-sunday-sept-17-4268.md) | [6 💬](https://ts2068.groups.io/g/main/message/4268) | 2023-09-16 | David Anderson |
+| [Checking on you all.](../threads/t/checking-on-you-all-7663.md) | [6 💬](https://ts2068.groups.io/g/main/message/7663) | 2025-02-02 | Christian Mann |
 | [Video of last night’s roup meeting](../threads/t/video-of-last-night-s-roup-meeting-434.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/434) | 2021-11-04 | Bobby Avi |
 | [Meeting Summary for TSU Meeting SUNDAY](../threads/t/meeting-summary-for-tsu-meeting-sunday-4335.md) | [6 💬](https://ts2068.groups.io/g/main/message/4335) | 2024-11-21 | David Anderson |
+| [Just found the group](../threads/t/just-found-the-group-234.md) | [6 💬](https://ts2068.groups.io/g/main/message/234) | 2021-07-08 | Bobby Avi |
 | [Help generate questions for Scott McCourt](../threads/t/help-generate-questions-for-scott-mccourt-2618.md) | [5 💬](https://ts2068.groups.io/g/main/message/2618) | 2023-01-05 | David Anderson |
 | [TS Online User Group Meeting Monday March 2](../threads/t/ts-online-user-group-meeting-monday-march-2-9052.md) | [5 💬](https://ts2068.groups.io/g/main/message/9052) | 2026-03-02 | David Anderson |
 | [Timex Name Tags](../threads/t/timex-name-tags-6373.md) | [5 💬](https://ts2068.groups.io/g/main/message/6373) | 2024-03-19 | Adam Trionfo |
@@ -228,6 +251,7 @@ For real conventions, the consensus annual gathering is **VCF Midwest (VCFMW)** 
 | Call for meeting topics: Monday, April 3 meeting | [1 💬](https://ts2068.groups.io/g/main/message/3050) | 2023-03-28 | David Anderson |
 | TS Online User Group Meeting Monday May 4 | [1 💬](https://ts2068.groups.io/g/main/message/9338) | 2026-05-02 | David Anderson |
 | Event: Timex Sinclair User Group Meeting (First Monday) - Monday, May 4, 2026 #c | [1 💬](https://ts2068.groups.io/g/main/message/9320) | 2026-04-27 | Group Notification |
+| Zoom link reminder tonight! 9 PM Easter, 8pm Central, 7pm Mountain, 6 PM Pacific | [1 💬](https://ts2068.groups.io/g/main/message/1172) | 2022-04-04 | David Anderson |
 | [Last Minute Danny Ross Questions](../threads/t/last-minute-danny-ross-questions-2843.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/2843) | 2023-02-19 | Adam Trionfo |
 | Reminder: User Group Meeting Monday July 1 | [1 💬](https://ts2068.groups.io/g/main/message/6719) | 2024-06-30 | David Anderson |
 | TS Online User Group Meeting Monday April 6 | [1 💬](https://ts2068.groups.io/g/main/message/9158) | 2026-04-01 | David Anderson |
@@ -245,8 +269,8 @@ For real conventions, the consensus annual gathering is **VCF Midwest (VCFMW)** 
 | TS Online User Group Meeting Sunday January 18 | [1 💬](https://ts2068.groups.io/g/main/message/8977) | 2026-01-13 | David Anderson |
 | Zoom chat from today’s eeting | [1 💬](https://ts2068.groups.io/g/main/message/2521) | 2022-12-18 | David Anderson |
 | Reminder: Timex/Sinclair Online User Group Monday Meeting Dec 5 | [1 💬](https://ts2068.groups.io/g/main/message/2398) | 2022-12-04 | David Anderson |
-| Event: Timex Sinclair User Group Meeting (First Monday) - Monday, January 5, 202 | [1 💬](https://ts2068.groups.io/g/main/message/8868) | 2025-12-29 | Group Notification |
 | Latest meetings are now YouTube | [1 💬](https://ts2068.groups.io/g/main/message/2390) | 2022-11-25 | David Anderson |
+| Event: Timex Sinclair User Group Meeting (First Monday) - Monday, January 5, 202 | [1 💬](https://ts2068.groups.io/g/main/message/8868) | 2025-12-29 | Group Notification |
 | Timex/Sinclair Online User Group Meeting: Sunday, Nov 20 | [1 💬](https://ts2068.groups.io/g/main/message/2320) | 2022-11-16 | David Anderson |
 | TS Online User Group Meeting Monday December 1 | [1 💬](https://ts2068.groups.io/g/main/message/8763) | 2025-11-25 | David Anderson |
 | Event: Timex Sinclair User Group Meeting (First Monday) - Monday, December 1, 20 | [1 💬](https://ts2068.groups.io/g/main/message/8762) | 2025-11-24 | Group Notification |
@@ -276,7 +300,6 @@ For real conventions, the consensus annual gathering is **VCF Midwest (VCFMW)** 
 | [Carl's Timex Systems ABQ Retro Computers Front Page](../threads/t/carl-s-timex-systems-abq-retro-computers-front-page-8114.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/8114) | 2025-05-25 | Adam Trionfo |
 | Next group Zoom meeting: Sunday, Nov 19 | [1 💬](https://ts2068.groups.io/g/main/message/4812) | 2023-11-13 | David Anderson |
 | Permanent TS2068 Discord Link | [1 💬](https://ts2068.groups.io/g/main/message/4700) | 2023-11-02 | Louis Florit |
-| Zoom link reminder tonight! 9 PM Easter, 8pm Central, 7pm Mountain, 6 PM Pacific | [1 💬](https://ts2068.groups.io/g/main/message/1172) | 2022-04-04 | David Anderson |
 | Discord group | [1 💬](https://ts2068.groups.io/g/main/message/4657) | 2023-11-01 | Ryan Gray |
 | Reminder: Zoom meeting on Monday, Nov 6th | [1 💬](https://ts2068.groups.io/g/main/message/4645) | 2023-10-31 | David Anderson |
 | Event: Timex Sinclair User Group Meeting (First Monday) - Monday, May 5, 2025 #c | [1 💬](https://ts2068.groups.io/g/main/message/7991) | 2025-04-28 | Group Notification |

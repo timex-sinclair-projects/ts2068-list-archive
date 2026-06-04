@@ -29,3 +29,7 @@
 - [KongsRevenge.Front.jpg](https://archive.org/download/ts2068-groupsio-attachments/ca/cabb2aa437bf489e772b0ce96eb6b14fd775f5ed.jpg) — image/jpeg, 56 KB (msg [6186](https://ts2068.groups.io/g/main/message/6186))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)

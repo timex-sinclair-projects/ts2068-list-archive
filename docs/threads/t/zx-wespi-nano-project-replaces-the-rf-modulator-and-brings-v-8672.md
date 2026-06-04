@@ -21,3 +21,7 @@
 - [mceclip2.jpg](https://archive.org/download/ts2068-groupsio-attachments/4c/4c7487ad582ac3c9ddcf6b23d08c0835c7e84558.jpg) — image/jpeg, 59 KB (msg [8672](https://ts2068.groups.io/g/main/message/8672))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

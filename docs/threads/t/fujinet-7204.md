@@ -19,3 +19,7 @@
 | [7222](https://ts2068.groups.io/g/main/message/7222) | Tue, 15 Oct 2024 | Floppy Days Podcast - Randy  | Re: [TS2068] FuJinet |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

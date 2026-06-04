@@ -21,3 +21,7 @@
 - [clover.zip](https://archive.org/download/ts2068-groupsio-attachments/59/59272c5e096162340eaf7bad5697b0fcafd29eea.zip) — application/octet-stream, 1 KB (msg [765](https://ts2068.groups.io/g/main/message/765))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

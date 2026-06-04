@@ -17,3 +17,7 @@
 | [6278](https://ts2068.groups.io/g/main/message/6278) | Fri, 8 Mar 2024  | Timothy Swenson | ZXBETA music tracker for ZX81 - User Guide and Tutorial |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #6278](https://ts2068.groups.io/g/main/message/6278)) · [User group meetings & events](../../topics/meetings.md)

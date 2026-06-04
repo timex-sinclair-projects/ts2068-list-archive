@@ -12,3 +12,7 @@
 | [1770](https://ts2068.groups.io/g/main/message/1770) | Mon, 11 Jul 2022 | David Anderson | Re: [TS2068] 7/11/2022 Meeting Update |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

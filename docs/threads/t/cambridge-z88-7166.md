@@ -103,3 +103,7 @@
 - [image_123650291.JPG](https://archive.org/download/ts2068-groupsio-attachments/0a/0a62407c145acdb52dc1828511a26c0ac54fb0af.JPG) — image/jpeg, 275 KB (msg [7194](https://ts2068.groups.io/g/main/message/7194))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) · [Repair & restoration](../../topics/repair.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md) ([↳ #7208](https://ts2068.groups.io/g/main/message/7208))

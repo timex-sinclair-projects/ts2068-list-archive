@@ -30,3 +30,7 @@
 - [Adam_Holds_ZXzine_Issue_11_(Cropped).jpg](https://archive.org/download/ts2068-groupsio-attachments/5f/5f47795b67bba67578dbd571066a0643c50e2986.jpg) — image/jpeg, 1843 KB (msg [7537](https://ts2068.groups.io/g/main/message/7537))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

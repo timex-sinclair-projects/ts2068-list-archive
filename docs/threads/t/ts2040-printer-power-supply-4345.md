@@ -15,3 +15,7 @@
 | [4351](https://ts2068.groups.io/g/main/message/4351) | Sat, 23 Sep 2023 | Floppy Days Podcast - Randy  | Re: [TS2068] TS2040 printer power supply |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)

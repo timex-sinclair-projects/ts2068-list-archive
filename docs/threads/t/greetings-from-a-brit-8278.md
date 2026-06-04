@@ -23,3 +23,7 @@
 - [menu.tap](https://archive.org/download/ts2068-groupsio-attachments/a5/a5b07a71ae18758f0f9c9e6f55109d5ede92c342.tap) — application/octet-stream, 2 KB (msg [8278](https://ts2068.groups.io/g/main/message/8278))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #8293](https://ts2068.groups.io/g/main/message/8293)) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

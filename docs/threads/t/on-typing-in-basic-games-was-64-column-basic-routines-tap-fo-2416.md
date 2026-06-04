@@ -28,3 +28,7 @@
 - [SpeakBasic.zip](https://archive.org/download/ts2068-groupsio-attachments/a8/a825b22892c46a54d1b725d6bb7d2c829f5eeee1.zip) — application/x-zip-compressed, 5 KB (msg [2416](https://ts2068.groups.io/g/main/message/2416))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #2426](https://ts2068.groups.io/g/main/message/2426))

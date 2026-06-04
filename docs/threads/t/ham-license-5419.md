@@ -39,3 +39,7 @@
 - [RTTY_CorsoSerra.tzx](https://archive.org/download/ts2068-groupsio-attachments/e0/e049bb1293f57f501e034adce88cbd1bfc0b2aa5.tzx) — application/octet-stream, 14 KB (msg [5708](https://ts2068.groups.io/g/main/message/5708))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md)

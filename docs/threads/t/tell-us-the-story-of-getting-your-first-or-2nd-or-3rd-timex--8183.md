@@ -22,3 +22,7 @@
 | [8352](https://ts2068.groups.io/g/main/message/8352) | Sun, 27 Jul 2025 | David Anderson | Re: Tell us the story of getting your first (or 2nd or 3rd...) Timex Sinclair computer |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md)

@@ -35,3 +35,7 @@
 - [Frog_Spectrum_Game_03_on_TS2068_Composite_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/e8/e87c9e7db5b3553e26f805780e1ac0d2eba7d7e3.jpg) — image/jpeg, 2274 KB (msg [4865](https://ts2068.groups.io/g/main/message/4865))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

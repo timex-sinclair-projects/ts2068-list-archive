@@ -42,3 +42,7 @@
 - [Ashampoo_Snap_Friday, June 2, 2023_21h01m36s_017_.jpg](https://archive.org/download/ts2068-groupsio-attachments/fd/fde5ea2b3092de008edcc524963bbd0e9e57acca.jpg) — image/jpeg, 64 KB (msg [3703](https://ts2068.groups.io/g/main/message/3703))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #3694](https://ts2068.groups.io/g/main/message/3694)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

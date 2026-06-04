@@ -26,3 +26,7 @@
 - [Optical_Color_Illusion_Top_02_(Back).jpg](https://archive.org/download/ts2068-groupsio-attachments/bc/bc4a1a4d0b8d217e724be47f798764ca3e446a6a.jpg) — image/jpeg, 305 KB (msg [6254](https://ts2068.groups.io/g/main/message/6254))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -48,3 +48,7 @@
 - [emulators.pdf](https://archive.org/download/ts2068-groupsio-attachments/2e/2e3db8b9a61405c40c79b88735a5bd3cef2f1363.pdf) — application/pdf, 43 KB (msg [3103](https://ts2068.groups.io/g/main/message/3103))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Newsletters & documentation](../../topics/newsletters.md)

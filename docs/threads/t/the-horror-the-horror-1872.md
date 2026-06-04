@@ -21,3 +21,7 @@
 - [dinky computer keyboard.png](https://archive.org/download/ts2068-groupsio-attachments/db/dbdfb6e2905e0df9610221737097b518f95381eb.png) — image/png, 148 KB (msg [1872](https://ts2068.groups.io/g/main/message/1872))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

@@ -23,3 +23,7 @@
 - [Byte_Power_(Two_Tapes)_02.jpg](https://archive.org/download/ts2068-groupsio-attachments/1e/1e6cc475cc4a1c03882345df1f93ea537b6609a5.jpg) — image/jpeg, 186 KB (msg [7803](https://ts2068.groups.io/g/main/message/7803))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

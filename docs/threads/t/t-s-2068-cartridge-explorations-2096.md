@@ -26,3 +26,7 @@
 - [Penetrator_TS_2068_Box_04.jpg](https://archive.org/download/ts2068-groupsio-attachments/34/3451576cfec785e06aabae50f2a1a6e5644ef385.jpg) — image/jpeg, 138 KB (msg [2101](https://ts2068.groups.io/g/main/message/2101))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)

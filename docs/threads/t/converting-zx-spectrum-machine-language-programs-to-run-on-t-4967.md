@@ -18,3 +18,7 @@
 - [Comparative ROM ATLAS - From ZX Spectrum to TS2068.pdf](https://archive.org/download/ts2068-groupsio-attachments/ec/ec672f449a30e5e8772771dd96c723422f3df36a.pdf) — application/pdf, 6657 KB (msg [4967](https://ts2068.groups.io/g/main/message/4967))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

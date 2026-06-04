@@ -23,3 +23,7 @@
 | [1789](https://ts2068.groups.io/g/main/message/1789) | Sun, 17 Jul 2022 | David Anderson | Re: [TS2068] Michaud/SMUG video digitizer |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [Utilities & applications](../../topics/utilities.md)

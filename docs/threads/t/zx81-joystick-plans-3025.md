@@ -17,3 +17,7 @@
 | [3039](https://ts2068.groups.io/g/main/message/3039) | Sat, 25 Mar 2023 | Greg Bennett | Re: [TS2068] ZX81 Joystick Plans? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Joysticks & controllers](../../topics/joysticks.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

@@ -59,3 +59,7 @@
 - [CPM 1024KB.png](https://archive.org/download/ts2068-groupsio-attachments/e5/e562192144570d7317686a9118184659f2d3821d.png) — image/png, 74 KB (msg [6389](https://ts2068.groups.io/g/main/message/6389))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[RAM expansion & RAMdisk](../../topics/ram.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [CP/M](../../topics/cpm.md)

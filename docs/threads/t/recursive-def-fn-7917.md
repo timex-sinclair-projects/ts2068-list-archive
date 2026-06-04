@@ -21,3 +21,7 @@
 - [palindrome.tap](https://archive.org/download/ts2068-groupsio-attachments/fb/fbcf023dcf79d742e3e94460da9511f0d0f2df94.tap) — application/x-spectrum-tap, 0 KB (msg [7917](https://ts2068.groups.io/g/main/message/7917))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md)

@@ -12,3 +12,7 @@
 | [928](https://ts2068.groups.io/g/main/message/928) | Fri, 4 Mar 2022  | David Anderson | Re: [TS2068] Best TS1000/ZX81 Emulator for MACOS and Windows |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

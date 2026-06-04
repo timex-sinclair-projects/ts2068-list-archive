@@ -13,3 +13,7 @@
 | [1307](https://ts2068.groups.io/g/main/message/1307) | Tue, 26 Apr 2022 | David Anderson | Re: [TS2068] Reminder: Zoom meeting tomorrow, Sunday, April 24 at 2pm Eastern |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

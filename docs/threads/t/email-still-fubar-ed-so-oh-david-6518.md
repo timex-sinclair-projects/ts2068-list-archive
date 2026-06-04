@@ -14,3 +14,7 @@
 | [6590](https://ts2068.groups.io/g/main/message/6590) ⚠️ | Wed, 22 May 2024 | Paul Holmgren | Re: Email Still FUBAR'ed So Oh David!! |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

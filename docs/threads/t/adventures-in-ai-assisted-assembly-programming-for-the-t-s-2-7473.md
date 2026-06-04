@@ -21,3 +21,7 @@
 - [checkflicker.asm](https://archive.org/download/ts2068-groupsio-attachments/6b/6bbe9e8d5cdacd130fe2b0345e07173ac978738a.asm) — application/octet-stream, 9 KB (msg [7473](https://ts2068.groups.io/g/main/message/7473))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

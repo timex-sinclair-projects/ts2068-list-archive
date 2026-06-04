@@ -15,3 +15,7 @@
 | [8760](https://ts2068.groups.io/g/main/message/8760) | Thu, 20 Nov 2025 | larry lorenson | Re: [TS2068] zx81 assemblers software ts2068 ie Berch, ZXAS, ZX assembler and disassembler |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

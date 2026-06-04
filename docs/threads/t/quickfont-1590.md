@@ -45,3 +45,7 @@
 - [QuickFont2_4.zip](https://archive.org/download/ts2068-groupsio-attachments/d3/d3a083c82a71ba0531b9acf3eae8c8b32a0ae4e2.zip) — application/zip, 72 KB (msg [6038](https://ts2068.groups.io/g/main/message/6038))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)

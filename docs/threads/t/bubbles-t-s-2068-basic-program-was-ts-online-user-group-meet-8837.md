@@ -30,3 +30,7 @@
 - [Bubbles.tap](https://archive.org/download/ts2068-groupsio-attachments/61/61617e6d99d611c724988363d5f6bc742bfed876.tap) — application/octet-stream, 0 KB (msg [8865](https://ts2068.groups.io/g/main/message/8865))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) ([↳ #8865](https://ts2068.groups.io/g/main/message/8865)) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

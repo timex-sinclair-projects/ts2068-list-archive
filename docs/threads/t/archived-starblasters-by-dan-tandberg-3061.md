@@ -57,3 +57,7 @@
 - [Calliope_Software_(Dan_Tandberg)_01_Six_Tapes_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/68/6809615f01cbbb7ba78f492f422311cc514cbec1.jpg) — image/jpeg, 2109 KB (msg [3125](https://ts2068.groups.io/g/main/message/3125))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

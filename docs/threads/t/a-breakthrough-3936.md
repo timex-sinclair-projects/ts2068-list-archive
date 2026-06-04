@@ -16,3 +16,7 @@
 | [3946](https://ts2068.groups.io/g/main/message/3946) | Fri, 30 Jun 2023 | David Anderson | Re: [TS2068] A breakthrough! |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

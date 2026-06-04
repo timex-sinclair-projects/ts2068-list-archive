@@ -28,3 +28,7 @@
 | [7675](https://ts2068.groups.io/g/main/message/7675) | Sun, 2 Feb 2025  | David Anderson | Re: [TS2068] T/S 2068 High Color |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md) · [Games](../../topics/games.md) ([↳ #7659](https://ts2068.groups.io/g/main/message/7659))

@@ -28,3 +28,7 @@
 - [jmbas4.tap](https://archive.org/download/ts2068-groupsio-attachments/d0/d090b47cde164872305fbefe767f7ce716c0bfe4.tap) — application/octet-stream, 0 KB (msg [8337](https://ts2068.groups.io/g/main/message/8337))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md)

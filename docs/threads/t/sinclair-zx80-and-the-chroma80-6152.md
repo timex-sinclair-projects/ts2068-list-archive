@@ -50,3 +50,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/6f/6fe8fa2136ac33317d2fa490022986120bc575d6.png) — image/png, 1964 KB (msg [6410](https://ts2068.groups.io/g/main/message/6410))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #6224](https://ts2068.groups.io/g/main/message/6224))

@@ -14,3 +14,7 @@
 | [7746](https://ts2068.groups.io/g/main/message/7746) | Mon, 10 Feb 2025 | Kevin | Re: [TS2068] Zx Zine Magazine |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -48,3 +48,7 @@
 - [City-Scape_(Bob_Malloy)(Aug_1985)(LISTing_Newsletter)_02_Cropped.png](https://archive.org/download/ts2068-groupsio-attachments/34/348144eeb935013779e3238482ed2fcf46197c8b.png) — image/png, 330 KB (msg [1850](https://ts2068.groups.io/g/main/message/1850))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md) ([↳ #1831](https://ts2068.groups.io/g/main/message/1831)) · [User group meetings & events](../../topics/meetings.md)

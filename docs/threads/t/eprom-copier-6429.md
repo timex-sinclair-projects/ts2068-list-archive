@@ -22,3 +22,7 @@
 - [eprom copier pg5.pdf](https://archive.org/download/ts2068-groupsio-attachments/4d/4d18d1c808491210ff8543c76a0e92f46d8261e7.pdf) — application/pdf, 69 KB (msg [6429](https://ts2068.groups.io/g/main/message/6429))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

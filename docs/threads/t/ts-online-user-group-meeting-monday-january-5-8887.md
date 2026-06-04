@@ -22,3 +22,7 @@
 - [mceclip1.jpg](https://archive.org/download/ts2068-groupsio-attachments/10/1020fab679d2cff01068398c7458d8b9f89b83bc.jpg) — image/jpeg, 107 KB (msg [8906](https://ts2068.groups.io/g/main/message/8906))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

@@ -19,3 +19,7 @@
 - [tapes.png](https://archive.org/download/ts2068-groupsio-attachments/95/95df269d56cb351bd82b33ba6888a11f91aa3a42.png) — image/png, 1877 KB (msg [3578](https://ts2068.groups.io/g/main/message/3578))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [For sale, wanted & collections](../../topics/marketplace.md)

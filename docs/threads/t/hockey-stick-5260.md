@@ -13,3 +13,7 @@
 | [5262](https://ts2068.groups.io/g/main/message/5262) | Tue, 19 Dec 2023 | Mark Scheck | Re: [TS2068] Hockey stick |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

@@ -24,3 +24,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/78/78d29c0d1d7dffbbe3b9038cdb1d6dc014ad3743.png) — image/png, 194 KB (msg [7789](https://ts2068.groups.io/g/main/message/7789))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md)

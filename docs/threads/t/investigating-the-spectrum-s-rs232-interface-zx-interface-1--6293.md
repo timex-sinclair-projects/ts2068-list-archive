@@ -28,3 +28,7 @@
 - [specrs232ports.png](https://archive.org/download/ts2068-groupsio-attachments/6e/6e81725cb523609f01f3954c81bf44358bc6a411.png) — image/png, 64 KB (msg [6293](https://ts2068.groups.io/g/main/message/6293))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #6326](https://ts2068.groups.io/g/main/message/6326))

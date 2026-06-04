@@ -110,3 +110,7 @@
 - [ABQ_Timex_User_Group_2023_03_23_Pics_02_Timex_1000_Side_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/fc/fcc90d6b7b1589ae40046fdb934bda68c41018d7.jpg) — image/jpeg, 325 KB (msg [3059](https://ts2068.groups.io/g/main/message/3059))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2992](https://ts2068.groups.io/g/main/message/2992)) · [Repair & restoration](../../topics/repair.md) ([↳ #2965](https://ts2068.groups.io/g/main/message/2965)) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

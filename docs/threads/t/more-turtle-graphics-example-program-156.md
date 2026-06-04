@@ -26,3 +26,7 @@
 - [Timex_2068_Turtle_Graphics_05_Screenshot.jpg](https://archive.org/download/ts2068-groupsio-attachments/e4/e416d19e70dd7fa8ffc758a0ef1cedd8a61be483.jpg) — image/jpeg, 686 KB (msg [156](https://ts2068.groups.io/g/main/message/156))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

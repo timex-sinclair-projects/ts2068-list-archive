@@ -15,3 +15,7 @@
 | [2732](https://ts2068.groups.io/g/main/message/2732) | Fri, 27 Jan 2023 | Adam Trionfo | Re: [TS2068] Played Pitfall II on Sinclair Spectrum Today |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Games](../../topics/games.md)

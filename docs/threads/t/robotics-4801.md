@@ -33,3 +33,7 @@
 - [Maria_Robot.jpg](https://archive.org/download/ts2068-groupsio-attachments/ca/ca114c2650b61734857e2de459176d03c485999a.jpg) — image/jpeg, 10 KB (msg [4825](https://ts2068.groups.io/g/main/message/4825))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Other retro computers](../../topics/other-retro.md)

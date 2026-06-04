@@ -29,3 +29,7 @@
 - [IMG_4004.jpeg](https://archive.org/download/ts2068-groupsio-attachments/21/218f5e9e17a5929787072134a78c3ed25664c273.jpeg) — image/jpeg, 2044 KB (msg [4510](https://ts2068.groups.io/g/main/message/4510))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

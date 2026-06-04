@@ -25,3 +25,7 @@
 - [0E817FF3-A260-46CE-9C72-FC0BE79AD15F.png](https://archive.org/download/ts2068-groupsio-attachments/cf/cff3b3bddcf1e0c088033639bca0baf4ee896e50.png) — image/png, 118 KB (msg [31](https://ts2068.groups.io/g/main/message/31))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #34](https://ts2068.groups.io/g/main/message/34))

@@ -18,3 +18,7 @@
 - [GAZETTE-JULY-2025-Final-2-797x1024.jpg](https://archive.org/download/ts2068-groupsio-attachments/92/92ad9d69152ba84f273badef307c6ed4e0aaeed0.jpg) — image/jpeg, 153 KB (msg [8330](https://ts2068.groups.io/g/main/message/8330))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [Other retro computers](../../topics/other-retro.md)

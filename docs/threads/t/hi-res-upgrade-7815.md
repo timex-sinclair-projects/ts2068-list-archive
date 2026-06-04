@@ -14,3 +14,7 @@
 | [7818](https://ts2068.groups.io/g/main/message/7818) | Sun, 9 Mar 2025  | larry lorenson | Re: [TS2068] Hi-Res Upgrade |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

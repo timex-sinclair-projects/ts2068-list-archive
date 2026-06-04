@@ -12,3 +12,7 @@
 | [9049](https://ts2068.groups.io/g/main/message/9049) | Sat, 28 Feb 2026 | David Anderson | Re: [TS2068] How are things coming with the ability to store data files on the TSPico? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Utilities & applications](../../topics/utilities.md)

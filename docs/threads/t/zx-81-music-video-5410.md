@@ -26,3 +26,7 @@
 - [Camo001.jpg](https://archive.org/download/ts2068-groupsio-attachments/30/308a8339947d9edf21c8d00071bdf08eba00f72f.jpg) — image/jpeg, 7608 KB (msg [5410](https://ts2068.groups.io/g/main/message/5410))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)

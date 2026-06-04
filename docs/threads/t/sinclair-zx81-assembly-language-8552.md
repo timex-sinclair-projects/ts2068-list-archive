@@ -16,3 +16,7 @@
 | [8601](https://ts2068.groups.io/g/main/message/8601) | Fri, 10 Oct 2025 | Willie Jones | Re: [TS2068] Sinclair ZX81 Assembly Language |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

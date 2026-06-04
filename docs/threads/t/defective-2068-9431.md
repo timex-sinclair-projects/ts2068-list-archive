@@ -13,3 +13,7 @@
 | [9434](https://ts2068.groups.io/g/main/message/9434) | Wed, 27 May 2026 | David Laffineuse | Re: [TS2068] Defective 2068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

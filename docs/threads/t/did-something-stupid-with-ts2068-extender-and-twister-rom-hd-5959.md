@@ -13,3 +13,7 @@
 | [5961](https://ts2068.groups.io/g/main/message/5961) | Fri, 09 Feb 2024 | Dennis.g.brown | Re: Did something stupid with TS2068 Extender and Twister/ROM/HDMI card |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

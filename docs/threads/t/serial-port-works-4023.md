@@ -24,3 +24,7 @@
 - [Flash Dissemble 2023-07-23.txt](https://archive.org/download/ts2068-groupsio-attachments/6d/6d636718bcafea73fb807e255bdf1a106f15f1c7.txt) — text/plain, 11 KB (msg [4023](https://ts2068.groups.io/g/main/message/4023))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Printers & plotters](../../topics/printers.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

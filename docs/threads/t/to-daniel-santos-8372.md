@@ -17,3 +17,7 @@
 | [8379](https://ts2068.groups.io/g/main/message/8379) | Sun, 3 Aug 2025  | Daniel Santos | Re: [TS2068] To: Daniel Santos. |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

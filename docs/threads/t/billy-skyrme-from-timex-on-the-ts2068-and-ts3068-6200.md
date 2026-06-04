@@ -14,3 +14,7 @@
 | [6212](https://ts2068.groups.io/g/main/message/6212) | Tue, 27 Feb 2024 | Kevin | Re: [TS2068] Billy Skyrme (from Timex) on the TS2068 and TS3068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Prototypes & rarities](../../topics/prototypes.md)

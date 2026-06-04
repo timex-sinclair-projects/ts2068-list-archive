@@ -15,3 +15,7 @@
 | [3124](https://ts2068.groups.io/g/main/message/3124) | Fri, 14 Apr 2023 | Adam Trionfo | Re: [TS2068] Sinclair BASIC goto |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md)

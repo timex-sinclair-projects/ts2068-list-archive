@@ -14,3 +14,7 @@
 | [721](https://ts2068.groups.io/g/main/message/721) | Mon, 7 Feb 2022  | Timothy Swenson | Re: [TS2068] Archived Programs for "30 Music Programs" Book? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

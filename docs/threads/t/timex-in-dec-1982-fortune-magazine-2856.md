@@ -14,3 +14,7 @@
 | [2869](https://ts2068.groups.io/g/main/message/2869) | Tue, 21 Feb 2023 | David Anderson | Re: Timex in Dec. 1982 Fortune Magazine? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

@@ -22,3 +22,7 @@
 | [8151](https://ts2068.groups.io/g/main/message/8151) | Fri, 30 May 2025 | Carl Miles | Re: [TS2068] VCF Midwest in September 2025 - Tables |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) ([↳ #8151](https://ts2068.groups.io/g/main/message/8151)) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #8151](https://ts2068.groups.io/g/main/message/8151)) · [User group meetings & events](../../topics/meetings.md)

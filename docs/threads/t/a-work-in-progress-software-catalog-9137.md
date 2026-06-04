@@ -32,3 +32,7 @@
 - [mceclip1.png](https://archive.org/download/ts2068-groupsio-attachments/0e/0ea2febc8ac5a560b9a1ec0fc951dd5e25a7b17d.png) — image/png, 128 KB (msg [9154](https://ts2068.groups.io/g/main/message/9154))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

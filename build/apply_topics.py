@@ -37,27 +37,40 @@ for t in threads:
     t["participants"] = [mask_name(p) for p in t["participants"]]
 num2thread = {t["first_num"]: t for t in threads}
 
-# ---- aggregate classifications ----
+# ---- aggregate classifications (base cls/, overridden per-thread by drift cls2/) ----
+def load_recs(subdir):
+    recs = {}
+    for fp in sorted(glob.glob(os.path.join(DATA, subdir, "out_*.json"))):
+        try:
+            obj = json.load(open(fp))
+        except Exception:
+            continue
+        for row in obj.get("results", []):
+            tid = row.get("tid")
+            if isinstance(tid, int) and 0 <= tid < len(threads):
+                recs[tid] = row
+    return recs
+
+base = load_recs("cls")
+drift = load_recs("cls2")          # full-thread re-classification of >=6-msg threads
+merged = {**base, **drift}         # drift wins where present
+nfiles = len(base) + len(drift)
+
 slug_tids = defaultdict(set)
 interest = {}
 blurb = {}
-nfiles = 0
-for fp in sorted(glob.glob(os.path.join(DATA, "cls", "out_*.json"))):
-    try:
-        obj = json.load(open(fp))
-    except Exception:
-        continue
-    nfiles += 1
-    for row in obj.get("results", []):
-        tid = row.get("tid")
-        if not isinstance(tid, int) or tid < 0 or tid >= len(threads):
-            continue
-        interest[tid] = max(interest.get(tid, 0), int(row.get("interest", 0) or 0))
-        if row.get("blurb"):
-            blurb.setdefault(tid, row["blurb"])
-        for s in row.get("topics", []) or []:
-            if s in meta:
-                slug_tids[s].add(tid)
+anchors = defaultdict(dict)        # tid -> {slug: msg_num where that topic starts}
+for tid, row in merged.items():
+    interest[tid] = int(row.get("interest", 0) or 0)
+    if row.get("blurb"):
+        blurb[tid] = row["blurb"]
+    for s in row.get("topics", []) or []:
+        if s in meta:
+            slug_tids[s].add(tid)
+    for a in row.get("anchors", []) or []:
+        s, num = a.get("topic"), a.get("num")
+        if s in meta and isinstance(num, int):
+            anchors[tid][s] = num
 
 def md_esc(s):
     return s.replace("|", "\\|").replace("\n", " ").strip()
@@ -114,6 +127,9 @@ for slug in order:
         lines.append("")
     lines.append(f"## All threads ({len(tids)})")
     lines.append("")
+    lines.append("↳ marks a thread where this topic begins mid-conversation — the link jumps "
+                 "to the message where it starts.")
+    lines.append("")
     lines.append("| Thread | Msgs | Activity | Started by |")
     lines.append("|--------|------|----------|-----------|")
     for i in tids:
@@ -121,11 +137,34 @@ for slug in order:
         star = "⭐ " if interest.get(i, 0) == 2 else ""
         att = " 📎" if t["attachment_count"] else ""
         cnt = f"[{t['count']} 💬]({t['first_url']})"
+        anc = anchors.get(i, {}).get(slug)
+        jump = (f" [↳ #{anc}](https://ts2068.groups.io/g/main/message/{anc})"
+                if anc and anc != t["first_num"] else "")
         starter = md_esc(t["participants"][0])[:24] if t["participants"] else ""
-        lines.append(f"| {star}{thread_cell(t)}{att} | {cnt} | {t['end'][:10]} | {starter} |")
+        lines.append(f"| {star}{thread_cell(t)}{jump}{att} | {cnt} | {t['end'][:10]} | {starter} |")
     with open(os.path.join(TDIR, f"{slug}.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines))
     written.append((slug, len(tids)))
+
+# ---- "Topics" footer appended to each thread detail page ----
+for i, t in enumerate(threads):
+    if not has_page(t):
+        continue
+    my = [s for s in order if i in slug_tids.get(s, ())]
+    if not my:
+        continue
+    fp = os.path.join(DOCS, "threads", "t", t["slug"] + ".md")
+    if not os.path.exists(fp):
+        continue
+    parts = []
+    for s in my:
+        anc = anchors.get(i, {}).get(s)
+        link = f"[{meta[s]['title']}](../../topics/{s}.md)"
+        if anc and anc != t["first_num"]:
+            link += f" ([↳ #{anc}](https://ts2068.groups.io/g/main/message/{anc}))"
+        parts.append(link)
+    with open(fp, "a", encoding="utf-8") as fh:
+        fh.write("\n\n## Indexed under\n\n" + " · ".join(parts) + "\n")
 
 # ---- topics index ----
 sections = []

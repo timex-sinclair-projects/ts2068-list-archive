@@ -29,3 +29,7 @@
 - [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/e1/e18f4266f74d6496df1e9d6c69457fac24b061c7.part) — application/octet-stream, 26 KB (msg [1897](https://ts2068.groups.io/g/main/message/1897))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

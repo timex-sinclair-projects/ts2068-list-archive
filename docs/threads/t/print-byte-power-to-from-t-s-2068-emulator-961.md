@@ -99,3 +99,7 @@
 - [Byte_Power_02_1988_TS_2068_Printed_with_ZEsarUX_9-2_for_Windows.txt](https://archive.org/download/ts2068-groupsio-attachments/97/97b171329e4276a85959bbb0f1d5ac08ffe4f385.txt) — text/plain, 36 KB (msg [1022](https://ts2068.groups.io/g/main/message/1022))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md)

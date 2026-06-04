@@ -13,3 +13,7 @@
 | [7761](https://ts2068.groups.io/g/main/message/7761) | Wed, 12 Feb 2025 | Ryan Gray | Re: [TS2068] RGB adapter audio |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

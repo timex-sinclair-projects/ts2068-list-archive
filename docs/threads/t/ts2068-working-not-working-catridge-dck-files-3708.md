@@ -35,3 +35,7 @@
 - [dck.rar](https://archive.org/download/ts2068-groupsio-attachments/22/227930e59c04b7e1c6ba70c546029aacb795f216.rar) — application/octet-stream, 110 KB (msg [3734](https://ts2068.groups.io/g/main/message/3734))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Repair & restoration](../../topics/repair.md)

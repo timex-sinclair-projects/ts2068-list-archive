@@ -26,3 +26,7 @@
 | [2389](https://ts2068.groups.io/g/main/message/2389) | Fri, 25 Nov 2022 | Ricardo Calcagno | Re: TS Pico interface |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

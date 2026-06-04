@@ -28,3 +28,7 @@
 - [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/6c/6c370ef9055c69829d0e3f34b65d08962628b945.ico) — application/octet-stream, 1 KB (msg [4628](https://ts2068.groups.io/g/main/message/4628))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

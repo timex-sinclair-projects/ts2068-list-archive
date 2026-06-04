@@ -21,3 +21,7 @@
 - [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/da/dae31a9a3cf0db461a36e8d678a8e269b83d710e.jpeg) — image/jpeg, 123 KB (msg [2764](https://ts2068.groups.io/g/main/message/2764))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

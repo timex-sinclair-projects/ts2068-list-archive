@@ -16,3 +16,7 @@
 | [2061](https://ts2068.groups.io/g/main/message/2061) | Sun, 02 Oct 2022 | exile_in_paradise | Re: [TS2068] From a parallel universe |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Other retro computers](../../topics/other-retro.md)

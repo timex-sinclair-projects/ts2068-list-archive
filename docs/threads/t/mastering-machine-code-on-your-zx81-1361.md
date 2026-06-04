@@ -12,3 +12,7 @@
 | [1362](https://ts2068.groups.io/g/main/message/1362) | Mon, 2 May 2022  | David Anderson | Re: [TS2068] Mastering Machine Code on Your ZX81 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)

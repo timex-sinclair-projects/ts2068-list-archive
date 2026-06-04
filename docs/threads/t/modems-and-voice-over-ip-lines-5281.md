@@ -116,3 +116,7 @@
 - [wifi_modem.zip](https://archive.org/download/ts2068-groupsio-attachments/33/33323c43db49312f7c87eed3ba8d7391b69aafd7.zip) — application/x-zip-compressed, 249 KB (msg [6308](https://ts2068.groups.io/g/main/message/6308))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Games](../../topics/games.md) ([↳ #6320](https://ts2068.groups.io/g/main/message/6320)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

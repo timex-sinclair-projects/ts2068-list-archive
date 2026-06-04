@@ -25,3 +25,7 @@
 - [TASWIDE.txt](https://archive.org/download/ts2068-groupsio-attachments/17/1702bc065860d0a11a54f19dc957bcad69b2c5fe.txt) — text/plain, 0 KB (msg [2563](https://ts2068.groups.io/g/main/message/2563))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md)

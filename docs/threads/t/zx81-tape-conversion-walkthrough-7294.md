@@ -14,3 +14,7 @@
 | [7302](https://ts2068.groups.io/g/main/message/7302) | Wed, 13 Nov 2024 | larry lorenson | Re: [TS2068] ZX81 tape conversion walkthrough |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

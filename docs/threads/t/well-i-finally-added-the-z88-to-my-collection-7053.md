@@ -54,3 +54,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/f6/f6890c98fd64ef01b7640a226da9ce5e6f1939cd.png) — image/png, 2731 KB (msg [7070](https://ts2068.groups.io/g/main/message/7070))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)

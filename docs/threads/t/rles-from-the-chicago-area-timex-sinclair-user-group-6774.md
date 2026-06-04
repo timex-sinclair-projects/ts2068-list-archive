@@ -83,3 +83,7 @@
 - [Venus_(TS2068)(Real_Hardware)(Re-Inverted_Grayscale)(Cropped).jpg](https://archive.org/download/ts2068-groupsio-attachments/6f/6f2120cbf27f04958ea6f825fb4179c80f563f7e.jpg) — image/jpeg, 2628 KB (msg [6811](https://ts2068.groups.io/g/main/message/6811))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

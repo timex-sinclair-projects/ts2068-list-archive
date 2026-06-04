@@ -52,3 +52,7 @@
 - [mceclip2.png](https://archive.org/download/ts2068-groupsio-attachments/e7/e752752326fecec7d408dc68ad20b83172381632.png) — image/png, 2198 KB (msg [8979](https://ts2068.groups.io/g/main/message/8979))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)

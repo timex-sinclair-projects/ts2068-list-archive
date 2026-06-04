@@ -34,3 +34,7 @@
 - [Lights_of_the_City_ZX81_SYNTAX_ZX80_Newsletter_Jan_1981_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/02/02143f421859402ca765cd92f2c719dfd04cda6a.png) — image/png, 9 KB (msg [219](https://ts2068.groups.io/g/main/message/219))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Joysticks & controllers](../../topics/joysticks.md) · [BASIC programming](../../topics/basic.md) ([↳ #215](https://ts2068.groups.io/g/main/message/215))

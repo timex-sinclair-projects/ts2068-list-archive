@@ -39,3 +39,7 @@
 - [tcw-2400-red_1200x628.jpg](https://archive.org/download/ts2068-groupsio-attachments/b8/b86034771153704a5e590dcd3b2eb024701b2343.jpg) — image/jpeg, 113 KB (msg [7879](https://ts2068.groups.io/g/main/message/7879))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Prototypes & rarities](../../topics/prototypes.md)

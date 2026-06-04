@@ -86,3 +86,7 @@
 - [TheCrown2068_levels1-3.tzx](https://archive.org/download/ts2068-groupsio-attachments/a1/a1b66093daff8c4856cd851a90b377632b2c6add.tzx) — application/x-spectrum-tzx, 57 KB (msg [5561](https://ts2068.groups.io/g/main/message/5561))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

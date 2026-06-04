@@ -32,3 +32,7 @@
 - [BB-1 for ZX81-TS1500 and BB-2068 conversion.pdf](https://archive.org/download/ts2068-groupsio-attachments/b2/b278d90c50e58b8b4870b9db91f187fc5bb9bc98.pdf) — application/pdf, 6712 KB (msg [6149](https://ts2068.groups.io/g/main/message/6149))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

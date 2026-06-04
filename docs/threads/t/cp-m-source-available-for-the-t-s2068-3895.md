@@ -26,3 +26,7 @@
 | [3928](https://ts2068.groups.io/g/main/message/3928) | Thu, 29 Jun 2023 | Joao Encarnado | Re: [TS2068] CP/M source available for the T/S2068?! |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [CP/M](../../topics/cpm.md)

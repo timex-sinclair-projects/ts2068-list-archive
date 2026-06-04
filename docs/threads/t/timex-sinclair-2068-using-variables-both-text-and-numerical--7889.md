@@ -14,3 +14,7 @@
 | [7911](https://ts2068.groups.io/g/main/message/7911) | Thu, 03 Apr 2025 | Ryan Gray | Re: Timex Sinclair 2068 - Using Variables both Text and Numerical - Guidance 90 93 222 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md)

@@ -21,3 +21,7 @@
 - [ts2068_firmware_27c156_27c128.zip](https://archive.org/download/ts2068-groupsio-attachments/78/782b72ea39782edaf86904cfd9cf4dbc5b64738d.zip) — application/x-zip-compressed, 37 KB (msg [1198](https://ts2068.groups.io/g/main/message/1198))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

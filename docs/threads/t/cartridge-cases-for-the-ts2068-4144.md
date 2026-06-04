@@ -45,3 +45,7 @@
 - [TC2068_cart.png](https://archive.org/download/ts2068-groupsio-attachments/1a/1a4374e20c2efaa9c1dee446180d306d0114a330.png) — image/png, 38 KB (msg [4197](https://ts2068.groups.io/g/main/message/4197))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -16,3 +16,7 @@
 | [2371](https://ts2068.groups.io/g/main/message/2371) | Sat, 19 Nov 2022 | Ricardo Calcagno | Re: New FPGA Board |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

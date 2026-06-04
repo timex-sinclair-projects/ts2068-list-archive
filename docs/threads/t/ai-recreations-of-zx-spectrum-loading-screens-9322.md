@@ -12,3 +12,7 @@
 | [9323](https://ts2068.groups.io/g/main/message/9323) | Tue, 28 Apr 2026 | Adam Trionfo | Re: [TS2068] AI recreations of ZX Spectrum loading screens |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

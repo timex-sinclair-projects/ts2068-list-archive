@@ -21,3 +21,7 @@
 - [PXL_20220321_221820766.jpg](https://archive.org/download/ts2068-groupsio-attachments/f5/f58e882e5caedf00f295a055d32e69599d6dc73d.jpg) — image/jpeg, 198 KB (msg [1074](https://ts2068.groups.io/g/main/message/1074))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Other retro computers](../../topics/other-retro.md)

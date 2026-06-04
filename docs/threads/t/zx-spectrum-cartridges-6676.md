@@ -15,3 +15,7 @@
 | [6819](https://ts2068.groups.io/g/main/message/6819) | Mon, 22 Jul 2024 | Joao Diogo Ramos | Re: [TS2068] ZX Spectrum Cartridges |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)

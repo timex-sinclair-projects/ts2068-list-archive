@@ -19,3 +19,7 @@
 - [20250823_143036.jpg](https://archive.org/download/ts2068-groupsio-attachments/0a/0ad82aa50175cf1db91901aec250068947def43e.jpg) — image/jpeg, 2280 KB (msg [8430](https://ts2068.groups.io/g/main/message/8430))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [User group meetings & events](../../topics/meetings.md)

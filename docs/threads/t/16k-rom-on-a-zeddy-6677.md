@@ -28,3 +28,7 @@
 - [32K_74HC251_WR.pdf](https://archive.org/download/ts2068-groupsio-attachments/39/3905a48f047a01f2c2e6f71fd8a17d0b17aa227c.pdf) — application/pdf, 1209 KB (msg [6686](https://ts2068.groups.io/g/main/message/6686))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

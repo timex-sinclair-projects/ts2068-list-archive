@@ -17,3 +17,7 @@
 | [1356](https://ts2068.groups.io/g/main/message/1356) | Sat, 30 Apr 2022 | David Anderson | Re: [TS2068] TS2068 FujiNet |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -31,3 +31,7 @@
 - [d34Pt9tCx7iWQXhc.png](https://archive.org/download/ts2068-groupsio-attachments/de/de15f5e06a62c965a0f4e2fbefd88bc7334c82db.png) — image/png, 26 KB (msg [3353](https://ts2068.groups.io/g/main/message/3353))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

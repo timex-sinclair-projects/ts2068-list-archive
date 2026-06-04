@@ -15,3 +15,7 @@
 | [5877](https://ts2068.groups.io/g/main/message/5877) | Mon, 5 Feb 2024  | Kevin | Re: [TS2068] Lattice of Coincidence |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

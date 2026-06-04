@@ -14,3 +14,7 @@
 | [7581](https://ts2068.groups.io/g/main/message/7581) | Wed, 22 Jan 2025 | SuperMikeNJ | Re: [TS2068] Another TS2090 Joystick up on eBay |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)

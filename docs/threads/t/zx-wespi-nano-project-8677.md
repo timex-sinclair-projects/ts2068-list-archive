@@ -19,3 +19,7 @@
 | [8755](https://ts2068.groups.io/g/main/message/8755) | Tue, 18 Nov 2025 | larry lorenson | ZX-Wespi-Nano project |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #8734](https://ts2068.groups.io/g/main/message/8734))

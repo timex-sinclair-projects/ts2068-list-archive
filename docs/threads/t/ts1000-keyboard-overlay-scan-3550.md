@@ -19,3 +19,7 @@
 - [Timex_1000_Keyboard_Overlay_02_(Back).jpg](https://archive.org/download/ts2068-groupsio-attachments/e4/e48320830fcc6970d385e08147d8b12530ba9f49.jpg) — image/jpeg, 1105 KB (msg [3550](https://ts2068.groups.io/g/main/message/3550))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md)

@@ -12,3 +12,7 @@
 | [491](https://ts2068.groups.io/g/main/message/491) | Tue, 30 Nov 2021 | David Anderson | Re: [TS2068] Exploring T/S 2068 Games in Publication Order...? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md)

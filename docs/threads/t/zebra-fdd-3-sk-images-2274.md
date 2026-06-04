@@ -85,3 +85,7 @@
 - [Q-Bert.tzx](https://archive.org/download/ts2068-groupsio-attachments/14/14ed7f40f1a75ce08994606611ca60c27d9be86b.tzx) — application/octet-stream, 16 KB (msg [2413](https://ts2068.groups.io/g/main/message/2413))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

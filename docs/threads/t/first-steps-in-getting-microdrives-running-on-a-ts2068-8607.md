@@ -63,3 +63,7 @@
 - [mceclip1.png](https://archive.org/download/ts2068-groupsio-attachments/ed/edde1c15d4bde09daf42ff363e21b778ce928387.png) — image/png, 88 KB (msg [8732](https://ts2068.groups.io/g/main/message/8732))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

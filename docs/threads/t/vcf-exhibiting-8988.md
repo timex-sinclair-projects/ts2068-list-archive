@@ -15,3 +15,7 @@
 | [8993](https://ts2068.groups.io/g/main/message/8993) | Tue, 20 Jan 2026 | Timothy Swenson | Re: [TS2068] VCF exhibiting |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)

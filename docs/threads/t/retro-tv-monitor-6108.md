@@ -27,3 +27,7 @@
 - [buttons.jpg](https://archive.org/download/ts2068-groupsio-attachments/bf/bf2a7ec9c33a669a97aeb561c5d223b435c4abdb.jpg) — image/jpeg, 50 KB (msg [6165](https://ts2068.groups.io/g/main/message/6165))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Other retro computers](../../topics/other-retro.md)

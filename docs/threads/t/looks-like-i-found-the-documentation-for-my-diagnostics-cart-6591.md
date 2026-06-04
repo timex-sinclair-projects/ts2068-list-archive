@@ -27,3 +27,7 @@
 - [Timex Sinclair Diagnostics Cartridge Paper Scans Part 1.pdf](https://archive.org/download/ts2068-groupsio-attachments/68/6892c02bbb59dda8af9bff04f2d33f75472a4cc6.pdf) — application/pdf, 45914 KB (msg [6593](https://ts2068.groups.io/g/main/message/6593))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Repair & restoration](../../topics/repair.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

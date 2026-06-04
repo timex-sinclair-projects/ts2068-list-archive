@@ -25,3 +25,7 @@
 - [Wiwo_Dido_and_the_Case_of_Mazeddy's_Castle_(2011)(Johan_Koelman)(ZX81)](https://archive.org/download/ts2068-groupsio-attachments/2f/2f63fcc5e2038e1928a46e40aa28b18f5c54a6b0.png) — image/png, 2074 KB (msg [6905](https://ts2068.groups.io/g/main/message/6905))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

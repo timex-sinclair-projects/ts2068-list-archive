@@ -42,3 +42,7 @@
 - [TS1000_RF_Output.jpg](https://archive.org/download/ts2068-groupsio-attachments/d0/d0c6fe430070bd49397e81e0aac6c8132c7cbf39.jpg) — image/jpeg, 184 KB (msg [2920](https://ts2068.groups.io/g/main/message/2920))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2919](https://ts2068.groups.io/g/main/message/2919)) · [Repair & restoration](../../topics/repair.md)

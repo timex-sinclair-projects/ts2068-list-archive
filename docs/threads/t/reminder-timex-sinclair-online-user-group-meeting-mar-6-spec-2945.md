@@ -13,3 +13,7 @@
 | [2961](https://ts2068.groups.io/g/main/message/2961) | Sun, 5 Mar 2023  | David Anderson | Reminder: Timex/Sinclair Online User Group Meeting Mar 6, Special guest George Grimm |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

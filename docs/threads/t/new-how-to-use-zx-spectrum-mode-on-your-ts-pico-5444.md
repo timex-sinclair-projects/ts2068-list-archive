@@ -18,3 +18,7 @@
 | [5510](https://ts2068.groups.io/g/main/message/5510) | Fri, 05 Jan 2024 | Ricardo Calcagno | Re: New: How to use ZX Spectrum mode on your TS-Pico |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

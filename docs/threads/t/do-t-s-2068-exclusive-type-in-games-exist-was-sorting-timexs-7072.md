@@ -26,3 +26,7 @@
 - [cropped-580px-Timex_Sinclair_1000_Top-180x180.jpg](https://archive.org/download/ts2068-groupsio-attachments/80/80c45d56edfc191aad35ea3bd870381806dd93b2.jpg) — image/jpeg, 6 KB (msg [7086](https://ts2068.groups.io/g/main/message/7086))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

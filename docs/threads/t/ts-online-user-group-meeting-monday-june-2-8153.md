@@ -22,3 +22,7 @@
 | [8319](https://ts2068.groups.io/g/main/message/8319) | Fri, 18 Jul 2025 | Christian Mann | Re: [TS2068] TS Online User Group Meeting Monday June 2 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md) ([↳ #8312](https://ts2068.groups.io/g/main/message/8312)) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #8281](https://ts2068.groups.io/g/main/message/8281))

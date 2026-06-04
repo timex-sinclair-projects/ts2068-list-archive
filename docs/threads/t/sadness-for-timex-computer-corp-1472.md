@@ -21,3 +21,7 @@
 | [1510](https://ts2068.groups.io/g/main/message/1510) | Mon, 23 May 2022 | Andrew Owen | Re: Sadness for Timex Computer Corp. |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -21,3 +21,7 @@
 | [6215](https://ts2068.groups.io/g/main/message/6215) | Wed, 28 Feb 2024 | joe.vandezande | Re: Topics for March 4 Zoom meeting |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) ([↳ #6194](https://ts2068.groups.io/g/main/message/6194)) · [Joysticks & controllers](../../topics/joysticks.md) ([↳ #6193](https://ts2068.groups.io/g/main/message/6193)) · [User group meetings & events](../../topics/meetings.md)

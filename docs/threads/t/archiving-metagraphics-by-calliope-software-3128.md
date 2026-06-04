@@ -84,3 +84,7 @@
 - [timeblasters_(Created_with_rem2bin).bin](https://archive.org/download/ts2068-groupsio-attachments/d8/d8510a22bbac8cfb935cb815445107bb2ae652ea.bin) — application/octet-stream, 3 KB (msg [3281](https://ts2068.groups.io/g/main/message/3281))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -16,3 +16,7 @@
 | [1621](https://ts2068.groups.io/g/main/message/1621) | Thu, 16 Jun 2022 | David Anderson | Re: [TS2068] Thought experiment - Interfacing a TS2040 Printer to something more modern? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

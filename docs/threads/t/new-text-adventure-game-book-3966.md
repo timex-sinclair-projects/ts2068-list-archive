@@ -52,3 +52,7 @@
 - [Death_Castle-Death_by_Crossbow_Bolt.png](https://archive.org/download/ts2068-groupsio-attachments/12/128ff78e3a159df335ba463876f5b2738fcaa6c2.png) — image/png, 21 KB (msg [4002](https://ts2068.groups.io/g/main/message/4002))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md)

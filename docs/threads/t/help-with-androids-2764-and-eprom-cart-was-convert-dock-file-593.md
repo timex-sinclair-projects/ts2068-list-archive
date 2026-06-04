@@ -40,3 +40,7 @@
 - [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/92/92281c13d1e6f4e9e6c2936c0ecb06d4879277cd.jpeg) — image/jpeg, 92 KB (msg [611](https://ts2068.groups.io/g/main/message/611))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

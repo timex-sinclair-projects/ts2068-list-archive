@@ -29,3 +29,7 @@
 - [1550.png](https://archive.org/download/ts2068-groupsio-attachments/d2/d2ac84007519a796abfc7d9c2a63ca076fd20047.png) — application/octet-stream, 76 KB (msg [4133](https://ts2068.groups.io/g/main/message/4133))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [For sale, wanted & collections](../../topics/marketplace.md)

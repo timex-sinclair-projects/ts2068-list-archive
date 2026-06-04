@@ -13,3 +13,7 @@
 | [471](https://ts2068.groups.io/g/main/message/471) | Thu, 11 Nov 2021 | David Anderson | Re: [TS2068] LIST user group newsletters? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Newsletters & documentation](../../topics/newsletters.md)

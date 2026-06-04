@@ -12,3 +12,7 @@
 | [7936](https://ts2068.groups.io/g/main/message/7936) | Sun, 6 Apr 2025  | Adam Trionfo | Re: [TS2068] Event: Timex Sinclair User Group Meeting (Sunday afternoon) - Sunday, April 1 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

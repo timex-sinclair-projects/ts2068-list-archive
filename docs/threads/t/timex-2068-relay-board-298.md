@@ -25,3 +25,7 @@
 - [relay circuit.gif](https://archive.org/download/ts2068-groupsio-attachments/ea/eac50f398d18653c4497a3a462368c11e5bed069.gif) — image/gif, 13 KB (msg [302](https://ts2068.groups.io/g/main/message/302))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md)

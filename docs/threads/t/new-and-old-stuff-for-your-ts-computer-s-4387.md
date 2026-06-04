@@ -16,3 +16,7 @@
 | [4394](https://ts2068.groups.io/g/main/message/4394) | Fri, 29 Sep 2023 | David Anderson | Re: [TS2068] New (and old) stuff for your TS computer(s) |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) · [For sale, wanted & collections](../../topics/marketplace.md)

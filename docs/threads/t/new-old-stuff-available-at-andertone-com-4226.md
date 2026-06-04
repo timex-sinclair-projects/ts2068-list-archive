@@ -14,3 +14,7 @@
 | [4229](https://ts2068.groups.io/g/main/message/4229) | Wed, 30 Aug 2023 | Floppy Days Podcast - Randy  | Re: [TS2068] New (old) stuff available at Andertone.com |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

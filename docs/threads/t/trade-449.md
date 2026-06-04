@@ -13,3 +13,7 @@
 | [458](https://ts2068.groups.io/g/main/message/458) | Wed, 10 Nov 2021 | Bobby Avi | Re: [TS2068] Trade |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [For sale, wanted & collections](../../topics/marketplace.md)

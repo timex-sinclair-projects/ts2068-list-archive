@@ -34,3 +34,7 @@
 - [tapToCartV3.zip](https://archive.org/download/ts2068-groupsio-attachments/73/734f7274593c7a3532563550b1ba89ab09b194ca.zip) — application/x-zip-compressed, 387 KB (msg [2282](https://ts2068.groups.io/g/main/message/2282))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

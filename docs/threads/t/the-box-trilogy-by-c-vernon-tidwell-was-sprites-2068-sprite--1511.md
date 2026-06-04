@@ -29,3 +29,7 @@
 - [The_Box_Trilogy_ML_Routine.png](https://archive.org/download/ts2068-groupsio-attachments/04/04cfe826be19d400c84f1087f917a0505ccba6f0.png) — image/png, 285 KB (msg [1517](https://ts2068.groups.io/g/main/message/1517))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)

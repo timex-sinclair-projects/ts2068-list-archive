@@ -19,3 +19,7 @@
 - [Outlook-mxgqsvi0.jpg](https://archive.org/download/ts2068-groupsio-attachments/cb/cb49b9ddc8ed98de66aea884310178860e0dca5b.jpg) — image/jpeg, 36 KB (msg [1380](https://ts2068.groups.io/g/main/message/1380))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md)

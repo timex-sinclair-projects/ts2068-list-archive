@@ -53,3 +53,7 @@
 - [inline.0.part](https://archive.org/download/ts2068-groupsio-attachments/62/62433b24ffa67ef7536b79762a5372709c077424.part) — image/png, 2778 KB (msg [6850](https://ts2068.groups.io/g/main/message/6850))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -47,3 +47,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/af/afb5182bcfcb0420f97b1e419a4561a3704cda2c.png) — image/png, 72 KB (msg [3850](https://ts2068.groups.io/g/main/message/3850))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Joysticks & controllers](../../topics/joysticks.md) ([↳ #3835](https://ts2068.groups.io/g/main/message/3835)) · [Hardware projects & new boards](../../topics/hardware-projects.md)

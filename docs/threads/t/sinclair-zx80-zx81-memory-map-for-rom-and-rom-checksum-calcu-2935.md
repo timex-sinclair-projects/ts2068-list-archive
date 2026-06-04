@@ -12,3 +12,7 @@
 | [2940](https://ts2068.groups.io/g/main/message/2940) | Tue, 28 Feb 2023 | David Anderson | Re: [TS2068] Sinclair ZX80/ZX81 Memory Map for ROM and ROM Checksum Calculator |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

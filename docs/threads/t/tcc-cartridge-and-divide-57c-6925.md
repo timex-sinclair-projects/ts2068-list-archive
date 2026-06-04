@@ -26,3 +26,7 @@
 - [IMG_2829.JPG](https://archive.org/download/ts2068-groupsio-attachments/01/017fe45864f270b42163bda0a6a71ef88e406d31.JPG) — image/jpeg, 2091 KB (msg [6926](https://ts2068.groups.io/g/main/message/6926))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

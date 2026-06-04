@@ -16,3 +16,7 @@
 | [3017](https://ts2068.groups.io/g/main/message/3017) | Mon, 20 Mar 2023 | David Anderson | Re: [TS2068] Timex/Sinclair Online User Group Meeting: Sunday, March 19 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)

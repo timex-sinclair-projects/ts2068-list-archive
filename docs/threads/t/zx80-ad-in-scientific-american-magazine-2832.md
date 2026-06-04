@@ -34,3 +34,7 @@
 - [Alien Invaders - Plus (16x20 Poster on Wall)(Cropped).jpg](https://archive.org/download/ts2068-groupsio-attachments/06/0668cf679047c57e4595346a04abfb1697400224.jpg) — image/jpeg, 191 KB (msg [2863](https://ts2068.groups.io/g/main/message/2863))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)

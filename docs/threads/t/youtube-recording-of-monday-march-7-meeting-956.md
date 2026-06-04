@@ -12,3 +12,7 @@
 | [992](https://ts2068.groups.io/g/main/message/992) | Fri, 11 Mar 2022 | Jimmy Ipock | Re: YouTube recording of Monday, March 7 meeting |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [User group meetings & events](../../topics/meetings.md)

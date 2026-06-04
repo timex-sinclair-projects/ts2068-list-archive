@@ -34,3 +34,7 @@
 - [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/bf/bf1fa08274bc0d6688f36b8c8dc0d98d10f730a3.jpeg) — image/jpeg, 115 KB (msg [7973](https://ts2068.groups.io/g/main/message/7973))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md)

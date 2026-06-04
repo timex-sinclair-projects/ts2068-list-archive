@@ -21,3 +21,7 @@
 - [tap2068Top.zip](https://archive.org/download/ts2068-groupsio-attachments/41/41b890e0608990135d2b397b2c9b1185e3d933fe.zip) — application/x-zip-compressed, 1079 KB (msg [4130](https://ts2068.groups.io/g/main/message/4130))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

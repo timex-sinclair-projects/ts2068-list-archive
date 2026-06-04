@@ -17,3 +17,7 @@
 | [3866](https://ts2068.groups.io/g/main/message/3866) | Wed, 21 Jun 2023 | Paul Anderson | Re: [TS2068] any T/S 2068's for sale? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [For sale, wanted & collections](../../topics/marketplace.md)

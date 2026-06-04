@@ -52,3 +52,7 @@
 - [Tomahawk.mp4](https://archive.org/download/ts2068-groupsio-attachments/e9/e90e8e53e7d0db2cb8dc48f6e9ea5f1fdd4315ea.mp4) — video/mp4, 8452 KB (msg [8826](https://ts2068.groups.io/g/main/message/8826))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #8852](https://ts2068.groups.io/g/main/message/8852))

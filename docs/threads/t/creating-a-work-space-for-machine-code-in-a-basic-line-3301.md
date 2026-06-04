@@ -34,3 +34,7 @@
 - [Mikies_Logo_25.jpg](https://archive.org/download/ts2068-groupsio-attachments/58/58e12005c412fa1a8d709c513f84ed37037f2148.jpg) — application/octet-stream, 10 KB (msg [3317](https://ts2068.groups.io/g/main/message/3317))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

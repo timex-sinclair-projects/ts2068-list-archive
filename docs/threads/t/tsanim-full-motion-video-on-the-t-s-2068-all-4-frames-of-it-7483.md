@@ -44,3 +44,7 @@
 - [tsanim-qui.asm](https://archive.org/download/ts2068-groupsio-attachments/b3/b3330dd84727725b2d361f00ddbb7fb2fa244e58.asm) — application/octet-stream, 5 KB (msg [7521](https://ts2068.groups.io/g/main/message/7521))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #7512](https://ts2068.groups.io/g/main/message/7512))

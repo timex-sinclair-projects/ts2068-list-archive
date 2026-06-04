@@ -18,3 +18,7 @@
 | [187](https://ts2068.groups.io/g/main/message/187) | Thu, 1 Jul 2021  | Edward Solly | Re: [TS2068] Ottawa-Hull usergroup newsletter indexed |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) ([↳ #151](https://ts2068.groups.io/g/main/message/151)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

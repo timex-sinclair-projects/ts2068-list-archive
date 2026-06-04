@@ -21,3 +21,7 @@
 - [Graph-All.tap](https://archive.org/download/ts2068-groupsio-attachments/bf/bfde1200cafd0260df700a23774ada21b6d025d1.tap) — application/x-spectrum-tap, 3 KB (msg [2462](https://ts2068.groups.io/g/main/message/2462))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

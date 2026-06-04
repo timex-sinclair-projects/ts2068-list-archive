@@ -29,3 +29,7 @@
 - [sphere.tap.zip](https://archive.org/download/ts2068-groupsio-attachments/88/8850a47f6e2a3150006ba1ba3e0acacf32baca41.zip) — application/octet-stream, 0 KB (msg [753](https://ts2068.groups.io/g/main/message/753))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

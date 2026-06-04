@@ -21,3 +21,7 @@
 | [9379](https://ts2068.groups.io/g/main/message/9379) ⚠️ | Fri, 15 May 2026 | Ricardo Calcagno | Re: SE Basic on Timex 2068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

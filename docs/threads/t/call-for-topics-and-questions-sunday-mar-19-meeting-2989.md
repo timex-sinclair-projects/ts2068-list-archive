@@ -14,3 +14,7 @@
 | [2997](https://ts2068.groups.io/g/main/message/2997) | Thu, 16 Mar 2023 | David Anderson | Re: [TS2068] Call for topics and questions: Sunday, Mar 19 meeting |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)

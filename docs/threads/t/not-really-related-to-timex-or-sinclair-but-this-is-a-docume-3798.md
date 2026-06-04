@@ -17,3 +17,7 @@
 | [3805](https://ts2068.groups.io/g/main/message/3805) | Fri, 16 Jun 2023 | Russ Perry Jr | Re: [TS2068] Not really related to Timex or Sinclair, but this is a documentary about the  |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Other retro computers](../../topics/other-retro.md)

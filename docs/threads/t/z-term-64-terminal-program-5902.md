@@ -22,3 +22,7 @@
 - [T-sHorizonsN17_(Zterm_64_Adon_Page_30).jpg](https://archive.org/download/ts2068-groupsio-attachments/fd/fd24b03affa0c612f57e10017c3bd35ecd5aa98a.jpg) — image/jpeg, 238 KB (msg [5902](https://ts2068.groups.io/g/main/message/5902))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Utilities & applications](../../topics/utilities.md)

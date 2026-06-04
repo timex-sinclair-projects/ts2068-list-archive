@@ -41,3 +41,7 @@
 - [Multi-Draw_2068_Data_File.tzx](https://archive.org/download/ts2068-groupsio-attachments/c1/c1ee3e18f182d20f14aca773d3c7f3a07baa5b2e.tzx) — application/octet-stream, 16 KB (msg [922](https://ts2068.groups.io/g/main/message/922))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Joysticks & controllers](../../topics/joysticks.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #927](https://ts2068.groups.io/g/main/message/927)) · [Books & manuals](../../topics/books.md)

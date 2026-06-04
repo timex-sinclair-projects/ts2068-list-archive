@@ -22,3 +22,7 @@
 - [sub_args.bas](https://archive.org/download/ts2068-groupsio-attachments/e4/e433478fa1c32c14542cc5213657e0973ab9762a.bas) — application/octet-stream, 2 KB (msg [8196](https://ts2068.groups.io/g/main/message/8196))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md)

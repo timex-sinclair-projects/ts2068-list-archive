@@ -12,3 +12,7 @@
 | [3108](https://ts2068.groups.io/g/main/message/3108) | Tue, 11 Apr 2023 | Adam Trionfo | Re: Choose One of Three BASIC Type-In Programs for Adam to Type into BASIC |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

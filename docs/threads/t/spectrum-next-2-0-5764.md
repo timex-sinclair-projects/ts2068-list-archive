@@ -40,3 +40,7 @@
 - [apple-touch-icon.png](https://archive.org/download/ts2068-groupsio-attachments/53/53d3152b96994eb82e5d57c16637ca536625a946.png) — image/png, 17 KB (msg [6018](https://ts2068.groups.io/g/main/message/6018))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5783](https://ts2068.groups.io/g/main/message/5783)) · [Books & manuals](../../topics/books.md)

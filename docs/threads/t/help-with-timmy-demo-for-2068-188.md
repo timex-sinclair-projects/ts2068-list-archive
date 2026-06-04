@@ -21,3 +21,7 @@
 | [413](https://ts2068.groups.io/g/main/message/413) | Wed, 27 Oct 2021 | Tygrys | Re: Help with Timmy Demo for 2068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

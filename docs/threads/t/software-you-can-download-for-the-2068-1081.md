@@ -15,3 +15,7 @@
 | [1162](https://ts2068.groups.io/g/main/message/1162) | Thu, 31 Mar 2022 | Adam Trionfo | Gulpman; was: Software you can download for the 2068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

@@ -17,3 +17,7 @@
 | [6540](https://ts2068.groups.io/g/main/message/6540) | Wed, 8 May 2024  | David Anderson | Re: [TS2068] spectrum EPROM |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

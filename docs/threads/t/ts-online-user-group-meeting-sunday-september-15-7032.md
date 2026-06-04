@@ -13,3 +13,7 @@
 | [7042](https://ts2068.groups.io/g/main/message/7042) | Mon, 16 Sep 2024 | Jack Boatwright | Re: [TS2068] TS Online User Group Meeting Sunday September 15 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

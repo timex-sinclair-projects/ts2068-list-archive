@@ -32,3 +32,7 @@
 - [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/3f/3f8d0808631225efbdc54f504685bb334b96f1c4.ico) — application/octet-stream, 3 KB (msg [4186](https://ts2068.groups.io/g/main/message/4186))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Repair & restoration](../../topics/repair.md)

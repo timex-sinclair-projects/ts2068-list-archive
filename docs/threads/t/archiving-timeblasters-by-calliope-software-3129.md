@@ -82,3 +82,7 @@
 - [Timeblasters_(1983)(Calliope  Software)(Green_Label)(Z80_Source_Code)](https://archive.org/download/ts2068-groupsio-attachments/96/96a3d7f2ab41fa0609ff539f1228ac7e109f92c0.txt) — text/plain, 86 KB (msg [3400](https://ts2068.groups.io/g/main/message/3400))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #3365](https://ts2068.groups.io/g/main/message/3365)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #3400](https://ts2068.groups.io/g/main/message/3400)) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -14,3 +14,7 @@
 | [6515](https://ts2068.groups.io/g/main/message/6515) | Sat, 27 Apr 2024 | Paul Holmgren | Re: :-( email access Buggered, messed up, a royal pain in the tushy |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

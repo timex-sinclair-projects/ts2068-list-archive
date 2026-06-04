@@ -24,3 +24,7 @@
 - [Byte-Back-BB-1-front-768x1024.jpg](https://archive.org/download/ts2068-groupsio-attachments/b9/b989d073e087ea2bdc02c1614f07221d03cccc8a.jpg) — image/jpeg, 164 KB (msg [4252](https://ts2068.groups.io/g/main/message/4252))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [For sale, wanted & collections](../../topics/marketplace.md)

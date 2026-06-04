@@ -14,3 +14,7 @@
 | [1756](https://ts2068.groups.io/g/main/message/1756) | Tue, 5 Jul 2022  | Adam Trionfo | Re: [TS2068] Recording of Sunday,June 26 meeting online |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

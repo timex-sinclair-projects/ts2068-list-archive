@@ -12,3 +12,7 @@
 | [3655](https://ts2068.groups.io/g/main/message/3655) | Sat, 27 May 2023 | Ryan Gray | Re: [TS2068] New books uploaded to archive.org |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

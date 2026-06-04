@@ -13,3 +13,7 @@
 | [9280](https://ts2068.groups.io/g/main/message/9280) | Fri, 17 Apr 2026 | Jon | Re: Dead Spider mod |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Repair & restoration](../../topics/repair.md)

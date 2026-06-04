@@ -15,3 +15,7 @@
 | [1627](https://ts2068.groups.io/g/main/message/1627) | Thu, 16 Jun 2022 | Adam Trionfo | Re: [TS2068] Pro/File 2068 Database Online? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md)

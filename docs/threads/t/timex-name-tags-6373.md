@@ -15,3 +15,7 @@
 | [6383](https://ts2068.groups.io/g/main/message/6383) | Tue, 19 Mar 2024 | Willie Jones | Re: [TS2068] Timex Name Tags |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

@@ -19,3 +19,7 @@
 - [ctmforcompuerist00unse_0025.jpg](https://archive.org/download/ts2068-groupsio-attachments/c6/c6b723a6136350c0c2febfe5c2686d261a6542f4.jpg) — image/jpeg, 620 KB (msg [7043](https://ts2068.groups.io/g/main/message/7043))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

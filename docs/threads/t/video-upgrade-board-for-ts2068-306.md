@@ -55,3 +55,7 @@
 - [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/57/57cecfb9a3f5ab9fcf6ed591f4f38679e7fd4466.part) — image/png, 987 KB (msg [364](https://ts2068.groups.io/g/main/message/364))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

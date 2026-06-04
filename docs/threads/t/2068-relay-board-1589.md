@@ -79,3 +79,7 @@
 - [20210205_154123.jpg](https://archive.org/download/ts2068-groupsio-attachments/19/19e88624c1eac0e3b4e24e4d9f461e6c82a5c300.jpg) — image/jpeg, 25 KB (msg [1749](https://ts2068.groups.io/g/main/message/1749))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #1708](https://ts2068.groups.io/g/main/message/1708))

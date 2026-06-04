@@ -23,3 +23,7 @@
 - [halley.tap](https://archive.org/download/ts2068-groupsio-attachments/28/28b72fbfd9d253a1ffc9a91b30884f4b1f8cdabc.tap) — application/x-spectrum-tap, 0 KB (msg [4161](https://ts2068.groups.io/g/main/message/4161))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) ([↳ #4161](https://ts2068.groups.io/g/main/message/4161)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #4174](https://ts2068.groups.io/g/main/message/4174)) · [User group meetings & events](../../topics/meetings.md)

@@ -13,3 +13,7 @@
 | [9093](https://ts2068.groups.io/g/main/message/9093) | Tue, 17 Mar 2026 | David Anderson | Re: [TS2068] Anyone in Florida near Redington Beach (33708) |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

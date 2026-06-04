@@ -23,3 +23,7 @@
 - [DANNY ROSS PRESS-4.png](https://archive.org/download/ts2068-groupsio-attachments/47/4736d629fc7994978afc51b5e46c4f61f7db9df5.png) — image/png, 1316 KB (msg [2629](https://ts2068.groups.io/g/main/message/2629))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

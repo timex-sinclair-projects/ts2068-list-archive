@@ -12,3 +12,7 @@
 | [3379](https://ts2068.groups.io/g/main/message/3379) | Wed, 3 May 2023  | David Anderson | Re: [TS2068] "Mathematically-Minded" Tape? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

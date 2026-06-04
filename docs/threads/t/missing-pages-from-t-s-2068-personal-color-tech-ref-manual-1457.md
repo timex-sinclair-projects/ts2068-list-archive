@@ -14,3 +14,7 @@
 | [1506](https://ts2068.groups.io/g/main/message/1506) | Sun, 22 May 2022 | David Anderson | Re: [TS2068] Sprites 2068 - Sprite Development and Handler Package |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Books & manuals](../../topics/books.md)

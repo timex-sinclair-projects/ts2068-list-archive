@@ -22,3 +22,7 @@
 - [mceclip0.png](https://archive.org/download/ts2068-groupsio-attachments/bc/bcc4d7789f33041c988961f80279104c1b3b0488.png) — image/png, 29 KB (msg [8991](https://ts2068.groups.io/g/main/message/8991))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md)

@@ -16,3 +16,7 @@
 | [239](https://ts2068.groups.io/g/main/message/239) | Thu, 8 Jul 2021  | Bobby Avi | Re: [TS2068] Just found the group |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #239](https://ts2068.groups.io/g/main/message/239))

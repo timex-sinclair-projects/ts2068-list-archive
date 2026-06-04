@@ -15,3 +15,7 @@
 | [1598](https://ts2068.groups.io/g/main/message/1598) | Tue, 14 Jun 2022 | David Anderson | Re: [TS2068] Tom Woods and the Astrocade? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md) · [Other retro computers](../../topics/other-retro.md)

@@ -49,3 +49,7 @@
 - [Adam_Phone_(2023_02_25)(David_Anderson)_Screenshot_01_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/e5/e5510470f1741b3508bb941831db5c49f91607c9.jpg) — image/jpeg, 815 KB (msg [2959](https://ts2068.groups.io/g/main/message/2959))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #2884](https://ts2068.groups.io/g/main/message/2884)) · [Utilities & applications](../../topics/utilities.md)

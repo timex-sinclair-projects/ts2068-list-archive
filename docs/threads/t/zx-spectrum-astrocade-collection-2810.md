@@ -21,3 +21,7 @@
 - [ZX_Spectrum_Astrocade_Collection_05.jpg](https://archive.org/download/ts2068-groupsio-attachments/58/58d7db2909b55b60a9e0141893b695c4dcf70638.jpg) — image/jpeg, 92 KB (msg [2810](https://ts2068.groups.io/g/main/message/2810))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)

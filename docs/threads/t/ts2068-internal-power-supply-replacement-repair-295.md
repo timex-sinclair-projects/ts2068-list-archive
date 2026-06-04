@@ -16,3 +16,7 @@
 | [352](https://ts2068.groups.io/g/main/message/352) | Thu, 2 Sep 2021  | Adam Trionfo | Re: [TS2068] TS2068 Internal Power Supply Replacement / Repair |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md)

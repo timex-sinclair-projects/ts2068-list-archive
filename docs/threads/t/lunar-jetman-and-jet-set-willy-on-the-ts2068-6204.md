@@ -14,3 +14,7 @@
 | [6208](https://ts2068.groups.io/g/main/message/6208) | Tue, 27 Feb 2024 | David Anderson | Re: [TS2068] Lunar Jetman and Jet Set Willy on the TS2068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

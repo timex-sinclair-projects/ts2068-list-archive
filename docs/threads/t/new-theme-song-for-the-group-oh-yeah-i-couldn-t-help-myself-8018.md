@@ -24,3 +24,7 @@
 - [Timex 2068 Dreams.mp4](https://archive.org/download/ts2068-groupsio-attachments/f5/f59e1531b71063193ef3139cb14d81b0a9927cb2.mp4) — video/mp4, 7303 KB (msg [8022](https://ts2068.groups.io/g/main/message/8022))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

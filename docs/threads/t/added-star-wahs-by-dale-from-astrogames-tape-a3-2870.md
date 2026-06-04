@@ -12,3 +12,7 @@
 | [2876](https://ts2068.groups.io/g/main/message/2876) | Thu, 23 Feb 2023 | Adam Trionfo | Re: [TS2068] Added "Star Wahs" by Dale from Astrogames' Tape A3. |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Other retro computers](../../topics/other-retro.md)

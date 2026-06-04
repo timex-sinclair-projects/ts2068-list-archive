@@ -25,3 +25,7 @@
 - [Novelty_Video_Art_TS_2068_BASIC_Screenshot_with_287.png](https://archive.org/download/ts2068-groupsio-attachments/08/08a688d506ac0c854acc9860e3699e7087481b8d.png) — image/png, 7 KB (msg [1975](https://ts2068.groups.io/g/main/message/1975))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

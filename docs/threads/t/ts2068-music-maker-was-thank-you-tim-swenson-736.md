@@ -62,3 +62,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/89/89b70bb3558a6a62f6267d8e838ecc6ddfc55072.png) — image/png, 9 KB (msg [948](https://ts2068.groups.io/g/main/message/948))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) ([↳ #941](https://ts2068.groups.io/g/main/message/941)) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)

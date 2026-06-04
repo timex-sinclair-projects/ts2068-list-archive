@@ -17,3 +17,7 @@
 | [1642](https://ts2068.groups.io/g/main/message/1642) | Sun, 19 Jun 2022 | David Anderson | Re: [TS2068] Zoom meeting |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

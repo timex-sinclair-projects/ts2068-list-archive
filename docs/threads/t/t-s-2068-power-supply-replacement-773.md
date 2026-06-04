@@ -74,3 +74,7 @@
 - [HPIM1809.JPG](https://archive.org/download/ts2068-groupsio-attachments/ca/ca52bf8ca607e63d74dfaf736f4dad084823c504.JPG) — image/jpeg, 1118 KB (msg [840](https://ts2068.groups.io/g/main/message/840))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

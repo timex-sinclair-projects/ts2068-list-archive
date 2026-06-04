@@ -19,3 +19,7 @@
 - [Video_Board_for_TS2068_(2023)(Jeff_Burrell)_07_(MScript_Letter)_Croppe](https://archive.org/download/ts2068-groupsio-attachments/97/97d2471a41e7cd207ca7387b176c7aa13b93208f.jpg) — image/jpeg, 663 KB (msg [4012](https://ts2068.groups.io/g/main/message/4012))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md)

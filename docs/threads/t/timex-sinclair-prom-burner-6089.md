@@ -30,3 +30,7 @@
 - [CTM PROM ARTICLES PART 4.pdf](https://archive.org/download/ts2068-groupsio-attachments/a5/a535fabece5140ef4649f09e4e3e3bd4c3c29166.pdf) — application/pdf, 7773 KB (msg [6139](https://ts2068.groups.io/g/main/message/6139))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -15,3 +15,7 @@
 | [8701](https://ts2068.groups.io/g/main/message/8701) | Thu, 30 Oct 2025 | Adam Trionfo | Re: [TS2068] Two-Person Timex User Group Meeting |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [User group meetings & events](../../topics/meetings.md)

@@ -22,3 +22,7 @@
 - [STARS_Screenshot_ZEsarUX_Emulation.png](https://archive.org/download/ts2068-groupsio-attachments/0b/0b34edf9dbd770902ced555b42a85bd8b7f1bd18.png) — image/png, 12 KB (msg [177](https://ts2068.groups.io/g/main/message/177))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md)

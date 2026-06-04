@@ -35,3 +35,7 @@
 - [screenshot.jpg](https://archive.org/download/ts2068-groupsio-attachments/04/043fdd6c904b7e67ff4f5cbe3f538384d762e3d9.jpg) — image/jpeg, 71 KB (msg [6409](https://ts2068.groups.io/g/main/message/6409))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

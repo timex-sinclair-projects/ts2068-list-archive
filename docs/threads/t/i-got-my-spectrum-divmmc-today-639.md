@@ -46,3 +46,7 @@
 - [Timex_Sinclair_2068_Power_Supply.jpg](https://archive.org/download/ts2068-groupsio-attachments/39/39fbaf7e1d0e830de42979321560a9a898d9c7c3.jpg) — image/jpeg, 142 KB (msg [697](https://ts2068.groups.io/g/main/message/697))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md) ([↳ #698](https://ts2068.groups.io/g/main/message/698)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

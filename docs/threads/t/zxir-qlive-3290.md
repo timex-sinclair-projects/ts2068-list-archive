@@ -14,3 +14,7 @@
 | [3293](https://ts2068.groups.io/g/main/message/3293) | Mon, 24 Apr 2023 | David Anderson | Re: [TS2068] ZXir QLive |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md)

@@ -35,3 +35,7 @@
 - [WinTZX_0-9a_Frogger2068.png](https://archive.org/download/ts2068-groupsio-attachments/39/39cbfe0da314e03b417bd5c19cc2399eb41626a1.png) — image/png, 69 KB (msg [2681](https://ts2068.groups.io/g/main/message/2681))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

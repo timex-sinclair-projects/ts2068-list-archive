@@ -39,3 +39,7 @@
 - [ZX_Spectrum_Keyboard_Stickers_Applied_4Keyboard_02_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/8c/8c83fa7bec3f0104eb021376eba92d45c01c3620.jpg) — image/jpeg, 876 KB (msg [1164](https://ts2068.groups.io/g/main/message/1164))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #79](https://ts2068.groups.io/g/main/message/79))

@@ -21,3 +21,7 @@
 - [jupiter.asm](https://archive.org/download/ts2068-groupsio-attachments/cf/cfc8accaa97b92026630c34afa7da0952a71b4c7.asm) — text/plain, 69 KB (msg [1257](https://ts2068.groups.io/g/main/message/1257))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

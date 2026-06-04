@@ -20,3 +20,7 @@
 - [Tear-Jerker_2000-Front_Label.jpg](https://archive.org/download/ts2068-groupsio-attachments/4b/4b3ca259946b554612dfb36ebe50b7564e13c5bb.jpg) — image/jpeg, 65 KB (msg [1173](https://ts2068.groups.io/g/main/message/1173))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Other retro computers](../../topics/other-retro.md)

@@ -20,3 +20,7 @@
 - [SponzyKBD_2.pdf](https://archive.org/download/ts2068-groupsio-attachments/9e/9e1d1b837dd77451a2ff106d36deb8711ff91624.pdf) — application/pdf, 63 KB (msg [9212](https://ts2068.groups.io/g/main/message/9212))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Tape, cassette & loading](../../topics/tape-loading.md)

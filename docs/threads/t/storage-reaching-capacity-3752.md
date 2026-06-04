@@ -25,3 +25,7 @@
 | [3887](https://ts2068.groups.io/g/main/message/3887) | Thu, 22 Jun 2023 | kevin.personal | Re: [TS2068] Storage reaching capacity |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md)

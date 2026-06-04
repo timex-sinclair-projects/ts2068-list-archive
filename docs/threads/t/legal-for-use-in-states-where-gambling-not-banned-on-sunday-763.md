@@ -17,3 +17,7 @@
 - [stud-poker.zip](https://archive.org/download/ts2068-groupsio-attachments/f8/f8d942793dc0ce2f82fa678282108728b2c86ecf.zip) — application/octet-stream, 8 KB (msg [763](https://ts2068.groups.io/g/main/message/763))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

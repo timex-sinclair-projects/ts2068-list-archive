@@ -20,3 +20,7 @@
 - [Tape_Recorder_and_Tapes_03_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/df/df555aae1bed7b2431a11fead538644a85da0fff.jpg) — image/jpeg, 207 KB (msg [1040](https://ts2068.groups.io/g/main/message/1040))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

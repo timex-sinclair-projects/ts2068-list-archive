@@ -64,3 +64,7 @@
 - [20220629_203509.jpg](https://archive.org/download/ts2068-groupsio-attachments/03/03716e252d43750f0fde2b457451cb0f4eebea8f.jpg) — image/jpeg, 1011 KB (msg [1714](https://ts2068.groups.io/g/main/message/1714))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #1693](https://ts2068.groups.io/g/main/message/1693)) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)

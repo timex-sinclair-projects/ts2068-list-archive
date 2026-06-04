@@ -20,3 +20,7 @@
 - [preview.png](https://archive.org/download/ts2068-groupsio-attachments/f7/f7d344c81426cd38f2cf99419b22ba7944656043.png) — image/png, 2 KB (msg [5200](https://ts2068.groups.io/g/main/message/5200))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

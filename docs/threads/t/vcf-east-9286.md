@@ -24,3 +24,7 @@
 - [IMG_3967.jpeg](https://archive.org/download/ts2068-groupsio-attachments/89/89c48d493b29cffa2763a1c1c9d3554ffb4c6cf4.jpeg) — image/jpeg, 2317 KB (msg [9287](https://ts2068.groups.io/g/main/message/9287))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

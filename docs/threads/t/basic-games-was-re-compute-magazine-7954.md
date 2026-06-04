@@ -14,3 +14,7 @@
 | [7963](https://ts2068.groups.io/g/main/message/7963) | Sat, 19 Apr 2025 | Floppy Days Podcast - Randy  | Re: [TS2068] BASIC Games; was: Re: Compute magazine |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [Other retro computers](../../topics/other-retro.md)

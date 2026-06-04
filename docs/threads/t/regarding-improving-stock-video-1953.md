@@ -67,3 +67,7 @@
 - [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/50/503e0c3d6f9f07ea188b0420ac4a1ccfb6b0bea6.part) — image/png, 54 KB (msg [2647](https://ts2068.groups.io/g/main/message/2647))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)

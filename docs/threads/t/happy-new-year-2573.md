@@ -30,3 +30,7 @@
 - [Timex_Zoom_Meeting_Ideas.png](https://archive.org/download/ts2068-groupsio-attachments/92/920c9f57e8dadc9c6d337b5b7a052eaabbc54e5f.png) — image/png, 44 KB (msg [2611](https://ts2068.groups.io/g/main/message/2611))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

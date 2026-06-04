@@ -38,3 +38,7 @@
 - [dummyfile.0.part](https://archive.org/download/ts2068-groupsio-attachments/82/828167149af36f7fe47049369fbe210ae6703a9c.part) — image/png, 985 KB (msg [5787](https://ts2068.groups.io/g/main/message/5787))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

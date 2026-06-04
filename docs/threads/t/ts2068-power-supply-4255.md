@@ -13,3 +13,7 @@
 | [4258](https://ts2068.groups.io/g/main/message/4258) | Sun, 10 Sep 2023 | Floppy Days Podcast - Randy  | Re: [TS2068] TS2068 power supply |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

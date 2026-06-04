@@ -161,3 +161,7 @@
 - [Outlook-gns0rza0.png](https://archive.org/download/ts2068-groupsio-attachments/3c/3c9dbb1a62af27943a0b95b5ffde1ca008479f8d.png) — image/png, 982 KB (msg [6033](https://ts2068.groups.io/g/main/message/6033))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [Other retro computers](../../topics/other-retro.md)

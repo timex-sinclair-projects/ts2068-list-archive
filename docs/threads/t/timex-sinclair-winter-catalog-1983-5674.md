@@ -19,3 +19,7 @@
 - [Timex Sinclair Winter Catalog 1983.pdf](https://archive.org/download/ts2068-groupsio-attachments/67/67469dee96a81bd326e93aadd21d69dce1654667.pdf) — application/pdf, 22897 KB (msg [5674](https://ts2068.groups.io/g/main/message/5674))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

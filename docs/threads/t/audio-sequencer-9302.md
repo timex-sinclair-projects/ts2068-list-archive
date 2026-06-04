@@ -29,3 +29,7 @@
 - [cropped-580px-Timex_Sinclair_1000_Top-300x300.jpg](https://archive.org/download/ts2068-groupsio-attachments/fe/fe391ed7d7662cb697c05f38378c2ac3e7cfccf8.jpg) — image/jpeg, 15 KB (msg [9304](https://ts2068.groups.io/g/main/message/9304))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

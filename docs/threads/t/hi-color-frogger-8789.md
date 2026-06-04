@@ -17,3 +17,7 @@
 | [8797](https://ts2068.groups.io/g/main/message/8797) | Sun, 30 Nov 2025 | Joao Encarnado | Re: [TS2068] Hi-Color Frogger? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md)

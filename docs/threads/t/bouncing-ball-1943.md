@@ -21,3 +21,7 @@
 - [Bouncing_Ball_with_Glass_Walls_The_RAMTOP_Feb_1987_Page_07_02_Cropped.](https://archive.org/download/ts2068-groupsio-attachments/dd/dd2fbea8d9269eddbd5bb2ae67e6b4e4c25c5262.jpg) — image/jpeg, 210 KB (msg [1957](https://ts2068.groups.io/g/main/message/1957))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -13,3 +13,7 @@
 | [1666](https://ts2068.groups.io/g/main/message/1666) | Fri, 24 Jun 2022 | David Anderson | Re: [TS2068] Meeting this Sunday, June 26th 2pm Eastern |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

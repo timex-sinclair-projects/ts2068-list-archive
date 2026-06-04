@@ -97,3 +97,7 @@
 - [inline.0.part](https://archive.org/download/ts2068-groupsio-attachments/47/47cdda8483ac7f0d540b25ba12c6e0122c6979cc.part) — image/png, 322 KB (msg [7768](https://ts2068.groups.io/g/main/message/7768))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #5493](https://ts2068.groups.io/g/main/message/5493))

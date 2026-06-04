@@ -22,3 +22,7 @@
 | [8255](https://ts2068.groups.io/g/main/message/8255) | Tue, 24 Jun 2025 | tuciacarvalho | Re: Emulators |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

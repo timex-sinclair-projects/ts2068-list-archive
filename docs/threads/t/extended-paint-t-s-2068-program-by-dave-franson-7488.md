@@ -15,3 +15,7 @@
 | [7636](https://ts2068.groups.io/g/main/message/7636) | Wed, 29 Jan 2025 | David Anderson | Re: [TS2068] "Extended Paint" T/S 2068 Program by Dave Franson |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)

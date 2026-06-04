@@ -22,3 +22,7 @@
 - [AndroidPhone_lDosBox_WarejevoTS2068-exe.jpg](https://archive.org/download/ts2068-groupsio-attachments/da/daa83cff2680866f8da47e20bb0111438335936d.jpg) — image/jpeg, 825 KB (msg [3147](https://ts2068.groups.io/g/main/message/3147))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Spectrum emulation & software](../../topics/spectrum-emulation.md)

@@ -16,3 +16,7 @@
 | [4353](https://ts2068.groups.io/g/main/message/4353) | Sun, 24 Sep 2023 | John Mobley | Re: Glenside Picnic/Gathering/Outing Sept 23 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

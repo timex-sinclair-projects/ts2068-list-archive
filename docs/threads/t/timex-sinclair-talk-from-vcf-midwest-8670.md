@@ -12,3 +12,7 @@
 | [8671](https://ts2068.groups.io/g/main/message/8671) | Thu, 23 Oct 2025 | Adam Trionfo | Re: [TS2068] Timex Sinclair talk from VCF Midwest |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

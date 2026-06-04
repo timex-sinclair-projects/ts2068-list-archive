@@ -68,3 +68,7 @@
 - [Koledy2023-2-lcd.png](https://archive.org/download/ts2068-groupsio-attachments/fe/fe5caa57e926cd13695debf4ea572b4b80760f16.png) — image/png, 10 KB (msg [5334](https://ts2068.groups.io/g/main/message/5334))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5283](https://ts2068.groups.io/g/main/message/5283))

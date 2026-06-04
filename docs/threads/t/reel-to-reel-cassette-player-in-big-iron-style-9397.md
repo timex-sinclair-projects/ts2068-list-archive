@@ -51,3 +51,7 @@
 - [Screenshot from 2026-06-01 07-32-27.png](https://archive.org/download/ts2068-groupsio-attachments/3d/3d8075514ecbf5703bd6053279fa34e39f1a5da6.png) — image/png, 111 KB (msg [9449](https://ts2068.groups.io/g/main/message/9449))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #9449](https://ts2068.groups.io/g/main/message/9449))

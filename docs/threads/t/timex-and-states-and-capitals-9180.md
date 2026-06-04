@@ -16,3 +16,7 @@
 | [9190](https://ts2068.groups.io/g/main/message/9190) | Fri, 3 Apr 2026  | Joao Diogo Ramos | Re: [TS2068] Timex and States and Capitals |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #9186](https://ts2068.groups.io/g/main/message/9186)) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

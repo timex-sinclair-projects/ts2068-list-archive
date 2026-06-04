@@ -48,3 +48,7 @@
 - [larken.pdf](https://archive.org/download/ts2068-groupsio-attachments/45/457413e3c1a3e6726549a0600de08cfcf0ce4bf6.pdf) — application/pdf, 1917 KB (msg [486](https://ts2068.groups.io/g/main/message/486))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

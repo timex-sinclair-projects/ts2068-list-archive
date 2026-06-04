@@ -15,3 +15,7 @@
 | [8195](https://ts2068.groups.io/g/main/message/8195) | Thu, 5 Jun 2025  | Joao Diogo Ramos | Re: [TS2068] Timex of Portugal ex-employees VI Meeting |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

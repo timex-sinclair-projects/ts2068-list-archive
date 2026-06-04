@@ -69,3 +69,7 @@
 - [TNG Intro.mp4](https://archive.org/download/ts2068-groupsio-attachments/da/dab327c32ad9d63b7aa06996f635f9ec1adc07dd.mp4) — video/mp4, 2893 KB (msg [4976](https://ts2068.groups.io/g/main/message/4976))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

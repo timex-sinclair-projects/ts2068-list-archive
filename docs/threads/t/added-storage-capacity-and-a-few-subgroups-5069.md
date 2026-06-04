@@ -16,3 +16,7 @@
 | [5104](https://ts2068.groups.io/g/main/message/5104) | Tue, 5 Dec 2023  | David Ellis | Re: [TS2068] Added storage capacity and a few subgroups |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Other retro computers](../../topics/other-retro.md)

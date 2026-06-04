@@ -25,3 +25,7 @@
 - [richard-mesic-receipt.jpeg](https://archive.org/download/ts2068-groupsio-attachments/e7/e76a944801f68177e20af09acb823e102d03e4ba.jpeg) — image/jpeg, 201 KB (msg [5187](https://ts2068.groups.io/g/main/message/5187))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) ([↳ #5188](https://ts2068.groups.io/g/main/message/5188)) · [For sale, wanted & collections](../../topics/marketplace.md)

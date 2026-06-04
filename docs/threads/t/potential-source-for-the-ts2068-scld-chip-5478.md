@@ -32,3 +32,7 @@
 - [Pages from CATS v4 n1 Apr 1986-2.jpg](https://archive.org/download/ts2068-groupsio-attachments/a5/a5208c5a7ed9f31a5b546e301728bd25560f1a19.jpg) — application/octet-stream, 112 KB (msg [5483](https://ts2068.groups.io/g/main/message/5483))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #5503](https://ts2068.groups.io/g/main/message/5503))

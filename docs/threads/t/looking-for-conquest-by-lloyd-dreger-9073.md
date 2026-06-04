@@ -17,3 +17,7 @@
 - [SCR-20260312-jmut.png](https://archive.org/download/ts2068-groupsio-attachments/ad/ad33d8e1f853e5fa0de952aed7c44faad71fa49f.png) — image/png, 461 KB (msg [9073](https://ts2068.groups.io/g/main/message/9073))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

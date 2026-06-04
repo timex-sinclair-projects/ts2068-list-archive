@@ -26,3 +26,7 @@
 - [Ryan_Gray's_Timex_Character_Cheatsheets_in_Sheet_Protectors_Cropped.jp](https://archive.org/download/ts2068-groupsio-attachments/91/915b0c3067ac83d4447354db8561ae23d3c233ff.jpg) — image/jpeg, 413 KB (msg [2811](https://ts2068.groups.io/g/main/message/2811))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Books & manuals](../../topics/books.md)

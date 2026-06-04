@@ -15,3 +15,7 @@
 | [8058](https://ts2068.groups.io/g/main/message/8058) | Sat, 17 May 2025 | Adam Trionfo | Re: [TS2068] ABQ computer group |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

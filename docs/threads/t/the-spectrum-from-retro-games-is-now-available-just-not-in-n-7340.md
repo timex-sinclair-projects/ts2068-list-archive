@@ -81,3 +81,7 @@
 - [inline.0.part](https://archive.org/download/ts2068-groupsio-attachments/e0/e0c28f931b8fc9a266ee791e1e851ab3eb5a27c0.part) — image/png, 1714 KB (msg [7460](https://ts2068.groups.io/g/main/message/7460))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)

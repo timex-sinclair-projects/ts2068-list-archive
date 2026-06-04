@@ -28,3 +28,7 @@
 - [Elite-Three_Games_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/a2/a24b732dc0033d9542a0f39c16e42df9b81da7eb.jpg) — image/jpeg, 219 KB (msg [835](https://ts2068.groups.io/g/main/message/835))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

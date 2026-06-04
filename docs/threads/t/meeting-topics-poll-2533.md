@@ -12,3 +12,7 @@
 | [2534](https://ts2068.groups.io/g/main/message/2534) | Thu, 22 Dec 2022 | Adam Trionfo | Re: [TS2068] Meeting topics poll |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

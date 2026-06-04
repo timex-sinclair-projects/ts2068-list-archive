@@ -12,3 +12,7 @@
 | [332](https://ts2068.groups.io/g/main/message/332) | Tue, 24 Aug 2021 | Eduardo Fuentes | Re: Getting the BRIGHT signal |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

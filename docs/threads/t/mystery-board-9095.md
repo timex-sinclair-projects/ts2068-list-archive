@@ -22,3 +22,7 @@
 - [SlowModeBoardTop.png](https://archive.org/download/ts2068-groupsio-attachments/ad/adb289f0a329c634a6ac261d12c28eb2d7ef23be.png) — image/png, 346 KB (msg [9096](https://ts2068.groups.io/g/main/message/9096))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -31,3 +31,7 @@
 - [dock.jpg](https://archive.org/download/ts2068-groupsio-attachments/1b/1b72b17309eae62d0049ee99b2b066d08e782581.jpg) — image/jpeg, 43 KB (msg [4974](https://ts2068.groups.io/g/main/message/4974))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -13,3 +13,7 @@
 | [8534](https://ts2068.groups.io/g/main/message/8534) | Mon, 22 Sep 2025 | Peter BetBasoo | Re: [TS2068] Ryan Thermal paper |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md)

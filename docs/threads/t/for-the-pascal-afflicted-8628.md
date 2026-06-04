@@ -13,3 +13,7 @@
 | [8635](https://ts2068.groups.io/g/main/message/8635) | Tue, 21 Oct 2025 | Ricardo Calcagno | Re: For the PASCAL afflicted |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Other retro computers](../../topics/other-retro.md)

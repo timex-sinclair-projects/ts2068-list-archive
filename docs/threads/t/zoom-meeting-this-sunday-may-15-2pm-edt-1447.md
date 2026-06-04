@@ -25,3 +25,7 @@
 - [zxkeyboard.jpeg](https://archive.org/download/ts2068-groupsio-attachments/53/538f1465a069f55d570d63c6ededcd788b9185f6.jpeg) — image/jpeg, 52 KB (msg [1449](https://ts2068.groups.io/g/main/message/1449))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

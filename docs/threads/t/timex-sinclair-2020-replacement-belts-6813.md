@@ -13,3 +13,7 @@
 | [6815](https://ts2068.groups.io/g/main/message/6815) | Sun, 21 Jul 2024 | Patrick Leclerc | Re: [TS2068] Timex Sinclair 2020 replacement belts |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Repair & restoration](../../topics/repair.md)

@@ -15,3 +15,7 @@
 | [2808](https://ts2068.groups.io/g/main/message/2808) | Tue, 7 Feb 2023  | David Anderson | Re: [TS2068] TS 2068 Disassembly book archive.org link and saving programs without physica |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Books & manuals](../../topics/books.md)

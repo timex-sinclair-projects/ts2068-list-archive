@@ -13,3 +13,7 @@
 | [2809](https://ts2068.groups.io/g/main/message/2809) | Wed, 8 Feb 2023  | Adam Trionfo | Re: [TS2068] A history of Timex in Portugal |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

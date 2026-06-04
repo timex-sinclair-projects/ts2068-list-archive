@@ -15,3 +15,7 @@
 | [8005](https://ts2068.groups.io/g/main/message/8005) | Fri, 2 May 2025  | Ryan Gray | Re: [TS2068] Flyer/brochure for VCF Midwest |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

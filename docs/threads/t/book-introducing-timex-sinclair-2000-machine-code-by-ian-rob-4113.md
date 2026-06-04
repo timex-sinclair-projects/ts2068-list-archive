@@ -14,3 +14,7 @@
 | [4116](https://ts2068.groups.io/g/main/message/4116) | Sun, 13 Aug 2023 | David Anderson | Re: [TS2068] Book "Introducing Timex Sinclair 2000 Machine Code" by Ian Robertson Sinclair |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)

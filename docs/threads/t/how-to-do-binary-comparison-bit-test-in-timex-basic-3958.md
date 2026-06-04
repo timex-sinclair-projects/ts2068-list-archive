@@ -39,3 +39,7 @@
 - [and_or.tap](https://archive.org/download/ts2068-groupsio-attachments/0b/0bf3d7500df639fa27fa22debdb0f9b2afc4f190.tap) — application/x-spectrum-tap, 0 KB (msg [3979](https://ts2068.groups.io/g/main/message/3979))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

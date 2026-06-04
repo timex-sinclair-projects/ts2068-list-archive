@@ -17,3 +17,7 @@
 - [Outlook-crledrtr.jpg](https://archive.org/download/ts2068-groupsio-attachments/fe/fe9152a41e99099e2a62b4276c2d07c947e80ba4.jpg) — image/jpeg, 35 KB (msg [6374](https://ts2068.groups.io/g/main/message/6374))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

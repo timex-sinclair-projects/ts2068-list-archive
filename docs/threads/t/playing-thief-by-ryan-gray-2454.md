@@ -34,3 +34,7 @@
 - [Thief_Video_(2022_12_14)_Screenshot_01.jpg](https://archive.org/download/ts2068-groupsio-attachments/10/109133a1e250d2caf13f30e6d1b4fa94ff678222.jpg) — image/jpeg, 401 KB (msg [2518](https://ts2068.groups.io/g/main/message/2518))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

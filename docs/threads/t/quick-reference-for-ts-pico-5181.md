@@ -27,3 +27,7 @@
 - [TSPico Quick Reference v1.1 by Randy Kindig.pdf](https://archive.org/download/ts2068-groupsio-attachments/b3/b323422a7df6d1904c7f91064b61bd0fcfc8d8ad.pdf) — application/pdf, 89 KB (msg [5209](https://ts2068.groups.io/g/main/message/5209))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Books & manuals](../../topics/books.md)

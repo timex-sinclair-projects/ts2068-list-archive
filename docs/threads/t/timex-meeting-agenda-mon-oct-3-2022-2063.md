@@ -15,3 +15,7 @@
 | [2067](https://ts2068.groups.io/g/main/message/2067) | Sun, 2 Oct 2022  | qwertyfan2000 | Re: [TS2068] Timex Meeting Agenda (Mon., Oct. 3, 2022)? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [User group meetings & events](../../topics/meetings.md)

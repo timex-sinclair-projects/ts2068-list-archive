@@ -41,3 +41,7 @@
 - [TCt29dgB0dkivBS-vj1Qb-gRCrsIczmnJ_4qLcWkKzmONvH5-n85zb7KmjCEELiuVY59CV](https://archive.org/download/ts2068-groupsio-attachments/a7/a70d17d0575e02814ddb9737251c353d4efa7a49.png) — image/png, 218 KB (msg [4991](https://ts2068.groups.io/g/main/message/4991))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

@@ -29,3 +29,7 @@
 - [Chroma-Soft.p](https://archive.org/download/ts2068-groupsio-attachments/07/0730a7366a6c40e65d785830f22958ec9732c000.p) — application/octet-stream, 14 KB (msg [6426](https://ts2068.groups.io/g/main/message/6426))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #6299](https://ts2068.groups.io/g/main/message/6299)) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [User group meetings & events](../../topics/meetings.md)

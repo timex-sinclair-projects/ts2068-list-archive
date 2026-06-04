@@ -84,3 +84,7 @@
 - [3D_Drawing_3.TAP](https://archive.org/download/ts2068-groupsio-attachments/c7/c7881e620e6c02c36df2ef76404bab2e2ab1919c.TAP) — application/octet-stream, 6 KB (msg [1548](https://ts2068.groups.io/g/main/message/1548))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #98](https://ts2068.groups.io/g/main/message/98)) · [Books & manuals](../../topics/books.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #1024](https://ts2068.groups.io/g/main/message/1024))

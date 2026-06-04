@@ -26,3 +26,7 @@
 - [ssrco,slim_fit_t_shirt,mens,101010:01c5ca27c6,front,square_product,600](https://archive.org/download/ts2068-groupsio-attachments/57/57182d5d92ac998eadca4c40a3568796a4739960.jpg) — application/octet-stream, 48 KB (msg [2953](https://ts2068.groups.io/g/main/message/2953))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

@@ -15,3 +15,7 @@
 | [6733](https://ts2068.groups.io/g/main/message/6733) | Sun, 7 Jul 2024  | David Anderson | Re: [TS2068] To David |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

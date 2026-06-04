@@ -71,3 +71,7 @@
 - [TC_3256-The_Timex_Proposal_in_the_World_of_Professional_Applications_(](https://archive.org/download/ts2068-groupsio-attachments/0f/0fba769187026f68b7700c10a8b6d0e593c07f4e.png) — image/png, 2317 KB (msg [5152](https://ts2068.groups.io/g/main/message/5152))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Prototypes & rarities](../../topics/prototypes.md) ([↳ #5108](https://ts2068.groups.io/g/main/message/5108)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Other retro computers](../../topics/other-retro.md)

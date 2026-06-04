@@ -80,3 +80,7 @@
 - [image_123650291.JPG](https://archive.org/download/ts2068-groupsio-attachments/3b/3b59800a997b73cfa1f3f88b5f7160d1ac5a8aba.JPG) — image/jpeg, 721 KB (msg [5907](https://ts2068.groups.io/g/main/message/5907))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [CP/M](../../topics/cpm.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

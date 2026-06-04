@@ -16,3 +16,7 @@
 | [3060](https://ts2068.groups.io/g/main/message/3060) | Tue, 4 Apr 2023  | Adam Trionfo | Re: [TS2068] Timex 1000 BASIC Type-In Help |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md)

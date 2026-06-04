@@ -31,3 +31,7 @@
 - [TS_Pico.jpg](https://archive.org/download/ts2068-groupsio-attachments/4b/4ba2737f53648b7659cf3f046e08f152ccbae46d.jpg) — image/jpeg, 90 KB (msg [5052](https://ts2068.groups.io/g/main/message/5052))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

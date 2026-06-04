@@ -29,3 +29,7 @@
 - [ISTUG_BBS_(TS2068)(Dumped_2022_by_Wllie)_05_Cropped.jpg](https://archive.org/download/ts2068-groupsio-attachments/cc/ccf855ee94b120954d4fb3e37ff7229dbe7a47b2.jpg) — image/jpeg, 270 KB (msg [1068](https://ts2068.groups.io/g/main/message/1068))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

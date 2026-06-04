@@ -19,3 +19,7 @@
 - [TS_Manual.jpg](https://archive.org/download/ts2068-groupsio-attachments/e6/e6a8799508601e2109a2987edc6991cf2fbd650b.jpg) — image/jpeg, 48 KB (msg [8951](https://ts2068.groups.io/g/main/message/8951))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Books & manuals](../../topics/books.md) · [For sale, wanted & collections](../../topics/marketplace.md)

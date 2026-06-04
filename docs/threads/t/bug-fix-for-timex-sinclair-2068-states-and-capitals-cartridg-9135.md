@@ -13,3 +13,7 @@
 | [9169](https://ts2068.groups.io/g/main/message/9169) | Thu, 2 Apr 2026  | Adam Trionfo | Re: [TS2068] Bug fix for Timex/Sinclair 2068 States and Capitals cartridge |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)

@@ -23,3 +23,7 @@
 - [image.png](https://archive.org/download/ts2068-groupsio-attachments/1b/1bba42b470f62dc3dff98039a1a0be1803c5613c.png) — image/png, 14 KB (msg [284](https://ts2068.groups.io/g/main/message/284))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #286](https://ts2068.groups.io/g/main/message/286)) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

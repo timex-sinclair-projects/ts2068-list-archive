@@ -29,3 +29,7 @@
 - [tapPgm.pdf](https://archive.org/download/ts2068-groupsio-attachments/aa/aa302ef853ac51621ffb29a590cee1a4f6c11808.pdf) — application/pdf, 47 KB (msg [3748](https://ts2068.groups.io/g/main/message/3748))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #3748](https://ts2068.groups.io/g/main/message/3748)) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

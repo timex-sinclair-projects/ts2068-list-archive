@@ -27,3 +27,7 @@
 - [2026_-_[03]_Mar_21_-_ABQ_Retro_Computers_(Brian)_16.jpeg](https://archive.org/download/ts2068-groupsio-attachments/f2/f231fb51a066486e5f55efc3f58ac07c84e838ce.jpeg) — image/jpeg, 760 KB (msg [9347](https://ts2068.groups.io/g/main/message/9347))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

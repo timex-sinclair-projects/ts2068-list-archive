@@ -141,3 +141,7 @@
 - [ts2068roms.zip](https://archive.org/download/ts2068-groupsio-attachments/d3/d3169b2bbc0b9b632912887becd50ec7e605fb18.zip) — application/octet-stream, 17 KB (msg [6506](https://ts2068.groups.io/g/main/message/6506))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -26,3 +26,7 @@
 - [JLO printer card.docx](https://archive.org/download/ts2068-groupsio-attachments/a1/a173a8ad96a2f3087ef1223bf369adad1ec6071c.docx) — application/vnd.openxmlformats-officedocument.wordprocessingml.document, 700 KB (msg [1941](https://ts2068.groups.io/g/main/message/1941))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #1941](https://ts2068.groups.io/g/main/message/1941)) · [Printers & plotters](../../topics/printers.md)

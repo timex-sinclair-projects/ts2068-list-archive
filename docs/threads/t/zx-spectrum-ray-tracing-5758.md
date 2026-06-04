@@ -20,3 +20,7 @@
 - [zx-rt-5.png](https://archive.org/download/ts2068-groupsio-attachments/d6/d6ac0c157f11dc2d4abfd87dd20edfa2d511c64a.png) — image/png, 29 KB (msg [5761](https://ts2068.groups.io/g/main/message/5761))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md)

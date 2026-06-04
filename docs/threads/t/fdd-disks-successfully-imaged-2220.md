@@ -20,3 +20,7 @@
 - [timex disk cleve pd.png](https://archive.org/download/ts2068-groupsio-attachments/74/74c7043e0dcd30c688a66e5e60f38debcf68c28f.png) — image/png, 3 KB (msg [2220](https://ts2068.groups.io/g/main/message/2220))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

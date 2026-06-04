@@ -17,3 +17,7 @@
 | [7450](https://ts2068.groups.io/g/main/message/7450) | Sun, 15 Dec 2024 | larry lorenson | Re: [TS2068] redesigned ts1510 clone |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

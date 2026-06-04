@@ -230,3 +230,7 @@
 - [IMG_20240112_144412.jpg](https://archive.org/download/ts2068-groupsio-attachments/eb/ebf48b0fc4d8fdfcde09a3604cf0bd7a26d861e7.jpg) — image/jpeg, 17 KB (msg [5602](https://ts2068.groups.io/g/main/message/5602))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5630](https://ts2068.groups.io/g/main/message/5630)) · [For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #4605](https://ts2068.groups.io/g/main/message/4605))

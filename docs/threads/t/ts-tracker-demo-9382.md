@@ -15,3 +15,7 @@
 | [9404](https://ts2068.groups.io/g/main/message/9404) | Wed, 20 May 2026 | David Anderson | Re: [TS2068] TS Tracker demo |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md)

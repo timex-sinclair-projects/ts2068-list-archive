@@ -15,3 +15,7 @@
 | [1964](https://ts2068.groups.io/g/main/message/1964) | Wed, 7 Sep 2022  | Timothy Swenson | Re: [TS2068] Darker printing on the 2040 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Newsletters & documentation](../../topics/newsletters.md)

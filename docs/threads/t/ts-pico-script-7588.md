@@ -17,3 +17,7 @@
 | [7609](https://ts2068.groups.io/g/main/message/7609) | Fri, 24 Jan 2025 | Jay Carlson | Re: [TS2068] TS Pico Script |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #7591](https://ts2068.groups.io/g/main/message/7591))

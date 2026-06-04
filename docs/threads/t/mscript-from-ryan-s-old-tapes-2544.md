@@ -21,3 +21,7 @@
 - [mscript.png](https://archive.org/download/ts2068-groupsio-attachments/ef/eff93af0a2b7da3dfbc12fa26638e359bba5bc5b.png) — image/png, 2 KB (msg [2544](https://ts2068.groups.io/g/main/message/2544))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

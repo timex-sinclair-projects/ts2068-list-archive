@@ -12,3 +12,7 @@
 | [4044](https://ts2068.groups.io/g/main/message/4044) | Sun, 23 Jul 2023 | David Anderson | Re: [TS2068] Print Factory for the 2068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md)

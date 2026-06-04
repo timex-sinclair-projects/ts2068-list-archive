@@ -22,3 +22,7 @@
 - [cropped-580px-Timex_Sinclair_1000_Top-300x300.jpg](https://archive.org/download/ts2068-groupsio-attachments/fe/fe391ed7d7662cb697c05f38378c2ac3e7cfccf8.jpg) — image/jpeg, 15 KB (msg [9223](https://ts2068.groups.io/g/main/message/9223))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

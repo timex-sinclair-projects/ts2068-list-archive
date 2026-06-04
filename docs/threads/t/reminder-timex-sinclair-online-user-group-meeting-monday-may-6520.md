@@ -18,3 +18,7 @@
 | [6614](https://ts2068.groups.io/g/main/message/6614) ⚠️ | Wed, 29 May 2024 | David Anderson | Reminder: Timex/Sinclair Online User Group Meeting Monday May 6 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

@@ -32,3 +32,7 @@
 - [TS1000 vs ZX81 membrane.jpg](https://archive.org/download/ts2068-groupsio-attachments/7f/7f59865ee0a14932b93c628802f3593f7d99dc4e.jpg) — image/jpeg, 69 KB (msg [1961](https://ts2068.groups.io/g/main/message/1961))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md) ([↳ #1993](https://ts2068.groups.io/g/main/message/1993)) · [Repair & restoration](../../topics/repair.md)

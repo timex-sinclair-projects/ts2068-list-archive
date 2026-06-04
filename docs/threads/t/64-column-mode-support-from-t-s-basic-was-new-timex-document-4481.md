@@ -76,3 +76,7 @@
 - [zebrasystems.jpeg](https://archive.org/download/ts2068-groupsio-attachments/0b/0bad05bd9af0443dfc81f4781d5817ff13df1c0b.jpeg) — image/jpeg, 8 KB (msg [5043](https://ts2068.groups.io/g/main/message/5043))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #5048](https://ts2068.groups.io/g/main/message/5048)) · [BASIC programming](../../topics/basic.md) ([↳ #5016](https://ts2068.groups.io/g/main/message/5016)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #5033](https://ts2068.groups.io/g/main/message/5033)) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)

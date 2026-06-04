@@ -25,3 +25,7 @@
 | [6348](https://ts2068.groups.io/g/main/message/6348) | Thu, 14 Mar 2024 | Ryan Gray | Re: [TS2068] New proud TS2068 owner (and unable to load a program) |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md)

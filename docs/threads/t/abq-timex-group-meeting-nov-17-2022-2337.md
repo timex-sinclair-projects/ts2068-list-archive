@@ -22,3 +22,7 @@
 - [Ryan_Timex_Collection_2022_11_18_09.jpg](https://archive.org/download/ts2068-groupsio-attachments/cd/cd50b2400aa8b9e68fc75b9c07fed603926beb8e.jpg) — image/jpeg, 2016 KB (msg [2337](https://ts2068.groups.io/g/main/message/2337))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

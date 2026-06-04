@@ -20,3 +20,7 @@
 - [Screenshot 2023-07-16 at 5.26.16 PM.png](https://archive.org/download/ts2068-groupsio-attachments/08/088c2578c4db562c65e6326bd4ad5fdc2f0315d5.png) — image/png, 18 KB (msg [4017](https://ts2068.groups.io/g/main/message/4017))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Utilities & applications](../../topics/utilities.md)

@@ -51,3 +51,7 @@
 - [IMG_1925.jpg](https://archive.org/download/ts2068-groupsio-attachments/d1/d127efe35151493a8a2933d48a1c82e71b36700a.jpg) — image/jpeg, 87 KB (msg [228](https://ts2068.groups.io/g/main/message/228))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)

@@ -16,3 +16,7 @@
 | [9425](https://ts2068.groups.io/g/main/message/9425) | Mon, 25 May 2026 | David Anderson | Re: [TS2068] VCF MW |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

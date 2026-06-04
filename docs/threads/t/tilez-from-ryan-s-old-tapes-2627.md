@@ -36,3 +36,7 @@
 - [dummyfile.1.part](https://archive.org/download/ts2068-groupsio-attachments/e4/e48e2bea2564940d84c1bbfc2598bfbea5b82ba3.part) — image/jpeg, 2270 KB (msg [3004](https://ts2068.groups.io/g/main/message/3004))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #3004](https://ts2068.groups.io/g/main/message/3004)) · [Repair & restoration](../../topics/repair.md) ([↳ #3007](https://ts2068.groups.io/g/main/message/3007)) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

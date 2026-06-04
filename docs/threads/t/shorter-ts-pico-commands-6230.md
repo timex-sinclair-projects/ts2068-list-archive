@@ -26,3 +26,7 @@
 | [6327](https://ts2068.groups.io/g/main/message/6327) | Tue, 12 Mar 2024 | Kevin | Re: [TS2068] Shorter TS Pico Commands |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [CP/M](../../topics/cpm.md) ([↳ #6277](https://ts2068.groups.io/g/main/message/6277))

@@ -60,3 +60,7 @@
 - [Rampager_(1983)(Calliope Software)(Ad_Sync_Jan-Feb_1984).png](https://archive.org/download/ts2068-groupsio-attachments/3c/3c52c24d04060031d223b0d3bb864fa84d7e66ce.png) — image/png, 354 KB (msg [3329](https://ts2068.groups.io/g/main/message/3329))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #3185](https://ts2068.groups.io/g/main/message/3185)) · [Utilities & applications](../../topics/utilities.md) ([↳ #3194](https://ts2068.groups.io/g/main/message/3194)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

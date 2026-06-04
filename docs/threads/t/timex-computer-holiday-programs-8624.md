@@ -21,3 +21,7 @@
 - [ZXComputing861200070.jpg](https://archive.org/download/ts2068-groupsio-attachments/fe/fe199844d2a39f6b9ed7d6105eb53f24c5881631.jpg) — image/jpeg, 209 KB (msg [8627](https://ts2068.groups.io/g/main/message/8627))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

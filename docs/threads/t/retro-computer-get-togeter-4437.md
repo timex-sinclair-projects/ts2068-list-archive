@@ -18,3 +18,7 @@
 - [TI_microprocessor.txt](https://archive.org/download/ts2068-groupsio-attachments/96/96e59b4d7a0491924037d43bf7f27eb5b9ffa131.txt) — text/plain, 15 KB (msg [4827](https://ts2068.groups.io/g/main/message/4827))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

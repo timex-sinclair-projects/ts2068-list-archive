@@ -16,3 +16,7 @@
 | [2610](https://ts2068.groups.io/g/main/message/2610) | Wed, 4 Jan 2023  | David Anderson | Re: [TS2068] Neat YouTube Video about early computer Emulation including the ZX81 / TS1000 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Other retro computers](../../topics/other-retro.md)

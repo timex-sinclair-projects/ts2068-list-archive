@@ -22,3 +22,7 @@
 | [9156](https://ts2068.groups.io/g/main/message/9156) | Tue, 31 Mar 2026 | John Mobley | Re: Raspberry Pi 4 Sinclair ZX81 Emulator |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

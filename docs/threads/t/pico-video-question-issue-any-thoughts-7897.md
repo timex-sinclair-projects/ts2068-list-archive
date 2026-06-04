@@ -22,3 +22,7 @@
 - [inline.2.part](https://archive.org/download/ts2068-groupsio-attachments/5b/5bcd199eb7d67aef7e03d63678443e72ef9444bb.part) — image/jpeg, 172 KB (msg [7897](https://ts2068.groups.io/g/main/message/7897))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

@@ -12,3 +12,7 @@
 | [7610](https://ts2068.groups.io/g/main/message/7610) | Fri, 24 Jan 2025 | RichJ | Re: [TS2068] A parts inventory program by Rich Jelen |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)

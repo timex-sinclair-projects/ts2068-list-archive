@@ -13,3 +13,7 @@
 | [728](https://ts2068.groups.io/g/main/message/728) | Tue, 8 Feb 2022  | David Anderson | Re: [TS2068] Home Console BASIC in Japan |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Other retro computers](../../topics/other-retro.md)

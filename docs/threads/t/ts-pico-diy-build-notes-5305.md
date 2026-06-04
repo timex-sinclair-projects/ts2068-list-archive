@@ -14,3 +14,7 @@
 | [5312](https://ts2068.groups.io/g/main/message/5312) | Fri, 22 Dec 2023 | Ricardo Calcagno | Re: TS-Pico DIY Build Notes |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md)

@@ -30,3 +30,7 @@
 - [banner3.tap](https://archive.org/download/ts2068-groupsio-attachments/bc/bcf498948badfc0fd01e7130e9c927aca3b08a88.tap) — application/x-spectrum-tap, 1 KB (msg [6136](https://ts2068.groups.io/g/main/message/6136))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

@@ -19,3 +19,7 @@
 | [534](https://ts2068.groups.io/g/main/message/534) | Thu, 9 Dec 2021  | Senen Rački | Re: [TS2068] T/S 2068 Meeting with Gary Grimes |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

@@ -17,3 +17,7 @@
 | [7123](https://ts2068.groups.io/g/main/message/7123) | Wed, 02 Oct 2024 | Thomas Hynes | Re: Out of Curiosity - TS 2068 Peripheral |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [For sale, wanted & collections](../../topics/marketplace.md)

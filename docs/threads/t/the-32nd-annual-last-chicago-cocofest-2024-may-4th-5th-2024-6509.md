@@ -12,3 +12,7 @@
 | [6532](https://ts2068.groups.io/g/main/message/6532) | Sun, 05 May 2024 | John Mobley | Re: The 32nd Annual "Last" Chicago CoCoFEST! 2024 (May 4th & 5th 2024) |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -71,3 +71,7 @@
 - [Larken RamDrive Schematic.pdf](https://archive.org/download/ts2068-groupsio-attachments/1e/1efba2a30a7ef23df09deccf487a6edf519e2132.pdf) — application/pdf, 250 KB (msg [1683](https://ts2068.groups.io/g/main/message/1683))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #1685](https://ts2068.groups.io/g/main/message/1685)) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #1533](https://ts2068.groups.io/g/main/message/1533))

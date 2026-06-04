@@ -14,3 +14,7 @@
 | [9014](https://ts2068.groups.io/g/main/message/9014) | Sat, 31 Jan 2026 | David Anderson | Re: Problems loading .tap on TSPico |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

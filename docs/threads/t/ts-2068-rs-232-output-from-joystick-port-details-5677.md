@@ -23,3 +23,7 @@
 - [rs232-zx128-2.png](https://archive.org/download/ts2068-groupsio-attachments/dd/dd1649ac3575f4653f87a09fc6cf6efe3279fcea.png) — image/png, 9 KB (msg [5682](https://ts2068.groups.io/g/main/message/5682))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

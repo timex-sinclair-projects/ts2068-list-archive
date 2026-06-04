@@ -89,3 +89,7 @@
 - [QF2_3.tap](https://archive.org/download/ts2068-groupsio-attachments/18/182cb0272c5426c3a9d1f5fcd7c340d0807a5abe.tap) — application/x-spectrum-tap, 14 KB (msg [2281](https://ts2068.groups.io/g/main/message/2281))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)

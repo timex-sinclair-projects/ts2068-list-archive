@@ -30,3 +30,7 @@
 - [VCF_Midwest_2025_05_Pizza_at_Lou_Malnati's_in_Chicago.jpg](https://archive.org/download/ts2068-groupsio-attachments/38/383b5d4b6dfeda8abe573e71c26c7f75322a383d.jpg) — image/jpeg, 4135 KB (msg [8528](https://ts2068.groups.io/g/main/message/8528))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

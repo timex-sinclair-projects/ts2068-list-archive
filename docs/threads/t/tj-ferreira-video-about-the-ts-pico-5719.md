@@ -12,3 +12,7 @@
 | [5720](https://ts2068.groups.io/g/main/message/5720) | Fri, 19 Jan 2024 | Greg Skuza | Re: [TS2068] TJ Ferreira video about the TS-Pico |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

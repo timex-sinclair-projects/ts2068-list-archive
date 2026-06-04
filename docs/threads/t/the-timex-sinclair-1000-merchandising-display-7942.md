@@ -29,3 +29,7 @@
 - [favicon.ico](https://archive.org/download/ts2068-groupsio-attachments/3a/3a4b4eb65fe110163a0968366e71b7832bc2e5c1.ico) — image/vnd.microsoft.icon, 1 KB (msg [7953](https://ts2068.groups.io/g/main/message/7953))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #7952](https://ts2068.groups.io/g/main/message/7952)) · [Newsletters & documentation](../../topics/newsletters.md)

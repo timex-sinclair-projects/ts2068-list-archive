@@ -12,3 +12,7 @@
 | [9377](https://ts2068.groups.io/g/main/message/9377) | Fri, 15 May 2026 | David Anderson | Re: [TS2068] Sunday's TS2068 Meeting |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

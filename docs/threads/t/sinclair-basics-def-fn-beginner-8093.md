@@ -32,3 +32,7 @@
 - [Sinclair.pdf](https://archive.org/download/ts2068-groupsio-attachments/ac/ac16c61350490057dc2ea1182d24bf72f39962c0.pdf) — application/pdf, 885 KB (msg [8096](https://ts2068.groups.io/g/main/message/8096))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #8096](https://ts2068.groups.io/g/main/message/8096))

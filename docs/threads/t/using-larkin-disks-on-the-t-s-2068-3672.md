@@ -53,3 +53,7 @@
 - [LARKEN DOS version L3F operating manual.htm](https://archive.org/download/ts2068-groupsio-attachments/a5/a5984d22a4f912df40755f2f25e70f04b2b537f4.htm) — text/html, 41 KB (msg [3695](https://ts2068.groups.io/g/main/message/3695))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Printers & plotters](../../topics/printers.md) ([↳ #3721](https://ts2068.groups.io/g/main/message/3721))

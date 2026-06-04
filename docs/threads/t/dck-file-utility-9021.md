@@ -13,3 +13,7 @@
 | [9026](https://ts2068.groups.io/g/main/message/9026) | Wed, 04 Feb 2026 | Ryan Gray | Re: .dck file utility |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

@@ -31,3 +31,7 @@
 - [packman_cart-English 27c128.bin](https://archive.org/download/ts2068-groupsio-attachments/34/343c8ae1c2f07c563f09d181c59439753407a9c6.bin) — application/macbinary, 16 KB (msg [638](https://ts2068.groups.io/g/main/message/638))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

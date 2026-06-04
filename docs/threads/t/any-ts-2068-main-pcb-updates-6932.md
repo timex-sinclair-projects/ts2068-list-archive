@@ -43,3 +43,7 @@
 - [TS2068_clone_draft.pdf](https://archive.org/download/ts2068-groupsio-attachments/32/320aead8e5528e7c1afd8e5a40d3e6d2ad3ac33e.pdf) — application/pdf, 561 KB (msg [6952](https://ts2068.groups.io/g/main/message/6952))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -31,3 +31,7 @@
 - [1K Galaxian Listing.jpg](https://archive.org/download/ts2068-groupsio-attachments/4c/4c109c15f61c91a9b9651f599b875a9e51bb0aae.jpg) — image/jpeg, 84 KB (msg [7035](https://ts2068.groups.io/g/main/message/7035))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -20,3 +20,7 @@
 - [Crazy_Climber_Custom_Controller_(Bally_Arcade)_01.png](https://archive.org/download/ts2068-groupsio-attachments/de/de1f311f405ba9414404a794d166435c25ae23a4.png) — image/png, 394 KB (msg [4040](https://ts2068.groups.io/g/main/message/4040))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Joysticks & controllers](../../topics/joysticks.md) · [Other retro computers](../../topics/other-retro.md)

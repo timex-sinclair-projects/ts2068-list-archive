@@ -13,3 +13,7 @@
 | [6723](https://ts2068.groups.io/g/main/message/6723) | Wed, 3 Jul 2024  | Carl Miles | Re: [TS2068] TC 2068 no bright black mod |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

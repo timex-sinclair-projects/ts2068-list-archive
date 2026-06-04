@@ -46,3 +46,7 @@
 - [Elite_on_TS2068_and_RGB_HDMI_monitor.jpg](https://archive.org/download/ts2068-groupsio-attachments/48/483fdbd193ac591c96b6723557d3d1df2285becb.jpg) — image/jpeg, 3968 KB (msg [4560](https://ts2068.groups.io/g/main/message/4560))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

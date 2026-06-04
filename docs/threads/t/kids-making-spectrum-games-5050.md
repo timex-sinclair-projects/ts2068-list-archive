@@ -25,3 +25,7 @@
 - [Bod_Run_Screenshot.png](https://archive.org/download/ts2068-groupsio-attachments/8d/8da35f4871300c26a8ce42e4d5cd436e085126c8.png) — image/png, 1332 KB (msg [5067](https://ts2068.groups.io/g/main/message/5067))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Games](../../topics/games.md)

@@ -29,3 +29,7 @@
 - [preview.png](https://archive.org/download/ts2068-groupsio-attachments/3b/3b6a756092b72ccdee6440511d12abdbf7d617c8.png) — image/png, 68 KB (msg [4799](https://ts2068.groups.io/g/main/message/4799))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -22,3 +22,7 @@
 - [tpi.tap](https://archive.org/download/ts2068-groupsio-attachments/42/42246ca62595f74d1dcf36c9d13ad9373e4b100a.tap) — application/x-spectrum-tap, 2 KB (msg [6976](https://ts2068.groups.io/g/main/message/6976))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

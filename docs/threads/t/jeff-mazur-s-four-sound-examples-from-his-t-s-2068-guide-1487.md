@@ -60,3 +60,7 @@
 - [Listing_7-5_Chord_Jeff_Mazur_Sound_Recording.mp3](https://archive.org/download/ts2068-groupsio-attachments/8a/8a110762ce287b829c0dc3a0e6c6d6dad1436215.mp3) — audio/mpeg, 41 KB (msg [1514](https://ts2068.groups.io/g/main/message/1514))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Books & manuals](../../topics/books.md)

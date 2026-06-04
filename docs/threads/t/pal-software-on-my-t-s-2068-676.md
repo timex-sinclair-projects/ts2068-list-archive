@@ -12,3 +12,7 @@
 | [677](https://ts2068.groups.io/g/main/message/677) | Sat, 22 Jan 2022 | David Anderson | Re: [TS2068] PAL Software on my T/S 2068 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

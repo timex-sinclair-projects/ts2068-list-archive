@@ -89,3 +89,7 @@
 | [1894](https://ts2068.groups.io/g/main/message/1894) | Thu, 25 Aug 2022 | François Lanciault | Re: [TS2068] Need Opinions |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

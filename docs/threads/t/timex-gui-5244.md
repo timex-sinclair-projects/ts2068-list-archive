@@ -21,3 +21,7 @@
 - [1920px-Atari_1040ST.jpg](https://archive.org/download/ts2068-groupsio-attachments/ca/ca90ae8ab7393e362ee019892f88951b0eca027b.jpg) — image/jpeg, 296 KB (msg [5249](https://ts2068.groups.io/g/main/message/5249))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

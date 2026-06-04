@@ -42,3 +42,7 @@
 - [Pages from 1995 Sencore Catalogue-2_Page_2.jpg](https://archive.org/download/ts2068-groupsio-attachments/5a/5a245828a8e46d7e88da1943c2a3d0a72b859399.jpg) — image/jpeg, 293 KB (msg [3514](https://ts2068.groups.io/g/main/message/3514))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

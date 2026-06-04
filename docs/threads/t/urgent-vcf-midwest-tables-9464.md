@@ -13,3 +13,7 @@
 | [9467](https://ts2068.groups.io/g/main/message/9467) | Wed, 3 Jun 2026  | David Anderson | Re: [TS2068] Urgent: VCF Midwest tables |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

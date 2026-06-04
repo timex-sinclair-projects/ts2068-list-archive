@@ -28,3 +28,7 @@
 - [TS1510.jpg](https://archive.org/download/ts2068-groupsio-attachments/02/02ae0fd5a026c9e96097be5c21ca46f1ac41de9a.jpg) — image/jpeg, 428 KB (msg [9407](https://ts2068.groups.io/g/main/message/9407))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [TS1510 cartridge interface](../../topics/ts1510.md) ([↳ #9405](https://ts2068.groups.io/g/main/message/9405)) · [RAM expansion & RAMdisk](../../topics/ram.md) · [User group meetings & events](../../topics/meetings.md)

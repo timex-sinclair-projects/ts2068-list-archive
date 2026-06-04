@@ -18,3 +18,7 @@
 - [cropped-ico-180x180.png](https://archive.org/download/ts2068-groupsio-attachments/65/65840db9580e66e0c611ff88fa2a042751e5dbdc.png) — image/png, 15 KB (msg [7049](https://ts2068.groups.io/g/main/message/7049))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md)

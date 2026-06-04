@@ -24,3 +24,7 @@
 - [Xmas Star 3.z81](https://archive.org/download/ts2068-groupsio-attachments/b6/b699464a96f37f2924bf904ee8ac0888e908fca8.z81) — application/octet-stream, 4 KB (msg [5231](https://ts2068.groups.io/g/main/message/5231))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

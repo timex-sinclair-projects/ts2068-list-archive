@@ -13,3 +13,7 @@
 | [8351](https://ts2068.groups.io/g/main/message/8351) | Fri, 25 Jul 2025 | Jim Lawson | Re: TS1000 expansion connector |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

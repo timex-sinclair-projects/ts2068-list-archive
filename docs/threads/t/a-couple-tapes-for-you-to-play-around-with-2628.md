@@ -33,3 +33,7 @@
 - [Saddle_Picture_TS2068_RGB_Monitor.jpg](https://archive.org/download/ts2068-groupsio-attachments/8d/8d2039cc2958f4850d5ab384ace5d47fafb2906f.jpg) — image/jpeg, 1906 KB (msg [2635](https://ts2068.groups.io/g/main/message/2635))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -12,3 +12,7 @@
 | [9009](https://ts2068.groups.io/g/main/message/9009) | Tue, 27 Jan 2026 | Christian Mann | Re: [TS2068] Event: Timex Sinclair User Group Meeting (First Monday) - Monday, February 2, |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

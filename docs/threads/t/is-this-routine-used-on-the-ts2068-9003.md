@@ -18,3 +18,7 @@
 - [mceclip0.png](https://archive.org/download/ts2068-groupsio-attachments/91/9109f0359dfae38a873a21093d221576d23508e8.png) — image/png, 100 KB (msg [9003](https://ts2068.groups.io/g/main/message/9003))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

@@ -31,3 +31,7 @@
 - [image (13).png](https://archive.org/download/ts2068-groupsio-attachments/96/967f5b3b33e67cd75ca3b9dc3e64f69f909d5fbc.png) — image/png, 1373 KB (msg [8702](https://ts2068.groups.io/g/main/message/8702))
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [For sale, wanted & collections](../../topics/marketplace.md)
