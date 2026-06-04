@@ -180,6 +180,7 @@ with open(os.path.join(DOCS, "index.md"), "w", encoding="utf-8") as fh:
 nav_years = "\n".join(f"      - '{y}': threads/{y}.md" for y in years)
 mkdocs = f"""site_name: Timex/Sinclair 2068 List Archive
 site_description: Searchable archive of the TS2068 groups.io community list
+site_url: https://factus10.github.io/ts2068-list-archive/
 theme:
   name: material
   features:
