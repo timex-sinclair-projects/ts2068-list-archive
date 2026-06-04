@@ -1,0 +1,21 @@
+# Thermal paper - is this any good?
+
+**2 messages** · 2023-09-13 → 2023-09-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4273)
+
+**Participants:** Senen Rački, Willie Jones
+
+**Attachments in thread:** 2
+
+## Messages
+
+| # | Date | From | Subject |
+|---|------|------|---------|
+| [4273](https://ts2068.groups.io/g/main/message/4273) | Wed, 13 Sep 2023 | Senen Rački | Thermal paper - is this any good? 📎2 |
+| [4274](https://ts2068.groups.io/g/main/message/4274) | Wed, 13 Sep 2023 | Willie Jones | Re: [TS2068] Thermal paper - is this any good? |
+
+## Attachments
+
+- [image0.jpeg](https://archive.org/download/ts2068-groupsio-attachments/a3/a3c2c5b5d9a7277a85f472484302e32dc4331b0c.jpeg) — image/jpeg, 87 KB (msg [4273](https://ts2068.groups.io/g/main/message/4273))
+- [image1.jpeg](https://archive.org/download/ts2068-groupsio-attachments/a1/a1bace70f7d9adbaeba1bef06701ef5beabc29ba.jpeg) — image/jpeg, 62 KB (msg [4273](https://ts2068.groups.io/g/main/message/4273))
+
+> ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

@@ -1,0 +1,20 @@
+# HOLY FRIPX
+
+**2 messages** · 2024-09-20 → 2024-09-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7048)
+
+**Participants:** Paul Holmgren, Joao Diogo Ramos
+
+**Attachments in thread:** 1
+
+## Messages
+
+| # | Date | From | Subject |
+|---|------|------|---------|
+| [7048](https://ts2068.groups.io/g/main/message/7048) | Fri, 20 Sep 2024 | Paul Holmgren | HOLY FRIPX |
+| [7049](https://ts2068.groups.io/g/main/message/7049) | Sat, 21 Sep 2024 | Joao Diogo Ramos | Re: [TS2068] HOLY FRIPX 📎1 |
+
+## Attachments
+
+- [cropped-ico-180x180.png](https://archive.org/download/ts2068-groupsio-attachments/65/65840db9580e66e0c611ff88fa2a042751e5dbdc.png) — image/png, 15 KB (msg [7049](https://ts2068.groups.io/g/main/message/7049))
+
+> ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

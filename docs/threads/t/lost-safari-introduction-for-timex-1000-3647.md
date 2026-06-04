@@ -1,0 +1,23 @@
+# Lost Safari Introduction for Timex 1000
+
+**5 messages** · 2023-05-27 → 2023-05-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3647)
+
+**Participants:** Adam Trionfo, David Anderson
+
+**Attachments in thread:** 1
+
+## Messages
+
+| # | Date | From | Subject |
+|---|------|------|---------|
+| [3647](https://ts2068.groups.io/g/main/message/3647) | Sat, 27 May 2023 | Adam Trionfo | Lost Safari Introduction for Timex 1000 |
+| [3648](https://ts2068.groups.io/g/main/message/3648) | Sat, 27 May 2023 | Adam Trionfo | Re: Lost Safari Introduction for Timex 1000 📎1 |
+| [3650](https://ts2068.groups.io/g/main/message/3650) | Sat, 27 May 2023 | David Anderson | Re: [TS2068] Lost Safari Introduction for Timex 1000 |
+| [3651](https://ts2068.groups.io/g/main/message/3651) | Sat, 27 May 2023 | Adam Trionfo | Edward Page Bio? was; Lost Safari Introduction for Timex 1000 |
+| [3652](https://ts2068.groups.io/g/main/message/3652) | Sat, 27 May 2023 | David Anderson | Re: [TS2068] Edward Page Bio? was; Lost Safari Introduction for Timex 1000 |
+
+## Attachments
+
+- [Lost_Safari_(1983)(Edward_Page)(Timex_1000)(Introduction)(Narration).m](https://archive.org/download/ts2068-groupsio-attachments/c0/c094d7b64792b2133df905795e19da128e7fc1a3.mp3) — audio/mpeg, 1532 KB (msg [3648](https://ts2068.groups.io/g/main/message/3648))
+
+> ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

@@ -1,0 +1,54 @@
+# Tape Programs on the TS Pico
+
+**34 messages** · 2025-12-13 → 2025-12-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8807)
+
+**Participants:** Paul Anderson, Ricardo Calcagno, David Anderson, Timothy Swenson, Carl Miles, AA
+
+**Attachments in thread:** 3
+
+## Messages
+
+| # | Date | From | Subject |
+|---|------|------|---------|
+| [8807](https://ts2068.groups.io/g/main/message/8807) | Sat, 13 Dec 2025 | Paul Anderson | Tape Programs on the TS Pico |
+| [8808](https://ts2068.groups.io/g/main/message/8808) | Sat, 13 Dec 2025 | Ricardo Calcagno | Re: Tape Programs on the TS Pico |
+| [8809](https://ts2068.groups.io/g/main/message/8809) | Sat, 13 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico 📎1 |
+| [8810](https://ts2068.groups.io/g/main/message/8810) | Sat, 13 Dec 2025 | Ricardo Calcagno | Re: Tape Programs on the TS Pico |
+| [8811](https://ts2068.groups.io/g/main/message/8811) | Sat, 13 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8812](https://ts2068.groups.io/g/main/message/8812) | Sat, 13 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8813](https://ts2068.groups.io/g/main/message/8813) | Sat, 13 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8814](https://ts2068.groups.io/g/main/message/8814) | Sat, 13 Dec 2025 | Ricardo Calcagno | Re: Tape Programs on the TS Pico |
+| [8815](https://ts2068.groups.io/g/main/message/8815) | Sat, 13 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8816](https://ts2068.groups.io/g/main/message/8816) | Sat, 13 Dec 2025 | Ricardo Calcagno | Re: Tape Programs on the TS Pico |
+| [8817](https://ts2068.groups.io/g/main/message/8817) | Sat, 13 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8818](https://ts2068.groups.io/g/main/message/8818) | Sat, 13 Dec 2025 | Ricardo Calcagno | Re: Tape Programs on the TS Pico |
+| [8819](https://ts2068.groups.io/g/main/message/8819) | Sat, 13 Dec 2025 | Timothy Swenson | Breakpoints in Hot-Z (Hi-Z) |
+| [8820](https://ts2068.groups.io/g/main/message/8820) | Sun, 14 Dec 2025 | David Anderson | Re: Tape Programs on the TS Pico |
+| [8821](https://ts2068.groups.io/g/main/message/8821) | Sun, 14 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8822](https://ts2068.groups.io/g/main/message/8822) | Sun, 14 Dec 2025 | David Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8823](https://ts2068.groups.io/g/main/message/8823) | Sun, 14 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8824](https://ts2068.groups.io/g/main/message/8824) | Mon, 15 Dec 2025 | Carl Miles | Re: [TS2068] Breakpoints in Hot-Z (Hi-Z) |
+| [8825](https://ts2068.groups.io/g/main/message/8825) | Mon, 15 Dec 2025 | Timothy Swenson | Re: [TS2068] Breakpoints in Hot-Z (Hi-Z) 📎1 |
+| [8826](https://ts2068.groups.io/g/main/message/8826) | Mon, 15 Dec 2025 | Ricardo Calcagno | Re: Tape Programs on the TS Pico 📎1 |
+| [8827](https://ts2068.groups.io/g/main/message/8827) | Mon, 15 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8828](https://ts2068.groups.io/g/main/message/8828) | Tue, 16 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8829](https://ts2068.groups.io/g/main/message/8829) | Tue, 16 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8830](https://ts2068.groups.io/g/main/message/8830) | Tue, 16 Dec 2025 | David Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8831](https://ts2068.groups.io/g/main/message/8831) | Tue, 16 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8832](https://ts2068.groups.io/g/main/message/8832) | Wed, 17 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8833](https://ts2068.groups.io/g/main/message/8833) | Wed, 17 Dec 2025 | Ricardo Calcagno | Re: Tape Programs on the TS Pico |
+| [8834](https://ts2068.groups.io/g/main/message/8834) | Wed, 17 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8835](https://ts2068.groups.io/g/main/message/8835) | Wed, 17 Dec 2025 | David Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8836](https://ts2068.groups.io/g/main/message/8836) | Wed, 17 Dec 2025 | Paul Anderson | Re: [TS2068] Tape Programs on the TS Pico |
+| [8841](https://ts2068.groups.io/g/main/message/8841) | Thu, 18 Dec 2025 | AA | Re: [TS2068] Tape Programs on the TS Pico |
+| [8843](https://ts2068.groups.io/g/main/message/8843) | Thu, 18 Dec 2025 | Ricardo Calcagno | Re: Tape Programs on the TS Pico |
+| [8852](https://ts2068.groups.io/g/main/message/8852) | Wed, 24 Dec 2025 | Carl Miles | Re: [TS2068] Breakpoints in Hot-Z (Hi-Z) |
+| [8857](https://ts2068.groups.io/g/main/message/8857) | Wed, 24 Dec 2025 | Timothy Swenson | Re: [TS2068] Breakpoints in Hot-Z (Hi-Z) |
+
+## Attachments
+
+- [Tomahawk.tap](https://archive.org/download/ts2068-groupsio-attachments/c8/c81a6db6e8d997c107de75dc6810f3fbd56d3be8.tap) — application/octet-stream, 42 KB (msg [8809](https://ts2068.groups.io/g/main/message/8809))
+- [HI-Z.P](https://archive.org/download/ts2068-groupsio-attachments/a9/a9ab7c9849fa1f199ce1b3b6e327ab23b47170f6.P) — text/x-pascal, 14 KB (msg [8825](https://ts2068.groups.io/g/main/message/8825))
+- [Tomahawk.mp4](https://archive.org/download/ts2068-groupsio-attachments/e9/e90e8e53e7d0db2cb8dc48f6e9ea5f1fdd4315ea.mp4) — video/mp4, 8452 KB (msg [8826](https://ts2068.groups.io/g/main/message/8826))
+
+> ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

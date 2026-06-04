@@ -1,0 +1,25 @@
+# T/S 2068 Review from
+
+**6 messages** · 2022-03-10 → 2022-03-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/965)
+
+**Participants:** Adam Trionfo, Carl Miles, David Anderson
+
+**Attachments in thread:** 2
+
+## Messages
+
+| # | Date | From | Subject |
+|---|------|------|---------|
+| [965](https://ts2068.groups.io/g/main/message/965) | Thu, 10 Mar 2022 | Adam Trionfo | T/S 2068 Review from 📎1 |
+| [967](https://ts2068.groups.io/g/main/message/967) | Thu, 10 Mar 2022 | David Anderson | Re: [TS2068] T/S 2068 Review from |
+| [969](https://ts2068.groups.io/g/main/message/969) | Thu, 10 Mar 2022 | Carl Miles | Re: [TS2068] T/S 2068 Review from 📎1 |
+| [970](https://ts2068.groups.io/g/main/message/970) | Thu, 10 Mar 2022 | Adam Trionfo | Re: [TS2068] T/S 2068 Review from |
+| [974](https://ts2068.groups.io/g/main/message/974) | Thu, 10 Mar 2022 | Adam Trionfo | Re: [TS2068] T/S 2068 Review from |
+| [976](https://ts2068.groups.io/g/main/message/976) | Thu, 10 Mar 2022 | Carl Miles | Re: [TS2068] T/S 2068 Review from |
+
+## Attachments
+
+- [Timex_2068_By_Sharon_Aker_Family_Computing_1984_02.pdf](https://archive.org/download/ts2068-groupsio-attachments/0f/0f7cb941ec574d93d31fba2823652b23468ba75d.pdf) — application/pdf, 1305 KB (msg [965](https://ts2068.groups.io/g/main/message/965))
+- [637A0AE066F74E728B8E98C2E87B6ED4.png](https://archive.org/download/ts2068-groupsio-attachments/b1/b1fba832427267b0dc1a3172407c765952a3cd9a.png) — image/png, 0 KB (msg [969](https://ts2068.groups.io/g/main/message/969))
+
+> ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

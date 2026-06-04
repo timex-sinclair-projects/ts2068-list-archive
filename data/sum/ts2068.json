@@ -1,0 +1,45 @@
+{
+  "summary_md": "The TS2068 board on groups.io is the central hub for the US Timex flagship, and over hundreds of messages the group has worked out the practical realities of owning, fixing, upgrading, and programming the machine. A recurring newcomer arc plays out repeatedly (\"Starting from Zero,\" \"New proud TS2068 owner\"): get a proper power supply, sort out video, and find a way to load software. The settled answers are well documented. The 2068 needs a **15V 1A supply with a tip-NEGATIVE 5.5/2.1mm barrel** (modern supplies are almost all tip-positive, so you snip and rewire the plug); Jameco #191652 is a known-good donor. Tape loading is notoriously fussy: max volume, mono cable, a real cassette deck (cheap modern recorders often can't drive the input), convert TAP/TZX to WAV first, and watch the border stripes to tune the level. Many members ultimately sidestep tape entirely with the **TS-Pico** SD-card interface (ts-pico.com), whose quirky LOAD/SAVE syntax (e.g. `LOAD \"tpi:dir\"`, not SAVE) is a recurring support topic answered directly by its author Ricardo Calcagno.\n\nVideo improvement is the other dominant theme. The consensus path is **David Anderson's RGB-to-HDMI board** (andertone.com) feeding a Sega-Genesis-style HDMI adapter, giving a \"crystal clear\" picture at the cost of the 8 half-bright colors (the intensity bit isn't available on the expansion bus). The Twister board bundles similar RGB out plus Spectrum compatibility. People also drive Commodore 1084/1080 monitors via a custom 9-pin DIN-to-DB9 cable. On 64-column/extended graphics: the SCLD provides the hardware natively (no cartridge required), but plain `OUT 255,62` just shows garbage RAM unless you run software written for it — OS-64 cartridge gives transparent 64-column BASIC, and Mscript/Tasword offer 64-column text.\n\nRepair and restoration are active and supported by knowledgeable members (Carl Miles, Jeff Burrell, Eduardo Fuentes). Standard diagnosis is the finger-temperature test to find a hot RAM chip (lower RAM faults are common; sockets on U6/U7/U12/U13 are typical fixes), and Print Free confirms full memory. Notably, the group's consensus is that the early-80s SAMYOUNG electrolytics generally do NOT need preemptive recapping (they predate the 1990s-2000s \"capacitor plague\"); check ESR rather than blindly replacing. Carl Miles and David document replacing the internal power circuitry with a cheap dual-output 5V/12V switching module. The TS2068's many factory bodge wires and weak power rails draw frequent complaints; sourcing the rare SCLD chip and a true diagnostic cartridge remain open problems.\n\nOn software and creativity, the machine runs much Spectrum BASIC software directly, and Slovak coder Stano Hrda contributed several native AY-sound demos auto-detecting US TS2068 vs Portuguese TC ports. Adam Trionfo and David Anderson have driven a large tape-preservation effort, digitizing user-group library tapes (CATS, Fort Worth) to WAV then TAP/TZX. Recurring practical findings: T/S 1000 BASIC programs mostly run on the 2068 (Ornstein's \"Firstloder\"/Upload 2000 helps convert); Zeus assembler and Hot Z are the period dev tools (François Lanciault even revived a Zeus-built Tetris); copy-protected Spectrum games like Elite (LensLock) resist loading on real hardware. Much of the community's heart is in the \"what if\" nostalgia threads and the bi-monthly Zoom meetings tied to David's timexsinclair.com archive.",
+  "key_threads": [
+    {
+      "num": 1382,
+      "title": "T/S 2068 Power Supply Replacement",
+      "why": "Establishes the canonical answer to the most common newcomer problem: 15V 1A tip-negative supply, Jameco #191652, snip-and-rewire the plug."
+    },
+    {
+      "num": 1437,
+      "title": "RGB Video Upgrade/Adapter for T/S 2068",
+      "why": "The reference thread for the standard video fix — David's RGB-to-HDMI board plus Sega adapter, with notes on driving Commodore monitors and the lost intensity bit."
+    },
+    {
+      "num": 734,
+      "title": "TS2068 Repairs Dec 2023 -- Ian's and Ryan's machines",
+      "why": "Carl Miles's detailed repair writeups model the group's troubleshooting approach (hot-chip diagnosis, socketing, bodge-wire cleanup) for dead 2068s."
+    },
+    {
+      "num": 619,
+      "title": "tsPico sd card saves",
+      "why": "Ricardo Calcagno walks a user through TS-Pico LOAD/SAVE syntax and SD-card formatting — the practical guide to the most popular modern storage solution."
+    },
+    {
+      "num": 1107,
+      "title": "Adventures in .tap and .tzx",
+      "why": "Captures the hard-won tape/TZX loading wisdom: convert to WAV, max volume/mono cable, square-wave settings, and why files fail on real hardware."
+    },
+    {
+      "num": 127,
+      "title": "TS 2068 Extended Video Display Option",
+      "why": "Clears up a perennially confused point: the SCLD does 64-column/extended graphics natively without a cartridge, but you need software (OS-64, Mscript, Tasword) to use it."
+    },
+    {
+      "num": 1270,
+      "title": "Demos for the TS2068 from Bratislava",
+      "why": "Stano Hrda's native AY demos with US/Portuguese port auto-detection — a standout example of new homebrew built specifically for the 2068."
+    },
+    {
+      "num": 16,
+      "title": "T/S 2068 Library Tape Archiving Process",
+      "why": "The flagship of the group's long-running preservation work — digitizing original user-group library tapes to WAV/TAP/TZX."
+    }
+  ]
+}

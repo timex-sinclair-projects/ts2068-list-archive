@@ -1,0 +1,20 @@
+# Anybody interested in Personal Printer Operating Manual?
+
+**2 messages** · 2026-04-10 → 2026-04-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9224)
+
+**Participants:** Jungle Jim, Floppy Days Podcast - Randy Kindig
+
+**Attachments in thread:** 1
+
+## Messages
+
+| # | Date | From | Subject |
+|---|------|------|---------|
+| [9224](https://ts2068.groups.io/g/main/message/9224) | Fri, 10 Apr 2026 | Jungle Jim | Anybody interested in Personal Printer Operating Manual? 📎1 |
+| [9225](https://ts2068.groups.io/g/main/message/9225) | Fri, 10 Apr 2026 | Floppy Days Podcast - Randy  | Re: [TS2068] Anybody interested in Personal Printer Operating Manual? |
+
+## Attachments
+
+- [20260410_152800.jpg](https://archive.org/download/ts2068-groupsio-attachments/2e/2e712279116c7abee79d321007b841984fa69889.jpg) — image/jpeg, 702 KB (msg [9224](https://ts2068.groups.io/g/main/message/9224))
+
+> ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

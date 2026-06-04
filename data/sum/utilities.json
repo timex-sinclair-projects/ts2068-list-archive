@@ -1,0 +1,45 @@
+{
+  "summary_md": "The bulk of the group's \"utilities\" discussion centers on the productivity and creative software that shipped for the Timex/Sinclair machines and the modern cross-platform tools used to archive, convert, and re-run it. Recurring questions are practical \"how do I load/use this?\" puzzles: how to run the **Speech Synthesizer (2068)** (you must load the speech library alongside the demo), how to use **Multi-Draw 2068** (joystick-driven, manual scanned by Richard Burt), how to load **Banner Designer** (the first line holds machine code, so `LIST 2` past it and load the autostarting copy), how to break out of **VU-File** to save to an SD card (you can't fully yet, a known TS-Pico limitation Ricardo Calcagno flagged), and how to use **Z-Term 64** (mount the OS-64 cartridge/DCK first). David Anderson's timexsinclair.com site is the consistent landing place for these programs, manuals, and downloads.\n\nA major, productive thread is the toolchain for moving BASIC between modern PCs and real/emulated hardware. **Ryan Gray** is the central figure here, actively maintaining **zmakebas** (fixing the TS2068 `ON ERR`/`ON ERR RESET` handling and adding the missing `DELETE` keyword) and patching the **Fuse-utilities `listbasic`** to correctly emit 2068 keywords with a `--timex`/`-t` flag and auto-detection. Jeff Kuhlmann (\"Jeff K\" / qwertyfan2000) pairs zmakebas with a custom DOS converter to produce AROS-compliant DCK cartridge files, and the group worked through TAP-format quirks (non-standard CODE headers, variable areas that break AROS conversion). Build/compile help also appears (zmakebas under Visual Studio fails; David's answer is to use Cygwin/gcc, not VC).\n\nImage and graphics conversion is the other heavily covered area. The consensus answer for \"display my own pictures on a 2068\" is to make a Spectrum SCREEN$ and use a spectrumizer-style converter — img2spec/solhsa's Spectrumizer, and especially **Anders Tornblad's web zx-spectrumizer**, which Ryan hacked to add a monochrome/dither option for printing 2040 calendars and David built into his own (Claude-assisted) WordPress image-converter tool. Extended-color-mode display is trickier: it needs OS-64/Zebra stack relocation and a small OUT/LOAD CODE loader stub. For viewing full-screen images, David's short `LOAD \"\" SCREEN$ : PAUSE 0` loop is the standard recipe, and tzxtools/RLE converters were used to recover CompuServe-era RLE pictures.\n\nArchiving and cataloging recur throughout: Adam Trionfo drives preservation of Calliope Software titles, Metagraphics, and others (uploading WAVs to archive.org, with TOSEC naming recommended), while David periodically archives batches (Sprites 2068, Tech-Draw, Bob Swoger's QED). David later built a database-generated software catalog of ~1,000 documented 2068 programs with AI-written descriptions. Notable named software includes **Pro/File 2068** (Tom Woods' database, which David still uses), Time Machine (= HiSoft BASIC), Musicola/TS Tracker for music, and Jay Carlson's BASIC renumber routine. Still-open or unresolved items: a true PD-software catalog from the era never existed (Rod Gowen's came closest), VU-File SD saving awaits a Pico update, and some titles (Yard Improvement Planner, Bob Mitchell's toolkit) remain unpreserved or possibly never released.",
+  "key_threads": [
+    {
+      "num": 8216,
+      "title": "Zmakebas fixed ON ERR and added DELETE",
+      "why": "Ryan Gray actively maintaining zmakebas with TS2068-specific fixes; this is the core tool for turning text BASIC into TAP/DCK files."
+    },
+    {
+      "num": 4895,
+      "title": "T/S 2068 Image Converter Utility?",
+      "why": "Establishes the standard answer for displaying your own images: make a Spectrum SCREEN$ via spectrumizer/img2spec tools, which work on the 2068."
+    },
+    {
+      "num": 4663,
+      "title": "Renumber Programs",
+      "why": "Jay Carlson posts a working BASIC renumbering listing, answering a perennial 'how do I renumber' need with the caveats about GOSUB targets."
+    },
+    {
+      "num": 6092,
+      "title": "How to Load Banner Designer?",
+      "why": "Ryan Gray's LIST-past-the-machine-code and autostart-copy explanation is the reusable technique for loading awkward multi-part TAP/TZX programs."
+    },
+    {
+      "num": 6774,
+      "title": "RLEs from the Chicago Area Timex Sinclair User Group",
+      "why": "Shows the archiving-plus-conversion workflow (tzxtools, RLE to PNG) and David's canonical LOAD \"\" SCREEN$ : PAUSE 0 slideshow loader."
+    },
+    {
+      "num": 8217,
+      "title": "Fuse Utilities: listbasic fixing 2068 keywords",
+      "why": "Companion fix to zmakebas for correctly listing 2068 BASIC tokens, with --timex auto-detection — completes the round-trip toolchain."
+    },
+    {
+      "num": 9144,
+      "title": "ROM patcher Python Script by Claude",
+      "why": "Ricardo Calcagno's AI-generated ROM/TAP-block patcher illustrates the group's modern utility-building workflow for TS-Pico development."
+    },
+    {
+      "num": 9137,
+      "title": "A work in progress software catalog",
+      "why": "David's database-driven catalog of ~1,000 documented 2068 programs is the closest thing to the long-wished-for PD software catalog."
+    }
+  ]
+}

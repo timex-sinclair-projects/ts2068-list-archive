@@ -1,0 +1,26 @@
+# VCF East
+
+**7 messages** · 2026-04-18 → 2026-04-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9286)
+
+**Participants:** SuperMikeNJ, David Anderson, Mark Scheck, waltermi@rogers.com, Adam Trionfo
+
+**Attachments in thread:** 2
+
+## Messages
+
+| # | Date | From | Subject |
+|---|------|------|---------|
+| [9286](https://ts2068.groups.io/g/main/message/9286) | Sat, 18 Apr 2026 | SuperMikeNJ | VCF East |
+| [9287](https://ts2068.groups.io/g/main/message/9287) | Sat, 18 Apr 2026 | SuperMikeNJ | VCF East 📎2 |
+| [9288](https://ts2068.groups.io/g/main/message/9288) | Sat, 18 Apr 2026 | Mark Scheck | Re: [TS2068] VCF East |
+| [9298](https://ts2068.groups.io/g/main/message/9298) | Tue, 21 Apr 2026 | waltermi@rogers.com | Re: [TS2068] VCF East |
+| [9299](https://ts2068.groups.io/g/main/message/9299) | Tue, 21 Apr 2026 | David Anderson | Re: VCF East |
+| [9300](https://ts2068.groups.io/g/main/message/9300) | Tue, 21 Apr 2026 | Adam Trionfo | Re: [TS2068] VCF East |
+| [9301](https://ts2068.groups.io/g/main/message/9301) | Tue, 21 Apr 2026 | David Anderson | Re: [TS2068] VCF East |
+
+## Attachments
+
+- [IMG_3968.jpeg](https://archive.org/download/ts2068-groupsio-attachments/2b/2b7f38b61842122a93dd0d77f1c71c9bb5780ab2.jpeg) — image/jpeg, 2621 KB (msg [9287](https://ts2068.groups.io/g/main/message/9287))
+- [IMG_3967.jpeg](https://archive.org/download/ts2068-groupsio-attachments/89/89c48d493b29cffa2763a1c1c9d3554ffb4c6cf4.jpeg) — image/jpeg, 2317 KB (msg [9287](https://ts2068.groups.io/g/main/message/9287))
+
+> ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

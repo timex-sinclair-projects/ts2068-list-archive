@@ -1,0 +1,45 @@
+{
+  "summary_md": "Tape and cassette loading is one of the most common pain points for newcomers, and the group has settled on a clear set of fixes. The TS2068 is notoriously **sensitive to audio level**: line-level signals from a phone or PC sound card are usually too weak, so the consensus advice (best stated by Jon) is to use **mono cables**, push volume to roughly 3/4 and up to maximum, adjust in ~5% steps, and use the **border-color stripes as feedback** — aim for equal-width black and white bands during data blocks. Many members found that cheap new cassette recorders simply can't drive the 2068, and instead use vintage decks (Radio Shack Minisette-9, GE 'Silver Signature' clones of the TS2020) or a digital recorder/old iPhone for save and load. The recurring practical takeaway: if tape keeps fighting you, get a **TS-Pico** (ts-pico.com) or a divMMC/BackBit-style solution — several people say that's what finally got them using the machine regularly.\n\nFor preservation, the group has worked out a reliable **digitize-to-file pipeline**: record both tape sides to WAV, then convert to TZX/TAP using tools like MAKETZX, WinTZX, tzxwav, and tapeconv (from fuse-utils); FUSE has been the most dependable for producing loadable TZX, which can then be turned into TAP. David Anderson has archived large numbers of TS2068 programs (CATS library tapes, Zebra/Quicksilver titles, Tech-Draw, Sprites 2068) and stores them on archive.org in TOSEC-named ZIPs that bundle the WAV, a media scan, and TZX/TAP where conversion succeeds. Adam Trionfo, who loads files on real iron, is the group's tester and pushed for the TOSEC naming convention. For ZX81/TS1000 tapes there's `mvindahl/zx81-dat-tape-reader` (frequency-based rather than amplitude-based) and tape2p, though members report the last-mile of writing a clean TZX/.p sometimes still errors out.\n\nThe other big recurring problem is **'R Tape loading error' and multi-program tape images**. Answers that surfaced repeatedly: a leading machine-code REM line will stop a LIST, so use `LIST 2` (or higher) to see the rest; many tapes hold several named programs, so you must LOAD the right name (and a non-autorun loader may be missing variables — load the autorun copy instead, as Ryan Gray explained for Banner Designer). When loading TAP/TZX through audio (e.g. PlayZX on a phone), use one inverted channel, square wave, and high volume; converting the file to WAV first and verifying it loads on real hardware is the standard sanity check. On the TS-Pico, an 'R Tape loading error' after `LOAD \"\"` often traces to how the program was saved or to the mount/filename step (autorun vs. non-autorun), and the TS-Pico team will debug specific TAPs if you post them.\n\n**Still open / fiddly:** ZEsarUX's tape save/load is poorly documented (the group circulated the author's instructions: Storage > Tape > Tape Output); some dodgy or low-amplitude WAVs (e.g. ~1200 Hz openers) refuse to load in any emulator; and fixing broken headers in problem files (David's 'The Crown') can require breaking into BASIC on a real 2068 via an Oliger/NMI and re-saving. Blank cassettes are still sold at Walmart/Target. There's also a recurring wish for nicer hardware — Carl Miles catalogued TS2020 clones, and Michael Hart floated a retro reel-to-reel-style loader.",
+  "key_threads": [
+    {
+      "num": 6328,
+      "title": "New proud TS2068 owner (and unable to load a program)",
+      "why": "The definitive newcomer Q&A on tape audio levels: mono cables, max volume, ~5% adjustments, and using border-color stripes as load feedback."
+    },
+    {
+      "num": 2668,
+      "title": "Adventures in .tap and .tzx",
+      "why": "Troubleshooting flaky TAP/TZX audio loads (PlayZX settings, inverted channel, convert-to-WAV-and-verify) and RAMTOP errors."
+    },
+    {
+      "num": 6092,
+      "title": "How to Load Banner Designer?",
+      "why": "Explains multi-program tape images: use LIST 2 past machine-code REMs, pick the right program name, and prefer the autorun copy for variables."
+    },
+    {
+      "num": 3590,
+      "title": "New software archive location",
+      "why": "Documents the archiving pipeline (FUSE -> TZX -> tapeconv -> TAP) and the TOSEC-named archive.org bundles of WAV + scan + TZX/TAP."
+    },
+    {
+      "num": 8334,
+      "title": "R Tape loading error when loading after saving a basic program",
+      "why": "Canonical 'R Tape loading error' case on the TS-Pico, with the team's debugging approach for self-saved TAPs."
+    },
+    {
+      "num": 6247,
+      "title": "Timex/Sinclair 2020 Cassette Recorder clones",
+      "why": "Practical guidance on which vintage cassette decks actually drive the 2068 (Minisette-9, GE clones) when new recorders won't."
+    },
+    {
+      "num": 2347,
+      "title": "T/S 2068 Library Tape Archiving Process",
+      "why": "The long-running flagship preservation thread: digitizing user-group library tapes to WAV and salvaging old programs."
+    },
+    {
+      "num": 2784,
+      "title": "zx81 tape recovery",
+      "why": "Covers ZX81/TS1000-specific recovery via frequency-based tools (zx81-dat-tape-reader) and the recurring TZX-write snag."
+    }
+  ]
+}
