@@ -11,8 +11,9 @@ downstream in ingest_emails.py by Message-ID, so re-fetching is harmless.
 """
 import imaplib, os, sys, pathlib
 
-USER = os.environ.get("GMAIL_USER")
-PW = os.environ.get("GMAIL_APP_PASSWORD")
+USER = (os.environ.get("GMAIL_USER") or "").strip()
+PW = os.environ.get("GMAIL_APP_PASSWORD") or ""
+PW = PW.strip().replace(" ", "")          # app passwords are shown with spaces but used without
 FOLDER = os.environ.get("GMAIL_FOLDER", "TS2068List")
 if not USER or not PW:
     sys.exit("ERROR: GMAIL_USER / GMAIL_APP_PASSWORD not set.\n"
@@ -24,13 +25,31 @@ out.mkdir(parents=True, exist_ok=True)
 for old in out.glob("*.eml"):
     old.unlink()
 
-M = imaplib.IMAP4_SSL("imap.gmail.com")
-M.login(USER, PW)
+try:
+    M = imaplib.IMAP4_SSL("imap.gmail.com")
+except Exception as e:
+    sys.exit(f"ERROR: cannot reach imap.gmail.com ({e})")
+
+try:
+    M.login(USER, PW)
+except imaplib.IMAP4.error as e:
+    sys.exit(f"ERROR: Gmail IMAP login failed: {e}\n"
+             "  - Enable IMAP: Gmail -> Settings -> Forwarding and POP/IMAP -> Enable IMAP\n"
+             "  - GMAIL_APP_PASSWORD must be a Google *App Password* (needs 2-Step Verification),\n"
+             "    not your normal password\n"
+             f"  - Check GMAIL_USER ({USER!r}) and the app password in .env.local")
+
 try:
     typ, _ = M.select(f'"{FOLDER}"', readonly=True)
     if typ != "OK":
-        print(f"could not select folder {FOLDER!r} — is IMAP enabled and the label present?")
-        sys.exit(1)
+        typ2, boxes = M.list()
+        names = []
+        for b in (boxes or []):
+            s = b.decode(errors="replace")
+            names.append(s.split(' "/" ')[-1].strip().strip('"') if ' "/" ' in s else s)
+        sys.exit(f"ERROR: cannot open label/folder {FOLDER!r} over IMAP.\n"
+                 f"  Available mailboxes: {', '.join(n for n in names if n)[:600]}\n"
+                 f"  Set GMAIL_FOLDER in .env.local to the exact label name shown above.")
     typ, data = M.search(None, "ALL")
     ids = data[0].split()
     n = 0
@@ -41,4 +60,7 @@ try:
             n += 1
     print(f"fetched {n} message(s) from '{FOLDER}' into data/incoming/")
 finally:
-    M.logout()
+    try:
+        M.logout()
+    except Exception:
+        pass
