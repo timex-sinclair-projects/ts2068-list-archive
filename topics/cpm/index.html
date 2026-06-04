@@ -653,7 +653,7 @@
 
 <h1 id="cpm">CP/M</h1>
 <p><em>Running CP/M on Timex/Sinclair hardware.</em></p>
-<p><strong>12 threads · 60 messages · 2022-01-28 → 2024-03-27</strong></p>
+<p><strong>12 threads · 148 messages · 2022-01-27 → 2024-03-27</strong></p>
 <p>CP/M on Timex/Sinclair hardware is a recurring fascination here, pursued along two tracks: reconstructing the historical attempts and building working modern implementations. The central technical obstacle everyone returns to is memory — real CP/M needs at least 64KB of contiguous plain RAM, but on the TS2068 the 0-16383 area is ROM and the video area sits in the 16384-32767 zone. Eduardo Fuentes tackled this directly with a Larken-RAM-Disk-inspired expansion board that maps the full 0-64K range in 8K chunks (the ULA always reads display data from HOME RAM regardless of bank state, so banking RAM into the video area doesn't break the screen), and floated port-7 bank switching for up to ~560KB. Gustavo Pane — active on the machine since 1985 and the group's resident CP/M authority — is implementing CP/M 2.2 compatible with the original Timex disk formats (40T SS DD 160K and 80T DS DD 640K, 16 sectors/track, 256 bytes/sector) using RAW .IMG floppy images, putting the TPA/CCP/BDOS/CBIOS in the Dock bank's 64K and using HOME bank as a CBIOS I/O extension. The thread that began as a board-schematic post evolved into a real cooperative project, with Eduardo offering to write the firmware while a more experienced collaborator handles the PCB. Jeff Burrell flagged the key hardware caution: the SRAM must not drive the bus when a cartridge-port storage card is responding.</p>
 <p>The historical thread centers on <strong>Clark Calkins</strong>, who resurfaced via a comment on timexsinclair.com (in the 'Timex Connection video' thread) recalling that, while working with Bob Howell at Exatron on the Stringy Floppy, he wrote a Z80-optimized CP/M variant he called <strong>ZCP/M</strong> for the TS1000/ZX81 — driver code to interface the machine to the A&amp;J Microdrive, meant to live in PROM in the 8K-16K space (Hunter Board territory). David Anderson tracked Clark down and got him onto a July 3, 2023 Zoom meeting; Adam Trionfo dug up Clark's 1988 <em>Computer Journal</em> article ('Designing Operating Systems: A ROM BASED O.S. for the Z81'), which revealed the project started as an idea for a cheap ZX81-based data-collection computer and grew into a CP/M-like OS. There's strong, repeated interest in getting Clark to release the ZCP/M source — and its never-before-seen utilities — under an open-source license, alongside the official Digital Research CP/M source opened in 2022 (clarified in Liam Proven's Register article; John Elliott's seasip.info is the reference page). Kevin (aerialsearch) imagines a dual-ROM cartridge with Spectrum ROM + ZCP/M giving the Timex a Commodore-128-style multi-mode machine.</p>
 <p>A second historical strand documents the path not taken: <strong>Lon Hildreth</strong> traveled from Hartford, CT to San Jose, CA on Nov. 3-5, 1983 to meet Digital Research about officially porting CP/M to the TS2068 (David found and scanned the 40-year-old travel receipts in Lon's notebook), and Lon had a separate, never-released CP/M version. The group also clarified that CP/M was a <em>solved</em> problem in the European Timex world long before: Portuguese and Polish Timex/Spectrum users (and Spectrum +3 owners) had CP/M from the early 1980s, much of their hardware was designed with CP/M in mind, and the FDD3000 — a full computer in its own right — ran CP/M. Gustavo still has a working FDD3 system (64K, US 2068) that ran a proprietary CP/M back to 1990. João Encarnado and others recalled what CP/M actually felt like: very bare (rename, delete, list, type files; you needed PIP just to copy, with inverted arguments), much like early MS-DOS.</p>
@@ -682,76 +682,76 @@
 </thead>
 <tbody>
 <tr>
-<td>⭐ <a href="../../threads/t/that-dragon-warrier-looking-game-6243/">That "Dragon Warrier-Looking" Game</a> <a href="https://ts2068.groups.io/g/main/message/6277">↳ #6277</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6243">13 💬</a></td>
-<td>2024-03-13</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/picnic-planning-3914/">Picnic Planning</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3914">8 💬</a></td>
-<td>2023-07-06</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/new-t-s-2068-owner-3934/">new T/S 2068 owner</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3934">7 💬</a></td>
-<td>2023-06-30</td>
-<td>Floppy Days Podcast - Ra</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/did-something-stupid-with-ts2068-extender-and-twister-rom-hd-5959/">Did something stupid with TS2068 Extender and Twister/ROM/HDMI card</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/5959">3 💬</a></td>
+<td>⭐ <a href="../../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879/">ABQ User Group Meeting - Sat. Feb. 3, 2024</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5879">40 💬</a></td>
 <td>2024-02-09</td>
-<td>Dennis.g.brown</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/new-timex-native-ay-demo-now-with-the-ts2068-unique-multicol-1211/">New Timex-native AY demo - now with the TS2068 unique MULTICOLOR videomode</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1211">2 💬</a></td>
-<td>2022-04-14</td>
-<td>Stano Hrda</td>
-</tr>
-<tr>
-<td>⭐ Pico</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6402">1 💬</a></td>
-<td>2024-03-27</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/frogger-for-the-t-s-1000-was-t-s-website-updates-6-23-2023-3904/">Frogger for the T/S 1000; was: T/S Website Updates - 6-23-2023</a> <a href="https://ts2068.groups.io/g/main/message/3890">↳ #3890</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3904">1 💬</a></td>
-<td>2023-06-24</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/jlo-disk-interface-384/">JLO Disk Interface</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/384">14 💬</a></td>
-<td>2022-01-28</td>
-<td>Willie Jones</td>
+<td>⭐ <a href="../../threads/t/real-cp-m-on-ts-2068-4074/">Real CP/M on TS-2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4074">34 💬</a></td>
+<td>2024-03-27</td>
+<td>Eduardo Fuentes</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/2060-like-expansion-unit-ideas-4719/">2060-like expansion unit ideas</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4719">6 💬</a></td>
-<td>2023-11-06</td>
+<td>⭐ <a href="../../threads/t/shorter-ts-pico-commands-6230/">Shorter TS Pico Commands</a> <a href="https://ts2068.groups.io/g/main/message/6277">↳ #6277</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6230">16 💬</a></td>
+<td>2024-03-13</td>
+<td>Kevin</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/cp-m-source-available-for-the-t-s2068-3895/">CP/M source available for the T/S2068?!</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3895">16 💬</a></td>
+<td>2023-06-29</td>
+<td>kevin.personal</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/what-makes-z80-special-1218/">What makes Z80 special?</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/1218">12 💬</a></td>
+<td>2022-04-14</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/clark-calkins-cp-m-like-os-was-updated-timex-sinclair-user-g-3949/">Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting Mon</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3949">8 💬</a></td>
+<td>2023-07-03</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/timex-connection-video-3880/">Timex Connection video</a> <a href="https://ts2068.groups.io/g/main/message/3890">↳ #3890</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3880">8 💬</a></td>
+<td>2023-06-23</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/familiar-loading-noise-and-font-in-netflix-s-choose-or-die-1281/">Familiar loading noise and font in Netflix's "Choose or Die"</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/1281">3 💬</a></td>
-<td>2022-04-20</td>
-<td>zxspectrum128</td>
-</tr>
-<tr>
-<td>Pascal on the TS1000 <a href="https://ts2068.groups.io/g/main/message/1269">↳ #1269</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/1276">1 💬</a></td>
+<td><a href="../../threads/t/2068-with-micro-drive-on-ebay-1259/">2068 with micro drive on ebay</a> <a href="https://ts2068.groups.io/g/main/message/1269">↳ #1269</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/1259">9 💬</a></td>
 <td>2022-04-18</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/rogue-like-for-the-spectrum-3990/">Rogue-like for the Spectrum</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3990">1 💬</a></td>
-<td>2023-07-08</td>
+<td><a href="../../threads/t/cp-m-on-the-timex-or-atari-1277/">CP/M on the Timex or Atari?</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/1277">2 💬</a></td>
+<td>2022-04-18</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>July 2022 CP/M Article with many Links</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3986">1 💬</a></td>
+<td>2023-07-06</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/40-years-ago-this-weekend-4718/">40 years ago this weekend</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4718">1 💬</a></td>
+<td>2023-11-05</td>
 <td>David Anderson</td>
+</tr>
+<tr>
+<td>Off Topic CP/M Freebie</td>
+<td><a href="https://ts2068.groups.io/g/main/message/678">1 💬</a></td>
+<td>2022-01-27</td>
+<td>JEFFREY L BURRELL</td>
 </tr>
 </tbody>
 </table>

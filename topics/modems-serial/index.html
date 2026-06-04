@@ -653,7 +653,7 @@
 
 <h1 id="modems-serial-rs-232">Modems, serial &amp; RS-232</h1>
 <p><em>Modems, RS-232/serial ports, terminals, BBS access, VoIP-with-modems, and the Timex 2050 modem.</em></p>
-<p><strong>38 threads · 294 messages · 2021-08-05 → 2026-02-11</strong></p>
+<p><strong>38 threads · 473 messages · 2021-08-04 → 2026-02-11</strong></p>
 <p>The group's modem and serial work splits into three intertwined strands: reviving the original <strong>Westridge / Timex-Sinclair 2050 modem</strong>, building <strong>new serial-port hardware</strong> for the TS2068, and finding <strong>modern ways to get the machines online</strong> (BBSes, telnet, Wi-Fi modems). On the 2050 front, Carl Miles emerged as the go-to restorer, repairing and repainting units from the Bill Miller and David Anderson collections and even fabricating a proper "TIMEX sinclair 2050" label for an otherwise-Westridge unit (the group believes few if any genuinely labeled 2050s shipped before Timex left the market). The consensus is that the 2050 is electrically a rebadged Westridge 2050 driven by MTERM / Smart Terminal software, and David Anderson folded the new photos and details into the timexsinclair.com page (to be cited from Wikipedia). A practical takeaway that recurs: a 2050 can be converted into a plain serial port by tapping the internal 8251 UART directly (RX/TX on pins 3 and 19), and you generally don't even need to cut the pulse-dial circuit to do it.</p>
 <p>Mike Druckenmiller Sr. drove the new-hardware effort, designing and ordering a batch of TS2068 serial-port cards built around an 8251/6850-style UART at I/O ports 126/127. Version 1 was "busted" by mechanical problems (the DB9 sat too far in and the edge-connector standoff was too short to fit under the case lid), prompting a v2 redesign; Carl Miles pushed the group toward cheap JLCPCB fabrication over the original ~$30/board quote. Mike eventually got the port working with his own machine code (PRINT #4 / LIST #4 out to a UART, with the driver living in BASIC lines 1-2), though reliable input and an above-RAMTOP driver were harder. Troubleshooting UART status flags (CTS/TDRE) in BASIC spawned a useful side-thread on bitwise AND in Timex BASIC, since it isn't native — Ryan Gray and Kevin posted DEF FN and INT-division tricks to test individual bits. A recurring complementary idea: pair the T/S serial port with a Raspberry Pi acting as a universal print server or bridge to other retro machines (echoing RWAP's RetroPrinter). Several people also explored the <strong>joystick-port-as-serial</strong> hack — bit-banging the AY chip's bidirectional port (Martin reported 115.2 kBd transmit / 57.6 kBd receive with a MAX232 and a few parts) — with the standing caveat that the TS2068's joystick-port diodes block output, unlike the Spectrum 128 / Atari designs that inspired it.</p>
 <p>For getting online, the group converged on terminal software like <strong>Z-Term 64 / SpecTerm 64</strong> (64-column; needs the OS-64 cartridge/.dck mounted first, a common gotcha) and <strong>MTERM</strong>, with practical snags documented (FUSE driver selection, TS-Pico .tap indexing, and video-passthrough conflicts with RGB-to-HDMI and twister boards). The biggest hurdle, raised repeatedly by Adam Trionfo, David Anderson and Mark Martin, is that almost nobody has a landline anymore: the workarounds are VoIP for genuine hardware dialing and telnet to internet BBSs for everyone else. Adam's long VoIP-line quest and his "Baud Day" gathering (3/12/24) are the best worked examples — real Atari and TS hardware plus iPad MuffinTerm and Windows telnet clients reaching Sinclair-dedicated boards (Sinclair Retro BBS in Italy, plus another) found via the Telnet BBS Guide. The easier modern path that several adopted is a <strong>Pico/ESP Wi-Fi modem</strong> — the Argentine Jorge Castillo / pastbytes "Microterm" joystick-port project shared by Ricardo Calcagno, or telnet/telehack.com — and David Anderson is independently building a Pico-with-Wi-Fi board that emulates the 8251 UART and routes it to a network connection. Ricardo notes the TS-Pico's Pico is pin-compatible with the Pico W / Pico 2W, so Wi-Fi could be added almost trivially once the source is released.</p>
@@ -682,148 +682,160 @@
 </thead>
 <tbody>
 <tr>
-<td>⭐ <a href="../../threads/t/shorter-ts-pico-commands-6230/">Shorter TS Pico Commands</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6230">16 💬</a></td>
-<td>2024-03-13</td>
-<td>Kevin</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/new-proud-ts2068-owner-and-unable-to-load-a-program-6328/">New proud TS2068 owner (and unable to load a program)</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6328">15 💬</a></td>
-<td>2024-03-14</td>
-<td>Xundart</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/storage-reaching-capacity-3752/">Storage reaching capacity</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3752">15 💬</a></td>
-<td>2023-06-22</td>
-<td>Michael A. Druckenmiller</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/landscape-design-software-3859/">Landscape design software</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3859">6 💬</a></td>
-<td>2023-06-21</td>
-<td>Mark Scheck</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/printer-advice-9030/">Printer Advice</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/9030">4 💬</a></td>
-<td>2026-02-11</td>
-<td>SuperMikeNJ</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/mips-4059/">MiPS</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4059">3 💬</a></td>
-<td>2023-07-27</td>
-<td>Mark Scheck</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/unknown-tape-format-8741/">Unknown tape format?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8741">3 💬</a></td>
-<td>2025-11-12</td>
-<td>Jackson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/did-something-stupid-with-ts2068-extender-and-twister-rom-hd-5959/">Did something stupid with TS2068 Extender and Twister/ROM/HDMI card</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/5959">3 💬</a></td>
-<td>2024-02-09</td>
-<td>Dennis.g.brown</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/producing-sprites-on-the-2068-5079/">Producing Sprites on the 2068</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5079">2 💬</a></td>
-<td>2023-12-03</td>
-<td>Timothy Swenson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/spectrum-basic-emulators-4562/">Spectrum BASIC "emulators"</a> <a href="https://ts2068.groups.io/g/main/message/4541">↳ #4541</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4562">2 💬</a></td>
-<td>2023-10-25</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td>⭐ My Efforts Page</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4035">1 💬</a></td>
-<td>2023-07-19</td>
-<td>Michael A. Druckenmiller</td>
-</tr>
-<tr>
-<td>⭐ RGB adapter</td>
-<td><a href="https://ts2068.groups.io/g/main/message/543">1 💬</a></td>
-<td>2021-12-11</td>
-<td>Willie Jones</td>
-</tr>
-<tr>
-<td>⭐ JLO disk system review addendum</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7243">1 💬</a></td>
-<td>2024-10-24</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/modems-and-voice-over-ip-lines-5281/">Modems and Voice-Over-IP Lines</a> 📎</td>
+<td>⭐ <a href="../../threads/t/modems-and-voice-over-ip-lines-5281/">Modems and Voice-Over-IP Lines</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5281">84 💬</a></td>
 <td>2024-03-12</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/quickfont-1590/">QuickFont</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1590">16 💬</a></td>
-<td>2024-02-13</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/the-timex-1000-isn-t-a-2068-62/">The Timex 1000 isn't a 2068</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/62">15 💬</a></td>
-<td>2024-02-02</td>
+<td>⭐ <a href="../../threads/t/timex-2050-modem-and-serial-port-conversion-5417/">Timex 2050 Modem and Serial Port Conversion</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5417">53 💬</a></td>
+<td>2026-02-11</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/zxzine-10-is-available-5576/">Zxzine #10 is available</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5576">15 💬</a></td>
-<td>2024-01-18</td>
+<td>⭐ <a href="../../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879/">ABQ User Group Meeting - Sat. Feb. 3, 2024</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5879">40 💬</a></td>
+<td>2024-02-09</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/i-ve-asked-this-before-but-don-t-remember-the-response-4357/">I've asked this before but don't remember the response</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4357">12 💬</a></td>
-<td>2023-09-27</td>
-<td>Mark Scheck</td>
+<td>⭐ <a href="../../threads/t/ts2060-parallel-and-serial-interfaces-4519/">TS2060 parallel and serial interfaces</a> <a href="https://ts2068.groups.io/g/main/message/4541">↳ #4541</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4519">29 💬</a></td>
+<td>2023-10-25</td>
+<td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/discord-4145/">Discord</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4145">11 💬</a></td>
-<td>2023-08-25</td>
-<td>Louis Florit</td>
+<td>⭐ <a href="../../threads/t/first-steps-in-getting-microdrives-running-on-a-ts2068-8607/">First steps in getting Microdrives running on a TS2068...</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8607">27 💬</a></td>
+<td>2025-11-09</td>
+<td>Carl Miles</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/timex-2068-twister-board-287/">Timex 2068 Twister board</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/287">5 💬</a></td>
-<td>2021-08-05</td>
-<td>Willie Jones</td>
+<td>⭐ <a href="../../threads/t/how-to-do-binary-comparison-bit-test-in-timex-basic-3958/">How to do Binary Comparison (BIT Test) in Timex Basic</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3958">22 💬</a></td>
+<td>2023-07-27</td>
+<td>kevin.personal</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/recovering-tape-programs-7002/">Recovering tape programs</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7002">4 💬</a></td>
-<td>2024-09-12</td>
-<td>larry lorenson</td>
+<td>⭐ <a href="../../threads/t/serial-port-cards-for-ts2068-10-ordered-3762/">Serial Port Cards for TS2068 - 10 Ordered</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3762">22 💬</a></td>
+<td>2023-06-20</td>
+<td>Michael A. Druckenmiller</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/lunar-jetman-and-jet-set-willy-on-the-ts2068-6204/">Lunar Jetman and Jet Set Willy on the TS2068</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6204">4 💬</a></td>
-<td>2024-02-27</td>
+<td>⭐ <a href="../../threads/t/ts2068-serial-port-cards-busted-3831/">TS2068 Serial Port Cards - Busted</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3831">16 💬</a></td>
+<td>2023-06-22</td>
+<td>Michael A. Druckenmiller</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/timex-sinclair-2050-modem-with-actual-ts2050-label-5054/">Timex/Sinclair 2050 Modem with actual TS2050 Label</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5054">14 💬</a></td>
+<td>2023-12-03</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/investigating-the-spectrum-s-rs232-interface-zx-interface-1--6293/">Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potential 2</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6293">12 💬</a></td>
+<td>2024-03-14</td>
+<td>Jon</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/wifi-modem-for-ts-2068-via-joystick-port-7205/">Wifi modem for TS-2068 via joystick port</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7205">10 💬</a></td>
+<td>2024-10-23</td>
+<td>Ricardo Calcagno</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/serial-port-works-4023/">Serial Port Works</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4023">7 💬</a></td>
+<td>2023-07-18</td>
+<td>kevin.personal</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/mterm-manuals-472/">MTERM manuals</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/472">5 💬</a></td>
+<td>2021-12-10</td>
+<td>François Lanciault</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/ham-license-5419/">HAM License?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5419">22 💬</a></td>
+<td>2024-01-30</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/infoworld-2068-review-6075/">Infoworld 2068 Review</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6075">4 💬</a></td>
-<td>2024-02-14</td>
-<td>Adam Trionfo</td>
+<td><a href="../../threads/t/new-member-267/">New Member</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/267">11 💬</a></td>
+<td>2021-08-04</td>
+<td>willie46151</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/our-albuquerque-aug-12-2023-timex-get-together-4117/">Our Albuquerque Aug. 12, 2023 Timex Get Together</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4117">4 💬</a></td>
+<td><a href="../../threads/t/com210-telephone-modem-4126/">COM210: Telephone Modem</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4126">11 💬</a></td>
 <td>2023-08-14</td>
+<td>Senen Rački</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/baud-day-celebration-on-3-12-24-6223/">"Baud Day" Celebration on 3/12/24</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6223">11 💬</a></td>
+<td>2024-04-01</td>
 <td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/long-shot-4364/">Long Shot…</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4364">10 💬</a></td>
+<td>2023-09-27</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/spectrum-terminal-5647/">Spectrum Terminal</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5647">8 💬</a></td>
+<td>2024-01-17</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/westridge-2050-modems-5823/">Westridge 2050 Modems</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5823">7 💬</a></td>
+<td>2024-02-26</td>
+<td>Paulo Leite</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/z-term-64-terminal-program-5902/">"Z-Term 64" Terminal Program</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5902">6 💬</a></td>
+<td>2024-02-06</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/ts-2068-rs-232-output-from-joystick-port-details-5677/">TS 2068 RS-232 output from joystick port details</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5677">6 💬</a></td>
+<td>2024-01-17</td>
+<td>qwertyfan2000</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/using-the-ts2068-as-a-terminal-to-telehack-through-ts-pico-8999/">Using the TS2068 as a terminal to telehack... (through ts-pico?)</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8999">6 💬</a></td>
+<td>2026-01-26</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/rs232-wifi-573/">RS232/wifi</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/573">4 💬</a></td>
+<td>2021-12-21</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/bbs-newsletters-archive-progress-6027/">BBS Newsletters Archive Progress</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6027">4 💬</a></td>
+<td>2024-02-13</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/westride-2050-modem-3238/">Westride 2050 modem</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3238">3 💬</a></td>
+<td>2023-04-22</td>
+<td>John Mobley</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/phone-line-simulators-7005/">Phone Line Simulators</a></td>
@@ -832,82 +844,70 @@
 <td>SuperMikeNJ</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/2068-key-board-3916/">2068 Key Board</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3916">3 💬</a></td>
-<td>2023-06-28</td>
-<td>Willie Jones</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/ql-birthday-5685/">QL birthday</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/5685">3 💬</a></td>
-<td>2024-01-17</td>
-<td>Mark Scheck</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/some-ts1510-resources-5895/">Some TS1510 resources</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/5895">2 💬</a></td>
-<td>2024-02-07</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/event-timex-sinclair-user-group-meeting-first-monday-monday--9008/">Event: Timex Sinclair User Group Meeting (First Monday) - Monday, February 2, 20</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/9008">2 💬</a></td>
-<td>2026-01-27</td>
-<td>Group Notification</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/eprom-copier-6429/">EPROM copier</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6429">2 💬</a></td>
-<td>2024-04-02</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/tenebra-new-rogue-like-game-for-t-s-2068-6374/">"Tenebra" - New Rogue-Like Game for T/S 2068</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6374">1 💬</a></td>
-<td>2024-03-18</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>Eightyone program</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3245">1 💬</a></td>
-<td>2023-04-22</td>
-<td>larry lorenson</td>
-</tr>
-<tr>
-<td>Recording of 12/20 meeting now available!</td>
-<td><a href="https://ts2068.groups.io/g/main/message/582">1 💬</a></td>
-<td>2021-12-22</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/timex-box-labels-infographics-6052/">Timex Box Labels Infographics</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6052">1 💬</a></td>
+<td><a href="../../threads/t/sinclair-survival-and-across-the-pond-timex-columns-6024/">"Sinclair Survival" and ""Across the Pond" Timex Columns</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6024">3 💬</a></td>
 <td>2024-02-13</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/found-a-timex-sinclair-2068-7073/">Found a Timex Sinclair 2068</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7073">19 💬</a></td>
-<td>2024-10-02</td>
-<td>Thomas Hynes</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/new-how-to-use-zx-spectrum-mode-on-your-ts-pico-5444/">New: How to use ZX Spectrum mode on your TS-Pico</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/5444">8 💬</a></td>
-<td>2024-01-05</td>
+<td><a href="../../threads/t/good-morning-where-s-my-head-at-4193/">Good Morning - Where's my head at</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/4193">3 💬</a></td>
+<td>2023-08-22</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>Using the divMMC to LOAD/SAVE a BASIC Program</td>
-<td><a href="https://ts2068.groups.io/g/main/message/675">1 💬</a></td>
-<td>2022-01-19</td>
+<td><a href="../../threads/t/a-bit-of-modem-history-6371/">a bit of modem history</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6371">2 💬</a></td>
+<td>2024-03-18</td>
+<td>Paul Holmgren</td>
+</tr>
+<tr>
+<td>ISTUG TS2068 BBS</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7004">1 💬</a></td>
+<td>2024-09-10</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td>Invent a new way to calculate Pi.</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4305">1 💬</a></td>
+<td>potential topic for hardware folks to explore</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6292">1 💬</a></td>
+<td>2024-03-10</td>
+<td>Paul Holmgren</td>
+</tr>
+<tr>
+<td>2023-06-27 Serial Port Update</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3909">1 💬</a></td>
+<td>2023-06-27</td>
+<td>Michael A. Druckenmiller</td>
+</tr>
+<tr>
+<td>MTerm II available</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6077">1 💬</a></td>
+<td>2024-02-14</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/byte-back-modem-ebay-7080/">BYTE-BACK MODEM @ EBAY</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7080">4 💬</a></td>
+<td>2024-09-28</td>
+<td>Luis D'Ardis.</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/2050-modem-to-rs232-zebra-kit-673/">2050 modem to rs232 zebra kit</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/673">2 💬</a></td>
+<td>2022-01-19</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td>Terminal Emulator Idea</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4304">1 💬</a></td>
 <td>2023-09-18</td>
 <td>John Mobley</td>
+</tr>
+<tr>
+<td>phones</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5474">1 💬</a></td>
+<td>2024-01-04</td>
+<td>larry lorenson</td>
 </tr>
 </tbody>
 </table>

@@ -653,7 +653,7 @@
 
 <h1 id="ram-expansion-ramdisk">RAM expansion &amp; RAMdisk</h1>
 <p><em>RAM expansion, memory packs, and RAMdisk solutions.</em></p>
-<p><strong>29 threads · 160 messages · 2022-01-18 → 2026-05-25</strong></p>
+<p><strong>29 threads · 277 messages · 2022-01-18 → 2026-05-24</strong></p>
 <p>RAM expansion on the Sinclair/Timex line comes with hard architectural limits, and the group spent a lot of energy mapping them. On the TS2068 the much-hyped "16MB" figure (256 banks of 64K) was real on paper but, as Ryan Gray and others concluded, marketing fluff — Timex's bank-switching scheme was flawed (Wes Brzozowski's "Mystery of the Missing 253" articles are the cited reference), no period buyer could afford it, and in practice the largest real-world expansions were the 256K Larken RamDisk and Claudius's externally-mapped 128K module, both of which map to the DOCK rather than using Timex's intended method. On the ZX81/TS1000 side the consensus is that the M1/A15 constraints, the odd memory map, and the D-file location make going past ~48K impractical (Claudius: expanding beyond 56K requires switching off the internal ROM), and the old Memotech 64K "ZX81 killer" pack could fry the machine.</p>
 <p>The Larken 256K RamDisk is the single richest hardware thread: Neil C. shared collected magazine articles and (moiré-laden) screenshots, and a newcomer ("ChazzMan") undertook to reverse-engineer it onto a clean double-sided PCB, with David Anderson pointing out the schematic's confusing "no order" A0–A14 labeling and recommending straight-through (A0→A0) mapping for easier troubleshooting. That Larken design also seeded Eduardo Fuentes's "Real CP/M on TS-2068" board, which maps RAM in 8K chunks across the full 0–64K range (the ULA always reads HOME RAM for video, sidestepping the video-RAM conflict), with planned port-7 bank switching for up to 560KB; Gustavo Pane is writing the matching CP/M 2.2 implementation that fits the OS in ~16K of ROM/cartridge. Eduardo openly asked for a hardware partner (Claudius) to take it from protoboard to a finished PCB.</p>
 <p>Several practical RAM-pack questions got firm answers. On the TS1500 + TS1016 16K pack, Carl Miles explained that Timex renamed the edge-connector signal RAMCS* to RAMRM: pulling RAMRM high relocates the internal RAM so the external pack and internal RAM coexist as 32K (with system variables landing in the external RAM), citing Syntax, the Boston Computer Society, and the final SYNC issue (V4N2). For WRX hi-res (Wilf Rigter's mod — "WR" + "X-16"), the group established you need static RAM mapped at the right place: stock dynamic RAM packs aren't WRX-compatible without modification, and Joe VandeZande and Greg Bennett noted the ZXpand+ builds the WRX mod in as standard. Tom Woods's battery-backed NVRAM board (32K/64K SRAM, bank-switchable via the TCC) resurfaced when RichJ sought to recover that old workflow; David and Ricardo clarified the Timex cartridge system is a run-from-cartridge mechanism, not a simple save/load store, so you can't just SAVE to it.</p>
@@ -682,22 +682,64 @@
 </thead>
 <tbody>
 <tr>
-<td>⭐ <a href="../../threads/t/a-new-book-9217/">A new book</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9217">18 💬</a></td>
-<td>2026-04-12</td>
+<td>⭐ <a href="../../threads/t/larken-256k-ramdisk-576/">Larken 256K RamDisk</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/576">40 💬</a></td>
+<td>2022-06-29</td>
+<td>Neil C.</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/real-cp-m-on-ts-2068-4074/">Real CP/M on TS-2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4074">34 💬</a></td>
+<td>2024-03-27</td>
+<td>Eduardo Fuentes</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/question-about-ts-pico-4981/">Question about TS-Pico</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4981">25 💬</a></td>
+<td>2023-11-28</td>
+<td>Ricardo Calcagno</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/slightly-off-topic-ts1000-help-6651/">Slightly off topic… TS1000 Help</a> <a href="https://ts2068.groups.io/g/main/message/6665">↳ #6665</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6651">24 💬</a></td>
+<td>2024-06-23</td>
+<td>Patrick Leclerc</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/mystery-interface-unable-to-identify-379/">Mystery Interface- Unable to Identify</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/379">17 💬</a></td>
+<td>2022-11-05</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/cocofest-3091/">CoCoFEST!</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3091">8 💬</a></td>
-<td>2023-05-16</td>
-<td>John Mobley</td>
+<td>⭐ <a href="../../threads/t/nvram-pcb-made-by-tom-woods-6910/">NVRAM PCB made by Tom Woods</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6910">11 💬</a></td>
+<td>2024-08-12</td>
+<td>RichJ</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/timex-portugal-documentary-now-with-english-subtitles-7702/">Timex Portugal documentary now with English subtitles</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7702">8 💬</a></td>
+<td>⭐ <a href="../../threads/t/wrx16-demo-3556/">WRX16 DEMO</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3556">11 💬</a></td>
+<td>2023-05-21</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/vcf-southwest-9396/">VCF Southwest</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9396">9 💬</a></td>
+<td>2026-05-24</td>
+<td>Don Crawford</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/starting-to-design-a-ts1560-bus-expansion-unit-for-the-zx81--7715/">Starting to design a TS1560 "Bus Expansion Unit" for the ZX81/TS1000/TS1500 - Br</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7715">9 💬</a></td>
 <td>2025-02-11</td>
 <td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts1500-and-16k-ram-pack-3517/">TS1500 and 16k RAM pack</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3517">8 💬</a></td>
+<td>2023-05-16</td>
+<td>Ryan Gray</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/tcc-cartridge-and-divide-57c-6925/">TCC cartridge and DivIDE 57c</a> 📎</td>
@@ -706,153 +748,111 @@
 <td>RichJ</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/t-s-2068-pd-software-catalog-704/">T/S 2068 PD Software Catalog?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/704">7 💬</a></td>
-<td>2022-02-03</td>
-<td>Adam Trionfo</td>
+<td>⭐ <a href="../../threads/t/ts-pico-memory-6213/">TS-Pico Memory</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6213">4 💬</a></td>
+<td>2024-02-28</td>
+<td>Jeremiah Stoddard</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/vcf-mw-9418/">VCF MW</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/9418">6 💬</a></td>
-<td>2026-05-25</td>
-<td>David Anderson</td>
+<td>⭐ <a href="../../threads/t/an-external-expansion-to-128k-ram-for-ts-tc2068-700/">An external expansion to 128K RAM for TS/TC2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/700">4 💬</a></td>
+<td>2022-02-02</td>
+<td>Claudius</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/the-spectrum-in-the-us-5020/">The Spectrum in the US</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/5020">6 💬</a></td>
-<td>2023-11-29</td>
-<td>Ryan Gray</td>
+<td>⭐ <a href="../../threads/t/ram-to-dock-9247/">RAM to DOCK</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9247">2 💬</a></td>
+<td>2026-04-12</td>
+<td>Gus Lahoski</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/flyer-brochure-for-vcf-midwest-7983/">Flyer/brochure for VCF Midwest</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7983">5 💬</a></td>
-<td>2025-05-02</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/repurposing-a-zx81-ram-pack-6606/">Repurposing a ZX81 RAM pack</a> <a href="https://ts2068.groups.io/g/main/message/6665">↳ #6665</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6606">4 💬</a></td>
-<td>2024-06-24</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/50-years-of-text-games-1698/">50 Years of Text Games</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1698">4 💬</a></td>
-<td>2022-06-30</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/timex-sinclair-basic-interpreter-2295/">Timex Sinclair BASIC Interpreter</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2295">3 💬</a></td>
-<td>2022-11-06</td>
-<td>tbaaron</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/timex-1500-for-sale-in-portugal-3501/">Timex 1500 for Sale in Portugal?</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3501">3 💬</a></td>
-<td>2023-05-22</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/zx81-games-6221/">ZX81 Games</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6221">2 💬</a></td>
-<td>2024-03-01</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/procrustean-9058/">Procrustean</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/9058">2 💬</a></td>
-<td>2026-03-03</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td>⭐ TS Online User Group Meeting Sunday August 18</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6934">1 💬</a></td>
-<td>2024-08-16</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ Timex hardware and books mentioned on</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6773">1 💬</a></td>
+<td>⭐ <a href="../../threads/t/follow-up-on-zx81-clone-project-6770/">follow up on ZX81 clone project</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6770">2 💬</a></td>
 <td>2024-07-12</td>
-<td>qwertyfan2000</td>
-</tr>
-<tr>
-<td>⭐ ZXIO V2 Experimenters Kit</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6692">1 💬</a></td>
-<td>2024-06-25</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ Pico</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6402">1 💬</a></td>
-<td>2024-03-27</td>
 <td>RichJ</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/rpgs-on-t-s-2068-4733/">RPGs on T/S 2068?</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4733">25 💬</a></td>
-<td>2023-11-13</td>
-<td>Adam Trionfo</td>
+<td>⭐ <a href="../../threads/t/zx81-expanded-memory-7996/">ZX81 Expanded Memory</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7996">2 💬</a></td>
+<td>2025-05-01</td>
+<td>Timothy Swenson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/ts1000-keyboard-repair-options-1956/">TS1000 keyboard repair options?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1956">16 💬</a></td>
-<td>2022-09-12</td>
-<td>Kevin Dorff</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/2068-basic-compiler-assembler-663/">2068 Basic compiler / Assembler</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/663">7 💬</a></td>
-<td>2022-01-18</td>
-<td>Willie Jones</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/chicago-classic-computing-2135/">Chicago Classic Computing</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/2135">4 💬</a></td>
-<td>2022-10-20</td>
-<td>John Mobley</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/post-ts-pico-overviews-and-reviews-here-5371/">Post TS Pico Overviews and Reviews Here</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5371">3 💬</a></td>
-<td>2023-12-31</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/giant-cassette-tape-recorder-1124/">Giant Cassette Tape Recorder</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1124">2 💬</a></td>
-<td>2022-03-29</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/2068-home-brew-cartridges-6679/">2068 home brew cartridges</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6679">2 💬</a></td>
-<td>2024-06-24</td>
-<td>Jay M</td>
-</tr>
-<tr>
-<td>My apologies!</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2977">1 💬</a></td>
-<td>2023-03-07</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>32K WRX compatible RAM for ZX81/TS1000</td>
+<td>⭐ 32K WRX compatible RAM for ZX81/TS1000</td>
 <td><a href="https://ts2068.groups.io/g/main/message/6689">1 💬</a></td>
 <td>2024-06-25</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>Good news/schedulign conflict for Sunday 18th <a href="https://ts2068.groups.io/g/main/message/1993">↳ #1993</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/1999">1 💬</a></td>
-<td>2022-09-13</td>
+<td>⭐ 32K for the ZX81/TS1000</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9057">1 💬</a></td>
+<td>2026-03-03</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/nvram-pcb-made-by-tom-woods-6910/">NVRAM PCB made by Tom Woods</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6910">11 💬</a></td>
-<td>2024-08-12</td>
+<td><a href="../../threads/t/good-morning-and-a-strange-question-4769/">Good Morning and a strange question</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/4769">16 💬</a></td>
+<td>2023-11-11</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/ts1000-keyboard-repair-options-1956/">TS1000 keyboard repair options?</a> <a href="https://ts2068.groups.io/g/main/message/1993">↳ #1993</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1956">16 💬</a></td>
+<td>2022-09-12</td>
+<td>Kevin Dorff</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/timex-sinclair-1000-interfaces-at-ebay-2107/">TIMEX SINCLAIR 1000 INTERFACES AT EBAY?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2107">8 💬</a></td>
+<td>2022-10-18</td>
+<td>Luis Alberto D'Ardis</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/yahoo-groups-still-lurking-about-1105/">Yahoo Groups Still Lurking About</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1105">6 💬</a></td>
+<td>2022-03-27</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/16k-rom-on-a-zeddy-6677/">16k ROM on a Zeddy</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6677">6 💬</a></td>
+<td>2024-06-24</td>
+<td>Ryan Gray</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/mystery-zx81-ts1000-memory-expansion-5380/">Mystery zx81/TS1000 memory expansion</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5380">5 💬</a></td>
+<td>2023-12-31</td>
+<td>François Lanciault</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/repurposing-a-zx81-ram-pack-6606/">Repurposing a ZX81 RAM pack</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6606">4 💬</a></td>
+<td>2024-06-24</td>
+<td>Ryan Gray</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx80-ram-pack-2971/">ZX80 RAM pack</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2971">2 💬</a></td>
+<td>2023-03-06</td>
+<td>Ryan Gray</td>
+</tr>
+<tr>
+<td>Larkin 256K RamDisk</td>
+<td><a href="https://ts2068.groups.io/g/main/message/668">1 💬</a></td>
+<td>2022-01-18</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/memory-calculator-1991/">Memory calculator</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1991">1 💬</a></td>
+<td>2022-09-11</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>the NVRAM PCB blank by Tom Woods</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6920">1 💬</a></td>
+<td>2024-08-11</td>
 <td>RichJ</td>
 </tr>
 </tbody>

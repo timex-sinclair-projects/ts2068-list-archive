@@ -653,7 +653,7 @@
 
 <h1 id="joysticks-controllers">Joysticks &amp; controllers</h1>
 <p><em>Joysticks and game controllers, Kempston, and joystick interfaces.</em></p>
-<p><strong>18 threads · 124 messages · 2022-02-07 → 2025-06-03</strong></p>
+<p><strong>18 threads · 115 messages · 2022-02-03 → 2025-06-03</strong></p>
 <p>The single most repeated takeaway is that the <strong>TS2068 has two built-in Atari 2600-style joystick ports</strong> (digital directions plus one fire button, no paddle support), so ordinary Atari 2600/7800 controllers work safely. Adam Trionfo confirmed this empirically: his Edladdin "Supreme 78" (7800) and a Hyperkin Trooper both run on a real 2068 without damage. Carl Miles posted a detailed pin-by-pin table comparing the 2068 port against Atari, C64, Amiga, MSX and others to check whether a foreign controller is safe. When Stano couldn't get a joystick working with a Montezuma's Revenge cartridge, the consensus was that the <em>game</em> (a Spectrum port) simply didn't implement the joystick — not a hardware fault. The ports read via BASIC <code>STICK(n,m)</code>, and Carl wrote a short test loop to diagnose Adam's 2068 that seemed stuck reading "LEFT" on both ports; the culprit turned out to be a typo in the test program (line 12 should be <code>STICK(1,2)</code>), not the hardware. Kevin Steinhaus shared a polished joystick-tester program (originally by "Areil" in Portugal, translated to English) that checks both 2068 ports plus a Kempston interface and even runs on a stock Spectrum.</p>
 <p>The <strong>ZX81/TS1000 case is harder</strong>: those machines have no native joystick port, so a joystick must hang off the expansion bus and impersonate keyboard input, and there was never a single standard. Claudius pointed to the catalog of competing schemes at problemkaputt.de and to the modern ZX-Pand/zxpand+ standard (Charlie Robson / SirMorris), which exposes an Atari port and lets you software-map directions and fire to any key. David Anderson repeatedly steered people to the joystick hardware-project articles indexed on timexsinclair.com (e.g. James Stephens's "Adding A Joystick To The Timex-Sinclair 1000" in SYNC v3n4, July/Aug 1983, and the ZX-81 Computer Joystick in Sinc-Link V2N2). The recurring open problem: different 1000-era programs read different keys (cursor 5-8, "0", or arbitrary keys), so a fixed adapter won't suit every game. The historical answer was a jumper-array adapter; the group's modern consensus is software-mappable hardware (zxpand+) or an Arduino-style keyboard emulator.</p>
 <p>On the <strong>DIY / new-board front</strong>, Larry Lorenson championed the <strong>JOY81 / ProgJoy</strong> programmable joystick from sinclairzxworld (two GALs plus a 2K SRAM, settings retained until power-off, works with ZX-Wespi). Carl Miles has <strong>integrated JOY81 directly into his TS1068 PCB</strong> (alongside ZX-Wespi VGA/composite, 512K RAM, M1NOT mod), tested working on rev 0.1a, slated for Ingo's KiloZed case and possibly for sale at VCF Midwest. Larry's ProgJoy files are stuck in Eagle format and he asked for help converting to Gerbers. Older third-party adapters came up as precedents — Zebra Systems' port-specific adapter and Stewart Newfeld's Wico trackball adaptations — though David noted he's seen essentially no custom 1000/2068 controllers beyond those trackballs.</p>
@@ -682,112 +682,112 @@
 </thead>
 <tbody>
 <tr>
-<td>⭐ <a href="../../threads/t/storage-reaching-capacity-3752/">Storage reaching capacity</a> <a href="https://ts2068.groups.io/g/main/message/3835">↳ #3835</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3752">15 💬</a></td>
+<td>⭐ <a href="../../threads/t/ts2068-serial-port-cards-busted-3831/">TS2068 Serial Port Cards - Busted</a> <a href="https://ts2068.groups.io/g/main/message/3835">↳ #3835</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3831">16 💬</a></td>
 <td>2023-06-22</td>
 <td>Michael A. Druckenmiller</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/yahoo-groups-still-lurking-about-1105/">Yahoo Groups Still Lurking About</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1105">6 💬</a></td>
-<td>2022-03-27</td>
+<td>⭐ <a href="../../threads/t/ts2068-joystick-compatibility-1120/">TS2068 Joystick Compatibility</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/1120">2 💬</a></td>
+<td>2022-03-26</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/timex-programming-tools-was-archiving-1983-timeblasters-3-20-3167/">Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) by</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3167">34 💬</a></td>
-<td>2023-04-26</td>
+<td><a href="../../threads/t/the-timex-1000-isn-t-a-2068-62/">The Timex 1000 isn't a 2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/62">15 💬</a></td>
+<td>2024-02-02</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/spectrum-demo-kraftwerk-cover-3030/">Spectrum demo/Kraftwerk cover</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3030">7 💬</a></td>
-<td>2023-03-25</td>
+<td><a href="../../threads/t/multi-draw-2068-how-to-use-it-909/">Multi-Draw 2068 - How to Use it?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/909">14 💬</a></td>
+<td>2022-03-04</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/topics-for-march-4-zoom-meeting-6174/">Topics for March 4 Zoom meeting</a> <a href="https://ts2068.groups.io/g/main/message/6193">↳ #6193</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6174">11 💬</a></td>
+<td>2024-02-28</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/archived-programs-for-30-music-programs-book-718/">Archived Programs for "30 Music Programs" Book?</a> <a href="https://ts2068.groups.io/g/main/message/711">↳ #711</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/718">4 💬</a></td>
-<td>2022-02-07</td>
+<td><a href="../../threads/t/abq-user-group-meeting-sat-feb-1-2025-7673/">ABQ User Group Meeting - Sat. Feb. 1, 2025</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7673">10 💬</a></td>
+<td>2025-02-13</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/ts-pico-memory-6213/">TS-Pico Memory</a> <a href="https://ts2068.groups.io/g/main/message/6193">↳ #6193</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6213">4 💬</a></td>
-<td>2024-02-28</td>
-<td>Jeremiah Stoddard</td>
+<td><a href="../../threads/t/backbit-t-s-2068-adapter-was-backbit-2058/">BackBit T/S 2068 Adapter; was: BackBit</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2058">8 💬</a></td>
+<td>2022-10-20</td>
+<td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/zx-zine-magazine-7586/">Zx Zine Magazine</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7586">4 💬</a></td>
+<td><a href="../../threads/t/t-s-2068-pd-software-catalog-704/">T/S 2068 PD Software Catalog?</a> <a href="https://ts2068.groups.io/g/main/message/711">↳ #711</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/704">7 💬</a></td>
+<td>2022-02-03</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx81-joystick-plans-3025/">ZX81 Joystick Plans?</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3025">7 💬</a></td>
+<td>2023-03-25</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/programmable-joystick-8166/">programmable joystick</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8166">4 💬</a></td>
+<td>2025-06-03</td>
+<td>larry lorenson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/custom-timex-sinclair-controllers-4040/">Custom Timex/Sinclair Controllers?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4040">3 💬</a></td>
+<td>2023-07-23</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zebra-joystick-3297/">Zebra joystick</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3297">3 💬</a></td>
+<td>2023-04-26</td>
+<td>larry lorenson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx-vga-joy-compatibility-with-ts2068-7351/">ZX-VGA-JOY Compatibility with TS2068</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7351">2 💬</a></td>
+<td>2024-11-28</td>
+<td>Patrick Leclerc</td>
+</tr>
+<tr>
+<td>Starting to design a TS1560 "Bus Expansion Unit" for the ZX81/TS1000/TS1500</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7740">1 💬</a></td>
 <td>2025-02-10</td>
-<td>SuperMikeNJ</td>
+<td>larry lorenson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/shaded-globe-program-how-does-it-work-930/">Shaded Globe Program - How Does it Work?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/930">3 💬</a></td>
-<td>2022-03-05</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/building-a-raspberry-pi-pico-powered-zx-spectrum-youtube-vid-5831/">Building a Raspberry Pi Pico Powered ZX Spectrum - YouTube Video</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/5831">2 💬</a></td>
-<td>2024-02-02</td>
+<td><a href="../../threads/t/another-ts2090-joystick-up-on-ebay-7570/">Another TS2090 Joystick up on eBay</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7570">4 💬</a></td>
+<td>2025-01-22</td>
 <td>Carl Miles</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/print-factory-for-the-2068-4043/">Print Factory for the 2068</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4043">2 💬</a></td>
-<td>2023-07-24</td>
-<td>Willie Jones</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/meeting-summary-for-tsu-meeting-monday-8165/">Meeting Summary for TSU Meeting MONDAY</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/8165">2 💬</a></td>
-<td>2025-06-03</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>Bob Swoger</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2192">1 💬</a></td>
-<td>2022-10-21</td>
-<td>John Mobley</td>
-</tr>
-<tr>
-<td>Meeting link</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7774">1 💬</a></td>
-<td>2025-02-16</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>Micropython versions and TS-Pico</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7354">1 💬</a></td>
-<td>2024-11-29</td>
-<td>Ricardo Calcagno</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/who-is-bob-swoger-2197/">Who is Bob Swoger?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2197">24 💬</a></td>
-<td>2022-12-20</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/do-t-s-2068-exclusive-type-in-games-exist-was-sorting-timexs-7072/">Do T/S 2068-Exclusive Type-In Games Exist? ;was: "Sorting TimexSinclair.com Prog</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7072">8 💬</a></td>
+<td><a href="../../threads/t/for-collectors-timex-sinclair-command-stick-quantity-2-7075/">For collectors - Timex Sinclair Command Stick - quantity 2</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7075">4 💬</a></td>
 <td>2024-09-27</td>
-<td>Adam Trionfo</td>
+<td>Thomas Hynes</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/software-collection-7582/">Software Collection</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7582">4 💬</a></td>
-<td>2025-01-22</td>
-<td>Jackson</td>
+<td><a href="../../threads/t/timex-command-stick-2501/">Timex Command Stick</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2501">3 💬</a></td>
+<td>2022-12-19</td>
+<td>Neil C.</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/christian-s-flaky-2068-7491/">Christian's flaky 2068</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7491">2 💬</a></td>
-<td>2025-01-02</td>
-<td>David Anderson</td>
+<td><a href="../../threads/t/ts1000-zebra-joystick-timex-sinclair-1510-cartridge-player-7490/">TS1000 ZEBRA JOYSTICK / TIMEX SINCLAIR 1510 CARTRIDGE PLAYER</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7490">1 💬</a></td>
+<td>2025-01-01</td>
+<td>Luis D'Ardis.</td>
 </tr>
 </tbody>
 </table>

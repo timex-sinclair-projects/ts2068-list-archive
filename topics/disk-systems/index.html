@@ -653,7 +653,7 @@
 
 <h1 id="disk-floppy-systems-larken-aerco-oliger">Disk &amp; floppy systems (Larken, AERCO, Oliger)</h1>
 <p><em>Floppy/disk systems and interfaces — Larken, AERCO, Oliger, Zebra FDD, disk drives and their DOSes.</em></p>
-<p><strong>58 threads · 381 messages · 2021-08-21 → 2026-06-03</strong></p>
+<p><strong>58 threads · 566 messages · 2021-08-17 → 2026-06-03</strong></p>
 <p>The TS2068 never had a single official floppy system, so the group's disk discussions revolve around a handful of competing 1980s homebrew/kit interfaces: <strong>John Oliger's JLO</strong> (with MAXDOS), <strong>Larken</strong> (LKDOS, plus the Larken 256K RAMdisk), <strong>AERCO</strong>, the <strong>Timex/Zebra FDD3000</strong> (running TOS, the Timex Operating System, on 3" Hitachi disks), and the older A&amp;J Microdrive (wafer/stringy-floppy) tapes. A recurring newcomer question — "which disk system should I use and what's emulated?" — has a settled answer: there is <strong>no disk-system emulator for the 2068 except FDD3000 under FUSE</strong>, JLO DOS was supplied on a cartridge, and Larken DOS could uniquely drive Larken, Oliger, or AERCO hardware. David Anderson's timexsinclair.com "Disk Drive Systems and Mass Storage" pages and his Larken document scans on archive.org (archive.org/details/larken) are the standard starting references.</p>
 <p>The biggest practical thread is <strong>preservation</strong>: David Anderson has been imaging large donated collections (Bob Swoger's ~200 Larken 5.25" disks via John Mobley; Paul Anderson's "Flip 'n' File" of Larken disks; Joe VandeZande's Zebra 3" disks) using a <strong>Greaseweazle</strong> flux reader. The group figured out the workflow over time: early on it produced huge 20MB SCP flux images that then needed multi-step conversion, but a Greaseweazle CLI upgrade let David image straight to compact ~380–400K raw .img byte streams, dramatically speeding things up. He then learned Python to write parsers that decode the JLO and Larken directory structures directly from disk images (e.g. working out Oliger's cylinder/offset directory math in the "Math help" thread), and extracted programs are uploaded to archive.org (zebra-fdd-disk-images, ts2068-software). For Zebra/TOS disks, the <strong>TOMATO</strong> command-line utility (from the FDD emulator site) can convert a TOS disk to a TAP file, though it can choke on hidden files or bad directory sectors.</p>
 <p>On the <strong>hardware</strong> side, the consensus is that all these interfaces are rare, often kit-built (interface board + user-supplied drive, cables, enclosure, and power supply). <strong>Willie Jones</strong> has reverse-engineered and now sells <strong>JLO clone boards</strong> (A &amp; B boards, plus a modified JLO printer board) on eBay, with help from Ralph McCrum — the practical answer for anyone who wants working Oliger hardware today. Common repair pitfalls surfaced: corroded Western Digital floppy-controller chips on Larken boards (symptom: drive spins continuously on power-up as if the cable were reversed), and the perennial unmarked-cable problem (which end is the red-stripe/Line 1 on JLO and Larken interfaces). Carl Miles has begun a project cloning the ZX Interface 1 (plus Wes Brzozowski's Interface Zero circuitry and David's Spectrum-ROM switcher) to get Sinclair Microdrives running on a 2068.</p>
@@ -682,292 +682,310 @@
 </thead>
 <tbody>
 <tr>
-<td>⭐ <a href="../../threads/t/ts2068-repairs-dec-2023-ian-s-machine-and-ryan-s-two-ts2068--5242/">TS2068 Repairs Dec 2023 -- Ian's Machine and Ryan's two TS2068 machines</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5242">30 💬</a></td>
-<td>2024-01-07</td>
+<td>⭐ <a href="../../threads/t/tetris-for-ts2068-was-monitor-and-dissembler-ts2068-1189/">Tetris for TS2068; was: Monitor And Dissembler TS2068?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1189">54 💬</a></td>
+<td>2023-02-27</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/zebra-fdd-3-sk-images-2274/">Zebra FDD 3” sk images</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2274">44 💬</a></td>
+<td>2022-12-05</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/larken-256k-ramdisk-576/">Larken 256K RamDisk</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/576">40 💬</a></td>
+<td>2022-06-29</td>
+<td>Neil C.</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/using-larkin-disks-on-the-t-s-2068-3672/">Using Larkin Disks on the T/S 2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3672">33 💬</a></td>
+<td>2023-06-07</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/larken-system-software-450/">Larken System Software</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/450">27 💬</a></td>
+<td>2022-01-16</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/first-steps-in-getting-microdrives-running-on-a-ts2068-8607/">First steps in getting Microdrives running on a TS2068...</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8607">27 💬</a></td>
+<td>2025-11-09</td>
 <td>Carl Miles</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/i-got-my-spectrum-divmmc-today-639/">I Got My Spectrum divMMC Today!</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/639">25 💬</a></td>
-<td>2022-01-30</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/zx81-tape-recovery-2784/">zx81 tape recovery</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2784">23 💬</a></td>
-<td>2024-07-19</td>
-<td>larry lorenson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/i-am-trying-to-setup-a-sinclair-zx-80-and-i-need-a-little-he-2885/">I am trying to setup a Sinclair ZX-80 and I need a little help</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2885">20 💬</a></td>
-<td>2023-02-27</td>
-<td>John Mobley</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/help-with-androids-2764-and-eprom-cart-was-convert-dock-file-593/">Help with Androids 2764 and EPROM cart; was Convert Dock File to BIN File?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/593">17 💬</a></td>
-<td>2022-01-04</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/typed-in-a-1k-galaxian-game-for-fun-tonight-7020/">Typed in a 1K "Galaxian" game for fun tonight</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7020">12 💬</a></td>
-<td>2024-09-17</td>
-<td>andy</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/time-machine-2068-3735/">Time Machine 2068</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3735">12 💬</a></td>
-<td>2023-06-07</td>
+<td>⭐ <a href="../../threads/t/you-must-see-this-4465/">You must see this</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4465">25 💬</a></td>
+<td>2023-10-21</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/new-t-s-2068-owner-3934/">new T/S 2068 owner</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3934">7 💬</a></td>
-<td>2023-06-30</td>
-<td>Floppy Days Podcast - Ra</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/new-software-archive-location-3590/">New software archive location</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3590">7 💬</a></td>
-<td>2023-06-04</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/zx-81-keyboard-on-ebay-4511/">ZX 81 Keyboard on Ebay</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4511">7 💬</a></td>
-<td>2023-10-23</td>
-<td>***</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/don-lancaster-3929/">Don Lancaster</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3929">5 💬</a></td>
-<td>2023-07-01</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/50-years-of-text-games-1698/">50 Years of Text Games</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1698">4 💬</a></td>
-<td>2022-06-30</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/book-introducing-timex-sinclair-2000-machine-code-by-ian-rob-4113/">Book "Introducing Timex Sinclair 2000 Machine Code" by Ian Robertson Sinclair, I</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4113">4 💬</a></td>
-<td>2023-08-13</td>
-<td>qwertyfan2000</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/timex-sinclair-basic-interpreter-2295/">Timex Sinclair BASIC Interpreter</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2295">3 💬</a></td>
-<td>2022-11-06</td>
-<td>tbaaron</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/unknown-tape-format-8741/">Unknown tape format?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8741">3 💬</a></td>
-<td>2025-11-12</td>
-<td>Jackson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/new-uploads-to-archive-org-1643/">New uploads to Archive.org</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/1643">3 💬</a></td>
-<td>2022-06-20</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/latest-meeting-now-on-youtube-662/">Latest meeting now on YouTube</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/662">2 💬</a></td>
-<td>2022-01-18</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/i-bound-two-timex-reference-books-2247/">I Bound Two Timex Reference Books</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2247">2 💬</a></td>
-<td>2022-10-28</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/scanning-uploading-since-late-april-3657/">Scanning/uploading since late April</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3657">2 💬</a></td>
-<td>2023-05-30</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/the-tenet-network-7269/">The TENET network</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7269">2 💬</a></td>
-<td>2024-10-29</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ Talking to an AI about a Classic Game Console or Computer</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2415">1 💬</a></td>
-<td>2022-12-06</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ TS Online User Group Meeting Sunday August 18</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6934">1 💬</a></td>
-<td>2024-08-16</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ Call for meeting topics: Monday, April 3 meeting</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3050">1 💬</a></td>
-<td>2023-03-28</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ ZIP Files may be a big security issue</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3761">1 💬</a></td>
-<td>2023-06-09</td>
-<td>John Mobley</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/ts-1500-in-boston-4249/">TS 1500 in Boston</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4249">1 💬</a></td>
-<td>2023-09-05</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ Reminder: Timex/Sinclair Online User Group Meeting Monday August 7</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4104">1 💬</a></td>
-<td>2023-08-06</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/question-about-ts-pico-4981/">Question about TS-Pico</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4981">25 💬</a></td>
-<td>2023-11-28</td>
-<td>Ricardo Calcagno</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/blank-tape-recommendations-was-graphics-one-liner-archiving--977/">Blank Tape Recommendations?; was: Graphics One Liner - Archiving Interest?</a> <a href="https://ts2068.groups.io/g/main/message/1010">↳ #1010</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/977">20 💬</a></td>
-<td>2022-03-15</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/my-review-of-the-willie-jones-2068-jlo-disk-system-clone-7242/">My review of the Willie Jones 2068 JLO disk system clone</a></td>
+<td>⭐ <a href="../../threads/t/my-review-of-the-willie-jones-2068-jlo-disk-system-clone-7242/">My review of the Willie Jones 2068 JLO disk system clone</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/7242">19 💬</a></td>
 <td>2024-10-27</td>
 <td>RichJ</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/thoughts-on-a-magazine-493/">Thoughts on a magazine?</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/493">11 💬</a></td>
-<td>2021-12-02</td>
+<td>⭐ <a href="../../threads/t/math-help-please-4222/">Math help, please :)</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4222">19 💬</a></td>
+<td>2023-09-05</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/elite-without-lens-lock-tech-798/">Elite without Lens Lock Tech?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/798">10 💬</a></td>
-<td>2022-02-22</td>
+<td>⭐ <a href="../../threads/t/jlo-disk-boards-printer-board-4111/">JLO Disk Boards &amp; Printer Board</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4111">17 💬</a></td>
+<td>2024-09-13</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/how-to-break-out-of-vu-file-to-redirect-to-sdcard-5095/">How to break out of VU-File to redirect to SDcard?</a> <a href="https://ts2068.groups.io/g/main/message/5091">↳ #5091</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5095">9 💬</a></td>
+<td>⭐ <a href="../../threads/t/mystery-interface-unable-to-identify-379/">Mystery Interface- Unable to Identify</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/379">17 💬</a></td>
+<td>2022-11-05</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/cp-m-source-available-for-the-t-s2068-3895/">CP/M source available for the T/S2068?!</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3895">16 💬</a></td>
+<td>2023-06-29</td>
+<td>kevin.personal</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/timex-disk-systems-overview-3676/">Timex Disk Systems Overview?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3676">16 💬</a></td>
+<td>2023-06-08</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/jlo-disk-interface-384/">JLO Disk Interface</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/384">14 💬</a></td>
+<td>2022-01-28</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/tcc-cartridge-and-divide-57c-6925/">TCC cartridge and DivIDE 57c</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6925">7 💬</a></td>
+<td>2024-08-14</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/a-breakthrough-3936/">A breakthrough!</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3936">6 💬</a></td>
+<td>2023-06-30</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts-pico-5476/">TS-Pico</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/5476">6 💬</a></td>
+<td>2024-01-06</td>
+<td>Ricardo Calcagno</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/i-give-you-space-war-and-star-trek-2239/">I give you Space War and Star Trek</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2239">5 💬</a></td>
+<td>2022-10-27</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/pinout-of-oliger-expansion-board-583/">Pinout of Oliger expansion board</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/583">4 💬</a></td>
+<td>2021-12-28</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/larken-disk-imaging-is-complete-3659/">Larken disk imaging is complete!</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3659">4 💬</a></td>
+<td>2023-05-30</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/smug-digitizer-programs-4017/">SMUG Digitizer Programs</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4017">4 💬</a></td>
+<td>2023-08-08</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/jlo-disk-boards-a-b-and-printer-interface-4081/">JLO DIsk Boards A &amp; B and Printer Interface</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/4081">4 💬</a></td>
+<td>2023-08-03</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/larken-5-1-4-disk-images-from-bob-swoger-3658/">Larken 5 1/4 disk images from Bob Swoger</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3658">3 💬</a></td>
+<td>2023-06-01</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/a-bit-of-emulated-microdrive-fun-3041/">A bit of emulated Microdrive fun</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3041">2 💬</a></td>
+<td>2023-03-26</td>
+<td>Ryan Gray</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/sektor-2068-disk-editor-program-6788/">Sektor 2068 Disk Editor Program</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6788">2 💬</a></td>
+<td>2024-07-19</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/a-j-micro-drive-manual-model-2000-1645/">A&amp;J Micro Drive Manual Model 2000</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1645">1 💬</a></td>
+<td>2022-06-20</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-dec-5082/">Reminder: Timex/Sinclair Online User Group Meeting Monday Dec 4</a> <a href="https://ts2068.groups.io/g/main/message/5091">↳ #5091</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5082">11 💬</a></td>
 <td>2023-12-06</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/ts1500-and-16k-ram-pack-3517/">TS1500 and 16k RAM pack</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3517">8 💬</a></td>
-<td>2023-05-16</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/those-russian-sinclair-computers-838/">Those Russian Sinclair Computers</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/838">8 💬</a></td>
-<td>2022-02-24</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/2068-basic-compiler-assembler-663/">2068 Basic compiler / Assembler</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/663">7 💬</a></td>
+<td><a href="../../threads/t/brother-can-you-spare-a-disk-drive-3396/">Brother, can you spare a disk drive?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3396">11 💬</a></td>
+<td>2023-05-11</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/vcfsw-timex-sinclair-documentation-and-hardware-9441/">VCFSW - Timex/Sinclair documentation and hardware</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9441">10 💬</a></td>
+<td>2026-06-03</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/anyone-seen-my-timex-sinclair-2065-microdrive-5779/">Anyone seen my Timex Sinclair 2065 Microdrive?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5779">10 💬</a></td>
+<td>2024-01-28</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/3-disks-to-borrow-547/">3” disks to borrow?</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/547">9 💬</a></td>
+<td>2021-12-19</td>
+<td>Neil C.</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/interesting-ebay-auction-1308/">Interesting EBay auction</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/1308">9 💬</a></td>
+<td>2022-04-26</td>
+<td>Greg Skuza</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx-2040-printer-paper-1934/">ZX / 2040 Printer Paper</a> <a href="https://ts2068.groups.io/g/main/message/1941">↳ #1941</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1934">9 💬</a></td>
+<td>2022-09-05</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/archiving-more-or-less-by-paul-bingham-is-it-archived-931/">Archiving: "More or Less" by Paul Bingham - Is it Archived?</a> <a href="https://ts2068.groups.io/g/main/message/1010">↳ #1010</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/931">9 💬</a></td>
+<td>2022-03-14</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/to-daniel-santos-8372/">To: Daniel Santos.</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/8372">7 💬</a></td>
+<td>2025-08-03</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/out-of-curiosity-ts-2068-peripheral-7109/">Out of Curiosity - TS 2068 Peripheral</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7109">7 💬</a></td>
+<td>2024-10-02</td>
+<td>Thomas Hynes</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/a-j-microdrive-821/">A&amp;J Microdrive</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/821">6 💬</a></td>
+<td>2022-02-23</td>
+<td>Jimmy Ipock</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/jlo-disk-system-in-auction-359/">JLO disk system in auction</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/359">5 💬</a></td>
+<td>2021-09-09</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/interesting-stuff-on-ftp-nvg-ntnu-no-3554/">Interesting stuff on ftp.nvg.ntnu.no</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3554">4 💬</a></td>
+<td>2023-05-19</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/5-25-floppy-drive-for-a-tandy-1000-hx-8407/">5.25 floppy drive for a Tandy 1000 HX</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/8407">4 💬</a></td>
+<td>2025-08-19</td>
+<td>Christian Mann</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/ts-2068-larken-disks-and-1351-mouse-7801/">TS 2068, Larken disks and 1351 mouse</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7801">4 💬</a></td>
+<td>2025-02-22</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/seeking-quad-density-5-1-4-and-3-5-drives-4020/">Seeking Quad Density 5 1/4” and 3.5” drives</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/4020">3 💬</a></td>
+<td>2023-07-17</td>
+<td>joe.vandezande</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/fdd-disks-successfully-imaged-2220/">FDD disks successfully imaged</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2220">3 💬</a></td>
+<td>2022-10-25</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/2068-7-game-cartridge-3527/">2068 7 Game Cartridge</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3527">3 💬</a></td>
+<td>2023-05-16</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/is-this-worth-bidding-on-timex-fdd3000-no-timex-interface-mo-832/">Is this worth bidding on? Timex FDD3000, no Timex Interface module included...</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/832">3 💬</a></td>
+<td>2022-02-21</td>
+<td>Scott Hardin</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/a-j-microwaffer-cartridges-7132/">A&amp;J Microwaffer Cartridges</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7132">3 💬</a></td>
+<td>2024-10-04</td>
+<td>Thomas Hynes</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/timex-abandons-ts2000-disk-drive-was-new-timex-documents-upl-5011/">Timex Abandons TS2000 Disk Drive; was: New Timex documents uploaded</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/5011">2 💬</a></td>
+<td>2023-11-27</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/jlo-hard-drive-interface-oliger-disk-interface-308/">JLO Hard drive interface (Oliger Disk Interface)</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/308">2 💬</a></td>
+<td>2021-08-17</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/ts1510-cartridges-7131/">TS1510 cartridges.</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7131">2 💬</a></td>
+<td>2024-10-26</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td>Larkin 256K RamDisk</td>
+<td><a href="https://ts2068.groups.io/g/main/message/668">1 💬</a></td>
 <td>2022-01-18</td>
 <td>Willie Jones</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/serial-port-works-4023/">Serial Port Works</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4023">7 💬</a></td>
-<td>2023-07-18</td>
-<td>kevin.personal</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/ts2068-fujinet-1328/">TS2068 FujiNet</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/1328">7 💬</a></td>
-<td>2022-04-30</td>
-<td>thatoldnerd</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/battery-powering-a-ts2068-3467/">Battery powering a TS2068?</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3467">7 💬</a></td>
-<td>2023-05-12</td>
-<td>Michael A. Druckenmiller</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/vcfsw-reflections-9451/">VCFSW reflections</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9451">5 💬</a></td>
-<td>2026-06-03</td>
-<td>Floppy Days Podcast - Ra</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/sinclair-basic-question-5805/">Sinclair BASIC question</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/5805">5 💬</a></td>
-<td>2024-01-29</td>
-<td>Ricardo Calcagno</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/emulator-keyboard-2209/">Emulator keyboard</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2209">4 💬</a></td>
-<td>2022-10-25</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/wish-to-purchase-a-2068-311/">Wish to Purchase a 2068</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/311">3 💬</a></td>
-<td>2021-08-21</td>
-<td>JEFFREY L BURRELL</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/hi-res-on-t-s-1500-3558/">Hi-Res on T/S 1500</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3558">3 💬</a></td>
-<td>2023-05-19</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/derby-horse-race-1949/">Derby (horse race)</a> <a href="https://ts2068.groups.io/g/main/message/1941">↳ #1941</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1949">2 💬</a></td>
-<td>2022-09-05</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/unbelievable-facts-8380/">Unbelievable facts</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8380">2 💬</a></td>
-<td>2025-08-07</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/mahjongg-zx81-38-clone-no-delete-fix-7135/">Mahjongg ZX81+38 clone "NO DELETE" fix!</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7135">2 💬</a></td>
-<td>2024-10-04</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/attn-thomas-hynes-7127/">Attn Thomas Hynes</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7127">2 💬</a></td>
-<td>2024-10-03</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>Horizontal bars display on power up</td>
-<td><a href="https://ts2068.groups.io/g/main/message/579">1 💬</a></td>
-<td>2021-12-20</td>
-<td>Ricardo Calcagno</td>
+<td>Disk Drive Settings</td>
+<td><a href="https://ts2068.groups.io/g/main/message/492">1 💬</a></td>
+<td>2021-11-30</td>
+<td>Neil C.</td>
 </tr>
 <tr>
 <td>A&amp;J Micro Drive 2000</td>
@@ -976,58 +994,40 @@
 <td>Willie Jones</td>
 </tr>
 <tr>
-<td>Online meeting soon?</td>
-<td><a href="https://ts2068.groups.io/g/main/message/366">1 💬</a></td>
-<td>2021-09-13</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>Re sent</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7244">1 💬</a></td>
+<td>JLO disk system review addendum</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7243">1 💬</a></td>
 <td>2024-10-24</td>
 <td>RichJ</td>
 </tr>
 <tr>
-<td>Event: Timex Sinclair User Group Meeting (First Monday) - Monday, September 1, 2</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8412">1 💬</a></td>
-<td>2025-08-26</td>
-<td>Group Notification</td>
+<td><a href="../../threads/t/oy-anutter-strange-old-piece-6169/">Oy, anutter strange Old piece</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6169">4 💬</a></td>
+<td>2024-02-24</td>
+<td>Paul Holmgren</td>
 </tr>
 <tr>
-<td>Event: Timex Sinclair User Group Meeting (First Monday) - Monday, March 3, 2025</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7805">1 💬</a></td>
-<td>2025-02-25</td>
-<td>Group Notification</td>
+<td><a href="../../threads/t/holy-fripx-7048/">HOLY FRIPX</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7048">2 💬</a></td>
+<td>2024-09-21</td>
+<td>Paul Holmgren</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/zoom-meeting-599/">Zoom meeting</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/599">7 💬</a></td>
-<td>2022-06-19</td>
-<td>Richard Burt</td>
+<td><a href="../../threads/t/special-thanks-to-jack-boatwright-for-the-a-j-micro-drive-ma-1633/">Special Thanks to Jack Boatwright for the A&amp;J Micro Drive Manual</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/1633">2 💬</a></td>
+<td>2022-06-17</td>
+<td>Willie Jones</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/subgroups-of-the-main-group-6173/">Subgroups of the main group</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6173">3 💬</a></td>
-<td>2024-02-25</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>Willie Jones contact info</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7047">1 💬</a></td>
+<td>JLO disk system</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7046">1 💬</a></td>
 <td>2024-09-20</td>
 <td>RichJ</td>
 </tr>
 <tr>
-<td>never mind</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3606">1 💬</a></td>
+<td>LarKen Manual</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3605">1 💬</a></td>
 <td>2023-05-22</td>
 <td>Paul Anderson</td>
-</tr>
-<tr>
-<td>Timex 2068 article</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7050">1 💬</a></td>
-<td>2024-09-25</td>
-<td>qwertyfan2000</td>
 </tr>
 </tbody>
 </table>

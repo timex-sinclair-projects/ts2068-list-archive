@@ -653,7 +653,7 @@
 
 <h1 id="ts1510-cartridge-interface">TS1510 cartridge interface</h1>
 <p><em>The TS1510 Command Cartridge Player interface for the TS1000/1500 and its cartridges/clones.</em></p>
-<p><strong>28 threads · 189 messages · 2022-03-22 → 2026-05-25</strong></p>
+<p><strong>28 threads · 229 messages · 2022-03-22 → 2026-05-24</strong></p>
 <p>The TS1510 Command Cartridge Player was Timex's Portuguese-made adapter for running ROM-cartridge software on the TS1000/TS1500 (and ZX81), but originals and their cartridges are now very rare, and only a handful of titles (Chess, Flight Simulator, Krazy Kong, 3D Monster Maze, Super Math, States &amp; Capitals) ever shipped. The dominant story in this topic is the community recreation of the device, almost entirely driven by Carl Miles. A 2024 eBay listing for an original 1510 (thread 645) prompted Randy Kindig to ask where one even finds the cartridges, and over 81 messages that thread snowballed into Carl building a working clone from PCBs and flashing a 256K chip with the four known cartridge ROMs. The group repeatedly noted how under-documented the device was; David Anderson pushed to gather Carl's posts into a narrative on timexsinclair.com. Foundational reference material surfaced too: a Spanish-language page (trastero.speccy.org) documenting the original cartridge (thread 696), and a 2022 Zoom meeting with former Timex programmer Will Collum, who wrote and could still recall the 1500 ROM's cartridge-probe code (thread 1349).</p>
 <p>The community figured out a real engineering problem. Carl started from Claudius's redesigned 2020 cartridge but found the original design had the A14/A15 address lines swapped into the chip-select logic and no second Chip-Select output, so 8K cartridges worked while the 16K Flight Simulator cartridge did not (thread 432). After late-night debugging he found numerous PCB errors (including the diode-OR gate drawn facing the wrong way, thread 457), corrected them, and validated against ROMs like the Timex Store Demonstrator, Sponzy, MemoCalc and ASDIS. The redesigned boards beveled the cartridge connector for smooth insertion and were far easier to assemble. Carl also walked Larry Lorenson through the cartridge selection logic (A13/A14/A15 into a DIP switch, diode-OR'd chip-select), as Larry struggled to replicate Thomas Heckmann's external-EPROM design and kept finding the ZX81 wouldn't boot unless ROMCS was handled correctly and the internal ROM disabled to avoid address-space mirrors (threads 432, 370).</p>
 <p>A parallel software effort came from Ryan Gray, whose p2ts1510 utility converts ZX81/TS1000 .p tape files into cartridge ROM images, letting the group expand the library well beyond the original titles to a dozen-plus including Frogger, Robotron, Rocket Man and Kong's Revenge. Each cartridge holds up to four games. Kevin Steinhaus and Larry reported bugs in the Windows build — strncpy not null-terminating filenames, assembly programs filling with zeros — which Ryan fixed and rolled into release 1.0.5 (thread 428). A 512K cartridge was also produced.</p>
@@ -682,135 +682,129 @@
 </thead>
 <tbody>
 <tr>
-<td>⭐ <a href="../../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879/">ABQ User Group Meeting - Sat. Feb. 3, 2024</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5879">40 💬</a></td>
-<td>2024-02-09</td>
+<td>⭐ <a href="../../threads/t/ts1510-on-ebay-5854/">TS1510 on ebay</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5854">81 💬</a></td>
+<td>2024-03-18</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/new-batch-of-redesigned-ts1510-clone-interface-and-cartridge-7339/">New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase...</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7339">34 💬</a></td>
+<td>2026-03-09</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/timex-computer-collection-video-was-re-timex-1510-cart-adapt-1036/">Timex Computer Collection Video; was: Re: Timex 1510 Cart Adapter</a> <a href="https://ts2068.groups.io/g/main/message/1065">↳ #1065</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1036">12 💬</a></td>
+<td>2022-03-22</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/timex-portugal-documentary-now-with-english-subtitles-7702/">Timex Portugal documentary now with English subtitles</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7702">8 💬</a></td>
+<td>⭐ <a href="../../threads/t/p2ts150-7470/">p2ts150</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7470">10 💬</a></td>
+<td>2024-12-28</td>
+<td>Ryan Gray</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/to-carl-re-ts1510-games-6987/">To Carl re: TS1510 games</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6987">10 💬</a></td>
+<td>2024-09-27</td>
+<td>Ryan Gray</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/vcf-southwest-9396/">VCF Southwest</a> <a href="https://ts2068.groups.io/g/main/message/9405">↳ #9405</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9396">9 💬</a></td>
+<td>2026-05-24</td>
+<td>Don Crawford</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/starting-to-design-a-ts1560-bus-expansion-unit-for-the-zx81--7715/">Starting to design a TS1560 "Bus Expansion Unit" for the ZX81/TS1000/TS1500 - Br</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7715">9 💬</a></td>
 <td>2025-02-11</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/vcf-mw-9418/">VCF MW</a> <a href="https://ts2068.groups.io/g/main/message/9405">↳ #9405</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/9418">6 💬</a></td>
-<td>2026-05-25</td>
+<td>⭐ <a href="../../threads/t/redesigned-ts1510-clone-7353/">redesigned ts1510 clone</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7353">7 💬</a></td>
+<td>2024-12-15</td>
+<td>larry lorenson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/redesigned-ts1510-clone-cartridge-interface-pcbs-have-arrive-7278/">Redesigned TS1510 Clone Cartridge &amp; Interface PCBs have arrived...</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7278">5 💬</a></td>
+<td>2024-11-11</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts1510-cartridge-7741/">ts1510 cartridge</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7741">4 💬</a></td>
+<td>2025-02-18</td>
+<td>larry lorenson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/some-ts1510-resources-5895/">Some TS1510 resources</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/5895">2 💬</a></td>
+<td>2024-02-07</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/adventures-in-ai-assisted-assembly-programming-for-the-t-s-2-7473/">Adventures in AI-assisted assembly programming for the T/S 2068</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7473">4 💬</a></td>
-<td>2024-12-29</td>
-<td>Jon</td>
+<td>⭐ P file to TS1510 cartridge ROM image converter</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8027">1 💬</a></td>
+<td>2025-05-06</td>
+<td>Ryan Gray</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/user-group-newsletters-info-sought-7711/">User group newsletters Info sought</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7711">4 💬</a></td>
-<td>2025-02-18</td>
-<td>Paul Holmgren</td>
+<td>⭐ New batch of RESDESIGNED TS1510 CLONE External Eprom</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9074">1 💬</a></td>
+<td>2026-03-12</td>
+<td>larry lorenson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/for-collectors-timex-sinclair-command-stick-quantity-2-7075/">For collectors - Timex Sinclair Command Stick - quantity 2</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7075">4 💬</a></td>
-<td>2024-09-27</td>
-<td>Thomas Hynes</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/a-bit-of-modem-history-6371/">a bit of modem history</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6371">2 💬</a></td>
-<td>2024-03-18</td>
-<td>Paul Holmgren</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/bruno-checking-in-1087/">Bruno checking in</a> <a href="https://ts2068.groups.io/g/main/message/1065">↳ #1065</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1087">2 💬</a></td>
-<td>2022-03-22</td>
-<td>zxspectrum128</td>
-</tr>
-<tr>
-<td>⭐ TS1500 cartridge systems</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7463">1 💬</a></td>
-<td>2024-12-20</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td>⭐ Just wanting to say thanks.</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8028">1 💬</a></td>
-<td>2025-05-10</td>
-<td>Christian Mann</td>
-</tr>
-<tr>
-<td>⭐ Mutual Timex Hobby; was: Re: [TS-Pico] Problem .dck files</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7300">1 💬</a></td>
-<td>2024-11-11</td>
+<td><a href="../../threads/t/albuquerque-timex-user-group-meeting-monday-june-24-2024-6694/">Albuquerque Timex User Group Meeting (Monday, June 24, 2024)</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6694">14 💬</a></td>
+<td>2024-07-08</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td>⭐ TS Online User Group Meeting Sunday March 15</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9076">1 💬</a></td>
-<td>2026-03-14</td>
-<td>David Anderson</td>
+<td><a href="../../threads/t/ts1510-clone-from-carl-6724/">TS1510 Clone from Carl</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6724">7 💬</a></td>
+<td>2024-07-05</td>
+<td>andy</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/looking-for-conquest-by-lloyd-dreger-9073/">Looking for Conquest by Lloyd Dreger</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9073">1 💬</a></td>
-<td>2026-03-12</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/my-review-of-the-willie-jones-2068-jlo-disk-system-clone-7242/">My review of the Willie Jones 2068 JLO disk system clone</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7242">19 💬</a></td>
-<td>2024-10-27</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/picked-these-up-recently-from-argentina-6736/">Picked these up recently from Argentina...</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6736">16 💬</a></td>
-<td>2024-07-09</td>
-<td>Carl Miles</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/wide-video-modes-8416/">Wide video modes</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8416">10 💬</a></td>
-<td>2025-08-28</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/greetings-from-a-brit-8278/">Greetings from a Brit</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8278">7 💬</a></td>
-<td>2025-07-07</td>
-<td>paul</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/to-david-6627/">to David</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6627">5 💬</a></td>
-<td>2024-07-07</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx81-ts1000-ts1500-system-rom-replacement-cartridge-and-inte-7465/">ZX81/TS1000/TS1500 System ROM Replacement Cartridge and Interface PCB running SP</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7465">4 💬</a></td>
-<td>2024-12-22</td>
-<td>Carl Miles</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/ts1000-on-the-way-4458/">TS1000 On The Way</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4458">3 💬</a></td>
-<td>2023-10-20</td>
-<td>JEFFREY L BURRELL</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/follow-up-on-zx81-clone-project-6770/">follow up on ZX81 clone project</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6770">2 💬</a></td>
+<td><a href="../../threads/t/update-regarding-the-ts1510-cartridge-adapters-to-carl-6759/">update regarding the TS1510 cartridge adapters, to Carl</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6759">3 💬</a></td>
 <td>2024-07-12</td>
 <td>RichJ</td>
 </tr>
 <tr>
-<td>tsPico cheat corrections</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7498">1 💬</a></td>
+<td><a href="../../threads/t/for-carl-miles-8411/">for Carl Miles</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/8411">3 💬</a></td>
+<td>2025-08-27</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/ts1510-cartridges-7131/">TS1510 cartridges.</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7131">2 💬</a></td>
+<td>2024-10-26</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td>Question for Carl Miles</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8283">1 💬</a></td>
+<td>2025-07-03</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/ts1510-new-system-and-info-on-the-zx81nu-build-pcb-i-sent-to-7497/">TS1510 new system and info on the ZX81NU build PCB I sent to you.</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7497">1 💬</a></td>
 <td>2025-01-04</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td>TS1500 cartridge systems</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7463">1 💬</a></td>
+<td>2024-12-20</td>
 <td>RichJ</td>
 </tr>
 <tr>
@@ -820,34 +814,40 @@
 <td>RichJ</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/new-batch-of-redesigned-ts1510-clone-interface-and-cartridge-7339/">New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase...</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7339">34 💬</a></td>
+<td>The right Time for Looking into the Timex 1000 Game Changer Interface to the Ata</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4464">1 💬</a></td>
+<td>2023-10-18</td>
+<td>kevin.personal</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/to-david-anderson-and-carl-miles-6989/">To David Anderson and Carl Miles.</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6989">4 💬</a></td>
+<td>2024-09-07</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/carl-miles-9068/">Carl Miles</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9068">3 💬</a></td>
 <td>2026-03-09</td>
-<td>Carl Miles</td>
+<td>RichJ</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/redesigned-ts1510-clone-cartridge-interface-pcbs-have-arrive-7278/">Redesigned TS1510 Clone Cartridge &amp; Interface PCBs have arrived...</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7278">5 💬</a></td>
+<td><a href="../../threads/t/ts1000-zebra-joystick-timex-sinclair-1510-cartridge-player-7490/">TS1000 ZEBRA JOYSTICK / TIMEX SINCLAIR 1510 CARTRIDGE PLAYER</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7490">1 💬</a></td>
+<td>2025-01-01</td>
+<td>Luis D'Ardis.</td>
+</tr>
+<tr>
+<td>TS1510 cartridges</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7363">1 💬</a></td>
+<td>2024-11-30</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td>New 2068. 1510 from Carl.</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7298">1 💬</a></td>
 <td>2024-11-11</td>
-<td>Carl Miles</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/ts-online-user-group-meeting-monday-december-2-7362/">TS Online User Group Meeting Monday December 2</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7362">4 💬</a></td>
-<td>2024-12-02</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/christian-s-flaky-2068-7491/">Christian's flaky 2068</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7491">2 💬</a></td>
-<td>2025-01-02</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>ISTUG TS2068 BBS</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7004">1 💬</a></td>
-<td>2024-09-10</td>
-<td>Adam Trionfo</td>
+<td>RichJ</td>
 </tr>
 </tbody>
 </table>

@@ -653,7 +653,7 @@
 
 <h1 id="video-upgrades-composite-rgb-hdmi">Video upgrades (composite, RGB, HDMI)</h1>
 <p><em>Video output and upgrades — composite, RGB, S-video, VGA, HDMI mods, monitors, PAL/NTSC issues.</em></p>
-<p><strong>90 threads · 426 messages · 2021-07-20 → 2026-04-29</strong></p>
+<p><strong>90 threads · 830 messages · 2021-07-19 → 2026-04-29</strong></p>
 <p>The central problem this group keeps returning to is that the TS2068's stock video is genuinely bad: snowy RF, jumpy/bleeding composite, and an SCLD that mangles color (the "bright black" looks awful, and the US TS2000 SCLD never exposes the BRIGHT/intensity bit at all). The most popular practical fix is the path David Anderson sells and documents: tap the SCLD's RGB output and feed it through a cheap Sega Genesis-to-HDMI adapter, giving a rock-stable, emulator-clean picture (Adam Trionfo confirmed his looked "CRYSTAL clear" next to a shaky composite TV). The recurring caveat, established repeatedly, is that this RGB/HDMI route drops the BRIGHT colors — so several people deliberately keep composite or RF around alongside it. A companion, well-worn takeaway is the power-supply mod (replacing the noisy stock regulator region around U1 with an R-78E5 and feeding 12V to pin 5 of the 7812), which both cleans up the supply hiss and improves video; the long "Regarding Improving Stock Video" thread is essentially a hands-on clinic working through exactly where to cut traces and what voltages (15V stuck on pin 5, 4.82V on the 5V rail) are acceptable. David's timexsinclair.com article and YouTube video are the standard references newcomers get pointed to.</p>
 <p>The group's real ambition is recovering the lost BRIGHT bit. Eduardo Fuentes kicked this off early by laying out the options (sample the YUV from the ULA, watch ULA video reads with a CPLD, or build a YUV-to-RGB adapter from MSX schematics), and the consensus that emerged is that the cleanest answer is YUV-to-RGB conversion, since the SCLD's component-style output still carries the intensity information. David built and Carl Miles finished a YUV-to-RGB prototype PCB (based on Pera Putnik / ELM Chan circuits) that preserves BRIGHT through the HDMI chain — its main drawback being that it requires opening the machine and soldering to LM1889 inputs, which most users won't do. The Portuguese TC2068/TC2048 are repeatedly cited as the machines that "did it right": their PAL SCLD drives BRIGHT directly and brings RGBI out on the edge connector. Claudius (timmy.fatla.eu) is the resident authority on the PAL-vs-NTSC SCLD pinout differences, and the TC clone scene feeds directly into this — a Load ZX Museum livestream thread surfaced Álvaro Lopes's drop-in CPLD recreation of the TC2068/2048 SCLD (Creative Commons licensed, on a tiny PLCC-carrier PCB).</p>
 <p>A second, more ambitious track is replacing the video path entirely with an FPGA add-on board. Jeff Burrell pursued this for years: a board hanging off the expansion bus that mirrors writes to video RAM into FPGA memory and outputs clean analog VGA, with stretch goals of 80x25 text, enhanced/HiRes graphics modes, and ULAplus. His update threads show real working silicon (Efinix VHDL toolchain, multiple graphics modes tested), and the group treated his board — later joined by the PicoVideo — as the standard "better display" option, while pointing to existing Spectrum-world projects as references (ZX-VGA-JOY, ZX-HD/bytedelight, the Uno/Chloe cores). A practical limitation that surfaces: the early FPGA board outputs VGA only and shows just the eight base colors, not the half-bright ones, and OS-64's monochrome high-res mode works far better on it than on any composite display.</p>
@@ -682,124 +682,178 @@
 </thead>
 <tbody>
 <tr>
-<td>⭐ <a href="../../threads/t/that-guide-to-games-book-and-a-new-fun-toy-9261/">That Guide to Games book and a new fun toy</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9261">23 💬</a></td>
-<td>2026-04-29</td>
-<td>David Anderson</td>
+<td>⭐ <a href="../../threads/t/zx-spectrum-48k-repair-jan-2024-ryan-got-a-zx-spectrum-48k-f-5525/">ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Mil</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5525">65 💬</a></td>
+<td>2024-02-13</td>
+<td>Carl Miles</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/timex-sinclair-2050-modem-with-actual-ts2050-label-5054/">Timex/Sinclair 2050 Modem with actual TS2050 Label</a> <a href="https://ts2068.groups.io/g/main/message/5048">↳ #5048</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5054">14 💬</a></td>
-<td>2023-12-03</td>
-<td>David Anderson</td>
+<td>⭐ <a href="../../threads/t/64-column-mode-support-from-t-s-basic-was-new-timex-document-4481/">"64 Column Mode Support" from T/S BASIC; was: New Timex documents uploaded</a> <a href="https://ts2068.groups.io/g/main/message/5048">↳ #5048</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4481">49 💬</a></td>
+<td>2023-12-01</td>
+<td>Adam Trionfo</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/it-arrives-cry-for-joy-ring-the-bells-7537/">It Arrives!!! Cry for Joy! Ring the Bells!</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7537">13 💬</a></td>
-<td>2025-01-21</td>
-<td>Floppy Days Podcast - Ra</td>
+<td>⭐ <a href="../../threads/t/abq-user-group-meeting-sat-feb-25-2023-2936/">ABQ User Group "Meeting" - Sat. Feb. 25, 2023</a> <a href="https://ts2068.groups.io/g/main/message/2992">↳ #2992</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2936">47 💬</a></td>
+<td>2023-05-16</td>
+<td>Adam Trionfo</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/sadness-for-timex-computer-corp-1472/">Sadness for Timex Computer Corp.</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/1472">11 💬</a></td>
+<td>⭐ <a href="../../threads/t/video-upgrade-board-for-ts2068-306/">Video Upgrade Board for TS2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/306">36 💬</a></td>
 <td>2022-05-23</td>
-<td>Adam Trionfo</td>
+<td>JEFFREY L BURRELL</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/help-with-timmy-demo-for-2068-188/">Help with Timmy Demo for 2068</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/188">11 💬</a></td>
-<td>2021-10-27</td>
-<td>Adam Trionfo</td>
+<td>⭐ <a href="../../threads/t/regarding-improving-stock-video-1953/">Regarding Improving Stock Video</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1953">31 💬</a></td>
+<td>2023-01-15</td>
+<td>Frederic Freakazoid</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/intel-8080-zilog-z80-assembly-language-8432/">Intel 8080 / Zilog Z80 Assembly Language</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8432">10 💬</a></td>
-<td>2025-09-07</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/abq-user-group-meeting-sat-feb-1-2025-7673/">ABQ User Group Meeting - Sat. Feb. 1, 2025</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7673">10 💬</a></td>
-<td>2025-02-13</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/loading-video-games-from-vinyl-records-zx-spectrum-thompson--6549/">Loading video games from vinyl records | ZX Spectrum Thompson Twins Adventure G</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6549">9 💬</a></td>
-<td>2024-05-20</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/a-bluetooth-multicart-for-the-astrocade-8675/">A Bluetooth Multicart... for the Astrocade?</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/8675">8 💬</a></td>
-<td>2025-10-26</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/ts2068-divmmc-future-twister-board-2040-printer-334/">ts2068 - divMMC Future - Twister Board - 2040 Printer</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/334">8 💬</a></td>
-<td>2021-08-29</td>
-<td>Willie Jones</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/ts1510-clone-from-carl-6724/">TS1510 Clone from Carl</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6724">7 💬</a></td>
-<td>2024-07-05</td>
-<td>andy</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/timex-sinclair-online-user-group-meeting-sunday-march-19-2996/">Timex/Sinclair Online User Group Meeting: Sunday, March 19</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/2996">6 💬</a></td>
-<td>2023-03-20</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/prices-on-ebay-2536/">Prices on Ebay</a> <a href="https://ts2068.groups.io/g/main/message/2479">↳ #2479</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/2536">6 💬</a></td>
-<td>2022-12-24</td>
-<td>Mark Scheck</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/bb-1-control-module-6143/">BB-1 Control Module</a> <a href="https://ts2068.groups.io/g/main/message/6145">↳ #6145</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6143">6 💬</a></td>
+<td>⭐ <a href="../../threads/t/ts1000-ts1500-conversion-project-5664/">TS1000 -&gt; TS1500 Conversion Project</a> <a href="https://ts2068.groups.io/g/main/message/6145">↳ #6145</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5664">31 💬</a></td>
 <td>2024-02-22</td>
-<td>andy</td>
+<td>Carl Miles</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/ts-2068-rs-232-output-from-joystick-port-details-5677/">TS 2068 RS-232 output from joystick port details</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5677">6 💬</a></td>
-<td>2024-01-17</td>
-<td>qwertyfan2000</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/2068-and-pico-info-5363/">2068 and pico info</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5363">5 💬</a></td>
-<td>2024-01-15</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/best-address-in-16mb-to-decode-exrom-dock-and-main-into-4975/">Best Address in 16MB to decode EXROM, DOCK and Main into</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4975">5 💬</a></td>
-<td>2023-11-24</td>
-<td>Michael A. Druckenmiller</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/rf-to-composite-converter-2682/">RF to Composite converter</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2682">4 💬</a></td>
-<td>2023-01-18</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/zebra-os-64-455/">Zebra OS-64</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/455">4 💬</a></td>
-<td>2022-09-24</td>
+<td>⭐ <a href="../../threads/t/my-new-2068-toys-rgb-monitor-adapter-works-hooray-530/">My New 2068 Toys/RGB Monitor Adapter Works - Hooray!</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/530">26 💬</a></td>
+<td>2024-05-17</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/interesting-stuff-on-ftp-nvg-ntnu-no-3554/">Interesting stuff on ftp.nvg.ntnu.no</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3554">4 💬</a></td>
-<td>2023-05-19</td>
+<td>⭐ <a href="../../threads/t/topics-for-next-timex-sinclair-zoom-meeting-end-of-july-242/">Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)</a> <a href="https://ts2068.groups.io/g/main/message/243">↳ #243</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/242">20 💬</a></td>
+<td>2021-07-20</td>
+<td>Eduardo Fuentes</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/interesting-announcements-from-last-night-s-load-zx-museum-l-4623/">Interesting announcements from last night’s Load ZX Museum livestream</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4623">18 💬</a></td>
+<td>2023-11-03</td>
 <td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/yuv-to-rgb-conversion-pcb-from-david-5594/">YUV to RGB conversion PCB from David...</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5594">17 💬</a></td>
+<td>2024-01-15</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/potential-full-color-video-solution-386/">Potential full color video solution</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/386">16 💬</a></td>
+<td>2021-10-27</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/video-board-update-3253/">Video Board Update</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3253">16 💬</a></td>
+<td>2023-05-17</td>
+<td>JEFFREY L BURRELL</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/sinclair-zx80-and-the-chroma80-6152/">Sinclair ZX80 and the Chroma80</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6152">15 💬</a></td>
+<td>2024-03-30</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/a-glorious-day-66/">A glorious day!</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/66">15 💬</a></td>
+<td>2022-04-01</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/terminator-1000-batery-powered-timex-1000-6703/">Terminator 1000 - batery powered Timex 1000</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6703">12 💬</a></td>
+<td>2024-07-01</td>
+<td>Greg Skuza</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/composite-tvs-and-monitors-5508/">Composite TVs and Monitors</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5508">12 💬</a></td>
+<td>2024-01-17</td>
+<td>andy</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts-pico-expansion-board-4956/">TS-Pico Expansion Board</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4956">12 💬</a></td>
+<td>2023-11-22</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts-2068-extended-video-display-option-i-will-only-ask-once-b-8918/">TS 2068 Extended Video Display Option: I will only ask ONCE but I think I know t</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/8918">11 💬</a></td>
+<td>2026-01-08</td>
+<td>Thomas Hynes</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/t-s-video-board-monitor-questions-8706/">T/S Video Board/Monitor Questions</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/8706">11 💬</a></td>
+<td>2025-11-01</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/hardware-help-2852/">Hardware help?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2852">10 💬</a></td>
+<td>2023-02-25</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/timex-sinclair-1000-rf-out-to-tv-2470/">Timex/Sinclair 1000 RF out to TV</a> <a href="https://ts2068.groups.io/g/main/message/2479">↳ #2479</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2470">10 💬</a></td>
+<td>2022-12-22</td>
+<td>Ryan Gray</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/wide-video-modes-8416/">Wide video modes</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8416">10 💬</a></td>
+<td>2025-08-28</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/rgb-video-upgrade-adapter-for-t-s-2068-504/">RGB Video Upgrade/Adapter for T/S 2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/504">10 💬</a></td>
+<td>2021-12-03</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts2068-r69-value-in-composite-video-output-circuit-4013/">TS2068: R69 value in composite video output circuit?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4013">8 💬</a></td>
+<td>2023-08-25</td>
+<td>Brett Hallen</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/t-s-2068-composite-to-hdmi-problems-2020/">T/S 2068 Composite to HDMI Problems</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/2020">7 💬</a></td>
+<td>2022-09-23</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/yet-another-attempt-at-getting-decent-video-2033/">Yet another attempt at getting decent video</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2033">5 💬</a></td>
+<td>2022-11-07</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/connect-ts2068-to-monitor-8365/">Connect TS2068 to monitor</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8365">5 💬</a></td>
+<td>2025-08-01</td>
+<td>Daniel Santos</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/new-cpld-working-only-with-z80-nmos-cpu-9251/">new CPLD working (only with z80 nmos cpu)</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9251">4 💬</a></td>
+<td>2026-04-29</td>
+<td>antonio vitor</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/hi-res-upgrade-7815/">Hi-Res Upgrade</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7815">4 💬</a></td>
+<td>2025-03-09</td>
+<td>larry lorenson</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/tc-2068-no-bright-black-mod-6721/">TC 2068 no bright black mod</a></td>
@@ -808,178 +862,190 @@
 <td>Carl Miles</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/3-screenshots-9120/">3 screenshots</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9120">3 💬</a></td>
+<td>⭐ <a href="../../threads/t/tc2048-hi-resolution-graphics-9115/">TC2048 Hi-Resolution Graphics</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9115">3 💬</a></td>
 <td>2026-03-24</td>
 <td>Gus Lahoski</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/carl-miles-9068/">Carl Miles</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/9068">3 💬</a></td>
-<td>2026-03-09</td>
+<td>⭐ <a href="../../threads/t/zx-wespi-nano-project-replaces-the-rf-modulator-and-brings-v-8672/">ZX-Wespi Nano Project - Replaces the RF Modulator and brings VGA Video and Netwo</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8672">3 💬</a></td>
+<td>2025-10-24</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/rgb-adapter-audio-7758/">RGB adapter audio</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7758">3 💬</a></td>
+<td>2025-02-12</td>
+<td>Ryan Gray</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/no-video-output-on-my-2068-7557/">No video output on my 2068.</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7557">3 💬</a></td>
+<td>2025-01-21</td>
+<td>Christian Mann</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts1500-composite-video-output-3012/">TS1500 composite video output</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3012">2 💬</a></td>
+<td>2023-03-20</td>
+<td>Claudius</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/zx81-video-including-pseudo-hires-true-hires-wrx-and-rampack-2671/">ZX81 video including pseudo hires, true hires (wrx), and rampack mod</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2671">2 💬</a></td>
+<td>2023-01-17</td>
+<td>Tim H</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/digital-zx81-ts1000-back-porch-mod-for-2c184-or-earlier-ula-9061/">Digital ZX81/TS1000 back porch mod for 2C184 or earlier ULA</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9061">2 💬</a></td>
+<td>2026-03-04</td>
 <td>RichJ</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/woohoo-a-first-class-goto-statement-2303/">WOOHOO! A first-class GOTO statement!!</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/2303">3 💬</a></td>
-<td>2022-11-11</td>
-<td>tbaaron</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/t-s-2068-1500-and-1000-ml-programming-and-interfacing-book-8719/">T/S 2068, 1500, and 1000 ML Programming and Interfacing Book</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8719">3 💬</a></td>
-<td>2025-11-04</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/sinclair-survival-and-across-the-pond-timex-columns-6024/">"Sinclair Survival" and ""Across the Pond" Timex Columns</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6024">3 💬</a></td>
-<td>2024-02-13</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/zoom-mtg-monday-dec-6-9pm-est-516/">Zoom mtg Monday Dec 6 9pm EST</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/516">3 💬</a></td>
-<td>2021-12-07</td>
+<td>⭐ <a href="../../threads/t/getting-the-bright-signal-331/">Getting the BRIGHT signal</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/331">2 💬</a></td>
+<td>2021-08-24</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/2068-7-game-cartridge-3527/">2068 7 Game Cartridge</a> <a href="https://ts2068.groups.io/g/main/message/2992">↳ #2992</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3527">3 💬</a></td>
-<td>2023-05-16</td>
-<td>Willie Jones</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/retro-computer-fairs-timex-sinclair-presence-2912/">Retro computer fairs-Timex Sinclair presence</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/2912">2 💬</a></td>
-<td>2023-02-26</td>
-<td>qwertyfan2000</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/timex-data-link-watch-8939/">Timex Data-Link Watch</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8939">2 💬</a></td>
-<td>2026-01-09</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/paul-demelto-ts1000-donations-4706/">Paul DeMelto, TS1000 donations.</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4706">2 💬</a></td>
-<td>2023-11-04</td>
-<td>***</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/a-program-modified-by-willie-1163/">A program modified by Willie</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1163">2 💬</a></td>
-<td>2022-04-01</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/what-s-new-at-timexsinclair-com-250/">What's new at TimexSinclair.com</a> <a href="https://ts2068.groups.io/g/main/message/243">↳ #243</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/250">2 💬</a></td>
-<td>2021-07-21</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ Tape Archiving Ideas?</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2659">1 💬</a></td>
-<td>2023-01-16</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ Reminder: Timex/Sinclair Online User Group Meeting Monday Apr 1</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6414">1 💬</a></td>
-<td>2024-03-31</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>⭐ Addendum-to Danial Santos re; 2068 to monitor</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8376">1 💬</a></td>
-<td>2025-08-02</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td>⭐ Event: Timex Sinclair User Group Meeting (Sunday afternoon) - Sunday, March 16,</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7819">1 💬</a></td>
-<td>2025-03-09</td>
-<td>Group Notification</td>
-</tr>
-<tr>
-<td>⭐ System Software Question STRMS &amp; CHANS</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4211">1 💬</a></td>
-<td>2023-08-25</td>
-<td>Michael A. Druckenmiller</td>
-</tr>
-<tr>
-<td>⭐ Andertone email list</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3730">1 💬</a></td>
+<td>⭐ Z88DK Compiler Switches For Display Modes</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3729">1 💬</a></td>
 <td>2023-06-06</td>
-<td>David Anderson</td>
+<td>JEFFREY L BURRELL</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/any-ts-2068-main-pcb-updates-6932/">Any TS 2068 main PCB updates?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6932">25 💬</a></td>
-<td>2024-08-25</td>
-<td>josef.jelinek</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/a-sad-day-23/">A sad day...</a> 📎</td>
+<td><a href="../../threads/t/a-sad-day-23/">A sad day...</a> <a href="https://ts2068.groups.io/g/main/message/40">↳ #40</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/23">21 💬</a></td>
 <td>2021-11-03</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/topics-for-next-timex-sinclair-zoom-meeting-end-of-july-242/">Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/242">20 💬</a></td>
-<td>2021-07-20</td>
-<td>Eduardo Fuentes</td>
+<td><a href="../../threads/t/i-am-trying-to-setup-a-sinclair-zx-80-and-i-need-a-little-he-2885/">I am trying to setup a Sinclair ZX-80 and I need a little help</a> <a href="https://ts2068.groups.io/g/main/message/2919">↳ #2919</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2885">20 💬</a></td>
+<td>2023-02-27</td>
+<td>John Mobley</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/timex-sinclair-key-thing-8542/">Timex Sinclair key thing</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8542">13 💬</a></td>
-<td>2025-10-30</td>
-<td>Joao Diogo Ramos</td>
+<td><a href="../../threads/t/found-a-timex-sinclair-2068-7073/">Found a Timex Sinclair 2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7073">19 💬</a></td>
+<td>2024-10-02</td>
+<td>Thomas Hynes</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/new-member-267/">New Member</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/267">11 💬</a></td>
-<td>2021-08-04</td>
-<td>willie46151</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/a-difficult-way-to-load-a-basic-program-9106/">A Difficult Way to Load a BASIC Program</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9106">9 💬</a></td>
-<td>2026-03-26</td>
+<td><a href="../../threads/t/christmas-tunes-played-on-the-ts-2608-7378/">Christmas tunes played on the TS 2608</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7378">17 💬</a></td>
+<td>2024-12-06</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/timex-computer-club-card-5187/">Timex Computer Club card!</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5187">7 💬</a></td>
-<td>2023-12-11</td>
+<td><a href="../../threads/t/timex-sinclair-display-at-vcfmw-4257/">Timex Sinclair display at VCFMW</a> <a href="https://ts2068.groups.io/g/main/message/4262">↳ #4262</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4257">12 💬</a></td>
+<td>2023-11-04</td>
+<td>Floppy Days Podcast - Ra</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/arrived-timex-sinclair-2068-with-an-issue-7114/">Arrived: Timex Sinclair 2068 - with an issue</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7114">10 💬</a></td>
+<td>2024-10-05</td>
+<td>Thomas Hynes</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/chroma81-8285/">Chroma81</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8285">8 💬</a></td>
+<td>2025-07-29</td>
+<td>Floppy Days Podcast - Ra</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/online-user-group-meeting-feb-7-9pm-est-705/">Online User Group Meeting Feb 7 9pm EST</a> <a href="https://ts2068.groups.io/g/main/message/715">↳ #715</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/705">8 💬</a></td>
+<td>2022-02-08</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/spectrum-cart-conversions-to-t-s-2068-622/">Spectrum Cart Conversions to T/S 2068?</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/622">7 💬</a></td>
-<td>2022-01-06</td>
-<td>Kevin Steinhaus</td>
+<td><a href="../../threads/t/this-is-just-turning-into-a-comedy-of-errors-7153/">This is just turning into a comedy of errors</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7153">8 💬</a></td>
+<td>2024-10-07</td>
+<td>Thomas Hynes</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/a-breakthrough-3936/">A breakthrough!</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3936">6 💬</a></td>
+<td><a href="../../threads/t/testing-my-new-tspico-and-vga-video-cards-6687/">Testing my new TSPico and VGA video cards</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6687">7 💬</a></td>
+<td>2024-06-26</td>
+<td>JEFFREY L BURRELL</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/hi-color-frogger-8789/">Hi-Color Frogger?</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/8789">7 💬</a></td>
+<td>2025-11-30</td>
+<td>Joao Encarnado</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/retro-tv-monitor-6108/">retro TV/Monitor</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6108">7 💬</a></td>
+<td>2024-02-23</td>
+<td>Paul Holmgren</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/to-daniel-santos-8372/">To: Daniel Santos.</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/8372">7 💬</a></td>
+<td>2025-08-03</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/ts-1500-unknown-port-4861/">TS-1500 unknown port</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4861">7 💬</a></td>
+<td>2023-11-19</td>
+<td>François Lanciault</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/new-t-s-2068-owner-3934/">new T/S 2068 owner</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3934">7 💬</a></td>
 <td>2023-06-30</td>
-<td>David Anderson</td>
+<td>Floppy Days Podcast - Ra</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/video-of-last-night-s-roup-meeting-434/">Video of last night’s roup meeting</a> <a href="https://ts2068.groups.io/g/main/message/40">↳ #40</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/434">6 💬</a></td>
-<td>2021-11-04</td>
-<td>Bobby Avi</td>
+<td><a href="../../threads/t/sat-may-13-2023-abq-user-group-meeting-3563/">Sat. May 13, 2023: ABQ User Group Meeting</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3563">7 💬</a></td>
+<td>2023-05-23</td>
+<td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/books-listed-on-the-site-3614/">books listed on the site</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3614">6 💬</a></td>
-<td>2023-05-25</td>
-<td>David Anderson</td>
+<td><a href="../../threads/t/video-inverter-for-ts1000-6640/">Video inverter for TS1000</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/6640">6 💬</a></td>
+<td>2024-06-14</td>
+<td>Greg Skuza</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/z-term-64-terminal-program-5902/">"Z-Term 64" Terminal Program</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5902">6 💬</a></td>
+<td>2024-02-06</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/rgb-hdmi-for-1000-1500-1944/">RGB / HDMI for 1000 / 1500</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1944">6 💬</a></td>
+<td>2022-09-05</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/ts1000-composite-mod-279/">TS1000 Composite mod</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/279">6 💬</a></td>
+<td>2021-08-04</td>
+<td>Jonathan Toy</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/two-person-timex-user-group-meeting-8689/">Two-Person Timex User Group Meeting</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/8689">5 💬</a></td>
+<td>2025-10-30</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/composite-video-with-and-without-reverse-video-on-a-zx81-3209/">Composite Video with and without reverse video on a ZX81</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3209">4 💬</a></td>
+<td>2023-04-20</td>
+<td>John Mobley</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/ts1000-display-question-6911/">TS1000 Display Question</a></td>
@@ -988,226 +1054,160 @@
 <td>Carlos M. Nunez, M.D.</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/2026-vintage-computer-fest-attendance-and-coordination-8798/">2026 Vintage Computer Fest attendance and coordination</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/8798">4 💬</a></td>
-<td>2025-12-01</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/oy-anutter-strange-old-piece-6169/">Oy, anutter strange Old piece</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/6169">4 💬</a></td>
-<td>2024-02-24</td>
-<td>Paul Holmgren</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/missing-pages-from-t-s-2068-personal-color-tech-ref-manual-1457/">Missing Pages from T/S 2068 Personal Color Tech. Ref. Manual</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/1457">4 💬</a></td>
-<td>2022-05-22</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/when-should-you-say-battery-and-when-should-you-say-cell-4889/">When should you say battery and when should you say cell?</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4889">4 💬</a></td>
-<td>2023-11-20</td>
+<td><a href="../../threads/t/tv-brands-or-rf-to-composite-converter-2787/">TV Brands or RF to Composite Converter</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2787">4 💬</a></td>
+<td>2023-02-04</td>
 <td>John Mobley</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/ts-online-user-group-meeting-monday-october-7-7139/">TS Online User Group Meeting Monday October 7</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7139">4 💬</a></td>
-<td>2024-10-08</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/westride-2050-modem-3238/">Westride 2050 modem</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3238">3 💬</a></td>
-<td>2023-04-22</td>
-<td>John Mobley</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx81-utilities-2800/">ZX81 utilities</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/2800">3 💬</a></td>
-<td>2023-02-07</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/timex-computer-holiday-programs-8624/">Timex Computer Holiday Programs</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8624">3 💬</a></td>
-<td>2025-10-20</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/bouncing-ball-1943/">Bouncing Ball</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1943">3 💬</a></td>
-<td>2022-09-06</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/thank-you-paul-and-john-3577/">Thank You Paul and John</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3577">3 💬</a></td>
-<td>2023-05-19</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx81nu-zx81-clone-7118/">ZX81NU ZX81 clone</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7118">3 💬</a></td>
-<td>2024-10-02</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/sinclair-zx80-zx81-memory-map-for-rom-and-rom-checksum-calcu-2935/">Sinclair ZX80/ZX81 Memory Map for ROM and ROM Checksum Calculator</a> <a href="https://ts2068.groups.io/g/main/message/2919">↳ #2919</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/2935">2 💬</a></td>
-<td>2023-02-28</td>
-<td>John Mobley</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/mark-your-calendar-danny-ross-sunday-feb-19-2pm-2687/">Mark your calendar: Danny Ross, Sunday Feb 19 2pm</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/2687">2 💬</a></td>
+<td><a href="../../threads/t/rf-to-composite-converter-2682/">RF to Composite converter</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2682">4 💬</a></td>
 <td>2023-01-18</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/some-ts1510-resources-5895/">Some TS1510 resources</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/5895">2 💬</a></td>
-<td>2024-02-07</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/a-brief-update-2013/">A brief update</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/2013">2 💬</a></td>
+<td><a href="../../threads/t/romantic-robot-videoface-2014/">Romantic Robot Videoface</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/2014">4 💬</a></td>
 <td>2022-09-22</td>
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/unbelievable-facts-8380/">Unbelievable facts</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8380">2 💬</a></td>
-<td>2025-08-07</td>
-<td>Ryan Gray</td>
+<td><a href="../../threads/t/hdmi-out-with-ts-pico-5184/">HDMI out with TS Pico</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5184">4 💬</a></td>
+<td>2023-12-11</td>
+<td>Floppy Days Podcast - Ra</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/pinball-cart-for-2068-4714/">Pinball cart for 2068</a> <a href="https://ts2068.groups.io/g/main/message/4262">↳ #4262</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4714">2 💬</a></td>
-<td>2023-11-04</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zoom-meeting-with-jeri-ellsworth-4708/">Zoom meeting with Jeri Ellsworth</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/4708">2 💬</a></td>
-<td>2023-11-04</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/instead-of-the-what-if-how-about-what-it-did-and-the-magic-o-7901/">Instead of the WHAT IF how about WHAT IT DID and the Magic of Timex Sinclair Com</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7901">2 💬</a></td>
+<td><a href="../../threads/t/pico-video-question-issue-any-thoughts-7897/">Pico Video Question, Issue Any thoughts?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7897">4 💬</a></td>
 <td>2025-03-31</td>
 <td>Thomas Hynes</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/sna-files-with-spin-spectrum-emulator-3844/">.SNA Files with Spin Spectrum emulator</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3844">2 💬</a></td>
-<td>2023-06-20</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/okay-3rd-time-is-a-power-supply-7154/">Okay 3rd time is a Power Supply</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7154">2 💬</a></td>
-<td>2024-10-06</td>
-<td>Thomas Hynes</td>
-</tr>
-<tr>
-<td>Reminder: User Group Meeting Monday July 1</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6719">1 💬</a></td>
-<td>2024-06-30</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>spectrum ROM</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6646">1 💬</a></td>
-<td>2024-06-15</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/modified-listbasic-for-fuse-utilities-9130/">Modified listbasic for FUSE utilities</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9130">1 💬</a></td>
-<td>2026-03-26</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/blue-screen-of-life-6502/">Blue Screen of Life</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6502">1 💬</a></td>
-<td>2024-04-17</td>
-<td>Jay Carlson</td>
-</tr>
-<tr>
-<td>PCB repair soldering/unsoldering techniques</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5998">1 💬</a></td>
-<td>2024-02-11</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td>TS Online User Group Meeting Monday August 4</td>
-<td><a href="https://ts2068.groups.io/g/main/message/8358">1 💬</a></td>
-<td>2025-07-30</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>15 volt PS for TS2068</td>
-<td><a href="https://ts2068.groups.io/g/main/message/1389">1 💬</a></td>
-<td>2022-05-04</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>TS Online User Group Meeting Sunday March 16</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7826">1 💬</a></td>
-<td>2025-03-12</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>Zebra Systems on TV in 1988 <a href="https://ts2068.groups.io/g/main/message/715">↳ #715</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/724">1 💬</a></td>
-<td>2022-02-08</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>Off Topic CP/M Freebie</td>
-<td><a href="https://ts2068.groups.io/g/main/message/678">1 💬</a></td>
-<td>2022-01-27</td>
-<td>JEFFREY L BURRELL</td>
-</tr>
-<tr>
-<td>Zoom mtg Monday Dec 20</td>
-<td><a href="https://ts2068.groups.io/g/main/message/548">1 💬</a></td>
-<td>2021-12-12</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>File Notifications #file-notice</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7443">1 💬</a></td>
-<td>2024-12-13</td>
-<td>Group Notification</td>
-</tr>
-<tr>
-<td>TS Online User Group Meeting Sunday December 15</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7420">1 💬</a></td>
-<td>2024-12-08</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td>Micropython versions and TS-Pico</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7354">1 💬</a></td>
-<td>2024-11-29</td>
-<td>Ricardo Calcagno</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx-spectrum-question-6635/">ZX Spectrum Question</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6635">4 💬</a></td>
-<td>2024-06-15</td>
-<td>Claudius</td>
+<td><a href="../../threads/t/multiple-video-monitor-output-7423/">Multiple video monitor output</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7423">4 💬</a></td>
+<td>2024-12-10</td>
+<td>qwertyfan2000</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/hi-res-program-follow-up-9118/">Hi-res program follow-up</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9118">3 💬</a></td>
 <td>2026-03-25</td>
 <td>Gus Lahoski</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/did-something-stupid-with-ts2068-extender-and-twister-rom-hd-5959/">Did something stupid with TS2068 Extender and Twister/ROM/HDMI card</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/5959">3 💬</a></td>
+<td>2024-02-09</td>
+<td>Dennis.g.brown</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx-wespi-board-7791/">zx wespi board</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7791">3 💬</a></td>
+<td>2025-03-11</td>
+<td>larry lorenson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/t-s-2068-color-palette-comparison-617/">T/S 2068 Color Palette Comparison</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/617">3 💬</a></td>
+<td>2022-01-05</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/hi-res-on-t-s-1500-3558/">Hi-Res on T/S 1500</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3558">3 💬</a></td>
+<td>2023-05-19</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/screen-to-defb-9131/">SCREEN$ to DEFB</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9131">2 💬</a></td>
+<td>2026-03-26</td>
+<td>Gus Lahoski</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/paul-demelto-ts1000-donations-4706/">Paul DeMelto, TS1000 donations.</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4706">2 💬</a></td>
+<td>2023-11-04</td>
+<td>***</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/pal-software-on-my-t-s-2068-676/">PAL Software on my T/S 2068</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/676">2 💬</a></td>
+<td>2022-01-23</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/2068-power-supply-mod-dave-s-u-tube-video-3842/">2068 Power supply mod - Dave's U-Tube video</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3842">2 💬</a></td>
+<td>2023-06-20</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/reminder-zoom-ts-user-group-meeting-9pm-est-431/">Reminder: Zoom TS User Group Meeting 9pm EST</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/431">2 💬</a></td>
+<td>2021-11-02</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx-vga-joy-compatibility-with-ts2068-7351/">ZX-VGA-JOY Compatibility with TS2068</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7351">2 💬</a></td>
+<td>2024-11-28</td>
+<td>Patrick Leclerc</td>
+</tr>
+<tr>
+<td>issues with HDMI</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6951">1 💬</a></td>
+<td>2024-08-22</td>
+<td>Floppy Days Podcast - Ra</td>
+</tr>
+<tr>
+<td>TS 2068 Personal Color Computer Video Interface</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6501">1 💬</a></td>
+<td>2024-04-17</td>
+<td>Jay Carlson</td>
+</tr>
+<tr>
+<td>Raspberry Pi Pico RGB to VGA converter</td>
+<td><a href="https://ts2068.groups.io/g/main/message/8623">1 💬</a></td>
+<td>2025-10-20</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>RGB - Solid Display for Programming!</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1486">1 💬</a></td>
+<td>2022-05-19</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/moire-patterns-program-1388/">Moire Patterns Program</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/1388">1 💬</a></td>
+<td>2022-05-04</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>RGB adapter</td>
+<td><a href="https://ts2068.groups.io/g/main/message/543">1 💬</a></td>
+<td>2021-12-11</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td>A tape/video solution for the ZX81 that may apply to the 2068</td>
+<td><a href="https://ts2068.groups.io/g/main/message/258">1 💬</a></td>
+<td>2021-07-19</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/3-screenshots-9120/">3 screenshots</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9120">3 💬</a></td>
+<td>2026-03-24</td>
+<td>Gus Lahoski</td>
+</tr>
+<tr>
+<td>spectrum ROM</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6646">1 💬</a></td>
+<td>2024-06-15</td>
+<td>RichJ</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/screenshot-9124/">Screenshot</a> 📎</td>
