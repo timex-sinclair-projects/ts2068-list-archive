@@ -1,38 +1,53 @@
 {
-  "summary_md": "Software preservation is one of the group's most active, longest-running efforts, driven mainly by **Adam Trionfo** and **David Anderson**, with steady help from **Ryan Gray**, **Larry Lorenson**, **Michael Hart**, **Jon**, **Joe VandeZande** and others. The consensus workflow is well-established and recurs in nearly every thread: record both sides of a cassette as a raw **WAV** (good level, mono is fine), then convert to **TZX/TAP** for emulators and modern hardware, and verify by loading on a real T/S 2068 or in an emulator. The hard-won lesson is that standalone command-line converters (TZXTools, MAKETZX, the zx81stuff.org.uk \"ZX81 Tape Converter,\" tzxwav) frequently choke on imperfect recordings, while **FUSE's \"Save As\" is the most reliable fallback** because it adaptively re-tunes its decode parameters mid-load. The standard recipe that emerged: massage the WAV in **Audacity** until FUSE will load each piece, run a second FUSE instance with the tape-header-reading utility (from the Fort Worth user-group library tape) to recover auto-start lines and CODE addresses/lengths, then save back out clean.\n\nFor **ZX81/TS1000 audio** — which FUSE and Zesarux handle poorly — the recommended tools are **EightyOne** (its WAV viewer has load-time tweaking), Larry Lorenson's find of mvindahl's `zx81-dat-tape-reader` (which keys on the 3.2kHz frequency instead of amplitude, needs Node.js), and Tim Swenson / Ryan Gray's `zx81list.c` and `zx81-utils` for listing .P-file BASIC. Practical hardware tips recur: the TS2068 ear jack is \"deaf,\" so insert a powered speaker between source and input; use a deck with a TONE control; and Carl Miles gave a detailed primer on sticking to Type I \"Normal Position\" tapes for shoebox recorders. Archived material is uploaded to **archive.org** and indexed on **timexsinclair.com**, with David adopting the **TOSEC naming convention** for filenames.\n\nThe biggest preservation wins were the wholesale digitizing of **user-group library tapes** — CATS Tapes 8 and 9, the Fort Worth TSUG tapes (FW-TSUG-II WAVs still being cleaned up by Michael Hart two years later), and the multi-year \"T/S 2068 Library Tape Archiving Process\" thread (2022–2026). David's batch-archiving weekend (\"A plethora of programs\") recovered Tech-Draw, Sprites 2068, QED, PC-DRAW and Quicksilver Spectrum-to-2068 conversions. A standout human-interest strand is the **Dan Tandberg / Calliope Software** recovery: Adam tracked down the author of Starblasters/Timeblasters/Metagraphics/Rampager, drove to his house to collect surviving tapes (Mazeball turned out blank), partially disassembled Timeblasters (dz80 with LUA scripts; Larry Lorenson helped map ~4K of hidden machine code), and corresponded with Tandberg directly — preserving both software and its oral history.\n\nSeveral threads drifted INTO archiving from other starting points: a \"Help me fix a file in The Crown?\" request became a deep TZX/TAP debugging clinic (Ryan Gray's tips on concatenating TAP files with `cat`/`copy /b` and `tzxmerge`); the \"Modems and VoIP\" thread veered into WAV-to-TZX loading advice; and an image-converter thread explored turning photos into SCREEN$ files. A sobering subtext is media fragility: a large rescued trove came from **Jack Boatwright** (\"the Indiana Jones of preserving Timex/Sinclair stuff\"), who shipped boxes of tapes, disks and Oliger hardware to David after a garage fire destroyed most of his collection — which fed the recurring (inconclusive) \"American museum\" discussion. Open problems remain: no fully reliable ZX81 audio path, no master list of what's archived vs. still needing work, and Ryan Gray's thoughtful caution that bad machine translations or low-res scans, once published, can corrupt the historical record going forward.",
+  "summary_md": "Software preservation is one of the group's longest-running efforts, anchored by **Adam Trionfo** and **David Anderson** with steady help from **Ryan Gray**, **Larry Lorenson**, **Michael Hart**, **Jon**, **Carl Miles** and **Joe VandeZande**. The settled workflow recurs across nearly every thread: record both sides of a cassette as a raw **WAV** (decent level, mono is fine), then convert to **TZX/TAP** for emulators and modern hardware, and verify by loading on a real T/S 2068 or under emulation. The hard-won lesson is that standalone command-line converters (TZXTools, MAKETZX, the zx81stuff.org.uk \"ZX81 Tape Converter,\" tzxwav) frequently choke on imperfect recordings while **FUSE's \"Save As\" is the most reliable fallback** because it adaptively re-tunes its decode parameters mid-load. The standard recipe: massage the WAV in **Audacity** until FUSE will load each piece, run a second FUSE instance with the tape-header-reading utility (from the Fort Worth user-group library tape) to recover auto-start lines and CODE addresses/lengths, then save back out clean. Several threads call out that **the TS2068 ear jack is \"deaf\"** — putting a powered speaker between the source and the EAR input is the routine fix when WAV-on-phone loaders fail.\n\nFor **ZX81/TS1000 audio** — which FUSE and Zesarux handle poorly — the recommended tools are **EightyOne** (its WAV viewer has load-time tweaking), Larry Lorenson's find of mvindahl's `zx81-dat-tape-reader` (which keys on the 3.2kHz frequency instead of amplitude, needs Node.js), `tape2wav` for one-shot .p-to-.tap conversion, and Tim Swenson / Ryan Gray's `zx81list.c` and `zx81-utils` for listing .P-file BASIC. Practical hardware tips recur: use a deck with a TONE control; insert a powered speaker before the EAR jack; and Carl Miles gave a primer on sticking to Type I \"Normal Position\" tapes for shoebox recorders, with the **Radio Shack Realistic Minisette-9** (and the GE 3-5361/3-5360 \"Silver Signature\" deck) being the closest commercial cousins to the original TS2020. Archived material is uploaded to **archive.org** and indexed on **timexsinclair.com**, with David adopting the **TOSEC naming convention** for filenames.\n\nThe biggest preservation wins were the wholesale digitizing of **user-group library tapes** — CATS Tapes 8 and 9, the Fort Worth TSUG tapes (FW-TSUG-II WAVs still being cleaned up by Michael Hart two years later, with the first seven files level-checked and posted to a shared Drive), and the multi-year \"T/S 2068 Library Tape Archiving Process\" thread (2022–2026). David's batch-archiving weekend (\"A plethora of programs\") recovered Tech-Draw, Sprites 2068, QED, PC-DRAW and Quicksilver Spectrum-to-2068 conversions. A standout human-interest strand is the **Dan Tandberg / Calliope Software** recovery: Adam tracked down the author of Starblasters/Timeblasters/Metagraphics/Rampager, drove to his house to collect surviving tapes (Mazeball turned out blank), partially disassembled Timeblasters (dz80 with LUA scripts; Larry Lorenson helped map ~4K of hidden machine code), and corresponded with Tandberg directly. Parallel oral-history hunts include Adam's outreach to the **New Mexico Timex circle** (Art Colgate, Ray Kingsley, Sinware, the QZX newsletter via Alex Burr), and Carl Miles unearthing his own 1985 **TS2068 Diagnostic Cartridge** sources — EXROM disassembly, hand-written Z80, Tasword help files — and scanning them in grayscale to two Dropbox parts.\n\nSeveral threads drifted INTO archiving from other starting points: a \"Help me fix a file in The Crown?\" request became a deep TZX/TAP debugging clinic (Ryan Gray's tips on concatenating TAP files with `cat`/`copy /b` and `tzxmerge`); an \"Adventures in .tap and .tzx\" loading-failure thread ended on the \"TS2068 is deaf, add a powered speaker\" diagnosis; a Timex 1500 \"LOAD\\\"\\\" yields strange lines\" repair thread turned out to be insufficient EAR-input level, not a ULA fault, with David pointing the owner to `tape2wav` to convert .p files; and a \"Print Byte Power from the Emulator\" thread became Adam's recipe for routing ZEsarUX's virtual 2040 printer to an OCR text file (vs. EightyOne's BMP-only output), which Scott Lorincz and Adam used to argue for making \"tape preservation\" a recurring Zoom-meeting topic. A sobering subtext is media fragility: a large rescued trove came from **Jack Boatwright** (\"the Indiana Jones of preserving Timex/Sinclair stuff\"), who shipped boxes of tapes, disks and Oliger hardware to David after a garage fire destroyed most of his collection. Open problems remain: no fully reliable ZX81 audio path, no master list of what's archived vs. still needing work, and Ryan Gray's caution that bad machine translations or low-res scans, once published, can corrupt the historical record going forward.",
   "key_threads": [
     {
-      "num": "5477",
+      "num": 5477,
       "title": "Help me fix a file in The Crown?",
       "why": "Richest hands-on TAP/TZX debugging clinic: why FUSE out-loads standalone tools, plus Ryan Gray's recipes for concatenating and merging tape files."
     },
     {
-      "num": "2455",
+      "num": 2455,
       "title": "T/S 2068 Library Tape Archiving Process",
-      "why": "Flagship multi-year thread documenting the full record-to-WAV-to-TZX workflow on real user-group library tapes."
+      "why": "Flagship multi-year thread documenting the full record-to-WAV-to-TZX workflow on real user-group library tapes, with Michael Hart's FW-TSUG-II share."
     },
     {
-      "num": "3475",
+      "num": 3475,
       "title": "A plethora of programs",
       "why": "David's batch-archiving weekend recovering Tech-Draw, Sprites 2068, QED and more, with Ryan's tape2wav/tzxtools chain and TOSEC naming."
     },
     {
-      "num": "3261",
+      "num": 3261,
       "title": "Archiving \"Timeblasters\" by Calliope Software",
       "why": "Best of the Dan Tandberg recovery threads: archiving plus disassembly notes, capturing both the software and its author's story."
     },
     {
-      "num": "2784",
+      "num": 2784,
       "title": "zx81 tape recovery",
       "why": "Centers on the unsolved ZX81 audio problem and the frequency-based zx81-dat-tape-reader tool, with collaborative debugging to get it running."
     },
     {
-      "num": "6555",
+      "num": 6591,
+      "title": "Looks like I found the documentation for my Diagnostics Cartridge...",
+      "why": "Carl Miles's 1985 TS2068 Diagnostic Cartridge source materials — EXROM disassembly, hand-written Z80, Tasword help — scanned and shared in two parts."
+    },
+    {
+      "num": 2668,
+      "title": "Adventures in .tap and .tzx",
+      "why": "Drifted into archiving from a loading-failure complaint, ending on the canonical \"TS2068 is deaf — insert a powered speaker before the EAR jack\" fix."
+    },
+    {
+      "num": 961,
+      "title": "Print \"Byte Power\" to from T/S 2068 Emulator?",
+      "why": "Emulator-based preservation angle: ZEsarUX's virtual 2040 prints to OCR/text where EightyOne forces BMP, and the seed of a recurring \"tape preservation\" Zoom topic."
+    },
+    {
+      "num": 6555,
       "title": "From Eric Johnson, by way of Jack Boatwright",
       "why": "Documents the large physical rescue of tapes and hardware after a garage fire, underscoring the media fragility behind the whole effort."
     },
     {
-      "num": "2636",
+      "num": 2636,
       "title": "A couple tapes for you to play around with",
       "why": "CATS Library Tapes 8 and 9 digitization with concrete MAKETZX/WinTZX/EightyOne advice for cleaning marginal recordings."
     }

@@ -20,3 +20,7 @@ View/download on the original groups.io message (group membership required).
 - [20230219_165838~2.jpg](https://ts2068.groups.io/g/main/message/2875) — image/jpeg, 370 KB (groups.io #2875)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)
