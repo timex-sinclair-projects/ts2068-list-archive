@@ -653,7 +653,7 @@
 
 <h1 id="modems-serial-rs-232">Modems, serial &amp; RS-232</h1>
 <p><em>Modems, RS-232/serial ports, terminals, BBS access, VoIP-with-modems, and the Timex 2050 modem.</em></p>
-<p><strong>38 threads · 473 messages · 2021-08-04 → 2026-02-11</strong></p>
+<p><strong>38 threads · 473 messages · 2021-08-04 → 2026-02-10</strong></p>
 <p>The group's modem and serial work splits into three intertwined strands: reviving the original <strong>Westridge / Timex-Sinclair 2050 modem</strong>, building <strong>new serial-port hardware</strong> for the TS2068, and finding <strong>modern ways to get the machines online</strong> (BBSes, telnet, Wi-Fi modems). On the 2050 front, Carl Miles emerged as the go-to restorer, repairing and repainting units from the Bill Miller and David Anderson collections and even fabricating a proper "TIMEX sinclair 2050" label for an otherwise-Westridge unit (the group believes few if any genuinely labeled 2050s shipped before Timex left the market). The consensus is that the 2050 is electrically a rebadged Westridge 2050 driven by MTERM / Smart Terminal software, and David Anderson folded the new photos and details into the timexsinclair.com page (to be cited from Wikipedia). A practical takeaway that recurs: a 2050 can be converted into a plain serial port by tapping the internal 8251 UART directly (RX/TX on pins 3 and 19), and you generally don't even need to cut the pulse-dial circuit to do it.</p>
 <p>Mike Druckenmiller Sr. drove the new-hardware effort, designing and ordering a batch of TS2068 serial-port cards built around an 8251/6850-style UART at I/O ports 126/127. Version 1 was "busted" by mechanical problems (the DB9 sat too far in and the edge-connector standoff was too short to fit under the case lid), prompting a v2 redesign; Carl Miles pushed the group toward cheap JLCPCB fabrication over the original ~$30/board quote. Mike eventually got the port working with his own machine code (PRINT #4 / LIST #4 out to a UART, with the driver living in BASIC lines 1-2), though reliable input and an above-RAMTOP driver were harder. Troubleshooting UART status flags (CTS/TDRE) in BASIC spawned a useful side-thread on bitwise AND in Timex BASIC, since it isn't native — Ryan Gray and Kevin posted DEF FN and INT-division tricks to test individual bits. A recurring complementary idea: pair the T/S serial port with a Raspberry Pi acting as a universal print server or bridge to other retro machines (echoing RWAP's RetroPrinter). Several people also explored the <strong>joystick-port-as-serial</strong> hack — bit-banging the AY chip's bidirectional port (Martin reported 115.2 kBd transmit / 57.6 kBd receive with a MAX232 and a few parts) — with the standing caveat that the TS2068's joystick-port diodes block output, unlike the Spectrum 128 / Atari designs that inspired it.</p>
 <p>For getting online, the group converged on terminal software like <strong>Z-Term 64 / SpecTerm 64</strong> (64-column; needs the OS-64 cartridge/.dck mounted first, a common gotcha) and <strong>MTERM</strong>, with practical snags documented (FUSE driver selection, TS-Pico .tap indexing, and video-passthrough conflicts with RGB-to-HDMI and twister boards). The biggest hurdle, raised repeatedly by Adam Trionfo, David Anderson and Mark Martin, is that almost nobody has a landline anymore: the workarounds are VoIP for genuine hardware dialing and telnet to internet BBSs for everyone else. Adam's long VoIP-line quest and his "Baud Day" gathering (3/12/24) are the best worked examples — real Atari and TS hardware plus iPad MuffinTerm and Windows telnet clients reaching Sinclair-dedicated boards (Sinclair Retro BBS in Italy, plus another) found via the Telnet BBS Guide. The easier modern path that several adopted is a <strong>Pico/ESP Wi-Fi modem</strong> — the Argentine Jorge Castillo / pastbytes "Microterm" joystick-port project shared by Ricardo Calcagno, or telnet/telehack.com — and David Anderson is independently building a Pico-with-Wi-Fi board that emulates the 8251 UART and routes it to a network connection. Ricardo notes the TS-Pico's Pico is pin-compatible with the Pico W / Pico 2W, so Wi-Fi could be added almost trivially once the source is released.</p>
@@ -690,19 +690,19 @@
 <tr>
 <td>⭐ <a href="../../threads/t/timex-2050-modem-and-serial-port-conversion-5417/">Timex 2050 Modem and Serial Port Conversion</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5417">53 💬</a></td>
-<td>2026-02-11</td>
+<td>2026-02-10</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879/">ABQ User Group Meeting - Sat. Feb. 3, 2024</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5879">40 💬</a></td>
-<td>2024-02-09</td>
+<td>2024-02-08</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/ts2060-parallel-and-serial-interfaces-4519/">TS2060 parallel and serial interfaces</a> <a href="https://ts2068.groups.io/g/main/message/4541">↳ #4541</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/4519">29 💬</a></td>
-<td>2023-10-25</td>
+<td>2023-10-24</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -714,7 +714,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/how-to-do-binary-comparison-bit-test-in-timex-basic-3958/">How to do Binary Comparison (BIT Test) in Timex Basic</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3958">22 💬</a></td>
-<td>2023-07-27</td>
+<td>2023-07-26</td>
 <td>kevin.personal</td>
 </tr>
 <tr>
@@ -828,13 +828,13 @@
 <tr>
 <td><a href="../../threads/t/bbs-newsletters-archive-progress-6027/">BBS Newsletters Archive Progress</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/6027">4 💬</a></td>
-<td>2024-02-13</td>
+<td>2024-02-12</td>
 <td>David Anderson</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/westride-2050-modem-3238/">Westride 2050 modem</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3238">3 💬</a></td>
-<td>2023-04-22</td>
+<td>2023-04-21</td>
 <td>John Mobley</td>
 </tr>
 <tr>
@@ -888,13 +888,13 @@
 <tr>
 <td><a href="../../threads/t/byte-back-modem-ebay-7080/">BYTE-BACK MODEM @ EBAY</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7080">4 💬</a></td>
-<td>2024-09-28</td>
+<td>2024-09-27</td>
 <td>Luis D'Ardis.</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/2050-modem-to-rs232-zebra-kit-673/">2050 modem to rs232 zebra kit</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/673">2 💬</a></td>
-<td>2022-01-19</td>
+<td>2022-01-18</td>
 <td>Willie Jones</td>
 </tr>
 <tr>
@@ -906,7 +906,7 @@
 <tr>
 <td>phones</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5474">1 💬</a></td>
-<td>2024-01-04</td>
+<td>2024-01-03</td>
 <td>larry lorenson</td>
 </tr>
 </tbody>

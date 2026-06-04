@@ -653,7 +653,7 @@
 
 <h1 id="basic-programming">BASIC programming</h1>
 <p><em>Sinclair/Timex BASIC programming — POKE/PEEK/USR, type-in listings, renumbering, BASIC techniques.</em></p>
-<p><strong>177 threads · 1388 messages · 2021-07-01 → 2026-05-23</strong></p>
+<p><strong>177 threads · 1388 messages · 2021-06-30 → 2026-05-22</strong></p>
 <p>BASIC programming on the list is overwhelmingly about <strong>rescuing and re-entering type-in programs</strong> from old newsletters and books, then preserving them in modern formats. Adam Trionfo and David Anderson drove a sustained campaign to type in classic listings (graphics one-liners, video art, sound demos, games) from sources like <em>Time Designs</em>, <em>TS Horizons</em>, the Boston Computer Society newsletter, and Jeff Mazur's <em>Intermediate/Advanced Guide</em>, testing them on real 2068 hardware and emulators (FUSE, ZEsarUX). The community consensus, voiced early by Edward Solly, is simple: grab any book of programs and just start typing, since re-entering and saving in TAP/TZX/P format may be the only way to preserve software rotting on old tapes. Contributors are encouraged to email finished programs to the list so they land in the files section and on David's site. There is no master list of what's already archived (a recurring request), though the T/S magazines on archive.org are the place to hunt for unarchived listings.</p>
 <p>The central practical tool is <strong>zmakebas</strong>, a C program that compiles ASCII BASIC text into a TAP file. Tim Swenson's <code>tsmake</code> preprocessor wraps it to translate TS2068-specific tokens (SOUND, ON ERR, RESET, STICK, FREE) into Spectrum equivalents. The group worked out zmakebas's quirks together: embedding inverse/PAPER/INK escape codes for reverse-video characters (Obstacle Run), the backslash escaping issue (it's a block-graphics escape, not a literal), and limited sanity-checking. Ryan Gray became the de-facto maintainer, fixing the ON ERR / ON ERR RESET handling and adding the missing DELETE keyword in his fork. For building it on Windows, the advice is to use Cygwin/gcc rather than Visual Studio; an old Borland TurboC DOS build is known to corrupt SOUND statements. Other dev tooling mentioned: PASMO and Boriel/Z88DK for compiling, the KliveIDE environment, and the TimeMachine BASIC compiler (which several couldn't get working).</p>
 <p>Recurring technique questions got concrete answers. <strong>Bitwise operations</strong>: Sinclair AND/OR are logical, not bitwise, so Jeff Burrell supplied an INT-based formula (<code>INT(X/Y) vs 2*INT(X/(2*Y))</code>) to test individual bits without machine code. <strong>Machine code from BASIC</strong>: the established practice is to store ML as decimal values in DATA statements and POKE them into place, not to stuff them in REM lines (David Anderson; the <em>30 Music Programs</em> book and Technical Manual are cited references). <strong>Renumbering</strong>: Jay Carlson posted a self-contained BASIC renumber program. The 2068's FRAMES system variable (a 60Hz frame counter) underlies background clock programs. <strong>TS1000 vs TS2068 BASIC</strong> is largely source-compatible (Tim Swenson), and David Ornstein's "Firstloder" / the commercial Upload 2000 can convert all-BASIC TS1000 programs upward. DEF FN / FN got a thorough beginner-to-advanced writeup from Ryan Gray.</p>
@@ -684,7 +684,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/t-s-2068-library-tape-archiving-process-2347/">T/S 2068 Library Tape Archiving Process</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/2347">64 💬</a></td>
-<td>2026-05-23</td>
+<td>2026-05-22</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -696,7 +696,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/64-column-mode-support-from-t-s-basic-was-new-timex-document-4481/">"64 Column Mode Support" from T/S BASIC; was: New Timex documents uploaded</a> <a href="https://ts2068.groups.io/g/main/message/5016">↳ #5016</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/4481">49 💬</a></td>
-<td>2023-12-01</td>
+<td>2023-11-30</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -720,7 +720,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/ts2060-parallel-and-serial-interfaces-4519/">TS2060 parallel and serial interfaces</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/4519">29 💬</a></td>
-<td>2023-10-25</td>
+<td>2023-10-24</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/i-need-assistance-3080/">I need assistance</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3080">23 💬</a></td>
-<td>2023-04-12</td>
+<td>2023-04-11</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -756,7 +756,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/how-to-do-binary-comparison-bit-test-in-timex-basic-3958/">How to do Binary Comparison (BIT Test) in Timex Basic</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3958">22 💬</a></td>
-<td>2023-07-27</td>
+<td>2023-07-26</td>
 <td>kevin.personal</td>
 </tr>
 <tr>
@@ -768,7 +768,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/blank-tape-recommendations-was-graphics-one-liner-archiving--977/">Blank Tape Recommendations?; was: Graphics One Liner - Archiving Interest?</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/977">20 💬</a></td>
-<td>2022-03-15</td>
+<td>2022-03-14</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -780,19 +780,19 @@
 <tr>
 <td>⭐ <a href="../../threads/t/obstacle-run-788/">Obstacle Run</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/788">19 💬</a></td>
-<td>2022-02-19</td>
+<td>2022-02-18</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/quickfont-1590/">QuickFont</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1590">16 💬</a></td>
-<td>2024-02-13</td>
+<td>2024-02-12</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/a-work-in-progress-software-catalog-9137/">A work in progress software catalog</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9137">15 💬</a></td>
-<td>2026-04-05</td>
+<td>2026-04-04</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -816,7 +816,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/five-more-detailed-questions-about-creating-a-ts2068-aros-ca-1797/">Five more detailed questions about creating a TS2068 AROS cartridge image</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1797">13 💬</a></td>
-<td>2022-09-16</td>
+<td>2022-09-15</td>
 <td>qwertyfan2000</td>
 </tr>
 <tr>
@@ -828,13 +828,13 @@
 <tr>
 <td>⭐ <a href="../../threads/t/typed-in-a-1k-galaxian-game-for-fun-tonight-7020/">Typed in a 1K "Galaxian" game for fun tonight</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7020">12 💬</a></td>
-<td>2024-09-17</td>
+<td>2024-09-16</td>
 <td>andy</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/bubbles-t-s-2068-basic-program-was-ts-online-user-group-meet-8837/">"Bubbles" T/S 2068 BASIC Program; was: TS Online User Group Meeting Sunday Decem</a> <a href="https://ts2068.groups.io/g/main/message/8865">↳ #8865</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/8837">12 💬</a></td>
-<td>2025-12-30</td>
+<td>2025-12-29</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -852,7 +852,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/machine-code-graphics-loop-by-bernard-bush-1522/">"Machine Code Graphics Loop" by Bernard Bush</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1522">10 💬</a></td>
-<td>2022-06-01</td>
+<td>2022-05-31</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -870,7 +870,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/ottawa-hull-usergroup-newsletter-indexed-135/">Ottawa-Hull usergroup newsletter indexed</a> <a href="https://ts2068.groups.io/g/main/message/151">↳ #151</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/135">8 💬</a></td>
-<td>2021-07-02</td>
+<td>2021-07-01</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -906,7 +906,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/ts-pico-script-7588/">TS Pico Script</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/7588">7 💬</a></td>
-<td>2025-01-25</td>
+<td>2025-01-24</td>
 <td>Jay Carlson</td>
 </tr>
 <tr>
@@ -954,7 +954,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/more-2068-programs-896/">More 2068 programs</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/896">5 💬</a></td>
-<td>2022-03-04</td>
+<td>2022-03-03</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -984,7 +984,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/zmakebas-bug-2083/">ZMakeBAS bug?</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/2083">4 💬</a></td>
-<td>2022-10-05</td>
+<td>2022-10-04</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
@@ -1026,7 +1026,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/zx81-utilities-2800/">ZX81 utilities</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/2800">3 💬</a></td>
-<td>2023-02-07</td>
+<td>2023-02-06</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
@@ -1044,7 +1044,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/basinc-developing-environment-for-spectrum-1382/">BasinC Developing Environment for Spectrum</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1382">3 💬</a></td>
-<td>2022-05-04</td>
+<td>2022-05-03</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1092,7 +1092,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/thief-game-in-color-8068/">Thief game in color</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/8068">2 💬</a></td>
-<td>2025-05-19</td>
+<td>2025-05-18</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
@@ -1116,13 +1116,13 @@
 <tr>
 <td>⭐ AZ80 assembler modification to output decimal data instead of hex data in LST fi</td>
 <td><a href="https://ts2068.groups.io/g/main/message/6894">1 💬</a></td>
-<td>2024-08-05</td>
+<td>2024-08-04</td>
 <td>qwertyfan2000</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/modified-listbasic-for-fuse-utilities-9130/">Modified listbasic for FUSE utilities</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9130">1 💬</a></td>
-<td>2026-03-26</td>
+<td>2026-03-25</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
@@ -1146,25 +1146,25 @@
 <tr>
 <td>⭐ Using the divMMC to LOAD/SAVE a BASIC Program</td>
 <td><a href="https://ts2068.groups.io/g/main/message/675">1 💬</a></td>
-<td>2022-01-19</td>
+<td>2022-01-18</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
 <td>⭐ Sinclair BASIC Variables</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3413">1 💬</a></td>
-<td>2023-05-07</td>
+<td>2023-05-06</td>
 <td>John Mobley</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/spectrum-and-times-christmas-demos-5237/">Spectrum and Times Christmas Demos</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5237">34 💬</a></td>
-<td>2023-12-25</td>
+<td>2023-12-24</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/rpgs-on-t-s-2068-4733/">RPGs on T/S 2068?</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/4733">25 💬</a></td>
-<td>2023-11-13</td>
+<td>2023-11-12</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1182,7 +1182,7 @@
 <tr>
 <td><a href="../../threads/t/2068-buggy-software-archived-1573/">"2068 Buggy Software" Archived</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1573">14 💬</a></td>
-<td>2022-06-11</td>
+<td>2022-06-10</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1194,7 +1194,7 @@
 <tr>
 <td><a href="../../threads/t/forth-programming-language-2482/">Forth Programming Language</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/2482">12 💬</a></td>
-<td>2022-12-14</td>
+<td>2022-12-13</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -1218,7 +1218,7 @@
 <tr>
 <td><a href="../../threads/t/how-to-load-banner-designer-6092/">How to Load Banner Designer?</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/6092">10 💬</a></td>
-<td>2024-02-22</td>
+<td>2024-02-21</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
@@ -1230,7 +1230,7 @@
 <tr>
 <td><a href="../../threads/t/abq-user-group-meeting-sat-feb-1-2025-7673/">ABQ User Group Meeting - Sat. Feb. 1, 2025</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7673">10 💬</a></td>
-<td>2025-02-13</td>
+<td>2025-02-12</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1242,7 +1242,7 @@
 <tr>
 <td><a href="../../threads/t/ide-for-sinclair-software-development-4843/">IDE for Sinclair software development</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/4843">9 💬</a></td>
-<td>2023-11-17</td>
+<td>2023-11-16</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -1266,7 +1266,7 @@
 <tr>
 <td><a href="../../threads/t/hi-res-in-zx81-basic-2596/">Hi-res in ZX81 Basic</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/2596">8 💬</a></td>
-<td>2023-01-06</td>
+<td>2023-01-05</td>
 <td>Greg Bennett</td>
 </tr>
 <tr>
@@ -1278,7 +1278,7 @@
 <tr>
 <td><a href="../../threads/t/more-turtle-graphics-example-program-156/">More 'Turtle Graphics' Example Program?</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/156">8 💬</a></td>
-<td>2021-07-01</td>
+<td>2021-06-30</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1290,13 +1290,13 @@
 <tr>
 <td><a href="../../threads/t/greetings-from-a-brit-8278/">Greetings from a Brit</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/8278">7 💬</a></td>
-<td>2025-07-07</td>
+<td>2025-07-06</td>
 <td>paul</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/bob-mitcheil-toolkit-for-the-2068-4446/">Bob Mitcheil Toolkit for the 2068</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/4446">7 💬</a></td>
-<td>2023-10-18</td>
+<td>2023-10-17</td>
 <td>paulholm</td>
 </tr>
 <tr>
@@ -1374,7 +1374,7 @@
 <tr>
 <td><a href="../../threads/t/an-art-rogram-765/">An “art” rogram</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/765">5 💬</a></td>
-<td>2022-02-16</td>
+<td>2022-02-15</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1404,7 +1404,7 @@
 <tr>
 <td><a href="../../threads/t/adam-s-t-s-2068-blog-2-july-7-2022-chapter-1-colour-plotting-1768/">Adam's T/S 2068 Blog #2 (July 7, 2022) - Chapter 1: “Colour Plotting”</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/1768">4 💬</a></td>
-<td>2022-07-23</td>
+<td>2022-07-22</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1458,7 +1458,7 @@
 <tr>
 <td><a href="../../threads/t/woohoo-a-first-class-goto-statement-2303/">WOOHOO! A first-class GOTO statement!!</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/2303">3 💬</a></td>
-<td>2022-11-11</td>
+<td>2022-11-10</td>
 <td>tbaaron</td>
 </tr>
 <tr>
@@ -1494,7 +1494,7 @@
 <tr>
 <td><a href="../../threads/t/bouncing-ball-1943/">Bouncing Ball</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1943">3 💬</a></td>
-<td>2022-09-06</td>
+<td>2022-09-05</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1518,7 +1518,7 @@
 <tr>
 <td><a href="../../threads/t/shaded-globe-program-how-does-it-work-930/">Shaded Globe Program - How Does it Work?</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/930">3 💬</a></td>
-<td>2022-03-05</td>
+<td>2022-03-04</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1572,7 +1572,7 @@
 <tr>
 <td><a href="../../threads/t/updates-for-the-6-programs-i-posted-to-this-site-6493/">Updates for the 6 programs I posted to this site.</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/6493">2 💬</a></td>
-<td>2024-04-15</td>
+<td>2024-04-14</td>
 <td>RichJ</td>
 </tr>
 <tr>
@@ -1590,7 +1590,7 @@
 <tr>
 <td><a href="../../threads/t/timex-gui-5244/">Timex GUI</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5244">2 💬</a></td>
-<td>2023-12-18</td>
+<td>2023-12-17</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
@@ -1632,13 +1632,13 @@
 <tr>
 <td>Pi Day</td>
 <td><a href="https://ts2068.groups.io/g/main/message/6340">1 💬</a></td>
-<td>2024-03-14</td>
+<td>2024-03-13</td>
 <td>John Mobley</td>
 </tr>
 <tr>
 <td>ZX Spectrum Raytracer</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5857">1 💬</a></td>
-<td>2024-02-04</td>
+<td>2024-02-03</td>
 <td>Charlie Day</td>
 </tr>
 <tr>
@@ -1662,7 +1662,7 @@
 <tr>
 <td><a href="../../threads/t/moire-patterns-program-1388/">Moire Patterns Program</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1388">1 💬</a></td>
-<td>2022-05-04</td>
+<td>2022-05-03</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 <tr>
 <td><a href="../../threads/t/archived-2068-crater-2b-by-paul-bingman-939/">Archived "2068 Crater - 2B" By Paul Bingman</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/939">1 💬</a></td>
-<td>2022-03-05</td>
+<td>2022-03-04</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1704,7 +1704,7 @@
 <tr>
 <td>32 Basic Programs for the Timex Sinclair Computer Book</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3629">1 💬</a></td>
-<td>2023-05-27</td>
+<td>2023-05-26</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1740,7 +1740,7 @@
 <tr>
 <td><a href="../../threads/t/a-program-modified-by-willie-1163/">A program modified by Willie</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1163">2 💬</a></td>
-<td>2022-04-01</td>
+<td>2022-03-31</td>
 <td>David Anderson</td>
 </tr>
 </tbody>

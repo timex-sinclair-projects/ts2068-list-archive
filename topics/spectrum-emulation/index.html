@@ -653,7 +653,7 @@
 
 <h1 id="spectrum-emulation-software">Spectrum emulation &amp; software</h1>
 <p><em>Emulation — running Spectrum software on TS hardware, running TS software in emulators (FUSE), and file formats.</em></p>
-<p><strong>99 threads · 1030 messages · 2020-10-27 → 2026-05-23</strong></p>
+<p><strong>99 threads · 1030 messages · 2020-10-27 → 2026-05-22</strong></p>
 <p>Emulation and the related task of getting Spectrum/Timex software running on real hardware are deeply intertwined in this group, and the practical workflow that emerged is well-documented. The recurring problem is converting digitized tapes (WAV) into clean TAP/TZX files. Consensus settled on a multi-tool pipeline: command-line <code>tzxtools</code> (tzxwav, tzxplay, tzxmerge) for the bulk work, but with FUSE's "Save As" used as the reliable fallback when the standalone converters choke on a noisy WAV. Ryan Gray repeatedly demonstrated the deepest technique — massaging files in Audacity until FUSE will load them, running a second FUSE instance with a tape-header reader to recover autostart lines and CODE addresses/lengths, then writing the pieces back out. He also found <code>tape2wav</code> (leiradel) to extract audio buried inside stubborn TZX files, and shared <code>tzxmerge</code>/<code>cat</code>/<code>copy /b</code> recipes for concatenating tapes so emulators that auto-rewind keep serving up level data (this surfaced while fixing 'The Crown').</p>
 <p>The group runs a clear set of emulators, each with a niche. Warajevo (under DOSBox) is several members' primary TS2068-mode emulator (Jeff K/qwertyfan2000); FUSE (Philip Kendall) is favored for tape recovery; ZEsarUX (Cesar Hernandez) for general use and virtual-2040-printer output; and EightyOne (Michael Wynne, now maintained by charlierobson on GitHub) for ZX81/.P files and its WAV-tweaking loader. A recurring beginner pain point — Paul Anderson couldn't get Warajevo running — exposed a documentation gap, and the group resolved to write emulator setup guides (David Anderson volunteered to record a FUSE/Windows install with OBS; Tim Swenson handles DOS/Linux builds). Persistent ZEsarUX friction also recurs: Tim Swenson kept hitting it (switching .tap files without autorun, extracting an embedded CODE block like MCSPRITES, loading bytes below RAMTOP), with Ryan and Johnny Red answering via the debug-menu LOAD Binary Block / SAVE CODE approach.</p>
 <p>A core understanding the group repeatedly confirmed: most 'TS2068' Spectrum-derived games are really Spectrum programs run with a Spectrum ROM (via a Twister board, divMMC, or the TS-Pico's bundled custom Spectrum ROM), often lightly patched for the 2068's AY sound port and joystick. Johnny Red and David Anderson explained the 24K ROM paging quirk (HOME 16K + EXROM 8K) that makes pure-2068 SNA/Z80 snapshots tricky, and noted the TS-Pico can map a Spectrum ROM (or, in progress, a DOCK-bank cartridge ROM like OS-64) to sidestep this. Copy protection is a known wall — Adam Trionfo never beat Elite's Lenslock on real hardware or via divMMC snapshots until finding the unprotected 'Supreme Challenge' compilation version, though it runs fine under pure Spectrum emulation. Loading gotchas are well-mapped too: the 2068 is "a bit deaf" so phone/PlayZX loading needs a powered speaker inline. Mike Sr.'s from-scratch C# Z80 emulator drew detailed help from John Mark Mobley on correct overflow/half-carry flag handling.</p>
@@ -684,13 +684,13 @@
 <tr>
 <td>⭐ <a href="../../threads/t/t-s-2068-library-tape-archiving-process-2347/">T/S 2068 Library Tape Archiving Process</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/2347">64 💬</a></td>
-<td>2026-05-23</td>
+<td>2026-05-22</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/tetris-for-ts2068-was-monitor-and-dissembler-ts2068-1189/">Tetris for TS2068; was: Monitor And Dissembler TS2068?</a> <a href="https://ts2068.groups.io/g/main/message/2915">↳ #2915</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1189">54 💬</a></td>
-<td>2023-02-27</td>
+<td>2023-02-26</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -708,7 +708,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/grimm-s-fairy-trails-2700/">Grimm’s Fairy Trails</a> <a href="https://ts2068.groups.io/g/main/message/2719">↳ #2719</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/2700">40 💬</a></td>
-<td>2023-02-01</td>
+<td>2023-01-31</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -720,7 +720,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/a-plethora-of-programs-3424/">A plethora of programs</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3424">30 💬</a></td>
-<td>2023-05-10</td>
+<td>2023-05-09</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/i-need-assistance-3080/">I need assistance</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3080">23 💬</a></td>
-<td>2023-04-12</td>
+<td>2023-04-11</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -774,7 +774,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/print-byte-power-to-from-t-s-2068-emulator-961/">Print "Byte Power" to from T/S 2068 Emulator?</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/961">15 💬</a></td>
-<td>2022-03-17</td>
+<td>2022-03-16</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -906,7 +906,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/basinc-developing-environment-for-spectrum-1382/">BasinC Developing Environment for Spectrum</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1382">3 💬</a></td>
-<td>2022-05-04</td>
+<td>2022-05-03</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -930,7 +930,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/a-bit-of-emulated-microdrive-fun-3041/">A bit of emulated Microdrive fun</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3041">2 💬</a></td>
-<td>2023-03-26</td>
+<td>2023-03-25</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
@@ -960,7 +960,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/modified-listbasic-for-fuse-utilities-9130/">Modified listbasic for FUSE utilities</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9130">1 💬</a></td>
-<td>2026-03-26</td>
+<td>2026-03-25</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
@@ -972,7 +972,7 @@
 <tr>
 <td>⭐ Online TAP to DCK converter</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7893">1 💬</a></td>
-<td>2025-03-31</td>
+<td>2025-03-30</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -984,7 +984,7 @@
 <tr>
 <td><a href="../../threads/t/spectrum-and-times-christmas-demos-5237/">Spectrum and Times Christmas Demos</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5237">34 💬</a></td>
-<td>2023-12-25</td>
+<td>2023-12-24</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1002,7 +1002,7 @@
 <tr>
 <td><a href="../../threads/t/ts-2068-games-5990/">TS 2068 GAMES</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5990">21 💬</a></td>
-<td>2024-02-20</td>
+<td>2024-02-19</td>
 <td>Greg Skuza</td>
 </tr>
 <tr>
@@ -1044,7 +1044,7 @@
 <tr>
 <td><a href="../../threads/t/ide-for-sinclair-software-development-4843/">IDE for Sinclair software development</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/4843">9 💬</a></td>
-<td>2023-11-17</td>
+<td>2023-11-16</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -1062,13 +1062,13 @@
 <tr>
 <td><a href="../../threads/t/new-timex-native-ay-demo-now-with-famouns-fx-soundtrack-1184/">New Timex-native AY demo - now with famouns FX soundtrack</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1184">8 💬</a></td>
-<td>2022-06-09</td>
+<td>2022-06-08</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/zx-spectrum-software-catalog-1392/">ZX Spectrum Software Catalog</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1392">8 💬</a></td>
-<td>2022-05-05</td>
+<td>2022-05-04</td>
 <td>Jeff Mazur</td>
 </tr>
 <tr>
@@ -1152,13 +1152,13 @@
 <tr>
 <td><a href="../../threads/t/notorious-rpg-4920/">Notorious RPG</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/4920">4 💬</a></td>
-<td>2023-11-21</td>
+<td>2023-11-20</td>
 <td>David Anderson</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/interesting-stuff-on-ftp-nvg-ntnu-no-3554/">Interesting stuff on ftp.nvg.ntnu.no</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3554">4 💬</a></td>
-<td>2023-05-19</td>
+<td>2023-05-18</td>
 <td>David Anderson</td>
 </tr>
 <tr>
@@ -1194,7 +1194,7 @@
 <tr>
 <td><a href="../../threads/t/pal-software-on-my-t-s-2068-676/">PAL Software on my T/S 2068</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/676">2 💬</a></td>
-<td>2022-01-23</td>
+<td>2022-01-22</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -1224,7 +1224,7 @@
 <tr>
 <td>Spectrum ROM TCC</td>
 <td><a href="https://ts2068.groups.io/g/main/message/6535">1 💬</a></td>
-<td>2024-05-08</td>
+<td>2024-05-07</td>
 <td>RichJ</td>
 </tr>
 <tr>
@@ -1242,7 +1242,7 @@
 <tr>
 <td>Atari Game Ports to T/S 2068 and/or ZX Spectrum</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1807">1 💬</a></td>
-<td>2022-07-23</td>
+<td>2022-07-22</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>

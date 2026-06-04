@@ -653,7 +653,7 @@
 
 <h1 id="cpm">CP/M</h1>
 <p><em>Running CP/M on Timex/Sinclair hardware.</em></p>
-<p><strong>12 threads · 148 messages · 2022-01-27 → 2024-03-27</strong></p>
+<p><strong>12 threads · 148 messages · 2022-01-26 → 2024-03-27</strong></p>
 <p>CP/M on Timex/Sinclair hardware is a recurring fascination here, pursued along two tracks: reconstructing the historical attempts and building working modern implementations. The central technical obstacle everyone returns to is memory — real CP/M needs at least 64KB of contiguous plain RAM, but on the TS2068 the 0-16383 area is ROM and the video area sits in the 16384-32767 zone. Eduardo Fuentes tackled this directly with a Larken-RAM-Disk-inspired expansion board that maps the full 0-64K range in 8K chunks (the ULA always reads display data from HOME RAM regardless of bank state, so banking RAM into the video area doesn't break the screen), and floated port-7 bank switching for up to ~560KB. Gustavo Pane — active on the machine since 1985 and the group's resident CP/M authority — is implementing CP/M 2.2 compatible with the original Timex disk formats (40T SS DD 160K and 80T DS DD 640K, 16 sectors/track, 256 bytes/sector) using RAW .IMG floppy images, putting the TPA/CCP/BDOS/CBIOS in the Dock bank's 64K and using HOME bank as a CBIOS I/O extension. The thread that began as a board-schematic post evolved into a real cooperative project, with Eduardo offering to write the firmware while a more experienced collaborator handles the PCB. Jeff Burrell flagged the key hardware caution: the SRAM must not drive the bus when a cartridge-port storage card is responding.</p>
 <p>The historical thread centers on <strong>Clark Calkins</strong>, who resurfaced via a comment on timexsinclair.com (in the 'Timex Connection video' thread) recalling that, while working with Bob Howell at Exatron on the Stringy Floppy, he wrote a Z80-optimized CP/M variant he called <strong>ZCP/M</strong> for the TS1000/ZX81 — driver code to interface the machine to the A&amp;J Microdrive, meant to live in PROM in the 8K-16K space (Hunter Board territory). David Anderson tracked Clark down and got him onto a July 3, 2023 Zoom meeting; Adam Trionfo dug up Clark's 1988 <em>Computer Journal</em> article ('Designing Operating Systems: A ROM BASED O.S. for the Z81'), which revealed the project started as an idea for a cheap ZX81-based data-collection computer and grew into a CP/M-like OS. There's strong, repeated interest in getting Clark to release the ZCP/M source — and its never-before-seen utilities — under an open-source license, alongside the official Digital Research CP/M source opened in 2022 (clarified in Liam Proven's Register article; John Elliott's seasip.info is the reference page). Kevin (aerialsearch) imagines a dual-ROM cartridge with Spectrum ROM + ZCP/M giving the Timex a Commodore-128-style multi-mode machine.</p>
 <p>A second historical strand documents the path not taken: <strong>Lon Hildreth</strong> traveled from Hartford, CT to San Jose, CA on Nov. 3-5, 1983 to meet Digital Research about officially porting CP/M to the TS2068 (David found and scanned the 40-year-old travel receipts in Lon's notebook), and Lon had a separate, never-released CP/M version. The group also clarified that CP/M was a <em>solved</em> problem in the European Timex world long before: Portuguese and Polish Timex/Spectrum users (and Spectrum +3 owners) had CP/M from the early 1980s, much of their hardware was designed with CP/M in mind, and the FDD3000 — a full computer in its own right — ran CP/M. Gustavo still has a working FDD3 system (64K, US 2068) that ran a proprietary CP/M back to 1990. João Encarnado and others recalled what CP/M actually felt like: very bare (rename, delete, list, type files; you needed PIP just to copy, with inverted arguments), much like early MS-DOS.</p>
@@ -684,7 +684,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879/">ABQ User Group Meeting - Sat. Feb. 3, 2024</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5879">40 💬</a></td>
-<td>2024-02-09</td>
+<td>2024-02-08</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
@@ -696,7 +696,7 @@
 <tr>
 <td>⭐ <a href="../../threads/t/shorter-ts-pico-commands-6230/">Shorter TS Pico Commands</a> <a href="https://ts2068.groups.io/g/main/message/6277">↳ #6277</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/6230">16 💬</a></td>
-<td>2024-03-13</td>
+<td>2024-03-12</td>
 <td>Kevin</td>
 </tr>
 <tr>
@@ -750,7 +750,7 @@
 <tr>
 <td>Off Topic CP/M Freebie</td>
 <td><a href="https://ts2068.groups.io/g/main/message/678">1 💬</a></td>
-<td>2022-01-27</td>
+<td>2022-01-26</td>
 <td>JEFFREY L BURRELL</td>
 </tr>
 </tbody>
