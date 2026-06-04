@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[TS1510 cartridge interface](../../topics/ts1510.md) · [Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)

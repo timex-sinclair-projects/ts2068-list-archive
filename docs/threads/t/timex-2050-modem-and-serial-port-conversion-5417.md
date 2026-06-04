@@ -102,4 +102,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #5493](https://ts2068.groups.io/g/main/message/5493))

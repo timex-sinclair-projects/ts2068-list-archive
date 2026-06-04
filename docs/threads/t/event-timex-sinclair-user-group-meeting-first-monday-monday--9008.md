@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[User group meetings & events](../../topics/meetings.md)

@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[Games](../../topics/games.md) · [Other retro computers](../../topics/other-retro.md)
+[Newsletters & documentation](../../topics/newsletters.md)

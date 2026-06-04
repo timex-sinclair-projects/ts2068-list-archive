@@ -50,4 +50,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)

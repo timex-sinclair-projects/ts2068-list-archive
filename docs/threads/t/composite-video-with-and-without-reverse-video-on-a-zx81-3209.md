@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

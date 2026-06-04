@@ -32,4 +32,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md) · [Other retro computers](../../topics/other-retro.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Books & manuals](../../topics/books.md)

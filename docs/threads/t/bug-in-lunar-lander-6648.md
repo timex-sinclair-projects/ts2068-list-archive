@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Utilities & applications](../../topics/utilities.md)
+[Games](../../topics/games.md)

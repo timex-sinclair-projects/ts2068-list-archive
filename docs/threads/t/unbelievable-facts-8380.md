@@ -21,7 +21,3 @@ View/download on the original groups.io message (group membership required).
 - [ay1hV6OlegS.ico](https://ts2068.groups.io/g/main/message/8381) — application/octet-stream, 19 KB (groups.io #8381)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

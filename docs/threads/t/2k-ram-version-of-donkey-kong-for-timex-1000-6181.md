@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)

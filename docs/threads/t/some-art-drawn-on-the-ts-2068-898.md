@@ -46,4 +46,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)

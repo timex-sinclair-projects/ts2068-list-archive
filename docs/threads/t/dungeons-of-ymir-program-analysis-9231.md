@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

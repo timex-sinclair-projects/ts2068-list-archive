@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md)

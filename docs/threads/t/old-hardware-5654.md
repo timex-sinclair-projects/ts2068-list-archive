@@ -22,4 +22,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Repair & restoration](../../topics/repair.md) ([↳ #6466](https://ts2068.groups.io/g/main/message/6466)) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -37,40 +37,32 @@ for t in threads:
     t["participants"] = [mask_name(p) for p in t["participants"]]
 num2thread = {t["first_num"]: t for t in threads}
 
-# ---- aggregate classifications (base cls/, overridden per-thread by drift cls2/) ----
-def load_recs(subdir):
-    recs = {}
-    for fp in sorted(glob.glob(os.path.join(DATA, subdir, "out_*.json"))):
-        try:
-            obj = json.load(open(fp))
-        except Exception:
-            continue
-        for row in obj.get("results", []):
-            tid = row.get("tid")
-            if isinstance(tid, int) and 0 <= tid < len(threads):
-                recs[tid] = row
-    return recs
-
-base = load_recs("cls")
-drift = load_recs("cls2")          # full-thread re-classification of >=6-msg threads
-merged = {**base, **drift}         # drift wins where present
-nfiles = len(base) + len(drift)
+# ---- aggregate classifications from the stable meta index (keyed by first_num) ----
+# topic_index.json is the authoritative AI state; it survives thread re-ordering
+# because it keys on first_num, not positional tid. Threads not in it are net-new.
+idx = json.load(open(os.path.join(DATA, "topic_index.json")))["threads"]
+fn2tid = {t["first_num"]: i for i, t in enumerate(threads)}
 
 slug_tids = defaultdict(set)
 interest = {}
 blurb = {}
 anchors = defaultdict(dict)        # tid -> {slug: msg_num where that topic starts}
-for tid, row in merged.items():
-    interest[tid] = int(row.get("interest", 0) or 0)
-    if row.get("blurb"):
-        blurb[tid] = row["blurb"]
-    for s in row.get("topics", []) or []:
+indexed = 0
+for fn_str, rec in idx.items():
+    tid = fn2tid.get(int(fn_str))
+    if tid is None:                # thread no longer present (deleted upstream)
+        continue
+    indexed += 1
+    interest[tid] = int(rec.get("interest", 0) or 0)
+    if rec.get("blurb"):
+        blurb[tid] = rec["blurb"]
+    for s in rec.get("topics", []) or []:
         if s in meta:
             slug_tids[s].add(tid)
-    for a in row.get("anchors", []) or []:
-        s, num = a.get("topic"), a.get("num")
+    for s, num in (rec.get("anchors") or {}).items():
         if s in meta and isinstance(num, int):
             anchors[tid][s] = num
+nfiles = indexed
 
 def md_esc(s):
     return s.replace("|", "\\|").replace("\n", " ").strip()

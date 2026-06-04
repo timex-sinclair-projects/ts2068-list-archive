@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)

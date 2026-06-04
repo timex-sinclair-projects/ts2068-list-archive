@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[Utilities & applications](../../topics/utilities.md)

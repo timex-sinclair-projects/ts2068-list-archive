@@ -33,4 +33,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

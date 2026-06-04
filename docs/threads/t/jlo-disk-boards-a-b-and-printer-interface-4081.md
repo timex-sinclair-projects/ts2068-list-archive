@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

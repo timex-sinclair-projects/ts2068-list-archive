@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[User group meetings & events](../../topics/meetings.md)

@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

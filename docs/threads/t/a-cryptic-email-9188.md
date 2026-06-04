@@ -23,7 +23,3 @@ View/download on the original groups.io message (group membership required).
 - [ee55020070fe9bf8aee40314e9f8f048_original.png](https://ts2068.groups.io/g/main/message/9216) — image/png, 151 KB (groups.io #9216)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

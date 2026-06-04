@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) ([↳ #151](https://ts2068.groups.io/g/main/message/151)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

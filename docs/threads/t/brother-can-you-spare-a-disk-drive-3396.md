@@ -33,4 +33,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md)

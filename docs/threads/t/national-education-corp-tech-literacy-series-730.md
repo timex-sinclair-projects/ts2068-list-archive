@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Other retro computers](../../topics/other-retro.md)
+[Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

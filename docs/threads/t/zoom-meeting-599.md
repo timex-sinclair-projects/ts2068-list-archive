@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Books & manuals](../../topics/books.md)
+[User group meetings & events](../../topics/meetings.md)

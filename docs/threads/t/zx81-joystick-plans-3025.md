@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md) · [Other retro computers](../../topics/other-retro.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Joysticks & controllers](../../topics/joysticks.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

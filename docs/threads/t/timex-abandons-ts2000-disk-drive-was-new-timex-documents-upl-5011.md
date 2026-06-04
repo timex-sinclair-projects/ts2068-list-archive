@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Newsletters & documentation](../../topics/newsletters.md)

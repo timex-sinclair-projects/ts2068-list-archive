@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Games](../../topics/games.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

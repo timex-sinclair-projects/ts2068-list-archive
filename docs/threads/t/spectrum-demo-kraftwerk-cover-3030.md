@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Joysticks & controllers](../../topics/joysticks.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Games](../../topics/games.md)

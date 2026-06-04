@@ -13,7 +13,3 @@
 | [8082](https://ts2068.groups.io/g/main/message/8082) | Tue, 20 May 2025 | Adam Trionfo | Re: [TS2068] ZYLOG, ZEELOG, the SUNO voice hates that word |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)

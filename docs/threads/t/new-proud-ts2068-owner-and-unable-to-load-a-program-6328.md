@@ -28,4 +28,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #6326](https://ts2068.groups.io/g/main/message/6326))
+[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md)

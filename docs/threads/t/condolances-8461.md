@@ -14,7 +14,3 @@
 | [8464](https://ts2068.groups.io/g/main/message/8464) | Thu, 11 Sep 2025 | Christian Mann | Re: [TS2068] Condolances |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[User group meetings & events](../../topics/meetings.md)

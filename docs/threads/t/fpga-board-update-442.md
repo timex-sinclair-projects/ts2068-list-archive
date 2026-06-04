@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

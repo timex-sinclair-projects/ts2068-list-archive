@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Repair & restoration](../../topics/repair.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

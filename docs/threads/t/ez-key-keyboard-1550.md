@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #98](https://ts2068.groups.io/g/main/message/98)) · [Books & manuals](../../topics/books.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #1024](https://ts2068.groups.io/g/main/message/1024))
+[Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -52,3 +52,7 @@ View/download on the original groups.io message (group membership required).
 - [image.png](https://ts2068.groups.io/g/main/message/6410) — image/png, 1964 KB (groups.io #6410)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #6224](https://ts2068.groups.io/g/main/message/6224))

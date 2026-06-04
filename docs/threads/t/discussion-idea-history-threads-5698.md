@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[TS2068 / TC2068](../../topics/ts2068.md)

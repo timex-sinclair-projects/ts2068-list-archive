@@ -23,4 +23,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Books & manuals](../../topics/books.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

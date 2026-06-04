@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Games](../../topics/games.md)

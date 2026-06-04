@@ -51,3 +51,7 @@ View/download on the original groups.io message (group membership required).
 - [Adam_Phone_(2023_02_25)(David_Anderson)_Screenshot_01_Cropped.jpg](https://ts2068.groups.io/g/main/message/2959) — image/jpeg, 815 KB (groups.io #2959)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #2884](https://ts2068.groups.io/g/main/message/2884)) · [Utilities & applications](../../topics/utilities.md)

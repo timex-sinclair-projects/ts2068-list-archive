@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md) ([↳ #1831](https://ts2068.groups.io/g/main/message/1831)) · [User group meetings & events](../../topics/meetings.md)
+[Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[User group meetings & events](../../topics/meetings.md)

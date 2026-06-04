@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [For sale, wanted & collections](../../topics/marketplace.md)

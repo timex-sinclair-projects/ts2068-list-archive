@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

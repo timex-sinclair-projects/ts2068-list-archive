@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Repair & restoration](../../topics/repair.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)

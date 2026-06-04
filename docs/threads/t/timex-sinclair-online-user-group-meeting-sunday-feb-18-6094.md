@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[User group meetings & events](../../topics/meetings.md)

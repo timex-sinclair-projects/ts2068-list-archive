@@ -39,4 +39,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3287](https://ts2068.groups.io/g/main/message/3287)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Books & manuals](../../topics/books.md)
+[User group meetings & events](../../topics/meetings.md)

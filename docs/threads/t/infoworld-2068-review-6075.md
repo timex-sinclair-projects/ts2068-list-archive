@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Utilities & applications](../../topics/utilities.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md)

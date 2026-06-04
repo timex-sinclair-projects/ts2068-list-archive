@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Prototypes & rarities](../../topics/prototypes.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md)

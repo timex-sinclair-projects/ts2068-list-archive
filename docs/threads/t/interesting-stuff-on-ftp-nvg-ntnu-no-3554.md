@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

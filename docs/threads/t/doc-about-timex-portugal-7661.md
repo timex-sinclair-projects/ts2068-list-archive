@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Newsletters & documentation](../../topics/newsletters.md)

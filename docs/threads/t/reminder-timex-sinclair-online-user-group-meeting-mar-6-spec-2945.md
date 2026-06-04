@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #2884](https://ts2068.groups.io/g/main/message/2884)) · [Utilities & applications](../../topics/utilities.md)
+[User group meetings & events](../../topics/meetings.md)

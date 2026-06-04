@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #2426](https://ts2068.groups.io/g/main/message/2426))
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [For sale, wanted & collections](../../topics/marketplace.md)

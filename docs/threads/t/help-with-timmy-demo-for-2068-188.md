@@ -24,4 +24,4 @@
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

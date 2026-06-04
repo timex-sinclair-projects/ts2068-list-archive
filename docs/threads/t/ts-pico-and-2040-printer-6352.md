@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md)
+[Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

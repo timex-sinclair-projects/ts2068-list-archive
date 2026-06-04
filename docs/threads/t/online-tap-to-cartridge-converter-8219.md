@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Utilities & applications](../../topics/utilities.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

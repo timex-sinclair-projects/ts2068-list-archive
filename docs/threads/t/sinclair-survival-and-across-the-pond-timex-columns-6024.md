@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [Other retro computers](../../topics/other-retro.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Newsletters & documentation](../../topics/newsletters.md)

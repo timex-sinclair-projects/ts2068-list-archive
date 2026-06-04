@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

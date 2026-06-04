@@ -39,4 +39,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #5547](https://ts2068.groups.io/g/main/message/5547))

@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

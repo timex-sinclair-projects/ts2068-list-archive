@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

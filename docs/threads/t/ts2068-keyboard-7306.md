@@ -15,3 +15,7 @@
 | [7315](https://ts2068.groups.io/g/main/message/7315) | Fri, 15 Nov 2024 | larry lorenson | Re: [TS2068] TS2068 Keyboard |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

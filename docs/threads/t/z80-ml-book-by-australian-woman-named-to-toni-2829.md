@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)

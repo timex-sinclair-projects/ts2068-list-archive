@@ -43,4 +43,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [RAM expansion & RAMdisk](../../topics/ram.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) ([↳ #9246](https://ts2068.groups.io/g/main/message/9246)) · [Books & manuals](../../topics/books.md)

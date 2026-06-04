@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

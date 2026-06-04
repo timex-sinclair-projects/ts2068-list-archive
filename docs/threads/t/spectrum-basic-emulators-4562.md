@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) ([↳ #4541](https://ts2068.groups.io/g/main/message/4541)) · [Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md)
+[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

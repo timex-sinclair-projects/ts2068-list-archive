@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [BASIC programming](../../topics/basic.md)
+[TS1510 cartridge interface](../../topics/ts1510.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

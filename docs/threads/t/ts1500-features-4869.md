@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #4871](https://ts2068.groups.io/g/main/message/4871)) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md)

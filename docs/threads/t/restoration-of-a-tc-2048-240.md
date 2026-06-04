@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #239](https://ts2068.groups.io/g/main/message/239))
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Repair & restoration](../../topics/repair.md)

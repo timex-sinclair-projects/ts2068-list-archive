@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)
+[User group meetings & events](../../topics/meetings.md)

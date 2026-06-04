@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Books & manuals](../../topics/books.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Other retro computers](../../topics/other-retro.md)

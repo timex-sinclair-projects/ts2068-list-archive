@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)

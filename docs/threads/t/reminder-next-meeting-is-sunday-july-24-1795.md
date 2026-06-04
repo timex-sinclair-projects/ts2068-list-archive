@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #1693](https://ts2068.groups.io/g/main/message/1693)) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[User group meetings & events](../../topics/meetings.md)

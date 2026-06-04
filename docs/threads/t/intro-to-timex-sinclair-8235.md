@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[For sale, wanted & collections](../../topics/marketplace.md)

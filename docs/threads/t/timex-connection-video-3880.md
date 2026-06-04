@@ -21,4 +21,4 @@
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Prototypes & rarities](../../topics/prototypes.md) · [CP/M](../../topics/cpm.md) ([↳ #3890](https://ts2068.groups.io/g/main/message/3890))

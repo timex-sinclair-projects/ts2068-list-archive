@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #1585](https://ts2068.groups.io/g/main/message/1585)) · [Newsletters & documentation](../../topics/newsletters.md)
+[Utilities & applications](../../topics/utilities.md) · [Other retro computers](../../topics/other-retro.md)

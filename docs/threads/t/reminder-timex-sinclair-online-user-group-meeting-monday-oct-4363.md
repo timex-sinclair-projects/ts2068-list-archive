@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[User group meetings & events](../../topics/meetings.md)

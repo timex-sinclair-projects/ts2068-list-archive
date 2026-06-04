@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Repair & restoration](../../topics/repair.md)

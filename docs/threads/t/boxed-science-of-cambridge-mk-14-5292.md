@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[Prototypes & rarities](../../topics/prototypes.md) · [For sale, wanted & collections](../../topics/marketplace.md)

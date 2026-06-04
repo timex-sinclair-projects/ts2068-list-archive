@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+[Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Other retro computers](../../topics/other-retro.md)

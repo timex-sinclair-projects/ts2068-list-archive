@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[User group meetings & events](../../topics/meetings.md)

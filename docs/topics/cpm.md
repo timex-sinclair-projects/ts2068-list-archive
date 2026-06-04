@@ -2,7 +2,7 @@
 
 *Running CP/M on Timex/Sinclair hardware.*
 
-**12 threads · 60 messages · 2022-01-28 → 2024-03-27**
+**12 threads · 148 messages · 2022-01-27 → 2024-03-27**
 
 CP/M on Timex/Sinclair hardware is a recurring fascination here, pursued along two tracks: reconstructing the historical attempts and building working modern implementations. The central technical obstacle everyone returns to is memory — real CP/M needs at least 64KB of contiguous plain RAM, but on the TS2068 the 0-16383 area is ROM and the video area sits in the 16384-32767 zone. Eduardo Fuentes tackled this directly with a Larken-RAM-Disk-inspired expansion board that maps the full 0-64K range in 8K chunks (the ULA always reads display data from HOME RAM regardless of bank state, so banking RAM into the video area doesn't break the screen), and floated port-7 bank switching for up to ~560KB. Gustavo Pane — active on the machine since 1985 and the group's resident CP/M authority — is implementing CP/M 2.2 compatible with the original Timex disk formats (40T SS DD 160K and 80T DS DD 640K, 16 sectors/track, 256 bytes/sector) using RAW .IMG floppy images, putting the TPA/CCP/BDOS/CBIOS in the Dock bank's 64K and using HOME bank as a CBIOS I/O extension. The thread that began as a board-schematic post evolved into a real cooperative project, with Eduardo offering to write the firmware while a more experienced collaborator handles the PCB. Jeff Burrell flagged the key hardware caution: the SRAM must not drive the bus when a cartridge-port storage card is responding.
 
@@ -29,15 +29,15 @@ To touch *real* CP/M hands-on, the Albuquerque group restored a donated Kaypro I
 
 | Thread | Msgs | Activity | Started by |
 |--------|------|----------|-----------|
-| ⭐ [That "Dragon Warrier-Looking" Game](../threads/t/that-dragon-warrier-looking-game-6243.md) [↳ #6277](https://ts2068.groups.io/g/main/message/6277) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/6243) | 2024-03-13 | Adam Trionfo |
-| ⭐ [Picnic Planning](../threads/t/picnic-planning-3914.md) | [8 💬](https://ts2068.groups.io/g/main/message/3914) | 2023-07-06 | Adam Trionfo |
-| ⭐ [new T/S 2068 owner](../threads/t/new-t-s-2068-owner-3934.md) | [7 💬](https://ts2068.groups.io/g/main/message/3934) | 2023-06-30 | Floppy Days Podcast - Ra |
-| ⭐ [Did something stupid with TS2068 Extender and Twister/ROM/HDMI card](../threads/t/did-something-stupid-with-ts2068-extender-and-twister-rom-hd-5959.md) | [3 💬](https://ts2068.groups.io/g/main/message/5959) | 2024-02-09 | Dennis.g.brown |
-| ⭐ [New Timex-native AY demo - now with the TS2068 unique MULTICOLOR videomode](../threads/t/new-timex-native-ay-demo-now-with-the-ts2068-unique-multicol-1211.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/1211) | 2022-04-14 | Stano Hrda |
-| ⭐ Pico | [1 💬](https://ts2068.groups.io/g/main/message/6402) | 2024-03-27 | RichJ |
-| ⭐ [Frogger for the T/S 1000; was: T/S Website Updates - 6-23-2023](../threads/t/frogger-for-the-t-s-1000-was-t-s-website-updates-6-23-2023-3904.md) [↳ #3890](https://ts2068.groups.io/g/main/message/3890) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3904) | 2023-06-24 | Adam Trionfo |
-| [JLO Disk Interface](../threads/t/jlo-disk-interface-384.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/384) | 2022-01-28 | Willie Jones |
-| [2060-like expansion unit ideas](../threads/t/2060-like-expansion-unit-ideas-4719.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/4719) | 2023-11-06 | David Anderson |
-| [Familiar loading noise and font in Netflix's "Choose or Die"](../threads/t/familiar-loading-noise-and-font-in-netflix-s-choose-or-die-1281.md) | [3 💬](https://ts2068.groups.io/g/main/message/1281) | 2022-04-20 | zxspectrum128 |
-| Pascal on the TS1000 [↳ #1269](https://ts2068.groups.io/g/main/message/1269) | [1 💬](https://ts2068.groups.io/g/main/message/1276) | 2022-04-18 | David Anderson |
-| [Rogue-like for the Spectrum](../threads/t/rogue-like-for-the-spectrum-3990.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3990) | 2023-07-08 | David Anderson |
+| ⭐ [ABQ User Group Meeting - Sat. Feb. 3, 2024](../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879.md) 📎 | [40 💬](https://ts2068.groups.io/g/main/message/5879) | 2024-02-09 | Adam Trionfo |
+| ⭐ [Real CP/M on TS-2068](../threads/t/real-cp-m-on-ts-2068-4074.md) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/4074) | 2024-03-27 | Eduardo Fuentes |
+| ⭐ [Shorter TS Pico Commands](../threads/t/shorter-ts-pico-commands-6230.md) [↳ #6277](https://ts2068.groups.io/g/main/message/6277) | [16 💬](https://ts2068.groups.io/g/main/message/6230) | 2024-03-13 | Kevin |
+| ⭐ [CP/M source available for the T/S2068?!](../threads/t/cp-m-source-available-for-the-t-s2068-3895.md) | [16 💬](https://ts2068.groups.io/g/main/message/3895) | 2023-06-29 | kevin.personal |
+| ⭐ [What makes Z80 special?](../threads/t/what-makes-z80-special-1218.md) | [12 💬](https://ts2068.groups.io/g/main/message/1218) | 2022-04-14 | Adam Trionfo |
+| ⭐ [Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting Mon](../threads/t/clark-calkins-cp-m-like-os-was-updated-timex-sinclair-user-g-3949.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/3949) | 2023-07-03 | Adam Trionfo |
+| ⭐ [Timex Connection video](../threads/t/timex-connection-video-3880.md) [↳ #3890](https://ts2068.groups.io/g/main/message/3890) | [8 💬](https://ts2068.groups.io/g/main/message/3880) | 2023-06-23 | David Anderson |
+| [2068 with micro drive on ebay](../threads/t/2068-with-micro-drive-on-ebay-1259.md) [↳ #1269](https://ts2068.groups.io/g/main/message/1269) | [9 💬](https://ts2068.groups.io/g/main/message/1259) | 2022-04-18 | David Anderson |
+| [CP/M on the Timex or Atari?](../threads/t/cp-m-on-the-timex-or-atari-1277.md) | [2 💬](https://ts2068.groups.io/g/main/message/1277) | 2022-04-18 | Adam Trionfo |
+| July 2022 CP/M Article with many Links | [1 💬](https://ts2068.groups.io/g/main/message/3986) | 2023-07-06 | Adam Trionfo |
+| [40 years ago this weekend](../threads/t/40-years-ago-this-weekend-4718.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/4718) | 2023-11-05 | David Anderson |
+| Off Topic CP/M Freebie | [1 💬](https://ts2068.groups.io/g/main/message/678) | 2022-01-27 | JEFFREY L BURRELL |

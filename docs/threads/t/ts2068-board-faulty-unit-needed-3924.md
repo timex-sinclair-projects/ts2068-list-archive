@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #4045](https://ts2068.groups.io/g/main/message/4045)) · [Games](../../topics/games.md) ([↳ #4036](https://ts2068.groups.io/g/main/message/4036)) · [Newsletters & documentation](../../topics/newsletters.md)
+[Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

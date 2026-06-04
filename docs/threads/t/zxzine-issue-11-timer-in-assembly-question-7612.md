@@ -22,4 +22,4 @@
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -166,4 +166,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [Other retro computers](../../topics/other-retro.md)

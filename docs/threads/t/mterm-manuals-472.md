@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

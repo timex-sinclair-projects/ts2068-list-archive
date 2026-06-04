@@ -20,7 +20,3 @@ View/download on the original groups.io message (group membership required).
 - [20230219_165838~2.jpg](https://ts2068.groups.io/g/main/message/2875) — image/jpeg, 370 KB (groups.io #2875)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Other retro computers](../../topics/other-retro.md)

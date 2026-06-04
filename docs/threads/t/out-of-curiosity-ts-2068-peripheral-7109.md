@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -24,3 +24,7 @@ View/download on the original groups.io message (group membership required).
 - [3344549422_d8139b83bc_k.jpg](https://ts2068.groups.io/g/main/message/3776) — image/png, 163 KB (groups.io #3776)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [CP/M](../../topics/cpm.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

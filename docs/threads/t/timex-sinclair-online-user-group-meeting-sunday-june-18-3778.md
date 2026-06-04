@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md)
+[User group meetings & events](../../topics/meetings.md)

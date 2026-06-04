@@ -56,4 +56,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #9449](https://ts2068.groups.io/g/main/message/9449))

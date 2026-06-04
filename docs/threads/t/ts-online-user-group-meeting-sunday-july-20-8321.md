@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Games](../../topics/games.md) ([↳ #8320](https://ts2068.groups.io/g/main/message/8320)) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #8302](https://ts2068.groups.io/g/main/message/8302)) · [Books & manuals](../../topics/books.md)
+[User group meetings & events](../../topics/meetings.md)

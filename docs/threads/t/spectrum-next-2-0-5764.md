@@ -45,4 +45,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Repair & restoration](../../topics/repair.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5783](https://ts2068.groups.io/g/main/message/5783)) · [Books & manuals](../../topics/books.md)

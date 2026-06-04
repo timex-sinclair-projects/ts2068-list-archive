@@ -36,4 +36,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)
+[User group meetings & events](../../topics/meetings.md)

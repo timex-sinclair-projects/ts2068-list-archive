@@ -23,4 +23,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+[User group meetings & events](../../topics/meetings.md)

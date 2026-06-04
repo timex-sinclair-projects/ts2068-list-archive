@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) ([↳ #5091](https://ts2068.groups.io/g/main/message/5091)) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #5091](https://ts2068.groups.io/g/main/message/5091)) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Utilities & applications](../../topics/utilities.md)

@@ -28,4 +28,4 @@
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Joysticks & controllers](../../topics/joysticks.md) ([↳ #3835](https://ts2068.groups.io/g/main/message/3835)) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md)

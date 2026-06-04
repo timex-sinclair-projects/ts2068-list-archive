@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md)

@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)
+[User group meetings & events](../../topics/meetings.md)

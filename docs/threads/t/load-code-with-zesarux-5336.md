@@ -44,4 +44,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #5386](https://ts2068.groups.io/g/main/message/5386)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Newsletters & documentation](../../topics/newsletters.md)

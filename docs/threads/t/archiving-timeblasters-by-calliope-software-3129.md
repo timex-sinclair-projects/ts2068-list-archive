@@ -87,4 +87,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #3365](https://ts2068.groups.io/g/main/message/3365)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #3400](https://ts2068.groups.io/g/main/message/3400)) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

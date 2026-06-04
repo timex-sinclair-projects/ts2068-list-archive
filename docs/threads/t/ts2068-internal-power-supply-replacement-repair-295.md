@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #344](https://ts2068.groups.io/g/main/message/344)) · [BASIC programming](../../topics/basic.md)
+[Repair & restoration](../../topics/repair.md)

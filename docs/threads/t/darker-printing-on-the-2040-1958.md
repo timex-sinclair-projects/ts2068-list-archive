@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Printers & plotters](../../topics/printers.md) · [Newsletters & documentation](../../topics/newsletters.md)

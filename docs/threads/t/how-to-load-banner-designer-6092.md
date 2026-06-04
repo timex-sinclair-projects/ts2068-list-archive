@@ -35,4 +35,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

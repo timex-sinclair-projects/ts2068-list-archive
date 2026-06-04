@@ -46,4 +46,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Joysticks & controllers](../../topics/joysticks.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #927](https://ts2068.groups.io/g/main/message/927)) · [Books & manuals](../../topics/books.md)

@@ -146,4 +146,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Repair & restoration](../../topics/repair.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

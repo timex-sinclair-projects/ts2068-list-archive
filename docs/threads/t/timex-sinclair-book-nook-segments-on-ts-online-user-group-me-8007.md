@@ -23,4 +23,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Books & manuals](../../topics/books.md) ([↳ #8012](https://ts2068.groups.io/g/main/message/8012)) · [User group meetings & events](../../topics/meetings.md)

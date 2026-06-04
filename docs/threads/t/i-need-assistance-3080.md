@@ -53,4 +53,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Newsletters & documentation](../../topics/newsletters.md)

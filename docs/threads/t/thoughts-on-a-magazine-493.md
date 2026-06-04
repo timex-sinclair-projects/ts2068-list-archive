@@ -24,4 +24,4 @@
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
+[Newsletters & documentation](../../topics/newsletters.md)

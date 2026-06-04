@@ -25,4 +25,4 @@
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [User group meetings & events](../../topics/meetings.md)
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[CP/M](../../topics/cpm.md) · [Other retro computers](../../topics/other-retro.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Other retro computers](../../topics/other-retro.md)

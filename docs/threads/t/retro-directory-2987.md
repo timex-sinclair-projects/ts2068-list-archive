@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3500](https://ts2068.groups.io/g/main/message/3500)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Other retro computers](../../topics/other-retro.md)

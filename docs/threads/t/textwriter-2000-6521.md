@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[Utilities & applications](../../topics/utilities.md)

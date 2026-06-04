@@ -25,4 +25,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md)

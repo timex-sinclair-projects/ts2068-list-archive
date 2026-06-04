@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+[Newsletters & documentation](../../topics/newsletters.md) ([↳ #5188](https://ts2068.groups.io/g/main/message/5188)) · [For sale, wanted & collections](../../topics/marketplace.md)

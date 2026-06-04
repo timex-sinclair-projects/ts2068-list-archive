@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [BASIC programming](../../topics/basic.md)

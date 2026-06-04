@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Utilities & applications](../../topics/utilities.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md)

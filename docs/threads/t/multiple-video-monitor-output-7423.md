@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Games](../../topics/games.md) · [User group meetings & events](../../topics/meetings.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

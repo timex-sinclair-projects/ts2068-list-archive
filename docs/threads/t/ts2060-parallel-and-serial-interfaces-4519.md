@@ -58,4 +58,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) ([↳ #4541](https://ts2068.groups.io/g/main/message/4541)) · [Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md)

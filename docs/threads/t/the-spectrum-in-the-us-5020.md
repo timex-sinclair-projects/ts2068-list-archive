@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [Newsletters & documentation](../../topics/newsletters.md)

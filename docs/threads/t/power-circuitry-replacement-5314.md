@@ -22,4 +22,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5283](https://ts2068.groups.io/g/main/message/5283))
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

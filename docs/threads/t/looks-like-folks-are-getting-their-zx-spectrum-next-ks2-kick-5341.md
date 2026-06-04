@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md)
+[ZX Spectrum](../../topics/zx-spectrum.md)

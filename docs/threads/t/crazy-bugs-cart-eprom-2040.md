@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)

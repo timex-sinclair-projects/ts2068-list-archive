@@ -91,4 +91,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

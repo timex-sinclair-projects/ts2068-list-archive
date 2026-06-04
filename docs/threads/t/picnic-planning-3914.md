@@ -21,4 +21,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [CP/M](../../topics/cpm.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)
+[User group meetings & events](../../topics/meetings.md)

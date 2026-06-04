@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Games](../../topics/games.md)
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

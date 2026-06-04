@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)
+[Newsletters & documentation](../../topics/newsletters.md)

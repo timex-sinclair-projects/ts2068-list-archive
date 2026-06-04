@@ -12,7 +12,3 @@
 | [7260](https://ts2068.groups.io/g/main/message/7260) | Fri, 25 Oct 2024 | Mark Scheck | Re: [TS2068] Off-topic request: JavaScript help? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

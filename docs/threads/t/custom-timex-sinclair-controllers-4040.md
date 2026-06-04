@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md)
+[Joysticks & controllers](../../topics/joysticks.md) · [Other retro computers](../../topics/other-retro.md)

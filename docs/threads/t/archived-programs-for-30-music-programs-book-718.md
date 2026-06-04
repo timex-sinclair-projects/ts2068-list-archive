@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Joysticks & controllers](../../topics/joysticks.md) ([↳ #711](https://ts2068.groups.io/g/main/message/711)) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

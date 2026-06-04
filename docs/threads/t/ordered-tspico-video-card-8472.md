@@ -13,3 +13,7 @@
 | [8475](https://ts2068.groups.io/g/main/message/8475) | Tue, 16 Sep 2025 | RichJ | Re: [TS2068] Ordered tsPico video card |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

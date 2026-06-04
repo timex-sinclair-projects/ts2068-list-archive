@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Prototypes & rarities](../../topics/prototypes.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md)

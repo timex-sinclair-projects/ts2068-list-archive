@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)

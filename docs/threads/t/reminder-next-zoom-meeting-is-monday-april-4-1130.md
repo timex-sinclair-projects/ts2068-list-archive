@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Other retro computers](../../topics/other-retro.md)
+[User group meetings & events](../../topics/meetings.md)

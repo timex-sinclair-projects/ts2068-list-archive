@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [Other retro computers](../../topics/other-retro.md)

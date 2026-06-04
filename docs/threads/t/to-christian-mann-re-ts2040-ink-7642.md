@@ -31,4 +31,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md) · [Games](../../topics/games.md) ([↳ #7659](https://ts2068.groups.io/g/main/message/7659))

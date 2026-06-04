@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

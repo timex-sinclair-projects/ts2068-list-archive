@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Other retro computers](../../topics/other-retro.md)

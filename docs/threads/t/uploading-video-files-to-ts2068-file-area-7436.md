@@ -27,3 +27,7 @@ View/download on the original groups.io message (group membership required).
 - [The_Spectrum_(New_AACE_Meeting)(2024_12_07)(Video)_02_Snap_01.png](https://ts2068.groups.io/g/main/message/7438) — image/png, 1346 KB (groups.io #7438)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

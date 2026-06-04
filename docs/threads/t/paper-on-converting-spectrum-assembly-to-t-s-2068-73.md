@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Repair & restoration](../../topics/repair.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

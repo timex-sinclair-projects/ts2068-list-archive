@@ -25,4 +25,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #6828](https://ts2068.groups.io/g/main/message/6828)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #6820](https://ts2068.groups.io/g/main/message/6820)) · [BASIC programming](../../topics/basic.md) ([↳ #6797](https://ts2068.groups.io/g/main/message/6797)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #6794](https://ts2068.groups.io/g/main/message/6794)) · [User group meetings & events](../../topics/meetings.md)

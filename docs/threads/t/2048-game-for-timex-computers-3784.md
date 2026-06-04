@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Games](../../topics/games.md)

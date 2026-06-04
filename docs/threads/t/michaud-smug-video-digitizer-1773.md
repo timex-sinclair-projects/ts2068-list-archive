@@ -26,4 +26,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [Utilities & applications](../../topics/utilities.md)

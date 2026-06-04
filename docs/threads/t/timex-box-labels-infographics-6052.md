@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[TS2068 / TC2068](../../topics/ts2068.md)

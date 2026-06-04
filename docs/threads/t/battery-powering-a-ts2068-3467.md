@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3499](https://ts2068.groups.io/g/main/message/3499)) · [Repair & restoration](../../topics/repair.md)

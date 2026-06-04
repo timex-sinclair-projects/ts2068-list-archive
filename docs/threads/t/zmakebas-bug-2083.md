@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)
+[BASIC programming](../../topics/basic.md)

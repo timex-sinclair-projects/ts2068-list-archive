@@ -29,4 +29,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #715](https://ts2068.groups.io/g/main/message/715)) · [User group meetings & events](../../topics/meetings.md)

@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Other retro computers](../../topics/other-retro.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

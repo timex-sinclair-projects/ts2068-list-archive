@@ -52,4 +52,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Joysticks & controllers](../../topics/joysticks.md) ([↳ #3835](https://ts2068.groups.io/g/main/message/3835)) · [Hardware projects & new boards](../../topics/hardware-projects.md)

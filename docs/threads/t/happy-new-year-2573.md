@@ -35,4 +35,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Other retro computers](../../topics/other-retro.md)
+[User group meetings & events](../../topics/meetings.md)

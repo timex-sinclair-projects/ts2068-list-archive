@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [BASIC programming](../../topics/basic.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Books & manuals](../../topics/books.md)

@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #4262](https://ts2068.groups.io/g/main/message/4262)) · [User group meetings & events](../../topics/meetings.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md) · [For sale, wanted & collections](../../topics/marketplace.md)

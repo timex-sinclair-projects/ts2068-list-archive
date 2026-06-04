@@ -12,3 +12,7 @@
 | [9307](https://ts2068.groups.io/g/main/message/9307) | Fri, 24 Apr 2026 | David Anderson | Re: [TS2068] Another ZX Spectrum image tool |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Utilities & applications](../../topics/utilities.md)

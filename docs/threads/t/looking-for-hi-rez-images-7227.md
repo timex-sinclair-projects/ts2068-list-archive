@@ -23,7 +23,3 @@ View/download on the original groups.io message (group membership required).
 - [inline.1.part](https://ts2068.groups.io/g/main/message/7230) — application/octet-stream, 447 KB (groups.io #7230)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md)

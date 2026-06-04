@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Joysticks & controllers](../../topics/joysticks.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

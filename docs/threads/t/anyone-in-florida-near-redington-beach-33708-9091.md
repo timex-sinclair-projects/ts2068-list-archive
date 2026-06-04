@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [User group meetings & events](../../topics/meetings.md)
+[For sale, wanted & collections](../../topics/marketplace.md)

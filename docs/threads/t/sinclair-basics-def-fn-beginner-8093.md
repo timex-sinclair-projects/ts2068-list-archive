@@ -37,4 +37,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md)
+[BASIC programming](../../topics/basic.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #8096](https://ts2068.groups.io/g/main/message/8096))

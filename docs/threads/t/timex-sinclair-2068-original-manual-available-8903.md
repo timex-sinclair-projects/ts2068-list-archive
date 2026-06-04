@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[Books & manuals](../../topics/books.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -21,7 +21,3 @@ View/download on the original groups.io message (group membership required).
 - [Screenshot from 2023-05-08 08-25-43.png](https://ts2068.groups.io/g/main/message/3422) — image/png, 24 KB (groups.io #3422)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)
+[Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

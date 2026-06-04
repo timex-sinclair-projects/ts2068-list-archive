@@ -45,4 +45,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #1010](https://ts2068.groups.io/g/main/message/1010)) · [BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #979](https://ts2068.groups.io/g/main/message/979)) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

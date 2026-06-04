@@ -20,3 +20,7 @@ View/download on the original groups.io message (group membership required).
 - [30_Games_for_the_Timex-Sinclair_Computer_(1983)(Bill_L_Behrendt)(Revie](https://ts2068.groups.io/g/main/message/3628) — application/msword, 35 KB (groups.io #3628)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Games](../../topics/games.md) · [Books & manuals](../../topics/books.md)

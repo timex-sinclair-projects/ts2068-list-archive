@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Joysticks & controllers](../../topics/joysticks.md) · [Other retro computers](../../topics/other-retro.md)
+[Utilities & applications](../../topics/utilities.md)

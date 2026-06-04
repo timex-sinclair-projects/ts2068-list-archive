@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Prototypes & rarities](../../topics/prototypes.md) · [Repair & restoration](../../topics/repair.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md) ([↳ #7208](https://ts2068.groups.io/g/main/message/7208))
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md)

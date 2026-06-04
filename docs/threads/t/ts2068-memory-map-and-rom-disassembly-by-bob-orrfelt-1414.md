@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)

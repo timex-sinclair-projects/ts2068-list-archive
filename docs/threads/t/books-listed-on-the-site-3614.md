@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #3613](https://ts2068.groups.io/g/main/message/3613))
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

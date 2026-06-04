@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

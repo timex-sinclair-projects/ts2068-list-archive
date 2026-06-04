@@ -73,4 +73,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) ([↳ #2719](https://ts2068.groups.io/g/main/message/2719)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #2754](https://ts2068.groups.io/g/main/message/2754))

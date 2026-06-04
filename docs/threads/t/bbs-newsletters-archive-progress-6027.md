@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5783](https://ts2068.groups.io/g/main/message/5783)) · [Books & manuals](../../topics/books.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -19,7 +19,3 @@ View/download on the original groups.io message (group membership required).
 - [hqdefault.jpg](https://ts2068.groups.io/g/main/message/7940) — image/jpeg, 13 KB (groups.io #7940)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [For sale, wanted & collections](../../topics/marketplace.md)

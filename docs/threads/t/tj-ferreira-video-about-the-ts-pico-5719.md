@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

@@ -33,4 +33,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md)
+[Printers & plotters](../../topics/printers.md) · [Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)

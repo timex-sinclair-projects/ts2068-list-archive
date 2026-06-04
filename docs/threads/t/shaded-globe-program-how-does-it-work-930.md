@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Joysticks & controllers](../../topics/joysticks.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #927](https://ts2068.groups.io/g/main/message/927)) · [Books & manuals](../../topics/books.md)
+[BASIC programming](../../topics/basic.md)

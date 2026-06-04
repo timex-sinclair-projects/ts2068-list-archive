@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #6299](https://ts2068.groups.io/g/main/message/6299)) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [User group meetings & events](../../topics/meetings.md)

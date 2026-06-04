@@ -14,3 +14,7 @@
 | [2007](https://ts2068.groups.io/g/main/message/2007) | Wed, 14 Sep 2022 | David Anderson | Re: [TS2068] A couple new links (the actual email) |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Books & manuals](../../topics/books.md)

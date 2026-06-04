@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)
+[Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)
