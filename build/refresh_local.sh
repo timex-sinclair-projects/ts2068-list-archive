@@ -11,14 +11,20 @@ ROOT="$(pwd)"
 PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/bin:/bin:$PATH"
 log(){ echo "[$(date '+%F %T')] $*"; }
 
-[ -f .env.local ] && { set -a; . ./.env.local; set +a; }
-MKDOCS="$ROOT/.venv/bin/mkdocs"; PY="python3"
+if [ ! -f .env.local ]; then
+  log "ERROR: .env.local not found. Run:  cp .env.local.example .env.local"
+  log "then put your Gmail App Password in it. See GOING_FORWARD.md."
+  exit 1
+fi
+set -a; . ./.env.local; set +a
+MKDOCS="$ROOT/.venv/bin/mkdocs"; PY="$ROOT/.venv/bin/python"
+[ -x "$PY" ] || PY="python3"
 
 log "pull latest"; git pull --rebase --quiet origin main || true
 
 log "fetch + ingest new list mail"
-$PY build/fetch_imap.py
-$PY build/ingest_emails.py
+$PY build/fetch_imap.py || { log "fetch failed — aborting (no partial publish)"; exit 1; }
+$PY build/ingest_emails.py || { log "ingest failed — aborting"; exit 1; }
 
 if git diff --quiet -- data/messages.jsonl; then
   log "no new messages — nothing to publish"; exit 0

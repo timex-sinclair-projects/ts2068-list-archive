@@ -11,9 +11,13 @@ downstream in ingest_emails.py by Message-ID, so re-fetching is harmless.
 """
 import imaplib, os, sys, pathlib
 
-USER = os.environ["GMAIL_USER"]
-PW = os.environ["GMAIL_APP_PASSWORD"]
+USER = os.environ.get("GMAIL_USER")
+PW = os.environ.get("GMAIL_APP_PASSWORD")
 FOLDER = os.environ.get("GMAIL_FOLDER", "TS2068List")
+if not USER or not PW:
+    sys.exit("ERROR: GMAIL_USER / GMAIL_APP_PASSWORD not set.\n"
+             "Create .env.local (copy from .env.local.example) and add your Gmail App\n"
+             "Password, then re-run. See GOING_FORWARD.md for setup.")
 
 out = pathlib.Path(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) / "data" / "incoming"
 out.mkdir(parents=True, exist_ok=True)
