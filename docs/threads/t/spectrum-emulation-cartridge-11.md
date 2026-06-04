@@ -2,7 +2,7 @@
 
 **10 messages** · 2020-10-26 → 2021-12-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/11)
 
-**Participants:** David Anderson, Edward Solly, hatulzabad@yahoo.ca, aelfstangard@gmail.com, gbennett0321@gmail.com, Claudius, Willie Jones
+**Participants:** David Anderson, Edward Solly, hatulzabad, aelfstangard, gbennett0321, Claudius, Willie Jones
 
 **Attachments in thread:** 3
 
@@ -10,10 +10,10 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [11](https://ts2068.groups.io/g/main/message/11) | Mon, 26 Oct 2020 | hatulzabad@yahoo.ca | Spectrum emulation cartridge |
+| [11](https://ts2068.groups.io/g/main/message/11) | Mon, 26 Oct 2020 | hatulzabad | Spectrum emulation cartridge |
 | [13](https://ts2068.groups.io/g/main/message/13) | Tue, 27 Oct 2020 | David Anderson | Re: [TS2068] Spectrum emulation cartridge |
-| [14](https://ts2068.groups.io/g/main/message/14) | Tue, 27 Oct 2020 | aelfstangard@gmail.com | Re: [TS2068] Spectrum emulation cartridge |
-| [15](https://ts2068.groups.io/g/main/message/15) | Tue, 27 Oct 2020 | gbennett0321@gmail.com | Re: [TS2068] Spectrum emulation cartridge |
+| [14](https://ts2068.groups.io/g/main/message/14) | Tue, 27 Oct 2020 | aelfstangard | Re: [TS2068] Spectrum emulation cartridge |
+| [15](https://ts2068.groups.io/g/main/message/15) | Tue, 27 Oct 2020 | gbennett0321 | Re: [TS2068] Spectrum emulation cartridge |
 | [16](https://ts2068.groups.io/g/main/message/16) | Tue, 27 Oct 2020 | David Anderson | Re: [TS2068] Spectrum emulation cartridge |
 | [17](https://ts2068.groups.io/g/main/message/17) | Tue, 27 Oct 2020 | Edward Solly | Re: [TS2068] Spectrum emulation cartridge |
 | [18](https://ts2068.groups.io/g/main/message/18) | Thu, 29 Oct 2020 | David Anderson | Re: [TS2068] Spectrum emulation cartridge |

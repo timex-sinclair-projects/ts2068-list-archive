@@ -2,7 +2,7 @@
 
 **7 messages** · 2026-04-18 → 2026-04-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9286)
 
-**Participants:** SuperMikeNJ, David Anderson, Mark Scheck, waltermi@rogers.com, Adam Trionfo
+**Participants:** SuperMikeNJ, David Anderson, Mark Scheck, waltermi, Adam Trionfo
 
 **Attachments in thread:** 2
 
@@ -13,7 +13,7 @@
 | [9286](https://ts2068.groups.io/g/main/message/9286) | Sat, 18 Apr 2026 | SuperMikeNJ | VCF East |
 | [9287](https://ts2068.groups.io/g/main/message/9287) | Sat, 18 Apr 2026 | SuperMikeNJ | VCF East 📎2 |
 | [9288](https://ts2068.groups.io/g/main/message/9288) | Sat, 18 Apr 2026 | Mark Scheck | Re: [TS2068] VCF East |
-| [9298](https://ts2068.groups.io/g/main/message/9298) | Tue, 21 Apr 2026 | waltermi@rogers.com | Re: [TS2068] VCF East |
+| [9298](https://ts2068.groups.io/g/main/message/9298) | Tue, 21 Apr 2026 | waltermi | Re: [TS2068] VCF East |
 | [9299](https://ts2068.groups.io/g/main/message/9299) | Tue, 21 Apr 2026 | David Anderson | Re: VCF East |
 | [9300](https://ts2068.groups.io/g/main/message/9300) | Tue, 21 Apr 2026 | Adam Trionfo | Re: [TS2068] VCF East |
 | [9301](https://ts2068.groups.io/g/main/message/9301) | Tue, 21 Apr 2026 | David Anderson | Re: [TS2068] VCF East |

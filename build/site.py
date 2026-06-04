@@ -13,6 +13,7 @@ Topic pages (Layer 2, curated) are generated separately by build/topics.py.
 import os, json, re, html
 from collections import defaultdict, Counter
 from datetime import datetime
+from mask import mask_text, mask_name
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -49,9 +50,14 @@ def md_escape(s):
 def year_of(iso):
     return iso[:4] if iso else "undated"
 
-# assign slugs
+# assign slugs (from original title) then mask all rendered text fields
 for t in threads:
     t["slug"] = slugify(t["title"], t["first_num"])
+    t["title"] = mask_text(t["title"])
+    t["participants"] = [mask_name(p) for p in t["participants"]]
+    for m in t["messages"]:
+        m["from"] = mask_name(m["from"])
+        m["subject"] = mask_text(m["subject"])
 
 # ---- per-thread detail pages (multi-message, or any with attachments) ----
 for t in threads:

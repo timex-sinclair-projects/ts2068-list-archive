@@ -2,7 +2,7 @@
 
 **4 messages** · 2024-01-15 → 2024-01-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5641)
 
-**Participants:** Charlie Day, Adam Trionfo, David Anderson, Marti(a)n "Silo
+**Participants:** Charlie Day, Adam Trionfo, David Anderson, a
 
 **Attachments in thread:** 1
 
@@ -13,7 +13,7 @@
 | [5641](https://ts2068.groups.io/g/main/message/5641) | Mon, 15 Jan 2024 | Charlie Day | Timex related mention in article |
 | [5642](https://ts2068.groups.io/g/main/message/5642) | Mon, 15 Jan 2024 | Adam Trionfo | Re: [TS2068] Timex related mention in article |
 | [5645](https://ts2068.groups.io/g/main/message/5645) | Mon, 15 Jan 2024 | David Anderson | Re: [TS2068] Timex related mention in article |
-| [5657](https://ts2068.groups.io/g/main/message/5657) | Tue, 16 Jan 2024 | Marti(a)n "Silo | Re: Timex related mention in article 📎1 |
+| [5657](https://ts2068.groups.io/g/main/message/5657) | Tue, 16 Jan 2024 | a | Re: Timex related mention in article 📎1 |
 
 ## Attachments
 

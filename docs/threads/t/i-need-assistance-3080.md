@@ -2,7 +2,7 @@
 
 **23 messages** · 2023-04-09 → 2023-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3080)
 
-**Participants:** David Anderson, panderson1196@gmail.com, Timothy Swenson, Ryan Gray, qwertyfan2000, larry lorenson, Adam Trionfo
+**Participants:** David Anderson, panderson1196, Timothy Swenson, Ryan Gray, qwertyfan2000, larry lorenson, Adam Trionfo
 
 **Attachments in thread:** 10
 
@@ -10,13 +10,13 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [3080](https://ts2068.groups.io/g/main/message/3080) | Sun, 9 Apr 2023  | panderson1196@gmail.com | I need assistance |
+| [3080](https://ts2068.groups.io/g/main/message/3080) | Sun, 9 Apr 2023  | panderson1196 | I need assistance |
 | [3081](https://ts2068.groups.io/g/main/message/3081) | Sun, 9 Apr 2023  | qwertyfan2000 | Re: I need assistance |
-| [3083](https://ts2068.groups.io/g/main/message/3083) | Sun, 9 Apr 2023  | panderson1196@gmail.com | Re: [TS2068] I need assistance 📎2 |
+| [3083](https://ts2068.groups.io/g/main/message/3083) | Sun, 9 Apr 2023  | panderson1196 | Re: [TS2068] I need assistance 📎2 |
 | [3084](https://ts2068.groups.io/g/main/message/3084) | Sun, 9 Apr 2023  | David Anderson | Re: [TS2068] I need assistance 📎1 |
 | [3085](https://ts2068.groups.io/g/main/message/3085) | Sun, 9 Apr 2023  | Timothy Swenson | Re: [TS2068] I need assistance |
-| [3086](https://ts2068.groups.io/g/main/message/3086) | Sun, 9 Apr 2023  | panderson1196@gmail.com | Re: [TS2068] I need assistance 📎2 |
-| [3087](https://ts2068.groups.io/g/main/message/3087) | Sun, 9 Apr 2023  | panderson1196@gmail.com | Re: [TS2068] I need assistance 📎2 |
+| [3086](https://ts2068.groups.io/g/main/message/3086) | Sun, 9 Apr 2023  | panderson1196 | Re: [TS2068] I need assistance 📎2 |
+| [3087](https://ts2068.groups.io/g/main/message/3087) | Sun, 9 Apr 2023  | panderson1196 | Re: [TS2068] I need assistance 📎2 |
 | [3088](https://ts2068.groups.io/g/main/message/3088) | Sun, 9 Apr 2023  | David Anderson | Re: [TS2068] I need assistance 📎1 |
 | [3089](https://ts2068.groups.io/g/main/message/3089) | Sun, 9 Apr 2023  | David Anderson | Re: [TS2068] I need assistance |
 | [3090](https://ts2068.groups.io/g/main/message/3090) | Sun, 9 Apr 2023  | David Anderson | Re: [TS2068] I need assistance |
@@ -26,7 +26,7 @@
 | [3096](https://ts2068.groups.io/g/main/message/3096) | Mon, 10 Apr 2023 | larry lorenson | Re: [TS2068] I need assistance |
 | [3097](https://ts2068.groups.io/g/main/message/3097) | Mon, 10 Apr 2023 | Ryan Gray | Re: [TS2068] I need assistance 📎1 |
 | [3098](https://ts2068.groups.io/g/main/message/3098) | Mon, 10 Apr 2023 | Adam Trionfo | Re: [TS2068] I need assistance |
-| [3102](https://ts2068.groups.io/g/main/message/3102) | Mon, 10 Apr 2023 | panderson1196@gmail.com | Re: [TS2068] I need assistance |
+| [3102](https://ts2068.groups.io/g/main/message/3102) | Mon, 10 Apr 2023 | panderson1196 | Re: [TS2068] I need assistance |
 | [3103](https://ts2068.groups.io/g/main/message/3103) | Mon, 10 Apr 2023 | Timothy Swenson | Re: [TS2068] I need assistance 📎1 |
 | [3104](https://ts2068.groups.io/g/main/message/3104) | Tue, 11 Apr 2023 | Ryan Gray | Re: I need assistance |
 | [3106](https://ts2068.groups.io/g/main/message/3106) | Tue, 11 Apr 2023 | Timothy Swenson | Re: [TS2068] I need assistance |

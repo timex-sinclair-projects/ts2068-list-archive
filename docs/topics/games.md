@@ -65,7 +65,7 @@ Beyond playing, the group enjoys the surrounding culture: ZX Spectrum AY-music d
 | [Tilez [from Ryan's old tapes]](../threads/t/tilez-from-ryan-s-old-tapes-2627.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/2627) | 2023-03-20 | Ryan Gray |
 | ["2068 Buggy Software" Archived](../threads/t/2068-buggy-software-archived-1573.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/1573) | 2022-06-10 | Adam Trionfo |
 | [That "Dragon Warrier-Looking" Game](../threads/t/that-dragon-warrier-looking-game-6243.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/6243) | 2024-03-13 | Adam Trionfo |
-| [Typed in a 1K "Galaxian" game for fun tonight](../threads/t/typed-in-a-1k-galaxian-game-for-fun-tonight-7020.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/7020) | 2024-09-16 | andy@gilabroadband.com |
+| [Typed in a 1K "Galaxian" game for fun tonight](../threads/t/typed-in-a-1k-galaxian-game-for-fun-tonight-7020.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/7020) | 2024-09-16 | andy |
 | [Playing "Thief" by Ryan Gray](../threads/t/playing-thief-by-ryan-gray-2454.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/2454) | 2022-12-18 | Adam Trionfo |
 | ["Gaming the Iron Curtain Book" and Eastern Bloc Spectrum Clones](../threads/t/gaming-the-iron-curtain-book-and-eastern-bloc-spectrum-clone-8888.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/8888) | 2026-01-04 | Brett Hallen |
 | [A new game](../threads/t/a-new-game-4303.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/4303) | 2023-09-22 | David Anderson |
@@ -77,11 +77,11 @@ Beyond playing, the group enjoys the surrounding culture: ZX Spectrum AY-music d
 | ["Cavern Quest:" Greg's Ported Astrocade Maze Game?](../threads/t/cavern-quest-greg-s-ported-astrocade-maze-game-952.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/952) | 2022-12-03 | Adam Trionfo |
 | [2K RAM Version of Donkey Kong for Timex 1000?](../threads/t/2k-ram-version-of-donkey-kong-for-timex-1000-6181.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/6181) | 2024-02-25 | Adam Trionfo |
 | [Another 2 demos for TS2068 from Busysoft](../threads/t/another-2-demos-for-ts2068-from-busysoft-1560.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/1560) | 2022-08-05 | Adam Trionfo |
-| [Looking for 2068 Escape (game)](../threads/t/looking-for-2068-escape-game-28.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/28) | 2021-05-11 | mr.ratwell@gmail.com |
+| [Looking for 2068 Escape (game)](../threads/t/looking-for-2068-escape-game-28.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/28) | 2021-05-11 | mr.ratwell |
 | [Do T/S 2068-Exclusive Type-In Games Exist? ;was: "Sorting TimexSinclair.com Prog](../threads/t/do-t-s-2068-exclusive-type-in-games-exist-was-sorting-timexs-7072.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7072) | 2024-09-27 | Adam Trionfo |
 | [Spectrum demo/Kraftwerk cover](../threads/t/spectrum-demo-kraftwerk-cover-3030.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/3030) | 2023-03-25 | David Anderson |
 | [Link with 81 hires games](../threads/t/link-with-81-hires-games-6854.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6854) | 2024-08-09 | Adam Trionfo |
-| [TS1510 Clone from Carl](../threads/t/ts1510-clone-from-carl-6724.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6724) | 2024-07-05 | andy@gilabroadband.com |
+| [TS1510 Clone from Carl](../threads/t/ts1510-clone-from-carl-6724.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6724) | 2024-07-05 | andy |
 | [Hi-Color Frogger?](../threads/t/hi-color-frogger-8789.md) | [7 💬](https://ts2068.groups.io/g/main/message/8789) | 2025-11-30 | Joao Encarnado |
 | [A Novelty: Video Art for the T/S 2068; was: Re: [TS2068] Straight Arc Bug Progra](../threads/t/a-novelty-video-art-for-the-t-s-2068-was-re-ts2068-straight--1966.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1966) | 2022-09-10 | Adam Trionfo |
 | [T/S 2068 PD Software Catalog?](../threads/t/t-s-2068-pd-software-catalog-704.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/704) | 2022-02-03 | Adam Trionfo |

@@ -65,7 +65,7 @@ Spectrum **history and clones** are a favorite rabbit hole: Tim Swenson clarifie
 | [VCFSW](../threads/t/vcfsw-9078.md) | [4 💬](https://ts2068.groups.io/g/main/message/9078) | 2026-03-15 | qwertyfan2000 |
 | [Looks like folks are getting their ZX Spectrum Next (KS2) Kickstarter rewards...](../threads/t/looks-like-folks-are-getting-their-zx-spectrum-next-ks2-kick-5341.md) | [4 💬](https://ts2068.groups.io/g/main/message/5341) | 2023-12-29 | Carl Miles |
 | [Bob Smith's ZX81 and ZX Spectrum Games](../threads/t/bob-smith-s-zx81-and-zx-spectrum-games-6377.md) | [3 💬](https://ts2068.groups.io/g/main/message/6377) | 2024-03-18 | Adam Trionfo |
-| [Familiar loading noise and font in Netflix's "Choose or Die"](../threads/t/familiar-loading-noise-and-font-in-netflix-s-choose-or-die-1281.md) | [3 💬](https://ts2068.groups.io/g/main/message/1281) | 2022-04-19 | zxspectrum128@gmail.com |
+| [Familiar loading noise and font in Netflix's "Choose or Die"](../threads/t/familiar-loading-noise-and-font-in-netflix-s-choose-or-die-1281.md) | [3 💬](https://ts2068.groups.io/g/main/message/1281) | 2022-04-19 | zxspectrum128 |
 | [For the PASCAL afflicted](../threads/t/for-the-pascal-afflicted-8628.md) | [3 💬](https://ts2068.groups.io/g/main/message/8628) | 2025-10-21 | David Anderson |
 | [ZX Spectrum ray tracing](../threads/t/zx-spectrum-ray-tracing-5758.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/5758) | 2024-01-25 | David Anderson |
 | [ZX Spectrum Next and Timex](../threads/t/zx-spectrum-next-and-timex-8382.md) | [3 💬](https://ts2068.groups.io/g/main/message/8382) | 2025-08-09 | Josef Jelinek |
@@ -86,7 +86,7 @@ Spectrum **history and clones** are a favorite rabbit hole: Tim Swenson clarifie
 | Spectrum screen editor | [1 💬](https://ts2068.groups.io/g/main/message/9259) | 2026-04-12 | David Anderson |
 | ZX Spectrum Raytracer | [1 💬](https://ts2068.groups.io/g/main/message/5857) | 2024-02-03 | Charlie Day |
 | A Monumental Breakthrough | [1 💬](https://ts2068.groups.io/g/main/message/9193) | 2026-04-03 | Gus Lahoski |
-| ZX Spectrum single-board computer with a built-in keyboard and display | [1 💬](https://ts2068.groups.io/g/main/message/7336) | 2024-11-21 | peyton.bratton@gmail.com |
+| ZX Spectrum single-board computer with a built-in keyboard and display | [1 💬](https://ts2068.groups.io/g/main/message/7336) | 2024-11-21 | peyton.bratton |
 | 10 print on the ZX Spectrum | [1 💬](https://ts2068.groups.io/g/main/message/8531) | 2025-09-21 | Tim H |
 | Addendum-to Danial Santos re; 2068 to monitor | [1 💬](https://ts2068.groups.io/g/main/message/8376) | 2025-08-02 | RichJ |
 | [Timex 2068 Twister board](../threads/t/timex-2068-twister-board-287.md) | [5 💬](https://ts2068.groups.io/g/main/message/287) | 2021-08-05 | Willie Jones |

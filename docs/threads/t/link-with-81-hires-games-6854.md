@@ -2,7 +2,7 @@
 
 **7 messages** · 2024-07-27 → 2024-08-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6854)
 
-**Participants:** Adam Trionfo, jbkoelman@yahoo.com, David Anderson, Johan Koelman
+**Participants:** Adam Trionfo, jbkoelman, David Anderson, Johan Koelman
 
 **Attachments in thread:** 3
 
@@ -10,7 +10,7 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [6854](https://ts2068.groups.io/g/main/message/6854) | Sat, 27 Jul 2024 | jbkoelman@yahoo.com | Link with 81 hires games |
+| [6854](https://ts2068.groups.io/g/main/message/6854) | Sat, 27 Jul 2024 | jbkoelman | Link with 81 hires games |
 | [6901](https://ts2068.groups.io/g/main/message/6901) | Thu, 8 Aug 2024  | Adam Trionfo | Re: [TS2068] Link with 81 hires games 📎1 |
 | [6902](https://ts2068.groups.io/g/main/message/6902) | Thu, 8 Aug 2024  | Adam Trionfo | Re: [TS2068] Link with 81 hires games 📎1 |
 | [6903](https://ts2068.groups.io/g/main/message/6903) | Thu, 8 Aug 2024  | David Anderson | Re: [TS2068] Link with 81 hires games |

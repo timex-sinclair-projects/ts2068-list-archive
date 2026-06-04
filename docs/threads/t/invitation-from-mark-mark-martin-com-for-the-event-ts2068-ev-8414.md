@@ -1,4 +1,4 @@
-# Invitation from mark@mark-martin.com for the event [TS2068] Event: Timex Sinclair User Group Meeting (First Monday) - Monday, September 1, 2025 #cal-reminder
+# Invitation from [email] for the event [TS2068] Event: Timex Sinclair User Group Meeting (First Monday) - Monday, September 1, 2025 #cal-reminder
 
 **2 messages** · 2025-08-27 → 2025-08-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8414)
 
@@ -10,8 +10,8 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [8414](https://ts2068.groups.io/g/main/message/8414) | Wed, 27 Aug 2025 | Mark Martin | Invitation from mark@mark-martin.com for the event [TS2068] Event: Timex Sinclair User Gro 📎1 |
-| [8415](https://ts2068.groups.io/g/main/message/8415) | Wed, 27 Aug 2025 | Mark Martin | Re: Invitation from mark@mark-martin.com for the event [TS2068] Event: Timex Sinclair User |
+| [8414](https://ts2068.groups.io/g/main/message/8414) | Wed, 27 Aug 2025 | Mark Martin | Invitation from [email] for the event [TS2068] Event: Timex Sinclair User Group Meeting (F 📎1 |
+| [8415](https://ts2068.groups.io/g/main/message/8415) | Wed, 27 Aug 2025 | Mark Martin | Re: Invitation from [email] for the event [TS2068] Event: Timex Sinclair User Group Meetin |
 
 ## Attachments
 

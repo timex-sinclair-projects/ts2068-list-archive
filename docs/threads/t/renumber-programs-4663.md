@@ -2,7 +2,7 @@
 
 **33 messages** · 2023-11-01 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4663)
 
-**Participants:** Jay Carlson, David Anderson, Michael A. Druckenmiller Sr, Ryan Gray, jay.a.carlson@gmail.com, JEFFREY L BURRELL, Paul Holmgren, Kevin, Russ Perry Jr, Adam Trionfo, Willie Jones
+**Participants:** Jay Carlson, David Anderson, Michael A. Druckenmiller Sr, Ryan Gray, jay.a.carlson, JEFFREY L BURRELL, Paul Holmgren, Kevin, Russ Perry Jr, Adam Trionfo, Willie Jones
 
 **Attachments in thread:** 1
 
@@ -10,9 +10,9 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [4663](https://ts2068.groups.io/g/main/message/4663) | Wed, 01 Nov 2023 | jay.a.carlson@gmail.com | Renumber Programs |
+| [4663](https://ts2068.groups.io/g/main/message/4663) | Wed, 01 Nov 2023 | jay.a.carlson | Renumber Programs |
 | [4664](https://ts2068.groups.io/g/main/message/4664) | Wed, 1 Nov 2023  | David Anderson | Re: [TS2068] Renumber Programs |
-| [4665](https://ts2068.groups.io/g/main/message/4665) | Wed, 1 Nov 2023  | jay.a.carlson@gmail.com | Re: [TS2068] Renumber Programs |
+| [4665](https://ts2068.groups.io/g/main/message/4665) | Wed, 1 Nov 2023  | jay.a.carlson | Re: [TS2068] Renumber Programs |
 | [4666](https://ts2068.groups.io/g/main/message/4666) | Wed, 1 Nov 2023  | Jay Carlson | Re: [TS2068] Renumber Programs |
 | [4667](https://ts2068.groups.io/g/main/message/4667) | Thu, 02 Nov 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] Renumber Programs 📎1 |
 | [4670](https://ts2068.groups.io/g/main/message/4670) | Thu, 2 Nov 2023  | Jay Carlson | Re: [TS2068] Renumber Programs |

@@ -2,7 +2,7 @@
 
 **34 messages** · 2023-04-18 → 2023-04-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3167)
 
-**Participants:** Adam Trionfo, David Anderson, Michael A. Druckenmiller Sr, larry lorenson, Ryan Gray, mike_a_sr@protonmail.com
+**Participants:** Adam Trionfo, David Anderson, Michael A. Druckenmiller Sr, larry lorenson, Ryan Gray, mike_a_sr
 
 **Attachments in thread:** 11
 
@@ -21,7 +21,7 @@
 | [3186](https://ts2068.groups.io/g/main/message/3186) | Wed, 19 Apr 2023 | Adam Trionfo | Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) by Calliope  |
 | [3187](https://ts2068.groups.io/g/main/message/3187) | Wed, 19 Apr 2023 | David Anderson | Re: [TS2068] Archiving 1983 'Timeblasters' (3-20-83 Version) by Calliope Software |
 | [3188](https://ts2068.groups.io/g/main/message/3188) | Wed, 19 Apr 2023 | Adam Trionfo | Re: [TS2068] Archiving 1983 'Timeblasters' (3-20-83 Version) by Calliope Software |
-| [3190](https://ts2068.groups.io/g/main/message/3190) | Wed, 19 Apr 2023 | mike_a_sr@protonmail.com | Re: [TS2068] Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) |
+| [3190](https://ts2068.groups.io/g/main/message/3190) | Wed, 19 Apr 2023 | mike_a_sr | Re: [TS2068] Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) |
 | [3193](https://ts2068.groups.io/g/main/message/3193) | Thu, 20 Apr 2023 | Adam Trionfo | Re: [TS2068] Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) |
 | [3194](https://ts2068.groups.io/g/main/message/3194) | Thu, 20 Apr 2023 | Adam Trionfo | Re: [TS2068] Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) |
 | [3196](https://ts2068.groups.io/g/main/message/3196) | Thu, 20 Apr 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) |

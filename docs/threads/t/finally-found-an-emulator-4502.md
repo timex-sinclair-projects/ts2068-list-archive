@@ -2,7 +2,7 @@
 
 **11 messages** · 2023-10-21 → 2023-10-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4502)
 
-**Participants:** thatoldnerd@gmail.com, David Anderson, Claudius, ariel.ranieri.sistemas@gmail.com
+**Participants:** thatoldnerd, David Anderson, Claudius, ariel.ranieri.sistemas
 
 **Attachments in thread:** 3
 
@@ -10,17 +10,17 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [4502](https://ts2068.groups.io/g/main/message/4502) | Sat, 21 Oct 2023 | thatoldnerd@gmail.com | Finally found an emulator 📎1 |
+| [4502](https://ts2068.groups.io/g/main/message/4502) | Sat, 21 Oct 2023 | thatoldnerd | Finally found an emulator 📎1 |
 | [4503](https://ts2068.groups.io/g/main/message/4503) | Sat, 21 Oct 2023 | David Anderson | Re: [TS2068] Finally found an emulator 📎1 |
-| [4504](https://ts2068.groups.io/g/main/message/4504) | Sat, 21 Oct 2023 | thatoldnerd@gmail.com | Re: Finally found an emulator |
-| [4505](https://ts2068.groups.io/g/main/message/4505) | Sat, 21 Oct 2023 | thatoldnerd@gmail.com | Re: Finally found an emulator |
+| [4504](https://ts2068.groups.io/g/main/message/4504) | Sat, 21 Oct 2023 | thatoldnerd | Re: Finally found an emulator |
+| [4505](https://ts2068.groups.io/g/main/message/4505) | Sat, 21 Oct 2023 | thatoldnerd | Re: Finally found an emulator |
 | [4506](https://ts2068.groups.io/g/main/message/4506) | Sat, 21 Oct 2023 | David Anderson | Re: [TS2068] Finally found an emulator |
 | [4507](https://ts2068.groups.io/g/main/message/4507) | Sat, 21 Oct 2023 | David Anderson | Re: [TS2068] Finally found an emulator |
 | [4509](https://ts2068.groups.io/g/main/message/4509) | Sun, 22 Oct 2023 | Claudius | Re: Finally found an emulator |
 | [4510](https://ts2068.groups.io/g/main/message/4510) | Sun, 22 Oct 2023 | Claudius | Re: Finally found an emulator 📎1 |
 | [4521](https://ts2068.groups.io/g/main/message/4521) | Tue, 24 Oct 2023 | Claudius | Re: Finally found an emulator |
-| [4526](https://ts2068.groups.io/g/main/message/4526) | Tue, 24 Oct 2023 | thatoldnerd@gmail.com | Re: Finally found an emulator |
-| [4589](https://ts2068.groups.io/g/main/message/4589) | Thu, 26 Oct 2023 | ariel.ranieri.sistemas@gmail | Re: Finally found an emulator |
+| [4526](https://ts2068.groups.io/g/main/message/4526) | Tue, 24 Oct 2023 | thatoldnerd | Re: Finally found an emulator |
+| [4589](https://ts2068.groups.io/g/main/message/4589) | Thu, 26 Oct 2023 | ariel.ranieri.sistemas | Re: Finally found an emulator |
 
 ## Attachments
 

@@ -2,7 +2,7 @@
 
 **41 messages** · 2022-09-18 → 2022-10-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2011)
 
-**Participants:** Adam Trionfo, David Anderson, Joao Encarnado, JEFFREY L BURRELL, Ryan Gray, Russ Perry Jr, encarnado@gmail.com
+**Participants:** Adam Trionfo, David Anderson, Joao Encarnado, JEFFREY L BURRELL, Ryan Gray, Russ Perry Jr, encarnado
 
 **Attachments in thread:** 16
 
@@ -23,7 +23,7 @@
 | [2046](https://ts2068.groups.io/g/main/message/2046) | Fri, 30 Sep 2022 | JEFFREY L BURRELL | Re: [TS2068] Q*Bert on tape? |
 | [2047](https://ts2068.groups.io/g/main/message/2047) | Fri, 30 Sep 2022 | Adam Trionfo | Re: [TS2068] Q*Bert on tape? |
 | [2048](https://ts2068.groups.io/g/main/message/2048) | Fri, 30 Sep 2022 | Adam Trionfo | Re: [TS2068] Q*Bert on tape? |
-| [2049](https://ts2068.groups.io/g/main/message/2049) | Fri, 30 Sep 2022 | encarnado@gmail.com | Re: [TS2068] Q*Bert on tape? |
+| [2049](https://ts2068.groups.io/g/main/message/2049) | Fri, 30 Sep 2022 | encarnado | Re: [TS2068] Q*Bert on tape? |
 | [2050](https://ts2068.groups.io/g/main/message/2050) | Fri, 30 Sep 2022 | Adam Trionfo | Re: [TS2068] Q*Bert on tape? |
 | [2051](https://ts2068.groups.io/g/main/message/2051) | Sat, 1 Oct 2022  | Adam Trionfo | Re: [TS2068] Q*Bert on tape? 📎1 |
 | [2052](https://ts2068.groups.io/g/main/message/2052) | Fri, 30 Sep 2022 | Joao Encarnado | Re: Q*Bert on tape? |

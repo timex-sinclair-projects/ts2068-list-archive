@@ -2,7 +2,7 @@
 
 **14 messages** · 2023-01-07 → 2023-03-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2627)
 
-**Participants:** Ryan Gray, Adam Trionfo, larry lorenson, mike_a_sr@protonmail.com, Kevin Steinhaus, David Anderson, Carl Miles
+**Participants:** Ryan Gray, Adam Trionfo, larry lorenson, mike_a_sr, Kevin Steinhaus, David Anderson, Carl Miles
 
 **Attachments in thread:** 7
 
@@ -15,8 +15,8 @@
 | [3000](https://ts2068.groups.io/g/main/message/3000) | Thu, 16 Mar 2023 | Ryan Gray | Re: Tilez [from Ryan's old tapes] 📎4 |
 | [3002](https://ts2068.groups.io/g/main/message/3002) | Fri, 17 Mar 2023 | Adam Trionfo | Re: [TS2068] Tilez [from Ryan's old tapes] |
 | [3003](https://ts2068.groups.io/g/main/message/3003) | Fri, 17 Mar 2023 | larry lorenson | Re: [TS2068] Tilez [from Ryan's old tapes] |
-| [3004](https://ts2068.groups.io/g/main/message/3004) | Fri, 17 Mar 2023 | mike_a_sr@protonmail.com | Re: Tilez [from Ryan's old tapes] 📎2 |
-| [3005](https://ts2068.groups.io/g/main/message/3005) | Fri, 17 Mar 2023 | mike_a_sr@protonmail.com | Re: Tilez [from Ryan's old tapes] |
+| [3004](https://ts2068.groups.io/g/main/message/3004) | Fri, 17 Mar 2023 | mike_a_sr | Re: Tilez [from Ryan's old tapes] 📎2 |
+| [3005](https://ts2068.groups.io/g/main/message/3005) | Fri, 17 Mar 2023 | mike_a_sr | Re: Tilez [from Ryan's old tapes] |
 | [3006](https://ts2068.groups.io/g/main/message/3006) | Fri, 17 Mar 2023 | Ryan Gray | Re: [TS2068] Tilez [from Ryan's old tapes] |
 | [3007](https://ts2068.groups.io/g/main/message/3007) | Sat, 18 Mar 2023 | Kevin Steinhaus | Re: Tilez [from Ryan's old tapes] |
 | [3008](https://ts2068.groups.io/g/main/message/3008) | Sun, 19 Mar 2023 | Adam Trionfo | Re: [TS2068] Tilez [from Ryan's old tapes] |

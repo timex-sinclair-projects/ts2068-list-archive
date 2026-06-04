@@ -2,7 +2,7 @@
 
 **19 messages** · 2023-08-29 → 2023-09-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4222)
 
-**Participants:** David Anderson, Eduardo Fuentes, Timothy Swenson, Ryan Gray, kevin.personal@aerialsearch.net, Paulo Leite
+**Participants:** David Anderson, Eduardo Fuentes, Timothy Swenson, Ryan Gray, kevin.personal, Paulo Leite
 
 **Attachments in thread:** 4
 
@@ -17,7 +17,7 @@
 | [4231](https://ts2068.groups.io/g/main/message/4231) | Wed, 30 Aug 2023 | Eduardo Fuentes | Re: [TS2068] Math help, please :) |
 | [4232](https://ts2068.groups.io/g/main/message/4232) | Wed, 30 Aug 2023 | David Anderson | Re: [TS2068] Math help, please :) |
 | [4233](https://ts2068.groups.io/g/main/message/4233) | Wed, 30 Aug 2023 | Timothy Swenson | Re: [TS2068] Need some ZX81 Z80 debugging help 📎1 |
-| [4235](https://ts2068.groups.io/g/main/message/4235) | Wed, 30 Aug 2023 | kevin.personal@aerialsearch. | Re: [TS2068] Math help, please :) |
+| [4235](https://ts2068.groups.io/g/main/message/4235) | Wed, 30 Aug 2023 | kevin.personal | Re: [TS2068] Math help, please :) |
 | [4236](https://ts2068.groups.io/g/main/message/4236) | Wed, 30 Aug 2023 | David Anderson | Re: [TS2068] Math help, please :) |
 | [4237](https://ts2068.groups.io/g/main/message/4237) | Thu, 31 Aug 2023 | Paulo Leite | Re: [TS2068] Math help, please :) |
 | [4238](https://ts2068.groups.io/g/main/message/4238) | Thu, 31 Aug 2023 | David Anderson | Re: Need some ZX81 Z80 debugging help |

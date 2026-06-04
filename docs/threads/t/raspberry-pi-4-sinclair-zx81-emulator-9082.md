@@ -2,7 +2,7 @@
 
 **12 messages** · 2026-03-16 → 2026-03-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9082)
 
-**Participants:** John Mobley, exile_in_paradise, Timothy Swenson, Don Crawford, glahoski@suddenlink.net, Ryan Gray, Michael Hart
+**Participants:** John Mobley, exile_in_paradise, Timothy Swenson, Don Crawford, glahoski, Ryan Gray, Michael Hart
 
 ## Messages
 
@@ -10,7 +10,7 @@
 |---|------|------|---------|
 | [9082](https://ts2068.groups.io/g/main/message/9082) | Mon, 16 Mar 2026 | John Mobley | Raspberry Pi 4 Sinclair ZX81 Emulator |
 | [9083](https://ts2068.groups.io/g/main/message/9083) | Mon, 16 Mar 2026 | exile_in_paradise | Re: [TS2068] Raspberry Pi 4 Sinclair ZX81 Emulator |
-| [9089](https://ts2068.groups.io/g/main/message/9089) | Mon, 16 Mar 2026 | glahoski@suddenlink.net | Re: [TS2068] Raspberry Pi 4 Sinclair ZX81 Emulator |
+| [9089](https://ts2068.groups.io/g/main/message/9089) | Mon, 16 Mar 2026 | glahoski | Re: [TS2068] Raspberry Pi 4 Sinclair ZX81 Emulator |
 | [9084](https://ts2068.groups.io/g/main/message/9084) | Mon, 16 Mar 2026 | John Mobley | Re: Raspberry Pi 4 Sinclair ZX81 Emulator |
 | [9085](https://ts2068.groups.io/g/main/message/9085) | Mon, 16 Mar 2026 | exile_in_paradise | Re: [TS2068] Raspberry Pi 4 Sinclair ZX81 Emulator |
 | [9086](https://ts2068.groups.io/g/main/message/9086) | Mon, 16 Mar 2026 | Timothy Swenson | Re: [TS2068] Raspberry Pi 4 Sinclair ZX81 Emulator |

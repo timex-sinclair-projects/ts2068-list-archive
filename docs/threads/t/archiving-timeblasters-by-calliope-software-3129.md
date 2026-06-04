@@ -2,7 +2,7 @@
 
 **37 messages** · 2023-04-15 → 2023-05-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3129)
 
-**Participants:** Adam Trionfo, David Anderson, panderson1196@gmail.com, larry lorenson, Ryan Gray, Michael A. Druckenmiller Sr, Willie Jones, Carl Miles, AA
+**Participants:** Adam Trionfo, David Anderson, panderson1196, larry lorenson, Ryan Gray, Michael A. Druckenmiller Sr, Willie Jones, Carl Miles, AA
 
 **Attachments in thread:** 30
 
@@ -23,16 +23,16 @@
 | [3166](https://ts2068.groups.io/g/main/message/3166) | Tue, 18 Apr 2023 | Adam Trionfo | Re: [TS2068] Archiving "Timeblasters" by Calliope Software 📎1 |
 | [3189](https://ts2068.groups.io/g/main/message/3189) | Wed, 19 Apr 2023 | larry lorenson | Re: [TS2068] Archiving "Timeblasters" by Calliope Software |
 | [3192](https://ts2068.groups.io/g/main/message/3192) | Thu, 20 Apr 2023 | Adam Trionfo | Re: [TS2068] Archiving "Timeblasters" by Calliope Software |
-| [3219](https://ts2068.groups.io/g/main/message/3219) | Thu, 20 Apr 2023 | panderson1196@gmail.com | archived files |
+| [3219](https://ts2068.groups.io/g/main/message/3219) | Thu, 20 Apr 2023 | panderson1196 | archived files |
 | [3221](https://ts2068.groups.io/g/main/message/3221) | Fri, 21 Apr 2023 | Adam Trionfo | Re: [TS2068] archived files |
 | [3226](https://ts2068.groups.io/g/main/message/3226) | Fri, 21 Apr 2023 | David Anderson | Re: [TS2068] archived files |
 | [3228](https://ts2068.groups.io/g/main/message/3228) | Fri, 21 Apr 2023 | Adam Trionfo | Re: [TS2068] Archiving "Timeblasters" by Calliope Software 📎1 |
 | [3229](https://ts2068.groups.io/g/main/message/3229) | Fri, 21 Apr 2023 | Adam Trionfo | Re: [TS2068] Archiving "Timeblasters" by Calliope Software |
 | [3230](https://ts2068.groups.io/g/main/message/3230) | Fri, 21 Apr 2023 | Ryan Gray | Re: Archiving "Timeblasters" by Calliope Software |
-| [3234](https://ts2068.groups.io/g/main/message/3234) | Fri, 21 Apr 2023 | panderson1196@gmail.com | Re: [TS2068] archived files 📎1 |
+| [3234](https://ts2068.groups.io/g/main/message/3234) | Fri, 21 Apr 2023 | panderson1196 | Re: [TS2068] archived files 📎1 |
 | [3235](https://ts2068.groups.io/g/main/message/3235) | Fri, 21 Apr 2023 | David Anderson | Re: [TS2068] archived files 📎2 |
 | [3237](https://ts2068.groups.io/g/main/message/3237) | Fri, 21 Apr 2023 | Willie Jones | Re: [TS2068] archived files 📎3 |
-| [3239](https://ts2068.groups.io/g/main/message/3239) | Fri, 21 Apr 2023 | panderson1196@gmail.com | Re: [TS2068] archived files 📎2 |
+| [3239](https://ts2068.groups.io/g/main/message/3239) | Fri, 21 Apr 2023 | panderson1196 | Re: [TS2068] archived files 📎2 |
 | [3257](https://ts2068.groups.io/g/main/message/3257) | Sat, 22 Apr 2023 | Adam Trionfo | Re: [TS2068] Archiving "Timeblasters" by Calliope Software |
 | [3261](https://ts2068.groups.io/g/main/message/3261) | Sat, 22 Apr 2023 | Adam Trionfo | Re: [TS2068] Archiving "Timeblasters" by Calliope Software 📎1 |
 | [3262](https://ts2068.groups.io/g/main/message/3262) | Sat, 22 Apr 2023 | Ryan Gray | Re: [TS2068] Archiving "Timeblasters" by Calliope Software |

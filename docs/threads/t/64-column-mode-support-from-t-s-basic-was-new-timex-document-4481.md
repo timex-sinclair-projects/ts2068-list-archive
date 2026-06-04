@@ -2,7 +2,7 @@
 
 **49 messages** · 2023-10-19 → 2023-11-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4481)
 
-**Participants:** Adam Trionfo, Ryan Gray, David Anderson, Gustavo pane, Eduardo Fuentes, Joao Encarnado, Michael A. Druckenmiller Sr, Timothy Swenson, JEFFREY L BURRELL, Claudius, Paul Holmgren, Mark Scheck, Carl Miles, hugo.pinto@gmail.com, Hugo Pinto, Luis Alberto D'Ardis, Jon
+**Participants:** Adam Trionfo, Ryan Gray, David Anderson, Gustavo pane, Eduardo Fuentes, Joao Encarnado, Michael A. Druckenmiller Sr, Timothy Swenson, JEFFREY L BURRELL, Claudius, Paul Holmgren, Mark Scheck, Carl Miles, hugo.pinto, Hugo Pinto, Luis Alberto D'Ardis, Jon
 
 **Attachments in thread:** 12
 
@@ -26,7 +26,7 @@
 | [4524](https://ts2068.groups.io/g/main/message/4524) | Tue, 24 Oct 2023 | Carl Miles | Re: [TS2068] New Timex documents uploaded |
 | [4525](https://ts2068.groups.io/g/main/message/4525) | Tue, 24 Oct 2023 | Gustavo pane | Re: [TS2068] New Timex documents uploaded 📎2 |
 | [4527](https://ts2068.groups.io/g/main/message/4527) | Tue, 24 Oct 2023 | Joao Encarnado | Re: [TS2068] New Timex documents uploaded 📎1 |
-| [4546](https://ts2068.groups.io/g/main/message/4546) | Tue, 24 Oct 2023 | hugo.pinto@gmail.com | Re: New Timex documents uploaded |
+| [4546](https://ts2068.groups.io/g/main/message/4546) | Tue, 24 Oct 2023 | hugo.pinto | Re: New Timex documents uploaded |
 | [4554](https://ts2068.groups.io/g/main/message/4554) | Tue, 24 Oct 2023 | Gustavo pane | Re: [TS2068] New Timex documents uploaded |
 | [4635](https://ts2068.groups.io/g/main/message/4635) | Mon, 30 Oct 2023 | Gustavo pane | Re: [TS2068] New Timex documents uploaded |
 | [4636](https://ts2068.groups.io/g/main/message/4636) | Tue, 31 Oct 2023 | Hugo Pinto | Re: [TS2068] New Timex documents uploaded |

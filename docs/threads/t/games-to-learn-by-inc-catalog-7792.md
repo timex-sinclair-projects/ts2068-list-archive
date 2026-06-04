@@ -2,7 +2,7 @@
 
 **12 messages** · 2025-02-19 → 2025-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7792)
 
-**Participants:** Jon, Luis D'Ardis., Adam Trionfo, andy@gilabroadband.com, Joao Encarnado, David Anderson
+**Participants:** Jon, Luis D'Ardis., Adam Trionfo, andy, Joao Encarnado, David Anderson
 
 **Attachments in thread:** 2
 
@@ -19,8 +19,8 @@
 | [7798](https://ts2068.groups.io/g/main/message/7798) | Wed, 19 Feb 2025 | David Anderson | Re: [TS2068] Games to Learn By Inc. Catalog |
 | [7799](https://ts2068.groups.io/g/main/message/7799) | Thu, 20 Feb 2025 | Luis D'Ardis. | Re: [TS2068] Games to Learn By Inc. Catalog |
 | [7800](https://ts2068.groups.io/g/main/message/7800) | Thu, 20 Feb 2025 | Jon | Re: Games to Learn By Inc. Catalog |
-| [7812](https://ts2068.groups.io/g/main/message/7812) | Sun, 02 Mar 2025 | andy@gilabroadband.com | Re: Games to Learn By Inc. Catalog 📎1 |
-| [7813](https://ts2068.groups.io/g/main/message/7813) | Sun, 02 Mar 2025 | andy@gilabroadband.com | Re: Games to Learn By Inc. Catalog 📎1 |
+| [7812](https://ts2068.groups.io/g/main/message/7812) | Sun, 02 Mar 2025 | andy | Re: Games to Learn By Inc. Catalog 📎1 |
+| [7813](https://ts2068.groups.io/g/main/message/7813) | Sun, 02 Mar 2025 | andy | Re: Games to Learn By Inc. Catalog 📎1 |
 | [7814](https://ts2068.groups.io/g/main/message/7814) | Mon, 3 Mar 2025  | Luis D'Ardis. | Re: [TS2068] Games to Learn By Inc. Catalog |
 
 ## Attachments

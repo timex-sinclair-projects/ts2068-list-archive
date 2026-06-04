@@ -2,7 +2,7 @@
 
 **47 messages** · 2023-09-19 → 2023-12-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4317)
 
-**Participants:** Adam Trionfo, Joao Encarnado, Mark Scheck, Joao Diogo Ramos, kevin.personal@aerialsearch.net, David Anderson, Ryan Gray, Greg Bennett, Gustavo pane, Jon, Scott Hardin, Chris Nystrom, JEFFREY L BURRELL, Eduardo Fuentes, mark@mark-martin.com
+**Participants:** Adam Trionfo, Joao Encarnado, Mark Scheck, Joao Diogo Ramos, kevin.personal, David Anderson, Ryan Gray, Greg Bennett, Gustavo pane, Jon, Scott Hardin, Chris Nystrom, JEFFREY L BURRELL, Eduardo Fuentes, mark
 
 **Attachments in thread:** 9
 
@@ -16,14 +16,14 @@
 | [4321](https://ts2068.groups.io/g/main/message/4321) | Tue, 19 Sep 2023 | Chris Nystrom | Re: [TS2068] Timex/Apple IIGS |
 | [4323](https://ts2068.groups.io/g/main/message/4323) | Wed, 20 Sep 2023 | Mark Scheck | Re: Timex/Apple IIGS |
 | [4325](https://ts2068.groups.io/g/main/message/4325) | Wed, 20 Sep 2023 | JEFFREY L BURRELL | Re: [TS2068] Timex/Apple IIGS |
-| [4326](https://ts2068.groups.io/g/main/message/4326) | Wed, 20 Sep 2023 | kevin.personal@aerialsearch. | Re: [TS2068] Timex/Apple IIGS |
-| [4332](https://ts2068.groups.io/g/main/message/4332) | Wed, 20 Sep 2023 | mark@mark-martin.com | Re: Timex/Apple IIGS |
+| [4326](https://ts2068.groups.io/g/main/message/4326) | Wed, 20 Sep 2023 | kevin.personal | Re: [TS2068] Timex/Apple IIGS |
+| [4332](https://ts2068.groups.io/g/main/message/4332) | Wed, 20 Sep 2023 | mark | Re: Timex/Apple IIGS |
 | [4327](https://ts2068.groups.io/g/main/message/4327) | Wed, 20 Sep 2023 | Adam Trionfo | Re: [TS2068] Timex/Apple IIGS |
 | [4328](https://ts2068.groups.io/g/main/message/4328) | Wed, 20 Sep 2023 | Mark Scheck | Re: [TS2068] Timex/Apple IIGS |
 | [4329](https://ts2068.groups.io/g/main/message/4329) | Wed, 20 Sep 2023 | Eduardo Fuentes | Re: [TS2068] Timex/Apple IIGS |
 | [4331](https://ts2068.groups.io/g/main/message/4331) | Wed, 20 Sep 2023 | Joao Encarnado | Re: [TS2068] Timex/Apple IIGS |
-| [4390](https://ts2068.groups.io/g/main/message/4390) | Thu, 28 Sep 2023 | kevin.personal@aerialsearch. | Re: [TS2068] Timex/Apple IIGS |
-| [4391](https://ts2068.groups.io/g/main/message/4391) | Thu, 28 Sep 2023 | kevin.personal@aerialsearch. | The NEXT big thing in 2068s |
+| [4390](https://ts2068.groups.io/g/main/message/4390) | Thu, 28 Sep 2023 | kevin.personal | Re: [TS2068] Timex/Apple IIGS |
+| [4391](https://ts2068.groups.io/g/main/message/4391) | Thu, 28 Sep 2023 | kevin.personal | The NEXT big thing in 2068s |
 | [4396](https://ts2068.groups.io/g/main/message/4396) | Fri, 29 Sep 2023 | Mark Scheck | Re: [TS2068] Timex/Apple IIGS |
 | [5103](https://ts2068.groups.io/g/main/message/5103) | Tue, 5 Dec 2023  | Adam Trionfo | Timex Computer 3256 Prototype |
 | [5106](https://ts2068.groups.io/g/main/message/5106) | Tue, 5 Dec 2023  | David Anderson | Re: [TS2068] Timex Computer 3256 Prototype 📎1 |

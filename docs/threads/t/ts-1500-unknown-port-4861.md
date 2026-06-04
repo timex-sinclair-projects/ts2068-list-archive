@@ -2,7 +2,7 @@
 
 **7 messages** · 2023-11-17 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4861)
 
-**Participants:** François Lanciault, Carl Miles, andy@gilabroadband.com
+**Participants:** François Lanciault, Carl Miles, andy
 
 **Attachments in thread:** 4
 
@@ -12,7 +12,7 @@
 |---|------|------|---------|
 | [4861](https://ts2068.groups.io/g/main/message/4861) | Fri, 17 Nov 2023 | François Lanciault | TS-1500 unknown port 📎1 |
 | [4864](https://ts2068.groups.io/g/main/message/4864) | Fri, 17 Nov 2023 | Carl Miles | Re: [TS2068] TS-1500 unknown port 📎1 |
-| [4875](https://ts2068.groups.io/g/main/message/4875) | Sat, 18 Nov 2023 | andy@gilabroadband.com | Re: TS-1500 unknown port |
+| [4875](https://ts2068.groups.io/g/main/message/4875) | Sat, 18 Nov 2023 | andy | Re: TS-1500 unknown port |
 | [4879](https://ts2068.groups.io/g/main/message/4879) | Sat, 18 Nov 2023 | François Lanciault | Re: [TS2068] TS-1500 unknown port 📎1 |
 | [4880](https://ts2068.groups.io/g/main/message/4880) | Sun, 19 Nov 2023 | Carl Miles | Re: [TS2068] TS-1500 unknown port 📎1 |
 | [4882](https://ts2068.groups.io/g/main/message/4882) | Sat, 18 Nov 2023 | François Lanciault | Re: [TS2068] TS-1500 unknown port |

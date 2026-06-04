@@ -2,7 +2,7 @@
 
 **18 messages** · 2023-09-13 → 2023-09-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4275)
 
-**Participants:** Floppy Days Podcast - Randy Kindig, Eduardo Fuentes, François Lanciault, Michael A. Druckenmiller Sr, JEFFREY L BURRELL, Scott Hardin, David Anderson, Carl Miles, ariel.ranieri.sistemas@gmail.com, Adam Trionfo
+**Participants:** Floppy Days Podcast - Randy Kindig, Eduardo Fuentes, François Lanciault, Michael A. Druckenmiller Sr, JEFFREY L BURRELL, Scott Hardin, David Anderson, Carl Miles, ariel.ranieri.sistemas, Adam Trionfo
 
 **Attachments in thread:** 10
 
@@ -24,7 +24,7 @@
 | [4286](https://ts2068.groups.io/g/main/message/4286) | Thu, 14 Sep 2023 | Carl Miles | Re: [TS2068] Toasted TS2068 📎1 |
 | [4287](https://ts2068.groups.io/g/main/message/4287) | Thu, 14 Sep 2023 | Eduardo Fuentes | Re: [TS2068] Toasted TS2068 📎2 |
 | [4288](https://ts2068.groups.io/g/main/message/4288) | Thu, 14 Sep 2023 | François Lanciault | Re: [TS2068] Toasted TS2068 |
-| [4289](https://ts2068.groups.io/g/main/message/4289) | Thu, 14 Sep 2023 | ariel.ranieri.sistemas@gmail | Re: Toasted TS2068 |
+| [4289](https://ts2068.groups.io/g/main/message/4289) | Thu, 14 Sep 2023 | ariel.ranieri.sistemas | Re: Toasted TS2068 |
 | [4291](https://ts2068.groups.io/g/main/message/4291) | Thu, 14 Sep 2023 | Eduardo Fuentes | Re: [TS2068] Toasted TS2068 📎1 |
 | [4292](https://ts2068.groups.io/g/main/message/4292) | Thu, 14 Sep 2023 | Adam Trionfo | Re: [TS2068] Toasted TS2068 |
 | [4294](https://ts2068.groups.io/g/main/message/4294) | Thu, 14 Sep 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] Toasted TS2068 |

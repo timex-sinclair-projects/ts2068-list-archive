@@ -2,7 +2,7 @@
 
 **10 messages** · 2024-10-11 → 2024-10-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7205)
 
-**Participants:** Ricardo Calcagno, hdigipro@yahoo.com, Claudius
+**Participants:** Ricardo Calcagno, hdigipro, Claudius
 
 **Attachments in thread:** 13
 
@@ -11,13 +11,13 @@
 | # | Date | From | Subject |
 |---|------|------|---------|
 | [7205](https://ts2068.groups.io/g/main/message/7205) | Fri, 11 Oct 2024 | Ricardo Calcagno | Wifi modem for TS-2068 via joystick port |
-| [7207](https://ts2068.groups.io/g/main/message/7207) | Fri, 11 Oct 2024 | hdigipro@yahoo.com | Re: Wifi modem for TS-2068 via joystick port |
+| [7207](https://ts2068.groups.io/g/main/message/7207) | Fri, 11 Oct 2024 | hdigipro | Re: Wifi modem for TS-2068 via joystick port |
 | [7214](https://ts2068.groups.io/g/main/message/7214) | Mon, 14 Oct 2024 | Claudius | Re: Wifi modem for TS-2068 via joystick port |
 | [7215](https://ts2068.groups.io/g/main/message/7215) | Mon, 14 Oct 2024 | Ricardo Calcagno | Re: Wifi modem for TS-2068 via joystick port |
-| [7225](https://ts2068.groups.io/g/main/message/7225) | Wed, 16 Oct 2024 | hdigipro@yahoo.com | Re: Wifi modem for TS-2068 via joystick port 📎13 |
-| [7226](https://ts2068.groups.io/g/main/message/7226) | Wed, 16 Oct 2024 | hdigipro@yahoo.com | Re: Wifi modem for TS-2068 via joystick port |
+| [7225](https://ts2068.groups.io/g/main/message/7225) | Wed, 16 Oct 2024 | hdigipro | Re: Wifi modem for TS-2068 via joystick port 📎13 |
+| [7226](https://ts2068.groups.io/g/main/message/7226) | Wed, 16 Oct 2024 | hdigipro | Re: Wifi modem for TS-2068 via joystick port |
 | [7228](https://ts2068.groups.io/g/main/message/7228) | Wed, 16 Oct 2024 | Ricardo Calcagno | Re: Wifi modem for TS-2068 via joystick port |
-| [7229](https://ts2068.groups.io/g/main/message/7229) | Wed, 16 Oct 2024 | hdigipro@yahoo.com | Re: Wifi modem for TS-2068 via joystick port |
+| [7229](https://ts2068.groups.io/g/main/message/7229) | Wed, 16 Oct 2024 | hdigipro | Re: Wifi modem for TS-2068 via joystick port |
 | [7240](https://ts2068.groups.io/g/main/message/7240) | Wed, 23 Oct 2024 | Ricardo Calcagno | Re: Wifi modem for TS-2068 via joystick port |
 | [7241](https://ts2068.groups.io/g/main/message/7241) | Wed, 23 Oct 2024 | Claudius | Re: Wifi modem for TS-2068 via joystick port |
 

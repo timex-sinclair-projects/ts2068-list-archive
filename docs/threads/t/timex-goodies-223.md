@@ -2,7 +2,7 @@
 
 **8 messages** · 2021-07-07 → 2021-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/223)
 
-**Participants:** David Anderson, Carl Miles, Adam Trionfo, ratkinson77@icloud.com, Richard Atkinson
+**Participants:** David Anderson, Carl Miles, Adam Trionfo, ratkinson77, Richard Atkinson
 
 **Attachments in thread:** 28
 
@@ -11,7 +11,7 @@
 | # | Date | From | Subject |
 |---|------|------|---------|
 | [223](https://ts2068.groups.io/g/main/message/223) | Wed, 07 Jul 2021 | David Anderson | Timex goodies 📎14 |
-| [231](https://ts2068.groups.io/g/main/message/231) | Wed, 7 Jul 2021  | ratkinson77@icloud.com | Re: [TS2068] Timex goodies |
+| [231](https://ts2068.groups.io/g/main/message/231) | Wed, 7 Jul 2021  | ratkinson77 | Re: [TS2068] Timex goodies |
 | [225](https://ts2068.groups.io/g/main/message/225) | Wed, 07 Jul 2021 | Carl Miles | Re: Timex goodies |
 | [228](https://ts2068.groups.io/g/main/message/228) | Wed, 7 Jul 2021  | Adam Trionfo | Re: [TS2068] Timex goodies 📎14 |
 | [229](https://ts2068.groups.io/g/main/message/229) | Wed, 7 Jul 2021  | David Anderson | Re: [TS2068] Timex goodies |

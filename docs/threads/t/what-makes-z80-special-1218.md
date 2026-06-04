@@ -2,7 +2,7 @@
 
 **12 messages** · 2022-04-13 → 2022-04-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1218)
 
-**Participants:** Adam Trionfo, JEFFREY L BURRELL, exile_in_paradise, Jimmy Ipock, timsenecal2@gmail.com, Tim Senecal, François Lanciault
+**Participants:** Adam Trionfo, JEFFREY L BURRELL, exile_in_paradise, Jimmy Ipock, timsenecal2, Tim Senecal, François Lanciault
 
 ## Messages
 
@@ -16,7 +16,7 @@
 | [1226](https://ts2068.groups.io/g/main/message/1226) | Wed, 13 Apr 2022 | Adam Trionfo | Re: [TS2068] What makes Z80 special? |
 | [1227](https://ts2068.groups.io/g/main/message/1227) | Wed, 13 Apr 2022 | Jimmy Ipock | Re: [TS2068] What makes Z80 special? |
 | [1228](https://ts2068.groups.io/g/main/message/1228) | Wed, 13 Apr 2022 | Adam Trionfo | Re: [TS2068] What makes Z80 special? |
-| [1247](https://ts2068.groups.io/g/main/message/1247) | Wed, 13 Apr 2022 | timsenecal2@gmail.com | Re: [TS2068] What makes Z80 special? |
+| [1247](https://ts2068.groups.io/g/main/message/1247) | Wed, 13 Apr 2022 | timsenecal2 | Re: [TS2068] What makes Z80 special? |
 | [1248](https://ts2068.groups.io/g/main/message/1248) | Wed, 13 Apr 2022 | Tim Senecal | Re: [TS2068] What makes Z80 special? |
 | [1249](https://ts2068.groups.io/g/main/message/1249) | Thu, 14 Apr 2022 | Adam Trionfo | Re: [TS2068] What makes Z80 special? |
 | [1250](https://ts2068.groups.io/g/main/message/1250) | Thu, 14 Apr 2022 | François Lanciault | Re: [TS2068] What makes Z80 special? |

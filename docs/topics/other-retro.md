@@ -48,7 +48,7 @@ Few firm "answers" emerge because the topic is conversational by nature, but a c
 | [5.25 floppy drive for a Tandy 1000 HX](../threads/t/5-25-floppy-drive-for-a-tandy-1000-hx-8407.md) | [4 💬](https://ts2068.groups.io/g/main/message/8407) | 2025-08-19 | Christian Mann |
 | [Zilog Acquired by Littelfuse](../threads/t/zilog-acquired-by-littelfuse-1659.md) | [4 💬](https://ts2068.groups.io/g/main/message/1659) | 2022-06-22 | Adam Trionfo |
 | [Custom Timex/Sinclair Controllers?](../threads/t/custom-timex-sinclair-controllers-4040.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/4040) | 2023-07-23 | Adam Trionfo |
-| [Familiar loading noise and font in Netflix's "Choose or Die"](../threads/t/familiar-loading-noise-and-font-in-netflix-s-choose-or-die-1281.md) | [3 💬](https://ts2068.groups.io/g/main/message/1281) | 2022-04-19 | zxspectrum128@gmail.com |
+| [Familiar loading noise and font in Netflix's "Choose or Die"](../threads/t/familiar-loading-noise-and-font-in-netflix-s-choose-or-die-1281.md) | [3 💬](https://ts2068.groups.io/g/main/message/1281) | 2022-04-19 | zxspectrum128 |
 | [A Star Wars TI-59 Calculator Game](../threads/t/a-star-wars-ti-59-calculator-game-6798.md) | [3 💬](https://ts2068.groups.io/g/main/message/6798) | 2024-07-20 | Adam Trionfo |
 | [For the PASCAL afflicted](../threads/t/for-the-pascal-afflicted-8628.md) | [3 💬](https://ts2068.groups.io/g/main/message/8628) | 2025-10-21 | David Anderson |
 | [8 Bit Workshop](../threads/t/8-bit-workshop-1997.md) | [3 💬](https://ts2068.groups.io/g/main/message/1997) | 2022-09-14 | David Anderson |
@@ -63,7 +63,7 @@ Few firm "answers" emerge because the topic is conversational by nature, but a c
 | [Somewhat related to Adam’s lite exploration](../threads/t/somewhat-related-to-adam-s-lite-exploration-890.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/890) | 2022-02-28 | David Anderson |
 | Talking to an AI about a Classic Game Console or Computer | [1 💬](https://ts2068.groups.io/g/main/message/2415) | 2022-12-06 | Adam Trionfo |
 | Spectrum Handheld by hypermegatech | [1 💬](https://ts2068.groups.io/g/main/message/9336) | 2026-04-30 | Adam Trionfo |
-| The right Time for Looking into the Timex 1000 Game Changer Interface to the Ata | [1 💬](https://ts2068.groups.io/g/main/message/4464) | 2023-10-18 | kevin.personal@aerialsea |
+| The right Time for Looking into the Timex 1000 Game Changer Interface to the Ata | [1 💬](https://ts2068.groups.io/g/main/message/4464) | 2023-10-18 | kevin.personal |
 | "Lemonade Stand" for Timex and C64 Computers | [1 💬](https://ts2068.groups.io/g/main/message/8490) | 2025-09-18 | Adam Trionfo |
 | [BackBit MicroSD Cart on my Atari 8-Bit Computer](../threads/t/backbit-microsd-cart-on-my-atari-8-bit-computer-1932.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/1932) | 2022-09-01 | Adam Trionfo |
 | Z80 is Being Discontinued | [1 💬](https://ts2068.groups.io/g/main/message/6503) | 2024-04-19 | Adam Trionfo |

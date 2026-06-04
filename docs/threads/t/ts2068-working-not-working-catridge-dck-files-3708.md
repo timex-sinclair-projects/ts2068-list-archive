@@ -2,7 +2,7 @@
 
 **15 messages** · 2023-06-03 → 2023-06-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3708)
 
-**Participants:** Retronerd, David Anderson, ariel.ranieri.sistemas@gmail.com, Michael A. Druckenmiller Sr, Adam Trionfo, Joao Encarnado
+**Participants:** Retronerd, David Anderson, ariel.ranieri.sistemas, Michael A. Druckenmiller Sr, Adam Trionfo, Joao Encarnado
 
 **Attachments in thread:** 5
 
@@ -18,9 +18,9 @@
 | [3714](https://ts2068.groups.io/g/main/message/3714) | Sat, 03 Jun 2023 | Retronerd | Re: TS2068 working / not working Catridge dck files |
 | [3715](https://ts2068.groups.io/g/main/message/3715) | Sat, 03 Jun 2023 | Retronerd | Re: TS2068 working / not working Catridge dck files |
 | [3716](https://ts2068.groups.io/g/main/message/3716) | Sat, 03 Jun 2023 | Retronerd | Re: TS2068 working / not working Catridge dck files |
-| [3731](https://ts2068.groups.io/g/main/message/3731) | Tue, 06 Jun 2023 | ariel.ranieri.sistemas@gmail | Re: TS2068 working / not working Catridge dck files |
+| [3731](https://ts2068.groups.io/g/main/message/3731) | Tue, 06 Jun 2023 | ariel.ranieri.sistemas | Re: TS2068 working / not working Catridge dck files |
 | [3733](https://ts2068.groups.io/g/main/message/3733) | Tue, 6 Jun 2023  | David Anderson | Re: [TS2068] TS2068 working / not working Catridge dck files |
-| [3734](https://ts2068.groups.io/g/main/message/3734) | Tue, 06 Jun 2023 | ariel.ranieri.sistemas@gmail | Re: TS2068 working / not working Catridge dck files 📎1 |
+| [3734](https://ts2068.groups.io/g/main/message/3734) | Tue, 06 Jun 2023 | ariel.ranieri.sistemas | Re: TS2068 working / not working Catridge dck files 📎1 |
 | [3744](https://ts2068.groups.io/g/main/message/3744) | Wed, 07 Jun 2023 | Retronerd | Re: TS2068 working / not working Catridge dck files |
 | [3745](https://ts2068.groups.io/g/main/message/3745) | Wed, 07 Jun 2023 | Retronerd | Re: TS2068 working / not working Catridge dck files |
 | [3732](https://ts2068.groups.io/g/main/message/3732) | Thu, 08 Jun 2023 | Retronerd | Re: TS2068 working / not working Catridge dck files |

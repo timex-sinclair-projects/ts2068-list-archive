@@ -2,7 +2,7 @@
 
 **26 messages** · 2023-08-15 → 2023-08-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4144)
 
-**Participants:** David Anderson, Floppy Days Podcast - Randy Kindig, Claudius, kevin.personal@aerialsearch.net, Joao Encarnado, Eduardo Fuentes
+**Participants:** David Anderson, Floppy Days Podcast - Randy Kindig, Claudius, kevin.personal, Joao Encarnado, Eduardo Fuentes
 
 **Attachments in thread:** 4
 
@@ -28,13 +28,13 @@
 | [4190](https://ts2068.groups.io/g/main/message/4190) | Mon, 21 Aug 2023 | Floppy Days Podcast - Randy  | Re: [TS2068] cartridge cases for the TS2068 |
 | [4191](https://ts2068.groups.io/g/main/message/4191) | Mon, 21 Aug 2023 | David Anderson | Re: [TS2068] cartridge cases for the TS2068 |
 | [4192](https://ts2068.groups.io/g/main/message/4192) | Mon, 21 Aug 2023 | Claudius | Re: cartridge cases for the TS2068 |
-| [4196](https://ts2068.groups.io/g/main/message/4196) | Tue, 22 Aug 2023 | kevin.personal@aerialsearch. | Re: [TS2068] cartridge cases for the TS2068 |
+| [4196](https://ts2068.groups.io/g/main/message/4196) | Tue, 22 Aug 2023 | kevin.personal | Re: [TS2068] cartridge cases for the TS2068 |
 | [4197](https://ts2068.groups.io/g/main/message/4197) | Tue, 22 Aug 2023 | Claudius | Re: cartridge cases for the TS2068 📎2 |
 | [4198](https://ts2068.groups.io/g/main/message/4198) | Wed, 23 Aug 2023 | Eduardo Fuentes | Re: [TS2068] cartridge cases for the TS2068 |
 | [4199](https://ts2068.groups.io/g/main/message/4199) | Wed, 23 Aug 2023 | David Anderson | Re: [TS2068] cartridge cases for the TS2068 |
 | [4200](https://ts2068.groups.io/g/main/message/4200) | Wed, 23 Aug 2023 | David Anderson | Re: [TS2068] cartridge cases for the TS2068 |
-| [4201](https://ts2068.groups.io/g/main/message/4201) | Wed, 23 Aug 2023 | kevin.personal@aerialsearch. | Re: [TS2068] cartridge cases for the TS2068 |
-| [4202](https://ts2068.groups.io/g/main/message/4202) | Wed, 23 Aug 2023 | kevin.personal@aerialsearch. | Re: [TS2068] cartridge cases for the TS2068 |
+| [4201](https://ts2068.groups.io/g/main/message/4201) | Wed, 23 Aug 2023 | kevin.personal | Re: [TS2068] cartridge cases for the TS2068 |
+| [4202](https://ts2068.groups.io/g/main/message/4202) | Wed, 23 Aug 2023 | kevin.personal | Re: [TS2068] cartridge cases for the TS2068 |
 | [4212](https://ts2068.groups.io/g/main/message/4212) | Fri, 25 Aug 2023 | Claudius | Re: cartridge cases for the TS2068 |
 
 ## Attachments

@@ -52,7 +52,7 @@ Still-open or recurring concerns: whether archived newsletter runs are complete 
 | ⭐ [TS 2068 Schematic](../threads/t/ts-2068-schematic-6624.md) | [3 💬](https://ts2068.groups.io/g/main/message/6624) | 2024-05-30 | David Anderson |
 | ⭐ [New uploads to Archive.org](../threads/t/new-uploads-to-archive-org-1643.md) | [3 💬](https://ts2068.groups.io/g/main/message/1643) | 2022-06-19 | David Anderson |
 | ⭐ [New additions to archive.org](../threads/t/new-additions-to-archive-org-1440.md) | [3 💬](https://ts2068.groups.io/g/main/message/1440) | 2022-05-12 | David Anderson |
-| ⭐ [Timex Sinclair Winter Catalog 1983](../threads/t/timex-sinclair-winter-catalog-1983-5674.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/5674) | 2024-01-16 | andy@gilabroadband.com |
+| ⭐ [Timex Sinclair Winter Catalog 1983](../threads/t/timex-sinclair-winter-catalog-1983-5674.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/5674) | 2024-01-16 | andy |
 | ⭐ [Yet another Timex Sinclair newsletters](../threads/t/yet-another-timex-sinclair-newsletters-1575.md) | [2 💬](https://ts2068.groups.io/g/main/message/1575) | 2022-06-10 | François Lanciault |
 | ⭐ [Scanning/uploading since late April](../threads/t/scanning-uploading-since-late-april-3657.md) | [2 💬](https://ts2068.groups.io/g/main/message/3657) | 2023-05-30 | David Anderson |
 | ⭐ Books, magazines, newsletters, software available on Google Drive | [1 💬](https://ts2068.groups.io/g/main/message/7234) | 2024-10-19 | David Anderson |
@@ -70,7 +70,7 @@ Still-open or recurring concerns: whether archived newsletter runs are complete 
 | [ZX Spectrum Software Catalog](../threads/t/zx-spectrum-software-catalog-1392.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/1392) | 2022-05-04 | Jeff Mazur |
 | [Where can I find ink for the 2040, and magazine has arrived.](../threads/t/where-can-i-find-ink-for-the-2040-and-magazine-has-arrived-7637.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7637) | 2025-01-29 | Christian Mann |
 | [BEFORE I SCAN](../threads/t/before-i-scan-7280.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7280) | 2024-11-08 | Paul Holmgren |
-| [Looking for a user's group](../threads/t/looking-for-a-user-s-group-6415.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6415) | 2024-04-05 | kurth@ieee.org |
+| [Looking for a user's group](../threads/t/looking-for-a-user-s-group-6415.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6415) | 2024-04-05 | kurth |
 | [ZX81 Floating Point Calculator](../threads/t/zx81-floating-point-calculator-1835.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1835) | 2022-08-11 | Ryan Gray |
 | [Added storage capacity and a few subgroups](../threads/t/added-storage-capacity-and-a-few-subgroups-5069.md) | [6 💬](https://ts2068.groups.io/g/main/message/5069) | 2023-12-05 | David Ellis |
 | [The Spectrum in the US](../threads/t/the-spectrum-in-the-us-5020.md) | [6 💬](https://ts2068.groups.io/g/main/message/5020) | 2023-11-29 | Ryan Gray |

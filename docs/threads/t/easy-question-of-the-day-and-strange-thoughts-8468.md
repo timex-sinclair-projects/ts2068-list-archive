@@ -2,7 +2,7 @@
 
 **11 messages** · 2025-09-13 → 2025-09-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8468)
 
-**Participants:** Mark Scheck, David Anderson, Joao Encarnado, Marti(a)n "Silo, Adam Trionfo
+**Participants:** Mark Scheck, David Anderson, Joao Encarnado, a, Adam Trionfo
 
 **Attachments in thread:** 3
 
@@ -12,7 +12,7 @@
 |---|------|------|---------|
 | [8468](https://ts2068.groups.io/g/main/message/8468) | Sat, 13 Sep 2025 | Mark Scheck | Easy question of the day and strange thoughts |
 | [8469](https://ts2068.groups.io/g/main/message/8469) | Sun, 14 Sep 2025 | Joao Encarnado | Re: [TS2068] Easy question of the day and strange thoughts |
-| [8470](https://ts2068.groups.io/g/main/message/8470) | Sat, 13 Sep 2025 | Marti(a)n "Silo | Re: Easy question of the day and strange thoughts |
+| [8470](https://ts2068.groups.io/g/main/message/8470) | Sat, 13 Sep 2025 | a | Re: Easy question of the day and strange thoughts |
 | [8471](https://ts2068.groups.io/g/main/message/8471) | Sun, 14 Sep 2025 | David Anderson | Re: [TS2068] Easy question of the day and strange thoughts |
 | [8480](https://ts2068.groups.io/g/main/message/8480) | Wed, 17 Sep 2025 | Mark Scheck | Re: [TS2068] Easy question of the day and strange thoughts 📎3 |
 | [8481](https://ts2068.groups.io/g/main/message/8481) | Wed, 17 Sep 2025 | David Anderson | Re: [TS2068] Easy question of the day and strange thoughts |

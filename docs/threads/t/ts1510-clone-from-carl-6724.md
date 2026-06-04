@@ -2,7 +2,7 @@
 
 **7 messages** · 2024-07-04 → 2024-07-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6724)
 
-**Participants:** andy@gilabroadband.com, Greg Skuza, John Lech, Floppy Days Podcast - Randy Kindig, Joao Encarnado, Carl Miles
+**Participants:** andy, Greg Skuza, John Lech, Floppy Days Podcast - Randy Kindig, Joao Encarnado, Carl Miles
 
 **Attachments in thread:** 11
 
@@ -10,8 +10,8 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [6724](https://ts2068.groups.io/g/main/message/6724) | Thu, 04 Jul 2024 | andy@gilabroadband.com | TS1510 Clone from Carl 📎5 |
-| [6725](https://ts2068.groups.io/g/main/message/6725) | Thu, 04 Jul 2024 | andy@gilabroadband.com | Re: TS1510 Clone from Carl 📎3 |
+| [6724](https://ts2068.groups.io/g/main/message/6724) | Thu, 04 Jul 2024 | andy | TS1510 Clone from Carl 📎5 |
+| [6725](https://ts2068.groups.io/g/main/message/6725) | Thu, 04 Jul 2024 | andy | Re: TS1510 Clone from Carl 📎3 |
 | [6726](https://ts2068.groups.io/g/main/message/6726) | Fri, 5 Jul 2024  | Greg Skuza | Re: [TS2068] TS1510 Clone from Carl 📎3 |
 | [6727](https://ts2068.groups.io/g/main/message/6727) | Fri, 5 Jul 2024  | John Lech | Re: [TS2068] TS1510 Clone from Carl |
 | [6728](https://ts2068.groups.io/g/main/message/6728) | Fri, 5 Jul 2024  | Floppy Days Podcast - Randy  | Re: [TS2068] TS1510 Clone from Carl |

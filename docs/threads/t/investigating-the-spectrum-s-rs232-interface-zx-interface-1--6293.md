@@ -2,7 +2,7 @@
 
 **12 messages** · 2024-03-10 → 2024-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6293)
 
-**Participants:** Jon, Ricardo Calcagno, Paul Holmgren, David Anderson, thatoldnerd@gmail.com, Kevin, Floppy Days Podcast - Randy Kindig
+**Participants:** Jon, Ricardo Calcagno, Paul Holmgren, David Anderson, thatoldnerd, Kevin, Floppy Days Podcast - Randy Kindig
 
 **Attachments in thread:** 1
 
@@ -15,7 +15,7 @@
 | [6297](https://ts2068.groups.io/g/main/message/6297) | Mon, 11 Mar 2024 | Ricardo Calcagno | Re: Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potential 2068 se |
 | [6304](https://ts2068.groups.io/g/main/message/6304) | Mon, 11 Mar 2024 | Jon | Re: Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potential 2068 se |
 | [6306](https://ts2068.groups.io/g/main/message/6306) | Tue, 12 Mar 2024 | David Anderson | Re: [TS2068] Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potentia |
-| [6307](https://ts2068.groups.io/g/main/message/6307) | Tue, 12 Mar 2024 | thatoldnerd@gmail.com | Re: Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potential 2068 se |
+| [6307](https://ts2068.groups.io/g/main/message/6307) | Tue, 12 Mar 2024 | thatoldnerd | Re: Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potential 2068 se |
 | [6321](https://ts2068.groups.io/g/main/message/6321) | Tue, 12 Mar 2024 | Ricardo Calcagno | Re: Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potential 2068 se |
 | [6324](https://ts2068.groups.io/g/main/message/6324) | Tue, 12 Mar 2024 | Kevin | Re: [TS2068] Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potentia |
 | [6325](https://ts2068.groups.io/g/main/message/6325) | Tue, 12 Mar 2024 | Jon | Re: Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potential 2068 se |

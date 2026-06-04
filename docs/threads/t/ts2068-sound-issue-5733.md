@@ -2,7 +2,7 @@
 
 **21 messages** · 2024-01-24 → 2024-01-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5733)
 
-**Participants:** Carl Miles, John Lech, JEFFREY L BURRELL, Ricardo Calcagno, Ryan Gray, joe.vandezande@gmail.com, David Anderson, Claudius, Greg Skuza
+**Participants:** Carl Miles, John Lech, JEFFREY L BURRELL, Ricardo Calcagno, Ryan Gray, joe.vandezande, David Anderson, Claudius, Greg Skuza
 
 **Attachments in thread:** 14
 
@@ -14,7 +14,7 @@
 | [5734](https://ts2068.groups.io/g/main/message/5734) | Wed, 24 Jan 2024 | JEFFREY L BURRELL | Re: [TS2068] TS2068 Sound Issue |
 | [5735](https://ts2068.groups.io/g/main/message/5735) | Wed, 24 Jan 2024 | Carl Miles | Re: [TS2068] TS2068 Sound Issue |
 | [5736](https://ts2068.groups.io/g/main/message/5736) | Wed, 24 Jan 2024 | John Lech | Re: [TS2068] TS2068 Sound Issue |
-| [5737](https://ts2068.groups.io/g/main/message/5737) | Wed, 24 Jan 2024 | joe.vandezande@gmail.com | Re: TS2068 Sound Issue |
+| [5737](https://ts2068.groups.io/g/main/message/5737) | Wed, 24 Jan 2024 | joe.vandezande | Re: TS2068 Sound Issue |
 | [5738](https://ts2068.groups.io/g/main/message/5738) | Wed, 24 Jan 2024 | John Lech | Re: [TS2068] TS2068 Sound Issue |
 | [5739](https://ts2068.groups.io/g/main/message/5739) | Wed, 24 Jan 2024 | Carl Miles | Re: [TS2068] TS2068 Sound Issue |
 | [5740](https://ts2068.groups.io/g/main/message/5740) | Wed, 24 Jan 2024 | Ricardo Calcagno | Re: TS2068 Sound Issue |

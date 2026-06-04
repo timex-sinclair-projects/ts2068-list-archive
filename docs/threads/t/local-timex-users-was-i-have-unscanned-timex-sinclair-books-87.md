@@ -2,7 +2,7 @@
 
 **56 messages** · 2021-06-14 → 2022-06-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/87)
 
-**Participants:** Adam Trionfo, David Anderson, Timothy Swenson, florit+groupsio@gmail.com, Carl Miles, JEFFREY L BURRELL, Edward Solly, Louis Florit, Neil C., Willie Jones
+**Participants:** Adam Trionfo, David Anderson, Timothy Swenson, florit+groupsio, Carl Miles, JEFFREY L BURRELL, Edward Solly, Louis Florit, Neil C., Willie Jones
 
 **Attachments in thread:** 13
 
@@ -18,8 +18,8 @@
 | [92](https://ts2068.groups.io/g/main/message/92) | Wed, 16 Jun 2021 | David Anderson | Re: [TS2068] Support for ZX Basic compile by Boriel |
 | [93](https://ts2068.groups.io/g/main/message/93) | Wed, 16 Jun 2021 | Adam Trionfo | Gave Away a Timex Computer! |
 | [94](https://ts2068.groups.io/g/main/message/94) | Fri, 18 Jun 2021 | David Anderson | Re: [TS2068] Gave Away a Timex Computer! |
-| [95](https://ts2068.groups.io/g/main/message/95) | Mon, 21 Jun 2021 | florit+groupsio@gmail.com | Re: New books and newsletter uploaded to archive.org |
-| [96](https://ts2068.groups.io/g/main/message/96) | Mon, 21 Jun 2021 | florit+groupsio@gmail.com | Re: Gave Away a Timex Computer! |
+| [95](https://ts2068.groups.io/g/main/message/95) | Mon, 21 Jun 2021 | florit+groupsio | Re: New books and newsletter uploaded to archive.org |
+| [96](https://ts2068.groups.io/g/main/message/96) | Mon, 21 Jun 2021 | florit+groupsio | Re: Gave Away a Timex Computer! |
 | [97](https://ts2068.groups.io/g/main/message/97) | Tue, 22 Jun 2021 | Edward Solly | Re: [TS2068] New books and newsletter uploaded to archive.org |
 | [98](https://ts2068.groups.io/g/main/message/98) | Tue, 22 Jun 2021 | David Anderson | Re: [TS2068] New books and newsletter uploaded to archive.org |
 | [99](https://ts2068.groups.io/g/main/message/99) | Tue, 22 Jun 2021 | Adam Trionfo | Re: [TS2068] New books and newsletter uploaded to archive.org |

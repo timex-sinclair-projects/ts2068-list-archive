@@ -2,7 +2,7 @@
 
 **169 messages** · 2023-10-25 → 2024-01-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4564)
 
-**Participants:** Timothy Swenson, David Anderson, Adam Trionfo, Carl Miles, andy@gilabroadband.com, Mark Scheck, Luis Alberto D'Ardis, Floppy Days Podcast - Randy Kindig, Louis Florit, Joao Diogo Ramos, François Lanciault, Nicholas Schroeder, Paul Holmgren, Kevin, Charlie Day, Greg Bennett, Ryan Gray, Jay Carlson, Russ Perry Jr, ***, Scott Hardin, Willie Jones, Mark Martin, JEFFREY L BURRELL, Bruno Florindo …
+**Participants:** Timothy Swenson, David Anderson, Adam Trionfo, Carl Miles, andy, Mark Scheck, Luis Alberto D'Ardis, Floppy Days Podcast - Randy Kindig, Louis Florit, Joao Diogo Ramos, François Lanciault, Nicholas Schroeder, Paul Holmgren, Kevin, Charlie Day, Greg Bennett, Ryan Gray, Jay Carlson, Russ Perry Jr, ***, Scott Hardin, Willie Jones, Mark Martin, JEFFREY L BURRELL, Bruno Florindo …
 
 **Attachments in thread:** 46
 
@@ -83,27 +83,27 @@
 | [4725](https://ts2068.groups.io/g/main/message/4725) | Mon, 6 Nov 2023  | Timothy Swenson | Bill Miller Collection 📎4 |
 | [4726](https://ts2068.groups.io/g/main/message/4726) | Mon, 6 Nov 2023  | Joao Diogo Ramos | Re: [TS2068] Bill Miller Collection |
 | [4727](https://ts2068.groups.io/g/main/message/4727) | Mon, 6 Nov 2023  | Scott Hardin | Re: [TS2068] Bill Miller Collection |
-| [4728](https://ts2068.groups.io/g/main/message/4728) | Tue, 07 Nov 2023 | andy@gilabroadband.com | Re: Bill Miller Collection |
+| [4728](https://ts2068.groups.io/g/main/message/4728) | Tue, 07 Nov 2023 | andy | Re: Bill Miller Collection |
 | [4729](https://ts2068.groups.io/g/main/message/4729) | Tue, 7 Nov 2023  | Luis Alberto D'Ardis | Re: [TS2068] Bill Miller Collection |
 | [4730](https://ts2068.groups.io/g/main/message/4730) | Tue, 7 Nov 2023  | Joao Diogo Ramos | Re: [TS2068] Bill Miller Collection |
 | [4731](https://ts2068.groups.io/g/main/message/4731) | Tue, 7 Nov 2023  | Timothy Swenson | Re: [TS2068] Bill Miller Collection |
 | [4732](https://ts2068.groups.io/g/main/message/4732) | Tue, 7 Nov 2023  | Timothy Swenson | Re: [TS2068] Bill Miller Collection |
 | [4737](https://ts2068.groups.io/g/main/message/4737) | Tue, 7 Nov 2023  | Joao Diogo Ramos | Re: [TS2068] Bill Miller Collection |
-| [4758](https://ts2068.groups.io/g/main/message/4758) | Wed, 08 Nov 2023 | andy@gilabroadband.com | Re: Bill Miller Collection |
+| [4758](https://ts2068.groups.io/g/main/message/4758) | Wed, 08 Nov 2023 | andy | Re: Bill Miller Collection |
 | [4759](https://ts2068.groups.io/g/main/message/4759) | Wed, 8 Nov 2023  | Luis Alberto D'Ardis | Re: [TS2068] Bill Miller Collection |
 | [4762](https://ts2068.groups.io/g/main/message/4762) | Wed, 08 Nov 2023 | Willie Jones | Re: Bill Miller Collection |
 | [4763](https://ts2068.groups.io/g/main/message/4763) | Thu, 9 Nov 2023  | Timothy Swenson | Re: [TS2068] Bill Miller Collection |
 | [4764](https://ts2068.groups.io/g/main/message/4764) | Thu, 9 Nov 2023  | Adam Trionfo | Re: [TS2068] Bill Miller Collection |
 | [4765](https://ts2068.groups.io/g/main/message/4765) | Thu, 9 Nov 2023  | Timothy Swenson | Re: [TS2068] Bill Miller Collection |
 | [4766](https://ts2068.groups.io/g/main/message/4766) | Thu, 9 Nov 2023  | Charlie Day | Re: [TS2068] Bill Miller Collection |
-| [4767](https://ts2068.groups.io/g/main/message/4767) | Fri, 10 Nov 2023 | andy@gilabroadband.com | Re: Bill Miller Collection |
+| [4767](https://ts2068.groups.io/g/main/message/4767) | Fri, 10 Nov 2023 | andy | Re: Bill Miller Collection |
 | [4768](https://ts2068.groups.io/g/main/message/4768) | Fri, 10 Nov 2023 | Timothy Swenson | Re: [TS2068] Bill Miller Collection |
 | [4775](https://ts2068.groups.io/g/main/message/4775) | Sat, 11 Nov 2023 | Timothy Swenson | [TS2068] Bill Miller Collection |
 | [4776](https://ts2068.groups.io/g/main/message/4776) | Sat, 11 Nov 2023 | Charlie Day | Re: [TS2068] Bill Miller Collection |
-| [4786](https://ts2068.groups.io/g/main/message/4786) | Sat, 11 Nov 2023 | andy@gilabroadband.com | Re: Bill Miller Collection |
+| [4786](https://ts2068.groups.io/g/main/message/4786) | Sat, 11 Nov 2023 | andy | Re: Bill Miller Collection |
 | [4788](https://ts2068.groups.io/g/main/message/4788) | Sat, 11 Nov 2023 | Charlie Day | Re: [TS2068] Bill Miller Collection |
 | [4789](https://ts2068.groups.io/g/main/message/4789) | Sun, 12 Nov 2023 | Adam Trionfo | Re: [TS2068] Bill Miller Collection |
-| [4790](https://ts2068.groups.io/g/main/message/4790) | Sun, 12 Nov 2023 | andy@gilabroadband.com | Re: Bill Miller Collection |
+| [4790](https://ts2068.groups.io/g/main/message/4790) | Sun, 12 Nov 2023 | andy | Re: Bill Miller Collection |
 | [4795](https://ts2068.groups.io/g/main/message/4795) | Sun, 12 Nov 2023 | Louis Florit | Re: [TS2068] Bill Miller Collection |
 | [4796](https://ts2068.groups.io/g/main/message/4796) | Sun, 12 Nov 2023 | Carl Miles | Re: [TS2068] Bill Miller Collection |
 | [4798](https://ts2068.groups.io/g/main/message/4798) | Sun, 12 Nov 2023 | Adam Trionfo | Re: [TS2068] Bill Miller Collection |
@@ -116,7 +116,7 @@
 | [4826](https://ts2068.groups.io/g/main/message/4826) | Tue, 14 Nov 2023 | Timothy Swenson | [TS2068] Bill Miller Collection |
 | [4828](https://ts2068.groups.io/g/main/message/4828) | Tue, 14 Nov 2023 | Floppy Days Podcast - Randy  | Re: [TS2068] Bill Miller Collection |
 | [4829](https://ts2068.groups.io/g/main/message/4829) | Tue, 14 Nov 2023 | Kevin | Re: [TS2068] Bill Miller Collection |
-| [4830](https://ts2068.groups.io/g/main/message/4830) | Wed, 15 Nov 2023 | andy@gilabroadband.com | Re: Bill Miller Collection |
+| [4830](https://ts2068.groups.io/g/main/message/4830) | Wed, 15 Nov 2023 | andy | Re: Bill Miller Collection |
 | [4831](https://ts2068.groups.io/g/main/message/4831) | Wed, 15 Nov 2023 | Carl Miles | Re: [TS2068] Bill Miller Collection |
 | [4832](https://ts2068.groups.io/g/main/message/4832) | Wed, 15 Nov 2023 | Greg Bennett | Re: [TS2068] Bill Miller Collection |
 | [4833](https://ts2068.groups.io/g/main/message/4833) | Wed, 15 Nov 2023 | Willie Jones | Re: [TS2068] Bill Miller Collection |
@@ -143,15 +143,15 @@
 | [4885](https://ts2068.groups.io/g/main/message/4885) | Sat, 18 Nov 2023 | Timothy Swenson | Re: [TS2068] Bill Miller Collection |
 | [4886](https://ts2068.groups.io/g/main/message/4886) | Sun, 19 Nov 2023 | Carl Miles | Re: [TS2068] Bill Miller Collection 📎2 |
 | [4887](https://ts2068.groups.io/g/main/message/4887) | Sat, 18 Nov 2023 | François Lanciault | Re: [TS2068] Bill Miller Collection |
-| [4927](https://ts2068.groups.io/g/main/message/4927) | Sun, 19 Nov 2023 | pgonsher@hotmail.com | Re: [TS2068] Bill Miller Collection |
+| [4927](https://ts2068.groups.io/g/main/message/4927) | Sun, 19 Nov 2023 | pgonsher | Re: [TS2068] Bill Miller Collection |
 | [4933](https://ts2068.groups.io/g/main/message/4933) | Tue, 21 Nov 2023 | Phillip Gonsher | Re: [TS2068] Bill Miller Collection |
 | [5041](https://ts2068.groups.io/g/main/message/5041) | Thu, 30 Nov 2023 | Timothy Swenson | Re: [TS2068] Bill Miller Collection |
 | [5046](https://ts2068.groups.io/g/main/message/5046) | Thu, 30 Nov 2023 | Greg Bennett | Re: [TS2068] Bill Miller Collection |
 | [5252](https://ts2068.groups.io/g/main/message/5252) | Sun, 17 Dec 2023 | Z | Re: Bill Miller Collection |
-| [5375](https://ts2068.groups.io/g/main/message/5375) | Sat, 30 Dec 2023 | andy@gilabroadband.com | Re: Bill Miller Collection 📎3 |
+| [5375](https://ts2068.groups.io/g/main/message/5375) | Sat, 30 Dec 2023 | andy | Re: Bill Miller Collection 📎3 |
 | [5377](https://ts2068.groups.io/g/main/message/5377) | Sat, 30 Dec 2023 | Adam Trionfo | Re: [TS2068] Bill Miller Collection |
 | [5379](https://ts2068.groups.io/g/main/message/5379) | Sat, 30 Dec 2023 | Carl Miles | Re: [TS2068] Bill Miller Collection 📎3 |
-| [5388](https://ts2068.groups.io/g/main/message/5388) | Sun, 31 Dec 2023 | andy@gilabroadband.com | Re: Bill Miller Collection 📎2 |
+| [5388](https://ts2068.groups.io/g/main/message/5388) | Sun, 31 Dec 2023 | andy | Re: Bill Miller Collection 📎2 |
 | [5389](https://ts2068.groups.io/g/main/message/5389) | Sun, 31 Dec 2023 | David Anderson | Re: [TS2068] Bill Miller Collection 📎2 |
 | [5555](https://ts2068.groups.io/g/main/message/5555) | Mon, 8 Jan 2024  | Carl Miles | Re: [TS2068] Bill Miller Collection 📎2 |
 | [5564](https://ts2068.groups.io/g/main/message/5564) | Wed, 10 Jan 2024 | Adam Trionfo | Re: [TS2068] Bill Miller Collection |
@@ -164,8 +164,8 @@
 | [5574](https://ts2068.groups.io/g/main/message/5574) | Wed, 10 Jan 2024 | Adam Trionfo | Re: [TS2068] Bill Miller Collection |
 | [5575](https://ts2068.groups.io/g/main/message/5575) | Wed, 10 Jan 2024 | Timothy Swenson | Re: [TS2068] Bill Miller Collection |
 | [5578](https://ts2068.groups.io/g/main/message/5578) | Wed, 10 Jan 2024 | Louis Florit | Re: [TS2068] Bill Miller Collection |
-| [5581](https://ts2068.groups.io/g/main/message/5581) | Wed, 10 Jan 2024 | andy@gilabroadband.com | Re: Bill Miller Collection |
-| [5582](https://ts2068.groups.io/g/main/message/5582) | Wed, 10 Jan 2024 | andy@gilabroadband.com | Re: Bill Miller Collection 📎1 |
+| [5581](https://ts2068.groups.io/g/main/message/5581) | Wed, 10 Jan 2024 | andy | Re: Bill Miller Collection |
+| [5582](https://ts2068.groups.io/g/main/message/5582) | Wed, 10 Jan 2024 | andy | Re: Bill Miller Collection 📎1 |
 | [5583](https://ts2068.groups.io/g/main/message/5583) | Wed, 10 Jan 2024 | David Anderson | Re: [TS2068] Bill Miller Collection 📎1 |
 | [5585](https://ts2068.groups.io/g/main/message/5585) | Thu, 11 Jan 2024 | Carl Miles | Re: [TS2068] Bill Miller Collection 📎1 |
 | [5586](https://ts2068.groups.io/g/main/message/5586) | Thu, 11 Jan 2024 | David Anderson | Re: [TS2068] Bill Miller Collection |
@@ -175,8 +175,8 @@
 | [5606](https://ts2068.groups.io/g/main/message/5606) | Fri, 12 Jan 2024 | Ryan Gray | Re: [TS2068] Interesting enclosure and board |
 | [5609](https://ts2068.groups.io/g/main/message/5609) | Fri, 12 Jan 2024 | David Anderson | Re: [TS2068] Interesting enclosure and board |
 | [5611](https://ts2068.groups.io/g/main/message/5611) | Fri, 12 Jan 2024 | François Lanciault | Re: [TS2068] Bill Miller Collection |
-| [5623](https://ts2068.groups.io/g/main/message/5623) | Sat, 13 Jan 2024 | andy@gilabroadband.com | Re: Interesting enclosure and board |
-| [5624](https://ts2068.groups.io/g/main/message/5624) | Sat, 13 Jan 2024 | andy@gilabroadband.com | Re: Interesting enclosure and board |
+| [5623](https://ts2068.groups.io/g/main/message/5623) | Sat, 13 Jan 2024 | andy | Re: Interesting enclosure and board |
+| [5624](https://ts2068.groups.io/g/main/message/5624) | Sat, 13 Jan 2024 | andy | Re: Interesting enclosure and board |
 | [5629](https://ts2068.groups.io/g/main/message/5629) | Sat, 13 Jan 2024 | Adam Trionfo | Re: [TS2068] Interesting enclosure and board |
 | [5630](https://ts2068.groups.io/g/main/message/5630) | Sat, 13 Jan 2024 | Adam Trionfo | Re: [TS2068] Bill Miller Collection |
 

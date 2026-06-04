@@ -2,7 +2,7 @@
 
 **16 messages** · 2023-01-17 → 2023-01-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2668)
 
-**Participants:** Adam Trionfo, Frederic Freakazoid, ariel.ranieri.sistemas@gmail.com, Ryan Gray, David Anderson
+**Participants:** Adam Trionfo, Frederic Freakazoid, ariel.ranieri.sistemas, Ryan Gray, David Anderson
 
 **Attachments in thread:** 4
 
@@ -24,8 +24,8 @@
 | [2681](https://ts2068.groups.io/g/main/message/2681) | Tue, 17 Jan 2023 | Adam Trionfo | Re: [TS2068] Adventures in .tap and .tzx 📎4 |
 | [2691](https://ts2068.groups.io/g/main/message/2691) | Thu, 19 Jan 2023 | Frederic Freakazoid | Re: Adventures in .tap and .tzx |
 | [2693](https://ts2068.groups.io/g/main/message/2693) | Thu, 19 Jan 2023 | Adam Trionfo | Re: [TS2068] Adventures in .tap and .tzx |
-| [2697](https://ts2068.groups.io/g/main/message/2697) | Fri, 20 Jan 2023 | ariel.ranieri.sistemas@gmail | Re: Adventures in .tap and .tzx |
-| [2698](https://ts2068.groups.io/g/main/message/2698) | Fri, 20 Jan 2023 | ariel.ranieri.sistemas@gmail | Re: Adventures in .tap and .tzx |
+| [2697](https://ts2068.groups.io/g/main/message/2697) | Fri, 20 Jan 2023 | ariel.ranieri.sistemas | Re: Adventures in .tap and .tzx |
+| [2698](https://ts2068.groups.io/g/main/message/2698) | Fri, 20 Jan 2023 | ariel.ranieri.sistemas | Re: Adventures in .tap and .tzx |
 
 ## Attachments
 

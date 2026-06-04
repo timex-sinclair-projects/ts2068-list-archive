@@ -2,7 +2,7 @@
 
 **4 messages** · 2021-10-31 → 2022-04-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/428)
 
-**Participants:** François Lanciault, Carl Miles, alesmukler@gmail.com
+**Participants:** François Lanciault, Carl Miles, alesmukler
 
 **Attachments in thread:** 2
 
@@ -13,7 +13,7 @@
 | [428](https://ts2068.groups.io/g/main/message/428) ⚠️ | Sun, 31 Oct 2021 | François Lanciault | TS2068 with defective ROM ? |
 | [429](https://ts2068.groups.io/g/main/message/429) ⚠️ | Sun, 31 Oct 2021 | Carl Miles | Re: [TS2068] TS2068 with defective ROM ? |
 | [430](https://ts2068.groups.io/g/main/message/430) ⚠️ | Sun, 31 Oct 2021 | François Lanciault | Re: [TS2068] TS2068 with defective ROM ? |
-| [1198](https://ts2068.groups.io/g/main/message/1198) | Tue, 12 Apr 2022 | alesmukler@gmail.com | Re: TS2068 with defective ROM ? 📎2 |
+| [1198](https://ts2068.groups.io/g/main/message/1198) | Tue, 12 Apr 2022 | alesmukler | Re: TS2068 with defective ROM ? 📎2 |
 
 ## Attachments
 

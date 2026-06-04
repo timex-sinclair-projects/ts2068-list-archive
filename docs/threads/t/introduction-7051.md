@@ -2,18 +2,18 @@
 
 **8 messages** · 2024-09-25 → 2024-09-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7051)
 
-**Participants:** thhynes@gmail.com, ***, Carl Miles, David Anderson
+**Participants:** thhynes, ***, Carl Miles, David Anderson
 
 ## Messages
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [7051](https://ts2068.groups.io/g/main/message/7051) | Wed, 25 Sep 2024 | thhynes@gmail.com | Introduction |
+| [7051](https://ts2068.groups.io/g/main/message/7051) | Wed, 25 Sep 2024 | thhynes | Introduction |
 | [7052](https://ts2068.groups.io/g/main/message/7052) | Wed, 25 Sep 2024 | Carl Miles | Re: [TS2068] Introduction |
 | [7057](https://ts2068.groups.io/g/main/message/7057) | Wed, 25 Sep 2024 | David Anderson | Re: [TS2068] Introduction |
-| [7061](https://ts2068.groups.io/g/main/message/7061) | Wed, 25 Sep 2024 | thhynes@gmail.com | Re: Introduction |
+| [7061](https://ts2068.groups.io/g/main/message/7061) | Wed, 25 Sep 2024 | thhynes | Re: Introduction |
 | [7062](https://ts2068.groups.io/g/main/message/7062) | Thu, 26 Sep 2024 | *** | Re: [TS2068] Introduction |
-| [7063](https://ts2068.groups.io/g/main/message/7063) | Wed, 25 Sep 2024 | thhynes@gmail.com | Re: [TS2068] Introduction |
+| [7063](https://ts2068.groups.io/g/main/message/7063) | Wed, 25 Sep 2024 | thhynes | Re: [TS2068] Introduction |
 | [7064](https://ts2068.groups.io/g/main/message/7064) | Thu, 26 Sep 2024 | *** | Re: [TS2068] Introduction |
 | [7065](https://ts2068.groups.io/g/main/message/7065) | Thu, 26 Sep 2024 | *** | Re: [TS2068] Introduction |
 

@@ -2,7 +2,7 @@
 
 **11 messages** · 2024-02-24 → 2024-02-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6174)
 
-**Participants:** David Anderson, SuperMikeNJ, Bruno Florindo, Joao Diogo Ramos, Joao Encarnado, Adam Trionfo, joe.vandezande@gmail.com
+**Participants:** David Anderson, SuperMikeNJ, Bruno Florindo, Joao Diogo Ramos, Joao Encarnado, Adam Trionfo, joe.vandezande
 
 ## Messages
 
@@ -18,6 +18,6 @@
 | [6199](https://ts2068.groups.io/g/main/message/6199) | Tue, 27 Feb 2024 | David Anderson | Re: [TS2068] Topics for March 4 Zoom meeting |
 | [6201](https://ts2068.groups.io/g/main/message/6201) | Tue, 27 Feb 2024 | David Anderson | Mouse for the Timex |
 | [6205](https://ts2068.groups.io/g/main/message/6205) | Tue, 27 Feb 2024 | Adam Trionfo | Re: [TS2068] Mouse for the Timex |
-| [6215](https://ts2068.groups.io/g/main/message/6215) | Wed, 28 Feb 2024 | joe.vandezande@gmail.com | Re: Topics for March 4 Zoom meeting |
+| [6215](https://ts2068.groups.io/g/main/message/6215) | Wed, 28 Feb 2024 | joe.vandezande | Re: Topics for March 4 Zoom meeting |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

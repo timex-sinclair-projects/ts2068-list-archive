@@ -2,7 +2,7 @@
 
 **9 messages** · 2025-07-21 → 2025-07-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8334)
 
-**Participants:** Juan Noc, Ryan Gray, Ricardo Calcagno, juannoc@gmail.com, David Anderson
+**Participants:** Juan Noc, Ryan Gray, Ricardo Calcagno, juannoc, David Anderson
 
 **Attachments in thread:** 4
 
@@ -10,7 +10,7 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [8334](https://ts2068.groups.io/g/main/message/8334) ⚠️ | Mon, 21 Jul 2025 | juannoc@gmail.com | R Tape loading error when loading after saving a basic program |
+| [8334](https://ts2068.groups.io/g/main/message/8334) ⚠️ | Mon, 21 Jul 2025 | juannoc | R Tape loading error when loading after saving a basic program |
 | [8335](https://ts2068.groups.io/g/main/message/8335) ⚠️ | Mon, 21 Jul 2025 | David Anderson | Re: [TS2068] R Tape loading error when loading after saving a basic program |
 | [8337](https://ts2068.groups.io/g/main/message/8337) | Mon, 21 Jul 2025 | Juan Noc | Re: R Tape loading error when loading after saving a basic program 📎4 |
 | [8338](https://ts2068.groups.io/g/main/message/8338) | Mon, 21 Jul 2025 | Ryan Gray | Re: [TS2068] R Tape loading error when loading after saving a basic program |

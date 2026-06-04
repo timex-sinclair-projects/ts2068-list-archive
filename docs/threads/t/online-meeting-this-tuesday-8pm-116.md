@@ -2,7 +2,7 @@
 
 **12 messages** · 2021-06-23 → 2021-06-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/116)
 
-**Participants:** Adam Trionfo, David Anderson, Louis Florit, Carl Miles, Timothy Swenson, american.english.inst.online@gmail.com
+**Participants:** Adam Trionfo, David Anderson, Louis Florit, Carl Miles, Timothy Swenson, american.english.inst.online
 
 **Attachments in thread:** 1
 

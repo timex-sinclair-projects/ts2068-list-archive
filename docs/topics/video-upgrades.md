@@ -37,7 +37,7 @@ Still-open / practical notes for newcomers: there's no single CRT or LCD that wo
 | ⭐ [Sinclair ZX80 and the Chroma80](../threads/t/sinclair-zx80-and-the-chroma80-6152.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/6152) | 2024-03-30 | Carl Miles |
 | ⭐ [A glorious day!](../threads/t/a-glorious-day-66.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/66) | 2022-03-31 | Adam Trionfo |
 | ⭐ [Terminator 1000 - batery powered Timex 1000](../threads/t/terminator-1000-batery-powered-timex-1000-6703.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/6703) | 2024-07-01 | Greg Skuza |
-| ⭐ [Composite TVs and Monitors](../threads/t/composite-tvs-and-monitors-5508.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/5508) | 2024-01-17 | andy@gilabroadband.com |
+| ⭐ [Composite TVs and Monitors](../threads/t/composite-tvs-and-monitors-5508.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/5508) | 2024-01-17 | andy |
 | ⭐ [TS 2068 Extended Video Display Option: I will only ask ONCE but I think I know t](../threads/t/ts-2068-extended-video-display-option-i-will-only-ask-once-b-8918.md) | [11 💬](https://ts2068.groups.io/g/main/message/8918) | 2026-01-08 | Thomas Hynes |
 | ⭐ [T/S Video Board/Monitor Questions](../threads/t/t-s-video-board-monitor-questions-8706.md) | [11 💬](https://ts2068.groups.io/g/main/message/8706) | 2025-10-31 | Adam Trionfo |
 | ⭐ [Hardware help?](../threads/t/hardware-help-2852.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/2852) | 2023-02-25 | David Anderson |
@@ -83,7 +83,7 @@ Still-open / practical notes for newcomers: there's no single CRT or LCD that wo
 | [Pico Video Question, Issue Any thoughts?](../threads/t/pico-video-question-issue-any-thoughts-7897.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7897) | 2025-03-31 | Thomas Hynes |
 | [Multiple video monitor output](../threads/t/multiple-video-monitor-output-7423.md) | [4 💬](https://ts2068.groups.io/g/main/message/7423) | 2024-12-10 | qwertyfan2000 |
 | [Hi-res program follow-up](../threads/t/hi-res-program-follow-up-9118.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/9118) | 2026-03-25 | Gus Lahoski |
-| [Did something stupid with TS2068 Extender and Twister/ROM/HDMI card](../threads/t/did-something-stupid-with-ts2068-extender-and-twister-rom-hd-5959.md) | [3 💬](https://ts2068.groups.io/g/main/message/5959) | 2024-02-09 | Dennis.g.brown@gmail.com |
+| [Did something stupid with TS2068 Extender and Twister/ROM/HDMI card](../threads/t/did-something-stupid-with-ts2068-extender-and-twister-rom-hd-5959.md) | [3 💬](https://ts2068.groups.io/g/main/message/5959) | 2024-02-09 | Dennis.g.brown |
 | [zx wespi board](../threads/t/zx-wespi-board-7791.md) | [3 💬](https://ts2068.groups.io/g/main/message/7791) | 2025-03-11 | larry lorenson |
 | [T/S 2068 Color Palette Comparison](../threads/t/t-s-2068-color-palette-comparison-617.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/617) | 2022-01-05 | Adam Trionfo |
 | [Hi-Res on T/S 1500](../threads/t/hi-res-on-t-s-1500-3558.md) | [3 💬](https://ts2068.groups.io/g/main/message/3558) | 2023-05-19 | Adam Trionfo |

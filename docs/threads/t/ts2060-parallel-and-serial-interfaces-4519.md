@@ -2,7 +2,7 @@
 
 **29 messages** · 2023-10-24 → 2023-10-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4519)
 
-**Participants:** David Anderson, Michael A. Druckenmiller Sr, Adam Trionfo, Carl Miles, Gustavo pane, Ryan Gray, Mark Scheck, JEFFREY L BURRELL, jramos@loadzx.com, Joao Diogo Ramos, Paul Holmgren, mark@mark-martin.com, Mark Martin
+**Participants:** David Anderson, Michael A. Druckenmiller Sr, Adam Trionfo, Carl Miles, Gustavo pane, Ryan Gray, Mark Scheck, JEFFREY L BURRELL, jramos, Joao Diogo Ramos, Paul Holmgren, mark, Mark Martin
 
 **Attachments in thread:** 9
 
@@ -25,7 +25,7 @@
 | [4537](https://ts2068.groups.io/g/main/message/4537) | Tue, 24 Oct 2023 | Carl Miles | Re: [TS2068] TS2060 parallel and serial interfaces |
 | [4538](https://ts2068.groups.io/g/main/message/4538) | Tue, 24 Oct 2023 | David Anderson | Re: [TS2068] TS2060 parallel and serial interfaces |
 | [4539](https://ts2068.groups.io/g/main/message/4539) | Tue, 24 Oct 2023 | Adam Trionfo | Re: [TS2068] TS2060 parallel and serial interfaces |
-| [4547](https://ts2068.groups.io/g/main/message/4547) | Tue, 24 Oct 2023 | jramos@loadzx.com | Re: [TS2068] TS2060 parallel and serial interfaces |
+| [4547](https://ts2068.groups.io/g/main/message/4547) | Tue, 24 Oct 2023 | jramos | Re: [TS2068] TS2060 parallel and serial interfaces |
 | [4540](https://ts2068.groups.io/g/main/message/4540) | Tue, 24 Oct 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] TS2060 parallel and serial interfaces |
 | [4541](https://ts2068.groups.io/g/main/message/4541) | Tue, 24 Oct 2023 | David Anderson | Re: [TS2068] TS2060 parallel and serial interfaces |
 | [4542](https://ts2068.groups.io/g/main/message/4542) | Tue, 24 Oct 2023 | David Anderson | Re: [TS2068] TS2060 parallel and serial interfaces |
@@ -36,7 +36,7 @@
 | [4549](https://ts2068.groups.io/g/main/message/4549) | Tue, 24 Oct 2023 | David Anderson | Re: [TS2068] TS2060 parallel and serial interfaces |
 | [4550](https://ts2068.groups.io/g/main/message/4550) | Tue, 24 Oct 2023 | Adam Trionfo | Re: [TS2068] TS2060 parallel and serial interfaces |
 | [4552](https://ts2068.groups.io/g/main/message/4552) | Tue, 24 Oct 2023 | Paul Holmgren | Re: TS2060 parallel and serial interfaces |
-| [4553](https://ts2068.groups.io/g/main/message/4553) | Tue, 24 Oct 2023 | mark@mark-martin.com | Re: [TS2068] TS2060 parallel and serial interfaces |
+| [4553](https://ts2068.groups.io/g/main/message/4553) | Tue, 24 Oct 2023 | mark | Re: [TS2068] TS2060 parallel and serial interfaces |
 | [4555](https://ts2068.groups.io/g/main/message/4555) | Tue, 24 Oct 2023 | David Anderson | Re: [TS2068] TS2060 parallel and serial interfaces 📎1 |
 | [4563](https://ts2068.groups.io/g/main/message/4563) | Tue, 24 Oct 2023 | Mark Martin | Re: [TS2068] TS2060 parallel and serial interfaces 📎1 |
 

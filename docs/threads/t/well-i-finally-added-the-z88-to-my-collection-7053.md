@@ -2,7 +2,7 @@
 
 **13 messages** · 2024-09-25 → 2024-09-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7053)
 
-**Participants:** Carl Miles, Greg Skuza, Paul Holmgren, Marti(a)n "Silo
+**Participants:** Carl Miles, Greg Skuza, Paul Holmgren, a
 
 **Attachments in thread:** 26
 
@@ -22,7 +22,7 @@
 | [7068](https://ts2068.groups.io/g/main/message/7068) | Thu, 26 Sep 2024 | Paul Holmgren | Re: Well I finally added the Z88 to my collection... |
 | [7069](https://ts2068.groups.io/g/main/message/7069) | Thu, 26 Sep 2024 | Carl Miles | Re: [TS2068] Well I finally added the Z88 to my collection... |
 | [7070](https://ts2068.groups.io/g/main/message/7070) | Thu, 26 Sep 2024 | Greg Skuza | Re: [TS2068] Well I finally added the Z88 to my collection... 📎5 |
-| [7071](https://ts2068.groups.io/g/main/message/7071) | Wed, 25 Sep 2024 | Marti(a)n "Silo | Re: Well I finally added the Z88 to my collection... |
+| [7071](https://ts2068.groups.io/g/main/message/7071) | Wed, 25 Sep 2024 | a | Re: Well I finally added the Z88 to my collection... |
 
 ## Attachments
 

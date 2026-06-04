@@ -40,7 +40,7 @@ Notable archived/discussed titles span the whole catalog: Tim Hartnell's "The Ti
 | ⭐ [Introduction to 2068 Machine Code by Lloyd Dreger](../threads/t/introduction-to-2068-machine-code-by-lloyd-dreger-3479.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/3479) | 2023-05-10 | David Anderson |
 | ⭐ [Silversoft ZX81 Compiler](../threads/t/silversoft-zx81-compiler-7668.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7668) | 2025-02-03 | Ryan Gray |
 | ⭐ [Scanning/uploading since late April](../threads/t/scanning-uploading-since-late-april-3657.md) | [2 💬](https://ts2068.groups.io/g/main/message/3657) | 2023-05-30 | David Anderson |
-| ⭐ [Timex Sinclair Winter Catalog 1983](../threads/t/timex-sinclair-winter-catalog-1983-5674.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/5674) | 2024-01-16 | andy@gilabroadband.com |
+| ⭐ [Timex Sinclair Winter Catalog 1983](../threads/t/timex-sinclair-winter-catalog-1983-5674.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/5674) | 2024-01-16 | andy |
 | ⭐ Books, magazines, newsletters, software available on Google Drive | [1 💬](https://ts2068.groups.io/g/main/message/7234) | 2024-10-19 | David Anderson |
 | ⭐ [ZX Spectrum machine language book available as download](../threads/t/zx-spectrum-machine-language-book-available-as-download-7832.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7832) | 2025-03-14 | David Anderson |
 | ⭐ [A&J Micro Drive Manual Model 2000](../threads/t/a-j-micro-drive-manual-model-2000-1645.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/1645) | 2022-06-19 | Willie Jones |

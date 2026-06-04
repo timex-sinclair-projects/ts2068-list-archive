@@ -2,7 +2,7 @@
 
 **7 messages** · 2024-02-01 → 2024-02-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5823)
 
-**Participants:** Paulo Leite, Adam Trionfo, David Anderson, andy@gilabroadband.com
+**Participants:** Paulo Leite, Adam Trionfo, David Anderson, andy
 
 **Attachments in thread:** 2
 
@@ -16,7 +16,7 @@
 | [5827](https://ts2068.groups.io/g/main/message/5827) ⚠️ | Thu, 1 Feb 2024  | Adam Trionfo | Re: [TS2068] Westridge 2050 Modems |
 | [5828](https://ts2068.groups.io/g/main/message/5828) ⚠️ | Fri, 2 Feb 2024  | David Anderson | Re: [TS2068] Westridge 2050 Modems |
 | [5830](https://ts2068.groups.io/g/main/message/5830) ⚠️ | Fri, 2 Feb 2024  | Paulo Leite | Re: [TS2068] Westridge 2050 Modems |
-| [6192](https://ts2068.groups.io/g/main/message/6192) | Mon, 26 Feb 2024 | andy@gilabroadband.com | Re: Westridge 2050 Modems |
+| [6192](https://ts2068.groups.io/g/main/message/6192) | Mon, 26 Feb 2024 | andy | Re: Westridge 2050 Modems |
 
 ## Attachments
 

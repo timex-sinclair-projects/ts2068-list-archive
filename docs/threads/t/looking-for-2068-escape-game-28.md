@@ -2,7 +2,7 @@
 
 **8 messages** · 2021-05-11 → 2021-05-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/28)
 
-**Participants:** mr.ratwell@gmail.com, David Anderson, Adam Trionfo
+**Participants:** mr.ratwell, David Anderson, Adam Trionfo
 
 **Attachments in thread:** 2
 
@@ -10,13 +10,13 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [28](https://ts2068.groups.io/g/main/message/28) | Tue, 11 May 2021 | mr.ratwell@gmail.com | Looking for 2068 Escape (game) 📎1 |
+| [28](https://ts2068.groups.io/g/main/message/28) | Tue, 11 May 2021 | mr.ratwell | Looking for 2068 Escape (game) 📎1 |
 | [31](https://ts2068.groups.io/g/main/message/31) | Tue, 11 May 2021 | Adam Trionfo | Re: [TS2068] Looking for 2068 Escape (game) 📎1 |
 | [33](https://ts2068.groups.io/g/main/message/33) | Tue, 11 May 2021 | David Anderson | Re: [TS2068] Looking for 2068 Escape (game) |
 | [34](https://ts2068.groups.io/g/main/message/34) | Tue, 11 May 2021 | Adam Trionfo | Questions about timexsinclair.com Website; was: Looking for 2068 Escape (game) |
 | [35](https://ts2068.groups.io/g/main/message/35) | Tue, 11 May 2021 | David Anderson | Re: [TS2068] Questions about timexsinclair.com Website; was: Looking for 2068 Escape (game |
-| [36](https://ts2068.groups.io/g/main/message/36) | Tue, 11 May 2021 | mr.ratwell@gmail.com | Re: Looking for 2068 Escape (game) |
-| [37](https://ts2068.groups.io/g/main/message/37) | Tue, 11 May 2021 | mr.ratwell@gmail.com | Re: Questions about timexsinclair.com Website; was: Looking for 2068 Escape (game) |
+| [36](https://ts2068.groups.io/g/main/message/36) | Tue, 11 May 2021 | mr.ratwell | Re: Looking for 2068 Escape (game) |
+| [37](https://ts2068.groups.io/g/main/message/37) | Tue, 11 May 2021 | mr.ratwell | Re: Questions about timexsinclair.com Website; was: Looking for 2068 Escape (game) |
 | [38](https://ts2068.groups.io/g/main/message/38) | Tue, 11 May 2021 | David Anderson | Re: [TS2068] Questions about timexsinclair.com Website; was: Looking for 2068 Escape (game |
 
 ## Attachments

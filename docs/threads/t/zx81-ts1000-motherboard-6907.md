@@ -2,7 +2,7 @@
 
 **25 messages** · 2024-08-08 → 2025-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6907)
 
-**Participants:** Ryan Gray, Joao Diogo Ramos, Timothy Swenson, Joao Encarnado, David Anderson, Tim H, Louis Florit, Mark Scheck, Brett Hallen, Marc Kloosterman, Lee Hart, tuciacarvalho@free.fr, Carl Miles, Thomas Hynes
+**Participants:** Ryan Gray, Joao Diogo Ramos, Timothy Swenson, Joao Encarnado, David Anderson, Tim H, Louis Florit, Mark Scheck, Brett Hallen, Marc Kloosterman, Lee Hart, tuciacarvalho, Carl Miles, Thomas Hynes
 
 **Attachments in thread:** 19
 
@@ -22,7 +22,7 @@
 | [7843](https://ts2068.groups.io/g/main/message/7843) | Thu, 20 Mar 2025 | Joao Diogo Ramos | Re: [TS2068] ZX81 / TS1000 Motherboard |
 | [7844](https://ts2068.groups.io/g/main/message/7844) | Fri, 21 Mar 2025 | Marc Kloosterman | Re: TS2068 typeface 📎2 |
 | [7845](https://ts2068.groups.io/g/main/message/7845) | Fri, 21 Mar 2025 | Lee Hart | Re: ZX81 / TS1000 Motherboard |
-| [7846](https://ts2068.groups.io/g/main/message/7846) | Fri, 21 Mar 2025 | tuciacarvalho@free.fr | Re: ZX81 / TS1000 Motherboard 📎4 |
+| [7846](https://ts2068.groups.io/g/main/message/7846) | Fri, 21 Mar 2025 | tuciacarvalho | Re: ZX81 / TS1000 Motherboard 📎4 |
 | [7847](https://ts2068.groups.io/g/main/message/7847) | Fri, 21 Mar 2025 | Timothy Swenson | Re: [TS2068] ZX81 / TS1000 Motherboard |
 | [7848](https://ts2068.groups.io/g/main/message/7848) | Fri, 21 Mar 2025 | Timothy Swenson | Re: [TS2068] ZX81 / TS1000 Motherboard |
 | [7849](https://ts2068.groups.io/g/main/message/7849) | Sat, 22 Mar 2025 | Joao Encarnado | Re: [TS2068] ZX81 / TS1000 Motherboard |

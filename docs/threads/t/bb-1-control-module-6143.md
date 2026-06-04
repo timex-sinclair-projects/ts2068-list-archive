@@ -2,7 +2,7 @@
 
 **6 messages** · 2024-02-21 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6143)
 
-**Participants:** andy@gilabroadband.com, Carl Miles, Bruno Florindo, Eduardo Fuentes
+**Participants:** andy, Carl Miles, Bruno Florindo, Eduardo Fuentes
 
 **Attachments in thread:** 11
 
@@ -10,11 +10,11 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [6143](https://ts2068.groups.io/g/main/message/6143) | Wed, 21 Feb 2024 | andy@gilabroadband.com | BB-1 Control Module 📎4 |
+| [6143](https://ts2068.groups.io/g/main/message/6143) | Wed, 21 Feb 2024 | andy | BB-1 Control Module 📎4 |
 | [6147](https://ts2068.groups.io/g/main/message/6147) | Thu, 22 Feb 2024 | Carl Miles | Re: [TS2068] BB-1 Control Module 📎3 |
 | [6149](https://ts2068.groups.io/g/main/message/6149) | Wed, 21 Feb 2024 | Bruno Florindo | Re: [TS2068] BB-1 Control Module 📎4 |
-| [6156](https://ts2068.groups.io/g/main/message/6156) | Thu, 22 Feb 2024 | andy@gilabroadband.com | Re: BB-1 Control Module |
-| [6157](https://ts2068.groups.io/g/main/message/6157) | Thu, 22 Feb 2024 | andy@gilabroadband.com | Re: BB-1 Control Module |
+| [6156](https://ts2068.groups.io/g/main/message/6156) | Thu, 22 Feb 2024 | andy | Re: BB-1 Control Module |
+| [6157](https://ts2068.groups.io/g/main/message/6157) | Thu, 22 Feb 2024 | andy | Re: BB-1 Control Module |
 | [6162](https://ts2068.groups.io/g/main/message/6162) | Thu, 22 Feb 2024 | Eduardo Fuentes | Re: [TS2068] BB-1 Control Module |
 
 ## Attachments

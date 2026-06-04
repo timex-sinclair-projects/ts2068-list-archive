@@ -2,7 +2,7 @@
 
 **17 messages** · 2021-09-20 → 2022-11-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/379)
 
-**Participants:** David Anderson, Claudius, Neil C., Carl Miles, Joao Encarnado, neil@printmaxx.com, Willie Jones, rjburt56@gmail.com
+**Participants:** David Anderson, Claudius, Neil C., Carl Miles, Joao Encarnado, neil, Willie Jones, rjburt56
 
 **Attachments in thread:** 8
 
@@ -10,10 +10,10 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [379](https://ts2068.groups.io/g/main/message/379) | Mon, 20 Sep 2021 | neil@printmaxx.com | Mystery Interface- Unable to Identify 📎6 |
+| [379](https://ts2068.groups.io/g/main/message/379) | Mon, 20 Sep 2021 | neil | Mystery Interface- Unable to Identify 📎6 |
 | [380](https://ts2068.groups.io/g/main/message/380) | Mon, 20 Sep 2021 | Carl Miles | Re: [TS2068] Mystery Interface- Unable to Identify 📎1 |
 | [381](https://ts2068.groups.io/g/main/message/381) | Mon, 20 Sep 2021 | Willie Jones | Re: [TS2068] Mystery Interface- Unable to Identify |
-| [383](https://ts2068.groups.io/g/main/message/383) | Mon, 20 Sep 2021 | rjburt56@gmail.com | Re: [TS2068] Mystery Interface- Unable to Identify |
+| [383](https://ts2068.groups.io/g/main/message/383) | Mon, 20 Sep 2021 | rjburt56 | Re: [TS2068] Mystery Interface- Unable to Identify |
 | [382](https://ts2068.groups.io/g/main/message/382) | Mon, 20 Sep 2021 | David Anderson | Re: [TS2068] Mystery Interface- Unable to Identify |
 | [412](https://ts2068.groups.io/g/main/message/412) | Wed, 27 Oct 2021 | Claudius | Re: Mystery Interface- Unable to Identify |
 | [540](https://ts2068.groups.io/g/main/message/540) | Fri, 10 Dec 2021 | Neil C. | Re: Mystery Interface- Unable to Identify |

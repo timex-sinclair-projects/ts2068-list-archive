@@ -2,7 +2,7 @@
 
 **12 messages** · 2026-04-22 → 2026-04-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9302)
 
-**Participants:** ***, David Anderson, Timothy Swenson, Jon, andydansby@gmail.com, Josef Jelinek
+**Participants:** ***, David Anderson, Timothy Swenson, Jon, andydansby, Josef Jelinek
 
 **Attachments in thread:** 2
 
@@ -19,7 +19,7 @@
 | [9318](https://ts2068.groups.io/g/main/message/9318) | Sun, 26 Apr 2026 | Jon | Re: Audio sequencer |
 | [9319](https://ts2068.groups.io/g/main/message/9319) | Sun, 26 Apr 2026 | David Anderson | Re: [TS2068] Audio sequencer |
 | [9326](https://ts2068.groups.io/g/main/message/9326) | Wed, 29 Apr 2026 | Timothy Swenson | Re: [TS2068] Audio sequencer |
-| [9327](https://ts2068.groups.io/g/main/message/9327) | Wed, 29 Apr 2026 | andydansby@gmail.com | Re: Audio sequencer |
+| [9327](https://ts2068.groups.io/g/main/message/9327) | Wed, 29 Apr 2026 | andydansby | Re: Audio sequencer |
 | [9328](https://ts2068.groups.io/g/main/message/9328) | Wed, 29 Apr 2026 | Josef Jelinek | Re: Audio sequencer |
 | [9331](https://ts2068.groups.io/g/main/message/9331) | Wed, 29 Apr 2026 | *** | Re: [TS2068] Audio sequencer |
 

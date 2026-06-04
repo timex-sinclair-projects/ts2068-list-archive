@@ -2,7 +2,7 @@
 
 **22 messages** · 2023-06-09 → 2023-06-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3762)
 
-**Participants:** Michael A. Druckenmiller Sr, Carl Miles, David Anderson, qwertyfan2000, Willie Jones, Adam Trionfo, kevin.personal@aerialsearch.net
+**Participants:** Michael A. Druckenmiller Sr, Carl Miles, David Anderson, qwertyfan2000, Willie Jones, Adam Trionfo, kevin.personal
 
 **Attachments in thread:** 30
 
@@ -31,7 +31,7 @@
 | [3816](https://ts2068.groups.io/g/main/message/3816) | Fri, 16 Jun 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] Serial Port Cards for TS2068 - 10 Ordered |
 | [3817](https://ts2068.groups.io/g/main/message/3817) | Fri, 16 Jun 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] Serial Port Cards for TS2068 - 10 Ordered 📎2 |
 | [3818](https://ts2068.groups.io/g/main/message/3818) | Fri, 16 Jun 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] Serial Port Cards for TS2068 - 10 Ordered 📎2 |
-| [3856](https://ts2068.groups.io/g/main/message/3856) | Tue, 20 Jun 2023 | kevin.personal@aerialsearch. | Re: [TS2068] Serial Port Cards for TS2068 - 10 Ordered |
+| [3856](https://ts2068.groups.io/g/main/message/3856) | Tue, 20 Jun 2023 | kevin.personal | Re: [TS2068] Serial Port Cards for TS2068 - 10 Ordered |
 
 ## Attachments
 

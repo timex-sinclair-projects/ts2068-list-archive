@@ -2,7 +2,7 @@
 
 **17 messages** · 2022-01-02 → 2022-01-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/593)
 
-**Participants:** Adam Trionfo, Kevin Steinhaus, David Anderson, JEFFREY L BURRELL, kevins@it-datasolutions.com, Carl Miles
+**Participants:** Adam Trionfo, Kevin Steinhaus, David Anderson, JEFFREY L BURRELL, kevins, Carl Miles
 
 **Attachments in thread:** 8
 
@@ -11,7 +11,7 @@
 | # | Date | From | Subject |
 |---|------|------|---------|
 | [593](https://ts2068.groups.io/g/main/message/593) | Sun, 2 Jan 2022  | Adam Trionfo | Convert Dock File to BIN File? |
-| [596](https://ts2068.groups.io/g/main/message/596) | Sun, 2 Jan 2022  | kevins@it-datasolutions.com | Re: [TS2068] Convert Dock File to BIN File? |
+| [596](https://ts2068.groups.io/g/main/message/596) | Sun, 2 Jan 2022  | kevins | Re: [TS2068] Convert Dock File to BIN File? |
 | [594](https://ts2068.groups.io/g/main/message/594) | Sun, 2 Jan 2022  | David Anderson | Re: [TS2068] Convert Dock File to BIN File? |
 | [595](https://ts2068.groups.io/g/main/message/595) | Sun, 2 Jan 2022  | JEFFREY L BURRELL | Re: [TS2068] Convert Dock File to BIN File? |
 | [597](https://ts2068.groups.io/g/main/message/597) | Sun, 2 Jan 2022  | David Anderson | Re: [TS2068] Convert Dock File to BIN File? |

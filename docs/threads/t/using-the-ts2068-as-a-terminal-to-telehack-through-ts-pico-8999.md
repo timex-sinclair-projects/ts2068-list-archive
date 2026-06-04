@@ -2,7 +2,7 @@
 
 **6 messages** · 2026-01-21 → 2026-01-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8999)
 
-**Participants:** David Anderson, arcadedanger@gmail.com, Ricardo Calcagno, Louis Florit
+**Participants:** David Anderson, arcadedanger, Ricardo Calcagno, Louis Florit
 
 **Attachments in thread:** 1
 
@@ -10,7 +10,7 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [8999](https://ts2068.groups.io/g/main/message/8999) | Wed, 21 Jan 2026 | arcadedanger@gmail.com | Using the TS2068 as a terminal to telehack... (through ts-pico?) |
+| [8999](https://ts2068.groups.io/g/main/message/8999) | Wed, 21 Jan 2026 | arcadedanger | Using the TS2068 as a terminal to telehack... (through ts-pico?) |
 | [9000](https://ts2068.groups.io/g/main/message/9000) | Wed, 21 Jan 2026 | David Anderson | Re: [TS2068] Using the TS2068 as a terminal to telehack... (through ts-pico?) |
 | [9002](https://ts2068.groups.io/g/main/message/9002) | Thu, 22 Jan 2026 | Ricardo Calcagno | Re: Using the TS2068 as a terminal to telehack... (through ts-pico?) |
 | [9005](https://ts2068.groups.io/g/main/message/9005) | Sun, 25 Jan 2026 | Louis Florit | Re: [TS2068] Using the TS2068 as a terminal to telehack... (through ts-pico?) |

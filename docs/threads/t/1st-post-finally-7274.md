@@ -2,7 +2,7 @@
 
 **4 messages** · 2024-11-06 → 2024-11-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7274)
 
-**Participants:** peyton.bratton@gmail.com, David Anderson, Bobby Avi, Joao Encarnado
+**Participants:** peyton.bratton, David Anderson, Bobby Avi, Joao Encarnado
 
 **Attachments in thread:** 3
 
@@ -10,7 +10,7 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [7274](https://ts2068.groups.io/g/main/message/7274) | Tue, 05 Nov 2024 | peyton.bratton@gmail.com | 1st Post Finally! 📎2 |
+| [7274](https://ts2068.groups.io/g/main/message/7274) | Tue, 05 Nov 2024 | peyton.bratton | 1st Post Finally! 📎2 |
 | [7275](https://ts2068.groups.io/g/main/message/7275) | Wed, 6 Nov 2024  | David Anderson | Re: [TS2068] 1st Post Finally! |
 | [7276](https://ts2068.groups.io/g/main/message/7276) | Wed, 6 Nov 2024  | Bobby Avi | Re: [TS2068] 1st Post Finally! |
 | [7277](https://ts2068.groups.io/g/main/message/7277) | Wed, 6 Nov 2024  | Joao Encarnado | Re: [TS2068] 1st Post Finally! 📎1 |

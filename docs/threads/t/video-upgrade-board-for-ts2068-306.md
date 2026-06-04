@@ -2,7 +2,7 @@
 
 **36 messages** · 2021-08-15 → 2022-05-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/306)
 
-**Participants:** JEFFREY L BURRELL, David Anderson, Eduardo Fuentes, François Lanciault, Andrew Owen, Willie Jones, Adam Trionfo, Greg Skuza, jonathan.devaal@gmail.com
+**Participants:** JEFFREY L BURRELL, David Anderson, Eduardo Fuentes, François Lanciault, Andrew Owen, Willie Jones, Adam Trionfo, Greg Skuza, jonathan.devaal
 
 **Attachments in thread:** 4
 
@@ -44,7 +44,7 @@
 | [1494](https://ts2068.groups.io/g/main/message/1494) | Fri, 20 May 2022 | Andrew Owen | Re: Video Upgrade Board for TS2068 |
 | [1496](https://ts2068.groups.io/g/main/message/1496) | Sat, 21 May 2022 | Adam Trionfo | Re: [TS2068] Video Upgrade Board for TS2068 |
 | [1500](https://ts2068.groups.io/g/main/message/1500) | Sat, 21 May 2022 | Greg Skuza | Re: [TS2068] Video Upgrade Board for TS2068 |
-| [1501](https://ts2068.groups.io/g/main/message/1501) | Sun, 22 May 2022 | jonathan.devaal@gmail.com | Re: Video Upgrade Board for TS2068 |
+| [1501](https://ts2068.groups.io/g/main/message/1501) | Sun, 22 May 2022 | jonathan.devaal | Re: Video Upgrade Board for TS2068 |
 | [1509](https://ts2068.groups.io/g/main/message/1509) | Mon, 23 May 2022 | Andrew Owen | Re: Video Upgrade Board for TS2068 |
 
 ## Attachments

@@ -2,7 +2,7 @@
 
 **4 messages** · 2021-08-02 → 2021-08-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/277)
 
-**Participants:** David Anderson, willie46151@gmail.com, Adam Trionfo
+**Participants:** David Anderson, willie46151, Adam Trionfo
 
 **Attachments in thread:** 1
 
@@ -11,7 +11,7 @@
 | # | Date | From | Subject |
 |---|------|------|---------|
 | [277](https://ts2068.groups.io/g/main/message/277) | Mon, 2 Aug 2021  | David Anderson | TS 2068 keyword reference 📎1 |
-| [278](https://ts2068.groups.io/g/main/message/278) | Tue, 3 Aug 2021  | willie46151@gmail.com | Re: [TS2068] TS 2068 keyword reference |
+| [278](https://ts2068.groups.io/g/main/message/278) | Tue, 3 Aug 2021  | willie46151 | Re: [TS2068] TS 2068 keyword reference |
 | [281](https://ts2068.groups.io/g/main/message/281) | Tue, 3 Aug 2021  | Adam Trionfo | Re: [TS2068] TS 2068 keyword reference |
 | [283](https://ts2068.groups.io/g/main/message/283) | Tue, 3 Aug 2021  | David Anderson | Re: [TS2068] TS 2068 keyword reference |
 

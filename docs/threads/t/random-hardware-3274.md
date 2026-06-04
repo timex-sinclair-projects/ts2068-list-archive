@@ -2,7 +2,7 @@
 
 **13 messages** · 2023-04-23 → 2023-05-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3274)
 
-**Participants:** Michael A. Druckenmiller Sr, Paul Anderson, panderson1196@gmail.com, David Anderson
+**Participants:** Michael A. Druckenmiller Sr, Paul Anderson, panderson1196, David Anderson
 
 **Attachments in thread:** 6
 
@@ -10,9 +10,9 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [3274](https://ts2068.groups.io/g/main/message/3274) | Sun, 23 Apr 2023 | panderson1196@gmail.com | FW: Random hardware 📎1 |
+| [3274](https://ts2068.groups.io/g/main/message/3274) | Sun, 23 Apr 2023 | panderson1196 | FW: Random hardware 📎1 |
 | [3287](https://ts2068.groups.io/g/main/message/3287) | Mon, 24 Apr 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] FW: Random hardware |
-| [3289](https://ts2068.groups.io/g/main/message/3289) | Sun, 23 Apr 2023 | panderson1196@gmail.com | Re: [TS2068] FW: Random hardware |
+| [3289](https://ts2068.groups.io/g/main/message/3289) | Sun, 23 Apr 2023 | panderson1196 | Re: [TS2068] FW: Random hardware |
 | [3402](https://ts2068.groups.io/g/main/message/3402) | Sat, 6 May 2023  | Paul Anderson | Re: [TS2068] FW: Random hardware 📎1 |
 | [3405](https://ts2068.groups.io/g/main/message/3405) | Sat, 06 May 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] FW: Random hardware |
 | [3473](https://ts2068.groups.io/g/main/message/3473) | Tue, 9 May 2023  | Paul Anderson | Re: [TS2068] FW: Random hardware 📎1 |

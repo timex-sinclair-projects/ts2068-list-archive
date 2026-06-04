@@ -2,7 +2,7 @@
 
 **25 messages** · 2023-10-18 → 2023-10-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4465)
 
-**Participants:** David Anderson, JEFFREY L BURRELL, Adam Trionfo, Bruno Florindo, Mark Scheck, Willie Jones, Paul Anderson, Ryan Gray, Chris Nystrom, Luis Alberto D'Ardis, Claudius, Carl Miles, nchiker35@gmail.com, paulholm@ameritech.net, Kevin
+**Participants:** David Anderson, JEFFREY L BURRELL, Adam Trionfo, Bruno Florindo, Mark Scheck, Willie Jones, Paul Anderson, Ryan Gray, Chris Nystrom, Luis Alberto D'Ardis, Claudius, Carl Miles, nchiker35, paulholm, Kevin
 
 **Attachments in thread:** 6
 
@@ -19,7 +19,7 @@
 | [4471](https://ts2068.groups.io/g/main/message/4471) | Wed, 18 Oct 2023 | Paul Anderson | Re: [TS2068] You must see this |
 | [4472](https://ts2068.groups.io/g/main/message/4472) | Wed, 18 Oct 2023 | Ryan Gray | Re: You must see this |
 | [4473](https://ts2068.groups.io/g/main/message/4473) | Wed, 18 Oct 2023 | David Anderson | Re: [TS2068] You must see this 📎5 |
-| [4491](https://ts2068.groups.io/g/main/message/4491) | Wed, 18 Oct 2023 | nchiker35@gmail.com | Re: [TS2068] You must see this |
+| [4491](https://ts2068.groups.io/g/main/message/4491) | Wed, 18 Oct 2023 | nchiker35 | Re: [TS2068] You must see this |
 | [4474](https://ts2068.groups.io/g/main/message/4474) | Wed, 18 Oct 2023 | Chris Nystrom | Re: [TS2068] You must see this |
 | [4475](https://ts2068.groups.io/g/main/message/4475) | Wed, 18 Oct 2023 | David Anderson | Re: [TS2068] You must see this |
 | [4476](https://ts2068.groups.io/g/main/message/4476) | Wed, 18 Oct 2023 | JEFFREY L BURRELL | Re: [TS2068] You must see this |
@@ -30,7 +30,7 @@
 | [4482](https://ts2068.groups.io/g/main/message/4482) | Thu, 19 Oct 2023 | David Anderson | Re: [TS2068] You must see this |
 | [4483](https://ts2068.groups.io/g/main/message/4483) | Thu, 19 Oct 2023 | David Anderson | Re: [TS2068] You must see this |
 | [4484](https://ts2068.groups.io/g/main/message/4484) | Thu, 19 Oct 2023 | David Anderson | Re: [TS2068] You must see this |
-| [4494](https://ts2068.groups.io/g/main/message/4494) | Thu, 19 Oct 2023 | paulholm@ameritech.net | Re: You must see this |
+| [4494](https://ts2068.groups.io/g/main/message/4494) | Thu, 19 Oct 2023 | paulholm | Re: You must see this |
 | [4496](https://ts2068.groups.io/g/main/message/4496) | Thu, 19 Oct 2023 | David Anderson | Re: [TS2068] You must see this |
 | [4498](https://ts2068.groups.io/g/main/message/4498) | Fri, 20 Oct 2023 | Adam Trionfo | "Mikrodrives Are Here!" and E. Arthur Brown; was: You must see this |
 | [4501](https://ts2068.groups.io/g/main/message/4501) | Fri, 20 Oct 2023 | Kevin | Re: [TS2068] You must see this |

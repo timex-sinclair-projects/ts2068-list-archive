@@ -2,7 +2,7 @@
 
 **24 messages** · 2024-06-17 → 2024-06-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6651)
 
-**Participants:** Patrick Leclerc, Carlos M. Nunez, M.D., Claudius, cnunezmd@gmail.com, JEFFREY L BURRELL, Brett Hallen, Ryan Gray, Adam Trionfo, Floppy Days Podcast - Randy Kindig, Richard Burt, David Anderson, Paul Holmgren, Louis Florit
+**Participants:** Patrick Leclerc, Carlos M. Nunez, M.D., Claudius, cnunezmd, JEFFREY L BURRELL, Brett Hallen, Ryan Gray, Adam Trionfo, Floppy Days Podcast - Randy Kindig, Richard Burt, David Anderson, Paul Holmgren, Louis Florit
 
 **Attachments in thread:** 1
 
@@ -10,9 +10,9 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [6651](https://ts2068.groups.io/g/main/message/6651) | Mon, 17 Jun 2024 | cnunezmd@gmail.com | Slightly off topic… TS1000 Help |
+| [6651](https://ts2068.groups.io/g/main/message/6651) | Mon, 17 Jun 2024 | cnunezmd | Slightly off topic… TS1000 Help |
 | [6652](https://ts2068.groups.io/g/main/message/6652) | Mon, 17 Jun 2024 | Patrick Leclerc | Re: [TS2068] Slightly off topic… TS1000 Help 📎1 |
-| [6653](https://ts2068.groups.io/g/main/message/6653) | Mon, 17 Jun 2024 | cnunezmd@gmail.com | Re: [TS2068] Slightly off topic… TS1000 Help |
+| [6653](https://ts2068.groups.io/g/main/message/6653) | Mon, 17 Jun 2024 | cnunezmd | Re: [TS2068] Slightly off topic… TS1000 Help |
 | [6654](https://ts2068.groups.io/g/main/message/6654) | Mon, 17 Jun 2024 | JEFFREY L BURRELL | Re: [TS2068] Slightly off topic… TS1000 Help |
 | [6655](https://ts2068.groups.io/g/main/message/6655) | Mon, 17 Jun 2024 | JEFFREY L BURRELL | Re: [TS2068] Slightly off topic… TS1000 Help |
 | [6656](https://ts2068.groups.io/g/main/message/6656) | Mon, 17 Jun 2024 | Patrick Leclerc | Re: [TS2068] Slightly off topic… TS1000 Help |

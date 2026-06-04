@@ -2,7 +2,7 @@
 
 **4 messages** · 2024-09-27 → 2024-09-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7080)
 
-**Participants:** Luis D'Ardis., Adam Trionfo, Bruno Florindo, andy@gilabroadband.com
+**Participants:** Luis D'Ardis., Adam Trionfo, Bruno Florindo, andy
 
 **Attachments in thread:** 2
 
@@ -13,7 +13,7 @@
 | [7080](https://ts2068.groups.io/g/main/message/7080) | Fri, 27 Sep 2024 | Luis D'Ardis. | BYTE-BACK MODEM @ EBAY |
 | [7081](https://ts2068.groups.io/g/main/message/7081) | Fri, 27 Sep 2024 | Adam Trionfo | Re: [TS2068] BYTE-BACK MODEM @ EBAY 📎2 |
 | [7083](https://ts2068.groups.io/g/main/message/7083) | Fri, 27 Sep 2024 | Bruno Florindo | Re: [TS2068] BYTE-BACK MODEM @ EBAY |
-| [7089](https://ts2068.groups.io/g/main/message/7089) | Fri, 27 Sep 2024 | andy@gilabroadband.com | Re: BYTE-BACK MODEM @ EBAY |
+| [7089](https://ts2068.groups.io/g/main/message/7089) | Fri, 27 Sep 2024 | andy | Re: BYTE-BACK MODEM @ EBAY |
 
 ## Attachments
 

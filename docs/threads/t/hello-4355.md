@@ -2,22 +2,22 @@
 
 **30 messages** · 2023-09-26 → 2023-10-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4355)
 
-**Participants:** ***, fusionchef@yahoo.com, David Anderson, JEFFREY L BURRELL, Willie Jones, Eduardo Fuentes, Mark Scheck, Ryan Gray
+**Participants:** ***, fusionchef, David Anderson, JEFFREY L BURRELL, Willie Jones, Eduardo Fuentes, Mark Scheck, Ryan Gray
 
 ## Messages
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [4355](https://ts2068.groups.io/g/main/message/4355) | Tue, 26 Sep 2023 | fusionchef@yahoo.com | Hello! |
+| [4355](https://ts2068.groups.io/g/main/message/4355) | Tue, 26 Sep 2023 | fusionchef | Hello! |
 | [4356](https://ts2068.groups.io/g/main/message/4356) | Tue, 26 Sep 2023 | David Anderson | Re: [TS2068] Hello! |
-| [4361](https://ts2068.groups.io/g/main/message/4361) | Tue, 26 Sep 2023 | fusionchef@yahoo.com | Re: Hello! |
+| [4361](https://ts2068.groups.io/g/main/message/4361) | Tue, 26 Sep 2023 | fusionchef | Re: Hello! |
 | [4362](https://ts2068.groups.io/g/main/message/4362) | Tue, 26 Sep 2023 | David Anderson | Re: [TS2068] Hello! |
-| [4386](https://ts2068.groups.io/g/main/message/4386) | Thu, 28 Sep 2023 | fusionchef@yahoo.com | Re: Hello! |
-| [4395](https://ts2068.groups.io/g/main/message/4395) | Fri, 29 Sep 2023 | fusionchef@yahoo.com | Re: Hello! |
+| [4386](https://ts2068.groups.io/g/main/message/4386) | Thu, 28 Sep 2023 | fusionchef | Re: Hello! |
+| [4395](https://ts2068.groups.io/g/main/message/4395) | Fri, 29 Sep 2023 | fusionchef | Re: Hello! |
 | [4397](https://ts2068.groups.io/g/main/message/4397) | Fri, 29 Sep 2023 | Mark Scheck | Re: [TS2068] Hello! |
 | [4398](https://ts2068.groups.io/g/main/message/4398) | Fri, 29 Sep 2023 | Mark Scheck | Re: [TS2068] Hello! |
 | [4399](https://ts2068.groups.io/g/main/message/4399) | Fri, 29 Sep 2023 | JEFFREY L BURRELL | Re: [TS2068] Hello! |
-| [4400](https://ts2068.groups.io/g/main/message/4400) | Fri, 29 Sep 2023 | fusionchef@yahoo.com | Re: [TS2068] Hello! |
+| [4400](https://ts2068.groups.io/g/main/message/4400) | Fri, 29 Sep 2023 | fusionchef | Re: [TS2068] Hello! |
 | [4401](https://ts2068.groups.io/g/main/message/4401) | Fri, 29 Sep 2023 | *** | Re: [TS2068] Hello! |
 | [4402](https://ts2068.groups.io/g/main/message/4402) | Fri, 29 Sep 2023 | David Anderson | Re: [TS2068] Hello! |
 | [4403](https://ts2068.groups.io/g/main/message/4403) | Fri, 29 Sep 2023 | JEFFREY L BURRELL | Re: [TS2068] Hello! |

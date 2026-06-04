@@ -2,7 +2,7 @@
 
 **20 messages** · 2023-02-24 → 2023-02-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2885)
 
-**Participants:** John Mobley, mike_a_sr@protonmail.com, Adam Trionfo, andy@gilabroadband.com, Timothy Swenson, Ryan Gray
+**Participants:** John Mobley, mike_a_sr, Adam Trionfo, andy, Timothy Swenson, Ryan Gray
 
 **Attachments in thread:** 7
 
@@ -11,18 +11,18 @@
 | # | Date | From | Subject |
 |---|------|------|---------|
 | [2885](https://ts2068.groups.io/g/main/message/2885) | Fri, 24 Feb 2023 | John Mobley | I am trying to setup a Sinclair ZX-80 and I need a little help |
-| [2887](https://ts2068.groups.io/g/main/message/2887) | Fri, 24 Feb 2023 | mike_a_sr@protonmail.com | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
+| [2887](https://ts2068.groups.io/g/main/message/2887) | Fri, 24 Feb 2023 | mike_a_sr | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
 | [2888](https://ts2068.groups.io/g/main/message/2888) | Fri, 24 Feb 2023 | Timothy Swenson | Re: [TS2068] I am trying to setup a Sinclair ZX-80 and I need a little help |
 | [2890](https://ts2068.groups.io/g/main/message/2890) | Fri, 24 Feb 2023 | Ryan Gray | Re: [TS2068] I am trying to setup a Sinclair ZX-80 and I need a little help |
 | [2892](https://ts2068.groups.io/g/main/message/2892) | Fri, 24 Feb 2023 | John Mobley | Re: I am trying to setup a Sinclair ZX-80 and I need a little help 📎1 |
-| [2894](https://ts2068.groups.io/g/main/message/2894) | Sat, 25 Feb 2023 | mike_a_sr@protonmail.com | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
-| [2895](https://ts2068.groups.io/g/main/message/2895) | Sat, 25 Feb 2023 | mike_a_sr@protonmail.com | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
-| [2896](https://ts2068.groups.io/g/main/message/2896) | Sat, 25 Feb 2023 | mike_a_sr@protonmail.com | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
+| [2894](https://ts2068.groups.io/g/main/message/2894) | Sat, 25 Feb 2023 | mike_a_sr | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
+| [2895](https://ts2068.groups.io/g/main/message/2895) | Sat, 25 Feb 2023 | mike_a_sr | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
+| [2896](https://ts2068.groups.io/g/main/message/2896) | Sat, 25 Feb 2023 | mike_a_sr | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
 | [2899](https://ts2068.groups.io/g/main/message/2899) | Sat, 25 Feb 2023 | Adam Trionfo | Re: [TS2068] I am trying to setup a Sinclair ZX-80 and I need a little help |
-| [2916](https://ts2068.groups.io/g/main/message/2916) | Sun, 26 Feb 2023 | andy@gilabroadband.com | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
-| [2917](https://ts2068.groups.io/g/main/message/2917) | Sun, 26 Feb 2023 | andy@gilabroadband.com | Re: I am trying to setup a Sinclair ZX-80 and I need a little help 📎2 |
-| [2919](https://ts2068.groups.io/g/main/message/2919) | Sun, 26 Feb 2023 | andy@gilabroadband.com | Re: I am trying to setup a Sinclair ZX-80 and I need a little help 📎3 |
-| [2920](https://ts2068.groups.io/g/main/message/2920) | Sun, 26 Feb 2023 | andy@gilabroadband.com | Re: I am trying to setup a Sinclair ZX-80 and I need a little help 📎1 |
+| [2916](https://ts2068.groups.io/g/main/message/2916) | Sun, 26 Feb 2023 | andy | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
+| [2917](https://ts2068.groups.io/g/main/message/2917) | Sun, 26 Feb 2023 | andy | Re: I am trying to setup a Sinclair ZX-80 and I need a little help 📎2 |
+| [2919](https://ts2068.groups.io/g/main/message/2919) | Sun, 26 Feb 2023 | andy | Re: I am trying to setup a Sinclair ZX-80 and I need a little help 📎3 |
+| [2920](https://ts2068.groups.io/g/main/message/2920) | Sun, 26 Feb 2023 | andy | Re: I am trying to setup a Sinclair ZX-80 and I need a little help 📎1 |
 | [2924](https://ts2068.groups.io/g/main/message/2924) | Mon, 27 Feb 2023 | John Mobley | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
 | [2925](https://ts2068.groups.io/g/main/message/2925) | Mon, 27 Feb 2023 | John Mobley | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |
 | [2926](https://ts2068.groups.io/g/main/message/2926) | Mon, 27 Feb 2023 | John Mobley | Re: I am trying to setup a Sinclair ZX-80 and I need a little help |

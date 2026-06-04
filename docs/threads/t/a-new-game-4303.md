@@ -2,7 +2,7 @@
 
 **10 messages** · 2023-09-18 → 2023-09-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4303)
 
-**Participants:** David Anderson, Adam Trionfo, Ryan Gray, Mark Scheck, ariel.ranieri.sistemas@gmail.com
+**Participants:** David Anderson, Adam Trionfo, Ryan Gray, Mark Scheck, ariel.ranieri.sistemas
 
 **Attachments in thread:** 1
 
@@ -19,7 +19,7 @@
 | [4312](https://ts2068.groups.io/g/main/message/4312) | Mon, 18 Sep 2023 | David Anderson | Re: [TS2068] A new game |
 | [4322](https://ts2068.groups.io/g/main/message/4322) | Wed, 20 Sep 2023 | Mark Scheck | Re: [TS2068] A new game |
 | [4324](https://ts2068.groups.io/g/main/message/4324) | Wed, 20 Sep 2023 | David Anderson | Re: [TS2068] A new game |
-| [4343](https://ts2068.groups.io/g/main/message/4343) | Fri, 22 Sep 2023 | ariel.ranieri.sistemas@gmail | Re: A new game 📎1 |
+| [4343](https://ts2068.groups.io/g/main/message/4343) | Fri, 22 Sep 2023 | ariel.ranieri.sistemas | Re: A new game 📎1 |
 
 ## Attachments
 

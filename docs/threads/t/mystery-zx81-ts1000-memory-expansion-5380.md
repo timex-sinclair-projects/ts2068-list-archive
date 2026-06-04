@@ -2,7 +2,7 @@
 
 **5 messages** · 2023-12-30 → 2023-12-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5380)
 
-**Participants:** François Lanciault, David Anderson, Marti(a)n "Silo
+**Participants:** François Lanciault, David Anderson, a
 
 **Attachments in thread:** 3
 
@@ -14,7 +14,7 @@
 | [5381](https://ts2068.groups.io/g/main/message/5381) | Sat, 30 Dec 2023 | David Anderson | Re: [TS2068] Mystery zx81/TS1000 memory expansion 📎1 |
 | [5384](https://ts2068.groups.io/g/main/message/5384) | Sat, 30 Dec 2023 | François Lanciault | Re: [TS2068] Mystery zx81/TS1000 memory expansion |
 | [5385](https://ts2068.groups.io/g/main/message/5385) | Sat, 30 Dec 2023 | David Anderson | Re: [TS2068] Mystery zx81/TS1000 memory expansion |
-| [5387](https://ts2068.groups.io/g/main/message/5387) | Sat, 30 Dec 2023 | Marti(a)n "Silo | Re: Mystery zx81/TS1000 memory expansion |
+| [5387](https://ts2068.groups.io/g/main/message/5387) | Sat, 30 Dec 2023 | a | Re: Mystery zx81/TS1000 memory expansion |
 
 ## Attachments
 

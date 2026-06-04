@@ -2,7 +2,7 @@
 
 **12 messages** · 2024-01-05 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5508)
 
-**Participants:** andy@gilabroadband.com, ***, jlechjr@northstate.net, Claudius, John Lech
+**Participants:** andy, ***, jlechjr, Claudius, John Lech
 
 **Attachments in thread:** 7
 
@@ -11,15 +11,15 @@
 | # | Date | From | Subject |
 |---|------|------|---------|
 | [5508](https://ts2068.groups.io/g/main/message/5508) | Fri, 05 Jan 2024 | *** | Composite TVs and Monitors |
-| [5522](https://ts2068.groups.io/g/main/message/5522) | Fri, 05 Jan 2024 | jlechjr@northstate.net | Re: Composite TVs and Monitors |
-| [5520](https://ts2068.groups.io/g/main/message/5520) | Fri, 05 Jan 2024 | andy@gilabroadband.com | Re: Composite TVs and Monitors |
-| [5535](https://ts2068.groups.io/g/main/message/5535) | Sat, 06 Jan 2024 | andy@gilabroadband.com | Re: Composite TVs and Monitors 📎3 |
-| [5536](https://ts2068.groups.io/g/main/message/5536) | Sat, 06 Jan 2024 | andy@gilabroadband.com | Re: Composite TVs and Monitors 📎1 |
-| [5537](https://ts2068.groups.io/g/main/message/5537) | Sat, 06 Jan 2024 | andy@gilabroadband.com | Re: Composite TVs and Monitors 📎1 |
+| [5522](https://ts2068.groups.io/g/main/message/5522) | Fri, 05 Jan 2024 | jlechjr | Re: Composite TVs and Monitors |
+| [5520](https://ts2068.groups.io/g/main/message/5520) | Fri, 05 Jan 2024 | andy | Re: Composite TVs and Monitors |
+| [5535](https://ts2068.groups.io/g/main/message/5535) | Sat, 06 Jan 2024 | andy | Re: Composite TVs and Monitors 📎3 |
+| [5536](https://ts2068.groups.io/g/main/message/5536) | Sat, 06 Jan 2024 | andy | Re: Composite TVs and Monitors 📎1 |
+| [5537](https://ts2068.groups.io/g/main/message/5537) | Sat, 06 Jan 2024 | andy | Re: Composite TVs and Monitors 📎1 |
 | [5538](https://ts2068.groups.io/g/main/message/5538) | Sat, 06 Jan 2024 | Claudius | Re: Composite TVs and Monitors |
-| [5539](https://ts2068.groups.io/g/main/message/5539) | Sat, 06 Jan 2024 | andy@gilabroadband.com | Re: Composite TVs and Monitors 📎2 |
-| [5541](https://ts2068.groups.io/g/main/message/5541) | Sat, 6 Jan 2024  | jlechjr@northstate.net | Re: [TS2068] Composite TVs and Monitors |
-| [5547](https://ts2068.groups.io/g/main/message/5547) | Sun, 07 Jan 2024 | andy@gilabroadband.com | Re: Composite TVs and Monitors |
+| [5539](https://ts2068.groups.io/g/main/message/5539) | Sat, 06 Jan 2024 | andy | Re: Composite TVs and Monitors 📎2 |
+| [5541](https://ts2068.groups.io/g/main/message/5541) | Sat, 6 Jan 2024  | jlechjr | Re: [TS2068] Composite TVs and Monitors |
+| [5547](https://ts2068.groups.io/g/main/message/5547) | Sun, 07 Jan 2024 | andy | Re: Composite TVs and Monitors |
 | [5548](https://ts2068.groups.io/g/main/message/5548) | Sun, 7 Jan 2024  | *** | Re: [TS2068] Composite TVs and Monitors |
 | [5688](https://ts2068.groups.io/g/main/message/5688) | Wed, 17 Jan 2024 | John Lech | Re: [TS2068] Composite TVs and Monitors |
 

@@ -2,7 +2,7 @@
 
 **8 messages** · 2023-07-03 → 2023-07-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3949)
 
-**Participants:** Adam Trionfo, David Anderson, kevin.personal@aerialsearch.net, Joao Encarnado
+**Participants:** Adam Trionfo, David Anderson, kevin.personal, Joao Encarnado
 
 **Attachments in thread:** 1
 
@@ -11,10 +11,10 @@
 | # | Date | From | Subject |
 |---|------|------|---------|
 | [3949](https://ts2068.groups.io/g/main/message/3949) | Mon, 3 Jul 2023  | David Anderson | UPDATED! Timex/Sinclair User Group Meeting Monday July 3 |
-| [3950](https://ts2068.groups.io/g/main/message/3950) | Mon, 3 Jul 2023  | kevin.personal@aerialsearch. | Re: [TS2068] UPDATED! Timex/Sinclair User Group Meeting Monday July 3 |
+| [3950](https://ts2068.groups.io/g/main/message/3950) | Mon, 3 Jul 2023  | kevin.personal | Re: [TS2068] UPDATED! Timex/Sinclair User Group Meeting Monday July 3 |
 | [3951](https://ts2068.groups.io/g/main/message/3951) | Mon, 3 Jul 2023  | Adam Trionfo | Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting Monday July 3 |
 | [3952](https://ts2068.groups.io/g/main/message/3952) | Mon, 3 Jul 2023  | David Anderson | Re: [TS2068] Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting  📎1 |
-| [3953](https://ts2068.groups.io/g/main/message/3953) | Mon, 3 Jul 2023  | kevin.personal@aerialsearch. | Re: [TS2068] Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting  |
+| [3953](https://ts2068.groups.io/g/main/message/3953) | Mon, 3 Jul 2023  | kevin.personal | Re: [TS2068] Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting  |
 | [3954](https://ts2068.groups.io/g/main/message/3954) | Mon, 3 Jul 2023  | Adam Trionfo | Re: [TS2068] Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting  |
 | [3955](https://ts2068.groups.io/g/main/message/3955) | Mon, 3 Jul 2023  | Adam Trionfo | Re: [TS2068] Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting  |
 | [3957](https://ts2068.groups.io/g/main/message/3957) | Tue, 4 Jul 2023  | Joao Encarnado | Re: [TS2068] Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting  |

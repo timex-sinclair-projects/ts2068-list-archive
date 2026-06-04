@@ -2,7 +2,7 @@
 
 **23 messages** · 2022-02-15 → 2022-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/773)
 
-**Participants:** David Anderson, Richard Burt, Adam Trionfo, Carl Miles, Willie Jones, JEFFREY L BURRELL, Claudius, jshardin@gmail.com
+**Participants:** David Anderson, Richard Burt, Adam Trionfo, Carl Miles, Willie Jones, JEFFREY L BURRELL, Claudius, jshardin
 
 **Attachments in thread:** 36
 
@@ -20,7 +20,7 @@
 | [782](https://ts2068.groups.io/g/main/message/782) | Thu, 17 Feb 2022 | Richard Burt | Re: T/S 2068 Power Supply Replacement |
 | [783](https://ts2068.groups.io/g/main/message/783) | Thu, 17 Feb 2022 | David Anderson | Re: [TS2068] T/S 2068 Power Supply Replacement |
 | [784](https://ts2068.groups.io/g/main/message/784) | Thu, 17 Feb 2022 | Willie Jones | Re: [TS2068] T/S 2068 Power Supply Replacement |
-| [813](https://ts2068.groups.io/g/main/message/813) | Thu, 17 Feb 2022 | jshardin@gmail.com | Re: [TS2068] T/S 2068 Power Supply Replacement |
+| [813](https://ts2068.groups.io/g/main/message/813) | Thu, 17 Feb 2022 | jshardin | Re: [TS2068] T/S 2068 Power Supply Replacement |
 | [785](https://ts2068.groups.io/g/main/message/785) | Fri, 18 Feb 2022 | Adam Trionfo | Re: [TS2068] T/S 2068 Power Supply Replacement 📎11 |
 | [787](https://ts2068.groups.io/g/main/message/787) | Thu, 17 Feb 2022 | David Anderson | Re: [TS2068] T/S 2068 Power Supply Replacement |
 | [799](https://ts2068.groups.io/g/main/message/799) | Thu, 17 Feb 2022 | Claudius | Re: T/S 2068 Power Supply Replacement |

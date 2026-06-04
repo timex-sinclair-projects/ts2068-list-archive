@@ -2,7 +2,7 @@
 
 **7 messages** · 2025-07-03 → 2025-07-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8278)
 
-**Participants:** paul@kingston.ac.uk, John Southern, Ricardo Calcagno, David Anderson
+**Participants:** paul, John Southern, Ricardo Calcagno, David Anderson
 
 **Attachments in thread:** 1
 
@@ -10,12 +10,12 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [8278](https://ts2068.groups.io/g/main/message/8278) | Thu, 03 Jul 2025 | paul@kingston.ac.uk | Greetings from a Brit 📎1 |
+| [8278](https://ts2068.groups.io/g/main/message/8278) | Thu, 03 Jul 2025 | paul | Greetings from a Brit 📎1 |
 | [8279](https://ts2068.groups.io/g/main/message/8279) | Thu, 3 Jul 2025  | John Southern | Re: [TS2068] Greetings from a Brit |
-| [8288](https://ts2068.groups.io/g/main/message/8288) | Sat, 05 Jul 2025 | paul@kingston.ac.uk | Re: Greetings from a Brit |
+| [8288](https://ts2068.groups.io/g/main/message/8288) | Sat, 05 Jul 2025 | paul | Re: Greetings from a Brit |
 | [8292](https://ts2068.groups.io/g/main/message/8292) | Sat, 5 Jul 2025  | John Southern | Re: [TS2068] Greetings from a Brit |
 | [8293](https://ts2068.groups.io/g/main/message/8293) | Sat, 05 Jul 2025 | Ricardo Calcagno | Re: Greetings from a Brit |
-| [8294](https://ts2068.groups.io/g/main/message/8294) | Sun, 06 Jul 2025 | paul@kingston.ac.uk | Re: Greetings from a Brit |
+| [8294](https://ts2068.groups.io/g/main/message/8294) | Sun, 06 Jul 2025 | paul | Re: Greetings from a Brit |
 | [8295](https://ts2068.groups.io/g/main/message/8295) | Sun, 6 Jul 2025  | David Anderson | Re: [TS2068] Greetings from a Brit |
 
 ## Attachments

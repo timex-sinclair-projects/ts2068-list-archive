@@ -2,7 +2,7 @@
 
 **19 messages** · 2024-09-26 → 2024-10-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7073)
 
-**Participants:** Thomas Hynes, David Anderson, Arnulfo  Ordaz, Code Surfer, Xundart, Bruno Florindo, Ricardo Calcagno, David Ellis, andy@gilabroadband.com
+**Participants:** Thomas Hynes, David Anderson, Arnulfo  Ordaz, Code Surfer, Xundart, Bruno Florindo, Ricardo Calcagno, David Ellis, andy
 
 **Attachments in thread:** 1
 
@@ -25,7 +25,7 @@
 | [7102](https://ts2068.groups.io/g/main/message/7102) ⚠️ | Sat, 28 Sep 2024 | Ricardo Calcagno | Re: Found a Timex Sinclair 2068 |
 | [7103](https://ts2068.groups.io/g/main/message/7103) ⚠️ | Sat, 28 Sep 2024 | Thomas Hynes | Re: [TS2068] Found a Timex Sinclair 2068 |
 | [7104](https://ts2068.groups.io/g/main/message/7104) ⚠️ | Sat, 28 Sep 2024 | David Ellis | Re: [TS2068] Found a Timex Sinclair 2068 |
-| [7105](https://ts2068.groups.io/g/main/message/7105) ⚠️ | Sun, 29 Sep 2024 | andy@gilabroadband.com | Re: Found a Timex Sinclair 2068 |
+| [7105](https://ts2068.groups.io/g/main/message/7105) ⚠️ | Sun, 29 Sep 2024 | andy | Re: Found a Timex Sinclair 2068 |
 | [7106](https://ts2068.groups.io/g/main/message/7106) ⚠️ | Sun, 29 Sep 2024 | David Anderson | Re: [TS2068] Found a Timex Sinclair 2068 |
 | [7108](https://ts2068.groups.io/g/main/message/7108) | Sun, 29 Sep 2024 | David Anderson | Re: [TS2068] TS-Pico SD 📎1 |
 | [7120](https://ts2068.groups.io/g/main/message/7120) | Wed, 2 Oct 2024  | Arnulfo  Ordaz | Re: [TS2068] TS-Pico SD |

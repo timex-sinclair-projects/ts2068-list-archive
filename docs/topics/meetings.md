@@ -57,7 +57,7 @@ For real conventions, the consensus annual gathering is **VCF Midwest (VCFMW)** 
 | [VCFSW](../threads/t/vcfsw-9340.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/9340) | 2026-05-05 | Floppy Days Podcast - Ra |
 | ["Cavern Quest:" Greg's Ported Astrocade Maze Game?](../threads/t/cavern-quest-greg-s-ported-astrocade-maze-game-952.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/952) | 2022-12-03 | Adam Trionfo |
 | [CoCoFEST!](../threads/t/cocofest-3091.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/3091) | 2023-05-16 | John Mobley |
-| [Looking for a user's group](../threads/t/looking-for-a-user-s-group-6415.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6415) | 2024-04-05 | kurth@ieee.org |
+| [Looking for a user's group](../threads/t/looking-for-a-user-s-group-6415.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6415) | 2024-04-05 | kurth |
 | [Sat. May 13, 2023: ABQ User Group Meeting](../threads/t/sat-may-13-2023-abq-user-group-meeting-3563.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/3563) | 2023-05-23 | Adam Trionfo |
 | [Timex/Sinclair Online User Group Meeting: Sunday, March 19](../threads/t/timex-sinclair-online-user-group-meeting-sunday-march-19-2996.md) | [6 💬](https://ts2068.groups.io/g/main/message/2996) | 2023-03-20 | David Anderson |
 | [VCFMW 2025 - My table was approved - The Presentation talk was also approved...](../threads/t/vcfmw-2025-my-table-was-approved-the-presentation-talk-was-a-8388.md) | [6 💬](https://ts2068.groups.io/g/main/message/8388) | 2025-08-12 | Carl Miles |
@@ -91,7 +91,7 @@ For real conventions, the consensus annual gathering is **VCF Midwest (VCFMW)** 
 | [General Vintage Computer Festival Rules](../threads/t/general-vintage-computer-festival-rules-6434.md) | [2 💬](https://ts2068.groups.io/g/main/message/6434) | 2024-04-04 | John Mobley |
 | [Timex Sinclair talk from VCF Midwest](../threads/t/timex-sinclair-talk-from-vcf-midwest-8670.md) | [2 💬](https://ts2068.groups.io/g/main/message/8670) | 2025-10-23 | Josef Jelinek |
 | [ABQ User Group Meeting - Sat. Jan. 20, 2024](../threads/t/abq-user-group-meeting-sat-jan-20-2024-5724.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/5724) | 2024-01-29 | Adam Trionfo |
-| [Free Exhibition, August 21-28th - The Archive of Retro Computing at Kingston Uni](../threads/t/free-exhibition-august-21-28th-the-archive-of-retro-computin-8360.md) | [2 💬](https://ts2068.groups.io/g/main/message/8360) | 2025-08-01 | paul@kingston.ac.uk |
+| [Free Exhibition, August 21-28th - The Archive of Retro Computing at Kingston Uni](../threads/t/free-exhibition-august-21-28th-the-archive-of-retro-computin-8360.md) | [2 💬](https://ts2068.groups.io/g/main/message/8360) | 2025-08-01 | paul |
 | [VCF MidWest IDEA](../threads/t/vcf-midwest-idea-8159.md) | [2 💬](https://ts2068.groups.io/g/main/message/8159) | 2025-06-01 | Paul Holmgren |
 | [Retro computer get togeter](../threads/t/retro-computer-get-togeter-4437.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/4437) | 2023-11-14 | John Mobley |
 | ["Thief" in ABQ and any Other Local Sinclair Get Togethers?](../threads/t/thief-in-abq-and-any-other-local-sinclair-get-togethers-8029.md) | [2 💬](https://ts2068.groups.io/g/main/message/8029) | 2025-05-14 | Adam Trionfo |
@@ -205,7 +205,7 @@ For real conventions, the consensus annual gathering is **VCF Midwest (VCFMW)** 
 | [Nov. Monday Meeting?](../threads/t/nov-monday-meeting-2222.md) | [2 💬](https://ts2068.groups.io/g/main/message/2222) | 2022-10-26 | Adam Trionfo |
 | [I need your help with a blog post for the TS site about VCFMW](../threads/t/i-need-your-help-with-a-blog-post-for-the-ts-site-about-vcfm-8538.md) | [2 💬](https://ts2068.groups.io/g/main/message/8538) | 2025-09-23 | David Anderson |
 | [TS Online User Group Meeting Sunday September 21](../threads/t/ts-online-user-group-meeting-sunday-september-21-8488.md) | [2 💬](https://ts2068.groups.io/g/main/message/8488) | 2025-09-19 | David Anderson |
-| [Invitation from mark@mark-martin.com for the event [TS2068] Event: Timex Sinclai](../threads/t/invitation-from-mark-mark-martin-com-for-the-event-ts2068-ev-8414.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/8414) | 2025-08-27 | Mark Martin |
+| [Invitation from [email] for the event [TS2068] Event: Timex Sinclair User Group ](../threads/t/invitation-from-mark-mark-martin-com-for-the-event-ts2068-ev-8414.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/8414) | 2025-08-27 | Mark Martin |
 | [7/11/2022 Meeting Update](../threads/t/7-11-2022-meeting-update-1769.md) | [2 💬](https://ts2068.groups.io/g/main/message/1769) | 2022-07-11 | Adam Trionfo |
 | [6/6 meeting on YouTube](../threads/t/6-6-meeting-on-youtube-1630.md) | [2 💬](https://ts2068.groups.io/g/main/message/1630) | 2022-06-16 | David Anderson |
 | [Sunday May 15 meeting available](../threads/t/sunday-may-15-meeting-available-1484.md) | [2 💬](https://ts2068.groups.io/g/main/message/1484) | 2022-05-19 | David Anderson |

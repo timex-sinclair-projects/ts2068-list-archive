@@ -2,7 +2,7 @@
 
 **34 messages** · 2023-08-02 → 2024-03-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4074)
 
-**Participants:** Eduardo Fuentes, David Anderson, Michael A. Druckenmiller Sr, Claudius, kevin.personal@aerialsearch.net, JEFFREY L BURRELL, Gustavo pane, Willie Jones, Adam Trionfo
+**Participants:** Eduardo Fuentes, David Anderson, Michael A. Druckenmiller Sr, Claudius, kevin.personal, JEFFREY L BURRELL, Gustavo pane, Willie Jones, Adam Trionfo
 
 **Attachments in thread:** 10
 
@@ -18,10 +18,10 @@
 | [4079](https://ts2068.groups.io/g/main/message/4079) | Wed, 2 Aug 2023  | Eduardo Fuentes | Re: [TS2068] Real CP/M on TS-2068 |
 | [4080](https://ts2068.groups.io/g/main/message/4080) | Wed, 2 Aug 2023  | Eduardo Fuentes | Re: [TS2068] Real CP/M on TS-2068 |
 | [4084](https://ts2068.groups.io/g/main/message/4084) | Thu, 03 Aug 2023 | Willie Jones | Re: Real CP/M on TS-2068 |
-| [4086](https://ts2068.groups.io/g/main/message/4086) | Thu, 3 Aug 2023  | kevin.personal@aerialsearch. | Re: [TS2068] Real CP/M on TS-2068 |
+| [4086](https://ts2068.groups.io/g/main/message/4086) | Thu, 3 Aug 2023  | kevin.personal | Re: [TS2068] Real CP/M on TS-2068 |
 | [4087](https://ts2068.groups.io/g/main/message/4087) | Thu, 3 Aug 2023  | Eduardo Fuentes | Re: [TS2068] Real CP/M on TS-2068 |
-| [4088](https://ts2068.groups.io/g/main/message/4088) | Thu, 3 Aug 2023  | kevin.personal@aerialsearch. | Re: [TS2068] Real CP/M on TS-2068 |
-| [4089](https://ts2068.groups.io/g/main/message/4089) | Thu, 3 Aug 2023  | kevin.personal@aerialsearch. | Re: [TS2068] Real CP/M on TS-2068 |
+| [4088](https://ts2068.groups.io/g/main/message/4088) | Thu, 3 Aug 2023  | kevin.personal | Re: [TS2068] Real CP/M on TS-2068 |
+| [4089](https://ts2068.groups.io/g/main/message/4089) | Thu, 3 Aug 2023  | kevin.personal | Re: [TS2068] Real CP/M on TS-2068 |
 | [4090](https://ts2068.groups.io/g/main/message/4090) | Thu, 03 Aug 2023 | Michael A. Druckenmiller Sr | Re: [TS2068] Real CP/M on TS-2068 |
 | [4091](https://ts2068.groups.io/g/main/message/4091) | Thu, 3 Aug 2023  | Adam Trionfo | Re: [TS2068] Real CP/M on TS-2068 |
 | [4092](https://ts2068.groups.io/g/main/message/4092) | Thu, 3 Aug 2023  | Eduardo Fuentes | Re: [TS2068] Real CP/M on TS-2068 📎1 |

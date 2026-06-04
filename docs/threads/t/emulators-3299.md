@@ -2,7 +2,7 @@
 
 **12 messages** · 2023-04-24 → 2025-06-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3299)
 
-**Participants:** Timothy Swenson, Paul Anderson, David Anderson, larry lorenson, Michael A. Druckenmiller Sr, Adam Trionfo, tuciacarvalho@free.fr
+**Participants:** Timothy Swenson, Paul Anderson, David Anderson, larry lorenson, Michael A. Druckenmiller Sr, Adam Trionfo, tuciacarvalho
 
 ## Messages
 
@@ -19,6 +19,6 @@
 | [8248](https://ts2068.groups.io/g/main/message/8248) | Mon, 23 Jun 2025 | Timothy Swenson | Re: [TS2068] Emulators |
 | [8249](https://ts2068.groups.io/g/main/message/8249) | Mon, 23 Jun 2025 | Paul Anderson | Re: [TS2068] Emulators |
 | [8250](https://ts2068.groups.io/g/main/message/8250) | Mon, 23 Jun 2025 | David Anderson | Re: [TS2068] Emulators |
-| [8255](https://ts2068.groups.io/g/main/message/8255) | Tue, 24 Jun 2025 | tuciacarvalho@free.fr | Re: Emulators |
+| [8255](https://ts2068.groups.io/g/main/message/8255) | Tue, 24 Jun 2025 | tuciacarvalho | Re: Emulators |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

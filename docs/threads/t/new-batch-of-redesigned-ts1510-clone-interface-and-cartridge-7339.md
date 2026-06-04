@@ -2,7 +2,7 @@
 
 **34 messages** · 2024-11-23 → 2026-03-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7339)
 
-**Participants:** Carl Miles, Kevin Steinhaus, David Anderson, Ryan Gray, SuperMikeNJ, Don Crawford, tuciacarvalho@free.fr, RichJ, Paul Holmgren, JEFFREY L BURRELL, Timothy Swenson, Adam Trionfo, Floppy Days Podcast - Randy Kindig, Richard Burt, Christian Mann
+**Participants:** Carl Miles, Kevin Steinhaus, David Anderson, Ryan Gray, SuperMikeNJ, Don Crawford, tuciacarvalho, RichJ, Paul Holmgren, JEFFREY L BURRELL, Timothy Swenson, Adam Trionfo, Floppy Days Podcast - Randy Kindig, Richard Burt, Christian Mann
 
 **Attachments in thread:** 58
 
@@ -15,7 +15,7 @@
 | [7342](https://ts2068.groups.io/g/main/message/7342) | Sun, 24 Nov 2024 | Carl Miles | Re: [TS2068] New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase... 📎4 |
 | [7343](https://ts2068.groups.io/g/main/message/7343) | Sun, 24 Nov 2024 | Kevin Steinhaus | Re: New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase... |
 | [7344](https://ts2068.groups.io/g/main/message/7344) | Sun, 24 Nov 2024 | David Anderson | Re: [TS2068] New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase... |
-| [7345](https://ts2068.groups.io/g/main/message/7345) | Sun, 24 Nov 2024 | tuciacarvalho@free.fr | Re: New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase... |
+| [7345](https://ts2068.groups.io/g/main/message/7345) | Sun, 24 Nov 2024 | tuciacarvalho | Re: New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase... |
 | [7346](https://ts2068.groups.io/g/main/message/7346) | Sun, 24 Nov 2024 | Ryan Gray | Re: [TS2068] New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase... 📎1 |
 | [7347](https://ts2068.groups.io/g/main/message/7347) | Mon, 25 Nov 2024 | Kevin Steinhaus | Re: New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase... 📎1 |
 | [7348](https://ts2068.groups.io/g/main/message/7348) | Mon, 25 Nov 2024 | Kevin Steinhaus | Re: New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase... 📎1 |

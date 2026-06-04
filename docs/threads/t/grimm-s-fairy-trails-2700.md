@@ -2,7 +2,7 @@
 
 **40 messages** · 2023-01-24 → 2023-01-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2700)
 
-**Participants:** Adam Trionfo, David Anderson, Tim H, Timothy Swenson, Ryan Gray, qwertyfan2000, Claudius, Gustavo pane, JEFFREY L BURRELL, Joao Encarnado, lorensonle@gmail.com, John Mobley, larry lorenson
+**Participants:** Adam Trionfo, David Anderson, Tim H, Timothy Swenson, Ryan Gray, qwertyfan2000, Claudius, Gustavo pane, JEFFREY L BURRELL, Joao Encarnado, lorensonle, John Mobley, larry lorenson
 
 **Attachments in thread:** 13
 
@@ -41,7 +41,7 @@
 | [2746](https://ts2068.groups.io/g/main/message/2746) | Sat, 28 Jan 2023 | JEFFREY L BURRELL | Re: [TS2068] TS 2068 ROM Disassembly is live |
 | [2747](https://ts2068.groups.io/g/main/message/2747) | Sat, 28 Jan 2023 | David Anderson | Re: [TS2068] TS 2068 ROM Disassembly is live |
 | [2749](https://ts2068.groups.io/g/main/message/2749) | Sat, 28 Jan 2023 | David Anderson | Re: [TS2068] TS 2068 ROM Disassembly is live |
-| [2754](https://ts2068.groups.io/g/main/message/2754) | Sat, 28 Jan 2023 | lorensonle@gmail.com | Re: [TS2068] Grimm’s Fairy Trails |
+| [2754](https://ts2068.groups.io/g/main/message/2754) | Sat, 28 Jan 2023 | lorensonle | Re: [TS2068] Grimm’s Fairy Trails |
 | [2750](https://ts2068.groups.io/g/main/message/2750) | Sat, 28 Jan 2023 | Joao Encarnado | Re: [TS2068] TS 2068 ROM Disassembly is live 📎2 |
 | [2751](https://ts2068.groups.io/g/main/message/2751) | Sat, 28 Jan 2023 | David Anderson | Re: [TS2068] TS 2068 ROM Disassembly is live |
 | [2755](https://ts2068.groups.io/g/main/message/2755) | Sat, 28 Jan 2023 | Adam Trionfo | Re: [TS2068] Grimm’s Fairy Trails |

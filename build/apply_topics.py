@@ -15,6 +15,7 @@ Writes:
 """
 import os, json, re, glob
 from collections import defaultdict
+from mask import mask_text, mask_name
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -32,6 +33,8 @@ def slugify(s, n):
     return f"{s or 'thread'}-{n}"
 for t in threads:
     t["slug"] = slugify(t["title"], t["first_num"])
+    t["title"] = mask_text(t["title"])
+    t["participants"] = [mask_name(p) for p in t["participants"]]
 num2thread = {t["first_num"]: t for t in threads}
 
 # ---- aggregate classifications ----
@@ -80,7 +83,7 @@ for slug in order:
     if os.path.exists(sumfp):
         try:
             sj = json.load(open(sumfp))
-            summary_md = (sj.get("summary_md") or "").strip()
+            summary_md = mask_text((sj.get("summary_md") or "").strip())
             key_threads = sj.get("key_threads") or []
         except Exception:
             pass
@@ -102,12 +105,12 @@ for slug in order:
             num = k.get("num")
             t = num2thread.get(num)
             url = f"https://ts2068.groups.io/g/main/message/{num}"
-            title = md_esc(k.get("title", t["title"] if t else str(num)))
+            title = md_esc(mask_text(k.get("title", t["title"] if t else str(num))))
             if t and has_page(t):
                 link = f"[{title}](../threads/t/{t['slug']}.md)"
             else:
                 link = f"[{title}]({url})"
-            lines.append(f"- {link} ([#{num} on groups.io]({url})) — {md_esc(k.get('why',''))}")
+            lines.append(f"- {link} ([#{num} on groups.io]({url})) — {md_esc(mask_text(k.get('why','')))}")
         lines.append("")
     lines.append(f"## All threads ({len(tids)})")
     lines.append("")
@@ -168,7 +171,7 @@ for sec in sections:
         hl.append("")
         for i in sorted(tids, key=lambda i: -threads[i]["count"]):
             t = threads[i]
-            b = (" — " + md_esc(blurb[i])) if i in blurb else ""
+            b = (" — " + md_esc(mask_text(blurb[i]))) if i in blurb else ""
             link = (f"[{md_esc(t['title'])[:80]}](threads/t/{t['slug']}.md)"
                     if has_page(t) else md_esc(t["title"])[:80])
             hl.append(f"- {link} ([#{t['first_num']}]({t['first_url']})){b}")

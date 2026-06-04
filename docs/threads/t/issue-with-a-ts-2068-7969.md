@@ -2,7 +2,7 @@
 
 **12 messages** · 2025-04-26 → 2026-06-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7969)
 
-**Participants:** David Laffineuse, David Anderson, davidlaffineuse@me.com, Carl Miles
+**Participants:** David Laffineuse, David Anderson, davidlaffineuse, Carl Miles
 
 **Attachments in thread:** 7
 
@@ -10,9 +10,9 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [7969](https://ts2068.groups.io/g/main/message/7969) | Sat, 26 Apr 2025 | davidlaffineuse@me.com | Issue with a TS 2068 |
+| [7969](https://ts2068.groups.io/g/main/message/7969) | Sat, 26 Apr 2025 | davidlaffineuse | Issue with a TS 2068 |
 | [7970](https://ts2068.groups.io/g/main/message/7970) | Sat, 26 Apr 2025 | David Anderson | Re: [TS2068] Issue with a TS 2068 |
-| [7971](https://ts2068.groups.io/g/main/message/7971) | Sat, 26 Apr 2025 | davidlaffineuse@me.com | Re: [TS2068] Issue with a TS 2068 📎6 |
+| [7971](https://ts2068.groups.io/g/main/message/7971) | Sat, 26 Apr 2025 | davidlaffineuse | Re: [TS2068] Issue with a TS 2068 📎6 |
 | [7972](https://ts2068.groups.io/g/main/message/7972) | Sat, 26 Apr 2025 | David Anderson | Re: [TS2068] Issue with a TS 2068 |
 | [7973](https://ts2068.groups.io/g/main/message/7973) | Sat, 26 Apr 2025 | David Laffineuse | Re: [TS2068] Issue with a TS 2068 📎1 |
 | [7974](https://ts2068.groups.io/g/main/message/7974) | Sat, 26 Apr 2025 | David Anderson | Re: [TS2068] Issue with a TS 2068 |

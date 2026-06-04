@@ -1,0 +1,33 @@
+"""Email-address masking for the public site.
+
+mask_name : a sender/participant string -> display name, or the local-part only
+            (no @domain) for bare addresses, so nothing harvestable is rendered.
+mask_text : free text (titles, subjects, summaries) -> email addresses replaced
+            with [email].
+Only rendered fields are masked; raw message bodies are never published.
+"""
+import re
+import email.utils
+
+EMAIL = re.compile(r'[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}')
+
+
+def mask_text(s):
+    if not s:
+        return s
+    return EMAIL.sub('[email]', s)
+
+
+def mask_name(s):
+    if not s:
+        return s
+    s = s.strip().strip('"').strip()
+    name, addr = email.utils.parseaddr(s)
+    name = name.strip().strip('"').strip()
+    if name and not EMAIL.search(name):
+        return name
+    a = addr or s
+    m = EMAIL.search(a)
+    if m:
+        return m.group(0).split('@', 1)[0]
+    return mask_text(s)

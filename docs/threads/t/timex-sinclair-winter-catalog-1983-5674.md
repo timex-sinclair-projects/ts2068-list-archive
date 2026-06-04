@@ -2,7 +2,7 @@
 
 **2 messages** · 2024-01-16 → 2024-01-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5674)
 
-**Participants:** andy@gilabroadband.com, Ryan Gray
+**Participants:** andy, Ryan Gray
 
 **Attachments in thread:** 2
 
@@ -10,7 +10,7 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [5674](https://ts2068.groups.io/g/main/message/5674) | Tue, 16 Jan 2024 | andy@gilabroadband.com | Timex Sinclair Winter Catalog 1983 📎2 |
+| [5674](https://ts2068.groups.io/g/main/message/5674) | Tue, 16 Jan 2024 | andy | Timex Sinclair Winter Catalog 1983 📎2 |
 | [5676](https://ts2068.groups.io/g/main/message/5676) | Tue, 16 Jan 2024 | Ryan Gray | Re: [TS2068] Timex Sinclair Winter Catalog 1983 |
 
 ## Attachments

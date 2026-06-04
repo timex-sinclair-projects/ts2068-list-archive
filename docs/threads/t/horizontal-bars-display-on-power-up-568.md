@@ -2,7 +2,7 @@
 
 **4 messages** · 2021-12-16 → 2021-12-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/568)
 
-**Participants:** kirk@mad-sci.com, Carl Miles, Edward Solly, Ricardo Calcagno
+**Participants:** kirk, Carl Miles, Edward Solly, Ricardo Calcagno
 
 **Attachments in thread:** 7
 
@@ -10,7 +10,7 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [568](https://ts2068.groups.io/g/main/message/568) | Thu, 16 Dec 2021 | kirk@mad-sci.com | Horizontal bars display on power up, 📎2 |
+| [568](https://ts2068.groups.io/g/main/message/568) | Thu, 16 Dec 2021 | kirk | Horizontal bars display on power up, 📎2 |
 | [569](https://ts2068.groups.io/g/main/message/569) | Fri, 17 Dec 2021 | Carl Miles | Re: [TS2068] Horizontal bars display on power up, 📎3 |
 | [570](https://ts2068.groups.io/g/main/message/570) | Fri, 17 Dec 2021 | Edward Solly | Re: [TS2068] Horizontal bars display on power up, 📎2 |
 | [580](https://ts2068.groups.io/g/main/message/580) | Mon, 20 Dec 2021 | Ricardo Calcagno | Re: Horizontal bars display on power up, |

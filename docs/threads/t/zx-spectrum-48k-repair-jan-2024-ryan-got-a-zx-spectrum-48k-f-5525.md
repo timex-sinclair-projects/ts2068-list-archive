@@ -2,7 +2,7 @@
 
 **65 messages** · 2024-01-05 → 2024-02-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5525)
 
-**Participants:** Carl Miles, Adam Trionfo, Claudius, Ryan Gray, Greg Skuza, Joao Encarnado, John Lech, David Anderson, antonio vitor, Marti(a)n "Silo, Joao Diogo Ramos, François Lanciault, Timothy Swenson
+**Participants:** Carl Miles, Adam Trionfo, Claudius, Ryan Gray, Greg Skuza, Joao Encarnado, John Lech, David Anderson, antonio vitor, a, Joao Diogo Ramos, François Lanciault, Timothy Swenson
 
 **Attachments in thread:** 81
 
@@ -16,7 +16,7 @@
 | [5529](https://ts2068.groups.io/g/main/message/5529) | Fri, 05 Jan 2024 | Claudius | Re: ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Co |
 | [5530](https://ts2068.groups.io/g/main/message/5530) | Sat, 6 Jan 2024  | Carl Miles | Re: [TS2068] ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill  |
 | [5531](https://ts2068.groups.io/g/main/message/5531) | Sat, 6 Jan 2024  | antonio vitor | Re: [TS2068] ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill  |
-| [5532](https://ts2068.groups.io/g/main/message/5532) | Sat, 06 Jan 2024 | Marti(a)n "Silo | Re: ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Co |
+| [5532](https://ts2068.groups.io/g/main/message/5532) | Sat, 06 Jan 2024 | a | Re: ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Co |
 | [5533](https://ts2068.groups.io/g/main/message/5533) | Sat, 06 Jan 2024 | Claudius | Re: ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Co |
 | [5540](https://ts2068.groups.io/g/main/message/5540) | Sat, 06 Jan 2024 | Carl Miles | Re: ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Co 📎1 |
 | [5542](https://ts2068.groups.io/g/main/message/5542) | Sat, 06 Jan 2024 | Carl Miles | Re: ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Co |

@@ -2,13 +2,13 @@
 
 **9 messages** · 2020-12-10 → 2021-09-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/20)
 
-**Participants:** JEFFREY L BURRELL, Eduardo Fuentes, luisalbertodardis@gmail.com, Luis Alberto D'Ardis, Timothy Swenson, Adam Trionfo, David Anderson
+**Participants:** JEFFREY L BURRELL, Eduardo Fuentes, luisalbertodardis, Luis Alberto D'Ardis, Timothy Swenson, Adam Trionfo, David Anderson
 
 ## Messages
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [20](https://ts2068.groups.io/g/main/message/20) | Thu, 10 Dec 2020 | luisalbertodardis@gmail.com | hello |
+| [20](https://ts2068.groups.io/g/main/message/20) | Thu, 10 Dec 2020 | luisalbertodardis | hello |
 | [21](https://ts2068.groups.io/g/main/message/21) | Thu, 10 Dec 2020 | Luis Alberto D'Ardis | Re: hello |
 | [333](https://ts2068.groups.io/g/main/message/333) | Thu, 26 Aug 2021 | Timothy Swenson | T/S 2068 Type-In's |
 | [342](https://ts2068.groups.io/g/main/message/342) | Mon, 30 Aug 2021 | Adam Trionfo | Re: [TS2068] T/S 2068 Type-In's |

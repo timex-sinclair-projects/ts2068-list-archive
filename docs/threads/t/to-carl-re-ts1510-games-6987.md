@@ -2,7 +2,7 @@
 
 **10 messages** · 2024-09-01 → 2024-09-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6987)
 
-**Participants:** Ryan Gray, RichJ, David Anderson, Carl Miles, Adam Trionfo, andy@gilabroadband.com
+**Participants:** Ryan Gray, RichJ, David Anderson, Carl Miles, Adam Trionfo, andy
 
 **Attachments in thread:** 4
 
@@ -19,7 +19,7 @@
 | [6998](https://ts2068.groups.io/g/main/message/6998) | Sat, 07 Sep 2024 | Ryan Gray | Re: To Carl re: TS1510 games 📎1 |
 | [6999](https://ts2068.groups.io/g/main/message/6999) | Sat, 7 Sep 2024  | David Anderson | Re: [TS2068] To Carl re: TS1510 games |
 | [7000](https://ts2068.groups.io/g/main/message/7000) | Sat, 07 Sep 2024 | Ryan Gray | Re: To Carl re: TS1510 games 📎1 |
-| [7076](https://ts2068.groups.io/g/main/message/7076) | Thu, 26 Sep 2024 | andy@gilabroadband.com | Re: To Carl re: TS1510 games |
+| [7076](https://ts2068.groups.io/g/main/message/7076) | Thu, 26 Sep 2024 | andy | Re: To Carl re: TS1510 games |
 
 ## Attachments
 

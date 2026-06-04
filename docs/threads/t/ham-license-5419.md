@@ -2,7 +2,7 @@
 
 **22 messages** · 2024-01-02 → 2024-01-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5419)
 
-**Participants:** Adam Trionfo, hdigipro@yahoo.com, Bob Schindler, David Anderson, Mark Scheck, Jon, Ryan Gray
+**Participants:** Adam Trionfo, hdigipro, Bob Schindler, David Anderson, Mark Scheck, Jon, Ryan Gray
 
 **Attachments in thread:** 2
 
@@ -19,15 +19,15 @@
 | [5450](https://ts2068.groups.io/g/main/message/5450) | Wed, 3 Jan 2024  | Adam Trionfo | Re: [TS2068] HAM License? |
 | [5504](https://ts2068.groups.io/g/main/message/5504) | Thu, 04 Jan 2024 | Bob Schindler | Re: HAM License? |
 | [5505](https://ts2068.groups.io/g/main/message/5505) | Thu, 04 Jan 2024 | Bob Schindler | Re: HAM License? |
-| [5560](https://ts2068.groups.io/g/main/message/5560) | Mon, 08 Jan 2024 | hdigipro@yahoo.com | Re: HAM License? |
+| [5560](https://ts2068.groups.io/g/main/message/5560) | Mon, 08 Jan 2024 | hdigipro | Re: HAM License? |
 | [5704](https://ts2068.groups.io/g/main/message/5704) | Thu, 18 Jan 2024 | Adam Trionfo | Re: [TS2068] HAM License? |
-| [5708](https://ts2068.groups.io/g/main/message/5708) | Thu, 18 Jan 2024 | hdigipro@yahoo.com | Re: HAM License? 📎2 |
+| [5708](https://ts2068.groups.io/g/main/message/5708) | Thu, 18 Jan 2024 | hdigipro | Re: HAM License? 📎2 |
 | [5811](https://ts2068.groups.io/g/main/message/5811) | Tue, 30 Jan 2024 | Adam Trionfo | Re: [TS2068] HAM License? |
-| [5812](https://ts2068.groups.io/g/main/message/5812) | Tue, 30 Jan 2024 | hdigipro@yahoo.com | Re: HAM License? |
+| [5812](https://ts2068.groups.io/g/main/message/5812) | Tue, 30 Jan 2024 | hdigipro | Re: HAM License? |
 | [5813](https://ts2068.groups.io/g/main/message/5813) | Tue, 30 Jan 2024 | David Anderson | Re: [TS2068] HAM License? |
-| [5814](https://ts2068.groups.io/g/main/message/5814) | Tue, 30 Jan 2024 | hdigipro@yahoo.com | Re: HAM License? |
+| [5814](https://ts2068.groups.io/g/main/message/5814) | Tue, 30 Jan 2024 | hdigipro | Re: HAM License? |
 | [5815](https://ts2068.groups.io/g/main/message/5815) | Tue, 30 Jan 2024 | David Anderson | Re: [TS2068] HAM License? |
-| [5816](https://ts2068.groups.io/g/main/message/5816) | Tue, 30 Jan 2024 | hdigipro@yahoo.com | Re: HAM License? |
+| [5816](https://ts2068.groups.io/g/main/message/5816) | Tue, 30 Jan 2024 | hdigipro | Re: HAM License? |
 | [5817](https://ts2068.groups.io/g/main/message/5817) | Tue, 30 Jan 2024 | Mark Scheck | Re: [TS2068] HAM License? |
 | [5818](https://ts2068.groups.io/g/main/message/5818) | Tue, 30 Jan 2024 | Adam Trionfo | Re: [TS2068] HAM License? |
 | [5819](https://ts2068.groups.io/g/main/message/5819) | Tue, 30 Jan 2024 | Adam Trionfo | Re: [TS2068] HAM License? |

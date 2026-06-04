@@ -2,7 +2,7 @@
 
 **27 messages** · 2025-09-16 → 2025-09-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8477)
 
-**Participants:** Adam Trionfo, David Green, Russ Perry Jr, Peter BetBasoo, David Anderson, JEFFREY L BURRELL, Carl Miles, Marc Kloosterman, peter.betbasoo@ninevehsoft.com, Mark Scheck, Tim H
+**Participants:** Adam Trionfo, David Green, Russ Perry Jr, Peter BetBasoo, David Anderson, JEFFREY L BURRELL, Carl Miles, Marc Kloosterman, peter.betbasoo, Mark Scheck, Tim H
 
 **Attachments in thread:** 6
 
@@ -25,7 +25,7 @@
 | [8503](https://ts2068.groups.io/g/main/message/8503) | Fri, 19 Sep 2025 | Adam Trionfo | Re: [TS2068] MCF Midwest 2025 |
 | [8504](https://ts2068.groups.io/g/main/message/8504) | Fri, 19 Sep 2025 | Adam Trionfo | Re: [TS2068] MCF Midwest 2025 |
 | [8505](https://ts2068.groups.io/g/main/message/8505) | Sat, 20 Sep 2025 | Marc Kloosterman | Re: [TS2068] MCF Midwest 2025 📎1 |
-| [8508](https://ts2068.groups.io/g/main/message/8508) | Fri, 19 Sep 2025 | peter.betbasoo@ninevehsoft.c | Re: [TS2068] MCF Midwest 2025 📎1 |
+| [8508](https://ts2068.groups.io/g/main/message/8508) | Fri, 19 Sep 2025 | peter.betbasoo | Re: [TS2068] MCF Midwest 2025 📎1 |
 | [8506](https://ts2068.groups.io/g/main/message/8506) | Sat, 20 Sep 2025 | Adam Trionfo | Re: [TS2068] MCF Midwest 2025 |
 | [8507](https://ts2068.groups.io/g/main/message/8507) | Sat, 20 Sep 2025 | Adam Trionfo | Re: [TS2068] MCF Midwest 2025 📎1 |
 | [8509](https://ts2068.groups.io/g/main/message/8509) | Sat, 20 Sep 2025 | Adam Trionfo | Re: [TS2068] MCF Midwest 2025 |

@@ -2,7 +2,7 @@
 
 **21 messages** · 2025-01-18 → 2025-01-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7544)
 
-**Participants:** Z, Floppy Days Podcast - Randy Kindig, David Anderson, Adam Trionfo, Carl Miles, Mark Martin, qwertyfan2000, JEFFREY L BURRELL, peyton.bratton@gmail.com
+**Participants:** Z, Floppy Days Podcast - Randy Kindig, David Anderson, Adam Trionfo, Carl Miles, Mark Martin, qwertyfan2000, JEFFREY L BURRELL, peyton.bratton
 
 ## Messages
 
@@ -28,6 +28,6 @@
 | [7604](https://ts2068.groups.io/g/main/message/7604) | Fri, 24 Jan 2025 | Mark Martin | Re: [TS2068] In person meet up for 2025 |
 | [7606](https://ts2068.groups.io/g/main/message/7606) | Fri, 24 Jan 2025 | Adam Trionfo | Re: [TS2068] In person meet up for 2025 |
 | [7608](https://ts2068.groups.io/g/main/message/7608) | Fri, 24 Jan 2025 | Floppy Days Podcast - Randy  | Re: [TS2068] In person meet up for 2025 |
-| [7632](https://ts2068.groups.io/g/main/message/7632) | Tue, 28 Jan 2025 | peyton.bratton@gmail.com | Re: In person meet up for 2025 |
+| [7632](https://ts2068.groups.io/g/main/message/7632) | Tue, 28 Jan 2025 | peyton.bratton | Re: In person meet up for 2025 |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.

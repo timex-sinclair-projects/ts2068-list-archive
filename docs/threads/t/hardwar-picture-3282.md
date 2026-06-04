@@ -2,7 +2,7 @@
 
 **5 messages** · 2023-04-23 → 2023-04-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3282)
 
-**Participants:** panderson1196@gmail.com, Willie Jones, David Anderson
+**Participants:** panderson1196, Willie Jones, David Anderson
 
 **Attachments in thread:** 2
 
@@ -10,9 +10,9 @@
 
 | # | Date | From | Subject |
 |---|------|------|---------|
-| [3282](https://ts2068.groups.io/g/main/message/3282) | Sun, 23 Apr 2023 | panderson1196@gmail.com | Hardwar Picture 📎1 |
+| [3282](https://ts2068.groups.io/g/main/message/3282) | Sun, 23 Apr 2023 | panderson1196 | Hardwar Picture 📎1 |
 | [3284](https://ts2068.groups.io/g/main/message/3284) | Sun, 23 Apr 2023 | Willie Jones | Re: [TS2068] Hardwar Picture |
-| [3285](https://ts2068.groups.io/g/main/message/3285) | Sun, 23 Apr 2023 | panderson1196@gmail.com | Re: [TS2068] Hardwar Picture 📎1 |
+| [3285](https://ts2068.groups.io/g/main/message/3285) | Sun, 23 Apr 2023 | panderson1196 | Re: [TS2068] Hardwar Picture 📎1 |
 | [3286](https://ts2068.groups.io/g/main/message/3286) | Sun, 23 Apr 2023 | David Anderson | Re: [TS2068] Hardwar Picture |
 | [3288](https://ts2068.groups.io/g/main/message/3288) | Sun, 23 Apr 2023 | Willie Jones | Re: [TS2068] Hardwar Picture |
 

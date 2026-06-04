@@ -2,7 +2,7 @@
 
 **31 messages** · 2024-01-16 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5664)
 
-**Participants:** Carl Miles, Ryan Gray, Joao Diogo Ramos, andy@gilabroadband.com, John Lech, Adam Trionfo, Paul Holmgren, Greg Skuza, David Anderson
+**Participants:** Carl Miles, Ryan Gray, Joao Diogo Ramos, andy, John Lech, Adam Trionfo, Paul Holmgren, Greg Skuza, David Anderson
 
 **Attachments in thread:** 34
 
@@ -12,11 +12,11 @@
 |---|------|------|---------|
 | [5664](https://ts2068.groups.io/g/main/message/5664) | Tue, 16 Jan 2024 | Carl Miles | TS1000 -> TS1500 Conversion Project 📎3 |
 | [5666](https://ts2068.groups.io/g/main/message/5666) | Tue, 16 Jan 2024 | Carl Miles | Re: TS1000 -> TS1500 Conversion Project 📎4 |
-| [5669](https://ts2068.groups.io/g/main/message/5669) | Tue, 16 Jan 2024 | andy@gilabroadband.com | Re: TS1000 -> TS1500 Conversion Project |
+| [5669](https://ts2068.groups.io/g/main/message/5669) | Tue, 16 Jan 2024 | andy | Re: TS1000 -> TS1500 Conversion Project |
 | [5671](https://ts2068.groups.io/g/main/message/5671) | Tue, 16 Jan 2024 | Greg Skuza | Re: [TS2068] TS1000 -> TS1500 Conversion Project |
 | [5673](https://ts2068.groups.io/g/main/message/5673) | Tue, 16 Jan 2024 | Carl Miles | Re: TS1000 -> TS1500 Conversion Project |
 | [5675](https://ts2068.groups.io/g/main/message/5675) | Tue, 16 Jan 2024 | Ryan Gray | Re: [TS2068] TS1000 -> TS1500 Conversion Project |
-| [5678](https://ts2068.groups.io/g/main/message/5678) | Tue, 16 Jan 2024 | andy@gilabroadband.com | Re: TS1000 -> TS1500 Conversion Project |
+| [5678](https://ts2068.groups.io/g/main/message/5678) | Tue, 16 Jan 2024 | andy | Re: TS1000 -> TS1500 Conversion Project |
 | [5679](https://ts2068.groups.io/g/main/message/5679) | Wed, 17 Jan 2024 | Carl Miles | Re: [TS2068] TS1000 -> TS1500 Conversion Project |
 | [5680](https://ts2068.groups.io/g/main/message/5680) | Wed, 17 Jan 2024 | Carl Miles | Re: [TS2068] TS1000 -> TS1500 Conversion Project |
 | [5683](https://ts2068.groups.io/g/main/message/5683) | Wed, 17 Jan 2024 | Ryan Gray | Re: [TS2068] TS1000 -> TS1500 Conversion Project |
@@ -34,7 +34,7 @@
 | [6141](https://ts2068.groups.io/g/main/message/6141) | Thu, 22 Feb 2024 | Carl Miles | Re: [TS2068] TS1000 -> TS1500 Conversion Project 📎1 |
 | [6142](https://ts2068.groups.io/g/main/message/6142) | Thu, 22 Feb 2024 | Carl Miles | Re: [TS2068] TS1000 -> TS1500 Conversion Project 📎5 |
 | [6144](https://ts2068.groups.io/g/main/message/6144) | Thu, 22 Feb 2024 | Carl Miles | Re: [TS2068] TS1000 -> TS1500 Conversion Project 📎6 |
-| [6145](https://ts2068.groups.io/g/main/message/6145) | Wed, 21 Feb 2024 | andy@gilabroadband.com | Re: TS1000 -> TS1500 Conversion Project |
+| [6145](https://ts2068.groups.io/g/main/message/6145) | Wed, 21 Feb 2024 | andy | Re: TS1000 -> TS1500 Conversion Project |
 | [6146](https://ts2068.groups.io/g/main/message/6146) | Wed, 21 Feb 2024 | Ryan Gray | Re: [TS2068] TS1000 -> TS1500 Conversion Project |
 | [6148](https://ts2068.groups.io/g/main/message/6148) | Thu, 22 Feb 2024 | Carl Miles | Re: [TS2068] TS1000 -> TS1500 Conversion Project |
 | [6151](https://ts2068.groups.io/g/main/message/6151) | Thu, 22 Feb 2024 | Carl Miles | Re: [TS2068] TS1000 -> TS1500 Conversion Project 📎2 |
