@@ -1,66 +1,62 @@
 # Keeping the archive current
 
-The archive regenerates from the canonical data in `data/` (no longer from the 4 GB mbox —
-that was only the original bulk import). Going forward, new list messages are ingested from
-your Gmail, threaded in, and republished automatically.
+The archive regenerates from canonical data in `data/` (the 4 GB mbox was only the
+original import). Updates are **incremental** and run **locally** on a weekly schedule.
 
-## Weekly job (automated — GitHub Action)
+## How state is tracked (the meta index)
 
-`.github/workflows/weekly-update.yml` runs **Saturdays at 09:30 UTC** (≈ 4:30 AM EST / 5:30 AM
-EDT — GitHub cron is UTC and ignores DST) and also has a manual "Run workflow" button. Each run:
+`data/topic_index.json` is the authoritative record of AI processing, keyed by each
+thread's **`first_num`** (its first message's groups.io number — stable, unlike a thread's
+position). For every thread it stores its topics, interest score, blurb, mid-thread anchors,
+and the message count when it was last classified. Because it keys on `first_num`, it survives
+`threads.json` being re-sorted on every rebuild (an earlier tid/position-based scheme silently
+mis-aligned tags whenever a new thread arrived — fixed by this index).
 
-1. **Fetch** (`build/fetch_imap.py`) — IMAP, read-only, pulls every message in the `TS2068List`
-   Gmail label into `data/incoming/*.eml`. It does not mark read or delete; you flush the label.
-2. **Ingest** (`build/ingest_emails.py`) — for each message it:
-   - keeps only genuine list posts (To `main@ts2068.groups.io`, From `…@groups.io`, not `noreply@`),
-     so subscriber/admin notices are dropped;
-   - reads the **exact** message number from the footer permalink (`View/Reply Online (#N)`);
-   - **strips the groups.io footer** (it contains your email + a personal unsubscribe token);
-   - **dedups by RFC Message-ID and by number** (so leftover/re-fetched mail is never double-added);
-   - restores the sender's name from `data/sender_names.json` (delivered mail rewrites From to
-     `local=domain@groups.io` and drops the display name);
-   - appends to `data/messages.jsonl`.
-3. **Rebuild** `threads.py` → `site.py` → `apply_topics.py` (threads re-link via `References` +
-   subject, so replies attach to historical threads).
-4. **Commit** the updated data/docs to `main` and **deploy** to GitHub Pages.
-5. If no new messages: it stops before commit/deploy (no empty publishes).
+This is what makes **net-new** processing possible: a thread needs (re)classification only if
+its `first_num` is absent from the index (new) or its message count changed (grown). Everything
+else is left untouched.
 
-### One-time setup (required before it works)
-1. **Gmail:** enable IMAP (Gmail → Settings → Forwarding and POP/IMAP) and create an **App
-   Password** (Google Account → Security → App passwords). You already have the `TS2068List` filter.
-2. **Repo secrets** (Settings → Secrets and variables → Actions → New repository secret):
-   - `GMAIL_USER` = `factus10@gmail.com`
-   - `GMAIL_APP_PASSWORD` = the 16-char app password
-3. Test it: Actions tab → "Weekly archive update" → **Run workflow**.
+## Weekly local job (launchd)
 
-### Manual / local run (optional)
-```bash
-GMAIL_USER=… GMAIL_APP_PASSWORD=… python3 build/fetch_imap.py
-python3 build/ingest_emails.py            # add --dry-run to preview
-python3 build/threads.py && python3 build/site.py && python3 build/apply_topics.py
-.venv/bin/mkdocs gh-deploy --force
-```
+`build/refresh_local.sh`, scheduled by `deploy/com.timexsinclair.archive.refresh.plist`
+(**Saturday 4:30 AM local time** — launchd honors the clock/DST, unlike cron). Each run:
+
+1. `git pull`, then `build/fetch_imap.py` (IMAP read-only) pulls the `TS2068List` label into
+   `data/incoming/`, and `build/ingest_emails.py` appends genuine new posts (footer number,
+   footer stripped, dedup by Message-ID + number, sender name recovered).
+2. If no new messages → exits. Otherwise rebuilds `threads.json` + the scaffold.
+3. `build/find_new.py` lists only the new/changed threads.
+4. **Net-new AI** (skipped if none): a short `claude -p` call classifies just those threads →
+   `build/merge_netnew.py` folds them into `topic_index.json` and reports the **affected topics**;
+   a second `claude -p` call re-summarizes only those topics. (Tiny — usually 1–3 threads, a few topics.)
+5. `build/apply_topics.py` rebuilds topic pages + Highlights, `mkdocs gh-deploy` publishes,
+   and the updated data/docs are committed to `main`.
+
+### One-time setup
+1. **Secrets:** `cp .env.local.example .env.local` and fill in your Gmail **App Password**
+   (Google Account → Security → App passwords; enable IMAP in Gmail settings). `.env.local` is gitignored.
+2. **Install the schedule:**
+   ```bash
+   cp deploy/com.timexsinclair.archive.refresh.plist ~/Library/LaunchAgents/
+   launchctl load ~/Library/LaunchAgents/com.timexsinclair.archive.refresh.plist
+   ```
+3. **Test it now:** `bash build/refresh_local.sh` (or `launchctl start com.timexsinclair.archive.refresh`).
+   Watch `data/refresh.log`. Requires the `claude` CLI on PATH and the `.venv`.
+
+> The Mac must be awake at the scheduled time; launchd runs a missed job at next wake.
+
+## Fallbacks / other pieces
+- **`.github/workflows/weekly-update.yml`** — kept as a **manual** cloud fallback (Run workflow
+  button) that does mechanical ingest only (no AI). Its scheduled trigger is disabled so it
+  doesn't double-process with the local job. Needs the `GMAIL_USER`/`GMAIL_APP_PASSWORD` repo secrets.
+- The remote Claude routine `trig_01BuHe133cMxbDStbMoM9auh` is **disabled** (superseded by the local job).
+- A full re-classification (rarely needed) is still available via `build/make_batches_drift.py` +
+  `build/workflows/monthly-refresh.js`.
 
 ## Attachments
-
-Hosting on archive.org is no longer available, so the wiki **links attachments to the original
-groups.io message** (members view/download them there). New attachments need no upload step — they
-already live on groups.io. Historical attachment files remain backed up locally in `attachments/`.
-
-## Monthly: refresh the AI topic pages
-
-The weekly job keeps the **thread index, search, links, and tagging** current but does not re-run
-the AI (classification + summaries) — that needs a Claude session, not a plain Action. About once a
-month, run the topic refresh from Claude:
-
-1. `python3 build/make_batches_drift.py` (rebuilds batches for ≥6-msg threads)
-2. run the **drift-reclassify** workflow, then the **resummarize** workflow (see the saved workflow
-   scripts), which refresh `data/cls2/` and `data/sum/`
-3. `python3 build/apply_topics.py && .venv/bin/mkdocs gh-deploy --force`
-
-(Or ask Claude to "run the monthly topic refresh.")
+Linked to the original groups.io message (members view/download there); not re-hosted.
 
 ## Notes
-- Keep `messages.mbox` backed up locally — it's the original source and is not in git.
-- `data/messages.jsonl` is now committed and canonical; the job appends to it.
-- Dedup means your manual-flush timing is safe: anything left in the label is skipped if already ingested.
+- Keep `messages.mbox` backed up locally — original source, not in git.
+- `data/messages.jsonl` (full bodies) is committed to the **private** repo and is canonical.
+- Dedup by Message-ID + number means your manual label-flushing timing is safe.

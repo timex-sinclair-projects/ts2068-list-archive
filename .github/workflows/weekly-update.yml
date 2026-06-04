@@ -1,12 +1,11 @@
 name: Weekly archive update
 
-# Saturdays at 09:30 UTC. NOTE: GitHub Actions cron is UTC and does NOT honor DST,
-# so this is 4:30 AM EST (winter) / 5:30 AM EDT (summer). Close enough for a weekly
-# batch; for exact 4:30 ET year-round you'd need a launchd job on a Mac with TZ handling.
+# Primary scheduling now runs LOCALLY via launchd (build/refresh_local.sh +
+# deploy/com.timexsinclair.archive.refresh.plist), which uses local time (DST-correct)
+# and does net-new incremental AI. This Action is kept as a manual cloud fallback only
+# (Run workflow button); its scheduled trigger is disabled to avoid double-processing.
 on:
-  schedule:
-    - cron: "30 9 * * 6"
-  workflow_dispatch: {}        # allows manual "Run workflow" from the Actions tab
+  workflow_dispatch: {}        # manual cloud fallback (mechanical ingest only — no AI)
 
 permissions:
   contents: write              # commit updated data to main + push gh-pages

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- launchd job: weekly local refresh of the TS2068 archive.
+     StartCalendarInterval uses LOCAL time, so 4:30 AM stays correct across DST.
+     Install:  cp deploy/com.timexsinclair.archive.refresh.plist ~/Library/LaunchAgents/
+               launchctl load ~/Library/LaunchAgents/com.timexsinclair.archive.refresh.plist
+     Run now:  launchctl start com.timexsinclair.archive.refresh
+     Logs:     /Users/david/Downloads/TS2068/main/data/refresh.log -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.timexsinclair.archive.refresh</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/david/Downloads/TS2068/main/build/refresh_local.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key><integer>6</integer>
+    <key>Hour</key><integer>4</integer>
+    <key>Minute</key><integer>30</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/david/Downloads/TS2068/main/data/refresh.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/david/Downloads/TS2068/main/data/refresh.log</string>
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>
