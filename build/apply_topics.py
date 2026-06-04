@@ -23,6 +23,15 @@ DOCS = os.path.join(ROOT, "docs")
 TDIR = os.path.join(DOCS, "topics")
 os.makedirs(TDIR, exist_ok=True)
 
+# Yahoo-era threads (first_num >= YAHOO_BASE) have no live per-message URL; provenance
+# is the archive.org item and the text lives on the in-wiki thread page.
+YAHOO_BASE = 1_000_000
+YAHOO_ITEM_URL = "https://archive.org/details/ts2068messages"
+def is_yahoo(num):
+    return isinstance(num, int) and num >= YAHOO_BASE
+def msg_url(num):
+    return YAHOO_ITEM_URL if is_yahoo(num) else f"https://ts2068.groups.io/g/main/message/{num}"
+
 defs = json.load(open(os.path.join(DATA, "topics_def.json")))
 meta = {d["slug"]: d for d in defs}
 order = [d["slug"] for d in defs]
@@ -68,7 +77,7 @@ def md_esc(s):
     return s.replace("|", "\\|").replace("\n", " ").strip()
 
 def has_page(t):
-    return t["count"] >= 2 or t["attachment_count"] > 0
+    return t["count"] >= 2 or t["attachment_count"] > 0 or t.get("source") == "yahoo"
 
 def thread_cell(t):
     title = md_esc(t["title"])[:80]
@@ -109,13 +118,14 @@ for slug in order:
         for k in key_threads:
             num = k.get("num")
             t = num2thread.get(num)
-            url = f"https://ts2068.groups.io/g/main/message/{num}"
+            url = msg_url(num)
             title = md_esc(mask_text(k.get("title", t["title"] if t else str(num))))
             if t and has_page(t):
                 link = f"[{title}](../threads/t/{t['slug']}.md)"
             else:
                 link = f"[{title}]({url})"
-            lines.append(f"- {link} ([#{num} on groups.io]({url})) — {md_esc(mask_text(k.get('why','')))}")
+            ext = f"[archive.org]({url})" if is_yahoo(num) else f"[#{num} on groups.io]({url})"
+            lines.append(f"- {link} ({ext}) — {md_esc(mask_text(k.get('why','')))}")
         lines.append("")
     lines.append(f"## All threads ({len(tids)})")
     lines.append("")
@@ -130,8 +140,13 @@ for slug in order:
         att = " 📎" if t["attachment_count"] else ""
         cnt = f"[{t['count']} 💬]({t['first_url']})"
         anc = anchors.get(i, {}).get(slug)
-        jump = (f" [↳ #{anc}](https://ts2068.groups.io/g/main/message/{anc})"
-                if anc and anc != t["first_num"] else "")
+        # groups.io anchors deep-link to the message; Yahoo text is on the thread page,
+        # so jump to it instead (no live per-message URL exists).
+        if anc and anc != t["first_num"]:
+            jump = (f" [↳](../threads/t/{t['slug']}.md)" if is_yahoo(anc)
+                    else f" [↳ #{anc}](https://ts2068.groups.io/g/main/message/{anc})")
+        else:
+            jump = ""
         starter = md_esc(t["participants"][0])[:24] if t["participants"] else ""
         lines.append(f"| {star}{thread_cell(t)}{jump}{att} | {cnt} | {t['end'][:10]} | {starter} |")
     with open(os.path.join(TDIR, f"{slug}.md"), "w", encoding="utf-8") as fh:
@@ -152,7 +167,7 @@ for i, t in enumerate(threads):
     for s in my:
         anc = anchors.get(i, {}).get(s)
         link = f"[{meta[s]['title']}](../../topics/{s}.md)"
-        if anc and anc != t["first_num"]:
+        if anc and anc != t["first_num"] and not is_yahoo(anc):
             link += f" ([↳ #{anc}](https://ts2068.groups.io/g/main/message/{anc}))"
         parts.append(link)
     with open(fp, "a", encoding="utf-8") as fh:

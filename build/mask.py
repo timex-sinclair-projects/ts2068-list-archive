@@ -11,11 +11,20 @@ import email.utils
 
 EMAIL = re.compile(r'[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}')
 
+# An address can be split by a quoted-printable soft line break (a "=" at end of line)
+# in archived mail, e.g.  "nf6x=\n@nf6x.net" / "user@ya=\nhoo.com".  A plain EMAIL match
+# would miss those and leak a reconstructable address, so allow an optional "=<newline>"
+# between any two address characters. Still requires the @domain.tld shape (won't hit code).
+_SB = r'(?:=\r?\n)?'
+SOFTBREAK_EMAIL = re.compile(
+    r'[A-Za-z0-9._%+\-]+' + _SB + r'[A-Za-z0-9._%+\-]*@'
+    r'[A-Za-z0-9.\-]*' + _SB + r'[A-Za-z0-9.\-]+\.[A-Za-z]{2,}')
+
 
 def mask_text(s):
     if not s:
         return s
-    return EMAIL.sub('[email]', s)
+    return SOFTBREAK_EMAIL.sub('[email]', s)
 
 
 def mask_name(s):

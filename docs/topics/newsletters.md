@@ -2,34 +2,35 @@
 
 *User-group newsletters and periodicals — SYNC, Time Designs, SINCUS, scanning/OCR, magazine archives.*
 
-**152 threads · 1367 messages · 2021-05-11 → 2026-06-02**
+**190 threads · 1560 messages · 2002-05-13 → 2026-06-02**
 
-The group functions, in large part, as an active newsletter-preservation operation, and David Anderson is its engine: he repeatedly scans, OCRs, and uploads user-group newsletters and Timex documentation to archive.org, then announces each batch to the list. Over time the group assembled an enormous run of 1980s/90s club newsletters — CATS, Nite-Times News (Chicago), Sinc-Link (Toronto), SMUG Bytes (Milwaukee), SyncWare News, Time Designs, The Plotter, ISTUG, OHTSUG (Ottawa-Hull), and many more — organized via timexsinclair.com's periodicals bibliography. A recurring practical point is that in the 80s clubs routinely mailed their newsletters to each other for information sharing, which is why donated personal collections fill so many gaps. The standing consensus: if you have anything not already on the list, get it online, and OCR (even imperfect) is worth doing so the text is searchable.
+Preserving the user-group newsletter trail has been a continuous project across both eras of this list, but the scale and tooling have shifted dramatically. The earliest groundwork on the Yahoo side came from David Solly ("Zabad"), who in 2008 announced he had scanned his hard-copy collection of Timex/Sinclair newsletters to PDF and was both giving the originals away and mailing CD-ROMs of the scans to anyone who would host them. That same era's hardware-from-newsletters thinking also showed up in 2015, when Al Hartman went after a Zebra OS-64 cartridge on eBay specifically to harvest its design so that Mark could lay out a reusable board for OS-64, Spectrum-emulator, and 2068-cartridge re-creations — a pattern (read the old magazine, then rebuild the thing) that defines a lot of what the group does today.
 
-The richest material arrived as physical donations that the list then digitized. Jack Boatwright shipped roughly 80 lbs of newsletters (the postman could barely lift them), prompting the group to chip in for shipping and David to invest in a sheet-fed scanner; Timex programmer Lon Hildreth loaned David a box of preserved internal Timex documents (TS2060/2065/2070 microdrive specs, bank-switching chip specs), which David scanned and personally returned; and Tim Swenson distilled list knowledge into a 21-page "History of the Timex Computer Corporation." Beyond passive archiving, the newsletters are mined as a live reference — ROM-call articles in SyncWare News, Christmas type-in programs from The Plotter, the Larken RAMdisk articles David compiled, and Carol Corcoran's 64-column program — with members typing the listings back in on real or emulated hardware to verify they still run.
+The groups.io era turned that one-person effort into a steady pipeline. David Anderson has been scanning and uploading whole runs to archive.org — OHTSUG, ISTUG, SMUG Bytes, The Plotter, Time Designs, SyncWare News, CATS, Nite-Times News, TS Horizons, ZXzine — often OCR'd, and frequently with the contributor still on the list to comment on their own old articles. Two landmark donations anchor the recent work: Jack Boatwright's roughly 80-pound box of newsletters ("the postman really struggled with them") arriving in 2022, and Lon Hildreth lending the boxed-up TENET / TS2060 / bank-switching / Application Development Library documents from inside Timex in 2023, which the group treats as primary-source material rather than reminiscence.
 
-Alongside the historical newsletters, the group sustains its own modern publishing: Tim Swenson's ZXzine reaches issue #10, and members read and review each issue together (the #10 thread famously spun off a running deadpan in-joke about "Auto Analyzer" scholarship). Threads about how 80s editors actually produced newsletters surface real techniques: Chris Nystrom built a feature into his Text Editor 2000 (TE2000) to print 80-column articles on the narrow TS 2040 printer by printing the left and right halves separately and taping them together. The group also documents the people behind the newsletters — e.g. Bob Swoger of the Chicago Area Timex Users Group and Nite-Times News, whose passing the list noted, and Willie Jones of the Indiana group (ISTUG) and its recovered BBS.
+The newsletters aren't just archived — they get used. Warren Fricke's "Obstacle Run" from Time Designs Vol 2 No 1 was retyped via zmakebas and debugged in the thread; Tim Swenson's QL Core War from CATS v6 n12 (1989) was rediscovered and then re-implemented in Sinclair BASIC by Eduardo Fuentes with a Redcode-94 update; Richard Booth's 1985 "Applied Sinclair" book was typed in fresh because the cassette is lost; Carol Corcoran's first 64-column listing was identified as the precursor to the OS-64 cartridge and the Portuguese "basic 64"; and the Larken RamDisk reverse-engineering project leans on schematics and articles only the newsletter scans preserve. Adam Trionfo's biographical digs — "Who is Bob Swoger?" (Chicago Area Timex Users Group, Nite-Times News editor, SNUG founder), the New Mexico Timex companies trail out of a SyncWare News pointer, and the Bill Miller collection — are essentially newsletter-driven oral history.
 
-Many of this topic's threads drifted in from elsewhere: an eBay-style "computers in need of a home" post about the late Bill Miller's Bay Area collection turned into Tim Swenson writing up Bill's biography for the website and a wider reflection on tracking down surviving members; a "why people stuck with Timex so long" reflection (seeded by David's Computer Shopper scans) folded in Chris Nystrom's TS 2040 newsletter-printing trick; and several document-upload threads slid into deep technical reverse-engineering (OS-64 memory maps, ROM routines). The perennial open thread is simply how to read so many newsletters without being overwhelmed — Adam Trionfo repeatedly frames the archive as a wonderful but daunting to-read pile — alongside the ongoing hunt for missing issues and for old-timers to interview before the knowledge is lost.
+A throughline worth noting is that the group has also been documenting *how* the old newsletters were made: Chris Nystrom describes building column-printing and split-page-taping features into his TE2000 text editor specifically so the Abilene TX group could push a full-page newsletter through a 2040 thermal printer, and that same TE2000 work later got picked up by the Dallas/Ft. Worth group and TS Horizons. So newsletters here serve three roles at once — they're the artifact being preserved, the source code (literally) for current type-ins and hardware rebuilds, and the record of how the community used to talk to itself before this list existed.
 
 ## Key threads
 
-- [Huge Thank You to Jack Boatwright and Whiz Kids](../threads/t/huge-thank-you-to-jack-boatwright-and-whiz-kids-1619.md) ([#1619 on groups.io](https://ts2068.groups.io/g/main/message/1619)) — The signature donation thread: ~80 lbs of mailed-exchange club newsletters arrive and the group organizes scanning plus shipping reimbursement to get them online.
-- [Timex Newsletter Achiving](https://ts2068.groups.io/g/main/message/1370) ([#1370 on groups.io](https://ts2068.groups.io/g/main/message/1370)) — David's running list of which periodicals (CATS, Nite-Times, Sinc-Link, etc.) are already archived plus the call for missing issues — the topic's organizing hub.
-- [You must see this](../threads/t/you-must-see-this-4465.md) ([#4465 on groups.io](https://ts2068.groups.io/g/main/message/4465)) — Timex programmer Lon Hildreth loans his preserved box of internal Timex documents (TS2060/2070 specs) for scanning — a rare primary-source archiving coup.
-- [Even more newsletters, featuring Willie Jones!](../threads/t/timex-digitizer-was-even-more-newsletters-featuring-willie-j-1654.md) ([#1654 on groups.io](https://ts2068.groups.io/g/main/message/1654)) — Showcases scanning/OCR of ISTUG and SMUG newsletters and the digitized-member-photos angle before drifting into reverse-engineering the Timex Digitizer.
-- [Zxzine #10 is available](https://ts2068.groups.io/g/main/message/5652) ([#5652 on groups.io](https://ts2068.groups.io/g/main/message/5652)) — The group's own modern zine: Tim Swenson's ZXzine #10 announced and reviewed collectively, showing newsletter culture continuing into the present.
-- [Timex One-Shot "Newsletter" Page?](https://ts2068.groups.io/g/main/message/3524) ([#3524 on groups.io](https://ts2068.groups.io/g/main/message/3524)) — Practical 80s-editor know-how: Chris Nystrom's TE2000 trick for printing full-page newsletters on the narrow TS 2040 by printing halves and taping them.
-- [New Timex documents uploaded](../threads/t/64-column-mode-support-from-t-s-basic-was-new-timex-document-4481.md) ([#4481 on groups.io](https://ts2068.groups.io/g/main/message/4481)) — David uploads internal Timex spec documents (bank-switching, 2060 spec) that become a roadmap for hardware designers and feed later OS-64 memory-map work.
-- [Who is Bob Swoger?](https://ts2068.groups.io/g/main/message/2198) ([#2198 on groups.io](https://ts2068.groups.io/g/main/message/2198)) — Documents a key newsletter figure — Bob Swoger of the Chicago group's Nite-Times News and BBS — the kind of person-history the archive preserves.
+- [Old newsletters to give away](../threads/t/old-newsletters-to-give-away-1001879.md) ([archive.org](https://archive.org/details/ts2068messages)) — Yahoo-era root of the preservation effort: David Solly (Zabad) scans his Timex/Sinclair newsletter hoard to PDF in 2008, gives originals away, and mails CD-ROMs to anyone who'll host them — the first wave that the current archive.org work builds on.
+- [Zebra OS-64 Cartridge on Ebay...](../threads/t/zebra-os-64-cartridge-on-ebay-1003676.md) ([archive.org](https://archive.org/details/ts2068messages)) — 2015 Yahoo-era thread where Al Hartman buys an OS-64 cart to dissect for new blank boards (OS-64, Spectrum emulator, 2068 cartridges) — the early version of the read-the-old-docs-then-rebuild-it pattern that drives current TENET / OS-64 work.
+- [New books and newsletter uploaded to archive.org](../threads/t/local-timex-users-was-i-have-unscanned-timex-sinclair-books-87.md) ([#87 on groups.io](https://ts2068.groups.io/g/main/message/87)) — Kicks off the recent-era archive.org pipeline (OHTSUG newsletter + Hartnell books) and folds into a long-running discussion about which Timex/Sinclair books are still unscanned and how to fill the gaps.
+- [Huge Thank You to Jack Boatwright and Whiz Kids](../threads/t/huge-thank-you-to-jack-boatwright-and-whiz-kids-1619.md) ([#1619 on groups.io](https://ts2068.groups.io/g/main/message/1619)) — Jack Boatwright ships ~80 pounds of user-group newsletters (his own subscriptions plus the inter-group exchange piles) to David Anderson in 2022 — the single biggest input into the current scanning queue, and the group organizes a Paypal pool to cover his shipping.
+- [Even more newsletters, featuring Willie Jones!](../threads/t/timex-digitizer-was-even-more-newsletters-featuring-willie-j-1654.md) ([#1654 on groups.io](https://ts2068.groups.io/g/main/message/1654)) — ISTUG newsletter run goes up on archive.org and triggers a whole side-project: SMUG Bytes documents the group's Timex Digitizer, which the list then reverse-engineers into a modern PCB — newsletters as active engineering spec, not just memorabilia.
+- [New Timex documents uploaded (TENET / bank-switching / 2060 spec)](../threads/t/64-column-mode-support-from-t-s-basic-was-new-timex-document-4481.md) ([#4481 on groups.io](https://ts2068.groups.io/g/main/message/4481)) — Lon Hildreth, a former Timex programmer, lends his preserved internal Timex docs (Application Development Library, Bank Switching Controller spec, 2060 material); LOAD ZX Museum's TENET team joins in — the most important primary-source drop on the list since the Yahoo era.
+- [Who is Bob Swoger?](../threads/t/who-is-bob-swoger-2197.md) ([#2197 on groups.io](https://ts2068.groups.io/g/main/message/2197)) — Newsletter-driven biography: traces Bob Swoger through Chicago Area Timex Users Group, Nite-Times News, the PDP-11/23 BBS he wrote from scratch, and the founding of SNUG — exactly the kind of person-history the preserved newsletters make recoverable.
+- [Timex One-Shot "Newsletter" Page?](../threads/t/timex-one-shot-newsletter-page-3508.md) ([#3508 on groups.io](https://ts2068.groups.io/g/main/message/3508)) — Self-reflective thread on how the old newsletters were actually produced: Chris Nystrom explains how he built column-printing and split-page-taping into TE2000 to push full-page layouts through a 2040 printer for the Abilene TX group, later picked up by Dallas/Ft. Worth and TS Horizons.
 
-## All threads (152)
+## All threads (190)
 
 ↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.
 
 | Thread | Msgs | Activity | Started by |
 |--------|------|----------|-----------|
 | ⭐ [Bill Miller Collection](../threads/t/bill-miller-collection-4564.md) [↳ #5630](https://ts2068.groups.io/g/main/message/5630) 📎 | [169 💬](https://ts2068.groups.io/g/main/message/4564) | 2024-01-13 | Timothy Swenson |
+| ⭐ [Zebra OS-64 Cartridge on Ebay...](../threads/t/zebra-os-64-cartridge-on-ebay-1003676.md) [↳](../threads/t/zebra-os-64-cartridge-on-ebay-1003676.md) 📎 | [59 💬](https://archive.org/details/ts2068messages) | 2015-10-07 | Mark J. Blair |
 | ⭐ [Local Timex Users; was: I Have Unscanned Timex/Sinclair Books](../threads/t/local-timex-users-was-i-have-unscanned-timex-sinclair-books-87.md) [↳ #98](https://ts2068.groups.io/g/main/message/98) 📎 | [56 💬](https://ts2068.groups.io/g/main/message/87) | 2022-06-07 | Adam Trionfo |
 | ⭐ ["64 Column Mode Support" from T/S BASIC; was: New Timex documents uploaded](../threads/t/64-column-mode-support-from-t-s-basic-was-new-timex-document-4481.md) 📎 | [49 💬](https://ts2068.groups.io/g/main/message/4481) | 2023-11-30 | Adam Trionfo |
 | ⭐ [Timex Digitizer was: Even more newsletters, featuring Willie Jones!](../threads/t/timex-digitizer-was-even-more-newsletters-featuring-willie-j-1654.md) 📎 | [45 💬](https://ts2068.groups.io/g/main/message/1654) | 2022-07-20 | David Anderson |
@@ -47,6 +48,7 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | ⭐ ["Bubbles" T/S 2068 BASIC Program; was: TS Online User Group Meeting Sunday Decem](../threads/t/bubbles-t-s-2068-basic-program-was-ts-online-user-group-meet-8837.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/8837) | 2025-12-29 | Adam Trionfo |
 | ⭐ [The Timex/Sinclair 1000 Merchandising Display](../threads/t/the-timex-sinclair-1000-merchandising-display-7942.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/7942) | 2025-04-18 | Adam Trionfo |
 | ⭐ ["Machine Code Graphics Loop" by Bernard Bush](../threads/t/machine-code-graphics-loop-by-bernard-bush-1522.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/1522) | 2022-05-31 | Adam Trionfo |
+| ⭐ [ZX Appeal newsletters - scanned](../threads/t/zx-appeal-newsletters-scanned-1002531.md) | [9 💬](https://archive.org/details/ts2068messages) | 2010-03-03 | zxbruno |
 | ⭐ [ZXzine Issue #11 Timer in Assembly question](../threads/t/zxzine-issue-11-timer-in-assembly-question-7612.md) | [9 💬](https://ts2068.groups.io/g/main/message/7612) | 2025-01-27 | qwertyfan2000 |
 | ⭐ [Timex Sinclair PROM Burner](../threads/t/timex-sinclair-prom-burner-6089.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/6089) | 2024-02-21 | andy |
 | ⭐ [Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting Mon](../threads/t/clark-calkins-cp-m-like-os-was-updated-timex-sinclair-user-g-3949.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/3949) | 2023-07-03 | Adam Trionfo |
@@ -55,9 +57,14 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | ⭐ [Do T/S 2068-Exclusive Type-In Games Exist? ;was: "Sorting TimexSinclair.com Prog](../threads/t/do-t-s-2068-exclusive-type-in-games-exist-was-sorting-timexs-7072.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7072) | 2024-09-27 | Adam Trionfo |
 | ⭐ [High resolution scans of SYNC available](../threads/t/high-resolution-scans-of-sync-available-8858.md) | [7 💬](https://ts2068.groups.io/g/main/message/8858) | 2025-12-29 | David Anderson |
 | ⭐ [ZX81 Floating Point Calculator](../threads/t/zx81-floating-point-calculator-1835.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1835) | 2022-08-11 | Ryan Gray |
+| ⭐ [Timex literature and software preservation project?](../threads/t/timex-literature-and-software-preservation-project-1001353.md) | [7 💬](https://archive.org/details/ts2068messages) | 2007-08-31 | zxbruno |
+| ⭐ [Help needed to prepare JPGs before creating PDFs](../threads/t/help-needed-to-prepare-jpgs-before-creating-pdfs-1002497.md) | [6 💬](https://archive.org/details/ts2068messages) | 2009-11-11 | zxbruno |
+| ⭐ [Digitizing T/S 2068 & ZX Spectrum Documentation](../threads/t/digitizing-t-s-2068-zx-spectrum-documentation-1000947.md) | [6 💬](https://archive.org/details/ts2068messages) | 2006-05-04 | hatulzabad |
 | ⭐ [Lattice of Coincidence](../threads/t/lattice-of-coincidence-5847.md) | [5 💬](https://ts2068.groups.io/g/main/message/5847) | 2024-02-05 | David Anderson |
+| ⭐ [Another book being scanned](../threads/t/another-book-being-scanned-1002632.md) | [5 💬](https://archive.org/details/ts2068messages) | 2010-04-09 | zxbruno |
 | ⭐ [MTERM manuals](../threads/t/mterm-manuals-472.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/472) | 2021-12-10 | François Lanciault |
 | ⭐ [West Los Angeles ZX Computer Users Group Memo, Jan. 18, 1984](../threads/t/west-los-angeles-zx-computer-users-group-memo-jan-18-1984-201.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/201) | 2021-07-02 | Adam Trionfo |
+| ⭐ [Some issues of SyncWare News now available](../threads/t/some-issues-of-syncware-news-now-available-1003880.md) | [4 💬](https://archive.org/details/ts2068messages) | 2017-02-22 | david |
 | ⭐ [Spiders - Video Art from Synchro-Sette (Vol. 3, no. 2, Feb. 1984)](../threads/t/spiders-video-art-from-synchro-sette-vol-3-no-2-feb-1984-1566.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/1566) | 2022-06-09 | Adam Trionfo |
 | ⭐ [TS 2068 keyword reference](../threads/t/ts-2068-keyword-reference-277.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/277) | 2021-08-03 | David Anderson |
 | ⭐ [TS 2068 Schematic](../threads/t/ts-2068-schematic-6624.md) | [3 💬](https://ts2068.groups.io/g/main/message/6624) | 2024-05-30 | David Anderson |
@@ -66,11 +73,13 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | ⭐ [Timex Sinclair Winter Catalog 1983](../threads/t/timex-sinclair-winter-catalog-1983-5674.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/5674) | 2024-01-16 | andy |
 | ⭐ [Yet another Timex Sinclair newsletters](../threads/t/yet-another-timex-sinclair-newsletters-1575.md) | [2 💬](https://ts2068.groups.io/g/main/message/1575) | 2022-06-10 | François Lanciault |
 | ⭐ [Scanning/uploading since late April](../threads/t/scanning-uploading-since-late-april-3657.md) | [2 💬](https://ts2068.groups.io/g/main/message/3657) | 2023-05-30 | David Anderson |
+| ⭐ [The Mystery of the Missing 253 by Wes Brzozowski](../threads/t/the-mystery-of-the-missing-253-by-wes-brzozowski-1000741.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-07-20 | Jarek Adamski |
 | ⭐ Books, magazines, newsletters, software available on Google Drive | [1 💬](https://ts2068.groups.io/g/main/message/7234) | 2024-10-19 | David Anderson |
 | [Spectrum and Times Christmas Demos](../threads/t/spectrum-and-times-christmas-demos-5237.md) [↳ #5283](https://ts2068.groups.io/g/main/message/5283) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/5237) | 2023-12-24 | Adam Trionfo |
 | [Why people stuck with their Timex computers for so long](../threads/t/why-people-stuck-with-their-timex-computers-for-so-long-8924.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/8924) | 2026-01-21 | Adam Trionfo |
 | [Spectrum Next Availability?](../threads/t/spectrum-next-availability-8764.md) [↳ #8783](https://ts2068.groups.io/g/main/message/8783) 📎 | [22 💬](https://ts2068.groups.io/g/main/message/8764) | 2026-01-11 | Adam Trionfo |
 | [Spectrum Next 2.0](../threads/t/spectrum-next-2-0-5764.md) [↳ #5783](https://ts2068.groups.io/g/main/message/5783) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/5764) | 2024-02-12 | Greg Skuza |
+| [Old newsletters to give away](../threads/t/old-newsletters-to-give-away-1001879.md) | [17 💬](https://archive.org/details/ts2068messages) | 2008-08-13 | Don Dindang |
 | [Timex One-Shot "Newsletter" Page?](../threads/t/timex-one-shot-newsletter-page-3508.md) 📎 | [17 💬](https://ts2068.groups.io/g/main/message/3508) | 2023-05-16 | Adam Trionfo |
 | [Huge Thank You to Jack Boatwright and Whiz Kids](../threads/t/huge-thank-you-to-jack-boatwright-and-whiz-kids-1619.md) | [16 💬](https://ts2068.groups.io/g/main/message/1619) | 2022-07-22 | Jack Boatwright |
 | [Zxzine #10 is available](../threads/t/zxzine-10-is-available-5576.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/5576) | 2024-01-17 | Adam Trionfo |
@@ -78,6 +87,7 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | [Potential source for the TS2068 SCLD Chip?](../threads/t/potential-source-for-the-ts2068-scld-chip-5478.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/5478) | 2024-01-05 | David Anderson |
 | ["2068 Buggy Software" Archived](../threads/t/2068-buggy-software-archived-1573.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/1573) | 2022-06-10 | Adam Trionfo |
 | [Cambridge Z88](../threads/t/cambridge-z88-7166.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/7166) | 2024-10-12 | Greg Skuza |
+| ["The Plotter" Newsletter Available](../threads/t/the-plotter-newsletter-available-1000362.md) | [13 💬](https://archive.org/details/ts2068messages) | 2004-06-20 | Jack Boatwright |
 | [It Arrives!!! Cry for Joy! Ring the Bells!](../threads/t/it-arrives-cry-for-joy-ring-the-bells-7537.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/7537) | 2025-01-21 | Floppy Days Podcast - Ra |
 | [On Typing In BASIC Games; was: 64 Column BASIC routines - TAP format - Update 1 ](../threads/t/on-typing-in-basic-games-was-64-column-basic-routines-tap-fo-2416.md) [↳ #2426](https://ts2068.groups.io/g/main/message/2426) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/2416) | 2022-12-08 | David Anderson |
 | [1983 and naming](../threads/t/1983-and-naming-4791.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/4791) | 2023-11-13 | Adam Trionfo |
@@ -92,6 +102,7 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | [VCFSW - Timex/Sinclair documentation and hardware](../threads/t/vcfsw-timex-sinclair-documentation-and-hardware-9441.md) | [10 💬](https://ts2068.groups.io/g/main/message/9441) | 2026-06-02 | David Anderson |
 | [Timex Sinclair Online User Group Meeting Sunday, May 19](../threads/t/timex-sinclair-online-user-group-meeting-sunday-may-19-6558.md) | [10 💬](https://ts2068.groups.io/g/main/message/6558) | 2024-05-15 | David Anderson |
 | [Mourning the "Death" of Timex Computers - February 22, 1984](../threads/t/mourning-the-death-of-timex-computers-february-22-1984-9016.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/9016) | 2026-02-05 | Adam Trionfo |
+| [Final edition of ZQA!](../threads/t/final-edition-of-zqa-1000210.md) | [9 💬](https://archive.org/details/ts2068messages) | 2003-05-07 | Abed Kahale |
 | [Next ZXzine](../threads/t/next-zxzine-8118.md) | [9 💬](https://ts2068.groups.io/g/main/message/8118) | 2025-06-01 | Timothy Swenson |
 | [Ham radio](../threads/t/ham-radio-2549.md) | [8 💬](https://ts2068.groups.io/g/main/message/2549) | 2022-12-28 | Adam Trionfo |
 | [Reminder: Timex/Sinclair Online User Group Meeting Monday Jan 1](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-jan-5378.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/5378) | 2024-01-01 | David Anderson |
@@ -101,6 +112,7 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | [BEFORE I SCAN](../threads/t/before-i-scan-7280.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7280) | 2024-11-08 | Paul Holmgren |
 | [Looking for 2068 Escape (game)](../threads/t/looking-for-2068-escape-game-28.md) [↳ #34](https://ts2068.groups.io/g/main/message/34) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/28) | 2021-05-11 | mr.ratwell |
 | [Looking for a user's group](../threads/t/looking-for-a-user-s-group-6415.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6415) | 2024-04-05 | kurth |
+| [New Timex Interview](../threads/t/new-timex-interview-1002733.md) | [7 💬](https://archive.org/details/ts2068messages) | 2010-08-17 | cheveron |
 | [Timex Computer Club card!](../threads/t/timex-computer-club-card-5187.md) [↳ #5188](https://ts2068.groups.io/g/main/message/5188) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/5187) | 2023-12-11 | David Anderson |
 | [The Spectrum in the US](../threads/t/the-spectrum-in-the-us-5020.md) | [6 💬](https://ts2068.groups.io/g/main/message/5020) | 2023-11-29 | Ryan Gray |
 | [PG Offline Export Options](../threads/t/pg-offline-export-options-1106.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1106) | 2022-03-29 | Adam Trionfo |
@@ -110,24 +122,33 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | [The horror, the horror](../threads/t/the-horror-the-horror-1872.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/1872) | 2022-08-19 | David Anderson |
 | [COMPUTE!’s Gazette](../threads/t/compute-s-gazette-8208.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/8208) | 2025-06-13 | David Anderson |
 | [Flyer/brochure for VCF Midwest](../threads/t/flyer-brochure-for-vcf-midwest-7983.md) | [5 💬](https://ts2068.groups.io/g/main/message/7983) | 2025-05-02 | David Anderson |
+| [Started scanning another TS book](../threads/t/started-scanning-another-ts-book-1001770.md) | [5 💬](https://archive.org/details/ts2068messages) | 2008-03-19 | Adam Trionfo |
 | [An “art” rogram](../threads/t/an-art-rogram-765.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/765) | 2022-02-15 | Adam Trionfo |
 | [Some brochures and other nifty stuff](../threads/t/some-brochures-and-other-nifty-stuff-2846.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/2846) | 2023-02-21 | David Anderson |
 | [Infoworld 2068 Review](../threads/t/infoworld-2068-review-6075.md) | [4 💬](https://ts2068.groups.io/g/main/message/6075) | 2024-02-14 | Adam Trionfo |
 | [BBS Newsletters Archive Progress](../threads/t/bbs-newsletters-archive-progress-6027.md) | [4 💬](https://ts2068.groups.io/g/main/message/6027) | 2024-02-12 | David Anderson |
+| [Sinc-Link issues](../threads/t/sinc-link-issues-1002599.md) | [4 💬](https://archive.org/details/ts2068messages) | 2010-04-06 | icbrkr |
 | [BASIC Games; was: Re: Compute magazine](../threads/t/basic-games-was-re-compute-magazine-7954.md) | [4 💬](https://ts2068.groups.io/g/main/message/7954) | 2025-04-19 | qwertyfan2000 |
 | [User group newsletters Info sought](../threads/t/user-group-newsletters-info-sought-7711.md) | [4 💬](https://ts2068.groups.io/g/main/message/7711) | 2025-02-18 | Paul Holmgren |
 | [Keyboard Tutorial T/S 2068 Video Idea](../threads/t/keyboard-tutorial-t-s-2068-video-idea-6937.md) | [3 💬](https://ts2068.groups.io/g/main/message/6937) | 2024-08-19 | Adam Trionfo |
+| [New magazines/newsletters on archive.org](../threads/t/new-magazines-newsletters-on-archive-org-1003739.md) | [3 💬](https://archive.org/details/ts2068messages) | 2015-08-31 | david |
+| [Sudoku](../threads/t/sudoku-1000763.md) | [3 💬](https://archive.org/details/ts2068messages) | 2005-09-11 | rafael_mnrq |
+| [RETRO looking border ad](../threads/t/retro-looking-border-ad-1003592.md) | [3 💬](https://archive.org/details/ts2068messages) | 2014-07-16 | pxx1_2000_32724 |
 | ["Sinclair Survival" and ""Across the Pond" Timex Columns](../threads/t/sinclair-survival-and-across-the-pond-timex-columns-6024.md) | [3 💬](https://ts2068.groups.io/g/main/message/6024) | 2024-02-13 | Adam Trionfo |
 | [Bouncing Ball](../threads/t/bouncing-ball-1943.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/1943) | 2022-09-05 | Adam Trionfo |
 | [TS1000/ZX81 books](../threads/t/ts1000-zx81-books-1881.md) | [3 💬](https://ts2068.groups.io/g/main/message/1881) | 2022-08-26 | Ryan Gray |
+| [ZX81 NEWS MARCH 2010](../threads/t/zx81-news-march-2010-1002571.md) | [3 💬](https://archive.org/details/ts2068messages) | 2010-03-06 | Andre |
 | [Synchro-Sette Tapes?](../threads/t/synchro-sette-tapes-1565.md) | [3 💬](https://ts2068.groups.io/g/main/message/1565) | 2022-06-09 | Adam Trionfo |
 | [Timex Timeline](../threads/t/timex-timeline-4868.md) | [3 💬](https://ts2068.groups.io/g/main/message/4868) | 2023-11-18 | Ryan Gray |
+| ["Time Design" magazine?](../threads/t/time-design-magazine-1001984.md) | [3 💬](https://archive.org/details/ts2068messages) | 2008-12-04 | Peter Hoffman |
 | [National Education Corp Tech Literacy Series](../threads/t/national-education-corp-tech-literacy-series-730.md) | [3 💬](https://ts2068.groups.io/g/main/message/730) | 2022-02-08 | David Anderson |
 | [Guest Editorial from Dave Franson](../threads/t/guest-editorial-from-dave-franson-7736.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/7736) | 2025-02-10 | David Anderson |
 | [LIST user group newsletters?](../threads/t/list-user-group-newsletters-469.md) | [3 💬](https://ts2068.groups.io/g/main/message/469) | 2021-11-11 | David Anderson |
 | [Computer Shopper](../threads/t/computer-shopper-3774.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/3774) | 2023-06-11 | David Anderson |
+| [Added new scanned magazines to Archive.org](../threads/t/added-new-scanned-magazines-to-archive-org-1003847.md) | [2 💬](https://archive.org/details/ts2068messages) | 2016-02-28 | david |
 | [Choose One of Three BASIC Type-In Programs for Adam to Type into BASIC](../threads/t/choose-one-of-three-basic-type-in-programs-for-adam-to-type--2812.md) | [2 💬](https://ts2068.groups.io/g/main/message/2812) | 2023-04-11 | Adam Trionfo |
 | [Tim and Paul’s Rhode Island Road Trip](../threads/t/tim-and-paul-s-rhode-island-road-trip-3033.md) | [2 💬](https://ts2068.groups.io/g/main/message/3033) | 2023-03-25 | David Anderson |
+| [Zebra advertising](../threads/t/zebra-advertising-1003691.md) | [2 💬](https://archive.org/details/ts2068messages) | 2015-08-08 | david |
 | [Computer Shopper articles](../threads/t/computer-shopper-articles-8961.md) | [2 💬](https://ts2068.groups.io/g/main/message/8961) | 2026-01-21 | David Anderson |
 | [It is finished*](../threads/t/it-is-finished-2103.md) | [2 💬](https://ts2068.groups.io/g/main/message/2103) | 2022-10-09 | David Anderson |
 | [Romatic Robot Videoface review](../threads/t/romatic-robot-videoface-review-2059.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/2059) | 2022-10-03 | David Anderson |
@@ -136,6 +157,7 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | [118 Timex Programs on a 60-Minutes Tape?](../threads/t/118-timex-programs-on-a-60-minutes-tape-1864.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/1864) | 2022-08-17 | Adam Trionfo |
 | [Timex Computer World - Website Announcement - YouTube Video...](../threads/t/timex-computer-world-website-announcement-youtube-video-5515.md) | [2 💬](https://ts2068.groups.io/g/main/message/5515) | 2024-01-07 | Carl Miles |
 | [Library Disks for LIST User Group?](../threads/t/library-disks-for-list-user-group-1849.md) | [2 💬](https://ts2068.groups.io/g/main/message/1849) | 2022-08-08 | Adam Trionfo |
+| [Some newsletter scans](../threads/t/some-newsletter-scans-1002406.md) | [2 💬](https://archive.org/details/ts2068messages) | 2009-08-09 | zxbruno |
 | [Timex Abandons TS2000 Disk Drive; was: New Timex documents uploaded](../threads/t/timex-abandons-ts2000-disk-drive-was-new-timex-documents-upl-5011.md) | [2 💬](https://ts2068.groups.io/g/main/message/5011) | 2023-11-27 | Adam Trionfo |
 | [TS1500 features](../threads/t/ts1500-features-4869.md) | [2 💬](https://ts2068.groups.io/g/main/message/4869) | 2023-11-18 | Ryan Gray |
 | [gleanings from messing with newsletter archives](../threads/t/gleanings-from-messing-with-newsletter-archives-7682.md) | [2 💬](https://ts2068.groups.io/g/main/message/7682) | 2025-02-03 | Paul Holmgren |
@@ -148,8 +170,10 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | Some updates to TimexSinclair.com and other fun things | [1 💬](https://ts2068.groups.io/g/main/message/2373) | 2022-11-20 | David Anderson |
 | magazine Ham Radio and Timex computer content | [1 💬](https://ts2068.groups.io/g/main/message/5856) | 2024-02-03 | Paul Holmgren |
 | [Memory calculator](../threads/t/memory-calculator-1991.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/1991) | 2022-09-11 | David Anderson |
+| [Software Scans](../threads/t/software-scans-1000177.md) | [1 💬](https://archive.org/details/ts2068messages) | 2003-02-24 | jboatno41 |
 | [TS 2000 image](../threads/t/ts-2000-image-5431.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/5431) | 2024-01-02 | David Anderson |
 | Adam's T/S 2068 Blog #1: Adam's First Post (June 22, 2022) | [1 💬](https://ts2068.groups.io/g/main/message/1681) | 2022-06-26 | Adam Trionfo |
+| [YS Maga-BASIC Programs](../threads/t/ys-maga-basic-programs-1000024.md) | [1 💬](https://archive.org/details/ts2068messages) | 2002-05-13 | David Solly |
 | [40 years ago this weekend](../threads/t/40-years-ago-this-weekend-4718.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/4718) | 2023-11-05 | David Anderson |
 | Zebra Systems on TV in 1988 | [1 💬](https://ts2068.groups.io/g/main/message/724) | 2022-02-08 | Adam Trionfo |
 | My Efforts Page | [1 💬](https://ts2068.groups.io/g/main/message/4035) | 2023-07-19 | Michael A. Druckenmiller |
@@ -167,17 +191,31 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 | [Timex in Dec. 1982 Fortune Magazine?](../threads/t/timex-in-dec-1982-fortune-magazine-2856.md) | [4 💬](https://ts2068.groups.io/g/main/message/2856) | 2023-02-21 | David Anderson |
 | [Zx Zine Magazine](../threads/t/zx-zine-magazine-7586.md) | [4 💬](https://ts2068.groups.io/g/main/message/7586) | 2025-02-10 | SuperMikeNJ |
 | [Who misses ads like this one?](../threads/t/who-misses-ads-like-this-one-7043.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/7043) | 2024-09-18 | David Anderson |
+| [TIMEXsinclair Showcase](../threads/t/timexsinclair-showcase-1000198.md) 📎 | [3 💬](https://archive.org/details/ts2068messages) | 2003-03-15 | Jack |
+| [Looking for Syntax ZX80 newsletter volume 3, number 1 dated January 1982](../threads/t/looking-for-syntax-zx80-newsletter-volume-3-number-1-dated-j-1003886.md) | [2 💬](https://archive.org/details/ts2068messages) | 2016-11-06 | sarossell |
 | [8-Page Timex Brochure in Danny Ross Video?](../threads/t/8-page-timex-brochure-in-danny-ross-video-2842.md) | [2 💬](https://ts2068.groups.io/g/main/message/2842) | 2023-02-19 | Adam Trionfo |
 | [I need your help with a blog post for the TS site about VCFMW](../threads/t/i-need-your-help-with-a-blog-post-for-the-ts-site-about-vcfm-8538.md) | [2 💬](https://ts2068.groups.io/g/main/message/8538) | 2025-09-23 | David Anderson |
 | [Computes Gazzette](../threads/t/computes-gazzette-8330.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/8330) | 2025-07-21 | SuperMikeNJ |
 | [ZXzine “unboxing”](../threads/t/zxzine-unboxing-7603.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7603) | 2025-01-24 | David Anderson |
 | [SyncWare News](../threads/t/syncware-news-3609.md) | [2 💬](https://ts2068.groups.io/g/main/message/3609) | 2023-05-22 | Paul Anderson |
+| [ZX81/TS1000,  WHAT'S NEW !](../threads/t/zx81-ts1000-what-s-new-1001094.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-11-22 | zx81ab |
 | [What's New at TimexSinclair.com?](../threads/t/what-s-new-at-timexsinclair-com-3373.md) | [2 💬](https://ts2068.groups.io/g/main/message/3373) | 2023-05-03 | David Anderson |
+| [THE JANUARY ZX81 PROGRAM](../threads/t/the-january-zx81-program-1000872.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-01-02 | zx81ab |
+| [ZX81,  THE MARCH PROGRAM...](../threads/t/zx81-the-march-program-1000926.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-08 | zx81ab |
 | Digit Magazine 1984 | [1 💬](https://ts2068.groups.io/g/main/message/8891) | 2026-01-01 | Richard Rowland |
 | Timex holiday card | [1 💬](https://ts2068.groups.io/g/main/message/8849) | 2025-12-20 | larry lorenson |
 | Z-Term 64 Manual Scan? | [1 💬](https://ts2068.groups.io/g/main/message/6116) | 2024-02-20 | Adam Trionfo |
+| [New Home for SP at www.timexsinclair.org](../threads/t/new-home-for-sp-at-www-timexsinclair-org-1000280.md) | [1 💬](https://archive.org/details/ts2068messages) | 2003-10-23 | Alvin |
 | Latest newsletter available online | [1 💬](https://ts2068.groups.io/g/main/message/8549) | 2025-09-28 | David Anderson |
+| [taken Magazines & 2068 thanks Peter!](../threads/t/taken-magazines-2068-thanks-peter-1002705.md) | [1 💬](https://archive.org/details/ts2068messages) | 2010-05-29 | mwilliwood |
+| [huge lot of t/s magazines and non working 2068](../threads/t/huge-lot-of-t-s-magazines-and-non-working-2068-1002704.md) | [1 💬](https://archive.org/details/ts2068messages) | 2010-05-29 | mwilliwood |
 | ZXzine | [1 💬](https://ts2068.groups.io/g/main/message/7630) | 2025-01-27 | Richard Burt |
 | Reminder: TS Online User Group Meeting Sunday January 19 | [1 💬](https://ts2068.groups.io/g/main/message/7531) | 2025-01-15 | David Anderson |
+| [ZX81/TS1000, FEB 2007, THE NEWS](../threads/t/zx81-ts1000-feb-2007-the-news-1001228.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-02-07 | zx81ab |
 | Quantum Levels | [1 💬](https://ts2068.groups.io/g/main/message/3607) | 2023-05-22 | Paul Anderson |
 | LarKen Manual | [1 💬](https://ts2068.groups.io/g/main/message/3605) | 2023-05-22 | Paul Anderson |
+| [ZX81, OCTOBER 2006](../threads/t/zx81-october-2006-1001026.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-10-02 | zx81ab |
+| [ZX81,  the NEWS](../threads/t/zx81-the-news-1001022.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-08-29 | zx81ab |
+| [ZX81, the SEPTEMBER 2006 NEWS](../threads/t/zx81-the-september-2006-news-1001021.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-08-10 | zx81ab |
+| [JULY 2006.  ZX81 NEWS](../threads/t/july-2006-zx81-news-1000985.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-07-10 | zx81ab |
+| [ZX81 NEWS](../threads/t/zx81-news-1000981.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-06-29 | zx81ab |

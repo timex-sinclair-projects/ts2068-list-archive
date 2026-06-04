@@ -74,31 +74,39 @@ launchctl start com.timexsinclair.archive.refresh   # trigger the scheduled job 
 
 ---
 
-## NEXT TASK: integrate the older **Yahoo Groups** era
+## DONE: the older **Yahoo Groups** era is integrated (2026-06-04)
 
-The TS2068 community predates groups.io — there was a Yahoo Groups list. Yahoo Groups is gone, but its
-**mbox file(s) and attachments are on archive.org**. Goal: fold that pre-groups.io history into this
-same wiki so the archive is complete.
+The pre-groups.io **Yahoo Group** (archive.org item `ts2068messages`, 4,093 msgs 2001-09-30→2019-12-18,
+owned by david@andertone.com) is folded into the wiki. **Built + verified locally; NOT yet committed/
+deployed** — review with `.venv/bin/mkdocs serve`, then `git`-commit + `.venv/bin/mkdocs gh-deploy --force`.
 
-**Open questions to resolve first (ask David):**
-1. The archive.org item URL(s) for the Yahoo mbox + attachments.
-2. Per-message linking: Yahoo is dead, so there's no live per-message URL. Likely approach: **render
-   Yahoo-era message text directly in the wiki** (we have the mbox), with a provenance link to the
-   archive.org item; if the item exposes per-message files, deep-link `archive.org/download/<item>/<file>`.
-   (David mentioned wanting to "add an individual message archive to the existing archive.org entry" —
-   clarify whether he wants to upload a per-message index/files to that archive.org item.)
+What was built (full detail in memory `yahoo-groups-archive`):
+- **Seed:** `yahoo_messages.mbox` at repo root (24MB, gitignored as `yahoo_messages.mbox*`; = the 3 zip
+  chunks from the archive.org item concatenated). Re-fetch from the item if ever lost.
+- **`build/extract_yahoo.py`** parses it into `messages.jsonl` with `source:"yahoo"`, `num = 1,000,000 +
+  mbox_position` (stable, never collides with groups.io's 1.. numbers → `topic_index` first_num keys safe),
+  `url` = the archive.org item. It also backfills `source:"groupsio"` on existing records and re-decodes
+  **mislabeled quoted-printable** parts (raw `=3D`/`=XX`/`=<softbreak>` that both looked ugly and split
+  email addresses past the mask). `messages.jsonl` is now **13,549** (9,456 gio + 4,093 yahoo).
+- **No reliable per-message Yahoo URL** (only 6 msgs have a real number; archive.org has just 100 sparse
+  individual files). Decision: **render Yahoo message TEXT in-wiki** (masked, verbatim) with a provenance
+  link to the archive.org item.
+- **Pipeline edits:** `threads.py` (era-aware `first_url`; subject-merge keyed by `(source,subject)` so
+  generic subjects don't fuse eras), `site.py` (in-wiki Yahoo rendering, era badges, era-split thread
+  index + nav, both-era landing page), `apply_topics.py` (era-aware topic links), `mask.py`
+  (`SOFTBREAK_EMAIL` catches addresses split by a QP `=<newline>`), `topic_tids.py` (now reads the
+  authoritative `topic_index.json` — fixed a latent bug where it read stale positional `cls/cls2`).
+- **AI:** all 876 Yahoo threads classified into the 29 topics (`build/classify_bulk.sh` + `classify_one.sh`,
+  chunked `claude -p`, bounded parallel) → merged into `topic_index.json`; all 29 topics re-summarized
+  across both eras (`build/resummarize_all.sh` + `resummarize_one.sh`). 530 high-interest highlights span
+  both eras. These 4 scripts are reusable for any future bulk import/backfill.
+- **2,381 threads** (876 yahoo, 1,505 gio). Site builds clean (exit 0). **Privacy re-verified: a decisive
+  scan of built `site/` shows ZERO real email addresses** despite rendering full Yahoo bodies (every
+  harvestable addr masked; sender-self-masked `***@` and website URLs are not addresses).
 
-**Likely implementation sketch:**
-- Add a `source` field to message records (`"yahoo"` vs `"groupsio"`) and branch the `url` logic; give
-  Yahoo messages their own numbering namespace (Yahoo Groups had its own sequential msg numbers — check
-  the mbox headers, e.g. `X-Yahoo-...` / eGroups message numbers) so they don't collide with groups.io N.
-- Write `build/extract_yahoo.py` (Yahoo mbox format differs from groups.io — different headers, footers,
-  attachment encoding) to parse into the SAME `messages.jsonl` schema with `source="yahoo"`.
-- Merge: re-run `threads.py` (threads/topics will absorb the new messages; `find_new.py` + the net-new
-  AI step classify the Yahoo threads automatically). Topic pages and Highlights then span both eras.
-- Attachments: reference them on archive.org (same pattern as groups.io message links).
-- Decide how the thread index distinguishes eras (e.g., a "Yahoo era" badge / separate year buckets).
-
-Start by getting the archive.org URL and sampling the Yahoo mbox structure (headers, numbering,
-footer format, attachment encoding) before writing any parser — exactly how the groups.io mbox was
-approached.
+### Possible follow-ups (not done)
+- **Deploy** the integration (David's call — publishes Yahoo bodies publicly; masking verified).
+- The ~150 separately-uploaded Yahoo **"Files"** (PDFs/schematics/software on the same archive.org item)
+  could become a "Yahoo Files" page. Embedded mbox attachments currently just link to the archive.org item.
+- The weekly `refresh_local.sh` only ingests new groups.io mail; the Yahoo era is static/frozen (no
+  ongoing ingest needed).

@@ -20,11 +20,25 @@ DATA = os.path.join(ROOT, "data")
 DOCS = os.path.join(ROOT, "docs")
 os.makedirs(os.path.join(DOCS, "threads", "t"), exist_ok=True)
 
+# Yahoo era: pre-groups.io messages (num >= YAHOO_BASE) whose text we render in-wiki,
+# since the Yahoo Group is dead and has no live per-message URL.
+YAHOO_BASE = 1_000_000
+YAHOO_ITEM_URL = "https://archive.org/details/ts2068messages"
+
 with open(os.path.join(DATA, "threads.json"), encoding="utf-8") as f:
     threads = json.load(f)
 
 def has_page(t):
-    return t["count"] >= 2 or t["attachment_count"] > 0
+    # Yahoo threads always get a page (singletons included) so their text is readable.
+    return t["count"] >= 2 or t["attachment_count"] > 0 or t.get("source") == "yahoo"
+
+def code_block(text):
+    """Fence verbatim message text, picking a backtick run longer than any inside."""
+    n = 3
+    while "`" * n in (text or ""):
+        n += 1
+    fence = "`" * n
+    return f"{fence}text\n{text}\n{fence}"
 
 def slugify(s, n):
     s = re.sub(r'[^A-Za-z0-9]+', '-', s.lower()).strip('-')[:60]
@@ -44,12 +58,11 @@ for t in threads:
     for m in t["messages"]:
         m["from"] = mask_name(m["from"])
         m["subject"] = mask_text(m["subject"])
+        if "body" in m:                     # Yahoo messages rendered in-wiki — mask emails
+            m["body"] = mask_text(m["body"])
 
-# ---- per-thread detail pages (multi-message, or any with attachments) ----
-for t in threads:
-    if not has_page(t):
-        continue
-    p = os.path.join(DOCS, "threads", "t", t["slug"] + ".md")
+# ---- per-thread detail pages (multi-message, anything with attachments, all Yahoo) ----
+def render_groupsio_page(t):
     lines = [f"# {t['title']}", ""]
     span = f"{t['start'][:10]} → {t['end'][:10]}" if t["start"] else ""
     lines.append(f"**{t['count']} messages** · {span} · "
@@ -88,6 +101,50 @@ for t in threads:
         lines.append("")
     lines.append("> ⚠️ = groups.io message number interpolated near a deleted "
                  "message; may be off by 1–2. All others are exact.")
+    return lines
+
+def render_yahoo_page(t):
+    # Yahoo Group is offline — reproduce the message text in-wiki, with a provenance
+    # link to the archive.org item. (Numbers are archive positions, not live URLs.)
+    lines = [f"# {t['title']}", ""]
+    span = f"{t['start'][:10]} → {t['end'][:10]}" if t["start"] else ""
+    lines.append(f"**{t['count']} message{'s' if t['count'] != 1 else ''}** · {span} · "
+                 f"Yahoo Group era · [View archive on archive.org]({t['first_url']})")
+    lines.append("")
+    if t["participants"]:
+        lines.append("**Participants:** " + ", ".join(t["participants"][:25]) +
+                     (" …" if len(t["participants"]) > 25 else ""))
+        lines.append("")
+    if t["attachment_count"]:
+        lines.append(f"**Attachments in thread:** {t['attachment_count']} "
+                     f"(see the [archive.org item]({YAHOO_ITEM_URL}))")
+        lines.append("")
+    lines.append("> Preserved from the Timex/Sinclair 2068 **Yahoo Group** (2001–2019), "
+                 "which is no longer online. Text reproduced from the "
+                 f"[archive.org archive]({YAHOO_ITEM_URL}); email addresses masked.")
+    lines.append("")
+    lines.append("## Messages")
+    lines.append("")
+    for i, m in enumerate(t["messages"], start=1):
+        subj = md_escape(m["subject"]) or "(no subject)"
+        lines.append(f"### {i}. {subj}")
+        lines.append("")
+        meta = f"*{md_escape(m['from'])} · {m['date'][:22]}*"
+        if m["attachments"]:
+            names = ", ".join(md_escape(a["filename"])[:50] for a in m["attachments"])
+            meta += f" · 📎 {len(m['attachments'])}: {names}"
+        lines.append(meta)
+        lines.append("")
+        body = (m.get("body") or "").strip()
+        lines.append(code_block(body) if body else "*(no text — see archive.org)*")
+        lines.append("")
+    return lines
+
+for t in threads:
+    if not has_page(t):
+        continue
+    p = os.path.join(DOCS, "threads", "t", t["slug"] + ".md")
+    lines = render_yahoo_page(t) if t.get("source") == "yahoo" else render_groupsio_page(t)
     with open(p, "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines))
 
@@ -99,9 +156,13 @@ for t in threads:
 years = sorted((y for y in by_year if y != "undated"), reverse=True)
 for y in years:
     ts = sorted(by_year[y], key=lambda t: t["end"], reverse=True)
-    lines = [f"# Threads — {y}", "",
-             f"{len(ts)} threads with activity in {y}. "
-             f"Click a title for the full message list, or the 💬 count to open it on groups.io.",
+    yahoo_year = y.isdigit() and int(y) < 2020
+    badge = " · Yahoo Group era" if yahoo_year else ""
+    intro = (f"{len(ts)} threads with activity in {y}. "
+             + ("Click a title to read the messages (preserved here from the Yahoo Group)."
+                if yahoo_year else
+                "Click a title for the full message list, or the 💬 count to open it on groups.io."))
+    lines = [f"# Threads — {y}{badge}", "", intro,
              "", "| Thread | Msgs | Activity | Started by |",
              "|--------|------|----------|-----------|"]
     for t in ts:
@@ -120,35 +181,49 @@ for y in years:
 
 # ---- threads overview ----
 total_msgs = sum(t["count"] for t in threads)
+gio_years = [y for y in years if not (y.isdigit() and int(y) < 2020)]
+yah_years = [y for y in years if y.isdigit() and int(y) < 2020]
 ov = ["# Thread Index", "",
-      f"Every conversation on the list — **{len(threads):,} threads / "
+      f"Every conversation across both eras of the list — **{len(threads):,} threads / "
       f"{total_msgs:,} messages**. Use the search box (top right) to check whether "
-      "a subject has come up before. Browse by year below.", "",
-      "| Year | Threads |", "|------|---------|"]
-for y in years:
+      "a subject has come up before. Browse by year below.", ""]
+ov += ["## groups.io era (2020 → present)", "",
+       "Links open the original message on [ts2068.groups.io](https://ts2068.groups.io/g/main).",
+       "", "| Year | Threads |", "|------|---------|"]
+for y in gio_years:
     ov.append(f"| [{y}]({y}.md) | {len(by_year[y])} |")
+if yah_years:
+    ov += ["", "## Yahoo Group era (2001 → 2019)", "",
+           "The earlier Yahoo Group is offline; its messages are reproduced here, "
+           "preserved from the [archive.org archive](" + YAHOO_ITEM_URL + ").",
+           "", "| Year | Threads |", "|------|---------|"]
+    for y in yah_years:
+        ov.append(f"| [{y}]({y}.md) | {len(by_year[y])} |")
 with open(os.path.join(DOCS, "threads", "index.md"), "w", encoding="utf-8") as fh:
     fh.write("\n".join(ov))
 
 # ---- landing page ----
 dts = [t["end"][:10] for t in threads if t["end"]]
+att_total = sum(t["attachment_count"] for t in threads)
+n_yahoo = sum(1 for t in threads if t.get("source") == "yahoo")
 biggest = sorted(threads, key=lambda t: -t["count"])[:12]
 home = [
     "# Timex/Sinclair 2068 List Archive", "",
-    "A searchable archive of the "
-    "[TS2068 groups.io list](https://ts2068.groups.io/g/main) — so you can quickly "
-    "find out whether a topic has been discussed before, read the highlights, and "
-    "jump straight to the original messages.", "",
+    "A searchable archive of the Timex/Sinclair 2068 community mailing list across both "
+    "eras — the current [groups.io list](https://ts2068.groups.io/g/main) (2020→present) "
+    "and the earlier [Yahoo Group](" + YAHOO_ITEM_URL + ") (2001–2019), whose messages "
+    "are preserved here. Quickly find out whether a topic has come up before, read the "
+    "highlights, and jump to the original messages.", "",
     "<div class=\"grid cards\" markdown>", "",
     f"- :material-forum: **{total_msgs:,}** messages",
     f"- :material-comment-multiple: **{len(threads):,}** threads",
     f"- :material-calendar: **{min(dts)} → {max(dts)}**",
-    f"- :material-paperclip: **2,758** attachments archived", "",
+    f"- :material-history: **{n_yahoo:,}** Yahoo-era threads preserved", "",
     "</div>", "",
     "## Start here", "",
     "- **[Browse topics](topics/index.md)** — curated summaries of what the group has "
     "figured out, grouped by subject.",
-    "- **[Thread index](threads/index.md)** — every conversation, by year.",
+    "- **[Thread index](threads/index.md)** — every conversation, by year and era.",
     "- **Search** (top-right box) — the fastest way to check \"have we covered this?\"", "",
     "## Most active threads of all time", "",
     "| Thread | Messages |", "|--------|----------|"]
@@ -160,7 +235,17 @@ with open(os.path.join(DOCS, "index.md"), "w", encoding="utf-8") as fh:
     fh.write("\n".join(home))
 
 # ---- mkdocs.yml ----
-nav_years = "\n".join(f"      - '{y}': threads/{y}.md" for y in years)
+# Years grouped by era so the nav distinguishes groups.io from the preserved Yahoo Group.
+# Lines carry full indentation; they sit under "  - Thread index:" alongside Overview.
+nav_lines = []
+if yah_years:
+    nav_lines.append("      - 'groups.io era (2020 → present)':")
+    nav_lines += [f"          - '{y}': threads/{y}.md" for y in gio_years]
+    nav_lines.append("      - 'Yahoo Group era (2001 → 2019)':")
+    nav_lines += [f"          - '{y}': threads/{y}.md" for y in yah_years]
+else:
+    nav_lines += [f"      - '{y}': threads/{y}.md" for y in years]
+nav_years = "\n".join(nav_lines)
 mkdocs = f"""site_name: Timex/Sinclair 2068 List Archive
 site_description: Searchable archive of the TS2068 groups.io community list
 site_url: https://timex-sinclair-projects.github.io/ts2068-list-archive/

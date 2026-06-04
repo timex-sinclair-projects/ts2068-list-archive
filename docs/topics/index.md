@@ -4,47 +4,47 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 
 ## Machines
 
-- [TS2068 / TC2068](ts2068.md) — 172 threads
-- [TS1000 / ZX81 / TS1500](ts1000-zx81.md) — 206 threads
-- [ZX Spectrum](zx-spectrum.md) — 74 threads
-- [Timex Computer (European: TC2048/3256)](timex-computer-euro.md) — 38 threads
-- [Prototypes & rarities](prototypes.md) — 27 threads
+- [TS2068 / TC2068](ts2068.md) — 504 threads
+- [TS1000 / ZX81 / TS1500](ts1000-zx81.md) — 258 threads
+- [ZX Spectrum](zx-spectrum.md) — 151 threads
+- [Timex Computer (European: TC2048/3256)](timex-computer-euro.md) — 56 threads
+- [Prototypes & rarities](prototypes.md) — 31 threads
 
 ## Storage & Peripherals
 
-- [Cartridges, EPROM & dumping](cartridges.md) — 130 threads
-- [Disk & floppy systems (Larken, AERCO, Oliger)](disk-systems.md) — 58 threads
-- [TS1510 cartridge interface](ts1510.md) — 28 threads
-- [Tape, cassette & loading](tape-loading.md) — 85 threads
-- [RAM expansion & RAMdisk](ram.md) — 29 threads
-- [Modems, serial & RS-232](modems-serial.md) — 38 threads
-- [Printers & plotters](printers.md) — 34 threads
-- [Joysticks & controllers](joysticks.md) — 18 threads
-- [Pico / modern interfaces (UnoDos, etc.)](modern-interfaces.md) — 118 threads
+- [Cartridges, EPROM & dumping](cartridges.md) — 188 threads
+- [Disk & floppy systems (Larken, AERCO, Oliger)](disk-systems.md) — 140 threads
+- [TS1510 cartridge interface](ts1510.md) — 33 threads
+- [Tape, cassette & loading](tape-loading.md) — 94 threads
+- [RAM expansion & RAMdisk](ram.md) — 37 threads
+- [Modems, serial & RS-232](modems-serial.md) — 60 threads
+- [Printers & plotters](printers.md) — 42 threads
+- [Joysticks & controllers](joysticks.md) — 24 threads
+- [Pico / modern interfaces (UnoDos, etc.)](modern-interfaces.md) — 141 threads
 
 ## Video & Hardware Mods
 
-- [Video upgrades (composite, RGB, HDMI)](video-upgrades.md) — 90 threads
-- [Repair & restoration](repair.md) — 127 threads
-- [Hardware projects & new boards](hardware-projects.md) — 159 threads
+- [Video upgrades (composite, RGB, HDMI)](video-upgrades.md) — 143 threads
+- [Repair & restoration](repair.md) — 183 threads
+- [Hardware projects & new boards](hardware-projects.md) — 260 threads
 
 ## Software
 
-- [BASIC programming](basic.md) — 177 threads
-- [Machine code, Z80 & assemblers](machine-code.md) — 118 threads
-- [CP/M](cpm.md) — 12 threads
-- [Games](games.md) — 129 threads
-- [Utilities & applications](utilities.md) — 107 threads
-- [Spectrum emulation & software](spectrum-emulation.md) — 99 threads
+- [BASIC programming](basic.md) — 207 threads
+- [Machine code, Z80 & assemblers](machine-code.md) — 135 threads
+- [CP/M](cpm.md) — 15 threads
+- [Games](games.md) — 169 threads
+- [Utilities & applications](utilities.md) — 127 threads
+- [Spectrum emulation & software](spectrum-emulation.md) — 152 threads
 
 ## Archiving & Media
 
-- [Tape & library archiving (TAP/TZX)](archiving.md) — 120 threads
-- [Newsletters & documentation](newsletters.md) — 152 threads
-- [Books & manuals](books.md) — 87 threads
+- [Tape & library archiving (TAP/TZX)](archiving.md) — 170 threads
+- [Newsletters & documentation](newsletters.md) — 190 threads
+- [Books & manuals](books.md) — 137 threads
 
 ## Community
 
-- [User group meetings & events](meetings.md) — 304 threads
-- [For sale, wanted & collections](marketplace.md) — 166 threads
-- [Other retro computers](other-retro.md) — 95 threads
+- [User group meetings & events](meetings.md) — 359 threads
+- [For sale, wanted & collections](marketplace.md) — 297 threads
+- [Other retro computers](other-retro.md) — 107 threads
