@@ -26,17 +26,20 @@ log "fetch + ingest new list mail"
 "$PY" build/fetch_imap.py   || { log "fetch failed — aborting (no partial publish)"; exit 1; }
 "$PY" build/ingest_emails.py || { log "ingest failed — aborting"; exit 1; }
 
-if git diff --quiet -- data/messages.jsonl; then
-  log "no new messages — nothing to publish"; exit 0
-fi
+MSGS_CHANGED=0; git diff --quiet -- data/messages.jsonl || MSGS_CHANGED=1
 
 log "rebuild threads + scaffold"
 "$PY" build/threads.py
 "$PY" build/site.py
 
-log "detect net-new threads"
+log "detect net-new / unclassified threads"
 "$PY" build/find_new.py
 NEW=$("$PY" -c "import json;print(len(json.load(open('data/netnew/batch.json'))))")
+
+if [ "$MSGS_CHANGED" -eq 0 ] && [ "$NEW" -eq 0 ]; then
+  log "no new messages and nothing unclassified — done"; exit 0
+fi
+
 if [ "$NEW" -gt 0 ]; then
   log "classify $NEW net-new thread(s)"
   claude -p --dangerously-skip-permissions \
