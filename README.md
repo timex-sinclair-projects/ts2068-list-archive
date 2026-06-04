@@ -4,14 +4,16 @@ A searchable topic wiki built from the [TS2068 groups.io](https://ts2068.groups.
 mailing-list export (`messages.mbox`). It lets members see what's been discussed before,
 read curated per-topic summaries, and jump to the original messages on groups.io.
 
+**Live:** https://timex-sinclair-projects.github.io/ts2068-list-archive/
+
 ## What's here
 
-- **`messages.mbox`** — the source export (9,454 messages, 2020–2026). *Not committed to git (4GB).*
-- **`build/`** — the pipeline that turns the mbox into the wiki.
-- **`data/`** — generated intermediate data (messages.jsonl, threads.json, classifications, summaries).
-- **`attachments/`** — 2,758 decoded, deduped attachments (2.3GB). *Hosted on archive.org, not in git.*
+- **`messages.mbox`** — the original bulk export (9,454 messages, 2020–2026). *Local only, not in git (4 GB). Needed only for the first import; updates no longer use it.*
+- **`build/`** — the pipeline (import, threading, site, AI topic pages, weekly ingest).
+- **`data/`** — canonical data: `messages.jsonl` (committed), `threads.json`, AI classifications/summaries, `sender_names.json`.
+- **`attachments/`** — 2,758 decoded attachments (2.3 GB), *local backup only*. The wiki links attachments to their groups.io message.
 - **`docs/` + `mkdocs.yml`** — the MkDocs (Material) site source.
-- **`site/`** — the built static HTML (this is what gets published).
+- **`.github/workflows/weekly-update.yml`** — the automated weekly ingest (see [GOING_FORWARD.md](GOING_FORWARD.md)).
 
 ## The wiki has two layers
 
@@ -41,16 +43,13 @@ Pipeline stages: `extract.py` (mbox → data + attachments) → `threads.py` (th
 
 ## Going forward (keeping it current)
 
-New list messages arrive by email and **carry the `X-Groupsio-MsgNum` header**, so they
-self-number with no ambiguity. The intended flow for the planned Cowork email monitor:
-
-1. Append new message(s) to `messages.mbox` (or a sidecar mbox).
-2. Re-run `extract.py` + `threads.py` (fast).
-3. For threads that are new or changed, re-run the topic classification/summary step for just
-   the affected topics (the curation workflow, scoped to changed threads).
-4. `mkdocs build` and publish.
+A weekly **GitHub Action** ingests new list mail from the `TS2068List` Gmail label via IMAP,
+threads it in, and redeploys — no mbox needed. Delivered emails carry the groups.io footer
+permalink, so new messages get their exact number. Full details and one-time setup (Gmail app
+password + repo secrets) are in **[GOING_FORWARD.md](GOING_FORWARD.md)**. The AI topic pages are
+refreshed monthly from a Claude session.
 
 ## Publishing
 
-Built for **GitHub Pages**: push the repo with Pages serving from the `site/` output (or use
-`mkdocs gh-deploy`). Attachments live on archive.org and are linked from the wiki.
+**GitHub Pages** from the `gh-pages` branch (`mkdocs gh-deploy`). Attachments are linked to the
+original groups.io message (members view/download there); they are not re-hosted.

@@ -1,0 +1,69 @@
+name: Weekly archive update
+
+# Saturdays at 09:30 UTC. NOTE: GitHub Actions cron is UTC and does NOT honor DST,
+# so this is 4:30 AM EST (winter) / 5:30 AM EDT (summer). Close enough for a weekly
+# batch; for exact 4:30 ET year-round you'd need a launchd job on a Mac with TZ handling.
+on:
+  schedule:
+    - cron: "30 9 * * 6"
+  workflow_dispatch: {}        # allows manual "Run workflow" from the Actions tab
+
+permissions:
+  contents: write              # commit updated data to main + push gh-pages
+
+concurrency:
+  group: weekly-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install MkDocs
+        run: pip install --quiet mkdocs-material
+
+      - name: Fetch new list mail (IMAP, read-only)
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_FOLDER: TS2068List
+        run: python3 build/fetch_imap.py
+
+      - name: Ingest into the archive
+        run: python3 build/ingest_emails.py
+
+      - name: Stop if nothing new
+        id: changed
+        run: |
+          if git diff --quiet -- data/messages.jsonl; then
+            echo "new=false" >> "$GITHUB_OUTPUT"
+            echo "No new messages — nothing to publish."
+          else
+            echo "new=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Rebuild site
+        if: steps.changed.outputs.new == 'true'
+        run: |
+          python3 build/threads.py
+          python3 build/site.py
+          python3 build/apply_topics.py
+
+      - name: Commit updated data + docs to main
+        if: steps.changed.outputs.new == 'true'
+        run: |
+          git config user.name  "ts2068-archive-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/messages.jsonl data/threads.json docs/
+          git commit -m "Weekly update: ingest new list messages [skip ci]"
+          git push
+
+      - name: Deploy to GitHub Pages
+        if: steps.changed.outputs.new == 'true'
+        run: python3 -m mkdocs gh-deploy --force
