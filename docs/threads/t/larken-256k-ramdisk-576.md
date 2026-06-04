@@ -1,6 +1,6 @@
 # Larken 256K RamDisk
 
-**40 messages** · 2021-12-19 → 2022-06-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/576)
+**40 messages** · 2021-12-19 → 2022-06-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/576)
 
 **Participants:** Neil C., Adam Trionfo, David Anderson, Tim H, Timothy Swenson, ChazzMan
 
@@ -76,4 +76,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #1685](https://ts2068.groups.io/g/main/message/1685)) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #1533](https://ts2068.groups.io/g/main/message/1533))
+[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md)

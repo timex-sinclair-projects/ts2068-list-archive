@@ -1,6 +1,6 @@
 # NVRAM PCB made by Tom Woods
 
-**11 messages** · 2024-08-09 → 2024-08-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6910)
+**11 messages** · 2024-08-10 → 2024-08-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6910)
 
 **Participants:** RichJ, Ricardo Calcagno, David Anderson, Paul Holmgren
 
@@ -24,4 +24,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [RAM expansion & RAMdisk](../../topics/ram.md)

@@ -1,6 +1,6 @@
 # VCF East
 
-**7 messages** · 2026-04-18 → 2026-04-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9286)
+**7 messages** · 2026-04-18 → 2026-04-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9286)
 
 **Participants:** SuperMikeNJ, David Anderson, Mark Scheck, waltermi, Adam Trionfo
 
@@ -29,4 +29,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

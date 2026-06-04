@@ -1,6 +1,6 @@
 # ZX81 clone
 
-**7 messages** · 2024-05-29 → 2024-06-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6618)
+**7 messages** · 2024-05-30 → 2024-06-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6618)
 
 **Participants:** David Anderson, Carl Miles, Joao Diogo Ramos, RichJ
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

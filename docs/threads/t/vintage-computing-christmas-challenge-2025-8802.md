@@ -1,6 +1,6 @@
 # Vintage Computing Christmas Challenge 2025
 
-**3 messages** · 2025-12-09 → 2025-12-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8802)
+**3 messages** · 2025-12-09 → 2025-12-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8802)
 
 **Participants:** qwertyfan2000, peyton.bratton, Adam Trionfo
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md)
+[User group meetings & events](../../topics/meetings.md)

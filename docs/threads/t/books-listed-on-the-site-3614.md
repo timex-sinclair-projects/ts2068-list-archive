@@ -1,6 +1,6 @@
 # books listed on the site
 
-**6 messages** · 2023-05-23 → 2023-05-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3614)
+**6 messages** · 2023-05-24 → 2023-05-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3614)
 
 **Participants:** David Anderson, Paul Anderson, kevin.personal, exile_in_paradise, Adam Trionfo
 
@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #3613](https://ts2068.groups.io/g/main/message/3613))

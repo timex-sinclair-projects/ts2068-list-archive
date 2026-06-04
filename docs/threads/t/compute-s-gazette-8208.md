@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Other retro computers](../../topics/other-retro.md)

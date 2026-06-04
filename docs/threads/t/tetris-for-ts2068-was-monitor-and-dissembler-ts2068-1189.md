@@ -1,6 +1,6 @@
 # Tetris for TS2068; was: Monitor And Dissembler TS2068?
 
-**54 messages** · 2022-04-10 → 2023-02-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1189)
+**54 messages** · 2022-04-10 → 2023-02-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1189)
 
 **Participants:** Adam Trionfo, François Lanciault, David Anderson, LewisB, Kevin Steinhaus, Willie Jones, JEFFREY L BURRELL, Ryan Gray, qwertyfan2000
 
@@ -94,4 +94,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) ([↳ #1252](https://ts2068.groups.io/g/main/message/1252)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) ([↳ #2915](https://ts2068.groups.io/g/main/message/2915))
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -1,6 +1,6 @@
 # Notorious RPG
 
-**4 messages** · 2023-11-20 → 2023-11-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4920)
+**4 messages** · 2023-11-21 → 2023-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4920)
 
 **Participants:** David Anderson, Adam Trionfo
 
@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Books & manuals](../../topics/books.md)

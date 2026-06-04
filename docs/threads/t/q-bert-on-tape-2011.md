@@ -1,6 +1,6 @@
 # Q*Bert on tape?
 
-**41 messages** · 2022-09-18 → 2022-10-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2011)
+**41 messages** · 2022-09-19 → 2022-10-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2011)
 
 **Participants:** Adam Trionfo, David Anderson, Joao Encarnado, JEFFREY L BURRELL, Ryan Gray, Russ Perry Jr, encarnado
 
@@ -77,4 +77,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #2044](https://ts2068.groups.io/g/main/message/2044)) · [Games](../../topics/games.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #2240](https://ts2068.groups.io/g/main/message/2240))
+[User group meetings & events](../../topics/meetings.md)

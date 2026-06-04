@@ -1,6 +1,6 @@
 # Some art drawn on the TS 2068
 
-**11 messages** · 2022-03-01 → 2022-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/898)
+**11 messages** · 2022-03-02 → 2022-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/898)
 
 **Participants:** David Anderson, Jimmy Ipock, Adam Trionfo, Willie Jones
 
@@ -46,4 +46,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

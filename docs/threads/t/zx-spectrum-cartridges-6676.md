@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Repair & restoration](../../topics/repair.md)

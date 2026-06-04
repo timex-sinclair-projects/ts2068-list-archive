@@ -1,6 +1,6 @@
 # Timex Timeline
 
-**3 messages** · 2023-11-17 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4868)
+**3 messages** · 2023-11-18 → 2023-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4868)
 
 **Participants:** Ryan Gray, Timothy Swenson, David Anderson
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

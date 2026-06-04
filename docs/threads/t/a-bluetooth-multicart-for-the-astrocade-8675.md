@@ -21,4 +21,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #8676](https://ts2068.groups.io/g/main/message/8676)) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

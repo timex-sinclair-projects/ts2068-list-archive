@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #7245](https://ts2068.groups.io/g/main/message/7245))

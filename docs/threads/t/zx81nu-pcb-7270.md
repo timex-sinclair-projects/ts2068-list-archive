@@ -1,6 +1,6 @@
 # zx81NU PCB
 
-**2 messages** · 2024-10-28 → 2024-10-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7270)
+**2 messages** · 2024-10-29 → 2024-10-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7270)
 
 **Participants:** RichJ, Carl Miles
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

@@ -68,4 +68,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

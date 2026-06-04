@@ -1,6 +1,6 @@
 # Defective 2068
 
-**3 messages** · 2026-05-26 → 2026-05-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9431)
+**3 messages** · 2026-05-27 → 2026-05-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9431)
 
 **Participants:** David Laffineuse, RichJ
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

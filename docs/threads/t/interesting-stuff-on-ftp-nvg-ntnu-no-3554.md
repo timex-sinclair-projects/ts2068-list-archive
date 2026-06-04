@@ -1,6 +1,6 @@
 # Interesting stuff on ftp.nvg.ntnu.no
 
-**4 messages** · 2023-05-17 → 2023-05-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3554)
+**4 messages** · 2023-05-17 → 2023-05-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3554)
 
 **Participants:** David Anderson, Willie Jones
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

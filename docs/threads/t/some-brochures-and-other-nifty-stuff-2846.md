@@ -1,6 +1,6 @@
 # Some brochures and other nifty stuff
 
-**4 messages** · 2023-02-20 → 2023-02-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2846)
+**4 messages** · 2023-02-21 → 2023-02-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2846)
 
 **Participants:** David Anderson, Adam Trionfo
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)

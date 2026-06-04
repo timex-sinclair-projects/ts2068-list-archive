@@ -1,6 +1,6 @@
 # for Carl Miles
 
-**3 messages** · 2025-08-19 → 2025-08-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8411)
+**3 messages** · 2025-08-20 → 2025-08-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8411)
 
 **Participants:** RichJ, Carl Miles
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md)

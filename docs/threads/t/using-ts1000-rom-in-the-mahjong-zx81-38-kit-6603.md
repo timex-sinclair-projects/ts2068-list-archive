@@ -1,6 +1,6 @@
 # using ts1000 ROM in the mahjong zx81 +38 kit
 
-**3 messages** · 2024-05-28 → 2024-05-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6603)
+**3 messages** · 2024-05-28 → 2024-05-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6603)
 
 **Participants:** RichJ, Carl Miles, David Anderson
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Repair & restoration](../../topics/repair.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

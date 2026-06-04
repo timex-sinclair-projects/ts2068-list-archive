@@ -1,6 +1,6 @@
 # Reminder: Timex/Sinclair Online User Group Meeting: Sunday, Dec 18
 
-**3 messages** · 2022-12-14 → 2022-12-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2508)
+**3 messages** · 2022-12-15 → 2022-12-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2508)
 
 **Participants:** David Anderson, Adam Trionfo
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md)

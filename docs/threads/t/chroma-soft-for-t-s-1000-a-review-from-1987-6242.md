@@ -1,6 +1,6 @@
 # "Chroma Soft" for T/S 1000: A Review from 1987
 
-**9 messages** · 2024-03-05 → 2024-03-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6242)
+**9 messages** · 2024-03-06 → 2024-03-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6242)
 
 **Participants:** Adam Trionfo, Paul Holmgren, Carl Miles, Russ Perry Jr
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)

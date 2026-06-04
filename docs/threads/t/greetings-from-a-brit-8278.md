@@ -1,6 +1,6 @@
 # Greetings from a Brit
 
-**7 messages** · 2025-07-03 → 2025-07-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8278)
+**7 messages** · 2025-07-03 → 2025-07-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8278)
 
 **Participants:** paul, John Southern, Ricardo Calcagno, David Anderson
 
@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #8293](https://ts2068.groups.io/g/main/message/8293)) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md) · [For sale, wanted & collections](../../topics/marketplace.md)

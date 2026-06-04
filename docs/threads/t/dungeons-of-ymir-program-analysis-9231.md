@@ -1,6 +1,6 @@
 # "Dungeons of Ymir" Program Analysis
 
-**5 messages** · 2026-04-10 → 2026-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9231)
+**5 messages** · 2026-04-11 → 2026-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9231)
 
 **Participants:** Adam Trionfo, Timothy Swenson, David Anderson
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

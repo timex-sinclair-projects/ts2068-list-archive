@@ -1,6 +1,6 @@
 # I Got My Spectrum divMMC Today!
 
-**25 messages** · 2022-01-11 → 2022-01-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/639)
+**25 messages** · 2022-01-12 → 2022-01-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/639)
 
 **Participants:** Adam Trionfo, David Anderson, Neil C., Kevin Steinhaus, Greg Bennett, Bobby Avi
 
@@ -51,4 +51,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md) ([↳ #698](https://ts2068.groups.io/g/main/message/698)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

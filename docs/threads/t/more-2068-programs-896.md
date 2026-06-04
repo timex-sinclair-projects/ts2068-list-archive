@@ -1,6 +1,6 @@
 # More 2068 programs
 
-**5 messages** · 2022-02-28 → 2022-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/896)
+**5 messages** · 2022-03-01 → 2022-03-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/896)
 
 **Participants:** David Anderson, Adam Trionfo
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)

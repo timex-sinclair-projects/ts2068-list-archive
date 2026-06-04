@@ -1,6 +1,6 @@
 # genius 1980s inventions that failed massively
 
-**6 messages** · 2023-12-11 → 2023-12-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5203)
+**6 messages** · 2023-12-11 → 2023-12-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5203)
 
 **Participants:** larry lorenson, David Anderson, Adam Trionfo, SuperMikeNJ, Joao Encarnado, ***
 
@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Other retro computers](../../topics/other-retro.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

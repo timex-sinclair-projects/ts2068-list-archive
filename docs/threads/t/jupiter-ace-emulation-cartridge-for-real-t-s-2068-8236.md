@@ -1,6 +1,6 @@
 # Jupiter Ace emulation cartridge for real T/S 2068
 
-**4 messages** · 2025-06-22 → 2025-06-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8236)
+**4 messages** · 2025-06-23 → 2025-06-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8236)
 
 **Participants:** qwertyfan2000, Ricardo Calcagno
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

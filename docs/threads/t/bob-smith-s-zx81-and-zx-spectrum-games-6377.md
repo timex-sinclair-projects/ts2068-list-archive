@@ -13,7 +13,3 @@
 | [6379](https://ts2068.groups.io/g/main/message/6379) | Mon, 18 Mar 2024 | Timothy Swenson | Re: [TS2068] Bob Smith's ZX81 and ZX Spectrum Games |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [Games](../../topics/games.md)

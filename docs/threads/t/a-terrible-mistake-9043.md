@@ -1,6 +1,6 @@
 # A terrible mistake..
 
-**7 messages** · 2026-02-27 → 2026-02-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9043)
+**7 messages** · 2026-02-28 → 2026-02-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9043)
 
 **Participants:** Christian Mann, Chris Nystrom, Joao Encarnado, Josef Jelinek
 
@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Utilities & applications](../../topics/utilities.md)

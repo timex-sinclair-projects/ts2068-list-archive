@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md)

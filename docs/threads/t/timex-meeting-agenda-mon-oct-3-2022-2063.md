@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [User group meetings & events](../../topics/meetings.md)
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Other retro computers](../../topics/other-retro.md)

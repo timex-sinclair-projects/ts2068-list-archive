@@ -1,6 +1,6 @@
 # How to Load Banner Designer?
 
-**10 messages** · 2024-02-16 → 2024-02-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6092)
+**10 messages** · 2024-02-17 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6092)
 
 **Participants:** Ryan Gray, Adam Trionfo, David Anderson, Paul Holmgren
 
@@ -35,4 +35,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+[Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

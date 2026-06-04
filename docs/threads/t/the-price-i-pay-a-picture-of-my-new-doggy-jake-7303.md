@@ -23,3 +23,7 @@ View/download on the original groups.io message (group membership required).
 - [2024_-_[11]_Nov_11_-_Jake_at_Home_01_(Timex).jpg](https://ts2068.groups.io/g/main/message/7303) — image/jpeg, 5625 KB (groups.io #7303)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

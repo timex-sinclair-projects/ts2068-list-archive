@@ -32,4 +32,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Other retro computers](../../topics/other-retro.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Other retro computers](../../topics/other-retro.md)

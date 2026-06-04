@@ -1,6 +1,6 @@
 # BasinC Developing Environment for Spectrum
 
-**3 messages** · 2022-05-03 → 2022-05-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1382)
+**3 messages** · 2022-05-04 → 2022-05-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1382)
 
 **Participants:** Adam Trionfo, Bruno Florindo
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md)

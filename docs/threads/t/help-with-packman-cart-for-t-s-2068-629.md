@@ -36,4 +36,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #795](https://ts2068.groups.io/g/main/message/795))

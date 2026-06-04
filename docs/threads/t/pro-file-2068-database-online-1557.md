@@ -1,6 +1,6 @@
 # Pro/File 2068 Database Online?
 
-**5 messages** · 2022-06-08 → 2022-06-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1557)
+**5 messages** · 2022-06-09 → 2022-06-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1557)
 
 **Participants:** Adam Trionfo, David Anderson
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md)
+[Printers & plotters](../../topics/printers.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

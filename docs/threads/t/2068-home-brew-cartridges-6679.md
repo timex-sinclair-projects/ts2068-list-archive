@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

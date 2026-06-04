@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

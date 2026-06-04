@@ -115,4 +115,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2992](https://ts2068.groups.io/g/main/message/2992)) · [Repair & restoration](../../topics/repair.md) ([↳ #2965](https://ts2068.groups.io/g/main/message/2965)) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3507](https://ts2068.groups.io/g/main/message/3507)) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #3507](https://ts2068.groups.io/g/main/message/3507)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

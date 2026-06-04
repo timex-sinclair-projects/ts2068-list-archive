@@ -1,6 +1,6 @@
 # A parts inventory program by Rich Jelen
 
-**2 messages** · 2025-01-24 → 2025-01-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7587)
+**2 messages** · 2025-01-24 → 2025-01-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7587)
 
 **Participants:** David Anderson, RichJ
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #7591](https://ts2068.groups.io/g/main/message/7591))

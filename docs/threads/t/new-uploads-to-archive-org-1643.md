@@ -1,6 +1,6 @@
 # New uploads to Archive.org
 
-**3 messages** · 2022-06-19 → 2022-06-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1643)
+**3 messages** · 2022-06-19 → 2022-06-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1643)
 
 **Participants:** David Anderson, Louis Florit, Adam Trionfo
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Books & manuals](../../topics/books.md)

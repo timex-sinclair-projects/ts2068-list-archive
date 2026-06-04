@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #7480](https://ts2068.groups.io/g/main/message/7480)) · [For sale, wanted & collections](../../topics/marketplace.md)

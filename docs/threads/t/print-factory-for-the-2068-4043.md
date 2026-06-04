@@ -1,6 +1,6 @@
 # Print Factory for the 2068
 
-**2 messages** · 2023-07-23 → 2023-07-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4043)
+**2 messages** · 2023-07-24 → 2023-07-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4043)
 
 **Participants:** Willie Jones, David Anderson
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md)
+[Joysticks & controllers](../../topics/joysticks.md) · [Other retro computers](../../topics/other-retro.md)

@@ -1,6 +1,6 @@
 # ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Collection...
 
-**65 messages** · 2024-01-05 → 2024-02-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5525)
+**65 messages** · 2024-01-06 → 2024-02-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5525)
 
 **Participants:** Carl Miles, Adam Trionfo, Claudius, Ryan Gray, Greg Skuza, Joao Encarnado, John Lech, David Anderson, antonio vitor, a, Joao Diogo Ramos, François Lanciault, Timothy Swenson
 
@@ -166,4 +166,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [Other retro computers](../../topics/other-retro.md)
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)

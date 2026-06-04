@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Repair & restoration](../../topics/repair.md)

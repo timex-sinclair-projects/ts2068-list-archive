@@ -1,6 +1,6 @@
 # Zoom meeting check-in
 
-**8 messages** · 2023-03-07 → 2023-03-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2979)
+**8 messages** · 2023-03-07 → 2023-03-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2979)
 
 **Participants:** David Anderson, Timothy Swenson, Adam Trionfo, Floppy Days Podcast - Randy Kindig, tbaaron, qwertyfan2000
 
@@ -21,4 +21,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[For sale, wanted & collections](../../topics/marketplace.md)

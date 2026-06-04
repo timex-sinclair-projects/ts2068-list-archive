@@ -1,6 +1,6 @@
 # Support for TS2068 Basic in zmakebas
 
-**5 messages** · 2022-06-24 → 2022-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1667)
+**5 messages** · 2022-06-25 → 2022-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1667)
 
 **Participants:** Adam Trionfo, Tim H
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Games](../../topics/games.md)

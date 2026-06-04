@@ -1,6 +1,6 @@
 # Found this on eBay
 
-**6 messages** · 2024-11-14 → 2024-11-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7307)
+**6 messages** · 2024-11-14 → 2024-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7307)
 
 **Participants:** Greg Skuza, David Anderson
 
@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[User group meetings & events](../../topics/meetings.md)

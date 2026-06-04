@@ -1,6 +1,6 @@
 # Randomness
 
-**5 messages** · 2023-06-06 → 2023-07-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3743)
+**5 messages** · 2023-06-07 → 2023-07-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3743)
 
 **Participants:** Ryan Gray, David Anderson, Adam Trionfo
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md)
+[User group meetings & events](../../topics/meetings.md)

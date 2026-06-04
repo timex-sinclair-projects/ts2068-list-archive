@@ -1,6 +1,6 @@
 # BYTE-BACK MODEM @ EBAY
 
-**4 messages** · 2024-09-27 → 2024-09-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7080)
+**4 messages** · 2024-09-27 → 2024-09-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7080)
 
 **Participants:** Luis D'Ardis., Adam Trionfo, Bruno Florindo, andy
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) ([↳ #7072](https://ts2068.groups.io/g/main/message/7072)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

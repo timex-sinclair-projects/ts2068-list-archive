@@ -2,7 +2,7 @@
 
 *Joysticks and game controllers, Kempston, and joystick interfaces.*
 
-**18 threads · 115 messages · 2022-02-03 → 2025-06-03**
+**18 threads · 124 messages · 2022-02-07 → 2025-06-03**
 
 The single most repeated takeaway is that the **TS2068 has two built-in Atari 2600-style joystick ports** (digital directions plus one fire button, no paddle support), so ordinary Atari 2600/7800 controllers work safely. Adam Trionfo confirmed this empirically: his Edladdin "Supreme 78" (7800) and a Hyperkin Trooper both run on a real 2068 without damage. Carl Miles posted a detailed pin-by-pin table comparing the 2068 port against Atari, C64, Amiga, MSX and others to check whether a foreign controller is safe. When Stano couldn't get a joystick working with a Montezuma's Revenge cartridge, the consensus was that the *game* (a Spectrum port) simply didn't implement the joystick — not a hardware fault. The ports read via BASIC `STICK(n,m)`, and Carl wrote a short test loop to diagnose Adam's 2068 that seemed stuck reading "LEFT" on both ports; the culprit turned out to be a typo in the test program (line 12 should be `STICK(1,2)`), not the hardware. Kevin Steinhaus shared a polished joystick-tester program (originally by "Areil" in Portugal, translated to English) that checks both 2068 ports plus a Kempston interface and even runs on a stock Spectrum.
 
@@ -29,21 +29,21 @@ Collector-wise, the official **Timex TS2090 "Command Stick"** is rare and comman
 
 | Thread | Msgs | Activity | Started by |
 |--------|------|----------|-----------|
-| ⭐ [TS2068 Serial Port Cards - Busted](../threads/t/ts2068-serial-port-cards-busted-3831.md) [↳ #3835](https://ts2068.groups.io/g/main/message/3835) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/3831) | 2023-06-22 | Michael A. Druckenmiller |
-| ⭐ [TS2068 Joystick Compatibility](../threads/t/ts2068-joystick-compatibility-1120.md) | [2 💬](https://ts2068.groups.io/g/main/message/1120) | 2022-03-26 | Adam Trionfo |
-| [The Timex 1000 isn't a 2068](../threads/t/the-timex-1000-isn-t-a-2068-62.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/62) | 2024-02-02 | Adam Trionfo |
-| [Multi-Draw 2068 - How to Use it?](../threads/t/multi-draw-2068-how-to-use-it-909.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/909) | 2022-03-04 | Adam Trionfo |
-| [Topics for March 4 Zoom meeting](../threads/t/topics-for-march-4-zoom-meeting-6174.md) [↳ #6193](https://ts2068.groups.io/g/main/message/6193) | [11 💬](https://ts2068.groups.io/g/main/message/6174) | 2024-02-28 | David Anderson |
-| [ABQ User Group Meeting - Sat. Feb. 1, 2025](../threads/t/abq-user-group-meeting-sat-feb-1-2025-7673.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/7673) | 2025-02-12 | Adam Trionfo |
-| [BackBit T/S 2068 Adapter; was: BackBit](../threads/t/backbit-t-s-2068-adapter-was-backbit-2058.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2058) | 2022-10-20 | Adam Trionfo |
-| [T/S 2068 PD Software Catalog?](../threads/t/t-s-2068-pd-software-catalog-704.md) [↳ #711](https://ts2068.groups.io/g/main/message/711) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/704) | 2022-02-03 | Adam Trionfo |
-| [ZX81 Joystick Plans?](../threads/t/zx81-joystick-plans-3025.md) | [7 💬](https://ts2068.groups.io/g/main/message/3025) | 2023-03-25 | Adam Trionfo |
-| [programmable joystick](../threads/t/programmable-joystick-8166.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/8166) | 2025-06-03 | larry lorenson |
-| [Custom Timex/Sinclair Controllers?](../threads/t/custom-timex-sinclair-controllers-4040.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/4040) | 2023-07-23 | Adam Trionfo |
-| [Zebra joystick](../threads/t/zebra-joystick-3297.md) | [3 💬](https://ts2068.groups.io/g/main/message/3297) | 2023-04-26 | larry lorenson |
-| [ZX-VGA-JOY Compatibility with TS2068](../threads/t/zx-vga-joy-compatibility-with-ts2068-7351.md) | [2 💬](https://ts2068.groups.io/g/main/message/7351) | 2024-11-28 | Patrick Leclerc |
-| Starting to design a TS1560 "Bus Expansion Unit" for the ZX81/TS1000/TS1500 | [1 💬](https://ts2068.groups.io/g/main/message/7740) | 2025-02-10 | larry lorenson |
-| [Another TS2090 Joystick up on eBay](../threads/t/another-ts2090-joystick-up-on-ebay-7570.md) | [4 💬](https://ts2068.groups.io/g/main/message/7570) | 2025-01-22 | Carl Miles |
-| [For collectors - Timex Sinclair Command Stick - quantity 2](../threads/t/for-collectors-timex-sinclair-command-stick-quantity-2-7075.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7075) | 2024-09-27 | Thomas Hynes |
-| [Timex Command Stick](../threads/t/timex-command-stick-2501.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/2501) | 2022-12-19 | Neil C. |
-| [TS1000 ZEBRA JOYSTICK / TIMEX SINCLAIR 1510 CARTRIDGE PLAYER](../threads/t/ts1000-zebra-joystick-timex-sinclair-1510-cartridge-player-7490.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7490) | 2025-01-01 | Luis D'Ardis. |
+| ⭐ [Storage reaching capacity](../threads/t/storage-reaching-capacity-3752.md) [↳ #3835](https://ts2068.groups.io/g/main/message/3835) | [15 💬](https://ts2068.groups.io/g/main/message/3752) | 2023-06-22 | Michael A. Druckenmiller |
+| ⭐ [Yahoo Groups Still Lurking About](../threads/t/yahoo-groups-still-lurking-about-1105.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1105) | 2022-03-27 | Adam Trionfo |
+| [Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) by](../threads/t/timex-programming-tools-was-archiving-1983-timeblasters-3-20-3167.md) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/3167) | 2023-04-26 | Adam Trionfo |
+| [Spectrum demo/Kraftwerk cover](../threads/t/spectrum-demo-kraftwerk-cover-3030.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/3030) | 2023-03-25 | David Anderson |
+| [Archived Programs for "30 Music Programs" Book?](../threads/t/archived-programs-for-30-music-programs-book-718.md) [↳ #711](https://ts2068.groups.io/g/main/message/711) | [4 💬](https://ts2068.groups.io/g/main/message/718) | 2022-02-07 | Adam Trionfo |
+| [TS-Pico Memory](../threads/t/ts-pico-memory-6213.md) [↳ #6193](https://ts2068.groups.io/g/main/message/6193) | [4 💬](https://ts2068.groups.io/g/main/message/6213) | 2024-02-28 | Jeremiah Stoddard |
+| [Zx Zine Magazine](../threads/t/zx-zine-magazine-7586.md) | [4 💬](https://ts2068.groups.io/g/main/message/7586) | 2025-02-10 | SuperMikeNJ |
+| [Shaded Globe Program - How Does it Work?](../threads/t/shaded-globe-program-how-does-it-work-930.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/930) | 2022-03-05 | Adam Trionfo |
+| [Building a Raspberry Pi Pico Powered ZX Spectrum - YouTube Video](../threads/t/building-a-raspberry-pi-pico-powered-zx-spectrum-youtube-vid-5831.md) | [2 💬](https://ts2068.groups.io/g/main/message/5831) | 2024-02-02 | Carl Miles |
+| [Print Factory for the 2068](../threads/t/print-factory-for-the-2068-4043.md) | [2 💬](https://ts2068.groups.io/g/main/message/4043) | 2023-07-24 | Willie Jones |
+| [Meeting Summary for TSU Meeting MONDAY](../threads/t/meeting-summary-for-tsu-meeting-monday-8165.md) | [2 💬](https://ts2068.groups.io/g/main/message/8165) | 2025-06-03 | David Anderson |
+| Bob Swoger | [1 💬](https://ts2068.groups.io/g/main/message/2192) | 2022-10-21 | John Mobley |
+| Meeting link | [1 💬](https://ts2068.groups.io/g/main/message/7774) | 2025-02-16 | David Anderson |
+| Micropython versions and TS-Pico | [1 💬](https://ts2068.groups.io/g/main/message/7354) | 2024-11-29 | Ricardo Calcagno |
+| [Who is Bob Swoger?](../threads/t/who-is-bob-swoger-2197.md) 📎 | [24 💬](https://ts2068.groups.io/g/main/message/2197) | 2022-12-20 | David Anderson |
+| [Do T/S 2068-Exclusive Type-In Games Exist? ;was: "Sorting TimexSinclair.com Prog](../threads/t/do-t-s-2068-exclusive-type-in-games-exist-was-sorting-timexs-7072.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7072) | 2024-09-27 | Adam Trionfo |
+| [Software Collection](../threads/t/software-collection-7582.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7582) | 2025-01-22 | Jackson |
+| [Christian's flaky 2068](../threads/t/christian-s-flaky-2068-7491.md) | [2 💬](https://ts2068.groups.io/g/main/message/7491) | 2025-01-02 | David Anderson |

@@ -1,6 +1,6 @@
 # old hardware
 
-**9 messages** · 2024-01-15 → 2024-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5654)
+**9 messages** · 2024-01-16 → 2024-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5654)
 
 **Participants:** Paul Holmgren, Carl Miles, Paulo Leite
 
@@ -22,4 +22,4 @@
 
 ## Indexed under
 
-[Repair & restoration](../../topics/repair.md) ([↳ #6466](https://ts2068.groups.io/g/main/message/6466)) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

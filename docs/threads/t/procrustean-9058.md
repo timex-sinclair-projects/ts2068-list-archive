@@ -1,6 +1,6 @@
 # Procrustean
 
-**2 messages** · 2026-03-02 → 2026-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9058)
+**2 messages** · 2026-03-03 → 2026-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9058)
 
 **Participants:** Ryan Gray, Adam Trionfo
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Books & manuals](../../topics/books.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md)

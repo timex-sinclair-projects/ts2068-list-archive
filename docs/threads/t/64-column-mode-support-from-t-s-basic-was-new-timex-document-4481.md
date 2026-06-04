@@ -1,6 +1,6 @@
 # "64 Column Mode Support" from T/S BASIC; was: New Timex documents uploaded
 
-**49 messages** · 2023-10-19 → 2023-11-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4481)
+**49 messages** · 2023-10-19 → 2023-12-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4481)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson, Gustavo pane, Eduardo Fuentes, Joao Encarnado, Michael A. Druckenmiller Sr, Timothy Swenson, JEFFREY L BURRELL, Claudius, Paul Holmgren, Mark Scheck, Carl Miles, hugo.pinto, Hugo Pinto, Luis Alberto D'Ardis, Jon
 
@@ -81,4 +81,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Prototypes & rarities](../../topics/prototypes.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #5048](https://ts2068.groups.io/g/main/message/5048)) · [BASIC programming](../../topics/basic.md) ([↳ #5016](https://ts2068.groups.io/g/main/message/5016)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #5033](https://ts2068.groups.io/g/main/message/5033)) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

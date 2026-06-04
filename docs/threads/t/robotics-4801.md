@@ -1,6 +1,6 @@
 # Robotics
 
-**12 messages** · 2023-11-12 → 2023-11-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4801)
+**12 messages** · 2023-11-13 → 2023-11-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4801)
 
 **Participants:** Adam Trionfo, Mark Scheck, David Anderson, Ryan Gray
 
@@ -38,4 +38,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Other retro computers](../../topics/other-retro.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Newsletters & documentation](../../topics/newsletters.md)

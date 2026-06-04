@@ -1,6 +1,6 @@
 # A seasonal advert or two
 
-**8 messages** · 2023-12-07 → 2023-12-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5131)
+**8 messages** · 2023-12-08 → 2023-12-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5131)
 
 **Participants:** David Anderson, Adam Trionfo, JEFFREY L BURRELL
 
@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Utilities & applications](../../topics/utilities.md)

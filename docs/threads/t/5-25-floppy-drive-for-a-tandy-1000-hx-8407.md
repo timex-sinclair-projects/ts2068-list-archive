@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Other retro computers](../../topics/other-retro.md)
+[User group meetings & events](../../topics/meetings.md)

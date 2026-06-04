@@ -1,6 +1,6 @@
 # TS Online User Group Meeting Sunday July 20
 
-**5 messages** · 2025-07-19 → 2025-07-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8321)
+**5 messages** · 2025-07-19 → 2025-07-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8321)
 
 **Participants:** David Anderson, Christian Mann, Greg Bennett
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Games](../../topics/games.md) ([↳ #8320](https://ts2068.groups.io/g/main/message/8320)) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #8302](https://ts2068.groups.io/g/main/message/8302)) · [Books & manuals](../../topics/books.md)

@@ -1,6 +1,6 @@
 # Albuquerque Timex User Group Meeting (Monday, June 24, 2024)
 
-**14 messages** · 2024-06-25 → 2024-07-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6694)
+**14 messages** · 2024-06-25 → 2024-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6694)
 
 **Participants:** Adam Trionfo, David Anderson, Mark Scheck, Paul Holmgren, Jon, Ryan Gray, Michael Hart
 
@@ -36,4 +36,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1510 cartridge interface](../../topics/ts1510.md) · [Games](../../topics/games.md) · [Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

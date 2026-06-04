@@ -1,6 +1,6 @@
 # Glenside Picnic/Gathering/Outing Sept 23
 
-**6 messages** · 2023-08-30 → 2023-09-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4234)
+**6 messages** · 2023-08-31 → 2023-09-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4234)
 
 **Participants:** John Mobley
 
@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)

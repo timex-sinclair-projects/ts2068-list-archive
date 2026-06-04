@@ -1,6 +1,6 @@
 # An American museum?
 
-**27 messages** · 2024-07-30 → 2024-08-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6863)
+**27 messages** · 2024-07-30 → 2024-08-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6863)
 
 **Participants:** David Anderson, Timothy Swenson, Paul Holmgren, Adam Trionfo, Ricardo Calcagno, Joao Diogo Ramos, Bruno Florindo, Jack Boatwright, Carlos M. Nunez, M.D., Floppy Days Podcast - Randy Kindig, Ryan Gray
 
@@ -37,7 +37,3 @@
 | [6945](https://ts2068.groups.io/g/main/message/6945) | Mon, 19 Aug 2024 | Timothy Swenson | Re: [TS2068] An American museum? |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

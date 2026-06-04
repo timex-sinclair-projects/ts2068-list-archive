@@ -1,6 +1,6 @@
 # Fuse, Zesarux, Eightyone emulators
 
-**4 messages** · 2026-04-07 → 2026-04-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9204)
+**4 messages** · 2026-04-08 → 2026-04-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9204)
 
 **Participants:** larry lorenson, David Anderson
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Tape, cassette & loading](../../topics/tape-loading.md)

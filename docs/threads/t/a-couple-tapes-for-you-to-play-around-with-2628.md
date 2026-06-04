@@ -1,6 +1,6 @@
 # A couple tapes for you to play around with
 
-**16 messages** · 2023-01-07 → 2023-01-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2628)
+**16 messages** · 2023-01-08 → 2023-01-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2628)
 
 **Participants:** David Anderson, Adam Trionfo, Ryan Gray
 
@@ -38,4 +38,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[User group meetings & events](../../topics/meetings.md)

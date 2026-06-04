@@ -1,6 +1,6 @@
 # Timex Store Demonstrator for TS1000
 
-**17 messages** · 2022-02-22 → 2022-02-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/854)
+**17 messages** · 2022-02-23 → 2022-02-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/854)
 
 **Participants:** Jimmy Ipock, David Anderson, Adam Trionfo, Willie Jones, Richard Burt
 
@@ -43,4 +43,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md)

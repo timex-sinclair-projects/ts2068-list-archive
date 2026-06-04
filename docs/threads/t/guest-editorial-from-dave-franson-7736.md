@@ -1,6 +1,6 @@
 # Guest Editorial from Dave Franson
 
-**3 messages** · 2025-02-09 → 2025-02-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7736)
+**3 messages** · 2025-02-10 → 2025-02-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7736)
 
 **Participants:** David Anderson, Joao Encarnado, Timothy Swenson
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)

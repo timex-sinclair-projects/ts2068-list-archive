@@ -1,6 +1,6 @@
 # Another off-topic?
 
-**2 messages** · 2025-11-05 → 2025-11-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8723)
+**2 messages** · 2025-11-05 → 2025-11-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8723)
 
 **Participants:** Ricardo Calcagno, David Anderson
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)

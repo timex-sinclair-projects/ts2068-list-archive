@@ -1,6 +1,6 @@
 # ZX81/TS1000/TS1500 System ROM Replacement Cartridge and Interface PCB running SPonZY!
 
-**4 messages** · 2024-12-20 → 2024-12-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7465)
+**4 messages** · 2024-12-21 → 2024-12-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7465)
 
 **Participants:** Carl Miles, Ryan Gray
 
@@ -35,4 +35,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

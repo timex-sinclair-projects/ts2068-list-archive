@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

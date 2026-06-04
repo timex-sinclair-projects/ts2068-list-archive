@@ -45,4 +45,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md) ([↳ #6665](https://ts2068.groups.io/g/main/message/6665)) · [Repair & restoration](../../topics/repair.md)
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

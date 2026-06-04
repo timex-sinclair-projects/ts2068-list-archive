@@ -1,6 +1,6 @@
 # ugBASIC
 
-**5 messages** · 2025-01-26 → 2025-01-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7621)
+**5 messages** · 2025-01-27 → 2025-01-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7621)
 
 **Participants:** David Anderson, Floppy Days Podcast - Randy Kindig, David Ellis, exile_in_paradise
 
@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Newsletters & documentation](../../topics/newsletters.md)

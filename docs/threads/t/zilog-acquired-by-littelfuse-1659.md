@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[BASIC programming](../../topics/basic.md)

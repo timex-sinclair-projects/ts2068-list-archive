@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [For sale, wanted & collections](../../topics/marketplace.md)

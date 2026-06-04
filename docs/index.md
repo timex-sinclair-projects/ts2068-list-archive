@@ -4,9 +4,9 @@ A searchable archive of the [TS2068 groups.io list](https://ts2068.groups.io/g/m
 
 <div class="grid cards" markdown>
 
-- :material-forum: **9,454** messages
-- :material-comment-multiple: **1,504** threads
-- :material-calendar: **2020-03-20 → 2026-06-03**
+- :material-forum: **9,456** messages
+- :material-comment-multiple: **1,505** threads
+- :material-calendar: **2020-03-20 → 2026-06-04**
 - :material-paperclip: **2,758** attachments archived
 
 </div>

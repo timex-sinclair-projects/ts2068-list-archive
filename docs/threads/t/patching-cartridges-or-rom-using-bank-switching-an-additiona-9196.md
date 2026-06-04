@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Repair & restoration](../../topics/repair.md)

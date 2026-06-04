@@ -1,6 +1,6 @@
 # Mahjongg ZX81+38 clone "NO DELETE" fix!
 
-**2 messages** · 2024-10-03 → 2024-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7135)
+**2 messages** · 2024-10-04 → 2024-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7135)
 
 **Participants:** RichJ, Carl Miles
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

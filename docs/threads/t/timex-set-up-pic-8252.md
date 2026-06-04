@@ -1,6 +1,6 @@
 # Timex set up pic
 
-**6 messages** · 2025-06-24 → 2025-06-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8252)
+**6 messages** · 2025-06-24 → 2025-06-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8252)
 
 **Participants:** Paul Anderson, Louis Florit, Bruno Florindo, Floppy Days Podcast - Randy Kindig, Ryan Gray
 
@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

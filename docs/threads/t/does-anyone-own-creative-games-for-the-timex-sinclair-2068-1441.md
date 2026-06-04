@@ -48,4 +48,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)
+[User group meetings & events](../../topics/meetings.md)

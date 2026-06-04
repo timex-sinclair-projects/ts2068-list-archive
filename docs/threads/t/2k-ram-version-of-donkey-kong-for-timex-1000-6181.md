@@ -1,6 +1,6 @@
 # 2K RAM Version of Donkey Kong for Timex 1000?
 
-**8 messages** · 2024-02-24 → 2024-02-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6181)
+**8 messages** · 2024-02-25 → 2024-02-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6181)
 
 **Participants:** Adam Trionfo, David Anderson, Ryan Gray, Carl Miles
 
@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)
+[For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md)

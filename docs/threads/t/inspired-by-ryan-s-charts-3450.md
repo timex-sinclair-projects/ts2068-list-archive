@@ -1,6 +1,6 @@
 # Inspired by Ryan’s charts
 
-**6 messages** · 2023-05-08 → 2023-05-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3450)
+**6 messages** · 2023-05-09 → 2023-05-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3450)
 
 **Participants:** David Anderson, Michael A. Druckenmiller Sr, Willie Jones, Adam Trionfo
 
@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -58,4 +58,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #6820](https://ts2068.groups.io/g/main/message/6820)) · [BASIC programming](../../topics/basic.md) ([↳ #6797](https://ts2068.groups.io/g/main/message/6797)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #6794](https://ts2068.groups.io/g/main/message/6794)) · [User group meetings & events](../../topics/meetings.md)

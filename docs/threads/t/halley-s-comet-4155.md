@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) ([↳ #4161](https://ts2068.groups.io/g/main/message/4161)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #4174](https://ts2068.groups.io/g/main/message/4174)) · [User group meetings & events](../../topics/meetings.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

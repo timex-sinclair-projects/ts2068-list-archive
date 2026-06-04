@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #5962](https://ts2068.groups.io/g/main/message/5962)) · [For sale, wanted & collections](../../topics/marketplace.md)

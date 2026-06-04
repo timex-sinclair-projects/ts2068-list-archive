@@ -24,4 +24,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md) · [Other retro computers](../../topics/other-retro.md)

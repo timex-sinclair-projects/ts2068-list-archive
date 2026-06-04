@@ -23,7 +23,3 @@ View/download on the original groups.io message (group membership required).
 - [zoom.ico](https://ts2068.groups.io/g/main/message/4894) — application/octet-stream, 5 KB (groups.io #4894)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [User group meetings & events](../../topics/meetings.md)

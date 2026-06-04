@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #4262](https://ts2068.groups.io/g/main/message/4262)) · [User group meetings & events](../../topics/meetings.md)
+[User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

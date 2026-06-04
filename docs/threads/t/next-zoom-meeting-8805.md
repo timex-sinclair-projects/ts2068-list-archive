@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md)

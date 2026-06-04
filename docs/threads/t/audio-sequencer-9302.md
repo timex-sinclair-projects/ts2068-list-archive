@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

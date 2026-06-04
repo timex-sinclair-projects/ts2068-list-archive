@@ -1,6 +1,6 @@
 # Why people stuck with their Timex computers for so long
 
-**23 messages** · 2026-01-07 → 2026-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8924)
+**23 messages** · 2026-01-07 → 2026-01-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8924)
 
 **Participants:** Adam Trionfo, David Anderson, Timothy Swenson, Richard Rowland, Chris Nystrom, Ricardo Calcagno, SuperMikeNJ, Ryan Gray, John Southern, Jay Carlson
 
@@ -44,4 +44,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Other retro computers](../../topics/other-retro.md)
+[Newsletters & documentation](../../topics/newsletters.md)

@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md)
+[Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

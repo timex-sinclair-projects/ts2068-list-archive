@@ -1,6 +1,6 @@
 # 3” disks to borrow?
 
-**9 messages** · 2021-12-12 → 2021-12-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/547)
+**9 messages** · 2021-12-12 → 2021-12-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/547)
 
 **Participants:** Neil C., David Anderson, Edward Solly, Senen Rački
 
@@ -22,4 +22,4 @@
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

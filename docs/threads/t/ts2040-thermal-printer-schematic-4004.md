@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)
+[Games](../../topics/games.md) · [Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md)

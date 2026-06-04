@@ -1,6 +1,6 @@
 # RF to Composite converter
 
-**4 messages** · 2023-01-17 → 2023-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2682)
+**4 messages** · 2023-01-18 → 2023-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2682)
 
 **Participants:** David Anderson, Adam Trionfo, Greg Bennett, Mark Scheck
 
@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

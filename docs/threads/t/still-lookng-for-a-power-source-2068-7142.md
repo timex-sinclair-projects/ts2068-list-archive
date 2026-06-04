@@ -1,6 +1,6 @@
 # Still lookng for a power source 2068
 
-**8 messages** · 2024-10-05 → 2024-10-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7142)
+**8 messages** · 2024-10-05 → 2024-10-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7142)
 
 **Participants:** Thomas Hynes, Ricardo Calcagno, Carl Miles, John Lech, Ryan Gray
 
@@ -33,4 +33,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

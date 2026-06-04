@@ -1,6 +1,6 @@
 # Literature
 
-**5 messages** · 2023-05-06 → 2023-05-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3404)
+**5 messages** · 2023-05-06 → 2023-05-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3404)
 
 **Participants:** Paul Anderson, David Anderson, Mark Scheck
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -1,6 +1,6 @@
 # zx81 assemblers software ts2068 ie Berch, ZXAS, ZX assembler and disassembler
 
-**5 messages** · 2025-11-19 → 2025-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8756)
+**5 messages** · 2025-11-20 → 2025-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8756)
 
 **Participants:** larry lorenson, SuperMikeNJ, T2
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #8734](https://ts2068.groups.io/g/main/message/8734))

@@ -1,6 +1,6 @@
 # T/S Video Board/Monitor Questions
 
-**11 messages** · 2025-10-30 → 2025-10-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8706)
+**11 messages** · 2025-10-30 → 2025-11-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8706)
 
 **Participants:** Adam Trionfo, Carl Miles, Josef Jelinek, John Southern, JEFFREY L BURRELL, David Anderson
 
@@ -24,4 +24,4 @@
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [For sale, wanted & collections](../../topics/marketplace.md)

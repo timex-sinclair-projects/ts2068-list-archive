@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

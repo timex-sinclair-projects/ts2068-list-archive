@@ -1,6 +1,6 @@
 # MSCRIPT [From Ryan's old tapes]
 
-**4 messages** · 2022-12-26 → 2022-12-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2544)
+**4 messages** · 2022-12-26 → 2022-12-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2544)
 
 **Participants:** Adam Trionfo, Ryan Gray, qwertyfan2000
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md)

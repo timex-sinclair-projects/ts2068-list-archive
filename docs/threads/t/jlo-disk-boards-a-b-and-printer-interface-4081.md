@@ -1,6 +1,6 @@
 # JLO DIsk Boards A & B and Printer Interface
 
-**4 messages** · 2023-08-02 → 2023-08-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4081)
+**4 messages** · 2023-08-03 → 2023-08-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4081)
 
 **Participants:** Willie Jones, David Anderson, Luis Alberto D'Ardis, Eduardo Fuentes
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -1,6 +1,6 @@
 # Westride 2050 modem
 
-**3 messages** · 2023-04-21 → 2023-04-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3238)
+**3 messages** · 2023-04-22 → 2023-04-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3238)
 
 **Participants:** John Mobley, Carl Miles
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Modems, serial & RS-232](../../topics/modems-serial.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

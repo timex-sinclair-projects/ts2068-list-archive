@@ -1,6 +1,6 @@
 # Those Russian Sinclair Computers
 
-**8 messages** · 2022-02-21 → 2022-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/838)
+**8 messages** · 2022-02-22 → 2022-02-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/838)
 
 **Participants:** Adam Trionfo, Scott Hardin, David Anderson, Claudius
 
@@ -29,4 +29,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Tape, cassette & loading](../../topics/tape-loading.md)

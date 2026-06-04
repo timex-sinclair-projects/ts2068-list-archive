@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Games](../../topics/games.md) · [User group meetings & events](../../topics/meetings.md)
+[Printers & plotters](../../topics/printers.md) · [For sale, wanted & collections](../../topics/marketplace.md)

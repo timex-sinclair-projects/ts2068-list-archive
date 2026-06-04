@@ -1,6 +1,6 @@
 # Help with T/S 2068 Repair
 
-**11 messages** · 2024-05-28 → 2024-05-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6608)
+**11 messages** · 2024-05-29 → 2024-05-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6608)
 
 **Participants:** patrick.jl.leclerc, JEFFREY L BURRELL, RichJ, Carl Miles, Patrick Leclerc, ariel.ranieri.sistemas
 
@@ -32,4 +32,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

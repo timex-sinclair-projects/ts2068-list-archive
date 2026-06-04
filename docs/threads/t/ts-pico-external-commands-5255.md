@@ -1,6 +1,6 @@
 # TS Pico External Commands
 
-**4 messages** · 2023-12-18 → 2023-12-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5255)
+**4 messages** · 2023-12-18 → 2023-12-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5255)
 
 **Participants:** Ricardo Calcagno, François Lanciault, Adam Trionfo
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -1,6 +1,6 @@
 # TS 2068 RS-232 output from joystick port details
 
-**6 messages** · 2024-01-16 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5677)
+**6 messages** · 2024-01-17 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5677)
 
 **Participants:** qwertyfan2000, Joao Encarnado, a, Claudius, Eduardo Fuentes
 
@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #5547](https://ts2068.groups.io/g/main/message/5547))

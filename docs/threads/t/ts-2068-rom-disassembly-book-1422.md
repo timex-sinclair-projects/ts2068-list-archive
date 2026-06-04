@@ -1,6 +1,6 @@
 # TS 2068 ROM Disassembly book
 
-**13 messages** · 2022-05-07 → 2022-07-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1422)
+**13 messages** · 2022-05-08 → 2022-07-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1422)
 
 **Participants:** David Anderson, JEFFREY L BURRELL, Adam Trionfo, Claudius
 
@@ -26,4 +26,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md)

@@ -1,6 +1,6 @@
 # TS Online User Group Meeting Sunday September 15
 
-**3 messages** · 2024-09-14 → 2024-09-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7032)
+**3 messages** · 2024-09-14 → 2024-09-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7032)
 
 **Participants:** David Anderson, Johan Koelman, Jack Boatwright
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md)
+[User group meetings & events](../../topics/meetings.md)

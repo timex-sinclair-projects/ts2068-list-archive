@@ -47,4 +47,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #3694](https://ts2068.groups.io/g/main/message/3694)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Utilities & applications](../../topics/utilities.md) · [For sale, wanted & collections](../../topics/marketplace.md)

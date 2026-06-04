@@ -1,6 +1,6 @@
 # Cartridge Board with Zif Socket
 
-**3 messages** · 2022-02-15 → 2022-02-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/769)
+**3 messages** · 2022-02-15 → 2022-02-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/769)
 
 **Participants:** Willie Jones, David Anderson, Adam Trionfo
 
@@ -29,4 +29,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

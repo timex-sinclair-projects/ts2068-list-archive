@@ -1,6 +1,6 @@
 # A&J Microwaffer Cartridges
 
-**3 messages** · 2024-10-03 → 2024-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7132)
+**3 messages** · 2024-10-04 → 2024-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7132)
 
 **Participants:** Thomas Hynes, David Anderson, Carl Miles
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [For sale, wanted & collections](../../topics/marketplace.md)

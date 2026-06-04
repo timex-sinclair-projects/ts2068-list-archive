@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #9106](https://ts2068.groups.io/g/main/message/9106))

@@ -1,6 +1,6 @@
 # TS Online User Group Meeting Monday February 3
 
-**3 messages** · 2025-02-02 → 2025-02-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7669)
+**3 messages** · 2025-02-02 → 2025-02-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7669)
 
 **Participants:** David Anderson, Adam Trionfo, qwertyfan2000
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md) · [Games](../../topics/games.md) ([↳ #7659](https://ts2068.groups.io/g/main/message/7659))

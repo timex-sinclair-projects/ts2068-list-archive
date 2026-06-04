@@ -1,6 +1,6 @@
 # DISCO IS NOT DEAD! - It never Died, it just sort of went away for a while
 
-**3 messages** · 2025-05-16 → 2025-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8043)
+**3 messages** · 2025-05-16 → 2025-05-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8043)
 
 **Participants:** Thomas Hynes, Adam Trionfo
 
@@ -21,3 +21,7 @@ View/download on the original groups.io message (group membership required).
 - [Oh That Silver Case .mp4](https://ts2068.groups.io/g/main/message/8043) — video/mp4, 8066 KB (groups.io #8043)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md)

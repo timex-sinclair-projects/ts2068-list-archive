@@ -1,6 +1,6 @@
 # :-( email access Buggered, messed up, a royal pain in the tushy
 
-**4 messages** · 2024-04-27 → 2024-04-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6511)
+**4 messages** · 2024-04-28 → 2024-04-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6511)
 
 **Participants:** Paul Holmgren, Carl Miles
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[User group meetings & events](../../topics/meetings.md)

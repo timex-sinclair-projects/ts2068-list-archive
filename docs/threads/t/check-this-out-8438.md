@@ -1,6 +1,6 @@
 # Check this out
 
-**5 messages** · 2025-09-07 → 2025-09-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8438)
+**5 messages** · 2025-09-07 → 2025-09-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8438)
 
 **Participants:** Mark Scheck, David Anderson, Chris Nystrom
 
@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[Books & manuals](../../topics/books.md) · [Other retro computers](../../topics/other-retro.md)

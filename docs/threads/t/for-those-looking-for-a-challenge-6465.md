@@ -1,6 +1,6 @@
 # For those looking for a challenge
 
-**2 messages** · 2024-04-11 → 2024-04-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6465)
+**2 messages** · 2024-04-11 → 2024-04-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6465)
 
 **Participants:** David Anderson, Floppy Days Podcast - Randy Kindig
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Books & manuals](../../topics/books.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

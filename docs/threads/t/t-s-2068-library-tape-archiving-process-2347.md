@@ -1,6 +1,6 @@
 # T/S 2068 Library Tape Archiving Process
 
-**64 messages** · 2022-11-18 → 2026-05-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2347)
+**64 messages** · 2022-11-18 → 2026-05-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2347)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson, Michael Hart, Joao Encarnado, Paul Thacker, Mikey, Brolly, qwertyfan2000
 
@@ -146,4 +146,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Repair & restoration](../../topics/repair.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

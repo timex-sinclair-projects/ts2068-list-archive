@@ -50,4 +50,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

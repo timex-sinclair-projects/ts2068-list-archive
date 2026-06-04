@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)
+[CP/M](../../topics/cpm.md) · [Newsletters & documentation](../../topics/newsletters.md)

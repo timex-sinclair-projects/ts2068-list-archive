@@ -1,6 +1,6 @@
 # I know a couple of folks were looking for TS2068 cases a little while ago..
 
-**2 messages** · 2022-03-02 → 2022-03-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/910)
+**2 messages** · 2022-03-03 → 2022-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/910)
 
 **Participants:** Scott Hardin, Richard Burt
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Other retro computers](../../topics/other-retro.md)

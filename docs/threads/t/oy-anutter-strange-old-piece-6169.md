@@ -1,6 +1,6 @@
 # Oy, anutter strange Old piece
 
-**4 messages** · 2024-02-23 → 2024-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6169)
+**4 messages** · 2024-02-23 → 2024-02-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6169)
 
 **Participants:** Paul Holmgren, Willie Jones
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Other retro computers](../../topics/other-retro.md)

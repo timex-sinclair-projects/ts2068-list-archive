@@ -1,6 +1,6 @@
 # Reminder: Timex/Sinclair Online User Group Meeting Mar 6, Special guest George Grimm
 
-**3 messages** · 2023-02-28 → 2023-03-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2945)
+**3 messages** · 2023-03-01 → 2023-03-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2945)
 
 **Participants:** David Anderson, Adam Trionfo
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #2884](https://ts2068.groups.io/g/main/message/2884)) · [Utilities & applications](../../topics/utilities.md)

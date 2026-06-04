@@ -1,6 +1,6 @@
 # Loading programs into Fuse and Eightyone
 
-**5 messages** · 2023-04-28 → 2023-04-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3337)
+**5 messages** · 2023-04-29 → 2023-04-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3337)
 
 **Participants:** larry lorenson, Ryan Gray
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

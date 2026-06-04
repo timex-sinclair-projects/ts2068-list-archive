@@ -1,6 +1,6 @@
 # Sinclair, ZX, Road Trip
 
-**2 messages** · 2023-05-29 → 2023-05-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3660)
+**2 messages** · 2023-05-30 → 2023-05-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3660)
 
 **Participants:** John Mobley, Adam Trionfo
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

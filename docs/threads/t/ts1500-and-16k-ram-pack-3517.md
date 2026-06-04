@@ -32,4 +32,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Repair & restoration](../../topics/repair.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Games](../../topics/games.md)

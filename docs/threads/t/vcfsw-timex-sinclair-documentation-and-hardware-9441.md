@@ -1,6 +1,6 @@
 # VCFSW - Timex/Sinclair documentation and hardware
 
-**10 messages** · 2026-05-31 → 2026-06-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9441)
+**10 messages** · 2026-05-31 → 2026-06-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9441)
 
 **Participants:** David Anderson, Floppy Days Podcast - Randy Kindig, Timothy Swenson, qwertyfan2000, Ryan Gray, Joe VandeZande
 
@@ -23,4 +23,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

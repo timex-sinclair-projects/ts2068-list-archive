@@ -1,6 +1,6 @@
 # Z80 Cross-Compiler for Spectrum/TS 2068?
 
-**17 messages** · 2022-03-18 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1055)
+**17 messages** · 2022-03-18 → 2023-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1055)
 
 **Participants:** Adam Trionfo, Timothy Swenson, JEFFREY L BURRELL, Floppy Days Podcast - Randy Kindig, Willie Jones
 
@@ -40,4 +40,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -1,6 +1,6 @@
 # Using CDs for the TS computers.
 
-**3 messages** · 2025-04-01 → 2025-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7908)
+**3 messages** · 2025-04-01 → 2025-04-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7908)
 
 **Participants:** Christian Mann, Joao Encarnado, RichJ
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) ([↳ #7848](https://ts2068.groups.io/g/main/message/7848)) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

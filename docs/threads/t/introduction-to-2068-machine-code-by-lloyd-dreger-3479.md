@@ -1,6 +1,6 @@
 # Introduction to 2068 Machine Code by Lloyd Dreger
 
-**3 messages** · 2023-05-09 → 2023-05-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3479)
+**3 messages** · 2023-05-10 → 2023-05-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3479)
 
 **Participants:** David Anderson, Adam Trionfo
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [For sale, wanted & collections](../../topics/marketplace.md)

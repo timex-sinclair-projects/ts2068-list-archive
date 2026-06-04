@@ -1,6 +1,6 @@
 # Recursive DEF FN
 
-**4 messages** · 2025-04-04 → 2025-04-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7917)
+**4 messages** · 2025-04-05 → 2025-04-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7917)
 
 **Participants:** Ryan Gray, Timothy Swenson, David Anderson, Adam Trionfo
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md)

@@ -1,6 +1,6 @@
 # T/S 2068 Type-In's
 
-**9 messages** · 2020-12-10 → 2021-09-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/20)
+**9 messages** · 2020-12-11 → 2021-09-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/20)
 
 **Participants:** JEFFREY L BURRELL, Eduardo Fuentes, luisalbertodardis, Luis Alberto D'Ardis, Timothy Swenson, Adam Trionfo, David Anderson
 
@@ -22,4 +22,4 @@
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #344](https://ts2068.groups.io/g/main/message/344)) · [BASIC programming](../../topics/basic.md)
+[Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

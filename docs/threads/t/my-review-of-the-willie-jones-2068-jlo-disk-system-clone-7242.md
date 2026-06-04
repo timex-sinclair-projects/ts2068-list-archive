@@ -32,4 +32,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #7245](https://ts2068.groups.io/g/main/message/7245))
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [TS1510 cartridge interface](../../topics/ts1510.md)

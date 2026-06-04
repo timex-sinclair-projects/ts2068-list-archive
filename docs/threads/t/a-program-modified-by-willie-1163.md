@@ -1,6 +1,6 @@
 # A program modified by Willie
 
-**2 messages** · 2022-03-31 → 2022-03-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1163)
+**2 messages** · 2022-03-31 → 2022-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1163)
 
 **Participants:** David Anderson, Willie Jones
 
@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #79](https://ts2068.groups.io/g/main/message/79))

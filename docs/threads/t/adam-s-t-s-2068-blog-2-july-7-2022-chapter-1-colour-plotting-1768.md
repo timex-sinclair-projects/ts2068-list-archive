@@ -1,6 +1,6 @@
 # Adam's T/S 2068 Blog #2 (July 7, 2022) - Chapter 1: “Colour Plotting”
 
-**4 messages** · 2022-07-10 → 2022-07-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1768)
+**4 messages** · 2022-07-10 → 2022-07-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1768)
 
 **Participants:** Adam Trionfo, Mark Scheck, David Anderson
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md)
+[Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

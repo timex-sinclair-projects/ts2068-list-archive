@@ -1,6 +1,6 @@
 # Added "Star Wahs" by Dale from Astrogames' Tape A3.
 
-**2 messages** · 2023-02-21 → 2023-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2870)
+**2 messages** · 2023-02-22 → 2023-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2870)
 
 **Participants:** Adam Trionfo
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Other retro computers](../../topics/other-retro.md)
+[Newsletters & documentation](../../topics/newsletters.md)

@@ -40,4 +40,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #7094](https://ts2068.groups.io/g/main/message/7094)) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [For sale, wanted & collections](../../topics/marketplace.md)

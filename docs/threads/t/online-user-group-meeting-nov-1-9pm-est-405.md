@@ -1,6 +1,6 @@
 # Online user group meeting Nov 1, 9pm EST
 
-**8 messages** · 2021-10-18 → 2021-11-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/405)
+**8 messages** · 2021-10-18 → 2021-11-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/405)
 
 **Participants:** David Anderson, Greg Bennett, JEFFREY L BURRELL, Claudius, Willie Jones
 
@@ -21,4 +21,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

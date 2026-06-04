@@ -1,6 +1,6 @@
 # Five more detailed questions about creating a TS2068 AROS cartridge image
 
-**13 messages** · 2022-07-19 → 2022-09-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1797)
+**13 messages** · 2022-07-20 → 2022-09-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1797)
 
 **Participants:** qwertyfan2000, David Anderson, JEFFREY L BURRELL, Adam Trionfo, Carl Miles
 
@@ -35,4 +35,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Other retro computers](../../topics/other-retro.md)

@@ -1,6 +1,6 @@
 # Timex Data-Link Watch
 
-**2 messages** · 2026-01-08 → 2026-01-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8939)
+**2 messages** · 2026-01-08 → 2026-01-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8939)
 
 **Participants:** Adam Trionfo, Z
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

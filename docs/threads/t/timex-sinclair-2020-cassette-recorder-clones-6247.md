@@ -1,6 +1,6 @@
 # Timex/Sinclair 2020 Cassette Recorder clones
 
-**16 messages** · 2024-03-06 → 2024-03-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6247)
+**16 messages** · 2024-03-06 → 2024-03-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6247)
 
 **Participants:** Adam Trionfo, Carl Miles, Jeremiah Stoddard, Joao Diogo Ramos, David Anderson, Richard Burt
 
@@ -48,4 +48,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

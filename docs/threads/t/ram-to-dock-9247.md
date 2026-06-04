@@ -1,6 +1,6 @@
 # RAM to DOCK
 
-**2 messages** · 2026-04-11 → 2026-04-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9247)
+**2 messages** · 2026-04-12 → 2026-04-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9247)
 
 **Participants:** Gus Lahoski
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [RAM expansion & RAMdisk](../../topics/ram.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

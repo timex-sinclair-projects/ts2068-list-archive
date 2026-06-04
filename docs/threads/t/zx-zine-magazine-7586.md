@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Joysticks & controllers](../../topics/joysticks.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

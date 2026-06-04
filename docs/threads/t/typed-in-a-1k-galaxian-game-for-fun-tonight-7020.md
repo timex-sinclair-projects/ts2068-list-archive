@@ -1,6 +1,6 @@
 # Typed in a 1K "Galaxian" game for fun tonight
 
-**12 messages** · 2024-09-12 → 2024-09-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7020)
+**12 messages** · 2024-09-13 → 2024-09-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7020)
 
 **Participants:** andy, Adam Trionfo, Ryan Gray, David Anderson
 
@@ -36,4 +36,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Printers & plotters](../../topics/printers.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)

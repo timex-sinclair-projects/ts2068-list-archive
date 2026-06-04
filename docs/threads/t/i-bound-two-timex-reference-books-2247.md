@@ -1,6 +1,6 @@
 # I Bound Two Timex Reference Books
 
-**2 messages** · 2022-10-27 → 2022-10-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2247)
+**2 messages** · 2022-10-27 → 2022-10-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2247)
 
 **Participants:** Adam Trionfo, qwertyfan2000
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Books & manuals](../../topics/books.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

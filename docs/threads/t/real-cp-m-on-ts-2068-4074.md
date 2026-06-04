@@ -64,4 +64,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[RAM expansion & RAMdisk](../../topics/ram.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [CP/M](../../topics/cpm.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md)

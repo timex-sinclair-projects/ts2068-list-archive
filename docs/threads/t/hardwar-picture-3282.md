@@ -1,6 +1,6 @@
 # Hardwar Picture
 
-**5 messages** · 2023-04-23 → 2023-04-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3282)
+**5 messages** · 2023-04-23 → 2023-04-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3282)
 
 **Participants:** panderson1196, Willie Jones, David Anderson
 
@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

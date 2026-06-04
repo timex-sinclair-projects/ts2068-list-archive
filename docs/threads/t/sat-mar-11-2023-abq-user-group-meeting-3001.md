@@ -1,6 +1,6 @@
 # Sat. Mar. 11, 2023: ABQ User Group "Meeting"
 
-**1 messages** · 2023-03-16 → 2023-03-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3001)
+**1 messages** · 2023-03-17 → 2023-03-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3001)
 
 **Participants:** Adam Trionfo
 
@@ -36,4 +36,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)

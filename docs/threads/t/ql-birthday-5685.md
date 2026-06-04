@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -1,6 +1,6 @@
 # Print "Byte Power" to from T/S 2068 Emulator?
 
-**15 messages** · 2022-03-09 → 2022-03-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/961)
+**15 messages** · 2022-03-09 → 2022-03-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/961)
 
 **Participants:** Adam Trionfo, David Anderson, Neil C., Scott Hardin, Paulo Leite
 
@@ -104,4 +104,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #979](https://ts2068.groups.io/g/main/message/979)) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

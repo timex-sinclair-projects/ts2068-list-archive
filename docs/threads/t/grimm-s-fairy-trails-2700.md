@@ -1,6 +1,6 @@
 # Grimm’s Fairy Trails
 
-**40 messages** · 2023-01-24 → 2023-01-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2700)
+**40 messages** · 2023-01-25 → 2023-02-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2700)
 
 **Participants:** Adam Trionfo, David Anderson, Tim H, Timothy Swenson, Ryan Gray, qwertyfan2000, Claudius, Gustavo pane, JEFFREY L BURRELL, Joao Encarnado, lorensonle, John Mobley, larry lorenson
 
@@ -73,4 +73,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) ([↳ #2719](https://ts2068.groups.io/g/main/message/2719)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #2754](https://ts2068.groups.io/g/main/message/2754))
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

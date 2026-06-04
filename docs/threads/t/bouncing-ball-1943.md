@@ -1,6 +1,6 @@
 # Bouncing Ball
 
-**3 messages** · 2022-09-03 → 2022-09-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1943)
+**3 messages** · 2022-09-04 → 2022-09-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1943)
 
 **Participants:** Adam Trionfo, David Anderson
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

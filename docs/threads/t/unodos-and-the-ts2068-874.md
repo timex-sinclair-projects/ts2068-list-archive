@@ -1,6 +1,6 @@
 # UnoDos and the TS2068
 
-**79 messages** · 2022-02-27 → 2022-08-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/874)
+**79 messages** · 2022-02-27 → 2022-08-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/874)
 
 **Participants:** JEFFREY L BURRELL, David Anderson, Adam Trionfo, Willie Jones, Greg Skuza, François Lanciault, Timothy Swenson, Luis Alberto D'Ardis, Richard Burt, Andrew Owen
 
@@ -92,4 +92,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)

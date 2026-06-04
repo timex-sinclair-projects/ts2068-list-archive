@@ -1,6 +1,6 @@
 # TCC cartridge and DivIDE 57c
 
-**7 messages** · 2024-08-11 → 2024-08-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6925)
+**7 messages** · 2024-08-12 → 2024-08-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6925)
 
 **Participants:** RichJ, Adam Trionfo, David Anderson, Joao Encarnado, Ricardo Calcagno
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

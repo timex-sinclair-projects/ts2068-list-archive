@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md)

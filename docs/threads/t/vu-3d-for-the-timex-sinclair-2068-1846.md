@@ -1,6 +1,6 @@
 # "VU-3D" for the Timex/Sinclair 2068
 
-**2 messages** · 2022-08-08 → 2022-08-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1846)
+**2 messages** · 2022-08-08 → 2022-08-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1846)
 
 **Participants:** Adam Trionfo
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)
+[Utilities & applications](../../topics/utilities.md) ([↳ #1831](https://ts2068.groups.io/g/main/message/1831)) · [User group meetings & events](../../topics/meetings.md)

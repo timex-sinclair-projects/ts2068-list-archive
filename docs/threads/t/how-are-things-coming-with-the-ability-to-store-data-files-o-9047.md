@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Utilities & applications](../../topics/utilities.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)

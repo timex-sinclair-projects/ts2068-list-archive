@@ -1,6 +1,6 @@
 # BASIC Games; was: Re: Compute magazine
 
-**4 messages** · 2025-04-18 → 2025-04-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7954)
+**4 messages** · 2025-04-19 → 2025-04-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7954)
 
 **Participants:** qwertyfan2000, Adam Trionfo, Floppy Days Podcast - Randy Kindig
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md) · [Other retro computers](../../topics/other-retro.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #7959](https://ts2068.groups.io/g/main/message/7959)) · [For sale, wanted & collections](../../topics/marketplace.md)

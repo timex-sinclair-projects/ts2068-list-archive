@@ -19,7 +19,3 @@ View/download on the original groups.io message (group membership required).
 - [Lon Hildreth - Digital Research receipts.pdf](https://ts2068.groups.io/g/main/message/4718) — application/octet-stream, 3904 KB (groups.io #4718)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[CP/M](../../topics/cpm.md) · [Newsletters & documentation](../../topics/newsletters.md)

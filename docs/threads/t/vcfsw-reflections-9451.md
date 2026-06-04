@@ -1,6 +1,6 @@
 # VCFSW reflections
 
-**5 messages** · 2026-06-01 → 2026-06-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9451)
+**5 messages** · 2026-06-01 → 2026-06-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9451)
 
 **Participants:** Floppy Days Podcast - Randy Kindig, qwertyfan2000, Don Crawford, David Anderson
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -15,3 +15,7 @@
 | [8467](https://ts2068.groups.io/g/main/message/8467) | Fri, 12 Sep 2025 | Christian Mann | Re: [TS2068] Late for the meeting. |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

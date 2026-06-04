@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[User group meetings & events](../../topics/meetings.md)

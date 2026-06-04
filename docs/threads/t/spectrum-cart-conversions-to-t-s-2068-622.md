@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [BASIC programming](../../topics/basic.md)

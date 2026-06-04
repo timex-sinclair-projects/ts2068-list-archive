@@ -1,6 +1,6 @@
 # TS Online User Group Meeting Monday January 5
 
-**5 messages** · 2026-01-01 → 2026-01-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8887)
+**5 messages** · 2026-01-01 → 2026-01-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8887)
 
 **Participants:** Josef Jelinek, David Anderson, Adam Trionfo, a
 
@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Books & manuals](../../topics/books.md) · [Other retro computers](../../topics/other-retro.md)

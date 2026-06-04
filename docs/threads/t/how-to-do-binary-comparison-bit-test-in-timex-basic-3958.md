@@ -1,6 +1,6 @@
 # How to do Binary Comparison (BIT Test) in Timex Basic
 
-**22 messages** · 2023-07-05 → 2023-07-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3958)
+**22 messages** · 2023-07-05 → 2023-07-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3958)
 
 **Participants:** kevin.personal, Eduardo Fuentes, Michael A. Druckenmiller Sr, John Mobley, Ryan Gray, Adam Trionfo, JEFFREY L BURRELL, David Anderson
 
@@ -44,4 +44,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[TS2068 / TC2068](../../topics/ts2068.md)

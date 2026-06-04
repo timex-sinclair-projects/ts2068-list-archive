@@ -1,6 +1,6 @@
 # Local Timex Users; was: I Have Unscanned Timex/Sinclair Books
 
-**56 messages** · 2021-06-14 → 2022-06-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/87)
+**56 messages** · 2021-06-14 → 2022-06-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/87)
 
 **Participants:** Adam Trionfo, David Anderson, Timothy Swenson, florit+groupsio, Carl Miles, JEFFREY L BURRELL, Edward Solly, Louis Florit, Neil C., Willie Jones
 
@@ -89,4 +89,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #98](https://ts2068.groups.io/g/main/message/98)) · [Books & manuals](../../topics/books.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #1024](https://ts2068.groups.io/g/main/message/1024))
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

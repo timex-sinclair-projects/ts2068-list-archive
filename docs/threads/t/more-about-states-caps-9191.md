@@ -1,6 +1,6 @@
 # More about States & Caps
 
-**2 messages** · 2026-04-03 → 2026-04-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9191)
+**2 messages** · 2026-04-03 → 2026-04-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9191)
 
 **Participants:** Gus Lahoski, qwertyfan2000
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Tape, cassette & loading](../../topics/tape-loading.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #9186](https://ts2068.groups.io/g/main/message/9186)) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

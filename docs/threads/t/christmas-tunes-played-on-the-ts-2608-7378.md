@@ -1,6 +1,6 @@
 # Christmas tunes played on the TS 2608
 
-**17 messages** · 2024-12-03 → 2024-12-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7378)
+**17 messages** · 2024-12-03 → 2024-12-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7378)
 
 **Participants:** Adam Trionfo, David Anderson, Ryan Gray, Carl Miles, ***
 
@@ -40,4 +40,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #7387](https://ts2068.groups.io/g/main/message/7387))
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md) · [Other retro computers](../../topics/other-retro.md)

@@ -1,6 +1,6 @@
 # Did something stupid with TS2068 Extender and Twister/ROM/HDMI card
 
-**3 messages** · 2024-02-08 → 2024-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5959)
+**3 messages** · 2024-02-09 → 2024-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5959)
 
 **Participants:** Dennis.g.brown, David Anderson
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [CP/M](../../topics/cpm.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

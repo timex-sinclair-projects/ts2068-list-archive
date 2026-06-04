@@ -1,6 +1,6 @@
 # Just found the group
 
-**6 messages** · 2021-07-07 → 2021-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/234)
+**6 messages** · 2021-07-08 → 2021-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/234)
 
 **Participants:** Bobby Avi, Eduardo Fuentes, Luis Alberto D'Ardis, David Anderson, Adam Trionfo
 
@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #239](https://ts2068.groups.io/g/main/message/239))
+[TS2068 / TC2068](../../topics/ts2068.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)

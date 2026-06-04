@@ -1,6 +1,6 @@
 # update regarding the TS1510 cartridge adapters, to Carl
 
-**3 messages** · 2024-07-09 → 2024-07-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6759)
+**3 messages** · 2024-07-10 → 2024-07-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6759)
 
 **Participants:** RichJ, Carl Miles
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [For sale, wanted & collections](../../topics/marketplace.md)

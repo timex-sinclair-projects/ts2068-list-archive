@@ -1,6 +1,6 @@
 # Elite without Lens Lock Tech?
 
-**10 messages** · 2022-02-17 → 2022-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/798)
+**10 messages** · 2022-02-18 → 2022-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/798)
 
 **Participants:** Adam Trionfo, JEFFREY L BURRELL, David Anderson, Paulo Leite
 
@@ -33,4 +33,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md)

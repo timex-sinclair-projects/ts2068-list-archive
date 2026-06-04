@@ -1,6 +1,6 @@
 # 2068 7 Game Cartridge
 
-**3 messages** · 2023-05-15 → 2023-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3527)
+**3 messages** · 2023-05-16 → 2023-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3527)
 
 **Participants:** Willie Jones, David Anderson
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Games](../../topics/games.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2992](https://ts2068.groups.io/g/main/message/2992)) · [Repair & restoration](../../topics/repair.md) ([↳ #2965](https://ts2068.groups.io/g/main/message/2965)) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

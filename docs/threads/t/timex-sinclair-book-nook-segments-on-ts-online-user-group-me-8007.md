@@ -1,6 +1,6 @@
 # Timex/Sinclair Book Nook Segments on TS Online User Group Meetings?
 
-**10 messages** · 2025-05-03 → 2025-05-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8007)
+**10 messages** · 2025-05-03 → 2025-05-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8007)
 
 **Participants:** David Anderson, Adam Trionfo, Thomas Hynes, Christian Mann
 
@@ -23,4 +23,4 @@
 
 ## Indexed under
 
-[Books & manuals](../../topics/books.md) ([↳ #8012](https://ts2068.groups.io/g/main/message/8012)) · [User group meetings & events](../../topics/meetings.md)
+[User group meetings & events](../../topics/meetings.md)

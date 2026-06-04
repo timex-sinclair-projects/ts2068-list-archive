@@ -1,6 +1,6 @@
 # LOAD "" CODE with Zesarux
 
-**23 messages** · 2023-12-24 → 2024-01-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5336)
+**23 messages** · 2023-12-25 → 2024-01-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5336)
 
 **Participants:** David Anderson, Timothy Swenson, Adam Trionfo, Ryan Gray, Willie Jones, Greg Skuza, Joao Encarnado
 
@@ -44,4 +44,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #5386](https://ts2068.groups.io/g/main/message/5386)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

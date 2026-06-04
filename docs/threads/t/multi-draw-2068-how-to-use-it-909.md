@@ -1,6 +1,6 @@
 # Multi-Draw 2068 - How to Use it?
 
-**14 messages** · 2022-03-02 → 2022-03-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/909)
+**14 messages** · 2022-03-03 → 2022-03-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/909)
 
 **Participants:** Adam Trionfo, Richard Burt, David Anderson
 
@@ -46,4 +46,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Joysticks & controllers](../../topics/joysticks.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #927](https://ts2068.groups.io/g/main/message/927)) · [Books & manuals](../../topics/books.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

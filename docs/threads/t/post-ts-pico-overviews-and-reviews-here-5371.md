@@ -1,6 +1,6 @@
 # Post TS Pico Overviews and Reviews Here
 
-**3 messages** · 2023-12-29 → 2023-12-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5371)
+**3 messages** · 2023-12-30 → 2023-12-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5371)
 
 **Participants:** Adam Trionfo, Z, Ricardo Calcagno
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md)

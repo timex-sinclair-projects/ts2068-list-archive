@@ -1,6 +1,6 @@
 # Clobber Castle, and old type-in
 
-**6 messages** · 2023-04-11 → 2023-04-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3110)
+**6 messages** · 2023-04-12 → 2023-04-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3110)
 
 **Participants:** Ryan Gray, Adam Trionfo, David Anderson
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Newsletters & documentation](../../topics/newsletters.md)

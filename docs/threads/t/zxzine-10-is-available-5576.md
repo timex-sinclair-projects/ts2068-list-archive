@@ -1,6 +1,6 @@
 # Zxzine #10 is available
 
-**15 messages** · 2024-01-10 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5576)
+**15 messages** · 2024-01-10 → 2024-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5576)
 
 **Participants:** Adam Trionfo, David Anderson, Ryan Gray, Timothy Swenson, Louis Florit, Floppy Days Podcast - Randy Kindig, Carl Miles, andy
 
@@ -37,4 +37,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

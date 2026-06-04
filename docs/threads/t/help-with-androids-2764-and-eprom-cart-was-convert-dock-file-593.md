@@ -1,6 +1,6 @@
 # Help with Androids 2764 and EPROM cart; was Convert Dock File to BIN File?
 
-**17 messages** · 2022-01-02 → 2022-01-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/593)
+**17 messages** · 2022-01-02 → 2022-01-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/593)
 
 **Participants:** Adam Trionfo, Kevin Steinhaus, David Anderson, JEFFREY L BURRELL, kevins, Carl Miles
 
@@ -45,4 +45,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

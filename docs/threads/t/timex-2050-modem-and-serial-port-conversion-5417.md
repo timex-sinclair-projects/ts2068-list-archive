@@ -1,6 +1,6 @@
 # Timex 2050 Modem and Serial Port Conversion
 
-**53 messages** · 2024-01-02 → 2026-02-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5417)
+**53 messages** · 2024-01-02 → 2026-02-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5417)
 
 **Participants:** Adam Trionfo, Carl Miles, David Anderson, Ryan Gray, Jon, Paul Holmgren, a, Z, Eduardo Fuentes, Kevin, Timothy Swenson, Willie Jones, ArcadeDanger Danger
 
@@ -102,4 +102,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #5493](https://ts2068.groups.io/g/main/message/5493))
+[Other retro computers](../../topics/other-retro.md)

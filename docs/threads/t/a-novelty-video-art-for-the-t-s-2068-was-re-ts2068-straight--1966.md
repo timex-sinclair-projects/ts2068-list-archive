@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)
+[Printers & plotters](../../topics/printers.md) · [Newsletters & documentation](../../topics/newsletters.md)

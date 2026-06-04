@@ -73,4 +73,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS1510 cartridge interface](../../topics/ts1510.md) · [Games](../../topics/games.md) · [Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md)

@@ -1,6 +1,6 @@
 # ZX81 tape conversion walkthrough
 
-**4 messages** · 2024-11-10 → 2024-11-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7294)
+**4 messages** · 2024-11-11 → 2024-11-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7294)
 
 **Participants:** Tim H, David Anderson, Ryan Gray, larry lorenson
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

@@ -1,6 +1,6 @@
 # ABQ User Group Meeting - Sat. Jan. 20, 2024
 
-**2 messages** · 2024-01-21 → 2024-01-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5724)
+**2 messages** · 2024-01-21 → 2024-01-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5724)
 
 **Participants:** Adam Trionfo
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md)

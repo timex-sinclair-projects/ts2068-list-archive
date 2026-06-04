@@ -1,6 +1,6 @@
 # Chicago Classic Computing
 
-**4 messages** · 2022-10-17 → 2022-10-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2135)
+**4 messages** · 2022-10-17 → 2022-10-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2135)
 
 **Participants:** John Mobley, David Anderson, Bruno Florindo
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [For sale, wanted & collections](../../topics/marketplace.md)

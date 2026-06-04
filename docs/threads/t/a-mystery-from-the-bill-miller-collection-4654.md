@@ -1,6 +1,6 @@
 # A mystery from the Bill Miller collection
 
-**6 messages** · 2023-10-31 → 2023-11-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4654)
+**6 messages** · 2023-11-01 → 2023-11-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4654)
 
 **Participants:** David Anderson, Luis Alberto D'Ardis, Carl Miles, Louis Florit
 
@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Prototypes & rarities](../../topics/prototypes.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

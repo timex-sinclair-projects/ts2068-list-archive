@@ -1,6 +1,6 @@
 # 1983 and naming
 
-**12 messages** · 2023-11-12 → 2023-11-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4791)
+**12 messages** · 2023-11-12 → 2023-11-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4791)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson, Mark Scheck, Joao Diogo Ramos, Louis Florit
 
@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)

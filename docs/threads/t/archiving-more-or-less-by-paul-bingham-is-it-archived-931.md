@@ -1,6 +1,6 @@
 # Archiving: "More or Less" by Paul Bingham - Is it Archived?
 
-**9 messages** · 2022-03-04 → 2022-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/931)
+**9 messages** · 2022-03-05 → 2022-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/931)
 
 **Participants:** Adam Trionfo, David Anderson, Neil C., Carl Miles
 
@@ -32,4 +32,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #1010](https://ts2068.groups.io/g/main/message/1010)) · [BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

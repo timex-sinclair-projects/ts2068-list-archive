@@ -23,7 +23,3 @@ View/download on the original groups.io message (group membership required).
 - [Byte_Power_(1988_Fall)_GRAFIX_II_Screenshot_02.png](https://ts2068.groups.io/g/main/message/3440) — image/png, 29 KB (groups.io #3440)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

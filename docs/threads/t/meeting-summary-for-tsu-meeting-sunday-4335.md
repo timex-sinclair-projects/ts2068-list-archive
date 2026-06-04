@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

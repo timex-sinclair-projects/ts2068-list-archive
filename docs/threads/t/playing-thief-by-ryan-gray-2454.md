@@ -1,6 +1,6 @@
 # Playing "Thief" by Ryan Gray
 
-**12 messages** · 2022-12-09 → 2022-12-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2454)
+**12 messages** · 2022-12-10 → 2022-12-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2454)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson
 
@@ -39,4 +39,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[User group meetings & events](../../topics/meetings.md)

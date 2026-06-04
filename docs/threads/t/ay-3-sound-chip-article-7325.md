@@ -1,6 +1,6 @@
 # AY-3 Sound Chip Article
 
-**8 messages** · 2024-11-19 → 2024-11-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7325)
+**8 messages** · 2024-11-19 → 2024-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7325)
 
 **Participants:** josef.jelinek, peyton.bratton, David Anderson, Claudius, Adam Trionfo, Ricardo Calcagno, Josef Jelinek
 
@@ -21,4 +21,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [Utilities & applications](../../topics/utilities.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)

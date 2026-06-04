@@ -24,7 +24,3 @@ View/download on the original groups.io message (group membership required).
 - [IMG_9776.jpeg](https://ts2068.groups.io/g/main/message/9355) — image/jpeg, 1286 KB (groups.io #9355)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #9359](https://ts2068.groups.io/g/main/message/9359))

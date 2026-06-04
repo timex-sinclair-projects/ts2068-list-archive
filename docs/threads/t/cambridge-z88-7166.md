@@ -105,7 +105,3 @@ View/download on the original groups.io message (group membership required).
 - [image_123650291.JPG](https://ts2068.groups.io/g/main/message/7194) — image/jpeg, 275 KB (groups.io #7194)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Prototypes & rarities](../../topics/prototypes.md) · [Repair & restoration](../../topics/repair.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md) ([↳ #7208](https://ts2068.groups.io/g/main/message/7208))

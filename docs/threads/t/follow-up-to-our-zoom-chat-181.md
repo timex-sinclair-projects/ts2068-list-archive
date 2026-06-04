@@ -1,6 +1,6 @@
 # follow up to our zoom chat
 
-**4 messages** · 2021-07-01 → 2021-07-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/181)
+**4 messages** · 2021-07-01 → 2021-07-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/181)
 
 **Participants:** David Anderson, Jonathan Toy, Adam Trionfo
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) ([↳ #178](https://ts2068.groups.io/g/main/message/178)) · [For sale, wanted & collections](../../topics/marketplace.md)

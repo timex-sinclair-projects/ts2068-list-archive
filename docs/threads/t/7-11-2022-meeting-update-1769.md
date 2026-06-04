@@ -1,6 +1,6 @@
 # 7/11/2022 Meeting Update
 
-**2 messages** · 2022-07-11 → 2022-07-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1769)
+**2 messages** · 2022-07-12 → 2022-07-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1769)
 
 **Participants:** Adam Trionfo, David Anderson
 

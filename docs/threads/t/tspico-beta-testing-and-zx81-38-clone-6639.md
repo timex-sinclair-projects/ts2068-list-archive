@@ -1,6 +1,6 @@
 # TSPico beta testing and ZX81+38 clone
 
-**1 messages** · 2024-06-12 → 2024-06-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6639)
+**1 messages** · 2024-06-13 → 2024-06-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6639)
 
 **Participants:** RichJ
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

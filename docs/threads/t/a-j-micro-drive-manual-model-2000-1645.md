@@ -1,6 +1,6 @@
 # A&J Micro Drive Manual Model 2000
 
-**1 messages** · 2022-06-19 → 2022-06-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1645)
+**1 messages** · 2022-06-20 → 2022-06-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1645)
 
 **Participants:** Willie Jones
 
@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Books & manuals](../../topics/books.md)
+[User group meetings & events](../../topics/meetings.md)

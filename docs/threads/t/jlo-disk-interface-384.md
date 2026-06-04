@@ -40,4 +40,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [CP/M](../../topics/cpm.md)

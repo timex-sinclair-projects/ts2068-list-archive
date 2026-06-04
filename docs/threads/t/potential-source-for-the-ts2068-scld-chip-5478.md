@@ -37,4 +37,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #5503](https://ts2068.groups.io/g/main/message/5503))
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

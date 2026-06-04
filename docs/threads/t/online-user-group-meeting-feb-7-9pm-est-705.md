@@ -1,6 +1,6 @@
 # Online User Group Meeting Feb 7 9pm EST
 
-**8 messages** · 2022-02-02 → 2022-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/705)
+**8 messages** · 2022-02-03 → 2022-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/705)
 
 **Participants:** David Anderson, Adam Trionfo, Jack Boatwright, Carl Miles, Claudius
 
@@ -29,4 +29,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #715](https://ts2068.groups.io/g/main/message/715)) · [User group meetings & events](../../topics/meetings.md)
+[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

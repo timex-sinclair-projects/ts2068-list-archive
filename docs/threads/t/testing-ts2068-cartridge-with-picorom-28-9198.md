@@ -1,6 +1,6 @@
 # Testing TS2068 Cartridge with PicoROM-28
 
-**2 messages** · 2026-04-04 → 2026-04-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9198)
+**2 messages** · 2026-04-05 → 2026-04-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9198)
 
 **Participants:** Jon, Carl Miles
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

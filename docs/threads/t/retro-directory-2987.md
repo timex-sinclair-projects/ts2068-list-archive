@@ -1,6 +1,6 @@
 # Retro Directory
 
-**2 messages** · 2023-03-11 → 2023-05-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2987)
+**2 messages** · 2023-03-11 → 2023-05-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2987)
 
 **Participants:** John Mobley
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3500](https://ts2068.groups.io/g/main/message/3500)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Joysticks & controllers](../../topics/joysticks.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

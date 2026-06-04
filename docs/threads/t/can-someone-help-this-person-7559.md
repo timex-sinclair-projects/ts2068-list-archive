@@ -1,6 +1,6 @@
 # Can someone help this person?
 
-**2 messages** · 2025-01-20 → 2025-01-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7559)
+**2 messages** · 2025-01-20 → 2025-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7559)
 
 **Participants:** David Anderson, Floppy Days Podcast - Randy Kindig
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[User group meetings & events](../../topics/meetings.md)

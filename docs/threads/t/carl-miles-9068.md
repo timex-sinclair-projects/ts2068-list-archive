@@ -1,6 +1,6 @@
 # Carl Miles
 
-**3 messages** · 2026-03-08 → 2026-03-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9068)
+**3 messages** · 2026-03-09 → 2026-03-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9068)
 
 **Participants:** RichJ
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS1510 cartridge interface](../../topics/ts1510.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

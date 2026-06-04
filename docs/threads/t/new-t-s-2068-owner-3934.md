@@ -1,6 +1,6 @@
 # new T/S 2068 owner
 
-**7 messages** · 2023-06-29 → 2023-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3934)
+**7 messages** · 2023-06-30 → 2023-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3934)
 
 **Participants:** Floppy Days Podcast - Randy Kindig, David Anderson, Willie Jones, Adam Trionfo
 
@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [CP/M](../../topics/cpm.md)

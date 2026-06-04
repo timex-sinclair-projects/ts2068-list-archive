@@ -1,6 +1,6 @@
 # TS2068 multi-cart
 
-**3 messages** · 2023-09-10 → 2023-09-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4266)
+**3 messages** · 2023-09-11 → 2023-09-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4266)
 
 **Participants:** Floppy Days Podcast - Randy Kindig, David Anderson, ariel.ranieri.sistemas
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

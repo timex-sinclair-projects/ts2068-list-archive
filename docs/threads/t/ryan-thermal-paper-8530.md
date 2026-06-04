@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md)

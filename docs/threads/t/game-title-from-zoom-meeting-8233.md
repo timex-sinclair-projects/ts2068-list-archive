@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #8241](https://ts2068.groups.io/g/main/message/8241)) · [Games](../../topics/games.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

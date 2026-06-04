@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #3595](https://ts2068.groups.io/g/main/message/3595)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) ([↳ #3610](https://ts2068.groups.io/g/main/message/3610)) · [User group meetings & events](../../topics/meetings.md)

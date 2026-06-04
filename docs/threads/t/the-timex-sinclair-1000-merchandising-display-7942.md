@@ -1,6 +1,6 @@
 # The Timex/Sinclair 1000 Merchandising Display
 
-**12 messages** · 2025-04-17 → 2025-04-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7942)
+**12 messages** · 2025-04-18 → 2025-04-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7942)
 
 **Participants:** Adam Trionfo, David Anderson, Russ Perry Jr, Timothy Swenson, Carl Miles
 
@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #7952](https://ts2068.groups.io/g/main/message/7952)) · [Newsletters & documentation](../../topics/newsletters.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [User group meetings & events](../../topics/meetings.md)

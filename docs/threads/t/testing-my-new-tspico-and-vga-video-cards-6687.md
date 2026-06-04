@@ -1,6 +1,6 @@
 # Testing my new TSPico and VGA video cards
 
-**7 messages** · 2024-06-24 → 2024-06-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6687)
+**7 messages** · 2024-06-25 → 2024-06-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6687)
 
 **Participants:** JEFFREY L BURRELL, RichJ, Joe VandeZande, David Anderson
 
@@ -20,4 +20,4 @@
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

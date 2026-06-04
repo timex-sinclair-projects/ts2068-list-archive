@@ -1,6 +1,6 @@
 # Flashing the ESP for ZX Wespi
 
-**5 messages** · 2023-02-08 → 2023-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2813)
+**5 messages** · 2023-02-09 → 2023-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2813)
 
 **Participants:** larry lorenson, David Anderson, Tim H, Kevin Steinhaus
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[BASIC programming](../../topics/basic.md) · [Books & manuals](../../topics/books.md)

@@ -1,6 +1,6 @@
 # Nov. Monday Meeting?
 
-**2 messages** · 2022-10-24 → 2022-10-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2222)
+**2 messages** · 2022-10-25 → 2022-10-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2222)
 
 **Participants:** Adam Trionfo, David Anderson
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

@@ -1,6 +1,6 @@
 # ZX81 / TS1000 Motherboard
 
-**25 messages** · 2024-08-08 → 2025-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6907)
+**25 messages** · 2024-08-09 → 2025-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6907)
 
 **Participants:** Ryan Gray, Joao Diogo Ramos, Timothy Swenson, Joao Encarnado, David Anderson, Tim H, Louis Florit, Mark Scheck, Brett Hallen, Marc Kloosterman, Lee Hart, tuciacarvalho, Carl Miles, Thomas Hynes
 
@@ -64,4 +64,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) ([↳ #7848](https://ts2068.groups.io/g/main/message/7848)) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[User group meetings & events](../../topics/meetings.md)

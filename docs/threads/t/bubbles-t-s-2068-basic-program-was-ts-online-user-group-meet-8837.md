@@ -1,6 +1,6 @@
 # "Bubbles" T/S 2068 BASIC Program; was: TS Online User Group Meeting Sunday December 21
 
-**12 messages** · 2025-12-17 → 2025-12-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8837)
+**12 messages** · 2025-12-17 → 2025-12-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8837)
 
 **Participants:** Adam Trionfo, David Anderson, Carl Miles, SuperMikeNJ
 
@@ -35,4 +35,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) ([↳ #8865](https://ts2068.groups.io/g/main/message/8865)) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

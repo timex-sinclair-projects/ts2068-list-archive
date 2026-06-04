@@ -1,6 +1,6 @@
 # YouTube recording of Monday, March 7 meeting
 
-**2 messages** · 2022-03-08 → 2022-03-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/956)
+**2 messages** · 2022-03-09 → 2022-03-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/956)
 
 **Participants:** David Anderson, Jimmy Ipock
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [User group meetings & events](../../topics/meetings.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

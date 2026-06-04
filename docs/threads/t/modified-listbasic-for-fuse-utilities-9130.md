@@ -1,6 +1,6 @@
 # Modified listbasic for FUSE utilities
 
-**1 messages** · 2026-03-25 → 2026-03-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9130)
+**1 messages** · 2026-03-26 → 2026-03-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9130)
 
 **Participants:** Ryan Gray
 
@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

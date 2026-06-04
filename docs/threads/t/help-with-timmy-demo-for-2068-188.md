@@ -1,6 +1,6 @@
 # Help with Timmy Demo for 2068
 
-**11 messages** · 2021-07-01 → 2021-10-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/188)
+**11 messages** · 2021-07-02 → 2021-10-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/188)
 
 **Participants:** Adam Trionfo, David Anderson, Timothy Swenson, Carl Miles, Tygrys
 
@@ -24,4 +24,4 @@
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

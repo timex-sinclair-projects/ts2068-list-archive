@@ -1,6 +1,6 @@
 # TS Pico documentation
 
-**10 messages** · 2023-11-20 → 2023-11-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4896)
+**10 messages** · 2023-11-20 → 2023-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4896)
 
 **Participants:** David Anderson, Floppy Days Podcast - Randy Kindig, Ryan Gray, Adam Trionfo, Bobby Avi, ***
 
@@ -40,4 +40,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Books & manuals](../../topics/books.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)

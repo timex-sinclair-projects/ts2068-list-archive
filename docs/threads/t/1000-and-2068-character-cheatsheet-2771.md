@@ -1,6 +1,6 @@
 # 1000 and 2068 Character Cheatsheet
 
-**6 messages** · 2023-01-30 → 2023-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2771)
+**6 messages** · 2023-01-31 → 2023-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2771)
 
 **Participants:** Ryan Gray, David Anderson, Adam Trionfo
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Books & manuals](../../topics/books.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)

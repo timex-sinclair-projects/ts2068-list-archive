@@ -1,6 +1,6 @@
 # Modems and Voice-Over-IP Lines
 
-**84 messages** · 2023-12-20 → 2024-03-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5281)
+**84 messages** · 2023-12-21 → 2024-03-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5281)
 
 **Participants:** Adam Trionfo, David Anderson, Ryan Gray, Jon, Paul Holmgren, Joao Encarnado, qwertyfan2000, Carl Miles, Greg Skuza, Mark Martin, JEFFREY L BURRELL, Joao Diogo Ramos, Louis Florit
 
@@ -121,4 +121,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Games](../../topics/games.md) ([↳ #6320](https://ts2068.groups.io/g/main/message/6320)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

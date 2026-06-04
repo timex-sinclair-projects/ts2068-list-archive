@@ -1,6 +1,6 @@
 # Timex 1000 Weird Motherboard Wire
 
-**6 messages** · 2022-12-18 → 2022-12-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2515)
+**6 messages** · 2022-12-18 → 2022-12-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2515)
 
 **Participants:** Adam Trionfo, Tim H, Brett Hallen, Ryan Gray
 
@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)
+[Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)

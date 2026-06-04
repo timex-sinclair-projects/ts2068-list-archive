@@ -1,6 +1,6 @@
 # Blank Cassette Tapes used by Jacob Bullock
 
-**1 messages** · 2022-03-13 → 2022-03-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1014)
+**1 messages** · 2022-03-14 → 2022-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1014)
 
 **Participants:** Adam Trionfo
 
@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Repair & restoration](../../topics/repair.md)

@@ -1,6 +1,6 @@
 # Familiar loading noise and font in Netflix's "Choose or Die"
 
-**3 messages** · 2022-04-19 → 2022-04-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1281)
+**3 messages** · 2022-04-20 → 2022-04-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1281)
 
 **Participants:** zxspectrum128, Adam Trionfo
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Other retro computers](../../topics/other-retro.md)
+[CP/M](../../topics/cpm.md) · [Other retro computers](../../topics/other-retro.md)

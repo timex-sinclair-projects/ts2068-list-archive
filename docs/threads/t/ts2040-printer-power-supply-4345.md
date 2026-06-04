@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

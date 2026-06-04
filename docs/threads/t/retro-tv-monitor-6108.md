@@ -1,6 +1,6 @@
 # retro TV/Monitor
 
-**7 messages** · 2024-02-19 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6108)
+**7 messages** · 2024-02-20 → 2024-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6108)
 
 **Participants:** Paul Holmgren, Carl Miles, David Anderson
 
@@ -32,4 +32,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Other retro computers](../../topics/other-retro.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

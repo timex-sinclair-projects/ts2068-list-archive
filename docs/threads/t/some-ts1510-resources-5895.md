@@ -1,6 +1,6 @@
 # Some TS1510 resources
 
-**2 messages** · 2024-02-05 → 2024-02-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5895)
+**2 messages** · 2024-02-06 → 2024-02-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5895)
 
 **Participants:** David Anderson, Bruno Florindo
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Utilities & applications](../../topics/utilities.md)

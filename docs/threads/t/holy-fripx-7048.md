@@ -1,6 +1,6 @@
 # HOLY FRIPX
 
-**2 messages** · 2024-09-20 → 2024-09-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7048)
+**2 messages** · 2024-09-21 → 2024-09-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7048)
 
 **Participants:** Paul Holmgren, Joao Diogo Ramos
 
@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md)

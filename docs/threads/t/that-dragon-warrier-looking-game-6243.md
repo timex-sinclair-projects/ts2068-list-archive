@@ -1,6 +1,6 @@
 # That "Dragon Warrier-Looking" Game
 
-**13 messages** · 2024-03-05 → 2024-03-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6243)
+**13 messages** · 2024-03-06 → 2024-03-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6243)
 
 **Participants:** Adam Trionfo, Jeremiah Stoddard, David Anderson
 
@@ -35,4 +35,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Books & manuals](../../topics/books.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [CP/M](../../topics/cpm.md) ([↳ #6277](https://ts2068.groups.io/g/main/message/6277))

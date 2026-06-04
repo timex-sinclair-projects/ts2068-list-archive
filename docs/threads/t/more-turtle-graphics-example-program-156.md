@@ -1,6 +1,6 @@
 # More 'Turtle Graphics' Example Program?
 
-**8 messages** · 2021-06-29 → 2021-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/156)
+**8 messages** · 2021-06-29 → 2021-07-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/156)
 
 **Participants:** Adam Trionfo, David Anderson, Luis Alberto D'Ardis, Bobby Avi
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [User group meetings & events](../../topics/meetings.md)

@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

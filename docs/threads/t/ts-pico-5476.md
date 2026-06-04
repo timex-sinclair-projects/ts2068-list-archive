@@ -1,6 +1,6 @@
 # TS-Pico
 
-**6 messages** · 2024-01-04 → 2024-01-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5476)
+**6 messages** · 2024-01-04 → 2024-01-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5476)
 
 **Participants:** Ricardo Calcagno, Richard Burt, David Ellis, David Anderson, François Lanciault
 
@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #5503](https://ts2068.groups.io/g/main/message/5503))

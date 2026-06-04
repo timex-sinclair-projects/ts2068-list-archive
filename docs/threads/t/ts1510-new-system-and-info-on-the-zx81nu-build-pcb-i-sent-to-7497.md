@@ -1,6 +1,6 @@
 # TS1510 new system and info on the ZX81NU build PCB I sent to you.
 
-**1 messages** · 2025-01-03 → 2025-01-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7497)
+**1 messages** · 2025-01-04 → 2025-01-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7497)
 
 **Participants:** RichJ
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1510 cartridge interface](../../topics/ts1510.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

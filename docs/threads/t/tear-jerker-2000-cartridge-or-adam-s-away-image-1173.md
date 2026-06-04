@@ -1,6 +1,6 @@
 # Tear-Jerker 2000 Cartridge; or Adam's Away-Image
 
-**4 messages** · 2022-04-04 → 2022-04-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1173)
+**4 messages** · 2022-04-05 → 2022-04-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1173)
 
 **Participants:** Adam Trionfo, Jimmy Ipock
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)

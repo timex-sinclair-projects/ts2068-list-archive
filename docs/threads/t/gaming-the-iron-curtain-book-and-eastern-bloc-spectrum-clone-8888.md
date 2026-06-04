@@ -1,6 +1,6 @@
 # "Gaming the Iron Curtain Book" and Eastern Bloc Spectrum Clones
 
-**10 messages** · 2026-01-01 → 2026-01-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8888)
+**10 messages** · 2026-01-01 → 2026-01-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8888)
 
 **Participants:** Brett Hallen, Adam Trionfo, Josef Jelinek, Marc Kloosterman
 
@@ -33,4 +33,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Books & manuals](../../topics/books.md) · [Other retro computers](../../topics/other-retro.md)
+[User group meetings & events](../../topics/meetings.md)

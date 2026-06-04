@@ -1,6 +1,6 @@
 # Prices on Ebay
 
-**6 messages** · 2022-12-22 → 2022-12-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2536)
+**6 messages** · 2022-12-23 → 2022-12-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2536)
 
 **Participants:** Mark Scheck, Adam Trionfo, David Anderson, JEFFREY L BURRELL
 
@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2479](https://ts2068.groups.io/g/main/message/2479)) · [Repair & restoration](../../topics/repair.md)

@@ -1,6 +1,6 @@
 # Where can I find ink for the 2040, and magazine has arrived.
 
-**8 messages** · 2025-01-29 → 2025-01-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7637)
+**8 messages** · 2025-01-30 → 2025-01-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7637)
 
 **Participants:** Christian Mann, David Anderson, David Green, Willie Jones
 
@@ -29,4 +29,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)

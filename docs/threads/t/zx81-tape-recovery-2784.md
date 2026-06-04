@@ -1,6 +1,6 @@
 # zx81 tape recovery
 
-**23 messages** · 2023-02-01 → 2024-07-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2784)
+**23 messages** · 2023-02-01 → 2024-07-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2784)
 
 **Participants:** larry lorenson, Joe VandeZande, David Anderson, Russ Perry Jr, Ryan Gray, Ricardo Calcagno, Tim H
 
@@ -44,4 +44,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Utilities & applications](../../topics/utilities.md)

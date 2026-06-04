@@ -1,6 +1,6 @@
 # Reminder: Monday meeting moved to July 11
 
-**4 messages** · 2022-07-04 → 2022-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1752)
+**4 messages** · 2022-07-05 → 2022-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1752)
 
 **Participants:** David Anderson, Stano Hrda, Adam Trionfo
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #1708](https://ts2068.groups.io/g/main/message/1708))

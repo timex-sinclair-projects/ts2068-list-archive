@@ -1,6 +1,6 @@
 # A bit of emulated Microdrive fun
 
-**2 messages** · 2023-03-25 → 2023-03-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3041)
+**2 messages** · 2023-03-25 → 2023-03-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3041)
 
 **Participants:** Ryan Gray, David Anderson
 
@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Games](../../topics/games.md)

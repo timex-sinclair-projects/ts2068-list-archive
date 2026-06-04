@@ -1,6 +1,6 @@
 # How to load .tzx files to Timex 2068
 
-**5 messages** · 2021-12-14 → 2021-12-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/561)
+**5 messages** · 2021-12-15 → 2021-12-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/561)
 
 **Participants:** Willie Jones, Adam Trionfo, Claudius
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

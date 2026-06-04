@@ -1,6 +1,6 @@
 # Latest meeting now on YouTube
 
-**2 messages** · 2022-01-17 → 2022-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/662)
+**2 messages** · 2022-01-17 → 2022-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/662)
 
 **Participants:** David Anderson, Willie Jones
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

@@ -1,6 +1,6 @@
 # Zoom meeting with Jeri Ellsworth
 
-**2 messages** · 2023-11-03 → 2023-11-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4708)
+**2 messages** · 2023-11-04 → 2023-11-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4708)
 
 **Participants:** David Anderson, Adam Trionfo
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

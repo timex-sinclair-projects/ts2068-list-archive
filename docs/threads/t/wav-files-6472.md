@@ -1,6 +1,6 @@
 # .WAV files
 
-**4 messages** · 2024-04-11 → 2024-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6472)
+**4 messages** · 2024-04-12 → 2024-04-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6472)
 
 **Participants:** RichJ, Ricardo Calcagno, Timothy Swenson, Jay Carlson
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

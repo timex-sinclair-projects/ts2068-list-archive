@@ -1,6 +1,6 @@
 # Missing Pages from T/S 2068 Personal Color Tech. Ref. Manual
 
-**4 messages** · 2022-05-16 → 2022-05-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1457)
+**4 messages** · 2022-05-17 → 2022-05-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1457)
 
 **Participants:** Adam Trionfo, David Anderson
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Books & manuals](../../topics/books.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [BASIC programming](../../topics/basic.md)

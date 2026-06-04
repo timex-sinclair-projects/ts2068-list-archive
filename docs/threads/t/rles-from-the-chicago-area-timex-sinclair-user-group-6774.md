@@ -1,6 +1,6 @@
 # RLEs from the Chicago Area Timex Sinclair User Group
 
-**11 messages** · 2024-07-12 → 2024-07-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6774)
+**11 messages** · 2024-07-12 → 2024-07-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6774)
 
 **Participants:** Adam Trionfo, David Anderson
 
@@ -88,4 +88,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[Games](../../topics/games.md) · [Other retro computers](../../topics/other-retro.md)

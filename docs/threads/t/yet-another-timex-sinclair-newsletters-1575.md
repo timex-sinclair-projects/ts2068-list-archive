@@ -1,6 +1,6 @@
 # Yet another Timex Sinclair newsletters
 
-**2 messages** · 2022-06-09 → 2022-06-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1575)
+**2 messages** · 2022-06-10 → 2022-06-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1575)
 
 **Participants:** François Lanciault, David Anderson
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -1,6 +1,6 @@
 # "Machine Code Graphics Loop" by Bernard Bush
 
-**10 messages** · 2022-05-24 → 2022-05-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1522)
+**10 messages** · 2022-05-24 → 2022-06-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1522)
 
 **Participants:** Adam Trionfo, Tim H, David Anderson
 
@@ -40,4 +40,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)

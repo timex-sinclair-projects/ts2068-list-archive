@@ -1,6 +1,6 @@
 # Repairs
 
-**11 messages** · 2022-01-12 → 2022-01-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/643)
+**11 messages** · 2022-01-12 → 2022-01-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/643)
 
 **Participants:** Richard Burt, Carl Miles, exile_in_paradise, Louis Florit, Brett Hallen, David Anderson
 
@@ -24,4 +24,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)

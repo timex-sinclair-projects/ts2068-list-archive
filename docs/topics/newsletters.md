@@ -2,7 +2,7 @@
 
 *User-group newsletters and periodicals — SYNC, Time Designs, SINCUS, scanning/OCR, magazine archives.*
 
-**152 threads · 1367 messages · 2021-05-11 → 2026-06-02**
+**152 threads · 1086 messages · 2021-05-15 → 2026-06-03**
 
 The group functions, in large part, as an active newsletter-preservation operation, and David Anderson is its engine: he repeatedly scans, OCRs, and uploads user-group newsletters and Timex documentation to archive.org, then announces each batch to the list. Over time the group assembled an enormous run of 1980s/90s club newsletters — CATS, Nite-Times News (Chicago), Sinc-Link (Toronto), SMUG Bytes (Milwaukee), SyncWare News, Time Designs, The Plotter, ISTUG, OHTSUG (Ottawa-Hull), and many more — organized via timexsinclair.com's periodicals bibliography. A recurring practical point is that in the 80s clubs routinely mailed their newsletters to each other for information sharing, which is why donated personal collections fill so many gaps. The standing consensus: if you have anything not already on the list, get it online, and OCR (even imperfect) is worth doing so the text is searchable.
 
@@ -29,155 +29,155 @@ Many of this topic's threads drifted in from elsewhere: an eBay-style "computers
 
 | Thread | Msgs | Activity | Started by |
 |--------|------|----------|-----------|
-| ⭐ [Bill Miller Collection](../threads/t/bill-miller-collection-4564.md) [↳ #5630](https://ts2068.groups.io/g/main/message/5630) 📎 | [169 💬](https://ts2068.groups.io/g/main/message/4564) | 2024-01-13 | Timothy Swenson |
-| ⭐ [Local Timex Users; was: I Have Unscanned Timex/Sinclair Books](../threads/t/local-timex-users-was-i-have-unscanned-timex-sinclair-books-87.md) [↳ #98](https://ts2068.groups.io/g/main/message/98) 📎 | [56 💬](https://ts2068.groups.io/g/main/message/87) | 2022-06-07 | Adam Trionfo |
-| ⭐ ["64 Column Mode Support" from T/S BASIC; was: New Timex documents uploaded](../threads/t/64-column-mode-support-from-t-s-basic-was-new-timex-document-4481.md) 📎 | [49 💬](https://ts2068.groups.io/g/main/message/4481) | 2023-11-30 | Adam Trionfo |
-| ⭐ [Timex Digitizer was: Even more newsletters, featuring Willie Jones!](../threads/t/timex-digitizer-was-even-more-newsletters-featuring-willie-j-1654.md) 📎 | [45 💬](https://ts2068.groups.io/g/main/message/1654) | 2022-07-20 | David Anderson |
-| ⭐ [Larken 256K RamDisk](../threads/t/larken-256k-ramdisk-576.md) [↳ #1533](https://ts2068.groups.io/g/main/message/1533) 📎 | [40 💬](https://ts2068.groups.io/g/main/message/576) | 2022-06-28 | Neil C. |
-| ⭐ [You must see this](../threads/t/you-must-see-this-4465.md) 📎 | [25 💬](https://ts2068.groups.io/g/main/message/4465) | 2023-10-21 | David Anderson |
-| ⭐ [Who is Bob Swoger?](../threads/t/who-is-bob-swoger-2197.md) 📎 | [24 💬](https://ts2068.groups.io/g/main/message/2197) | 2022-12-20 | David Anderson |
-| ⭐ [I need assistance](../threads/t/i-need-assistance-3080.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/3080) | 2023-04-11 | David Anderson |
-| ⭐ [LOAD "" CODE with Zesarux](../threads/t/load-code-with-zesarux-5336.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/5336) | 2024-01-01 | David Anderson |
-| ⭐ [Math Subroutines Book by Richard Booth](../threads/t/math-subroutines-book-by-richard-booth-3782.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/3782) | 2023-06-22 | Adam Trionfo |
-| ⭐ [New Mexico Timex Companies; was: ROM code calls in the 2068](../threads/t/new-mexico-timex-companies-was-rom-code-calls-in-the-2068-2770.md) 📎 | [22 💬](https://ts2068.groups.io/g/main/message/2770) | 2023-05-19 | Adam Trionfo |
-| ⭐ [TS2068 Music Maker; was: Thank you, Tim Swenson!](../threads/t/ts2068-music-maker-was-thank-you-tim-swenson-736.md) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/736) | 2022-03-07 | Adam Trionfo |
-| ⭐ [Core War](../threads/t/core-war-3900.md) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/3900) | 2023-07-29 | David Anderson |
-| ⭐ [Obstacle Run](../threads/t/obstacle-run-788.md) [↳ #795](https://ts2068.groups.io/g/main/message/795) 📎 | [19 💬](https://ts2068.groups.io/g/main/message/788) | 2022-02-18 | Adam Trionfo |
-| ⭐ [Timex Newsletter Achiving](../threads/t/timex-newsletter-achiving-1368.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/1368) | 2022-05-04 | Adam Trionfo |
-| ⭐ ["Bubbles" T/S 2068 BASIC Program; was: TS Online User Group Meeting Sunday Decem](../threads/t/bubbles-t-s-2068-basic-program-was-ts-online-user-group-meet-8837.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/8837) | 2025-12-29 | Adam Trionfo |
-| ⭐ [The Timex/Sinclair 1000 Merchandising Display](../threads/t/the-timex-sinclair-1000-merchandising-display-7942.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/7942) | 2025-04-18 | Adam Trionfo |
-| ⭐ ["Machine Code Graphics Loop" by Bernard Bush](../threads/t/machine-code-graphics-loop-by-bernard-bush-1522.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/1522) | 2022-05-31 | Adam Trionfo |
-| ⭐ [ZXzine Issue #11 Timer in Assembly question](../threads/t/zxzine-issue-11-timer-in-assembly-question-7612.md) | [9 💬](https://ts2068.groups.io/g/main/message/7612) | 2025-01-27 | qwertyfan2000 |
-| ⭐ [Timex Sinclair PROM Burner](../threads/t/timex-sinclair-prom-burner-6089.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/6089) | 2024-02-21 | andy |
-| ⭐ [Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting Mon](../threads/t/clark-calkins-cp-m-like-os-was-updated-timex-sinclair-user-g-3949.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/3949) | 2023-07-03 | Adam Trionfo |
+| ⭐ [TS1000 -> TS1500 Conversion Project](../threads/t/ts1000-ts1500-conversion-project-5664.md) 📎 | [31 💬](https://ts2068.groups.io/g/main/message/5664) | 2024-02-22 | Carl Miles |
+| ⭐ [Demos for the TS2068 from Bratislava - Central Europe](../threads/t/demos-for-the-ts2068-from-bratislava-central-europe-1098.md) 📎 | [30 💬](https://ts2068.groups.io/g/main/message/1098) | 2022-06-20 | Adam Trionfo |
+| ⭐ [TS2068 Serial Port Cards - Busted](../threads/t/ts2068-serial-port-cards-busted-3831.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/3831) | 2023-06-22 | Michael A. Druckenmiller |
+| ⭐ [Beepers: 21 Electronics Projects for the Timex/Sinclair 1000 and 1500 Book](../threads/t/beepers-21-electronics-projects-for-the-timex-sinclair-1000--3630.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/3630) | 2023-05-31 | Michael A. Druckenmiller |
+| ⭐ ["2068 Buggy Software" Archived](../threads/t/2068-buggy-software-archived-1573.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/1573) | 2022-06-11 | Adam Trionfo |
+| ⭐ [Timex/Sinclair 2050 Modem with actual TS2050 Label](../threads/t/timex-sinclair-2050-modem-with-actual-ts2050-label-5054.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/5054) | 2023-12-03 | David Anderson |
+| ⭐ ["Bubbles" T/S 2068 BASIC Program; was: TS Online User Group Meeting Sunday Decem](../threads/t/bubbles-t-s-2068-basic-program-was-ts-online-user-group-meet-8837.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/8837) | 2025-12-30 | Adam Trionfo |
+| ⭐ [Composite TVs and Monitors](../threads/t/composite-tvs-and-monitors-5508.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/5508) | 2024-01-17 | andy |
+| ⭐ [E-Z Keyboard Interface](../threads/t/e-z-keyboard-interface-5556.md) [↳ #5630](https://ts2068.groups.io/g/main/message/5630) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/5556) | 2024-01-14 | Richard Burt |
+| ⭐ [WRX16 DEMO](../threads/t/wrx16-demo-3556.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/3556) | 2023-05-21 | Adam Trionfo |
+| ⭐ [Help with Packman Cart for T/S 2068?](../threads/t/help-with-packman-cart-for-t-s-2068-629.md) [↳ #795](https://ts2068.groups.io/g/main/message/795) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/629) | 2022-02-19 | Adam Trionfo |
+| ⭐ [Zoom meeting this Sunday, May 15, 2pm EDT](../threads/t/zoom-meeting-this-sunday-may-15-2pm-edt-1447.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/1447) | 2022-05-16 | David Anderson |
+| ⭐ [ZX Spectrum Software Catalog](../threads/t/zx-spectrum-software-catalog-1392.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/1392) | 2022-05-05 | Jeff Mazur |
+| ⭐ [Picnic Planning](../threads/t/picnic-planning-3914.md) | [8 💬](https://ts2068.groups.io/g/main/message/3914) | 2023-07-06 | Adam Trionfo |
 | ⭐ [Type-In Program Suggestions (Master List?)](../threads/t/type-in-program-suggestions-master-list-185.md) | [8 💬](https://ts2068.groups.io/g/main/message/185) | 2021-07-02 | Adam Trionfo |
-| ⭐ [Ottawa-Hull usergroup newsletter indexed](../threads/t/ottawa-hull-usergroup-newsletter-indexed-135.md) | [8 💬](https://ts2068.groups.io/g/main/message/135) | 2021-07-01 | David Anderson |
-| ⭐ [Do T/S 2068-Exclusive Type-In Games Exist? ;was: "Sorting TimexSinclair.com Prog](../threads/t/do-t-s-2068-exclusive-type-in-games-exist-was-sorting-timexs-7072.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7072) | 2024-09-27 | Adam Trionfo |
-| ⭐ [High resolution scans of SYNC available](../threads/t/high-resolution-scans-of-sync-available-8858.md) | [7 💬](https://ts2068.groups.io/g/main/message/8858) | 2025-12-29 | David Anderson |
-| ⭐ [ZX81 Floating Point Calculator](../threads/t/zx81-floating-point-calculator-1835.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1835) | 2022-08-11 | Ryan Gray |
-| ⭐ [Lattice of Coincidence](../threads/t/lattice-of-coincidence-5847.md) | [5 💬](https://ts2068.groups.io/g/main/message/5847) | 2024-02-05 | David Anderson |
-| ⭐ [MTERM manuals](../threads/t/mterm-manuals-472.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/472) | 2021-12-10 | François Lanciault |
-| ⭐ [West Los Angeles ZX Computer Users Group Memo, Jan. 18, 1984](../threads/t/west-los-angeles-zx-computer-users-group-memo-jan-18-1984-201.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/201) | 2021-07-02 | Adam Trionfo |
-| ⭐ [Spiders - Video Art from Synchro-Sette (Vol. 3, no. 2, Feb. 1984)](../threads/t/spiders-video-art-from-synchro-sette-vol-3-no-2-feb-1984-1566.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/1566) | 2022-06-09 | Adam Trionfo |
-| ⭐ [TS 2068 keyword reference](../threads/t/ts-2068-keyword-reference-277.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/277) | 2021-08-03 | David Anderson |
-| ⭐ [TS 2068 Schematic](../threads/t/ts-2068-schematic-6624.md) | [3 💬](https://ts2068.groups.io/g/main/message/6624) | 2024-05-30 | David Anderson |
-| ⭐ [New uploads to Archive.org](../threads/t/new-uploads-to-archive-org-1643.md) | [3 💬](https://ts2068.groups.io/g/main/message/1643) | 2022-06-19 | David Anderson |
-| ⭐ [New additions to archive.org](../threads/t/new-additions-to-archive-org-1440.md) | [3 💬](https://ts2068.groups.io/g/main/message/1440) | 2022-05-12 | David Anderson |
-| ⭐ [Timex Sinclair Winter Catalog 1983](../threads/t/timex-sinclair-winter-catalog-1983-5674.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/5674) | 2024-01-16 | andy |
+| ⭐ [ZX 81 Keyboard on Ebay](../threads/t/zx-81-keyboard-on-ebay-4511.md) | [7 💬](https://ts2068.groups.io/g/main/message/4511) | 2023-10-23 | *** |
+| ⭐ [Clobber Castle, and old type-in](../threads/t/clobber-castle-and-old-type-in-3110.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/3110) | 2023-04-14 | Ryan Gray |
+| ⭐ [Timex 1000 Weird Motherboard Wire](../threads/t/timex-1000-weird-motherboard-wire-2515.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/2515) | 2022-12-21 | Adam Trionfo |
+| ⭐ ["Z-Term 64" Terminal Program](../threads/t/z-term-64-terminal-program-5902.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/5902) | 2024-02-06 | Adam Trionfo |
+| ⭐ [TS 1500 Computer Padded Case](../threads/t/ts-1500-computer-padded-case-7955.md) | [6 💬](https://ts2068.groups.io/g/main/message/7955) | 2025-04-19 | SuperMikeNJ |
+| ⭐ [TS1000 Composite mod](../threads/t/ts1000-composite-mod-279.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/279) | 2021-08-04 | Jonathan Toy |
+| ⭐ [TS2068 board - faulty unit needed](../threads/t/ts2068-board-faulty-unit-needed-3924.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/3924) | 2023-07-30 | Claudius |
+| ⭐ [ugBASIC](../threads/t/ugbasic-7621.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/7621) | 2025-01-27 | David Anderson |
+| ⭐ [Living room gaming](../threads/t/living-room-gaming-5407.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/5407) | 2024-01-02 | Adam Trionfo |
+| ⭐ [50 Years of Text Games](../threads/t/50-years-of-text-games-1698.md) [↳ #1533](https://ts2068.groups.io/g/main/message/1533) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/1698) | 2022-06-30 | David Anderson |
+| ⭐ [ts1000 rem line Machine Code in ts2068?](../threads/t/ts1000-rem-line-machine-code-in-ts2068-211.md) | [4 💬](https://ts2068.groups.io/g/main/message/211) | 2021-07-04 | Luis Alberto D'Ardis |
+| ⭐ [ZX80 badge for VCF](../threads/t/zx80-badge-for-vcf-7235.md) | [4 💬](https://ts2068.groups.io/g/main/message/7235) | 2024-10-20 | Lee Hart |
+| ⭐ [BYTE-BACK MODEM @ EBAY](../threads/t/byte-back-modem-ebay-7080.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7080) | 2024-09-28 | Luis D'Ardis. |
+| ⭐ [Reminder: next meeting is Sunday, July 24](../threads/t/reminder-next-meeting-is-sunday-july-24-1795.md) | [3 💬](https://ts2068.groups.io/g/main/message/1795) | 2022-07-20 | David Anderson |
+| ⭐ [118 Timex Programs on a 60-Minutes Tape?](../threads/t/118-timex-programs-on-a-60-minutes-tape-1864.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/1864) | 2022-08-17 | Adam Trionfo |
 | ⭐ [Yet another Timex Sinclair newsletters](../threads/t/yet-another-timex-sinclair-newsletters-1575.md) | [2 💬](https://ts2068.groups.io/g/main/message/1575) | 2022-06-10 | François Lanciault |
-| ⭐ [Scanning/uploading since late April](../threads/t/scanning-uploading-since-late-april-3657.md) | [2 💬](https://ts2068.groups.io/g/main/message/3657) | 2023-05-30 | David Anderson |
-| ⭐ Books, magazines, newsletters, software available on Google Drive | [1 💬](https://ts2068.groups.io/g/main/message/7234) | 2024-10-19 | David Anderson |
-| [Spectrum and Times Christmas Demos](../threads/t/spectrum-and-times-christmas-demos-5237.md) [↳ #5283](https://ts2068.groups.io/g/main/message/5283) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/5237) | 2023-12-24 | Adam Trionfo |
-| [Why people stuck with their Timex computers for so long](../threads/t/why-people-stuck-with-their-timex-computers-for-so-long-8924.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/8924) | 2026-01-21 | Adam Trionfo |
-| [Spectrum Next Availability?](../threads/t/spectrum-next-availability-8764.md) [↳ #8783](https://ts2068.groups.io/g/main/message/8783) 📎 | [22 💬](https://ts2068.groups.io/g/main/message/8764) | 2026-01-11 | Adam Trionfo |
-| [Spectrum Next 2.0](../threads/t/spectrum-next-2-0-5764.md) [↳ #5783](https://ts2068.groups.io/g/main/message/5783) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/5764) | 2024-02-12 | Greg Skuza |
-| [Timex One-Shot "Newsletter" Page?](../threads/t/timex-one-shot-newsletter-page-3508.md) 📎 | [17 💬](https://ts2068.groups.io/g/main/message/3508) | 2023-05-16 | Adam Trionfo |
-| [Huge Thank You to Jack Boatwright and Whiz Kids](../threads/t/huge-thank-you-to-jack-boatwright-and-whiz-kids-1619.md) | [16 💬](https://ts2068.groups.io/g/main/message/1619) | 2022-07-22 | Jack Boatwright |
-| [Zxzine #10 is available](../threads/t/zxzine-10-is-available-5576.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/5576) | 2024-01-17 | Adam Trionfo |
-| [Beepers: 21 Electronics Projects for the Timex/Sinclair 1000 and 1500 Book](../threads/t/beepers-21-electronics-projects-for-the-timex-sinclair-1000--3630.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/3630) | 2023-05-31 | Michael A. Druckenmiller |
-| [Potential source for the TS2068 SCLD Chip?](../threads/t/potential-source-for-the-ts2068-scld-chip-5478.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/5478) | 2024-01-05 | David Anderson |
-| ["2068 Buggy Software" Archived](../threads/t/2068-buggy-software-archived-1573.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/1573) | 2022-06-10 | Adam Trionfo |
-| [Cambridge Z88](../threads/t/cambridge-z88-7166.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/7166) | 2024-10-12 | Greg Skuza |
-| [It Arrives!!! Cry for Joy! Ring the Bells!](../threads/t/it-arrives-cry-for-joy-ring-the-bells-7537.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/7537) | 2025-01-21 | Floppy Days Podcast - Ra |
-| [On Typing In BASIC Games; was: 64 Column BASIC routines - TAP format - Update 1 ](../threads/t/on-typing-in-basic-games-was-64-column-basic-routines-tap-fo-2416.md) [↳ #2426](https://ts2068.groups.io/g/main/message/2426) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/2416) | 2022-12-08 | David Anderson |
-| [1983 and naming](../threads/t/1983-and-naming-4791.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/4791) | 2023-11-13 | Adam Trionfo |
-| [Games to Learn By Inc. Catalog](../threads/t/games-to-learn-by-inc-catalog-7792.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/7792) | 2025-03-03 | Jon |
-| [Archive.org hacked and down.](../threads/t/archive-org-hacked-and-down-7189.md) | [12 💬](https://ts2068.groups.io/g/main/message/7189) | 2024-10-24 | David Anderson |
-| [ZX80 Ad in Scientific American Magazine?](../threads/t/zx80-ad-in-scientific-american-magazine-2832.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/2832) | 2023-02-21 | Adam Trionfo |
-| [ZXzine #12](../threads/t/zxzine-12-8271.md) [↳ #8302](https://ts2068.groups.io/g/main/message/8302) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/8271) | 2025-07-18 | David Anderson |
-| [Sadness for Timex Computer Corp.](../threads/t/sadness-for-timex-computer-corp-1472.md) | [11 💬](https://ts2068.groups.io/g/main/message/1472) | 2022-05-23 | Adam Trionfo |
-| [Past VCF Timex/Sinclair Presentations](../threads/t/past-vcf-timex-sinclair-presentations-8172.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/8172) | 2025-06-04 | Adam Trionfo |
-| [Some art drawn on the TS 2068](../threads/t/some-art-drawn-on-the-ts-2068-898.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/898) | 2022-03-03 | David Anderson |
-| [Thoughts on a magazine?](../threads/t/thoughts-on-a-magazine-493.md) | [11 💬](https://ts2068.groups.io/g/main/message/493) | 2021-12-02 | David Anderson |
-| [VCFSW - Timex/Sinclair documentation and hardware](../threads/t/vcfsw-timex-sinclair-documentation-and-hardware-9441.md) | [10 💬](https://ts2068.groups.io/g/main/message/9441) | 2026-06-02 | David Anderson |
-| [Timex Sinclair Online User Group Meeting Sunday, May 19](../threads/t/timex-sinclair-online-user-group-meeting-sunday-may-19-6558.md) | [10 💬](https://ts2068.groups.io/g/main/message/6558) | 2024-05-15 | David Anderson |
-| [Mourning the "Death" of Timex Computers - February 22, 1984](../threads/t/mourning-the-death-of-timex-computers-february-22-1984-9016.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/9016) | 2026-02-05 | Adam Trionfo |
-| [Next ZXzine](../threads/t/next-zxzine-8118.md) | [9 💬](https://ts2068.groups.io/g/main/message/8118) | 2025-06-01 | Timothy Swenson |
-| [Ham radio](../threads/t/ham-radio-2549.md) | [8 💬](https://ts2068.groups.io/g/main/message/2549) | 2022-12-28 | Adam Trionfo |
-| [Reminder: Timex/Sinclair Online User Group Meeting Monday Jan 1](../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-jan-5378.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/5378) | 2024-01-01 | David Anderson |
-| [A seasonal advert or two](../threads/t/a-seasonal-advert-or-two-5131.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/5131) | 2023-12-07 | David Anderson |
-| [Timex Portugal documentary now with English subtitles](../threads/t/timex-portugal-documentary-now-with-english-subtitles-7702.md) | [8 💬](https://ts2068.groups.io/g/main/message/7702) | 2025-02-11 | David Anderson |
-| [Where can I find ink for the 2040, and magazine has arrived.](../threads/t/where-can-i-find-ink-for-the-2040-and-magazine-has-arrived-7637.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7637) | 2025-01-29 | Christian Mann |
-| [BEFORE I SCAN](../threads/t/before-i-scan-7280.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7280) | 2024-11-08 | Paul Holmgren |
-| [Looking for 2068 Escape (game)](../threads/t/looking-for-2068-escape-game-28.md) [↳ #34](https://ts2068.groups.io/g/main/message/34) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/28) | 2021-05-11 | mr.ratwell |
-| [Looking for a user's group](../threads/t/looking-for-a-user-s-group-6415.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6415) | 2024-04-05 | kurth |
-| [Timex Computer Club card!](../threads/t/timex-computer-club-card-5187.md) [↳ #5188](https://ts2068.groups.io/g/main/message/5188) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/5187) | 2023-12-11 | David Anderson |
-| [The Spectrum in the US](../threads/t/the-spectrum-in-the-us-5020.md) | [6 💬](https://ts2068.groups.io/g/main/message/5020) | 2023-11-29 | Ryan Gray |
-| [PG Offline Export Options](../threads/t/pg-offline-export-options-1106.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1106) | 2022-03-29 | Adam Trionfo |
-| [T/S 2068 Review from](../threads/t/t-s-2068-review-from-965.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/965) | 2022-03-10 | Adam Trionfo |
+| ⭐ [EZ-Key keyboard](../threads/t/ez-key-keyboard-1550.md) [↳ #98](https://ts2068.groups.io/g/main/message/98) | [2 💬](https://ts2068.groups.io/g/main/message/1550) | 2022-06-08 | David Anderson |
+| ⭐ [Digital storage options for the TS-2068](../threads/t/digital-storage-options-for-the-ts-2068-1543.md) | [2 💬](https://ts2068.groups.io/g/main/message/1543) | 2022-06-05 | qwertyfan2000 |
+| ⭐ To Carl | [1 💬](https://ts2068.groups.io/g/main/message/6629) | 2024-05-31 | RichJ |
+| ⭐ Event: Timex Sinclair User Group Meeting (First Monday) - Monday, January 5, 202 | [1 💬](https://ts2068.groups.io/g/main/message/8868) | 2025-12-30 | Group Notification |
+| ⭐ "Paperboy," or Tim Delivers Again! | [1 💬](https://ts2068.groups.io/g/main/message/951) | 2022-03-08 | Adam Trionfo |
+| ⭐ RGB adapter | [1 💬](https://ts2068.groups.io/g/main/message/543) | 2021-12-11 | Willie Jones |
+| ⭐ [BASIC Program: The Sound of Breaking Glass](../threads/t/basic-program-the-sound-of-breaking-glass-200.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/200) | 2021-07-02 | Adam Trionfo |
+| [Help me fix a file in The Crown?](../threads/t/help-me-fix-a-file-in-the-crown-5436.md) 📎 | [45 💬](https://ts2068.groups.io/g/main/message/5436) | 2024-01-09 | Ryan Gray |
+| [Larken 256K RamDisk](../threads/t/larken-256k-ramdisk-576.md) 📎 | [40 💬](https://ts2068.groups.io/g/main/message/576) | 2022-06-29 | Neil C. |
+| [Archived "Starblasters" by Dan Tandberg](../threads/t/archived-starblasters-by-dan-tandberg-3061.md) 📎 | [27 💬](https://ts2068.groups.io/g/main/message/3061) | 2023-05-16 | Adam Trionfo |
+| [Question about TS-Pico](../threads/t/question-about-ts-pico-4981.md) 📎 | [25 💬](https://ts2068.groups.io/g/main/message/4981) | 2023-11-28 | Ricardo Calcagno |
+| [I need assistance](../threads/t/i-need-assistance-3080.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/3080) | 2023-04-12 | David Anderson |
+| [Why people stuck with their Timex computers for so long](../threads/t/why-people-stuck-with-their-timex-computers-for-so-long-8924.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/8924) | 2026-01-22 | Adam Trionfo |
+| [LOAD "" CODE with Zesarux](../threads/t/load-code-with-zesarux-5336.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/5336) | 2024-01-01 | David Anderson |
+| [Next meeting Monday, 8/8](../threads/t/next-meeting-monday-8-8-1825.md) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/1825) | 2022-08-08 | David Anderson |
+| [Christmas wish lists](../threads/t/christmas-wish-lists-5136.md) [↳ #5188](https://ts2068.groups.io/g/main/message/5188) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/5136) | 2023-12-11 | Adam Trionfo |
+| [TSAnim: Full motion video on the T/S 2068 (all 4 frames of it)](../threads/t/tsanim-full-motion-video-on-the-t-s-2068-all-4-frames-of-it-7483.md) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/7483) | 2025-01-08 | Jon |
+| [Z80 Cross-Compiler for Spectrum/TS 2068?](../threads/t/z80-cross-compiler-for-spectrum-ts-2068-1055.md) 📎 | [17 💬](https://ts2068.groups.io/g/main/message/1055) | 2023-11-19 | Adam Trionfo |
+| [TS Pico interface](../threads/t/ts-pico-interface-2304.md) | [16 💬](https://ts2068.groups.io/g/main/message/2304) | 2022-11-25 | Ricardo Calcagno |
+| [QuickFont](../threads/t/quickfont-1590.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/1590) | 2024-02-13 | Ryan Gray |
+| [TS1000 keyboard repair options?](../threads/t/ts1000-keyboard-repair-options-1956.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/1956) | 2022-09-12 | Kevin Dorff |
+| [Jeff Mazur's Four Sound Examples from his T/S 2068 Guide](../threads/t/jeff-mazur-s-four-sound-examples-from-his-t-s-2068-guide-1487.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/1487) | 2022-05-24 | Adam Trionfo |
+| [From Eric Johnson, by way of Jack Boatwright](../threads/t/from-eric-johnson-by-way-of-jack-boatwright-6541.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/6541) | 2024-05-16 | David Anderson |
+| [Robotics](../threads/t/robotics-4801.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/4801) | 2023-11-14 | Adam Trionfo |
+| [RGB Video Upgrade/Adapter for T/S 2068](../threads/t/rgb-video-upgrade-adapter-for-t-s-2068-504.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/504) | 2021-12-03 | Adam Trionfo |
+| [Tricky Z80 Code](../threads/t/tricky-z80-code-8937.md) [↳ #8783](https://ts2068.groups.io/g/main/message/8783) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/8937) | 2026-01-12 | T2 |
+| [Power Circuitry Replacement](../threads/t/power-circuitry-replacement-5314.md) [↳ #5283](https://ts2068.groups.io/g/main/message/5283) | [9 💬](https://ts2068.groups.io/g/main/message/5314) | 2023-12-26 | David Anderson |
+| [Byte-Back Keyboard / Zebra Keyboard](../threads/t/byte-back-keyboard-zebra-keyboard-4416.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/4416) | 2025-06-02 | Mitchell Sharkey |
+| [TS PICO Mount, Save, Load](../threads/t/ts-pico-mount-save-load-7493.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7493) | 2025-01-22 | *** |
+| [Introduction](../threads/t/introduction-7051.md) | [8 💬](https://ts2068.groups.io/g/main/message/7051) | 2024-09-26 | thhynes |
+| [ZX81 Joystick Plans?](../threads/t/zx81-joystick-plans-3025.md) | [7 💬](https://ts2068.groups.io/g/main/message/3025) | 2023-03-25 | Adam Trionfo |
+| [T/S 2068 Cartridge Explorations](../threads/t/t-s-2068-cartridge-explorations-2096.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/2096) | 2022-10-09 | Adam Trionfo |
+| [T/S 2068 Composite to HDMI Problems](../threads/t/t-s-2068-composite-to-hdmi-problems-2020.md) | [7 💬](https://ts2068.groups.io/g/main/message/2020) | 2022-09-23 | Adam Trionfo |
+| [A Novelty: Video Art for the T/S 2068; was: Re: [TS2068] Straight Arc Bug Progra](../threads/t/a-novelty-video-art-for-the-t-s-2068-was-re-ts2068-straight--1966.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1966) | 2022-09-10 | Adam Trionfo |
+| [Update on the 8 bit game consoles.](../threads/t/update-on-the-8-bit-game-consoles-7999.md) | [7 💬](https://ts2068.groups.io/g/main/message/7999) | 2025-05-03 | Christian Mann |
+| [Proposal for FPGA based advanced 2068](../threads/t/proposal-for-fpga-based-advanced-2068-51.md) [↳ #34](https://ts2068.groups.io/g/main/message/34) | [7 💬](https://ts2068.groups.io/g/main/message/51) | 2021-05-15 | jburrell7 |
+| [Pico SD card](../threads/t/pico-sd-card-6436.md) | [6 💬](https://ts2068.groups.io/g/main/message/6436) | 2024-04-05 | David Anderson |
+| [RGB / HDMI for 1000 / 1500](../threads/t/rgb-hdmi-for-1000-1500-1944.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1944) | 2022-09-05 | Carl Miles |
+| [TS-Pico](../threads/t/ts-pico-5476.md) | [6 💬](https://ts2068.groups.io/g/main/message/5476) | 2024-01-06 | Ricardo Calcagno |
+| [2060-like expansion unit ideas](../threads/t/2060-like-expansion-unit-ideas-4719.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/4719) | 2023-11-06 | David Anderson |
+| [Midwest TS Computer Fest Pictures?](../threads/t/midwest-ts-computer-fest-pictures-725.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/725) | 2022-02-09 | David Anderson |
 | [Inspired by Ryan’s charts](../threads/t/inspired-by-ryan-s-charts-3450.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/3450) | 2023-05-09 | David Anderson |
+| [VCFSW reflections](../threads/t/vcfsw-reflections-9451.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/9451) | 2026-06-03 | Floppy Days Podcast - Ra |
 | [Darker printing on the 2040](../threads/t/darker-printing-on-the-2040-1958.md) | [5 💬](https://ts2068.groups.io/g/main/message/1958) | 2022-09-07 | David Anderson |
-| [The horror, the horror](../threads/t/the-horror-the-horror-1872.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/1872) | 2022-08-19 | David Anderson |
-| [COMPUTE!’s Gazette](../threads/t/compute-s-gazette-8208.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/8208) | 2025-06-13 | David Anderson |
-| [Flyer/brochure for VCF Midwest](../threads/t/flyer-brochure-for-vcf-midwest-7983.md) | [5 💬](https://ts2068.groups.io/g/main/message/7983) | 2025-05-02 | David Anderson |
-| [An “art” rogram](../threads/t/an-art-rogram-765.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/765) | 2022-02-15 | Adam Trionfo |
+| [TS Online User Group Meeting Sunday July 20](../threads/t/ts-online-user-group-meeting-sunday-july-20-8321.md) [↳ #8302](https://ts2068.groups.io/g/main/message/8302) | [5 💬](https://ts2068.groups.io/g/main/message/8321) | 2025-07-20 | David Anderson |
+| [Tom Woods and the Astrocade?](../threads/t/tom-woods-and-the-astrocade-1594.md) | [5 💬](https://ts2068.groups.io/g/main/message/1594) | 2022-06-14 | Adam Trionfo |
+| [Timex of Portugal ex-employees VI Meeting](../threads/t/timex-of-portugal-ex-employees-vi-meeting-8188.md) | [5 💬](https://ts2068.groups.io/g/main/message/8188) | 2025-06-05 | Joao Encarnado |
+| [More 2068 programs](../threads/t/more-2068-programs-896.md) | [5 💬](https://ts2068.groups.io/g/main/message/896) | 2022-03-04 | David Anderson |
+| [Just for laughs.](../threads/t/just-for-laughs-7692.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/7692) | 2025-02-07 | Christian Mann |
+| [Computer Club Meeting in Palatine Illinois on May 6th. 2023 from 11:30 am to 4:3](../threads/t/computer-club-meeting-in-palatine-illinois-on-may-6th-2023-f-3334.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/3334) | 2023-05-09 | John Mobley |
+| [Timex in Dec. 1982 Fortune Magazine?](../threads/t/timex-in-dec-1982-fortune-magazine-2856.md) | [4 💬](https://ts2068.groups.io/g/main/message/2856) | 2023-02-22 | David Anderson |
 | [Some brochures and other nifty stuff](../threads/t/some-brochures-and-other-nifty-stuff-2846.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/2846) | 2023-02-21 | David Anderson |
-| [Infoworld 2068 Review](../threads/t/infoworld-2068-review-6075.md) | [4 💬](https://ts2068.groups.io/g/main/message/6075) | 2024-02-14 | Adam Trionfo |
-| [BBS Newsletters Archive Progress](../threads/t/bbs-newsletters-archive-progress-6027.md) | [4 💬](https://ts2068.groups.io/g/main/message/6027) | 2024-02-12 | David Anderson |
-| [BASIC Games; was: Re: Compute magazine](../threads/t/basic-games-was-re-compute-magazine-7954.md) | [4 💬](https://ts2068.groups.io/g/main/message/7954) | 2025-04-19 | qwertyfan2000 |
-| [User group newsletters Info sought](../threads/t/user-group-newsletters-info-sought-7711.md) | [4 💬](https://ts2068.groups.io/g/main/message/7711) | 2025-02-18 | Paul Holmgren |
-| [Keyboard Tutorial T/S 2068 Video Idea](../threads/t/keyboard-tutorial-t-s-2068-video-idea-6937.md) | [3 💬](https://ts2068.groups.io/g/main/message/6937) | 2024-08-19 | Adam Trionfo |
-| ["Sinclair Survival" and ""Across the Pond" Timex Columns](../threads/t/sinclair-survival-and-across-the-pond-timex-columns-6024.md) | [3 💬](https://ts2068.groups.io/g/main/message/6024) | 2024-02-13 | Adam Trionfo |
-| [Bouncing Ball](../threads/t/bouncing-ball-1943.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/1943) | 2022-09-05 | Adam Trionfo |
-| [TS1000/ZX81 books](../threads/t/ts1000-zx81-books-1881.md) | [3 💬](https://ts2068.groups.io/g/main/message/1881) | 2022-08-26 | Ryan Gray |
-| [Synchro-Sette Tapes?](../threads/t/synchro-sette-tapes-1565.md) | [3 💬](https://ts2068.groups.io/g/main/message/1565) | 2022-06-09 | Adam Trionfo |
-| [Timex Timeline](../threads/t/timex-timeline-4868.md) | [3 💬](https://ts2068.groups.io/g/main/message/4868) | 2023-11-18 | Ryan Gray |
-| [National Education Corp Tech Literacy Series](../threads/t/national-education-corp-tech-literacy-series-730.md) | [3 💬](https://ts2068.groups.io/g/main/message/730) | 2022-02-08 | David Anderson |
-| [Guest Editorial from Dave Franson](../threads/t/guest-editorial-from-dave-franson-7736.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/7736) | 2025-02-10 | David Anderson |
-| [LIST user group newsletters?](../threads/t/list-user-group-newsletters-469.md) | [3 💬](https://ts2068.groups.io/g/main/message/469) | 2021-11-11 | David Anderson |
-| [Computer Shopper](../threads/t/computer-shopper-3774.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/3774) | 2023-06-11 | David Anderson |
-| [Choose One of Three BASIC Type-In Programs for Adam to Type into BASIC](../threads/t/choose-one-of-three-basic-type-in-programs-for-adam-to-type--2812.md) | [2 💬](https://ts2068.groups.io/g/main/message/2812) | 2023-04-11 | Adam Trionfo |
-| [Tim and Paul’s Rhode Island Road Trip](../threads/t/tim-and-paul-s-rhode-island-road-trip-3033.md) | [2 💬](https://ts2068.groups.io/g/main/message/3033) | 2023-03-25 | David Anderson |
-| [Computer Shopper articles](../threads/t/computer-shopper-articles-8961.md) | [2 💬](https://ts2068.groups.io/g/main/message/8961) | 2026-01-21 | David Anderson |
-| [It is finished*](../threads/t/it-is-finished-2103.md) | [2 💬](https://ts2068.groups.io/g/main/message/2103) | 2022-10-09 | David Anderson |
-| [Romatic Robot Videoface review](../threads/t/romatic-robot-videoface-review-2059.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/2059) | 2022-10-03 | David Anderson |
-| [A brief update](../threads/t/a-brief-update-2013.md) | [2 💬](https://ts2068.groups.io/g/main/message/2013) | 2022-09-22 | David Anderson |
-| [Derby (horse race)](../threads/t/derby-horse-race-1949.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/1949) | 2022-09-05 | David Anderson |
-| [118 Timex Programs on a 60-Minutes Tape?](../threads/t/118-timex-programs-on-a-60-minutes-tape-1864.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/1864) | 2022-08-17 | Adam Trionfo |
-| [Timex Computer World - Website Announcement - YouTube Video...](../threads/t/timex-computer-world-website-announcement-youtube-video-5515.md) | [2 💬](https://ts2068.groups.io/g/main/message/5515) | 2024-01-07 | Carl Miles |
-| [Library Disks for LIST User Group?](../threads/t/library-disks-for-list-user-group-1849.md) | [2 💬](https://ts2068.groups.io/g/main/message/1849) | 2022-08-08 | Adam Trionfo |
-| [Timex Abandons TS2000 Disk Drive; was: New Timex documents uploaded](../threads/t/timex-abandons-ts2000-disk-drive-was-new-timex-documents-upl-5011.md) | [2 💬](https://ts2068.groups.io/g/main/message/5011) | 2023-11-27 | Adam Trionfo |
-| [TS1500 features](../threads/t/ts1500-features-4869.md) | [2 💬](https://ts2068.groups.io/g/main/message/4869) | 2023-11-18 | Ryan Gray |
-| [gleanings from messing with newsletter archives](../threads/t/gleanings-from-messing-with-newsletter-archives-7682.md) | [2 💬](https://ts2068.groups.io/g/main/message/7682) | 2025-02-03 | Paul Holmgren |
-| [Latest meeting now on YouTube](../threads/t/latest-meeting-now-on-youtube-662.md) | [2 💬](https://ts2068.groups.io/g/main/message/662) | 2022-01-17 | David Anderson |
-| [A parts inventory program by Rich Jelen](../threads/t/a-parts-inventory-program-by-rich-jelen-7587.md) | [2 💬](https://ts2068.groups.io/g/main/message/7587) | 2025-01-24 | David Anderson |
-| [there's Gold in them there archives](../threads/t/there-s-gold-in-them-there-archives-7515.md) | [2 💬](https://ts2068.groups.io/g/main/message/7515) | 2025-01-07 | Paul Holmgren |
+| [TV Brands or RF to Composite Converter](../threads/t/tv-brands-or-rf-to-composite-converter-2787.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/2787) | 2023-02-04 | John Mobley |
+| [TASWIDE [from Ryan's old tapes]](../threads/t/taswide-from-ryan-s-old-tapes-2546.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/2546) | 2022-12-29 | Ryan Gray |
+| [BBS Newsletters Archive Progress](../threads/t/bbs-newsletters-archive-progress-6027.md) [↳ #5783](https://ts2068.groups.io/g/main/message/5783) | [4 💬](https://ts2068.groups.io/g/main/message/6027) | 2024-02-13 | David Anderson |
+| [Comparison of UK vs USA ZX80](../threads/t/comparison-of-uk-vs-usa-zx80-2062.md) | [4 💬](https://ts2068.groups.io/g/main/message/2062) | 2022-10-03 | David Anderson |
+| [Spiders - Video Art from Synchro-Sette (Vol. 3, no. 2, Feb. 1984)](../threads/t/spiders-video-art-from-synchro-sette-vol-3-no-2-feb-1984-1566.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/1566) | 2022-06-09 | Adam Trionfo |
+| [Another ZX81 game you may want to check out](../threads/t/another-zx81-game-you-may-want-to-check-out-1149.md) | [4 💬](https://ts2068.groups.io/g/main/message/1149) | 2022-03-30 | Adam Trionfo |
+| [What do you want me to address you as?](../threads/t/what-do-you-want-me-to-address-you-as-7964.md) | [4 💬](https://ts2068.groups.io/g/main/message/7964) | 2025-04-23 | Christian Mann |
+| [Hi-Res Upgrade](../threads/t/hi-res-upgrade-7815.md) | [4 💬](https://ts2068.groups.io/g/main/message/7815) | 2025-03-09 | larry lorenson |
+| [TS 2068, Larken disks and 1351 mouse](../threads/t/ts-2068-larken-disks-and-1351-mouse-7801.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7801) | 2025-02-22 | David Anderson |
+| [Unknown cartridge](../threads/t/unknown-cartridge-475.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/475) | 2021-11-18 | Paulo Leite |
+| [Timex Sinclair Online User Group Meeting Sunday, June 18](../threads/t/timex-sinclair-online-user-group-meeting-sunday-june-18-3778.md) | [4 💬](https://ts2068.groups.io/g/main/message/3778) | 2023-06-12 | David Anderson |
+| [TS 2068 keyword reference](../threads/t/ts-2068-keyword-reference-277.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/277) | 2021-08-03 | David Anderson |
+| [Big tape collection on eBay](../threads/t/big-tape-collection-on-ebay-2430.md) [↳ #2426](https://ts2068.groups.io/g/main/message/2426) | [3 💬](https://ts2068.groups.io/g/main/message/2430) | 2022-12-08 | David Anderson |
+| [Timex Sinclair Online User Group Meeting Sunday, Feb 18](../threads/t/timex-sinclair-online-user-group-meeting-sunday-feb-18-6094.md) | [3 💬](https://ts2068.groups.io/g/main/message/6094) | 2024-02-18 | David Anderson |
+| [Timex/Sinclair Online User Group 3rd Sunday Aug 21 Meeting](../threads/t/timex-sinclair-online-user-group-3rd-sunday-aug-21-meeting-1869.md) | [3 💬](https://ts2068.groups.io/g/main/message/1869) | 2022-08-18 | David Anderson |
+| [Cartridge Board with Zif Socket](../threads/t/cartridge-board-with-zif-socket-769.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/769) | 2022-02-16 | Willie Jones |
+| [Home Console BASIC in Japan](../threads/t/home-console-basic-in-japan-723.md) | [3 💬](https://ts2068.groups.io/g/main/message/723) | 2022-02-08 | David Anderson |
+| [RGB adapter audio](../threads/t/rgb-adapter-audio-7758.md) | [3 💬](https://ts2068.groups.io/g/main/message/7758) | 2025-02-12 | Ryan Gray |
+| [Custom Timex/Sinclair Controllers?](../threads/t/custom-timex-sinclair-controllers-4040.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/4040) | 2023-07-23 | Adam Trionfo |
+| [Is this routine used on the TS2068?](../threads/t/is-this-routine-used-on-the-ts2068-9003.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9003) | 2026-01-24 | Ricardo Calcagno |
+| [TJ Ferreira video about the TS-Pico](../threads/t/tj-ferreira-video-about-the-ts-pico-5719.md) | [2 💬](https://ts2068.groups.io/g/main/message/5719) | 2024-01-19 | David Anderson |
+| [2068 SCLD](../threads/t/2068-scld-4873.md) | [2 💬](https://ts2068.groups.io/g/main/message/4873) | 2023-11-19 | Floppy Days Podcast - Ra |
+| [YouTube recording of Monday, March 7 meeting](../threads/t/youtube-recording-of-monday-march-7-meeting-956.md) | [2 💬](https://ts2068.groups.io/g/main/message/956) | 2022-03-11 | David Anderson |
+| [Documentation for creating and testing T/S 2068 DCK files with DOSBox](../threads/t/documentation-for-creating-and-testing-t-s-2068-dck-files-wi-7551.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7551) | 2025-01-30 | qwertyfan2000 |
+| [CP 400](../threads/t/cp-400-3668.md) | [2 💬](https://ts2068.groups.io/g/main/message/3668) | 2023-05-31 | John Mobley |
+| [New books uploaded to archive.org](../threads/t/new-books-uploaded-to-archive-org-3641.md) | [2 💬](https://ts2068.groups.io/g/main/message/3641) | 2023-05-28 | David Anderson |
 | [What’s ew at TimexSinclair.com](../threads/t/what-s-ew-at-timexsinclair-com-265.md) | [2 💬](https://ts2068.groups.io/g/main/message/265) | 2021-07-25 | David Anderson |
-| [What's new at TimexSinclair.com](../threads/t/what-s-new-at-timexsinclair-com-250.md) | [2 💬](https://ts2068.groups.io/g/main/message/250) | 2021-07-21 | David Anderson |
-| Great Timex Database | [1 💬](https://ts2068.groups.io/g/main/message/2789) | 2023-02-02 | Adam Trionfo |
-| Some updates to TimexSinclair.com and other fun things | [1 💬](https://ts2068.groups.io/g/main/message/2373) | 2022-11-20 | David Anderson |
-| magazine Ham Radio and Timex computer content | [1 💬](https://ts2068.groups.io/g/main/message/5856) | 2024-02-03 | Paul Holmgren |
-| [Memory calculator](../threads/t/memory-calculator-1991.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/1991) | 2022-09-11 | David Anderson |
-| [TS 2000 image](../threads/t/ts-2000-image-5431.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/5431) | 2024-01-02 | David Anderson |
-| Adam's T/S 2068 Blog #1: Adam's First Post (June 22, 2022) | [1 💬](https://ts2068.groups.io/g/main/message/1681) | 2022-06-26 | Adam Trionfo |
-| [40 years ago this weekend](../threads/t/40-years-ago-this-weekend-4718.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/4718) | 2023-11-05 | David Anderson |
-| Zebra Systems on TV in 1988 | [1 💬](https://ts2068.groups.io/g/main/message/724) | 2022-02-08 | Adam Trionfo |
-| My Efforts Page | [1 💬](https://ts2068.groups.io/g/main/message/4035) | 2023-07-19 | Michael A. Druckenmiller |
+| [Off-topic request: JavaScript help?](../threads/t/off-topic-request-javascript-help-7253.md) | [2 💬](https://ts2068.groups.io/g/main/message/7253) | 2024-10-26 | David Anderson |
+| [Prototype RPG - "Ten Minute Adventure"](../threads/t/prototype-rpg-ten-minute-adventure-7212.md) | [2 💬](https://ts2068.groups.io/g/main/message/7212) | 2024-10-13 | Jeremiah Stoddard |
+| OFF topic! | [1 💬](https://ts2068.groups.io/g/main/message/6944) | 2024-08-19 | Paul Holmgren |
+| [Need a Second Life - Yes you do, but in my explorations I found something cool](../threads/t/need-a-second-life-yes-you-do-but-in-my-explorations-i-found-9028.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/9028) | 2026-02-05 | Thomas Hynes |
+| [Timex Box Labels Infographics](../threads/t/timex-box-labels-infographics-6052.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/6052) | 2024-02-13 | Adam Trionfo |
+| ZX Spectrum Raytracer | [1 💬](https://ts2068.groups.io/g/main/message/5857) | 2024-02-04 | Charlie Day |
+| 2068 / 2040 Banner program | [1 💬](https://ts2068.groups.io/g/main/message/1900) | 2022-08-28 | Willie Jones |
+| I got my BackBit Cart | [1 💬](https://ts2068.groups.io/g/main/message/1877) | 2022-08-21 | Adam Trionfo |
+| phones | [1 💬](https://ts2068.groups.io/g/main/message/5474) | 2024-01-04 | larry lorenson |
+| Atari Game Ports to T/S 2068 and/or ZX Spectrum | [1 💬](https://ts2068.groups.io/g/main/message/1807) | 2022-07-23 | Adam Trionfo |
+| Space Robbers for T/S 2068 | [1 💬](https://ts2068.groups.io/g/main/message/5161) | 2023-12-09 | Adam Trionfo |
+| [24 Bit Addressing Concept Maybe](../threads/t/24-bit-addressing-concept-maybe-5040.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/5040) | 2023-11-30 | Michael A. Druckenmiller |
+| On ebay | [1 💬](https://ts2068.groups.io/g/main/message/8213) | 2025-06-14 | Greg Bennett |
+| Starting to design a TS1560 "Bus Expansion Unit" for the ZX81/TS1000/TS1500 | [1 💬](https://ts2068.groups.io/g/main/message/7740) | 2025-02-10 | larry lorenson |
+| Larkin 256K RamDisk | [1 💬](https://ts2068.groups.io/g/main/message/668) | 2022-01-18 | Willie Jones |
 | [Doc about Timex Portugal](../threads/t/doc-about-timex-portugal-7661.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7661) | 2025-01-30 | David Anderson |
-| [Data Expansion Forth Worth Newsletter, vol. 3, no. 9 (Audio Comments)](../threads/t/data-expansion-forth-worth-newsletter-vol-3-no-9-audio-comme-3653.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3653) | 2023-05-27 | Adam Trionfo |
-| QZX Magazine | [1 💬](https://ts2068.groups.io/g/main/message/3604) | 2023-05-22 | Paul Anderson |
-| [Byte Power Tape Magazine (Fall 1987)](../threads/t/byte-power-tape-magazine-fall-1987-3440.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3440) | 2023-05-08 | Adam Trionfo |
-| Timex 2068 article | [1 💬](https://ts2068.groups.io/g/main/message/7050) | 2024-09-24 | qwertyfan2000 |
-| [Search in Dave's Website](../threads/t/search-in-dave-s-website-1899.md) | [7 💬](https://ts2068.groups.io/g/main/message/1899) | 2022-09-03 | David Anderson |
-| [Sign up for a monthly(ish) email/newsletter](../threads/t/sign-up-for-a-monthly-ish-email-newsletter-1433.md) | [7 💬](https://ts2068.groups.io/g/main/message/1433) | 2022-05-09 | David Anderson |
-| [8bitnews](../threads/t/8bitnews-3813.md) | [7 💬](https://ts2068.groups.io/g/main/message/3813) | 2023-06-17 | Floppy Days Podcast - Ra |
-| [New Aquisition](../threads/t/new-aquisition-9355.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/9355) | 2026-05-12 | Floppy Days Podcast - Ra |
-| [Randomness](../threads/t/randomness-3743.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/3743) | 2023-07-27 | Ryan Gray |
-| [Literature](../threads/t/literature-3404.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/3404) | 2023-05-09 | Paul Anderson |
-| [Timex in Dec. 1982 Fortune Magazine?](../threads/t/timex-in-dec-1982-fortune-magazine-2856.md) | [4 💬](https://ts2068.groups.io/g/main/message/2856) | 2023-02-21 | David Anderson |
-| [Zx Zine Magazine](../threads/t/zx-zine-magazine-7586.md) | [4 💬](https://ts2068.groups.io/g/main/message/7586) | 2025-02-10 | SuperMikeNJ |
-| [Who misses ads like this one?](../threads/t/who-misses-ads-like-this-one-7043.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/7043) | 2024-09-18 | David Anderson |
-| [8-Page Timex Brochure in Danny Ross Video?](../threads/t/8-page-timex-brochure-in-danny-ross-video-2842.md) | [2 💬](https://ts2068.groups.io/g/main/message/2842) | 2023-02-19 | Adam Trionfo |
-| [I need your help with a blog post for the TS site about VCFMW](../threads/t/i-need-your-help-with-a-blog-post-for-the-ts-site-about-vcfm-8538.md) | [2 💬](https://ts2068.groups.io/g/main/message/8538) | 2025-09-23 | David Anderson |
-| [Computes Gazzette](../threads/t/computes-gazzette-8330.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/8330) | 2025-07-21 | SuperMikeNJ |
-| [ZXzine “unboxing”](../threads/t/zxzine-unboxing-7603.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7603) | 2025-01-24 | David Anderson |
-| [SyncWare News](../threads/t/syncware-news-3609.md) | [2 💬](https://ts2068.groups.io/g/main/message/3609) | 2023-05-22 | Paul Anderson |
-| [What's New at TimexSinclair.com?](../threads/t/what-s-new-at-timexsinclair-com-3373.md) | [2 💬](https://ts2068.groups.io/g/main/message/3373) | 2023-05-03 | David Anderson |
-| Digit Magazine 1984 | [1 💬](https://ts2068.groups.io/g/main/message/8891) | 2026-01-01 | Richard Rowland |
-| Timex holiday card | [1 💬](https://ts2068.groups.io/g/main/message/8849) | 2025-12-20 | larry lorenson |
-| Z-Term 64 Manual Scan? | [1 💬](https://ts2068.groups.io/g/main/message/6116) | 2024-02-20 | Adam Trionfo |
-| Latest newsletter available online | [1 💬](https://ts2068.groups.io/g/main/message/8549) | 2025-09-28 | David Anderson |
-| ZXzine | [1 💬](https://ts2068.groups.io/g/main/message/7630) | 2025-01-27 | Richard Burt |
-| Reminder: TS Online User Group Meeting Sunday January 19 | [1 💬](https://ts2068.groups.io/g/main/message/7531) | 2025-01-15 | David Anderson |
-| Quantum Levels | [1 💬](https://ts2068.groups.io/g/main/message/3607) | 2023-05-22 | Paul Anderson |
+| Suntronics keyboard on ebay | [1 💬](https://ts2068.groups.io/g/main/message/7611) | 2025-01-26 | David Anderson |
+| New 2068. 1510 from Carl. | [1 💬](https://ts2068.groups.io/g/main/message/7298) | 2024-11-11 | RichJ |
 | LarKen Manual | [1 💬](https://ts2068.groups.io/g/main/message/3605) | 2023-05-22 | Paul Anderson |
+| [In person meet up for 2025](../threads/t/in-person-meet-up-for-2025-7544.md) | [21 💬](https://ts2068.groups.io/g/main/message/7544) | 2025-01-29 | Z |
+| [Core War](../threads/t/core-war-3900.md) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/3900) | 2023-07-29 | David Anderson |
+| [Random hardware](../threads/t/random-hardware-3274.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/3274) | 2023-05-10 | Michael A. Druckenmiller |
+| [Those New Mexico Timex Fans](../threads/t/those-new-mexico-timex-fans-3585.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/3585) | 2023-05-22 | Carl Miles |
+| [How to Load Banner Designer?](../threads/t/how-to-load-banner-designer-6092.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/6092) | 2024-02-22 | Ryan Gray |
+| [ZX / 2040 Printer Paper](../threads/t/zx-2040-printer-paper-1934.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/1934) | 2022-09-05 | Willie Jones |
+| [Starting to design a TS1560 "Bus Expansion Unit" for the ZX81/TS1000/TS1500 - Br](../threads/t/starting-to-design-a-ts1560-bus-expansion-unit-for-the-zx81--7715.md) | [9 💬](https://ts2068.groups.io/g/main/message/7715) | 2025-02-11 | David Anderson |
+| [TS Pico Script](../threads/t/ts-pico-script-7588.md) | [7 💬](https://ts2068.groups.io/g/main/message/7588) | 2025-01-25 | Jay Carlson |
+| [Sat. May 13, 2023: ABQ User Group Meeting](../threads/t/sat-may-13-2023-abq-user-group-meeting-3563.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/3563) | 2023-05-23 | Adam Trionfo |
+| [My Timex Sinclair collection](../threads/t/my-timex-sinclair-collection-9361.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/9361) | 2026-05-14 | Gus Lahoski |
+| [TS2068 12/21/25 Zoom Meeting](../threads/t/ts2068-12-21-25-zoom-meeting-8897.md) | [3 💬](https://ts2068.groups.io/g/main/message/8897) | 2026-01-04 | Adam Trionfo |
+| [New additions to archive.org](../threads/t/new-additions-to-archive-org-1440.md) | [3 💬](https://ts2068.groups.io/g/main/message/1440) | 2022-05-12 | David Anderson |
+| [Added "Star Wahs" by Dale from Astrogames' Tape A3.](../threads/t/added-star-wahs-by-dale-from-astrogames-tape-a3-2870.md) | [2 💬](https://ts2068.groups.io/g/main/message/2870) | 2023-02-23 | Adam Trionfo |
+| [A 1960's song Christmas Style Song for our Grand Timex Machine](../threads/t/a-1960-s-song-christmas-style-song-for-our-grand-timex-machi-8848.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/8848) | 2025-12-24 | Thomas Hynes |
+| [Spectrenstein Mk I](../threads/t/spectrenstein-mk-i-8332.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/8332) | 2025-07-21 | Christian Mann |
+| [FPGA Board Blurb](../threads/t/fpga-board-blurb-3829.md) | [2 💬](https://ts2068.groups.io/g/main/message/3829) | 2023-06-19 | JEFFREY L BURRELL |
+| ["Mathematically-Minded" Tape?](../threads/t/mathematically-minded-tape-3378.md) | [2 💬](https://ts2068.groups.io/g/main/message/3378) | 2023-05-03 | Adam Trionfo |
+| JLO disk system | [1 💬](https://ts2068.groups.io/g/main/message/7046) | 2024-09-20 | RichJ |
+| Adam's Incredible Bartering for Timex Systems with Ad Space Once-in-a-Lifetime D | [1 💬](https://ts2068.groups.io/g/main/message/2845) | 2023-02-20 | Adam Trionfo |
+| Power issue | [1 💬](https://ts2068.groups.io/g/main/message/8550) | 2025-09-29 | David Laffineuse |
+| Latest newsletter available online | [1 💬](https://ts2068.groups.io/g/main/message/8549) | 2025-09-28 | David Anderson |
+| Timex/Sinclair emulators-Z-80 IM 2 | [1 💬](https://ts2068.groups.io/g/main/message/7532) | 2025-01-16 | qwertyfan2000 |
+| never mind | [1 💬](https://ts2068.groups.io/g/main/message/3606) | 2023-05-22 | Paul Anderson |

@@ -1,6 +1,6 @@
 # Power Circuitry Replacement
 
-**9 messages** · 2023-12-22 → 2023-12-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5314)
+**9 messages** · 2023-12-23 → 2023-12-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5314)
 
 **Participants:** David Anderson, JEFFREY L BURRELL, Z, Carl Miles, Ricardo Calcagno, ariel.ranieri.sistemas, Adam Trionfo
 
@@ -22,4 +22,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5283](https://ts2068.groups.io/g/main/message/5283))

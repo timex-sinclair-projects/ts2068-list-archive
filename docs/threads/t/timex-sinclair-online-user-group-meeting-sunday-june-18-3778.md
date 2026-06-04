@@ -1,6 +1,6 @@
 # Timex Sinclair Online User Group Meeting Sunday, June 18
 
-**4 messages** · 2023-06-11 → 2023-06-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3778)
+**4 messages** · 2023-06-12 → 2023-06-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3778)
 
 **Participants:** David Anderson, Michael A. Druckenmiller Sr, Adam Trionfo
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Newsletters & documentation](../../topics/newsletters.md)

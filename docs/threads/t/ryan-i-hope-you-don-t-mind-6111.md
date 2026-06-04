@@ -1,6 +1,6 @@
 # Ryan, I hope you don’t mind
 
-**3 messages** · 2024-02-19 → 2024-02-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6111)
+**3 messages** · 2024-02-20 → 2024-02-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6111)
 
 **Participants:** David Anderson, Ryan Gray
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

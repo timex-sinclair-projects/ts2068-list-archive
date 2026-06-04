@@ -1,6 +1,6 @@
 # it works
 
-**5 messages** · 2024-10-09 → 2024-10-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7182)
+**5 messages** · 2024-10-10 → 2024-10-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7182)
 
 **Participants:** Thomas Hynes, David Anderson, Greg Skuza, Carl Miles
 
@@ -25,3 +25,7 @@ View/download on the original groups.io message (group membership required).
 - [inline.0.part](https://ts2068.groups.io/g/main/message/7191) — image/jpeg, 2926 KB (groups.io #7191)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [For sale, wanted & collections](../../topics/marketplace.md)

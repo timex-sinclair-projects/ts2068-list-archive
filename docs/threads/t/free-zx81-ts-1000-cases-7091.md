@@ -1,6 +1,6 @@
 # FREE ZX81 & TS-1000 Cases
 
-**4 messages** · 2024-09-28 → 2024-10-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7091)
+**4 messages** · 2024-09-28 → 2024-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7091)
 
 **Participants:** Code Surfer, Carl Miles, RichJ, Bobby Avi
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

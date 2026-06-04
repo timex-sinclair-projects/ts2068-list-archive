@@ -51,4 +51,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Prototypes & rarities](../../topics/prototypes.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

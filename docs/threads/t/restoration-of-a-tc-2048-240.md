@@ -1,6 +1,6 @@
 # Restoration of a TC-2048
 
-**2 messages** · 2021-07-12 → 2021-07-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/240)
+**2 messages** · 2021-07-13 → 2021-07-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/240)
 
 **Participants:** David Anderson, Adam Trionfo
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Repair & restoration](../../topics/repair.md)
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #239](https://ts2068.groups.io/g/main/message/239))

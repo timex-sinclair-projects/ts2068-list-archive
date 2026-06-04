@@ -1,6 +1,6 @@
 # It Arrives!!! Cry for Joy! Ring the Bells!
 
-**13 messages** · 2025-01-17 → 2025-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7537)
+**13 messages** · 2025-01-18 → 2025-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7537)
 
 **Participants:** Floppy Days Podcast - Randy Kindig, Adam Trionfo, Timothy Swenson, Carl Miles, Z, Jay Carlson, Jack Boatwright, Brendan Donahe, Willie Jones
 
@@ -35,4 +35,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)

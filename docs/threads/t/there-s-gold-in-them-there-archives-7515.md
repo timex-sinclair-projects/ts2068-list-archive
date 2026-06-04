@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

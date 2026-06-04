@@ -1,6 +1,6 @@
 # Introduction
 
-**8 messages** · 2024-09-25 → 2024-09-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7051)
+**8 messages** · 2024-09-25 → 2024-09-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7051)
 
 **Participants:** thhynes, ***, Carl Miles, David Anderson
 
@@ -21,4 +21,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md)

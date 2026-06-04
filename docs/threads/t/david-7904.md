@@ -1,6 +1,6 @@
 # David,
 
-**3 messages** · 2025-03-31 → 2025-03-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7904)
+**3 messages** · 2025-04-01 → 2025-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7904)
 
 **Participants:** RichJ, David Anderson
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #7871](https://ts2068.groups.io/g/main/message/7871)) · [User group meetings & events](../../topics/meetings.md)

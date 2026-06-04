@@ -1,6 +1,6 @@
 # TS2068 Cartridge Boards - Somethings Wrong
 
-**6 messages** · 2023-04-11 → 2023-05-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3111)
+**6 messages** · 2023-04-12 → 2023-05-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3111)
 
 **Participants:** David Anderson, Michael A. Druckenmiller Sr, Ryan Gray, Carl Miles
 
@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3507](https://ts2068.groups.io/g/main/message/3507)) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #3507](https://ts2068.groups.io/g/main/message/3507)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Other retro computers](../../topics/other-retro.md)

@@ -1,6 +1,6 @@
 # Producing Sprites on the 2068
 
-**2 messages** · 2023-12-02 → 2023-12-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5079)
+**2 messages** · 2023-12-03 → 2023-12-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5079)
 
 **Participants:** Timothy Swenson, Adam Trionfo
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md)

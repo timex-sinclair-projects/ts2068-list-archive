@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Newsletters & documentation](../../topics/newsletters.md) · [User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

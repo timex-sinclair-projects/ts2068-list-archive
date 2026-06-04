@@ -1,6 +1,6 @@
 # TS1000 -> TS1500 Conversion Project
 
-**31 messages** · 2024-01-16 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5664)
+**31 messages** · 2024-01-17 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5664)
 
 **Participants:** Carl Miles, Ryan Gray, Joao Diogo Ramos, andy, John Lech, Adam Trionfo, Paul Holmgren, Greg Skuza, David Anderson
 
@@ -85,4 +85,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [ZX Spectrum](../../topics/zx-spectrum.md) ([↳ #5678](https://ts2068.groups.io/g/main/message/5678)) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #6145](https://ts2068.groups.io/g/main/message/6145)) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Newsletters & documentation](../../topics/newsletters.md)

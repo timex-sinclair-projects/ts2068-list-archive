@@ -30,7 +30,3 @@ View/download on the original groups.io message (group membership required).
 - [Printout_of_Ryan_Gray_Calendar.jpg](https://ts2068.groups.io/g/main/message/2606) — image/jpeg, 2072 KB (groups.io #2606)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

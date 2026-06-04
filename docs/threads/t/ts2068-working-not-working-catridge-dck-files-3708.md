@@ -40,4 +40,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Repair & restoration](../../topics/repair.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #3748](https://ts2068.groups.io/g/main/message/3748)) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

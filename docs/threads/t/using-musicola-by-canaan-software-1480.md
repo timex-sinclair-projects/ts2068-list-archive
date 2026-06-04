@@ -1,6 +1,6 @@
 # Using "Musicola" by Canaan Software
 
-**2 messages** · 2022-05-18 → 2022-05-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1480)
+**2 messages** · 2022-05-18 → 2022-05-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1480)
 
 **Participants:** Adam Trionfo
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md)
+[Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

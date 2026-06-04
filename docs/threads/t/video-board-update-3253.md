@@ -1,6 +1,6 @@
 # Video Board Update
 
-**16 messages** · 2023-04-22 → 2023-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3253)
+**16 messages** · 2023-04-22 → 2023-05-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3253)
 
 **Participants:** JEFFREY L BURRELL, David Anderson, Adam Trionfo, Carl Miles
 
@@ -47,4 +47,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md)

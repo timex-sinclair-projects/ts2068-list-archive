@@ -1,6 +1,6 @@
 # TS-1500 unknown port
 
-**7 messages** · 2023-11-17 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4861)
+**7 messages** · 2023-11-17 → 2023-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4861)
 
 **Participants:** François Lanciault, Carl Miles, andy
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

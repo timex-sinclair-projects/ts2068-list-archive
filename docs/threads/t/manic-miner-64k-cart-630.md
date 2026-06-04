@@ -1,6 +1,6 @@
 # Manic Miner 64K Cart
 
-**2 messages** · 2022-01-06 → 2022-01-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/630)
+**2 messages** · 2022-01-06 → 2022-01-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/630)
 
 **Participants:** Adam Trionfo, Willie Jones
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

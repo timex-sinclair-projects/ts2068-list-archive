@@ -1,6 +1,6 @@
 # Thief game in color
 
-**2 messages** · 2025-05-18 → 2025-05-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8068)
+**2 messages** · 2025-05-18 → 2025-05-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8068)
 
 **Participants:** Ryan Gray, Adam Trionfo
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)

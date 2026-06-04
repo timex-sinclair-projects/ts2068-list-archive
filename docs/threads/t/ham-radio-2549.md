@@ -1,6 +1,6 @@
 # Ham radio
 
-**8 messages** · 2022-12-27 → 2022-12-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2549)
+**8 messages** · 2022-12-28 → 2022-12-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2549)
 
 **Participants:** Adam Trionfo, Mark Scheck, David Anderson, John Mobley
 
@@ -21,4 +21,4 @@
 
 ## Indexed under
 
-[Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

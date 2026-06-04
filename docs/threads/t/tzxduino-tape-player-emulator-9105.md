@@ -1,6 +1,6 @@
 # tzxduino tape player emulator
 
-**7 messages** · 2026-03-21 → 2026-04-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9105)
+**7 messages** · 2026-03-21 → 2026-04-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9105)
 
 **Participants:** Scott Baker, David Anderson, qwertyfan2000
 
@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

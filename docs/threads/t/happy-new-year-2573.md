@@ -1,6 +1,6 @@
 # Happy New Year!
 
-**14 messages** · 2022-12-31 → 2023-01-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2573)
+**14 messages** · 2023-01-01 → 2023-01-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2573)
 
 **Participants:** David Anderson, Adam Trionfo, Mark Scheck, Gustavo pane, Greg Bennett, Paulo Leite, Greg Skuza, Joao Encarnado, Ryan Gray
 
@@ -35,4 +35,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Other retro computers](../../topics/other-retro.md)

@@ -1,6 +1,6 @@
 # The 32nd Annual "Last" Chicago CoCoFEST! 2024 (May 4th & 5th 2024)
 
-**2 messages** · 2024-04-21 → 2024-05-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6509)
+**2 messages** · 2024-04-22 → 2024-05-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6509)
 
 **Participants:** John Mobley
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Utilities & applications](../../topics/utilities.md)

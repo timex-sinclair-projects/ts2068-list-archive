@@ -41,4 +41,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #3004](https://ts2068.groups.io/g/main/message/3004)) · [Repair & restoration](../../topics/repair.md) ([↳ #3007](https://ts2068.groups.io/g/main/message/3007)) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[User group meetings & events](../../topics/meetings.md)

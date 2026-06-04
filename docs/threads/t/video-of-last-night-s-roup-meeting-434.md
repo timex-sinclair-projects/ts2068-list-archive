@@ -1,6 +1,6 @@
 # Video of last night’s roup meeting
 
-**6 messages** · 2021-11-02 → 2021-11-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/434)
+**6 messages** · 2021-11-03 → 2021-11-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/434)
 
 **Participants:** Bobby Avi, David Anderson, Adam Trionfo, Timothy Swenson, Carl Miles
 
@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #40](https://ts2068.groups.io/g/main/message/40)) · [Repair & restoration](../../topics/repair.md)

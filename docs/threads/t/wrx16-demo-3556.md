@@ -1,6 +1,6 @@
 # WRX16 DEMO
 
-**11 messages** · 2023-05-17 → 2023-05-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3556)
+**11 messages** · 2023-05-18 → 2023-05-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3556)
 
 **Participants:** Adam Trionfo, larry lorenson, David Anderson, Eduardo Fuentes
 
@@ -39,4 +39,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3581](https://ts2068.groups.io/g/main/message/3581)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Newsletters & documentation](../../topics/newsletters.md)

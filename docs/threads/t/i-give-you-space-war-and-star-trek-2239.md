@@ -1,6 +1,6 @@
 # I give you Space War and Star Trek
 
-**5 messages** · 2022-10-26 → 2022-10-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2239)
+**5 messages** · 2022-10-27 → 2022-10-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2239)
 
 **Participants:** David Anderson, Adam Trionfo, Joao Encarnado, Gustavo pane
 
@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Games](../../topics/games.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[User group meetings & events](../../topics/meetings.md)

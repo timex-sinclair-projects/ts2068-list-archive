@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md)
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [CP/M](../../topics/cpm.md) · [Other retro computers](../../topics/other-retro.md)

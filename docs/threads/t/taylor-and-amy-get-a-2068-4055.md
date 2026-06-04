@@ -1,6 +1,6 @@
 # Taylor and Amy get a 2068
 
-**4 messages** · 2023-07-26 → 2023-07-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4055)
+**4 messages** · 2023-07-26 → 2023-07-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4055)
 
 **Participants:** Ryan Gray, David Anderson, exile_in_paradise, John Mobley
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md)
+[Utilities & applications](../../topics/utilities.md)

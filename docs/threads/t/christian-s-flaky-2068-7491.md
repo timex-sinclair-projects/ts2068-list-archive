@@ -1,6 +1,6 @@
 # Christian's flaky 2068
 
-**2 messages** · 2025-01-01 → 2025-01-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7491)
+**2 messages** · 2025-01-02 → 2025-01-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7491)
 
 **Participants:** David Anderson, Christian Mann
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)
+[TS1510 cartridge interface](../../topics/ts1510.md) · [Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)

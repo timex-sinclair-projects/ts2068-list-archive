@@ -1,6 +1,6 @@
 # Beepers: 21 Electronics Projects for the Timex/Sinclair 1000 and 1500 Book
 
-**15 messages** · 2023-05-26 → 2023-05-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3630)
+**15 messages** · 2023-05-27 → 2023-05-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3630)
 
 **Participants:** Michael A. Druckenmiller Sr, David Anderson, Adam Trionfo, qwertyfan2000, larry lorenson, Carl Miles
 
@@ -46,4 +46,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #3634](https://ts2068.groups.io/g/main/message/3634)) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

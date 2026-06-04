@@ -1,6 +1,6 @@
 # For SALE Sinclair Digital Watch Kit (Hotz dram I'm gonna get rich)
 
-**1 messages** · 2024-10-09 → 2024-10-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7181)
+**1 messages** · 2024-10-10 → 2024-10-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7181)
 
 **Participants:** Paul Holmgren
 
@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[For sale, wanted & collections](../../topics/marketplace.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

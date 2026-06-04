@@ -1,6 +1,6 @@
 # For collectors - Timex Sinclair Command Stick - quantity 2
 
-**4 messages** · 2024-09-26 → 2024-09-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7075)
+**4 messages** · 2024-09-27 → 2024-09-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7075)
 
 **Participants:** Thomas Hynes, Chris Nystrom, David Anderson, Adam Trionfo
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md) · [Games](../../topics/games.md)

@@ -1,6 +1,6 @@
 # TS Pico and diagnostics ROM/DCK
 
-**2 messages** · 2023-12-23 → 2023-12-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5321)
+**2 messages** · 2023-12-23 → 2023-12-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5321)
 
 **Participants:** Ricardo Calcagno, Adam Trionfo
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

@@ -43,4 +43,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1510 cartridge interface](../../topics/ts1510.md) ([↳ #1065](https://ts2068.groups.io/g/main/message/1065)) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Other retro computers](../../topics/other-retro.md)

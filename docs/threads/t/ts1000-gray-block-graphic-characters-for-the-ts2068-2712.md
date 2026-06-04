@@ -1,6 +1,6 @@
 # TS1000 "gray" block graphic characters for the TS2068
 
-**4 messages** · 2023-01-25 → 2023-01-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2712)
+**4 messages** · 2023-01-26 → 2023-01-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2712)
 
 **Participants:** David Anderson, Ryan Gray, Adam Trionfo
 

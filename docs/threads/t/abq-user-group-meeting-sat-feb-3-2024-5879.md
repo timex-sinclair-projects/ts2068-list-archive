@@ -1,6 +1,6 @@
 # ABQ User Group Meeting - Sat. Feb. 3, 2024
 
-**40 messages** · 2024-02-05 → 2024-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5879)
+**40 messages** · 2024-02-05 → 2024-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5879)
 
 **Participants:** Adam Trionfo, Carl Miles, Greg Skuza, Ryan Gray, JEFFREY L BURRELL, Floppy Days Podcast - Randy Kindig, David Anderson, Joao Encarnado, Z, ***, Paul Holmgren
 
@@ -85,4 +85,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [CP/M](../../topics/cpm.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md)

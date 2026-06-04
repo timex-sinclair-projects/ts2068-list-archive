@@ -1,6 +1,6 @@
 # ABQ User Group Meeting - Sat. Feb. 1, 2025
 
-**10 messages** · 2025-02-02 → 2025-02-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7673)
+**10 messages** · 2025-02-02 → 2025-02-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7673)
 
 **Participants:** Adam Trionfo, Carl Miles, Christian Mann, Timothy Swenson, David Anderson
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Joysticks & controllers](../../topics/joysticks.md) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

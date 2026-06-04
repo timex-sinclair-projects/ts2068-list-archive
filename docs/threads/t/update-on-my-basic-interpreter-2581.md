@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)

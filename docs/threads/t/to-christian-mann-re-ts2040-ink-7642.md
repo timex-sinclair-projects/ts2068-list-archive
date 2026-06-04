@@ -1,6 +1,6 @@
 # To Christian Mann RE: TS2040 INK
 
-**18 messages** · 2025-01-29 → 2025-02-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7642)
+**18 messages** · 2025-01-30 → 2025-02-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7642)
 
 **Participants:** Adam Trionfo, Christian Mann, Timothy Swenson, François Lanciault, RichJ, David Anderson
 
@@ -31,4 +31,4 @@
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md) · [Games](../../topics/games.md) ([↳ #7659](https://ts2068.groups.io/g/main/message/7659))
+[User group meetings & events](../../topics/meetings.md)

@@ -1,6 +1,6 @@
 # Hacked/chopped 2068
 
-**2 messages** · 2021-08-07 → 2021-08-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/293)
+**2 messages** · 2021-08-08 → 2021-08-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/293)
 
 **Participants:** David Anderson, Carl Miles
 
@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)

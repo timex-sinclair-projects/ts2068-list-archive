@@ -1,6 +1,6 @@
 # Archived "2068 Crater - 2B" By Paul Bingman
 
-**1 messages** · 2022-03-04 → 2022-03-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/939)
+**1 messages** · 2022-03-05 → 2022-03-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/939)
 
 **Participants:** Adam Trionfo
 
@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[BASIC programming](../../topics/basic.md)

@@ -1,6 +1,6 @@
 # TC2048 Hi-Resolution Graphics
 
-**3 messages** · 2026-03-23 → 2026-03-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9115)
+**3 messages** · 2026-03-24 → 2026-03-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9115)
 
 **Participants:** Gus Lahoski, Don Dindang, Adam Trionfo
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

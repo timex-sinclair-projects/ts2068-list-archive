@@ -24,3 +24,7 @@ View/download on the original groups.io message (group membership required).
 - [Don-Lancaster-obit.jpg](https://ts2068.groups.io/g/main/message/3947) — image/jpeg, 79 KB (groups.io #3947)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

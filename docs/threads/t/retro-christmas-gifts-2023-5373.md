@@ -1,6 +1,6 @@
 # Retro Christmas Gifts 2023?
 
-**1 messages** · 2023-12-29 → 2023-12-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5373)
+**1 messages** · 2023-12-30 → 2023-12-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5373)
 
 **Participants:** Adam Trionfo
 
@@ -20,7 +20,3 @@ View/download on the original groups.io message (group membership required).
 - [Practical_Troubleshooting_with_Modern_Electronics_Test_Instruments_(19](https://ts2068.groups.io/g/main/message/5373) — image/jpeg, 2337 KB (groups.io #5373)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[Books & manuals](../../topics/books.md) · [For sale, wanted & collections](../../topics/marketplace.md)

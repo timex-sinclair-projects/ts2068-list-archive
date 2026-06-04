@@ -1,6 +1,6 @@
 # ZX80 badge for VCF
 
-**4 messages** · 2024-10-19 → 2024-10-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7235)
+**4 messages** · 2024-10-20 → 2024-10-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7235)
 
 **Participants:** Lee Hart, JEFFREY L BURRELL, David Anderson
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

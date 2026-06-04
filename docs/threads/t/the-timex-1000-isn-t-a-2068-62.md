@@ -1,6 +1,6 @@
 # The Timex 1000 isn't a 2068
 
-**15 messages** · 2021-05-25 → 2024-02-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/62)
+**15 messages** · 2021-05-26 → 2024-02-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/62)
 
 **Participants:** Adam Trionfo, David Anderson, Carl Miles
 
@@ -39,4 +39,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Joysticks & controllers](../../topics/joysticks.md) · [BASIC programming](../../topics/basic.md) ([↳ #215](https://ts2068.groups.io/g/main/message/215))
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md)

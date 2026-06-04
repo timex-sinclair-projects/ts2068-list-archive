@@ -1,6 +1,6 @@
 # Midwest TS Computer Fest Pictures?
 
-**6 messages** · 2022-02-08 → 2022-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/725)
+**6 messages** · 2022-02-08 → 2022-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/725)
 
 **Participants:** David Anderson, Willie Jones, Adam Trionfo
 
@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

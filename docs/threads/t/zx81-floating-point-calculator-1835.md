@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #1855](https://ts2068.groups.io/g/main/message/1855)) · [Newsletters & documentation](../../topics/newsletters.md)
+[Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

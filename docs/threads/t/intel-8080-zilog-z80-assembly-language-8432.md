@@ -1,6 +1,6 @@
 # Intel 8080 / Zilog Z80 Assembly Language
 
-**10 messages** · 2025-09-06 → 2025-09-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8432)
+**10 messages** · 2025-09-07 → 2025-09-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8432)
 
 **Participants:** Adam Trionfo, John Mobley, Josef Jelinek, qwertyfan2000, Ryan Gray, Carl Miles, Ricardo Calcagno, Mark Scheck
 
@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Utilities & applications](../../topics/utilities.md)

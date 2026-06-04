@@ -1,6 +1,6 @@
 # TS1510 Clone from Carl
 
-**7 messages** · 2024-07-04 → 2024-07-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6724)
+**7 messages** · 2024-07-05 → 2024-07-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6724)
 
 **Participants:** andy, Greg Skuza, John Lech, Floppy Days Podcast - Randy Kindig, Joao Encarnado, Carl Miles
 
@@ -38,4 +38,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1510 cartridge interface](../../topics/ts1510.md) · [Games](../../topics/games.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

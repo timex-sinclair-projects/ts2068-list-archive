@@ -1,6 +1,6 @@
 # Bob Mitcheil Toolkit for the 2068
 
-**7 messages** · 2023-10-13 → 2023-10-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4446)
+**7 messages** · 2023-10-13 → 2023-10-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4446)
 
 **Participants:** paulholm, Willie Jones, David Anderson
 
@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Repair & restoration](../../topics/repair.md)

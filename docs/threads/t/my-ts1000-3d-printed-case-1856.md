@@ -1,6 +1,6 @@
 # My TS1000 3D Printed Case
 
-**4 messages** · 2022-08-08 → 2022-09-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1856)
+**4 messages** · 2022-08-09 → 2022-09-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1856)
 
 **Participants:** Kevin Dorff, Willie Jones, Tim H
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)
+[BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

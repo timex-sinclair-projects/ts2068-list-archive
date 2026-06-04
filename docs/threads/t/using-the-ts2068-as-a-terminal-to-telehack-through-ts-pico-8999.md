@@ -1,6 +1,6 @@
 # Using the TS2068 as a terminal to telehack... (through ts-pico?)
 
-**6 messages** · 2026-01-21 → 2026-01-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8999)
+**6 messages** · 2026-01-22 → 2026-01-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8999)
 
 **Participants:** David Anderson, arcadedanger, Ricardo Calcagno, Louis Florit
 
@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

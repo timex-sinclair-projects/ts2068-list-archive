@@ -31,4 +31,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [User group meetings & events](../../topics/meetings.md)
+[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md) ([↳ #8559](https://ts2068.groups.io/g/main/message/8559))

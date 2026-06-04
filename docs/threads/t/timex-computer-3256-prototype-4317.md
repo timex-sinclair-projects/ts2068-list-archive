@@ -1,6 +1,6 @@
 # Timex Computer 3256 Prototype
 
-**47 messages** · 2023-09-19 → 2023-12-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4317)
+**47 messages** · 2023-09-20 → 2023-12-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4317)
 
 **Participants:** Adam Trionfo, Joao Encarnado, Mark Scheck, Joao Diogo Ramos, kevin.personal, David Anderson, Ryan Gray, Greg Bennett, Gustavo pane, Jon, Scott Hardin, Chris Nystrom, JEFFREY L BURRELL, Eduardo Fuentes, mark
 
@@ -76,4 +76,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Prototypes & rarities](../../topics/prototypes.md) ([↳ #5108](https://ts2068.groups.io/g/main/message/5108)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Other retro computers](../../topics/other-retro.md)
+[Games](../../topics/games.md)

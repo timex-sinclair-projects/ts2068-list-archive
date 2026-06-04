@@ -1,6 +1,6 @@
 # ZX81 utilities
 
-**3 messages** · 2023-02-06 → 2023-02-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2800)
+**3 messages** · 2023-02-06 → 2023-02-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2800)
 
 **Participants:** Ryan Gray, Adam Trionfo, antonio_cpv
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

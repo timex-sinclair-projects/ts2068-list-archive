@@ -1,6 +1,6 @@
 # Obstacle Run
 
-**19 messages** · 2022-02-17 → 2022-02-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/788)
+**19 messages** · 2022-02-18 → 2022-02-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/788)
 
 **Participants:** Adam Trionfo, David Anderson, Russ Perry Jr
 
@@ -44,4 +44,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #795](https://ts2068.groups.io/g/main/message/795))
+[User group meetings & events](../../topics/meetings.md)

@@ -1,6 +1,6 @@
 # TV Brands or RF to Composite Converter
 
-**4 messages** · 2023-02-02 → 2023-02-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2787)
+**4 messages** · 2023-02-03 → 2023-02-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2787)
 
 **Participants:** John Mobley, larry lorenson, Carl Miles, Ryan Gray
 
@@ -25,4 +25,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+[Newsletters & documentation](../../topics/newsletters.md)

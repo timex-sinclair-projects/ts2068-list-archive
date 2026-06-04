@@ -1,6 +1,6 @@
 # 2048 Game for Timex Computers?
 
-**5 messages** · 2023-06-14 → 2023-06-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3784)
+**5 messages** · 2023-06-14 → 2023-06-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3784)
 
 **Participants:** Adam Trionfo, Eduardo Fuentes, François Lanciault, David Anderson
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Games](../../topics/games.md)
+[User group meetings & events](../../topics/meetings.md)

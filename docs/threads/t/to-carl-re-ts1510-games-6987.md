@@ -1,6 +1,6 @@
 # To Carl re: TS1510 games
 
-**10 messages** · 2024-09-01 → 2024-09-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6987)
+**10 messages** · 2024-09-02 → 2024-09-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6987)
 
 **Participants:** Ryan Gray, RichJ, David Anderson, Carl Miles, Adam Trionfo, andy
 
@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [TS1510 cartridge interface](../../topics/ts1510.md) · [Games](../../topics/games.md)
+[Prototypes & rarities](../../topics/prototypes.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)

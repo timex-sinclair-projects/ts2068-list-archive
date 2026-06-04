@@ -1,6 +1,6 @@
 # Spectrum Terminal
 
-**8 messages** · 2024-01-15 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5647)
+**8 messages** · 2024-01-16 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5647)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson, Bruno Florindo
 
@@ -34,4 +34,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[TS2068 / TC2068](../../topics/ts2068.md)

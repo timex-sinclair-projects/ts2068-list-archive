@@ -1,6 +1,6 @@
 # TS1500 features
 
-**2 messages** · 2023-11-17 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4869)
+**2 messages** · 2023-11-18 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4869)
 
 **Participants:** Ryan Gray, Carl Miles
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #4871](https://ts2068.groups.io/g/main/message/4871)) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

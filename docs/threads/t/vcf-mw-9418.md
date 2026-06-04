@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [TS1510 cartridge interface](../../topics/ts1510.md) ([↳ #9405](https://ts2068.groups.io/g/main/message/9405)) · [RAM expansion & RAMdisk](../../topics/ram.md) · [User group meetings & events](../../topics/meetings.md)

@@ -1,6 +1,6 @@
 # My Alternate T/S 2068 Computer - Recapping?
 
-**22 messages** · 2025-02-02 → 2026-01-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7677)
+**22 messages** · 2025-02-03 → 2026-01-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7677)
 
 **Participants:** Carl Miles, Adam Trionfo, Ryan Gray, Ricardo Calcagno, JEFFREY L BURRELL, David Anderson
 
@@ -57,4 +57,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md)
+[User group meetings & events](../../topics/meetings.md)

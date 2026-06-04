@@ -1,6 +1,6 @@
 # TS2068 Internal Power Supply Replacement / Repair
 
-**6 messages** · 2021-08-07 → 2021-09-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/295)
+**6 messages** · 2021-08-08 → 2021-09-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/295)
 
 **Participants:** Carl Miles, Adam Trionfo, David Anderson, Richard Atkinson
 
@@ -19,4 +19,4 @@
 
 ## Indexed under
 
-[Repair & restoration](../../topics/repair.md)
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #344](https://ts2068.groups.io/g/main/message/344)) · [BASIC programming](../../topics/basic.md)

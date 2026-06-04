@@ -26,7 +26,3 @@
 | [8886](https://ts2068.groups.io/g/main/message/8886) | Thu, 1 Jan 2026  | Floppy Days Podcast - Randy  | Re: [TS2068] VCFMW21 (2026) Hotel Booking opening up Sunday, January 4th, 2026!!! |
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[User group meetings & events](../../topics/meetings.md)

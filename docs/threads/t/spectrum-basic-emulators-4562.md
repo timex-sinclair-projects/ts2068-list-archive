@@ -1,6 +1,6 @@
 # Spectrum BASIC "emulators"
 
-**2 messages** · 2023-10-24 → 2023-10-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4562)
+**2 messages** · 2023-10-25 → 2023-10-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4562)
 
 **Participants:** Ryan Gray, Adam Trionfo
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) ([↳ #4541](https://ts2068.groups.io/g/main/message/4541)) · [Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md)

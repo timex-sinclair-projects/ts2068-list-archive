@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md)
+[User group meetings & events](../../topics/meetings.md)

@@ -1,6 +1,6 @@
 # Yet another attempt at getting decent video
 
-**5 messages** · 2022-09-24 → 2022-11-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2033)
+**5 messages** · 2022-09-24 → 2022-11-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2033)
 
 **Participants:** David Anderson, Adam Trionfo, Frederic Freakazoid
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+[BASIC programming](../../topics/basic.md)

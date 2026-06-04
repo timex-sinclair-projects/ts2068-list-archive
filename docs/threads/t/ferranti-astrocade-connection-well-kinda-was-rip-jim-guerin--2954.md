@@ -1,6 +1,6 @@
 # Ferranti/Astrocade Connection, well... kinda; was: RIP Jim Guerin, one of the people behind Astrocade
 
-**2 messages** · 2023-03-02 → 2023-03-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2954)
+**2 messages** · 2023-03-02 → 2023-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2954)
 
 **Participants:** Adam Trionfo, Joao Encarnado
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Other retro computers](../../topics/other-retro.md)
+[User group meetings & events](../../topics/meetings.md)

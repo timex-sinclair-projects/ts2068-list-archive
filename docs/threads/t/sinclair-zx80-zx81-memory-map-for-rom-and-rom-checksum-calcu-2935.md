@@ -1,6 +1,6 @@
 # Sinclair ZX80/ZX81 Memory Map for ROM and ROM Checksum Calculator
 
-**2 messages** · 2023-02-27 → 2023-02-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2935)
+**2 messages** · 2023-02-27 → 2023-02-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2935)
 
 **Participants:** John Mobley, David Anderson
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2919](https://ts2068.groups.io/g/main/message/2919)) · [Repair & restoration](../../topics/repair.md)

@@ -1,6 +1,6 @@
 # Updates for the 6 programs I posted to this site.
 
-**2 messages** · 2024-04-14 → 2024-04-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6493)
+**2 messages** · 2024-04-15 → 2024-04-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6493)
 
 **Participants:** RichJ, Ricardo Calcagno
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

@@ -1,6 +1,6 @@
 # Looks like folks are getting their ZX Spectrum Next (KS2) Kickstarter rewards...
 
-**4 messages** · 2023-12-25 → 2023-12-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5341)
+**4 messages** · 2023-12-26 → 2023-12-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5341)
 
 **Participants:** Carl Miles, Adam Trionfo, JEFFREY L BURRELL, David Anderson
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md)

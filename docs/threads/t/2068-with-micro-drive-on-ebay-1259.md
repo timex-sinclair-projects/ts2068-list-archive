@@ -22,4 +22,4 @@
 
 ## Indexed under
 
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [CP/M](../../topics/cpm.md) ([↳ #1269](https://ts2068.groups.io/g/main/message/1269)) · [For sale, wanted & collections](../../topics/marketplace.md)
+[Books & manuals](../../topics/books.md)

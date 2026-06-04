@@ -1,6 +1,6 @@
 # Paul DeMelto, TS1000 donations.
 
-**2 messages** · 2023-11-03 → 2023-11-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4706)
+**2 messages** · 2023-11-03 → 2023-11-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4706)
 
 **Participants:** ***, JEFFREY L BURRELL
 
@@ -24,4 +24,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

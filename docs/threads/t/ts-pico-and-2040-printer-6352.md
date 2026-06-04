@@ -1,6 +1,6 @@
 # TS-Pico and 2040 printer?
 
-**5 messages** · 2024-03-15 → 2024-03-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6352)
+**5 messages** · 2024-03-15 → 2024-03-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6352)
 
 **Participants:** David Anderson, Xundart, François Lanciault, Richard Burt
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md)

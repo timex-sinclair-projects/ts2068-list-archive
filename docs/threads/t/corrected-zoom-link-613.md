@@ -1,6 +1,6 @@
 # Corrected Zoom link
 
-**3 messages** · 2022-01-03 → 2022-01-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/613)
+**3 messages** · 2022-01-04 → 2022-01-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/613)
 
 **Participants:** David Anderson, Bobby Avi
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [User group meetings & events](../../topics/meetings.md)

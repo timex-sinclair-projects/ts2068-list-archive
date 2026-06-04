@@ -1,6 +1,6 @@
 # ZX-Wespi-Nano project
 
-**9 messages** · 2025-10-24 → 2025-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8677)
+**9 messages** · 2025-10-24 → 2025-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8677)
 
 **Participants:** larry lorenson, David Anderson, Carl Miles, SuperMikeNJ, Ricardo Calcagno
 
@@ -22,4 +22,4 @@
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #8734](https://ts2068.groups.io/g/main/message/8734))
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)

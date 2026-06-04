@@ -1,6 +1,6 @@
 # Timex Sinclair Online User Group Meeting Sunday, May 21
 
-**5 messages** · 2023-05-14 → 2025-09-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3506)
+**5 messages** · 2023-05-15 → 2025-09-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3506)
 
 **Participants:** David Anderson, Adam Trionfo, Joao Encarnado
 
@@ -18,4 +18,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Other retro computers](../../topics/other-retro.md)

@@ -1,6 +1,6 @@
 # Best TS1000/ZX81 Emulator for MACOS and Windows
 
-**2 messages** · 2022-03-03 → 2022-03-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/924)
+**2 messages** · 2022-03-04 → 2022-03-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/924)
 
 **Participants:** Jimmy Ipock, David Anderson
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[BASIC programming](../../topics/basic.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

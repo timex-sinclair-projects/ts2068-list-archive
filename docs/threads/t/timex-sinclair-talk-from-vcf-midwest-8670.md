@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) ([↳ #8660](https://ts2068.groups.io/g/main/message/8660)) · [Other retro computers](../../topics/other-retro.md)

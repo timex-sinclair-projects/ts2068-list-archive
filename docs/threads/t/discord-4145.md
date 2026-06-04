@@ -1,6 +1,6 @@
 # Discord
 
-**11 messages** · 2023-08-15 → 2023-08-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4145)
+**11 messages** · 2023-08-15 → 2023-08-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4145)
 
 **Participants:** Louis Florit, David Anderson, Floppy Days Podcast - Randy Kindig, Timothy Swenson, Claudius, Brett Hallen
 
@@ -32,4 +32,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

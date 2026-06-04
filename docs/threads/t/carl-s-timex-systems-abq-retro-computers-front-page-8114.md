@@ -1,6 +1,6 @@
 # Carl's Timex Systems ABQ Retro Computers Front Page
 
-**1 messages** · 2025-05-25 → 2025-05-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8114)
+**1 messages** · 2025-05-26 → 2025-05-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8114)
 
 **Participants:** Adam Trionfo
 
@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Other retro computers](../../topics/other-retro.md)

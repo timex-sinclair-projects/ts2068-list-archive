@@ -1,6 +1,6 @@
 # Moire Patterns Program
 
-**1 messages** · 2022-05-03 → 2022-05-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1388)
+**1 messages** · 2022-05-04 → 2022-05-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1388)
 
 **Participants:** Adam Trionfo
 
@@ -22,4 +22,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [BASIC programming](../../topics/basic.md)
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

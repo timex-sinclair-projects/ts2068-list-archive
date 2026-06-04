@@ -1,6 +1,6 @@
 # First tape converted
 
-**1 messages** · 2024-07-27 → 2024-07-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6856)
+**1 messages** · 2024-07-28 → 2024-07-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6856)
 
 **Participants:** Joe VandeZande
 
@@ -23,4 +23,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Prototypes & rarities](../../topics/prototypes.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

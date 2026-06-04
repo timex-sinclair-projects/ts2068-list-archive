@@ -1,6 +1,6 @@
 # Ottawa-Hull usergroup newsletter indexed
 
-**8 messages** · 2021-06-26 → 2021-07-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/135)
+**8 messages** · 2021-06-26 → 2021-07-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/135)
 
 **Participants:** David Anderson, Adam Trionfo, Edward Solly, Timothy Swenson
 
@@ -21,4 +21,4 @@
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) ([↳ #151](https://ts2068.groups.io/g/main/message/151)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
+[For sale, wanted & collections](../../topics/marketplace.md)

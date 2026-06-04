@@ -1,6 +1,6 @@
 # T/S 2068 Software for Newbie?
 
-**3 messages** · 2022-12-04 → 2022-12-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2399)
+**3 messages** · 2022-12-04 → 2022-12-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2399)
 
 **Participants:** Adam Trionfo, Mark Scheck
 
@@ -16,4 +16,4 @@
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md)
+[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

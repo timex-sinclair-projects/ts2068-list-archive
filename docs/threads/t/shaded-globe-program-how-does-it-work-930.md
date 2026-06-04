@@ -1,6 +1,6 @@
 # Shaded Globe Program - How Does it Work?
 
-**3 messages** · 2022-03-04 → 2022-03-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/930)
+**3 messages** · 2022-03-04 → 2022-03-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/930)
 
 **Participants:** Adam Trionfo, Russ Perry Jr
 
@@ -28,4 +28,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md)
+[Joysticks & controllers](../../topics/joysticks.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) ([↳ #927](https://ts2068.groups.io/g/main/message/927)) · [Books & manuals](../../topics/books.md)

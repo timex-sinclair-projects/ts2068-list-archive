@@ -1,6 +1,6 @@
 # Shorter TS Pico Commands
 
-**16 messages** · 2024-03-04 → 2024-03-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6230)
+**16 messages** · 2024-03-04 → 2024-03-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6230)
 
 **Participants:** Kevin, Ricardo Calcagno, Ryan Gray, David Anderson, Gustavo pane
 
@@ -29,4 +29,4 @@
 
 ## Indexed under
 
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [CP/M](../../topics/cpm.md) ([↳ #6277](https://ts2068.groups.io/g/main/message/6277))
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Games](../../topics/games.md) ([↳ #6320](https://ts2068.groups.io/g/main/message/6320)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

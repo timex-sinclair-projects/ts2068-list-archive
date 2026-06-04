@@ -1,6 +1,6 @@
 # A glorious day!
 
-**15 messages** · 2021-05-28 → 2022-03-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/66)
+**15 messages** · 2021-05-28 → 2022-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/66)
 
 **Participants:** Adam Trionfo, David Anderson, exile_in_paradise, Bob Schindler
 
@@ -44,4 +44,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #79](https://ts2068.groups.io/g/main/message/79))
+[Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md)

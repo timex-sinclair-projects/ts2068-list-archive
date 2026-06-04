@@ -22,7 +22,3 @@ View/download on the original groups.io message (group membership required).
 - [zx-rt-5.png](https://ts2068.groups.io/g/main/message/5761) — image/png, 29 KB (groups.io #5761)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md)

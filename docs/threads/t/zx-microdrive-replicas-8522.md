@@ -1,6 +1,6 @@
 # ZX Microdrive replicas
 
-**4 messages** · 2025-09-20 → 2025-09-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8522)
+**4 messages** · 2025-09-21 → 2025-09-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8522)
 
 **Participants:** David Anderson, Carl Miles, SuperMikeNJ, Ryan Gray
 
@@ -17,4 +17,4 @@
 
 ## Indexed under
 
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

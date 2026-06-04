@@ -1,6 +1,6 @@
 # General Vintage Computer Festival Rules
 
-**2 messages** · 2024-04-03 → 2024-04-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6434)
+**2 messages** · 2024-04-04 → 2024-04-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6434)
 
 **Participants:** John Mobley, ***
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md)
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

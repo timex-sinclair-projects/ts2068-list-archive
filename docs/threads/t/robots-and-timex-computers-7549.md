@@ -1,6 +1,6 @@
 # Robots and Timex Computers
 
-**6 messages** · 2025-01-19 → 2025-01-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7549)
+**6 messages** · 2025-01-20 → 2025-01-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7549)
 
 **Participants:** Adam Trionfo, SuperMikeNJ, Jon
 
@@ -27,4 +27,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

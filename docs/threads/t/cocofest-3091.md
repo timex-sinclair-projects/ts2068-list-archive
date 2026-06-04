@@ -1,6 +1,6 @@
 # CoCoFEST!
 
-**8 messages** · 2023-04-09 → 2023-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3091)
+**8 messages** · 2023-04-10 → 2023-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3091)
 
 **Participants:** John Mobley, Carl Miles, Ryan Gray
 
@@ -30,4 +30,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Repair & restoration](../../topics/repair.md)

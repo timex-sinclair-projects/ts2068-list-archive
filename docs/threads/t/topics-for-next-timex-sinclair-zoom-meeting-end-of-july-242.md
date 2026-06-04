@@ -1,6 +1,6 @@
 # Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)
 
-**20 messages** · 2021-07-13 → 2021-07-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/242)
+**20 messages** · 2021-07-14 → 2021-07-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/242)
 
 **Participants:** Eduardo Fuentes, David Anderson, JEFFREY L BURRELL, Adam Trionfo, Richard Atkinson, Greg Bennett
 
@@ -50,4 +50,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #243](https://ts2068.groups.io/g/main/message/243)) · [User group meetings & events](../../topics/meetings.md)
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

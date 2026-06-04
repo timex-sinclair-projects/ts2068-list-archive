@@ -1,6 +1,6 @@
 # QuickFont
 
-**16 messages** · 2022-06-11 → 2024-02-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1590)
+**16 messages** · 2022-06-11 → 2024-02-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1590)
 
 **Participants:** Ryan Gray, Adam Trionfo, David Anderson, Timothy Swenson
 
@@ -50,4 +50,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

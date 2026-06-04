@@ -1,6 +1,6 @@
 # PAL Software on my T/S 2068
 
-**2 messages** · 2022-01-22 → 2022-01-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/676)
+**2 messages** · 2022-01-22 → 2022-01-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/676)
 
 **Participants:** Adam Trionfo, David Anderson
 
@@ -15,4 +15,4 @@
 
 ## Indexed under
 
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md)

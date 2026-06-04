@@ -1,6 +1,6 @@
 # Passing this along from the 8bitnews email
 
-**5 messages** · 2022-12-29 → 2022-12-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2564)
+**5 messages** · 2022-12-30 → 2022-12-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2564)
 
 **Participants:** David Anderson, Adam Trionfo, JEFFREY L BURRELL
 
@@ -26,4 +26,4 @@ View/download on the original groups.io message (group membership required).
 
 ## Indexed under
 
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)
+[User group meetings & events](../../topics/meetings.md)
