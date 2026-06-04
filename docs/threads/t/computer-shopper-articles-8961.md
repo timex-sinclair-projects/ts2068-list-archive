@@ -1,6 +1,6 @@
 # Computer Shopper articles
 
-**2 messages** · 2026-01-11 → 2026-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8961)
+**2 messages** · 2026-01-10 → 2026-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8961)
 
 **Participants:** David Anderson, Adam Trionfo
 

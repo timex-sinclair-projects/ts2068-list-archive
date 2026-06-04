@@ -1,6 +1,6 @@
 # Oy, anutter strange Old piece
 
-**4 messages** · 2024-02-23 → 2024-02-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6169)
+**4 messages** · 2024-02-23 → 2024-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6169)
 
 **Participants:** Paul Holmgren, Willie Jones
 

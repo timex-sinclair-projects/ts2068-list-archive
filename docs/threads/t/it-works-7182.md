@@ -1,6 +1,6 @@
 # it works
 
-**5 messages** · 2024-10-10 → 2024-10-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7182)
+**5 messages** · 2024-10-09 → 2024-10-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7182)
 
 **Participants:** Thomas Hynes, David Anderson, Greg Skuza, Carl Miles
 

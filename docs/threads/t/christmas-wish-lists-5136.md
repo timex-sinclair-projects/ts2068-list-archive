@@ -1,6 +1,6 @@
 # Christmas wish lists
 
-**21 messages** · 2023-12-08 → 2023-12-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5136)
+**21 messages** · 2023-12-07 → 2023-12-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5136)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson, Russ Perry Jr, Paul Holmgren
 

@@ -1,6 +1,6 @@
 # gleanings from messing with newsletter archives
 
-**2 messages** · 2025-02-04 → 2025-02-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7682)
+**2 messages** · 2025-02-03 → 2025-02-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7682)
 
 **Participants:** Paul Holmgren
 

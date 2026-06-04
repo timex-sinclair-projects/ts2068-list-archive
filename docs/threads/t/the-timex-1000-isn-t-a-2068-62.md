@@ -1,6 +1,6 @@
 # The Timex 1000 isn't a 2068
 
-**15 messages** · 2021-05-26 → 2024-02-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/62)
+**15 messages** · 2021-05-25 → 2024-02-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/62)
 
 **Participants:** Adam Trionfo, David Anderson, Carl Miles
 

@@ -1,6 +1,6 @@
 # Mahjongg ZX81+38 clone "NO DELETE" fix!
 
-**2 messages** · 2024-10-04 → 2024-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7135)
+**2 messages** · 2024-10-03 → 2024-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7135)
 
 **Participants:** RichJ, Carl Miles
 

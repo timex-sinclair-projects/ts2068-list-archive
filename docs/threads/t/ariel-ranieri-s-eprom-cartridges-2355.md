@@ -1,6 +1,6 @@
 # Ariel Ranieri’s EPROM cartridges
 
-**4 messages** · 2022-11-19 → 2022-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2355)
+**4 messages** · 2022-11-18 → 2022-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2355)
 
 **Participants:** David Anderson, qwertyfan2000
 

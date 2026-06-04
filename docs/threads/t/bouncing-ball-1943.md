@@ -1,6 +1,6 @@
 # Bouncing Ball
 
-**3 messages** · 2022-09-04 → 2022-09-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1943)
+**3 messages** · 2022-09-03 → 2022-09-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1943)
 
 **Participants:** Adam Trionfo, David Anderson
 

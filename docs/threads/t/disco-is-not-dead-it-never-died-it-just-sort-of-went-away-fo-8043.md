@@ -1,6 +1,6 @@
 # DISCO IS NOT DEAD! - It never Died, it just sort of went away for a while
 
-**3 messages** · 2025-05-16 → 2025-05-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8043)
+**3 messages** · 2025-05-16 → 2025-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8043)
 
 **Participants:** Thomas Hynes, Adam Trionfo
 

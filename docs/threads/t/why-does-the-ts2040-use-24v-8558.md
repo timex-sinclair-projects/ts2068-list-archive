@@ -1,6 +1,6 @@
 # Why does the TS2040 use 24v?
 
-**9 messages** · 2025-09-30 → 2025-09-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8558)
+**9 messages** · 2025-09-29 → 2025-09-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8558)
 
 **Participants:** Josef Jelinek, Christian Mann, Tim H, Marc Kloosterman, Ryan Gray, Carl Miles
 

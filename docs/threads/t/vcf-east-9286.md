@@ -1,6 +1,6 @@
 # VCF East
 
-**7 messages** · 2026-04-18 → 2026-04-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9286)
+**7 messages** · 2026-04-18 → 2026-04-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9286)
 
 **Participants:** SuperMikeNJ, David Anderson, Mark Scheck, waltermi, Adam Trionfo
 

@@ -1,6 +1,6 @@
 # A 1960's song Christmas Style Song for our Grand Timex Machine
 
-**2 messages** · 2025-12-21 → 2025-12-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8848)
+**2 messages** · 2025-12-20 → 2025-12-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8848)
 
 **Participants:** Thomas Hynes, Adam Trionfo
 

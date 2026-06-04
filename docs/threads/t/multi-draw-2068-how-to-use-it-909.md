@@ -1,6 +1,6 @@
 # Multi-Draw 2068 - How to Use it?
 
-**14 messages** · 2022-03-03 → 2022-03-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/909)
+**14 messages** · 2022-03-02 → 2022-03-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/909)
 
 **Participants:** Adam Trionfo, Richard Burt, David Anderson
 

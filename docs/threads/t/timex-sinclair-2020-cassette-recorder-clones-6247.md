@@ -1,6 +1,6 @@
 # Timex/Sinclair 2020 Cassette Recorder clones
 
-**16 messages** · 2024-03-06 → 2024-03-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6247)
+**16 messages** · 2024-03-06 → 2024-03-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6247)
 
 **Participants:** Adam Trionfo, Carl Miles, Jeremiah Stoddard, Joao Diogo Ramos, David Anderson, Richard Burt
 

@@ -1,6 +1,6 @@
 # 2K RAM Version of Donkey Kong for Timex 1000?
 
-**8 messages** · 2024-02-25 → 2024-02-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6181)
+**8 messages** · 2024-02-24 → 2024-02-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6181)
 
 **Participants:** Adam Trionfo, David Anderson, Ryan Gray, Carl Miles
 

@@ -1,6 +1,6 @@
 # Just found the group
 
-**6 messages** · 2021-07-08 → 2021-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/234)
+**6 messages** · 2021-07-07 → 2021-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/234)
 
 **Participants:** Bobby Avi, Eduardo Fuentes, Luis Alberto D'Ardis, David Anderson, Adam Trionfo
 

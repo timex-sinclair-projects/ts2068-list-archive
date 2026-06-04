@@ -1,6 +1,6 @@
 # New uploads to Archive.org
 
-**3 messages** · 2022-06-19 → 2022-06-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1643)
+**3 messages** · 2022-06-19 → 2022-06-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1643)
 
 **Participants:** David Anderson, Louis Florit, Adam Trionfo
 

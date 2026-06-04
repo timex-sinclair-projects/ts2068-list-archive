@@ -1,6 +1,6 @@
 # Using the TS2068 Command Cartridge V2 for two different AROS Programs
 
-**5 messages** · 2022-03-22 → 2022-03-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1090)
+**5 messages** · 2022-03-22 → 2022-03-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1090)
 
 **Participants:** Carl Miles, Adam Trionfo, Willie Jones
 

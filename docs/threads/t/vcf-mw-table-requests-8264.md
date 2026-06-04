@@ -1,6 +1,6 @@
 # VCF MW Table requests.
 
-**7 messages** · 2025-06-28 → 2025-06-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8264)
+**7 messages** · 2025-06-27 → 2025-06-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8264)
 
 **Participants:** Christian Mann, David Green, Mark Martin, David Anderson, Carl Miles, Floppy Days Podcast - Randy Kindig
 

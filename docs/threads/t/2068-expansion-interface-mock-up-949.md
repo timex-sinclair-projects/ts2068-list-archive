@@ -1,6 +1,6 @@
 # 2068 expansion interface mock up
 
-**4 messages** · 2022-03-08 → 2022-03-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/949)
+**4 messages** · 2022-03-07 → 2022-03-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/949)
 
 **Participants:** Willie Jones, Adam Trionfo, Jack Boatwright
 

@@ -1,6 +1,6 @@
 # Blank Tape Recommendations?; was: Graphics One Liner - Archiving Interest?
 
-**20 messages** · 2022-03-10 → 2022-03-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/977)
+**20 messages** · 2022-03-10 → 2022-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/977)
 
 **Participants:** Adam Trionfo, David Anderson, Carl Miles, Richard Burt, Paulo Leite, Matt Pilz
 

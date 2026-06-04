@@ -1,6 +1,6 @@
 # update regarding the TS1510 cartridge adapters, to Carl
 
-**3 messages** · 2024-07-10 → 2024-07-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6759)
+**3 messages** · 2024-07-09 → 2024-07-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6759)
 
 **Participants:** RichJ, Carl Miles
 

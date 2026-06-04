@@ -1,6 +1,6 @@
 # Exploring the Bresenham Line routine
 
-**3 messages** · 2025-06-01 → 2025-06-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8157)
+**3 messages** · 2025-05-31 → 2025-06-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8157)
 
 **Participants:** David Anderson, andydansby
 

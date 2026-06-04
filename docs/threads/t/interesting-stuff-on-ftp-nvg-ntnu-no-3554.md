@@ -1,6 +1,6 @@
 # Interesting stuff on ftp.nvg.ntnu.no
 
-**4 messages** · 2023-05-17 → 2023-05-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3554)
+**4 messages** · 2023-05-17 → 2023-05-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3554)
 
 **Participants:** David Anderson, Willie Jones
 

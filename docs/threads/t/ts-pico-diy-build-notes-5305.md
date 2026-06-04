@@ -1,6 +1,6 @@
 # TS-Pico DIY Build Notes
 
-**4 messages** · 2023-12-22 → 2023-12-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5305)
+**4 messages** · 2023-12-22 → 2023-12-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5305)
 
 **Participants:** Ricardo Calcagno, Carl Miles, David Anderson
 

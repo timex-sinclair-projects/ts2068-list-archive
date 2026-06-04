@@ -1,6 +1,6 @@
 # Math help, please :)
 
-**19 messages** · 2023-08-30 → 2023-09-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4222)
+**19 messages** · 2023-08-29 → 2023-09-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4222)
 
 **Participants:** David Anderson, Eduardo Fuentes, Timothy Swenson, Ryan Gray, kevin.personal, Paulo Leite
 

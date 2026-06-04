@@ -1,6 +1,6 @@
 # tsPico vs. ts2068, and my thoughts
 
-**5 messages** · 2024-04-11 → 2024-04-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6463)
+**5 messages** · 2024-04-10 → 2024-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6463)
 
 **Participants:** Ricardo Calcagno, RichJ, David Anderson, Kevin
 

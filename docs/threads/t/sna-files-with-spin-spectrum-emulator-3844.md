@@ -1,6 +1,6 @@
 # .SNA Files with Spin Spectrum emulator
 
-**2 messages** · 2023-06-20 → 2023-06-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3844)
+**2 messages** · 2023-06-19 → 2023-06-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3844)
 
 **Participants:** Adam Trionfo, David Anderson
 

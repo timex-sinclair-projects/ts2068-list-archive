@@ -1,6 +1,6 @@
 # Anyone seen my Timex Sinclair 2065 Microdrive?
 
-**10 messages** · 2024-01-26 → 2024-01-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5779)
+**10 messages** · 2024-01-25 → 2024-01-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5779)
 
 **Participants:** Carl Miles, Adam Trionfo, Ryan Gray, Mark Scheck
 

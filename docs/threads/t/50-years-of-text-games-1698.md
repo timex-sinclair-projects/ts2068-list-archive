@@ -1,6 +1,6 @@
 # 50 Years of Text Games
 
-**4 messages** · 2022-06-29 → 2022-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1698)
+**4 messages** · 2022-06-28 → 2022-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1698)
 
 **Participants:** David Anderson, Adam Trionfo, Timothy Swenson
 

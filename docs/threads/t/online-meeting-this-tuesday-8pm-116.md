@@ -1,6 +1,6 @@
 # Online meeting this Tuesday, 8pm
 
-**12 messages** · 2021-06-24 → 2021-06-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/116)
+**12 messages** · 2021-06-23 → 2021-06-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/116)
 
 **Participants:** Adam Trionfo, David Anderson, Louis Florit, Carl Miles, Timothy Swenson, american.english.inst.online
 

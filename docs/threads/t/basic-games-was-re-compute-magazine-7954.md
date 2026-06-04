@@ -1,6 +1,6 @@
 # BASIC Games; was: Re: Compute magazine
 
-**4 messages** · 2025-04-19 → 2025-04-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7954)
+**4 messages** · 2025-04-18 → 2025-04-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7954)
 
 **Participants:** qwertyfan2000, Adam Trionfo, Floppy Days Podcast - Randy Kindig
 

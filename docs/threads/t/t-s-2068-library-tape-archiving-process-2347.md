@@ -1,6 +1,6 @@
 # T/S 2068 Library Tape Archiving Process
 
-**64 messages** · 2022-11-18 → 2026-05-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2347)
+**64 messages** · 2022-11-18 → 2026-05-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2347)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson, Michael Hart, Joao Encarnado, Paul Thacker, Mikey, Brolly, qwertyfan2000
 

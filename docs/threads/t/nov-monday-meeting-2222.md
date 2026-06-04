@@ -1,6 +1,6 @@
 # Nov. Monday Meeting?
 
-**2 messages** · 2022-10-25 → 2022-10-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2222)
+**2 messages** · 2022-10-24 → 2022-10-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2222)
 
 **Participants:** Adam Trionfo, David Anderson
 

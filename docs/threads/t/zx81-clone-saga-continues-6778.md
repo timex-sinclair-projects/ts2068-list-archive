@@ -1,6 +1,6 @@
 # ZX81 clone saga continues
 
-**5 messages** · 2024-07-14 → 2024-07-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6778)
+**5 messages** · 2024-07-13 → 2024-07-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6778)
 
 **Participants:** RichJ, David Anderson
 

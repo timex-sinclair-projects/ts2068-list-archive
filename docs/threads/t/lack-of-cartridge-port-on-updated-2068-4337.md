@@ -1,6 +1,6 @@
 # Lack of cartridge port on updated 2068
 
-**6 messages** · 2023-09-21 → 2023-09-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4337)
+**6 messages** · 2023-09-20 → 2023-09-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4337)
 
 **Participants:** David Anderson, qwertyfan2000, JEFFREY L BURRELL, Adam Trionfo
 

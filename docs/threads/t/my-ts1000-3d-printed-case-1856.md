@@ -1,6 +1,6 @@
 # My TS1000 3D Printed Case
 
-**4 messages** · 2022-08-09 → 2022-09-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1856)
+**4 messages** · 2022-08-08 → 2022-09-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1856)
 
 **Participants:** Kevin Dorff, Willie Jones, Tim H
 

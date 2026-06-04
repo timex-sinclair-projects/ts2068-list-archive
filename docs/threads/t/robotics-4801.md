@@ -1,6 +1,6 @@
 # Robotics
 
-**12 messages** · 2023-11-13 → 2023-11-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4801)
+**12 messages** · 2023-11-12 → 2023-11-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4801)
 
 **Participants:** Adam Trionfo, Mark Scheck, David Anderson, Ryan Gray
 

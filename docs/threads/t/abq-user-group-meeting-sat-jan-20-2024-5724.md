@@ -1,6 +1,6 @@
 # ABQ User Group Meeting - Sat. Jan. 20, 2024
 
-**2 messages** · 2024-01-21 → 2024-01-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5724)
+**2 messages** · 2024-01-21 → 2024-01-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5724)
 
 **Participants:** Adam Trionfo
 

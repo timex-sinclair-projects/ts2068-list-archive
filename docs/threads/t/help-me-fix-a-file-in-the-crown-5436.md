@@ -1,6 +1,6 @@
 # Help me fix a file in The Crown?
 
-**45 messages** · 2024-01-03 → 2024-01-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5436)
+**45 messages** · 2024-01-02 → 2024-01-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5436)
 
 **Participants:** Ryan Gray, David Anderson, Jon, Adam Trionfo, Willie Jones, Gustavo pane
 

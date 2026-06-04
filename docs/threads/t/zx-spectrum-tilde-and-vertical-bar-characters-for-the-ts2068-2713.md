@@ -1,6 +1,6 @@
 # ZX Spectrum Tilde and vertical bar characters for the TS2068
 
-**2 messages** · 2023-01-26 → 2023-01-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2713)
+**2 messages** · 2023-01-25 → 2023-01-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2713)
 
 **Participants:** Ryan Gray, Adam Trionfo
 

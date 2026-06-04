@@ -1,6 +1,6 @@
 # 1983 and naming
 
-**12 messages** · 2023-11-12 → 2023-11-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4791)
+**12 messages** · 2023-11-12 → 2023-11-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4791)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson, Mark Scheck, Joao Diogo Ramos, Louis Florit
 

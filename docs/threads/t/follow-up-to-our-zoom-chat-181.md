@@ -1,6 +1,6 @@
 # follow up to our zoom chat
 
-**4 messages** · 2021-07-01 → 2021-07-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/181)
+**4 messages** · 2021-07-01 → 2021-07-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/181)
 
 **Participants:** David Anderson, Jonathan Toy, Adam Trionfo
 

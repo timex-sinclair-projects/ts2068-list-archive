@@ -1,6 +1,6 @@
 # ZX81 clone
 
-**7 messages** · 2024-05-30 → 2024-06-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6618)
+**7 messages** · 2024-05-29 → 2024-06-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6618)
 
 **Participants:** David Anderson, Carl Miles, Joao Diogo Ramos, RichJ
 

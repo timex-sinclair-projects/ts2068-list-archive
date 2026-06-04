@@ -1,6 +1,6 @@
 # Timex Sinclair Online User Group Meeting Sunday, Feb 18
 
-**3 messages** · 2024-02-17 → 2024-02-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6094)
+**3 messages** · 2024-02-16 → 2024-02-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6094)
 
 **Participants:** David Anderson, Timothy Swenson
 

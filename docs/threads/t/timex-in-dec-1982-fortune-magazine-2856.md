@@ -1,6 +1,6 @@
 # Timex in Dec. 1982 Fortune Magazine?
 
-**4 messages** · 2023-02-21 → 2023-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2856)
+**4 messages** · 2023-02-21 → 2023-02-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2856)
 
 **Participants:** David Anderson, Adam Trionfo, Bruno Florindo
 

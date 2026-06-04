@@ -1,6 +1,6 @@
 # Update on the 8 bit game consoles.
 
-**7 messages** · 2025-05-01 → 2025-05-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7999)
+**7 messages** · 2025-04-30 → 2025-05-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7999)
 
 **Participants:** Christian Mann, Bobby Avi, Paul Holmgren
 

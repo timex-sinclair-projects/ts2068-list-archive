@@ -1,6 +1,6 @@
 # ZX80 badge for VCF
 
-**4 messages** · 2024-10-20 → 2024-10-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7235)
+**4 messages** · 2024-10-19 → 2024-10-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7235)
 
 **Participants:** Lee Hart, JEFFREY L BURRELL, David Anderson
 

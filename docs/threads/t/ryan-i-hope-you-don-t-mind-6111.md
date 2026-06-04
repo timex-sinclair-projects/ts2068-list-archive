@@ -1,6 +1,6 @@
 # Ryan, I hope you don’t mind
 
-**3 messages** · 2024-02-20 → 2024-02-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6111)
+**3 messages** · 2024-02-19 → 2024-02-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6111)
 
 **Participants:** David Anderson, Ryan Gray
 

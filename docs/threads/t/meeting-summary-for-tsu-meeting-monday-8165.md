@@ -1,6 +1,6 @@
 # Meeting Summary for TSU Meeting MONDAY
 
-**2 messages** · 2025-06-03 → 2025-06-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8165)
+**2 messages** · 2025-06-02 → 2025-06-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8165)
 
 **Participants:** David Anderson, Adam Trionfo
 

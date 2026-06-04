@@ -1,6 +1,6 @@
 # using ts1000 ROM in the mahjong zx81 +38 kit
 
-**3 messages** · 2024-05-28 → 2024-05-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6603)
+**3 messages** · 2024-05-28 → 2024-05-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6603)
 
 **Participants:** RichJ, Carl Miles, David Anderson
 

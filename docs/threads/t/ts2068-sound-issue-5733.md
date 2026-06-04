@@ -1,6 +1,6 @@
 # TS2068 Sound Issue
 
-**21 messages** · 2024-01-24 → 2024-01-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5733)
+**21 messages** · 2024-01-24 → 2024-01-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5733)
 
 **Participants:** Carl Miles, John Lech, JEFFREY L BURRELL, Ricardo Calcagno, Ryan Gray, joe.vandezande, David Anderson, Claudius, Greg Skuza
 

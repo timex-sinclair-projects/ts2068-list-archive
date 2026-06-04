@@ -1,6 +1,6 @@
 # "Bubbles" T/S 2068 BASIC Program; was: TS Online User Group Meeting Sunday December 21
 
-**12 messages** · 2025-12-17 → 2025-12-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8837)
+**12 messages** · 2025-12-17 → 2025-12-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8837)
 
 **Participants:** Adam Trionfo, David Anderson, Carl Miles, SuperMikeNJ
 

@@ -1,6 +1,6 @@
 # Atari/Timex Sinclair Dec. 7, 2024 Local Albuquerque Meeting
 
-**2 messages** · 2024-12-13 → 2024-12-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7445)
+**2 messages** · 2024-12-12 → 2024-12-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7445)
 
 **Participants:** Adam Trionfo
 

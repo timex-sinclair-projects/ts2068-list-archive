@@ -1,6 +1,6 @@
 # Still lookng for a power source 2068
 
-**8 messages** · 2024-10-05 → 2024-10-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7142)
+**8 messages** · 2024-10-05 → 2024-10-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7142)
 
 **Participants:** Thomas Hynes, Ricardo Calcagno, Carl Miles, John Lech, Ryan Gray
 

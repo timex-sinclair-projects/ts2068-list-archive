@@ -1,6 +1,6 @@
 # BasinC Developing Environment for Spectrum
 
-**3 messages** · 2022-05-04 → 2022-05-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1382)
+**3 messages** · 2022-05-03 → 2022-05-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1382)
 
 **Participants:** Adam Trionfo, Bruno Florindo
 

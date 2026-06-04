@@ -1,6 +1,6 @@
 # I need assistance
 
-**23 messages** · 2023-04-09 → 2023-04-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3080)
+**23 messages** · 2023-04-09 → 2023-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3080)
 
 **Participants:** David Anderson, panderson1196, Timothy Swenson, Ryan Gray, qwertyfan2000, larry lorenson, Adam Trionfo
 

@@ -1,6 +1,6 @@
 # Testing my new TSPico and VGA video cards
 
-**7 messages** · 2024-06-25 → 2024-06-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6687)
+**7 messages** · 2024-06-24 → 2024-06-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6687)
 
 **Participants:** JEFFREY L BURRELL, RichJ, Joe VandeZande, David Anderson
 

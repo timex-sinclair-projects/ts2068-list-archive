@@ -1,6 +1,6 @@
 # In person meet up for 2025
 
-**21 messages** · 2025-01-18 → 2025-01-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7544)
+**21 messages** · 2025-01-18 → 2025-01-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7544)
 
 **Participants:** Z, Floppy Days Podcast - Randy Kindig, David Anderson, Adam Trionfo, Carl Miles, Mark Martin, qwertyfan2000, JEFFREY L BURRELL, peyton.bratton
 

@@ -1,6 +1,6 @@
 # Thief game in color
 
-**2 messages** · 2025-05-18 → 2025-05-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8068)
+**2 messages** · 2025-05-18 → 2025-05-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8068)
 
 **Participants:** Ryan Gray, Adam Trionfo
 

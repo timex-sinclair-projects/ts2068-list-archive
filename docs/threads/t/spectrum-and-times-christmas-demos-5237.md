@@ -1,6 +1,6 @@
 # Spectrum and Times Christmas Demos
 
-**34 messages** · 2023-12-16 → 2023-12-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5237)
+**34 messages** · 2023-12-16 → 2023-12-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5237)
 
 **Participants:** Adam Trionfo, David Anderson, Ryan Gray, Z, Greg Skuza, John Mobley, Timothy Swenson, Tygrys, Ricardo Calcagno
 

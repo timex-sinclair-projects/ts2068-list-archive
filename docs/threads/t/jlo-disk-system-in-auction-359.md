@@ -1,6 +1,6 @@
 # JLO disk system in auction
 
-**5 messages** · 2021-09-09 → 2021-09-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/359)
+**5 messages** · 2021-09-08 → 2021-09-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/359)
 
 **Participants:** David Anderson, Willie Jones, Adam Trionfo, Louis Florit
 

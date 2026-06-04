@@ -1,6 +1,6 @@
 # TS Pico Script
 
-**7 messages** · 2025-01-24 → 2025-01-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7588)
+**7 messages** · 2025-01-24 → 2025-01-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7588)
 
 **Participants:** Jay Carlson, David Anderson, Ricardo Calcagno
 

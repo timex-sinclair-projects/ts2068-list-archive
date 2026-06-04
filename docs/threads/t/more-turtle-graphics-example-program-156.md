@@ -1,6 +1,6 @@
 # More 'Turtle Graphics' Example Program?
 
-**8 messages** · 2021-06-29 → 2021-07-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/156)
+**8 messages** · 2021-06-29 → 2021-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/156)
 
 **Participants:** Adam Trionfo, David Anderson, Luis Alberto D'Ardis, Bobby Avi
 

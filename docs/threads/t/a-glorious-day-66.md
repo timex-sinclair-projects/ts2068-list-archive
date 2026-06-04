@@ -1,6 +1,6 @@
 # A glorious day!
 
-**15 messages** · 2021-05-28 → 2022-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/66)
+**15 messages** · 2021-05-28 → 2022-03-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/66)
 
 **Participants:** Adam Trionfo, David Anderson, exile_in_paradise, Bob Schindler
 

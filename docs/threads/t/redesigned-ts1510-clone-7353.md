@@ -1,6 +1,6 @@
 # redesigned ts1510 clone
 
-**7 messages** · 2024-11-29 → 2024-12-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7353)
+**7 messages** · 2024-11-28 → 2024-12-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7353)
 
 **Participants:** larry lorenson, Carl Miles
 

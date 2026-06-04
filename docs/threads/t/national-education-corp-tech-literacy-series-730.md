@@ -1,6 +1,6 @@
 # National Education Corp Tech Literacy Series
 
-**3 messages** · 2022-02-08 → 2022-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/730)
+**3 messages** · 2022-02-08 → 2022-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/730)
 
 **Participants:** David Anderson, Neil C.
 

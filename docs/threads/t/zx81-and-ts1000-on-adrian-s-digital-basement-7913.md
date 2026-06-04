@@ -1,6 +1,6 @@
 # ZX81 and TS1000 on Adrian’s Digital Basement
 
-**10 messages** · 2025-04-04 → 2025-04-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7913)
+**10 messages** · 2025-04-04 → 2025-04-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7913)
 
 **Participants:** Timothy Swenson, Ryan Gray, Jay Carlson, SuperMikeNJ, Thomas Hynes, Adam Trionfo, David Anderson, Mark Scheck, Marc Kloosterman
 

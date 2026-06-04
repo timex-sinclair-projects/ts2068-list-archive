@@ -1,6 +1,6 @@
 # TS Pico External Commands
 
-**4 messages** · 2023-12-18 → 2023-12-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5255)
+**4 messages** · 2023-12-18 → 2023-12-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5255)
 
 **Participants:** Ricardo Calcagno, François Lanciault, Adam Trionfo
 

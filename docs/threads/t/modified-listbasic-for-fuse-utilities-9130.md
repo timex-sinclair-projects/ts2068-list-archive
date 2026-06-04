@@ -1,6 +1,6 @@
 # Modified listbasic for FUSE utilities
 
-**1 messages** · 2026-03-26 → 2026-03-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9130)
+**1 messages** · 2026-03-25 → 2026-03-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9130)
 
 **Participants:** Ryan Gray
 

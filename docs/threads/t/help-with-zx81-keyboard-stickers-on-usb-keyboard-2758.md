@@ -1,6 +1,6 @@
 # Help with ZX81 Keyboard Stickers on USB Keyboard
 
-**4 messages** · 2023-01-29 → 2023-01-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2758)
+**4 messages** · 2023-01-28 → 2023-01-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2758)
 
 **Participants:** Ryan Gray, Adam Trionfo, Timothy Swenson
 

@@ -1,6 +1,6 @@
 # Using "Musicola" by Canaan Software
 
-**2 messages** · 2022-05-18 → 2022-05-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1480)
+**2 messages** · 2022-05-18 → 2022-05-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1480)
 
 **Participants:** Adam Trionfo
 

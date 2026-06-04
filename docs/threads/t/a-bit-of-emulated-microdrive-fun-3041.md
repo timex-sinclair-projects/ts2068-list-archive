@@ -1,6 +1,6 @@
 # A bit of emulated Microdrive fun
 
-**2 messages** · 2023-03-25 → 2023-03-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3041)
+**2 messages** · 2023-03-25 → 2023-03-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3041)
 
 **Participants:** Ryan Gray, David Anderson
 

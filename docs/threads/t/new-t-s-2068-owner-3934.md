@@ -1,6 +1,6 @@
 # new T/S 2068 owner
 
-**7 messages** · 2023-06-30 → 2023-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3934)
+**7 messages** · 2023-06-29 → 2023-06-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3934)
 
 **Participants:** Floppy Days Podcast - Randy Kindig, David Anderson, Willie Jones, Adam Trionfo
 

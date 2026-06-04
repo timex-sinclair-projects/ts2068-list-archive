@@ -1,6 +1,6 @@
 # Timex Data-Link Watch
 
-**2 messages** · 2026-01-08 → 2026-01-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8939)
+**2 messages** · 2026-01-08 → 2026-01-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8939)
 
 **Participants:** Adam Trionfo, Z
 

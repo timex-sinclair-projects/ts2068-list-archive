@@ -1,6 +1,6 @@
 # Landscape design software
 
-**6 messages** · 2023-06-20 → 2023-06-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3859)
+**6 messages** · 2023-06-20 → 2023-06-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3859)
 
 **Participants:** Mark Scheck, Timothy Swenson, Adam Trionfo, David Anderson, Paul Anderson
 

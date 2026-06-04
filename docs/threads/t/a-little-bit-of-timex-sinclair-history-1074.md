@@ -1,6 +1,6 @@
 # A little bit of Timex Sinclair history..
 
-**5 messages** · 2022-03-21 → 2022-03-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1074)
+**5 messages** · 2022-03-21 → 2022-03-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1074)
 
 **Participants:** Scott Hardin, Adam Trionfo, Timothy Swenson
 

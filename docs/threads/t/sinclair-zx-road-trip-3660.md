@@ -1,6 +1,6 @@
 # Sinclair, ZX, Road Trip
 
-**2 messages** · 2023-05-30 → 2023-05-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3660)
+**2 messages** · 2023-05-29 → 2023-05-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3660)
 
 **Participants:** John Mobley, Adam Trionfo
 

@@ -1,6 +1,6 @@
 # Elite without Lens Lock Tech?
 
-**10 messages** · 2022-02-18 → 2022-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/798)
+**10 messages** · 2022-02-17 → 2022-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/798)
 
 **Participants:** Adam Trionfo, JEFFREY L BURRELL, David Anderson, Paulo Leite
 

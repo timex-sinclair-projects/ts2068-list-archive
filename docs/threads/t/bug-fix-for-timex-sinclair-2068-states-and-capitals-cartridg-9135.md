@@ -1,6 +1,6 @@
 # Bug fix for Timex/Sinclair 2068 States and Capitals cartridge
 
-**3 messages** · 2026-03-27 → 2026-04-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9135)
+**3 messages** · 2026-03-26 → 2026-04-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9135)
 
 **Participants:** qwertyfan2000, Ryan Gray, Adam Trionfo
 

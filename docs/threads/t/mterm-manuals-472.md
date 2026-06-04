@@ -1,6 +1,6 @@
 # MTERM manuals
 
-**5 messages** · 2021-11-16 → 2021-12-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/472)
+**5 messages** · 2021-11-15 → 2021-12-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/472)
 
 **Participants:** François Lanciault, David Anderson, Carl Miles, Senen Rački
 

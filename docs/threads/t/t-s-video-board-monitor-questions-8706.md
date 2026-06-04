@@ -1,6 +1,6 @@
 # T/S Video Board/Monitor Questions
 
-**11 messages** · 2025-10-30 → 2025-11-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8706)
+**11 messages** · 2025-10-30 → 2025-10-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8706)
 
 **Participants:** Adam Trionfo, Carl Miles, Josef Jelinek, John Southern, JEFFREY L BURRELL, David Anderson
 

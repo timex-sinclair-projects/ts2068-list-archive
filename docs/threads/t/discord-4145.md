@@ -1,6 +1,6 @@
 # Discord
 
-**11 messages** · 2023-08-15 → 2023-08-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4145)
+**11 messages** · 2023-08-15 → 2023-08-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4145)
 
 **Participants:** Louis Florit, David Anderson, Floppy Days Podcast - Randy Kindig, Timothy Swenson, Claudius, Brett Hallen
 

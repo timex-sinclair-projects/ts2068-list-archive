@@ -1,6 +1,6 @@
 # I Got My Spectrum divMMC Today!
 
-**25 messages** · 2022-01-12 → 2022-01-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/639)
+**25 messages** · 2022-01-11 → 2022-01-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/639)
 
 **Participants:** Adam Trionfo, David Anderson, Neil C., Kevin Steinhaus, Greg Bennett, Bobby Avi
 

@@ -1,6 +1,6 @@
 # Some TS1510 resources
 
-**2 messages** · 2024-02-06 → 2024-02-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5895)
+**2 messages** · 2024-02-05 → 2024-02-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5895)
 
 **Participants:** David Anderson, Bruno Florindo
 

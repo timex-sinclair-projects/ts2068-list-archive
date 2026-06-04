@@ -1,6 +1,6 @@
 # Next meeting Monday, 8/8
 
-**21 messages** · 2022-08-03 → 2022-08-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1825)
+**21 messages** · 2022-08-02 → 2022-08-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1825)
 
 **Participants:** David Anderson, Adam Trionfo, François Lanciault, Mark Scheck, Willie Jones
 

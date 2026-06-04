@@ -1,6 +1,6 @@
 # An “art” rogram
 
-**5 messages** · 2022-02-15 → 2022-02-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/765)
+**5 messages** · 2022-02-14 → 2022-02-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/765)
 
 **Participants:** Adam Trionfo, David Anderson
 

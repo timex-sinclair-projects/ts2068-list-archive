@@ -1,6 +1,6 @@
 # 2068 Basic compiler / Assembler
 
-**7 messages** · 2022-01-18 → 2022-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/663)
+**7 messages** · 2022-01-17 → 2022-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/663)
 
 **Participants:** Willie Jones, Timothy Swenson, Greg Bennett, cburr
 

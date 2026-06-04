@@ -1,6 +1,6 @@
 # Hacked/chopped 2068
 
-**2 messages** · 2021-08-08 → 2021-08-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/293)
+**2 messages** · 2021-08-07 → 2021-08-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/293)
 
 **Participants:** David Anderson, Carl Miles
 

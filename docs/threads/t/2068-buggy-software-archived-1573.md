@@ -1,6 +1,6 @@
 # "2068 Buggy Software" Archived
 
-**14 messages** · 2022-06-09 → 2022-06-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1573)
+**14 messages** · 2022-06-09 → 2022-06-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1573)
 
 **Participants:** Adam Trionfo, David Anderson, Matt Pilz, Jeff Mazur
 

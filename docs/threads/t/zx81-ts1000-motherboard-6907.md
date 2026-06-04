@@ -1,6 +1,6 @@
 # ZX81 / TS1000 Motherboard
 
-**25 messages** · 2024-08-09 → 2025-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6907)
+**25 messages** · 2024-08-08 → 2025-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6907)
 
 **Participants:** Ryan Gray, Joao Diogo Ramos, Timothy Swenson, Joao Encarnado, David Anderson, Tim H, Louis Florit, Mark Scheck, Brett Hallen, Marc Kloosterman, Lee Hart, tuciacarvalho, Carl Miles, Thomas Hynes
 

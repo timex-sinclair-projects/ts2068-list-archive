@@ -1,6 +1,6 @@
 # A&J Microdrive
 
-**6 messages** · 2022-02-20 → 2022-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/821)
+**6 messages** · 2022-02-19 → 2022-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/821)
 
 **Participants:** Jimmy Ipock, David Anderson, Jack Boatwright
 

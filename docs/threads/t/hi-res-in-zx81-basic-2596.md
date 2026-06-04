@@ -1,6 +1,6 @@
 # Hi-res in ZX81 Basic
 
-**8 messages** · 2023-01-02 → 2023-01-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2596)
+**8 messages** · 2023-01-02 → 2023-01-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2596)
 
 **Participants:** Greg Bennett, Adam Trionfo, Timothy Swenson, Russ Perry Jr
 

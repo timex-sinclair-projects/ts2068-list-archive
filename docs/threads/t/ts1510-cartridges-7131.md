@@ -1,6 +1,6 @@
 # TS1510 cartridges.
 
-**2 messages** · 2024-10-04 → 2024-10-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7131)
+**2 messages** · 2024-10-03 → 2024-10-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7131)
 
 **Participants:** RichJ, Carl Miles
 

@@ -1,6 +1,6 @@
 # MSCRIPT [From Ryan's old tapes]
 
-**4 messages** · 2022-12-26 → 2022-12-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2544)
+**4 messages** · 2022-12-26 → 2022-12-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2544)
 
 **Participants:** Adam Trionfo, Ryan Gray, qwertyfan2000
 

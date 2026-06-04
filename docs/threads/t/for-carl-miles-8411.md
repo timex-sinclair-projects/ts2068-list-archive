@@ -1,6 +1,6 @@
 # for Carl Miles
 
-**3 messages** · 2025-08-20 → 2025-08-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8411)
+**3 messages** · 2025-08-19 → 2025-08-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8411)
 
 **Participants:** RichJ, Carl Miles
 

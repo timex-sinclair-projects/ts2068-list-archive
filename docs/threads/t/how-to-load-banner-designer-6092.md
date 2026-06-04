@@ -1,6 +1,6 @@
 # How to Load Banner Designer?
 
-**10 messages** · 2024-02-17 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6092)
+**10 messages** · 2024-02-16 → 2024-02-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6092)
 
 **Participants:** Ryan Gray, Adam Trionfo, David Anderson, Paul Holmgren
 

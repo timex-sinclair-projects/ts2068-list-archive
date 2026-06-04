@@ -1,6 +1,6 @@
 # TCC cartridge and DivIDE 57c
 
-**7 messages** · 2024-08-12 → 2024-08-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6925)
+**7 messages** · 2024-08-11 → 2024-08-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6925)
 
 **Participants:** RichJ, Adam Trionfo, David Anderson, Joao Encarnado, Ricardo Calcagno
 

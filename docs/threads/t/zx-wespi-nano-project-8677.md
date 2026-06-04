@@ -1,6 +1,6 @@
 # ZX-Wespi-Nano project
 
-**9 messages** · 2025-10-24 → 2025-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8677)
+**9 messages** · 2025-10-24 → 2025-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8677)
 
 **Participants:** larry lorenson, David Anderson, Carl Miles, SuperMikeNJ, Ricardo Calcagno
 

@@ -1,6 +1,6 @@
 # The horror, the horror
 
-**5 messages** · 2022-08-19 → 2022-08-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1872)
+**5 messages** · 2022-08-18 → 2022-08-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1872)
 
 **Participants:** David Anderson, Willie Jones, Adam Trionfo
 

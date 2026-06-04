@@ -1,6 +1,6 @@
 # Westride 2050 modem
 
-**3 messages** · 2023-04-22 → 2023-04-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3238)
+**3 messages** · 2023-04-21 → 2023-04-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3238)
 
 **Participants:** John Mobley, Carl Miles
 

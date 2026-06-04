@@ -1,6 +1,6 @@
 # Sign up for a monthly(ish) email/newsletter
 
-**7 messages** · 2022-05-09 → 2022-05-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1433)
+**7 messages** · 2022-05-09 → 2022-05-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1433)
 
 **Participants:** David Anderson, Adam Trionfo, Russ Perry Jr
 

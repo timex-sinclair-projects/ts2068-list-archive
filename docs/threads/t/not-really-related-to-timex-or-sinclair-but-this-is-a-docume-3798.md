@@ -1,6 +1,6 @@
 # Not really related to Timex or Sinclair, but this is a documentary about the creation of the first cartridge based home video game system...
 
-**7 messages** · 2023-06-16 → 2023-06-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3798)
+**7 messages** · 2023-06-15 → 2023-06-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3798)
 
 **Participants:** Adam Trionfo, Russ Perry Jr, Carl Miles, David Anderson
 

@@ -1,6 +1,6 @@
 # Timex GUI
 
-**2 messages** · 2023-12-17 → 2023-12-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5244)
+**2 messages** · 2023-12-17 → 2023-12-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5244)
 
 **Participants:** Ryan Gray, Adam Trionfo
 

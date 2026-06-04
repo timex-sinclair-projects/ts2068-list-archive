@@ -1,6 +1,6 @@
 # Zoom meeting with Jeri Ellsworth
 
-**2 messages** · 2023-11-04 → 2023-11-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4708)
+**2 messages** · 2023-11-03 → 2023-11-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4708)
 
 **Participants:** David Anderson, Adam Trionfo
 

@@ -1,6 +1,6 @@
 # New Timex-native AY demo - now with famouns FX soundtrack
 
-**8 messages** · 2022-04-08 → 2022-06-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1184)
+**8 messages** · 2022-04-08 → 2022-06-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1184)
 
 **Participants:** Adam Trionfo, Stano Hrda, David Anderson
 

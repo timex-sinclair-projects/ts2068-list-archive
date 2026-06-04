@@ -1,6 +1,6 @@
 # Sinclair ZX80/ZX81 Memory Map for ROM and ROM Checksum Calculator
 
-**2 messages** · 2023-02-27 → 2023-02-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2935)
+**2 messages** · 2023-02-27 → 2023-02-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2935)
 
 **Participants:** John Mobley, David Anderson
 

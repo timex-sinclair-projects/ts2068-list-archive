@@ -1,6 +1,6 @@
 # Recovering tape programs
 
-**4 messages** · 2024-09-10 → 2024-09-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7002)
+**4 messages** · 2024-09-09 → 2024-09-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7002)
 
 **Participants:** larry lorenson, Joe VandeZande, David Anderson
 

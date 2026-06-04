@@ -1,6 +1,6 @@
 # Olá amigos em Portugal!
 
-**11 messages** · 2023-12-09 → 2023-12-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5154)
+**11 messages** · 2023-12-08 → 2023-12-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5154)
 
 **Participants:** Adam Trionfo, Joao Encarnado, David Anderson, Chris Nystrom, Joao Diogo Ramos, Z
 

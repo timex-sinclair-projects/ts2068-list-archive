@@ -1,6 +1,6 @@
 # Online User Group Meeting Feb 7 9pm EST
 
-**8 messages** · 2022-02-03 → 2022-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/705)
+**8 messages** · 2022-02-02 → 2022-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/705)
 
 **Participants:** David Anderson, Adam Trionfo, Jack Boatwright, Carl Miles, Claudius
 

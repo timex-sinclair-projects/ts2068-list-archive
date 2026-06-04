@@ -1,6 +1,6 @@
 # Power Circuitry Replacement
 
-**9 messages** · 2023-12-23 → 2023-12-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5314)
+**9 messages** · 2023-12-22 → 2023-12-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5314)
 
 **Participants:** David Anderson, JEFFREY L BURRELL, Z, Carl Miles, Ricardo Calcagno, ariel.ranieri.sistemas, Adam Trionfo
 

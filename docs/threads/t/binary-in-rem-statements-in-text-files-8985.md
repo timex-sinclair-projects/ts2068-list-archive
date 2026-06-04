@@ -1,6 +1,6 @@
 # Binary in REM statements in text files
 
-**3 messages** · 2026-01-18 → 2026-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8985)
+**3 messages** · 2026-01-17 → 2026-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8985)
 
 **Participants:** Ryan Gray, Timothy Swenson
 

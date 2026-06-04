@@ -1,6 +1,6 @@
 # Obstacle Run
 
-**19 messages** · 2022-02-18 → 2022-02-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/788)
+**19 messages** · 2022-02-17 → 2022-02-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/788)
 
 **Participants:** Adam Trionfo, David Anderson, Russ Perry Jr
 

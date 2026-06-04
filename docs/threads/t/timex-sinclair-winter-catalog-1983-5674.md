@@ -1,6 +1,6 @@
 # Timex Sinclair Winter Catalog 1983
 
-**2 messages** · 2024-01-17 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5674)
+**2 messages** · 2024-01-16 → 2024-01-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5674)
 
 **Participants:** andy, Ryan Gray
 

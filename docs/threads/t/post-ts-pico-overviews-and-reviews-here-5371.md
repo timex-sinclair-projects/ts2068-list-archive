@@ -1,6 +1,6 @@
 # Post TS Pico Overviews and Reviews Here
 
-**3 messages** · 2023-12-30 → 2023-12-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5371)
+**3 messages** · 2023-12-29 → 2023-12-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5371)
 
 **Participants:** Adam Trionfo, Z, Ricardo Calcagno
 

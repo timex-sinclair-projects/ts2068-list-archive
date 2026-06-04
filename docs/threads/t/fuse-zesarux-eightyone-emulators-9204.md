@@ -1,6 +1,6 @@
 # Fuse, Zesarux, Eightyone emulators
 
-**4 messages** · 2026-04-08 → 2026-04-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9204)
+**4 messages** · 2026-04-07 → 2026-04-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9204)
 
 **Participants:** larry lorenson, David Anderson
 

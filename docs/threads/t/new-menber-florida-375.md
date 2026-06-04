@@ -1,6 +1,6 @@
 # New Menber - Florida
 
-**4 messages** · 2021-09-19 → 2021-09-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/375)
+**4 messages** · 2021-09-19 → 2021-09-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/375)
 
 **Participants:** neil, Willie Jones, David Anderson
 

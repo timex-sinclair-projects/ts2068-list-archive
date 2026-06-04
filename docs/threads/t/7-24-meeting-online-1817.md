@@ -1,6 +1,6 @@
 # 7/24 meeting online!
 
-**6 messages** · 2022-07-27 → 2022-07-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1817)
+**6 messages** · 2022-07-26 → 2022-07-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1817)
 
 **Participants:** David Anderson, Adam Trionfo, Jack Boatwright, Willie Jones
 

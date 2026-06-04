@@ -1,6 +1,6 @@
 # Some art drawn on the TS 2068
 
-**11 messages** · 2022-03-02 → 2022-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/898)
+**11 messages** · 2022-03-01 → 2022-03-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/898)
 
 **Participants:** David Anderson, Jimmy Ipock, Adam Trionfo, Willie Jones
 

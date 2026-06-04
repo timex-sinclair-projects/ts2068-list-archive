@@ -1,6 +1,6 @@
 # Timex Sinclair 2040 Prinert
 
-**12 messages** · 2023-04-22 → 2023-04-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3236)
+**12 messages** · 2023-04-21 → 2023-04-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3236)
 
 **Participants:** John Mobley, David Anderson, Michael A. Druckenmiller Sr, Ryan Gray, Willie Jones
 

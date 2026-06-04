@@ -1,6 +1,6 @@
 # TIMEX BASIC and the Great LISP Fiasco!
 
-**3 messages** · 2022-11-17 → 2022-11-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2321)
+**3 messages** · 2022-11-16 → 2022-11-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2321)
 
 **Participants:** tbaaron, David Anderson
 

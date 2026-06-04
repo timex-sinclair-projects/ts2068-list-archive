@@ -1,6 +1,6 @@
 # Sunday Meeting, March 22?
 
-**2 messages** · 2026-03-14 → 2026-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9075)
+**2 messages** · 2026-03-13 → 2026-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9075)
 
 **Participants:** Adam Trionfo, David Anderson
 

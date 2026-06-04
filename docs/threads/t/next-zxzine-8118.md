@@ -1,6 +1,6 @@
 # Next ZXzine
 
-**9 messages** · 2025-05-27 → 2025-06-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8118)
+**9 messages** · 2025-05-26 → 2025-06-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8118)
 
 **Participants:** Timothy Swenson, David Green, Group Notification, David Anderson, Adam Trionfo, Josef Jelinek
 

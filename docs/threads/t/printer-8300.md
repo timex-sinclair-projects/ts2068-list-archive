@@ -1,6 +1,6 @@
 # Printer
 
-**2 messages** · 2025-07-12 → 2025-07-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8300)
+**2 messages** · 2025-07-11 → 2025-07-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8300)
 
 **Participants:** Paul Anderson, Timothy Swenson
 

@@ -1,6 +1,6 @@
 # Local Timex Users; was: I Have Unscanned Timex/Sinclair Books
 
-**56 messages** · 2021-06-14 → 2022-06-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/87)
+**56 messages** · 2021-06-14 → 2022-06-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/87)
 
 **Participants:** Adam Trionfo, David Anderson, Timothy Swenson, florit+groupsio, Carl Miles, JEFFREY L BURRELL, Edward Solly, Louis Florit, Neil C., Willie Jones
 

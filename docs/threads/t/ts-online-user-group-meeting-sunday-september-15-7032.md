@@ -1,6 +1,6 @@
 # TS Online User Group Meeting Sunday September 15
 
-**3 messages** · 2024-09-14 → 2024-09-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7032)
+**3 messages** · 2024-09-14 → 2024-09-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7032)
 
 **Participants:** David Anderson, Johan Koelman, Jack Boatwright
 

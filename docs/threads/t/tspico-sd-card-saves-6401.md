@@ -1,6 +1,6 @@
 # tsPico sd card saves
 
-**19 messages** · 2024-03-27 → 2024-04-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6401)
+**19 messages** · 2024-03-27 → 2024-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6401)
 
 **Participants:** Ricardo Calcagno, Kevin, RichJ, David Anderson, Ryan Gray, François Lanciault
 

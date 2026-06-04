@@ -1,6 +1,6 @@
 # Shorter TS Pico Commands
 
-**16 messages** · 2024-03-04 → 2024-03-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6230)
+**16 messages** · 2024-03-04 → 2024-03-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6230)
 
 **Participants:** Kevin, Ricardo Calcagno, Ryan Gray, David Anderson, Gustavo pane
 

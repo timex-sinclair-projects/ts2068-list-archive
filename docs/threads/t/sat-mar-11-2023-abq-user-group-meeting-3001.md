@@ -1,6 +1,6 @@
 # Sat. Mar. 11, 2023: ABQ User Group "Meeting"
 
-**1 messages** · 2023-03-17 → 2023-03-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3001)
+**1 messages** · 2023-03-16 → 2023-03-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3001)
 
 **Participants:** Adam Trionfo
 

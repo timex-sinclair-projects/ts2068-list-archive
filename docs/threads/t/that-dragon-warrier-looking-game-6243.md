@@ -1,6 +1,6 @@
 # That "Dragon Warrier-Looking" Game
 
-**13 messages** · 2024-03-06 → 2024-03-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6243)
+**13 messages** · 2024-03-05 → 2024-03-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6243)
 
 **Participants:** Adam Trionfo, Jeremiah Stoddard, David Anderson
 

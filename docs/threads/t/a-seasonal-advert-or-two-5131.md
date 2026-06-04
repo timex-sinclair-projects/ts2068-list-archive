@@ -1,6 +1,6 @@
 # A seasonal advert or two
 
-**8 messages** · 2023-12-08 → 2023-12-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5131)
+**8 messages** · 2023-12-07 → 2023-12-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5131)
 
 **Participants:** David Anderson, Adam Trionfo, JEFFREY L BURRELL
 

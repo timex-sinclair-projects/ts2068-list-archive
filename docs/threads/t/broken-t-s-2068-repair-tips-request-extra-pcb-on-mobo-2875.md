@@ -1,6 +1,6 @@
 # Broken T/S 2068 repair tips request; extra PCB on mobo
 
-**2 messages** · 2023-02-23 → 2023-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2875)
+**2 messages** · 2023-02-22 → 2023-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2875)
 
 **Participants:** qwertyfan2000, David Anderson
 

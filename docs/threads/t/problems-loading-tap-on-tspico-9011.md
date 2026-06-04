@@ -1,6 +1,6 @@
 # Problems loading .tap on TSPico
 
-**4 messages** · 2026-01-31 → 2026-01-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9011)
+**4 messages** · 2026-01-30 → 2026-01-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9011)
 
 **Participants:** ricardo, Ricardo Setti, Ricardo Calcagno, David Anderson
 

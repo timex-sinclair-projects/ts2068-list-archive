@@ -1,6 +1,6 @@
 # Z80 Branch Math
 
-**8 messages** · 2025-09-20 → 2025-09-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8511)
+**8 messages** · 2025-09-19 → 2025-09-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8511)
 
 **Participants:** John Mobley, Adam Trionfo, Carl Miles, John Southern
 

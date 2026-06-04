@@ -1,6 +1,6 @@
 # Forth Programming Language
 
-**12 messages** · 2022-12-13 → 2022-12-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2482)
+**12 messages** · 2022-12-13 → 2022-12-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2482)
 
 **Participants:** David Anderson, John Mobley, Tim H, Timothy Swenson, qwertyfan2000, Brett Hallen, Adam Trionfo
 

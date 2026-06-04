@@ -1,6 +1,6 @@
 # Zoom mtg Monday Dec 6 9pm EST
 
-**3 messages** · 2021-12-05 → 2021-12-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/516)
+**3 messages** · 2021-12-04 → 2021-12-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/516)
 
 **Participants:** David Anderson, Adam Trionfo
 

@@ -1,6 +1,6 @@
 # Guest Editorial from Dave Franson
 
-**3 messages** · 2025-02-10 → 2025-02-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7736)
+**3 messages** · 2025-02-09 → 2025-02-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7736)
 
 **Participants:** David Anderson, Joao Encarnado, Timothy Swenson
 

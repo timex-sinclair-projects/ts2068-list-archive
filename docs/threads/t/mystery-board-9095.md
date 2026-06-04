@@ -1,6 +1,6 @@
 # Mystery Board
 
-**4 messages** · 2026-03-17 → 2026-03-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9095)
+**4 messages** · 2026-03-17 → 2026-03-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9095)
 
 **Participants:** Joe VandeZande, David Anderson
 

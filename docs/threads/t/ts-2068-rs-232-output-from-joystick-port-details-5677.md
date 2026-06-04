@@ -1,6 +1,6 @@
 # TS 2068 RS-232 output from joystick port details
 
-**6 messages** · 2024-01-17 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5677)
+**6 messages** · 2024-01-16 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5677)
 
 **Participants:** qwertyfan2000, Joao Encarnado, a, Claudius, Eduardo Fuentes
 

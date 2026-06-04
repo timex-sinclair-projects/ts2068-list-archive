@@ -1,6 +1,6 @@
 # Computer Shopper
 
-**3 messages** · 2023-06-11 → 2023-06-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3774)
+**3 messages** · 2023-06-10 → 2023-06-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3774)
 
 **Participants:** David Anderson, Mark Scheck, JEFFREY L BURRELL
 

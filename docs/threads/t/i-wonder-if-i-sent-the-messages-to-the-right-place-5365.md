@@ -1,6 +1,6 @@
 # I wonder if I sent the messages to the right place??
 
-**3 messages** · 2023-12-30 → 2023-12-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5365)
+**3 messages** · 2023-12-29 → 2023-12-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5365)
 
 **Participants:** RichJ, Ricardo Calcagno, Adam Trionfo
 

@@ -1,6 +1,6 @@
 # UnoDos and the TS2068
 
-**79 messages** · 2022-02-27 → 2022-08-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/874)
+**79 messages** · 2022-02-27 → 2022-08-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/874)
 
 **Participants:** JEFFREY L BURRELL, David Anderson, Adam Trionfo, Willie Jones, Greg Skuza, François Lanciault, Timothy Swenson, Luis Alberto D'Ardis, Richard Burt, Andrew Owen
 

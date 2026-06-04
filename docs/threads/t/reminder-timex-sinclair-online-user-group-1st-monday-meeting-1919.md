@@ -1,6 +1,6 @@
 # Reminder: Timex/Sinclair Online User Group 1st Monday Meeting Sept 5
 
-**5 messages** · 2022-08-31 → 2022-08-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1919)
+**5 messages** · 2022-08-30 → 2022-08-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1919)
 
 **Participants:** David Anderson, Adam Trionfo, qwertyfan2000, JEFFREY L BURRELL
 

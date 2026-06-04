@@ -1,6 +1,6 @@
 # Timex/Sinclair t-shirts, stickers… offee mugs?
 
-**6 messages** · 2023-01-16 → 2023-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2661)
+**6 messages** · 2023-01-16 → 2023-01-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2661)
 
 **Participants:** David Anderson, Adam Trionfo, Carl Miles, JEFFREY L BURRELL
 

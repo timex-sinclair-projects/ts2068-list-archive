@@ -1,6 +1,6 @@
 # Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) by Calliope Software
 
-**34 messages** · 2023-04-19 → 2023-04-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3167)
+**34 messages** · 2023-04-18 → 2023-04-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3167)
 
 **Participants:** Adam Trionfo, David Anderson, Michael A. Druckenmiller Sr, larry lorenson, Ryan Gray, mike_a_sr
 

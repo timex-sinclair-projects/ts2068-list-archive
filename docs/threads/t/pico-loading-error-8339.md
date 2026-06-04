@@ -1,6 +1,6 @@
 # Pico loading error
 
-**2 messages** · 2025-07-22 → 2025-07-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8339)
+**2 messages** · 2025-07-21 → 2025-07-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8339)
 
 **Participants:** RichJ, Juan Noc
 

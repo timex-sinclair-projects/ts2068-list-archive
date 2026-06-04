@@ -1,6 +1,6 @@
 # ZX81/TS1000/TS1500 System ROM Replacement Cartridge and Interface PCB running SPonZY!
 
-**4 messages** · 2024-12-21 → 2024-12-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7465)
+**4 messages** · 2024-12-20 → 2024-12-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7465)
 
 **Participants:** Carl Miles, Ryan Gray
 

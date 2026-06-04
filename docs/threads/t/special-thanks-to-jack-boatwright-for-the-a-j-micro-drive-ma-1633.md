@@ -1,6 +1,6 @@
 # Special Thanks to Jack Boatwright for the A&J Micro Drive Manual
 
-**2 messages** · 2022-06-17 → 2022-06-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1633)
+**2 messages** · 2022-06-16 → 2022-06-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1633)
 
 **Participants:** Willie Jones, David Anderson
 

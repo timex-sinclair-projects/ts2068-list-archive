@@ -1,6 +1,6 @@
 # T/S 2068 Word Processors
 
-**1 messages** · 2023-07-14 → 2023-07-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4012)
+**1 messages** · 2023-07-13 → 2023-07-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4012)
 
 **Participants:** Adam Trionfo
 

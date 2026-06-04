@@ -1,6 +1,6 @@
 # Timex and States and Capitals
 
-**6 messages** · 2026-04-03 → 2026-04-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9180)
+**6 messages** · 2026-04-02 → 2026-04-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9180)
 
 **Participants:** David Anderson, Gus Lahoski, qwertyfan2000, Adam Trionfo, Joao Diogo Ramos
 

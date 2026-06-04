@@ -1,6 +1,6 @@
 # Zmakebas fixed ON ERR and added DELETE
 
-**7 messages** · 2025-06-17 → 2025-06-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8216)
+**7 messages** · 2025-06-16 → 2025-06-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8216)
 
 **Participants:** Ryan Gray, qwertyfan2000, Tim H
 

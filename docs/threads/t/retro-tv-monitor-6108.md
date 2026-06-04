@@ -1,6 +1,6 @@
 # retro TV/Monitor
 
-**7 messages** · 2024-02-20 → 2024-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6108)
+**7 messages** · 2024-02-19 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6108)
 
 **Participants:** Paul Holmgren, Carl Miles, David Anderson
 

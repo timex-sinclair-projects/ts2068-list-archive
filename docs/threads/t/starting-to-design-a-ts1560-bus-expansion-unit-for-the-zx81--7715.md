@@ -1,6 +1,6 @@
 # Starting to design a TS1560 "Bus Expansion Unit" for the ZX81/TS1000/TS1500 - Brainstorming Ideas
 
-**9 messages** · 2025-02-09 → 2025-02-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7715)
+**9 messages** · 2025-02-09 → 2025-02-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7715)
 
 **Participants:** David Anderson, Carl Miles, Floppy Days Podcast - Randy Kindig, John Southern, Greg Bennett
 

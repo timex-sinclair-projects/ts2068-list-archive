@@ -1,6 +1,6 @@
 # Spectrum BASIC "emulators"
 
-**2 messages** · 2023-10-25 → 2023-10-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4562)
+**2 messages** · 2023-10-24 → 2023-10-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4562)
 
 **Participants:** Ryan Gray, Adam Trionfo
 

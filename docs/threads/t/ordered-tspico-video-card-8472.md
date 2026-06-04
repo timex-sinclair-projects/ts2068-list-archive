@@ -1,6 +1,6 @@
 # Ordered tsPico video card
 
-**3 messages** · 2025-09-16 → 2025-09-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8472)
+**3 messages** · 2025-09-15 → 2025-09-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8472)
 
 **Participants:** RichJ, David Anderson
 

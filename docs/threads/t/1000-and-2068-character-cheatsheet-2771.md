@@ -1,6 +1,6 @@
 # 1000 and 2068 Character Cheatsheet
 
-**6 messages** · 2023-01-31 → 2023-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2771)
+**6 messages** · 2023-01-30 → 2023-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2771)
 
 **Participants:** Ryan Gray, David Anderson, Adam Trionfo
 

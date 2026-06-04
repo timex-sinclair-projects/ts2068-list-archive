@@ -1,6 +1,6 @@
 # Introduction
 
-**8 messages** · 2024-09-25 → 2024-09-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7051)
+**8 messages** · 2024-09-25 → 2024-09-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7051)
 
 **Participants:** thhynes, ***, Carl Miles, David Anderson
 

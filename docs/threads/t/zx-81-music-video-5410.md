@@ -1,6 +1,6 @@
 # ZX-81 music video
 
-**5 messages** · 2024-01-02 → 2024-01-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5410)
+**5 messages** · 2024-01-01 → 2024-01-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5410)
 
 **Participants:** Greg Bennett, David Anderson, a
 

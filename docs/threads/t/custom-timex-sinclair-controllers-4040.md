@@ -1,6 +1,6 @@
 # Custom Timex/Sinclair Controllers?
 
-**3 messages** · 2023-07-23 → 2023-07-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4040)
+**3 messages** · 2023-07-22 → 2023-07-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4040)
 
 **Participants:** Adam Trionfo, Floppy Days Podcast - Randy Kindig, David Anderson
 

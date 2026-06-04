@@ -1,6 +1,6 @@
 # IDE for Sinclair software development
 
-**9 messages** · 2023-11-16 → 2023-11-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4843)
+**9 messages** · 2023-11-16 → 2023-11-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4843)
 
 **Participants:** David Anderson, JEFFREY L BURRELL, ***, Timothy Swenson, Ryan Gray, qwertyfan2000
 

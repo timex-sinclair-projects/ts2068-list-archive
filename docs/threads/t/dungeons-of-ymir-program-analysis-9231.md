@@ -1,6 +1,6 @@
 # "Dungeons of Ymir" Program Analysis
 
-**5 messages** · 2026-04-11 → 2026-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9231)
+**5 messages** · 2026-04-10 → 2026-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9231)
 
 **Participants:** Adam Trionfo, Timothy Swenson, David Anderson
 

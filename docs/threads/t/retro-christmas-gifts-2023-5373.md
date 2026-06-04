@@ -1,6 +1,6 @@
 # Retro Christmas Gifts 2023?
 
-**1 messages** · 2023-12-30 → 2023-12-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5373)
+**1 messages** · 2023-12-29 → 2023-12-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5373)
 
 **Participants:** Adam Trionfo
 

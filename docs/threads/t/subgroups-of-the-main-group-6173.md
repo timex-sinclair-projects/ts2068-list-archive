@@ -1,6 +1,6 @@
 # Subgroups of the main group
 
-**3 messages** · 2024-02-24 → 2024-02-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6173)
+**3 messages** · 2024-02-24 → 2024-02-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6173)
 
 **Participants:** David Anderson, David Ellis, Adam Trionfo
 

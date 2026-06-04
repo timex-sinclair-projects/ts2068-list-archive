@@ -1,6 +1,6 @@
 # Using CDs for the TS computers.
 
-**3 messages** · 2025-04-01 → 2025-04-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7908)
+**3 messages** · 2025-04-01 → 2025-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7908)
 
 **Participants:** Christian Mann, Joao Encarnado, RichJ
 

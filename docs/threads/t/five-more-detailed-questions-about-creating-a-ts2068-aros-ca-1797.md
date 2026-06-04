@@ -1,6 +1,6 @@
 # Five more detailed questions about creating a TS2068 AROS cartridge image
 
-**13 messages** · 2022-07-20 → 2022-09-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1797)
+**13 messages** · 2022-07-19 → 2022-09-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1797)
 
 **Participants:** qwertyfan2000, David Anderson, JEFFREY L BURRELL, Adam Trionfo, Carl Miles
 

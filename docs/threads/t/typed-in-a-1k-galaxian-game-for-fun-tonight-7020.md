@@ -1,6 +1,6 @@
 # Typed in a 1K "Galaxian" game for fun tonight
 
-**12 messages** · 2024-09-13 → 2024-09-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7020)
+**12 messages** · 2024-09-12 → 2024-09-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7020)
 
 **Participants:** andy, Adam Trionfo, Ryan Gray, David Anderson
 

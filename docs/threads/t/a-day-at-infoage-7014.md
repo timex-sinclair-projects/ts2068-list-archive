@@ -1,6 +1,6 @@
 # A Day at Infoage
 
-**2 messages** · 2024-09-12 → 2024-09-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7014)
+**2 messages** · 2024-09-11 → 2024-09-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7014)
 
 **Participants:** SuperMikeNJ, andy
 

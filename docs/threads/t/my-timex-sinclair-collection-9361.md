@@ -1,6 +1,6 @@
 # My Timex Sinclair collection
 
-**4 messages** · 2026-05-14 → 2026-05-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9361)
+**4 messages** · 2026-05-13 → 2026-05-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9361)
 
 **Participants:** Gus Lahoski, Floppy Days Podcast - Randy Kindig, Carl Miles, Joao Encarnado
 

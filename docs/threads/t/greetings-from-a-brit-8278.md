@@ -1,6 +1,6 @@
 # Greetings from a Brit
 
-**7 messages** · 2025-07-03 → 2025-07-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8278)
+**7 messages** · 2025-07-03 → 2025-07-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8278)
 
 **Participants:** paul, John Southern, Ricardo Calcagno, David Anderson
 

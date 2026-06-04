@@ -1,6 +1,6 @@
 # Spectrum Terminal
 
-**8 messages** · 2024-01-16 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5647)
+**8 messages** · 2024-01-15 → 2024-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5647)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson, Bruno Florindo
 

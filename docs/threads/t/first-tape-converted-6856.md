@@ -1,6 +1,6 @@
 # First tape converted
 
-**1 messages** · 2024-07-28 → 2024-07-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6856)
+**1 messages** · 2024-07-27 → 2024-07-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6856)
 
 **Participants:** Joe VandeZande
 

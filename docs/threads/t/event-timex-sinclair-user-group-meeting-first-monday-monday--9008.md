@@ -1,6 +1,6 @@
 # Event: Timex Sinclair User Group Meeting (First Monday) - Monday, February 2, 2026 #cal-reminder
 
-**2 messages** · 2026-01-27 → 2026-01-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9008)
+**2 messages** · 2026-01-26 → 2026-01-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9008)
 
 **Participants:** Group Notification, Christian Mann
 

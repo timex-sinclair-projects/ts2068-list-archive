@@ -1,6 +1,6 @@
 # Dinner for Saturday at VCF Midwest
 
-**10 messages** · 2025-07-08 → 2025-09-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8296)
+**10 messages** · 2025-07-07 → 2025-09-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8296)
 
 **Participants:** David Green, Lee Hart, David Anderson, JEFFREY L BURRELL, peyton.bratton, Carl Miles
 

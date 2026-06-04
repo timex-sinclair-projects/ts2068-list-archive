@@ -1,6 +1,6 @@
 # old hardware
 
-**9 messages** · 2024-01-16 → 2024-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5654)
+**9 messages** · 2024-01-15 → 2024-04-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5654)
 
 **Participants:** Paul Holmgren, Carl Miles, Paulo Leite
 

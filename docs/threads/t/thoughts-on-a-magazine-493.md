@@ -1,6 +1,6 @@
 # Thoughts on a magazine?
 
-**11 messages** · 2021-12-01 → 2021-12-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/493)
+**11 messages** · 2021-11-30 → 2021-12-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/493)
 
 **Participants:** David Anderson, Adam Trionfo, Timothy Swenson, Willie Jones, Neil C., Russ Perry Jr, JEFFREY L BURRELL, Bobby Avi, David Ellis
 

@@ -1,6 +1,6 @@
 # LOAD "" CODE with Zesarux
 
-**23 messages** · 2023-12-25 → 2024-01-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5336)
+**23 messages** · 2023-12-24 → 2024-01-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5336)
 
 **Participants:** David Anderson, Timothy Swenson, Adam Trionfo, Ryan Gray, Willie Jones, Greg Skuza, Joao Encarnado
 

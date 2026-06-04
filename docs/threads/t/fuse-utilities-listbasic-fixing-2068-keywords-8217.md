@@ -1,6 +1,6 @@
 # Fuse Utilities: listbasic fixing 2068 keywords
 
-**4 messages** · 2025-06-17 → 2025-06-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8217)
+**4 messages** · 2025-06-16 → 2025-06-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8217)
 
 **Participants:** Ryan Gray, John Southern
 

@@ -1,6 +1,6 @@
 # I Bound Two Timex Reference Books
 
-**2 messages** · 2022-10-27 → 2022-10-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2247)
+**2 messages** · 2022-10-27 → 2022-10-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2247)
 
 **Participants:** Adam Trionfo, qwertyfan2000
 

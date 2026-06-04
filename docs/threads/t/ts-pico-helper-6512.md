@@ -1,6 +1,6 @@
 # TS-Pico helper
 
-**2 messages** · 2024-04-28 → 2024-04-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6512)
+**2 messages** · 2024-04-27 → 2024-04-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6512)
 
 **Participants:** Ryan Gray, Ricardo Calcagno
 

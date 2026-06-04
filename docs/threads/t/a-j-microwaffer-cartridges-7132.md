@@ -1,6 +1,6 @@
 # A&J Microwaffer Cartridges
 
-**3 messages** · 2024-10-04 → 2024-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7132)
+**3 messages** · 2024-10-03 → 2024-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7132)
 
 **Participants:** Thomas Hynes, David Anderson, Carl Miles
 

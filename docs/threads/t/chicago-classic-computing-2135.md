@@ -1,6 +1,6 @@
 # Chicago Classic Computing
 
-**4 messages** · 2022-10-17 → 2022-10-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2135)
+**4 messages** · 2022-10-17 → 2022-10-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2135)
 
 **Participants:** John Mobley, David Anderson, Bruno Florindo
 

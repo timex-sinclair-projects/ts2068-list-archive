@@ -1,6 +1,6 @@
 # More about States & Caps
 
-**2 messages** · 2026-04-03 → 2026-04-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9191)
+**2 messages** · 2026-04-03 → 2026-04-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9191)
 
 **Participants:** Gus Lahoski, qwertyfan2000
 

@@ -1,6 +1,6 @@
 # tsPico SD card follow up.
 
-**3 messages** · 2024-04-14 → 2024-04-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6484)
+**3 messages** · 2024-04-14 → 2024-04-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6484)
 
 **Participants:** RichJ, David Anderson, Ricardo Calcagno
 

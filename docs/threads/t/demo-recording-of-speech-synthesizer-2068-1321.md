@@ -1,6 +1,6 @@
 # Demo Recording of Speech Synthesizer (2068)
 
-**40 messages** · 2022-04-28 → 2024-04-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1321)
+**40 messages** · 2022-04-27 → 2024-04-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1321)
 
 **Participants:** Adam Trionfo, David Anderson, Senen Rački, Jon, Ryan Gray, Bruno Florindo, ***, Louis Florit, Timothy Swenson
 

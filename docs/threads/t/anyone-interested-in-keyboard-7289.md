@@ -1,6 +1,6 @@
 # Anyone interested in keyboard?
 
-**11 messages** · 2024-11-10 → 2024-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7289)
+**11 messages** · 2024-11-09 → 2024-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7289)
 
 **Participants:** Paul Holmgren, Jay M, François Lanciault, David Anderson
 

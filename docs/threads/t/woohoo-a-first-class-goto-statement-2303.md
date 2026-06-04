@@ -1,6 +1,6 @@
 # WOOHOO! A first-class GOTO statement!!
 
-**3 messages** · 2022-11-10 → 2022-11-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2303)
+**3 messages** · 2022-11-10 → 2022-11-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2303)
 
 **Participants:** tbaaron, David Anderson
 

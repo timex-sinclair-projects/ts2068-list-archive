@@ -1,6 +1,6 @@
 # RGB adapter audio
 
-**3 messages** · 2025-02-12 → 2025-02-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7758)
+**3 messages** · 2025-02-11 → 2025-02-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7758)
 
 **Participants:** Ryan Gray, Carl Miles
 

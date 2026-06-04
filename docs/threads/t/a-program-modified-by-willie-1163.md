@@ -1,6 +1,6 @@
 # A program modified by Willie
 
-**2 messages** · 2022-03-31 → 2022-04-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1163)
+**2 messages** · 2022-03-31 → 2022-03-31 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1163)
 
 **Participants:** David Anderson, Willie Jones
 

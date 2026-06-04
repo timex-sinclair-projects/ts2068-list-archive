@@ -1,6 +1,6 @@
 # Video of last night’s roup meeting
 
-**6 messages** · 2021-11-03 → 2021-11-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/434)
+**6 messages** · 2021-11-02 → 2021-11-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/434)
 
 **Participants:** Bobby Avi, David Anderson, Adam Trionfo, Timothy Swenson, Carl Miles
 

@@ -1,6 +1,6 @@
 # ABQ User Group Meeting - Sat. Feb. 3, 2024
 
-**40 messages** · 2024-02-05 → 2024-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5879)
+**40 messages** · 2024-02-05 → 2024-02-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5879)
 
 **Participants:** Adam Trionfo, Carl Miles, Greg Skuza, Ryan Gray, JEFFREY L BURRELL, Floppy Days Podcast - Randy Kindig, David Anderson, Joao Encarnado, Z, ***, Paul Holmgren
 

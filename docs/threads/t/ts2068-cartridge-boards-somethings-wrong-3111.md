@@ -1,6 +1,6 @@
 # TS2068 Cartridge Boards - Somethings Wrong
 
-**6 messages** · 2023-04-12 → 2023-05-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3111)
+**6 messages** · 2023-04-11 → 2023-05-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3111)
 
 **Participants:** David Anderson, Michael A. Druckenmiller Sr, Ryan Gray, Carl Miles
 

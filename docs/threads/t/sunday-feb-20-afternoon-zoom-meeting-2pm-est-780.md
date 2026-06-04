@@ -1,6 +1,6 @@
 # Sunday Feb 20 afternoon Zoom meeting 2pm EST
 
-**2 messages** · 2022-02-17 → 2022-02-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/780)
+**2 messages** · 2022-02-17 → 2022-02-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/780)
 
 **Participants:** David Anderson, Adam Trionfo
 

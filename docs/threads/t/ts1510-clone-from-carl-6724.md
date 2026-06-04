@@ -1,6 +1,6 @@
 # TS1510 Clone from Carl
 
-**7 messages** · 2024-07-05 → 2024-07-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6724)
+**7 messages** · 2024-07-04 → 2024-07-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6724)
 
 **Participants:** andy, Greg Skuza, John Lech, Floppy Days Podcast - Randy Kindig, Joao Encarnado, Carl Miles
 

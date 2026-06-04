@@ -1,6 +1,6 @@
 # Recent finds via the Retrocomputing Roundtable Podcast
 
-**6 messages** · 2025-05-24 → 2025-05-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8106)
+**6 messages** · 2025-05-24 → 2025-05-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8106)
 
 **Participants:** Adam Trionfo, Ryan Gray, Timothy Swenson, Tim H, David Anderson
 

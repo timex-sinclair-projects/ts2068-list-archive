@@ -1,6 +1,6 @@
 # 8 bit game consoles.
 
-**3 messages** · 2025-04-29 → 2025-04-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7992)
+**3 messages** · 2025-04-29 → 2025-04-29 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7992)
 
 **Participants:** Christian Mann, Greg Bennett
 

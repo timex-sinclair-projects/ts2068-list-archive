@@ -1,6 +1,6 @@
 # 30 Games for the Timex/Sinclair Computer Book
 
-**2 messages** · 2023-05-27 → 2023-05-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3628)
+**2 messages** · 2023-05-26 → 2023-05-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3628)
 
 **Participants:** Adam Trionfo, David Anderson
 

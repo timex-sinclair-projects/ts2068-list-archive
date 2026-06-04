@@ -1,6 +1,6 @@
 # Timex Sinclair PROM Burner
 
-**8 messages** · 2024-02-15 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6089)
+**8 messages** · 2024-02-15 → 2024-02-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6089)
 
 **Participants:** andy, David Anderson, Carl Miles, Adam Trionfo
 

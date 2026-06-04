@@ -1,6 +1,6 @@
 # It Arrives!!! Cry for Joy! Ring the Bells!
 
-**13 messages** · 2025-01-18 → 2025-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7537)
+**13 messages** · 2025-01-17 → 2025-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7537)
 
 **Participants:** Floppy Days Podcast - Randy Kindig, Adam Trionfo, Timothy Swenson, Carl Miles, Z, Jay Carlson, Jack Boatwright, Brendan Donahe, Willie Jones
 

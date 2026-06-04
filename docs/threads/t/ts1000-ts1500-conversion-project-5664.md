@@ -1,6 +1,6 @@
 # TS1000 -> TS1500 Conversion Project
 
-**31 messages** · 2024-01-17 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5664)
+**31 messages** · 2024-01-16 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5664)
 
 **Participants:** Carl Miles, Ryan Gray, Joao Diogo Ramos, andy, John Lech, Adam Trionfo, Paul Holmgren, Greg Skuza, David Anderson
 

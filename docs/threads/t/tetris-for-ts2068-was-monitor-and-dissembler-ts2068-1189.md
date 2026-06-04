@@ -1,6 +1,6 @@
 # Tetris for TS2068; was: Monitor And Dissembler TS2068?
 
-**54 messages** · 2022-04-10 → 2023-02-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1189)
+**54 messages** · 2022-04-10 → 2023-02-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1189)
 
 **Participants:** Adam Trionfo, François Lanciault, David Anderson, LewisB, Kevin Steinhaus, Willie Jones, JEFFREY L BURRELL, Ryan Gray, qwertyfan2000
 

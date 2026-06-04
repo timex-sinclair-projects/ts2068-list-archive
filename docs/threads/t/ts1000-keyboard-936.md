@@ -1,6 +1,6 @@
 # TS1000 Keyboard
 
-**3 messages** · 2022-03-05 → 2022-03-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/936)
+**3 messages** · 2022-03-04 → 2022-03-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/936)
 
 **Participants:** Jimmy Ipock, David Anderson, Scott Hardin
 

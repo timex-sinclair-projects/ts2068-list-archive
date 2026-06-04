@@ -1,6 +1,6 @@
 # TS1510 new system and info on the ZX81NU build PCB I sent to you.
 
-**1 messages** · 2025-01-04 → 2025-01-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7497)
+**1 messages** · 2025-01-03 → 2025-01-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7497)
 
 **Participants:** RichJ
 

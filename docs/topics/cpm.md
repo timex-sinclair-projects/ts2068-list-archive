@@ -2,7 +2,7 @@
 
 *Running CP/M on Timex/Sinclair hardware.*
 
-**12 threads · 148 messages · 2022-01-27 → 2024-03-27**
+**12 threads · 148 messages · 2022-01-26 → 2024-03-27**
 
 CP/M on Timex/Sinclair hardware is a recurring fascination here, pursued along two tracks: reconstructing the historical attempts and building working modern implementations. The central technical obstacle everyone returns to is memory — real CP/M needs at least 64KB of contiguous plain RAM, but on the TS2068 the 0-16383 area is ROM and the video area sits in the 16384-32767 zone. Eduardo Fuentes tackled this directly with a Larken-RAM-Disk-inspired expansion board that maps the full 0-64K range in 8K chunks (the ULA always reads display data from HOME RAM regardless of bank state, so banking RAM into the video area doesn't break the screen), and floated port-7 bank switching for up to ~560KB. Gustavo Pane — active on the machine since 1985 and the group's resident CP/M authority — is implementing CP/M 2.2 compatible with the original Timex disk formats (40T SS DD 160K and 80T DS DD 640K, 16 sectors/track, 256 bytes/sector) using RAW .IMG floppy images, putting the TPA/CCP/BDOS/CBIOS in the Dock bank's 64K and using HOME bank as a CBIOS I/O extension. The thread that began as a board-schematic post evolved into a real cooperative project, with Eduardo offering to write the firmware while a more experienced collaborator handles the PCB. Jeff Burrell flagged the key hardware caution: the SRAM must not drive the bus when a cartridge-port storage card is responding.
 
@@ -29,9 +29,9 @@ To touch *real* CP/M hands-on, the Albuquerque group restored a donated Kaypro I
 
 | Thread | Msgs | Activity | Started by |
 |--------|------|----------|-----------|
-| ⭐ [ABQ User Group Meeting - Sat. Feb. 3, 2024](../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879.md) 📎 | [40 💬](https://ts2068.groups.io/g/main/message/5879) | 2024-02-09 | Adam Trionfo |
+| ⭐ [ABQ User Group Meeting - Sat. Feb. 3, 2024](../threads/t/abq-user-group-meeting-sat-feb-3-2024-5879.md) 📎 | [40 💬](https://ts2068.groups.io/g/main/message/5879) | 2024-02-08 | Adam Trionfo |
 | ⭐ [Real CP/M on TS-2068](../threads/t/real-cp-m-on-ts-2068-4074.md) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/4074) | 2024-03-27 | Eduardo Fuentes |
-| ⭐ [Shorter TS Pico Commands](../threads/t/shorter-ts-pico-commands-6230.md) [↳ #6277](https://ts2068.groups.io/g/main/message/6277) | [16 💬](https://ts2068.groups.io/g/main/message/6230) | 2024-03-13 | Kevin |
+| ⭐ [Shorter TS Pico Commands](../threads/t/shorter-ts-pico-commands-6230.md) [↳ #6277](https://ts2068.groups.io/g/main/message/6277) | [16 💬](https://ts2068.groups.io/g/main/message/6230) | 2024-03-12 | Kevin |
 | ⭐ [CP/M source available for the T/S2068?!](../threads/t/cp-m-source-available-for-the-t-s2068-3895.md) | [16 💬](https://ts2068.groups.io/g/main/message/3895) | 2023-06-29 | kevin.personal |
 | ⭐ [What makes Z80 special?](../threads/t/what-makes-z80-special-1218.md) | [12 💬](https://ts2068.groups.io/g/main/message/1218) | 2022-04-14 | Adam Trionfo |
 | ⭐ [Clark Calkins' CP/M-Like OS; was: UPDATED! Timex/Sinclair User Group Meeting Mon](../threads/t/clark-calkins-cp-m-like-os-was-updated-timex-sinclair-user-g-3949.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/3949) | 2023-07-03 | Adam Trionfo |
@@ -40,4 +40,4 @@ To touch *real* CP/M hands-on, the Albuquerque group restored a donated Kaypro I
 | [CP/M on the Timex or Atari?](../threads/t/cp-m-on-the-timex-or-atari-1277.md) | [2 💬](https://ts2068.groups.io/g/main/message/1277) | 2022-04-18 | Adam Trionfo |
 | July 2022 CP/M Article with many Links | [1 💬](https://ts2068.groups.io/g/main/message/3986) | 2023-07-06 | Adam Trionfo |
 | [40 years ago this weekend](../threads/t/40-years-ago-this-weekend-4718.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/4718) | 2023-11-05 | David Anderson |
-| Off Topic CP/M Freebie | [1 💬](https://ts2068.groups.io/g/main/message/678) | 2022-01-27 | JEFFREY L BURRELL |
+| Off Topic CP/M Freebie | [1 💬](https://ts2068.groups.io/g/main/message/678) | 2022-01-26 | JEFFREY L BURRELL |

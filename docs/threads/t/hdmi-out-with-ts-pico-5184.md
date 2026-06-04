@@ -1,6 +1,6 @@
 # HDMI out with TS Pico
 
-**4 messages** · 2023-12-10 → 2023-12-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5184)
+**4 messages** · 2023-12-10 → 2023-12-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5184)
 
 **Participants:** Floppy Days Podcast - Randy Kindig, David Anderson, Ryan Gray
 

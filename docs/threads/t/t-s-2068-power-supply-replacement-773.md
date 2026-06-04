@@ -1,6 +1,6 @@
 # T/S 2068 Power Supply Replacement
 
-**23 messages** · 2022-02-16 → 2022-02-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/773)
+**23 messages** · 2022-02-15 → 2022-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/773)
 
 **Participants:** David Anderson, Richard Burt, Adam Trionfo, Carl Miles, Willie Jones, JEFFREY L BURRELL, Claudius, jshardin
 

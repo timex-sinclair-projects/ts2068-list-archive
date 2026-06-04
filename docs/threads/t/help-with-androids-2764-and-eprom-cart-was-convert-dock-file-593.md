@@ -1,6 +1,6 @@
 # Help with Androids 2764 and EPROM cart; was Convert Dock File to BIN File?
 
-**17 messages** · 2022-01-02 → 2022-01-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/593)
+**17 messages** · 2022-01-02 → 2022-01-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/593)
 
 **Participants:** Adam Trionfo, Kevin Steinhaus, David Anderson, JEFFREY L BURRELL, kevins, Carl Miles
 

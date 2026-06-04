@@ -1,6 +1,6 @@
 # Sektor 2068 Disk Editor Program
 
-**2 messages** · 2024-07-18 → 2024-07-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6788)
+**2 messages** · 2024-07-18 → 2024-07-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6788)
 
 **Participants:** Adam Trionfo, David Anderson
 

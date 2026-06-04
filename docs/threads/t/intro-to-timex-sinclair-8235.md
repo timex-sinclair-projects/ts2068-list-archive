@@ -1,6 +1,6 @@
 # Intro to Timex/Sinclair
 
-**2 messages** · 2025-06-23 → 2025-07-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8235)
+**2 messages** · 2025-06-22 → 2025-07-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8235)
 
 **Participants:** qwertyfan2000, Adam Trionfo
 

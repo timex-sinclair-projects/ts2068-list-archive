@@ -1,6 +1,6 @@
 # A&J Micro Drive Manual Model 2000
 
-**1 messages** · 2022-06-20 → 2022-06-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1645)
+**1 messages** · 2022-06-19 → 2022-06-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1645)
 
 **Participants:** Willie Jones
 

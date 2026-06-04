@@ -1,6 +1,6 @@
 # New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase...
 
-**34 messages** · 2024-11-24 → 2026-03-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7339)
+**34 messages** · 2024-11-23 → 2026-03-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7339)
 
 **Participants:** Carl Miles, Kevin Steinhaus, David Anderson, Ryan Gray, SuperMikeNJ, Don Crawford, tuciacarvalho, RichJ, Paul Holmgren, JEFFREY L BURRELL, Timothy Swenson, Adam Trionfo, Floppy Days Podcast - Randy Kindig, Richard Burt, Christian Mann
 

@@ -1,6 +1,6 @@
 # ZYLOG, ZEELOG, the SUNO voice hates that word
 
-**3 messages** · 2025-05-19 → 2025-05-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8080)
+**3 messages** · 2025-05-19 → 2025-05-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8080)
 
 **Participants:** Thomas Hynes, Russ Perry Jr, Adam Trionfo
 

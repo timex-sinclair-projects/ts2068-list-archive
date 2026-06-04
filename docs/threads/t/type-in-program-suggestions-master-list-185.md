@@ -1,6 +1,6 @@
 # Type-In Program Suggestions (Master List?)
 
-**8 messages** · 2021-07-02 → 2021-07-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/185)
+**8 messages** · 2021-07-01 → 2021-07-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/185)
 
 **Participants:** Adam Trionfo, Timothy Swenson, Edward Solly, David Anderson
 

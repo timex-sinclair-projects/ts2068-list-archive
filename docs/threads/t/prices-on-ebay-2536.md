@@ -1,6 +1,6 @@
 # Prices on Ebay
 
-**6 messages** · 2022-12-23 → 2022-12-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2536)
+**6 messages** · 2022-12-22 → 2022-12-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2536)
 
 **Participants:** Mark Scheck, Adam Trionfo, David Anderson, JEFFREY L BURRELL
 

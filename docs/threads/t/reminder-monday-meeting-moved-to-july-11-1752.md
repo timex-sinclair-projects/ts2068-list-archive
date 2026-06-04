@@ -1,6 +1,6 @@
 # Reminder: Monday meeting moved to July 11
 
-**4 messages** · 2022-07-05 → 2022-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1752)
+**4 messages** · 2022-07-04 → 2022-07-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1752)
 
 **Participants:** David Anderson, Stano Hrda, Adam Trionfo
 

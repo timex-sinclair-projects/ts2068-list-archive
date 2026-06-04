@@ -1,6 +1,6 @@
 # ZX81NU ZX81 clone
 
-**3 messages** · 2024-10-02 → 2024-10-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7118)
+**3 messages** · 2024-10-01 → 2024-10-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7118)
 
 **Participants:** RichJ, David Anderson, Carl Miles
 

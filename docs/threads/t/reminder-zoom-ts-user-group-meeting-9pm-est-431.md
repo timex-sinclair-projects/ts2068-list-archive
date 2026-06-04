@@ -1,6 +1,6 @@
 # Reminder: Zoom TS User Group Meeting 9pm EST
 
-**2 messages** · 2021-11-01 → 2021-11-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/431)
+**2 messages** · 2021-11-01 → 2021-11-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/431)
 
 **Participants:** David Anderson, Timothy Swenson
 

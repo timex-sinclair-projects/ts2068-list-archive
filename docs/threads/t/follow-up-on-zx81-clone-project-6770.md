@@ -1,6 +1,6 @@
 # follow up on ZX81 clone project
 
-**2 messages** · 2024-07-12 → 2024-07-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6770)
+**2 messages** · 2024-07-11 → 2024-07-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6770)
 
 **Participants:** RichJ, Carl Miles
 

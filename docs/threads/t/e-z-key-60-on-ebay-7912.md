@@ -1,6 +1,6 @@
 # E-Z Key 60 on ebay
 
-**8 messages** · 2025-04-04 → 2025-04-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7912)
+**8 messages** · 2025-04-03 → 2025-04-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7912)
 
 **Participants:** andy, Floppy Days Podcast - Randy Kindig, Carl Miles, Mark Scheck, David Anderson, Adam Trionfo
 

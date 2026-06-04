@@ -1,6 +1,6 @@
 # Z80 Cross-Compiler for Spectrum/TS 2068?
 
-**17 messages** · 2022-03-18 → 2023-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1055)
+**17 messages** · 2022-03-18 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1055)
 
 **Participants:** Adam Trionfo, Timothy Swenson, JEFFREY L BURRELL, Floppy Days Podcast - Randy Kindig, Willie Jones
 

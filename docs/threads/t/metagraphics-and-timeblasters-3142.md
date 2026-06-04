@@ -1,6 +1,6 @@
 # Metagraphics and Timeblasters
 
-**2 messages** · 2023-04-16 → 2023-04-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3142)
+**2 messages** · 2023-04-15 → 2023-04-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3142)
 
 **Participants:** David Anderson, Adam Trionfo
 

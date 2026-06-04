@@ -1,6 +1,6 @@
 # Defective 2068
 
-**3 messages** · 2026-05-27 → 2026-05-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9431)
+**3 messages** · 2026-05-26 → 2026-05-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9431)
 
 **Participants:** David Laffineuse, RichJ
 

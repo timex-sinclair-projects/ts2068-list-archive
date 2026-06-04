@@ -1,6 +1,6 @@
 # Off topic - hurricane Milton
 
-**4 messages** · 2024-10-08 → 2024-10-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7170)
+**4 messages** · 2024-10-08 → 2024-10-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7170)
 
 **Participants:** Ricardo Calcagno, Thomas Hynes, Louis Florit
 

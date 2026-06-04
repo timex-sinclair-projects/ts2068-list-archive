@@ -1,6 +1,6 @@
 # Wanted: SINCLAIR ZX SPECTRUM BASIC Programming, By Steven Vickers
 
-**9 messages** · 2025-11-26 → 2025-11-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8765)
+**9 messages** · 2025-11-25 → 2025-11-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8765)
 
 **Participants:** Adam Trionfo, SuperMikeNJ, Paul Holmgren, David Anderson, Russ Perry Jr
 

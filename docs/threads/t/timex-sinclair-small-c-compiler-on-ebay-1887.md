@@ -1,6 +1,6 @@
 # Timex Sinclair Small-C Compiler on ebay
 
-**2 messages** · 2022-08-23 → 2022-08-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1887)
+**2 messages** · 2022-08-22 → 2022-08-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1887)
 
 **Participants:** Tim H, Timothy Swenson
 

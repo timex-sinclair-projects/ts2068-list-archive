@@ -1,6 +1,6 @@
 # BBS Newsletters Archive Progress
 
-**4 messages** · 2024-02-12 → 2024-02-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6027)
+**4 messages** · 2024-02-12 → 2024-02-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6027)
 
 **Participants:** David Anderson, Adam Trionfo, Ryan Gray
 

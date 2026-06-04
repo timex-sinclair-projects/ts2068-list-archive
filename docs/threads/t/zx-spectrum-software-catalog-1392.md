@@ -1,6 +1,6 @@
 # ZX Spectrum Software Catalog
 
-**8 messages** · 2022-05-04 → 2022-05-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1392)
+**8 messages** · 2022-05-03 → 2022-05-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1392)
 
 **Participants:** Jeff Mazur, Adam Trionfo, David Anderson
 

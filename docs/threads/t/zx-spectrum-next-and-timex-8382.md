@@ -1,6 +1,6 @@
 # ZX Spectrum Next and Timex
 
-**3 messages** · 2025-08-09 → 2025-08-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8382)
+**3 messages** · 2025-08-08 → 2025-08-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8382)
 
 **Participants:** Josef Jelinek, Don Dindang
 

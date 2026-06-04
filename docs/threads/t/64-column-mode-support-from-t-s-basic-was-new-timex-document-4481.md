@@ -1,6 +1,6 @@
 # "64 Column Mode Support" from T/S BASIC; was: New Timex documents uploaded
 
-**49 messages** · 2023-10-19 → 2023-12-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4481)
+**49 messages** · 2023-10-19 → 2023-11-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4481)
 
 **Participants:** Adam Trionfo, Ryan Gray, David Anderson, Gustavo pane, Eduardo Fuentes, Joao Encarnado, Michael A. Druckenmiller Sr, Timothy Swenson, JEFFREY L BURRELL, Claudius, Paul Holmgren, Mark Scheck, Carl Miles, hugo.pinto, Hugo Pinto, Luis Alberto D'Ardis, Jon
 

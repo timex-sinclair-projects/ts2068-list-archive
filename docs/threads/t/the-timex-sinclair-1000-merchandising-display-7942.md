@@ -1,6 +1,6 @@
 # The Timex/Sinclair 1000 Merchandising Display
 
-**12 messages** · 2025-04-18 → 2025-04-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7942)
+**12 messages** · 2025-04-17 → 2025-04-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7942)
 
 **Participants:** Adam Trionfo, David Anderson, Russ Perry Jr, Timothy Swenson, Carl Miles
 

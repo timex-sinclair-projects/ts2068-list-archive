@@ -1,6 +1,6 @@
 # For collectors - Timex Sinclair Command Stick - quantity 2
 
-**4 messages** · 2024-09-27 → 2024-09-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7075)
+**4 messages** · 2024-09-26 → 2024-09-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7075)
 
 **Participants:** Thomas Hynes, Chris Nystrom, David Anderson, Adam Trionfo
 

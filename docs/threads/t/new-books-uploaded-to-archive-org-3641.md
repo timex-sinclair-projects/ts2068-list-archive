@@ -1,6 +1,6 @@
 # New books uploaded to archive.org
 
-**2 messages** · 2023-05-27 → 2023-05-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3641)
+**2 messages** · 2023-05-27 → 2023-05-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3641)
 
 **Participants:** David Anderson, Ryan Gray
 

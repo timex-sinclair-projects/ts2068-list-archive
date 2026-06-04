@@ -1,6 +1,6 @@
 # NVRAM PCB made by Tom Woods
 
-**11 messages** · 2024-08-10 → 2024-08-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6910)
+**11 messages** · 2024-08-09 → 2024-08-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6910)
 
 **Participants:** RichJ, Ricardo Calcagno, David Anderson, Paul Holmgren
 

@@ -1,6 +1,6 @@
 # Nice article about the Load ZX Spectrum Museum
 
-**2 messages** · 2022-03-11 → 2022-03-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/987)
+**2 messages** · 2022-03-11 → 2022-03-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/987)
 
 **Participants:** David Anderson, Adam Trionfo
 

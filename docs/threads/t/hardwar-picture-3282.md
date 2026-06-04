@@ -1,6 +1,6 @@
 # Hardwar Picture
 
-**5 messages** · 2023-04-23 → 2023-04-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3282)
+**5 messages** · 2023-04-23 → 2023-04-23 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3282)
 
 **Participants:** panderson1196, Willie Jones, David Anderson
 

@@ -1,6 +1,6 @@
 # Another off-topic?
 
-**2 messages** · 2025-11-05 → 2025-11-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8723)
+**2 messages** · 2025-11-05 → 2025-11-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8723)
 
 **Participants:** Ricardo Calcagno, David Anderson
 

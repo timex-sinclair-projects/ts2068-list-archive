@@ -1,6 +1,6 @@
 # Reminder: Timex/Sinclair Online User Group Meeting Monday October 2
 
-**5 messages** · 2023-09-27 → 2023-10-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4363)
+**5 messages** · 2023-09-26 → 2023-10-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4363)
 
 **Participants:** Adam Trionfo, David Anderson, Ryan Gray, Mark Scheck
 

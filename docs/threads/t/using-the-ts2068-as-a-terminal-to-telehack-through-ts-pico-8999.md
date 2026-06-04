@@ -1,6 +1,6 @@
 # Using the TS2068 as a terminal to telehack... (through ts-pico?)
 
-**6 messages** · 2026-01-22 → 2026-01-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8999)
+**6 messages** · 2026-01-21 → 2026-01-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8999)
 
 **Participants:** David Anderson, arcadedanger, Ricardo Calcagno, Louis Florit
 

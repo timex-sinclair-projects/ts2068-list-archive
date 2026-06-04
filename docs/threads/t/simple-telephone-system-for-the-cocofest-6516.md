@@ -1,6 +1,6 @@
 # Simple Telephone System for the CoCoFEST!
 
-**2 messages** · 2024-04-28 → 2024-05-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6516)
+**2 messages** · 2024-04-28 → 2024-04-30 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6516)
 
 **Participants:** John Mobley
 

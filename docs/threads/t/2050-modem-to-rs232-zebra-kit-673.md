@@ -1,6 +1,6 @@
 # 2050 modem to rs232 zebra kit
 
-**2 messages** · 2022-01-19 → 2022-01-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/673)
+**2 messages** · 2022-01-18 → 2022-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/673)
 
 **Participants:** Willie Jones, David Anderson
 

@@ -1,6 +1,6 @@
 # A future project.
 
-**7 messages** · 2025-01-08 → 2025-01-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7518)
+**7 messages** · 2025-01-07 → 2025-01-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7518)
 
 **Participants:** Christian Mann, David Anderson, Josef Jelinek
 

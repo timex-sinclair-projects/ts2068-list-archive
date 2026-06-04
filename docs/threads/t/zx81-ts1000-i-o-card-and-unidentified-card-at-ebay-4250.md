@@ -1,6 +1,6 @@
 # zx81 ts1000 (I/O Card and unidentified card.) at ebay
 
-**5 messages** · 2023-09-06 → 2023-09-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4250)
+**5 messages** · 2023-09-05 → 2023-09-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4250)
 
 **Participants:** Luis Alberto D'Ardis, David Anderson, Joao Encarnado
 

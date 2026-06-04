@@ -1,6 +1,6 @@
 # Joining Ryan
 
-**7 messages** · 2023-11-21 → 2023-11-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4924)
+**7 messages** · 2023-11-20 → 2023-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4924)
 
 **Participants:** Ryan Gray, David Anderson, Luis Alberto D'Ardis, Adam Trionfo
 

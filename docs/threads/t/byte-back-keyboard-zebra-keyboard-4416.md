@@ -1,6 +1,6 @@
 # Byte-Back Keyboard / Zebra Keyboard
 
-**9 messages** · 2023-10-01 → 2025-06-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4416)
+**9 messages** · 2023-10-01 → 2025-06-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4416)
 
 **Participants:** Mitchell Sharkey, David Anderson, Mark Scheck, JEFFREY L BURRELL
 

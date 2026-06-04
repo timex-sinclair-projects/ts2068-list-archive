@@ -1,6 +1,6 @@
 # TS1000 keyboard repair options?
 
-**16 messages** · 2022-09-06 → 2022-09-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1956)
+**16 messages** · 2022-09-05 → 2022-09-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1956)
 
 **Participants:** Kevin Dorff, Willie Jones, exile_in_paradise, Tim H, Brett Hallen, François Lanciault, David Anderson, Tim Senecal
 

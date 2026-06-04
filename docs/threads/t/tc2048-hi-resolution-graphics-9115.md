@@ -1,6 +1,6 @@
 # TC2048 Hi-Resolution Graphics
 
-**3 messages** · 2026-03-24 → 2026-03-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9115)
+**3 messages** · 2026-03-23 → 2026-03-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9115)
 
 **Participants:** Gus Lahoski, Don Dindang, Adam Trionfo
 

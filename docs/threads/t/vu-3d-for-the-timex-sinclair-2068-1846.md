@@ -1,6 +1,6 @@
 # "VU-3D" for the Timex/Sinclair 2068
 
-**2 messages** · 2022-08-08 → 2022-08-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1846)
+**2 messages** · 2022-08-08 → 2022-08-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1846)
 
 **Participants:** Adam Trionfo
 

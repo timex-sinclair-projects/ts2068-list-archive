@@ -1,6 +1,6 @@
 # Unknown cartridge
 
-**4 messages** · 2021-11-17 → 2021-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/475)
+**4 messages** · 2021-11-17 → 2021-11-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/475)
 
 **Participants:** Paulo Leite, Willie Jones, David Anderson
 

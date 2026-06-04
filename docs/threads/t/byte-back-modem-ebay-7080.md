@@ -1,6 +1,6 @@
 # BYTE-BACK MODEM @ EBAY
 
-**4 messages** · 2024-09-27 → 2024-09-28 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7080)
+**4 messages** · 2024-09-27 → 2024-09-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7080)
 
 **Participants:** Luis D'Ardis., Adam Trionfo, Bruno Florindo, andy
 

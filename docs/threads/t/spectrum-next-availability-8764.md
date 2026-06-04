@@ -1,6 +1,6 @@
 # Spectrum Next Availability?
 
-**22 messages** · 2025-11-26 → 2026-01-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8764)
+**22 messages** · 2025-11-25 → 2026-01-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8764)
 
 **Participants:** Adam Trionfo, Josef Jelinek, David Anderson, Russ Perry Jr, Brett Hallen, Carl Miles, Don Dindang, Jay M, Greg Bennett, Marc Kloosterman
 

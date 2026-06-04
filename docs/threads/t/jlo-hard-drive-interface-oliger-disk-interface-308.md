@@ -1,6 +1,6 @@
 # JLO Hard drive interface (Oliger Disk Interface)
 
-**2 messages** · 2021-08-17 → 2021-08-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/308)
+**2 messages** · 2021-08-16 → 2021-08-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/308)
 
 **Participants:** Willie Jones
 

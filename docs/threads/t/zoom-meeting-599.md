@@ -1,6 +1,6 @@
 # Zoom meeting
 
-**7 messages** · 2022-01-03 → 2022-06-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/599)
+**7 messages** · 2022-01-02 → 2022-06-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/599)
 
 **Participants:** Richard Burt, David Anderson, Adam Trionfo
 

@@ -1,6 +1,6 @@
 # Quick Reference for TS Pico
 
-**10 messages** · 2023-12-10 → 2023-12-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5181)
+**10 messages** · 2023-12-10 → 2023-12-11 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5181)
 
 **Participants:** Floppy Days Podcast - Randy Kindig, Ricardo Calcagno, qwertyfan2000, David Anderson, Willie Jones, Adam Trionfo
 

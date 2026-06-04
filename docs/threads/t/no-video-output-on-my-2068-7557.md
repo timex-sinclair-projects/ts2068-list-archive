@@ -1,6 +1,6 @@
 # No video output on my 2068.
 
-**3 messages** · 2025-01-20 → 2025-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7557)
+**3 messages** · 2025-01-20 → 2025-01-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7557)
 
 **Participants:** Christian Mann, David Anderson
 

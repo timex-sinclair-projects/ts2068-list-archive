@@ -1,6 +1,6 @@
 # Latest meeting now on YouTube
 
-**2 messages** · 2022-01-17 → 2022-01-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/662)
+**2 messages** · 2022-01-17 → 2022-01-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/662)
 
 **Participants:** David Anderson, Willie Jones
 

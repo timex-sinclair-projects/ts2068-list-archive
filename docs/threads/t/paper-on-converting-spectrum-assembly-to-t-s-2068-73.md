@@ -1,6 +1,6 @@
 # Paper on Converting Spectrum assembly to T/S 2068
 
-**3 messages** · 2021-06-02 → 2021-06-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/73)
+**3 messages** · 2021-06-01 → 2021-06-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/73)
 
 **Participants:** Timothy Swenson, David Anderson, Luis Alberto D'Ardis
 

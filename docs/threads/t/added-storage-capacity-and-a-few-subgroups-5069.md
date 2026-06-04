@@ -1,6 +1,6 @@
 # Added storage capacity and a few subgroups
 
-**6 messages** · 2023-12-02 → 2023-12-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5069)
+**6 messages** · 2023-12-01 → 2023-12-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5069)
 
 **Participants:** David Ellis, David Anderson, Adam Trionfo
 

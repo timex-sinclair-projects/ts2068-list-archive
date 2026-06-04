@@ -1,6 +1,6 @@
 # VCF SoCal
 
-**11 messages** · 2024-01-11 → 2024-02-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5587)
+**11 messages** · 2024-01-11 → 2024-02-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5587)
 
 **Participants:** Ryan Gray, Floppy Days Podcast - Randy Kindig, Carl Miles, Bruno Florindo, Adam Trionfo
 

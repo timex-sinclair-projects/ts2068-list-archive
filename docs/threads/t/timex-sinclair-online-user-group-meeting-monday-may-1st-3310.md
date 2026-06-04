@@ -1,6 +1,6 @@
 # Timex Sinclair Online User Group Meeting Monday, May 1st
 
-**2 messages** · 2023-04-25 → 2023-05-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3310)
+**2 messages** · 2023-04-24 → 2023-05-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3310)
 
 **Participants:** David Anderson, Michael A. Druckenmiller Sr
 

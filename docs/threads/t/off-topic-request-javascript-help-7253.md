@@ -1,6 +1,6 @@
 # Off-topic request: JavaScript help?
 
-**2 messages** · 2024-10-25 → 2024-10-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7253)
+**2 messages** · 2024-10-24 → 2024-10-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7253)
 
 **Participants:** David Anderson, Mark Scheck
 

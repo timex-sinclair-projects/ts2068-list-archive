@@ -1,6 +1,6 @@
 # New proud TS2068 owner (and unable to load a program)
 
-**15 messages** · 2024-03-13 → 2024-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6328)
+**15 messages** · 2024-03-12 → 2024-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6328)
 
 **Participants:** Xundart, Jon, Ryan Gray, Jeremiah Stoddard, David Anderson, RichJ, Adam Trionfo, Carl Miles
 

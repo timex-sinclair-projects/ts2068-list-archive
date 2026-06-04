@@ -1,6 +1,6 @@
 # Christian's flaky 2068
 
-**2 messages** · 2025-01-02 → 2025-01-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7491)
+**2 messages** · 2025-01-01 → 2025-01-01 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7491)
 
 **Participants:** David Anderson, Christian Mann
 

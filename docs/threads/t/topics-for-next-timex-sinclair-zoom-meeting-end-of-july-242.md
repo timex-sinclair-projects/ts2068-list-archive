@@ -1,6 +1,6 @@
 # Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)
 
-**20 messages** · 2021-07-14 → 2021-07-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/242)
+**20 messages** · 2021-07-13 → 2021-07-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/242)
 
 **Participants:** Eduardo Fuentes, David Anderson, JEFFREY L BURRELL, Adam Trionfo, Richard Atkinson, Greg Bennett
 

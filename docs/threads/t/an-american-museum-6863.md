@@ -1,6 +1,6 @@
 # An American museum?
 
-**27 messages** · 2024-07-30 → 2024-08-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6863)
+**27 messages** · 2024-07-30 → 2024-08-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6863)
 
 **Participants:** David Anderson, Timothy Swenson, Paul Holmgren, Adam Trionfo, Ricardo Calcagno, Joao Diogo Ramos, Bruno Florindo, Jack Boatwright, Carlos M. Nunez, M.D., Floppy Days Podcast - Randy Kindig, Ryan Gray
 

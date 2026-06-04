@@ -1,6 +1,6 @@
 # Video Board Update
 
-**16 messages** · 2023-04-22 → 2023-05-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3253)
+**16 messages** · 2023-04-22 → 2023-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3253)
 
 **Participants:** JEFFREY L BURRELL, David Anderson, Adam Trionfo, Carl Miles
 

@@ -1,6 +1,6 @@
 # Timex Timeline
 
-**3 messages** · 2023-11-18 → 2023-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4868)
+**3 messages** · 2023-11-17 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4868)
 
 **Participants:** Ryan Gray, Timothy Swenson, David Anderson
 

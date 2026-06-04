@@ -1,6 +1,6 @@
 # Some brochures and other nifty stuff
 
-**4 messages** · 2023-02-21 → 2023-02-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2846)
+**4 messages** · 2023-02-20 → 2023-02-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2846)
 
 **Participants:** David Anderson, Adam Trionfo
 

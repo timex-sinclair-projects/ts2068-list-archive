@@ -1,6 +1,6 @@
 # Bruno checking in
 
-**2 messages** · 2022-03-22 → 2022-03-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1087)
+**2 messages** · 2022-03-21 → 2022-03-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1087)
 
 **Participants:** zxspectrum128, Adam Trionfo
 

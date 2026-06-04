@@ -1,6 +1,6 @@
 # Cartridge Board with Zif Socket
 
-**3 messages** · 2022-02-15 → 2022-02-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/769)
+**3 messages** · 2022-02-15 → 2022-02-15 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/769)
 
 **Participants:** Willie Jones, David Anderson, Adam Trionfo
 

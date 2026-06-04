@@ -1,6 +1,6 @@
 # A plethora of programs
 
-**30 messages** · 2023-05-08 → 2023-05-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3424)
+**30 messages** · 2023-05-08 → 2023-05-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3424)
 
 **Participants:** Adam Trionfo, David Anderson, exile_in_paradise, Greg Bennett, Ryan Gray
 

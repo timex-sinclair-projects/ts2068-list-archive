@@ -1,6 +1,6 @@
 # Timex Sinclair 2020 replacement belts
 
-**3 messages** · 2024-07-21 → 2024-07-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6813)
+**3 messages** · 2024-07-21 → 2024-07-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6813)
 
 **Participants:** Patrick Leclerc, David Anderson
 

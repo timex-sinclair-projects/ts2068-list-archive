@@ -1,6 +1,6 @@
 # ZMakeBAS bug?
 
-**4 messages** · 2022-10-04 → 2022-10-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2083)
+**4 messages** · 2022-10-03 → 2022-10-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2083)
 
 **Participants:** Ryan Gray, Tim H, Adam Trionfo
 

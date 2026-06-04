@@ -1,6 +1,6 @@
 # zx81 assemblers software ts2068 ie Berch, ZXAS, ZX assembler and disassembler
 
-**5 messages** · 2025-11-20 → 2025-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8756)
+**5 messages** · 2025-11-19 → 2025-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8756)
 
 **Participants:** larry lorenson, SuperMikeNJ, T2
 

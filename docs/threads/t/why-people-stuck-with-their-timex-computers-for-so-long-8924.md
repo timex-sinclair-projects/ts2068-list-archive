@@ -1,6 +1,6 @@
 # Why people stuck with their Timex computers for so long
 
-**23 messages** · 2026-01-07 → 2026-01-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8924)
+**23 messages** · 2026-01-07 → 2026-01-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8924)
 
 **Participants:** Adam Trionfo, David Anderson, Timothy Swenson, Richard Rowland, Chris Nystrom, Ricardo Calcagno, SuperMikeNJ, Ryan Gray, John Southern, Jay Carlson
 

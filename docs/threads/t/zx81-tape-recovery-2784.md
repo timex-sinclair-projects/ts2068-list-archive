@@ -1,6 +1,6 @@
 # zx81 tape recovery
 
-**23 messages** · 2023-02-01 → 2024-07-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2784)
+**23 messages** · 2023-02-01 → 2024-07-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2784)
 
 **Participants:** larry lorenson, Joe VandeZande, David Anderson, Russ Perry Jr, Ryan Gray, Ricardo Calcagno, Tim H
 

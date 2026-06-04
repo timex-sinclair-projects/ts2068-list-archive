@@ -1,6 +1,6 @@
 # 3” disks to borrow?
 
-**9 messages** · 2021-12-12 → 2021-12-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/547)
+**9 messages** · 2021-12-12 → 2021-12-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/547)
 
 **Participants:** Neil C., David Anderson, Edward Solly, Senen Rački
 

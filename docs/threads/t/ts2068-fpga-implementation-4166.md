@@ -1,6 +1,6 @@
 # TS2068 FPGA implementation
 
-**5 messages** · 2023-08-16 → 2023-08-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4166)
+**5 messages** · 2023-08-15 → 2023-08-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4166)
 
 **Participants:** Phoebus R. Dokos, JEFFREY L BURRELL
 

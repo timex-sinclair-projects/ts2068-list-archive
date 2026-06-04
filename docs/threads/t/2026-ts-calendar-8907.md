@@ -1,6 +1,6 @@
 # 2026 TS Calendar
 
-**6 messages** · 2026-01-07 → 2026-01-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8907)
+**6 messages** · 2026-01-06 → 2026-01-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8907)
 
 **Participants:** Ryan Gray, Floppy Days Podcast - Randy Kindig, Adam Trionfo, David Anderson, Ricardo Calcagno
 

@@ -1,6 +1,6 @@
 # ZX81 BYTE BACK BB-1 INTERFACE AT EBAY
 
-**2 messages** · 2023-09-03 → 2023-09-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4244)
+**2 messages** · 2023-09-02 → 2023-09-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4244)
 
 **Participants:** Luis Alberto D'Ardis, Eduardo Fuentes
 

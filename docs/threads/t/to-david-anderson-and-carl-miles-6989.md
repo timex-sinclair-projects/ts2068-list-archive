@@ -1,6 +1,6 @@
 # To David Anderson and Carl Miles.
 
-**4 messages** · 2024-09-06 → 2024-09-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6989)
+**4 messages** · 2024-09-05 → 2024-09-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6989)
 
 **Participants:** RichJ, Carl Miles, David Anderson
 

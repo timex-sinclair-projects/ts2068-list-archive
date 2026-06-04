@@ -1,6 +1,6 @@
 # Help generate questions for Scott McCourt
 
-**5 messages** · 2023-01-05 → 2023-01-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2618)
+**5 messages** · 2023-01-05 → 2023-01-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2618)
 
 **Participants:** David Anderson, Adam Trionfo, Gustavo pane
 

@@ -1,6 +1,6 @@
 # tzxduino tape player emulator
 
-**7 messages** · 2026-03-21 → 2026-04-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9105)
+**7 messages** · 2026-03-21 → 2026-04-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9105)
 
 **Participants:** Scott Baker, David Anderson, qwertyfan2000
 

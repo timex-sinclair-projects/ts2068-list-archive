@@ -1,6 +1,6 @@
 # Stay-at-home = more time with old computers?
 
-**4 messages** · 2020-03-24 → 2020-03-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4)
+**4 messages** · 2020-03-23 → 2020-03-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4)
 
 **Participants:** Adam Trionfo, David Ellis, David Anderson
 

@@ -1,6 +1,6 @@
 # Uploading Video Files to TS2068 File Area?
 
-**8 messages** · 2024-12-12 → 2024-12-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7436)
+**8 messages** · 2024-12-12 → 2024-12-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7436)
 
 **Participants:** Adam Trionfo, David Anderson, David Ellis
 

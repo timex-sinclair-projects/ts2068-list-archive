@@ -1,6 +1,6 @@
 # TS-1500 unknown port
 
-**7 messages** · 2023-11-17 → 2023-11-19 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4861)
+**7 messages** · 2023-11-17 → 2023-11-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4861)
 
 **Participants:** François Lanciault, Carl Miles, andy
 

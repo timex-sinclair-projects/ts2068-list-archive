@@ -1,6 +1,6 @@
 # BB-1 Control Module
 
-**6 messages** · 2024-02-22 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6143)
+**6 messages** · 2024-02-21 → 2024-02-22 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6143)
 
 **Participants:** andy, Carl Miles, Bruno Florindo, Eduardo Fuentes
 

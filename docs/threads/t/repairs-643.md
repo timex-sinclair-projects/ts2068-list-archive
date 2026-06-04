@@ -1,6 +1,6 @@
 # Repairs
 
-**11 messages** · 2022-01-12 → 2022-01-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/643)
+**11 messages** · 2022-01-12 → 2022-01-12 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/643)
 
 **Participants:** Richard Burt, Carl Miles, exile_in_paradise, Louis Florit, Brett Hallen, David Anderson
 

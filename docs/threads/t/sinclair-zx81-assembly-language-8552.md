@@ -1,6 +1,6 @@
 # Sinclair ZX81 Assembly Language
 
-**6 messages** · 2025-09-29 → 2025-10-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8552)
+**6 messages** · 2025-09-28 → 2025-10-10 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8552)
 
 **Participants:** John Mobley, Timothy Swenson, Willie Jones
 

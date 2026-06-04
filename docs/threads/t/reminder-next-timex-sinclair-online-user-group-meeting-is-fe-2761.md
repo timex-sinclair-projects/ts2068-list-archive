@@ -1,6 +1,6 @@
 # Reminder: Next Timex/Sinclair Online User Group Meeting is Feb 6
 
-**2 messages** · 2023-01-29 → 2023-02-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2761)
+**2 messages** · 2023-01-29 → 2023-02-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2761)
 
 **Participants:** David Anderson, Adam Trionfo
 

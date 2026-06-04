@@ -1,6 +1,6 @@
 # ZX81 utilities
 
-**3 messages** · 2023-02-06 → 2023-02-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2800)
+**3 messages** · 2023-02-06 → 2023-02-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2800)
 
 **Participants:** Ryan Gray, Adam Trionfo, antonio_cpv
 

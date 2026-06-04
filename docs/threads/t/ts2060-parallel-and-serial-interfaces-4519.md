@@ -1,6 +1,6 @@
 # TS2060 parallel and serial interfaces
 
-**29 messages** · 2023-10-24 → 2023-10-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4519)
+**29 messages** · 2023-10-24 → 2023-10-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4519)
 
 **Participants:** David Anderson, Michael A. Druckenmiller Sr, Adam Trionfo, Carl Miles, Gustavo pane, Ryan Gray, Mark Scheck, JEFFREY L BURRELL, jramos, Joao Diogo Ramos, Paul Holmgren, mark, Mark Martin
 

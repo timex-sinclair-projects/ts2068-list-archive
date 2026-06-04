@@ -1,6 +1,6 @@
 # Blank Cassette Tapes used by Jacob Bullock
 
-**1 messages** · 2022-03-14 → 2022-03-14 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1014)
+**1 messages** · 2022-03-13 → 2022-03-13 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/1014)
 
 **Participants:** Adam Trionfo
 

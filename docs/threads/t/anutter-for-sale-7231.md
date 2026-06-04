@@ -1,6 +1,6 @@
 # anutter 'For Sale'
 
-**3 messages** · 2024-10-17 → 2024-10-18 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7231)
+**3 messages** · 2024-10-17 → 2024-10-17 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7231)
 
 **Participants:** Paul Holmgren, David Anderson
 

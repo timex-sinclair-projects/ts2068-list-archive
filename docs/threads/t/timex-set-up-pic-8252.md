@@ -1,6 +1,6 @@
 # Timex set up pic
 
-**6 messages** · 2025-06-24 → 2025-06-25 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8252)
+**6 messages** · 2025-06-24 → 2025-06-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/8252)
 
 **Participants:** Paul Anderson, Louis Florit, Bruno Florindo, Floppy Days Podcast - Randy Kindig, Ryan Gray
 

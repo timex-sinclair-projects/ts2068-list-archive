@@ -1,6 +1,6 @@
 # On Typing In BASIC Games; was: 64 Column BASIC routines - TAP format - Update 1 - Text-To-Speech to aid in BASIC type-in program verification
 
-**12 messages** · 2022-12-07 → 2022-12-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2416)
+**12 messages** · 2022-12-06 → 2022-12-08 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/2416)
 
 **Participants:** David Anderson, qwertyfan2000, Mark Scheck, Adam Trionfo
 

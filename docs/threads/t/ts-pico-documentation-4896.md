@@ -1,6 +1,6 @@
 # TS Pico documentation
 
-**10 messages** · 2023-11-20 → 2023-11-21 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4896)
+**10 messages** · 2023-11-20 → 2023-11-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/4896)
 
 **Participants:** David Anderson, Floppy Days Podcast - Randy Kindig, Ryan Gray, Adam Trionfo, Bobby Avi, ***
 

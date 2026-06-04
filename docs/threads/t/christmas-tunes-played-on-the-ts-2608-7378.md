@@ -1,6 +1,6 @@
 # Christmas tunes played on the TS 2608
 
-**17 messages** · 2024-12-03 → 2024-12-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7378)
+**17 messages** · 2024-12-03 → 2024-12-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/7378)
 
 **Participants:** Adam Trionfo, David Anderson, Ryan Gray, Carl Miles, ***
 

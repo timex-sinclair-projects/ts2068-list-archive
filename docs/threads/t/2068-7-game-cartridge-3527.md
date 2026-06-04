@@ -1,6 +1,6 @@
 # 2068 7 Game Cartridge
 
-**3 messages** · 2023-05-16 → 2023-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3527)
+**3 messages** · 2023-05-15 → 2023-05-16 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3527)
 
 **Participants:** Willie Jones, David Anderson
 

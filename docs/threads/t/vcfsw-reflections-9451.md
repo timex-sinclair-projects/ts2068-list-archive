@@ -1,6 +1,6 @@
 # VCFSW reflections
 
-**5 messages** · 2026-06-01 → 2026-06-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9451)
+**5 messages** · 2026-06-01 → 2026-06-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9451)
 
 **Participants:** Floppy Days Podcast - Randy Kindig, qwertyfan2000, Don Crawford, David Anderson
 

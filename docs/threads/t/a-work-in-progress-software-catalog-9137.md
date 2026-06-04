@@ -1,6 +1,6 @@
 # A work in progress software catalog
 
-**15 messages** · 2026-03-29 → 2026-04-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9137)
+**15 messages** · 2026-03-28 → 2026-04-04 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9137)
 
 **Participants:** David Anderson, Adam Trionfo, Ryan Gray, Timothy Swenson, qwertyfan2000, Jon
 

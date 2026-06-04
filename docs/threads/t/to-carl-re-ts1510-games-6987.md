@@ -1,6 +1,6 @@
 # To Carl re: TS1510 games
 
-**10 messages** · 2024-09-02 → 2024-09-27 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6987)
+**10 messages** · 2024-09-01 → 2024-09-26 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6987)
 
 **Participants:** Ryan Gray, RichJ, David Anderson, Carl Miles, Adam Trionfo, andy
 

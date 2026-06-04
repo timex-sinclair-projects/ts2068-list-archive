@@ -1,6 +1,6 @@
 # Did something stupid with TS2068 Extender and Twister/ROM/HDMI card
 
-**3 messages** · 2024-02-09 → 2024-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5959)
+**3 messages** · 2024-02-08 → 2024-02-09 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5959)
 
 **Participants:** Dennis.g.brown, David Anderson
 

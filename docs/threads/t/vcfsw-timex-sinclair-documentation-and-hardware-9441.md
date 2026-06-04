@@ -1,6 +1,6 @@
 # VCFSW - Timex/Sinclair documentation and hardware
 
-**10 messages** · 2026-05-31 → 2026-06-03 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9441)
+**10 messages** · 2026-05-31 → 2026-06-02 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/9441)
 
 **Participants:** David Anderson, Floppy Days Podcast - Randy Kindig, Timothy Swenson, qwertyfan2000, Ryan Gray, Joe VandeZande
 

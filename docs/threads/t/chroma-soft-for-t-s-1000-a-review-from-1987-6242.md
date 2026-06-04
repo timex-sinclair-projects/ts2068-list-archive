@@ -1,6 +1,6 @@
 # "Chroma Soft" for T/S 1000: A Review from 1987
 
-**9 messages** · 2024-03-06 → 2024-03-07 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6242)
+**9 messages** · 2024-03-05 → 2024-03-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/6242)
 
 **Participants:** Adam Trionfo, Paul Holmgren, Carl Miles, Russ Perry Jr
 

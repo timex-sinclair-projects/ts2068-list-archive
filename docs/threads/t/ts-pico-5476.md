@@ -1,6 +1,6 @@
 # TS-Pico
 
-**6 messages** · 2024-01-04 → 2024-01-06 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5476)
+**6 messages** · 2024-01-04 → 2024-01-05 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/5476)
 
 **Participants:** Ricardo Calcagno, Richard Burt, David Ellis, David Anderson, François Lanciault
 
