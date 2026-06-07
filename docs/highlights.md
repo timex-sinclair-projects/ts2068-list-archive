@@ -99,6 +99,7 @@ Threads flagged as having high long-term reference value — the technical solut
 - [PCB files for the Twister Project](threads/t/pcb-files-for-the-twister-project-1003346.md) ([#1003346](https://archive.org/details/ts2068messages)) — PCB files released for the Twister expansion board project.
 - [Twister boards (update)](threads/t/twister-boards-update-1002662.md) ([#1002662](https://archive.org/details/ts2068messages)) — Progress update on the Twister expansion-board project for the TS2068.
 - [Program Preservation: was; Re: Awesome TS 2068 Music!‏](threads/t/program-preservation-was-re-awesome-ts-2068-music-1001432.md) ([#1001432](https://archive.org/details/ts2068messages)) — Program-preservation discussion sparked by the music thread, with a Frogger sub-question.
+- [Modified Openspand - Sneek Peak](threads/t/modified-openspand-sneek-peak-9471.md) ([#9471](https://ts2068.groups.io/g/main/message/9471)) — Sneak peek of a modified Openspand expansion board project for the TS2068.
 - [Defective 2068](threads/t/defective-2068-9431.md) ([#9431](https://ts2068.groups.io/g/main/message/9431)) — Step-by-step isolating a short and bad 4416 RAM on a 2068.
 - [TS2068 Emulator Recommendations?](threads/t/ts2068-emulator-recommendations-1000716.md) ([#1000716](https://archive.org/details/ts2068messages)) — Recommendations for TS2068 emulators.
 - [TS 2068 Schematic](threads/t/ts-2068-schematic-6624.md) ([#6624](https://ts2068.groups.io/g/main/message/6624)) — Scanned TS2068 blueprint schematic uploaded to archive.org
@@ -117,6 +118,7 @@ Threads flagged as having high long-term reference value — the technical solut
 - [New Timex-native AY demo - now with the TS2068 unique MULTICOLOR videomode](threads/t/new-timex-native-ay-demo-now-with-the-ts2068-unique-multicol-1211.md) ([#1211](https://ts2068.groups.io/g/main/message/1211)) — New Timex-native AY demo using TS2068 unique multicolor mode
 - [DivMMC on TS2068](threads/t/divmmc-on-ts2068-1003602.md) ([#1003602](https://archive.org/details/ts2068messages)) — Using a DivMMC SD-card interface on the TS2068.
 - [TS2068 expansion port and cartridge port pinout diagrams?](threads/t/ts2068-expansion-port-and-cartridge-port-pinout-diagrams-1003450.md) ([#1003450](https://archive.org/details/ts2068messages)) — Looking for TS2068 expansion-port and cartridge-port pinout diagrams.
+- Bad L2 ([#9475](https://ts2068.groups.io/g/main/message/9475)) — Identifying L2 as a 220uH 3A toroid choke smoothing pulses from the 78S40-driven 2068 PSU; often missing in repairs.
 - No plus 5 volts ([#9435](https://ts2068.groups.io/g/main/message/9435)) — Detailed TS2068 power-supply voltage diagnostic procedure.
 - Production improved ([#9236](https://ts2068.groups.io/g/main/message/9236)) — Insider account of Timex factory board testing and assembly process
 - A "behind the scenes" view of TS 2068 development ([#8796](https://ts2068.groups.io/g/main/message/8796)) — Lon Hildreth's TS2068 development time capsule digitized; behind-scenes history
@@ -572,12 +574,12 @@ Threads flagged as having high long-term reference value — the technical solut
 - [Testing TS2068 Cartridge with PicoROM-28](threads/t/testing-ts2068-cartridge-with-picorom-28-9198.md) ([#9198](https://ts2068.groups.io/g/main/message/9198)) — Testing TS2068 cartridge with PicoROM-28 RP2040-based EPROM emulator.
 - [TS-Pico helper](threads/t/ts-pico-helper-6512.md) ([#6512](https://ts2068.groups.io/g/main/message/6512)) — TS-Pico helper BASIC program simplifying command entry
 - [TS Pico and diagnostics ROM/DCK](threads/t/ts-pico-and-diagnostics-rom-dck-5321.md) ([#5321](https://ts2068.groups.io/g/main/message/5321)) — Videos of TS-Pico diagnostics ROM/DCK running keyboard and memory tests
+- Sucessful replacement of AY-3-8912 with AY-3-8912A ([#3325](https://ts2068.groups.io/g/main/message/3325)) — Replacing defective AY-3-8912 with AY-3-8912A in TS-Pico project
 - Proposal for AU (Golden) commands ([#6975](https://ts2068.groups.io/g/main/message/6975)) — Preliminary definitions for TS-Pico Golden (AU) command/ROM routines.
 - [One more TS1000 Hi Res Game](threads/t/one-more-ts1000-hi-res-game-9378.md) ([#9378](https://ts2068.groups.io/g/main/message/9378)) — Released Zoust, a 16K hi-res ZX81/TS1000 Joust homage.
 - zx-wespi ([#2774](https://ts2068.groups.io/g/main/message/2774)) — zx-wespi device for loading/running .P files on real ZX81, design notes
 - Using the divMMC to LOAD/SAVE a BASIC Program ([#675](https://ts2068.groups.io/g/main/message/675)) — How to LOAD/SAVE BASIC programs using divMMC without the menu
 - Micropython versions and TS-Pico ([#7354](https://ts2068.groups.io/g/main/message/7354)) — MicroPython version incompatibility breaking TS-Pico script after v1.20
-- Sucessful replacement of AY-3-8912 with AY-3-8912A ([#3325](https://ts2068.groups.io/g/main/message/3325)) — Replacing defective AY-3-8912 with AY-3-8912A in TS-Pico project
 
 ## Video & Hardware Mods
 
@@ -595,8 +597,8 @@ Threads flagged as having high long-term reference value — the technical solut
 - [My New 2068 Toys/RGB Monitor Adapter Works - Hooray!](threads/t/my-new-2068-toys-rgb-monitor-adapter-works-hooray-530.md) ([#530](https://ts2068.groups.io/g/main/message/530)) — David's RGB monitor adapter works; long thread on HDMI conversion, capture-device sync issues and RF background.
 - [Switchable Timex Sinclair 2068 ROM modification](threads/t/switchable-timex-sinclair-2068-rom-modification-1003483.md) ([#1003483](https://archive.org/details/ts2068messages)) — Switchable Spectrum-ROM mod for the TS2068, drifting into S-video and Spectranet.
 - [Video Blurry; was: TS 2068 - Sound/Hissing Problem](threads/t/video-blurry-was-ts-2068-sound-hissing-problem-1001405.md) ([#1001405](https://archive.org/details/ts2068messages)) — Sound-hissing diagnosis drifts into video-blurry repair and a definitive TS2068 video fix.
-- [Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)](threads/t/topics-for-next-timex-sinclair-zoom-meeting-end-of-july-242.md) ([#242](https://ts2068.groups.io/g/main/message/242)) — Zoom-meeting topic call became a detailed 2068 RGB/bright-signal video-out engineering project
 - [Inspired to Play the 2068](threads/t/inspired-to-play-the-2068-1003902.md) ([#1003902](https://archive.org/details/ts2068messages)) — Playing the 2068 leads to a Terra Cresta translation attempt and color-adjustment tips.
+- [Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)](threads/t/topics-for-next-timex-sinclair-zoom-meeting-end-of-july-242.md) ([#242](https://ts2068.groups.io/g/main/message/242)) — Zoom-meeting topic call became a detailed 2068 RGB/bright-signal video-out engineering project
 - [Twister w/ ROM](threads/t/twister-w-rom-1003604.md) ([#1003604](https://archive.org/details/ts2068messages)) — Twister ROM cartridge thread drifts into S-video output mod and a newcomer question.
 - [Interesting announcements from last night’s Load ZX Museum livestream](threads/t/interesting-announcements-from-last-night-s-load-zx-museum-l-4623.md) ([#4623](https://ts2068.groups.io/g/main/message/4623)) — Load ZX Museum livestream announces Alvaro Lopes' drop-in CPLD SCLD replacement for TC2068
 - [YUV to RGB conversion PCB from David...](threads/t/yuv-to-rgb-conversion-pcb-from-david-5594.md) ([#5594](https://ts2068.groups.io/g/main/message/5594)) — Finishing and testing a YUV-to-RGB converter PCB for TS2068; brief Zoom meeting scheduling aside.
@@ -721,6 +723,8 @@ Threads flagged as having high long-term reference value — the technical solut
 - [2068 power](threads/t/2068-power-8551.md) ([#8551](https://ts2068.groups.io/g/main/message/8551)) — Detailed troubleshooting steps for diagnosing a dead/no-power TS2068 board
 - [TS Pico and diagnostics ROM/DCK](threads/t/ts-pico-and-diagnostics-rom-dck-5321.md) ([#5321](https://ts2068.groups.io/g/main/message/5321)) — Videos of TS-Pico diagnostics ROM/DCK running keyboard and memory tests
 - [Mahjongg ZX81+38 clone "NO DELETE" fix!](threads/t/mahjongg-zx81-38-clone-no-delete-fix-7135.md) ([#7135](https://ts2068.groups.io/g/main/message/7135)) — Fix for ZX81+38 clone NO DELETE fault via keyboard pull-up resistor correction
+- Sucessful replacement of AY-3-8912 with AY-3-8912A ([#3325](https://ts2068.groups.io/g/main/message/3325)) — Replacing defective AY-3-8912 with AY-3-8912A in TS-Pico project
+- Bad L2 ([#9475](https://ts2068.groups.io/g/main/message/9475)) — Identifying L2 as a 220uH 3A toroid choke smoothing pulses from the 78S40-driven 2068 PSU; often missing in repairs.
 - No plus 5 volts ([#9435](https://ts2068.groups.io/g/main/message/9435)) — Detailed TS2068 power-supply voltage diagnostic procedure.
 - Production improved ([#9236](https://ts2068.groups.io/g/main/message/9236)) — Insider account of Timex factory board testing and assembly process
 - PCB repair soldering/unsoldering techniques ([#5998](https://ts2068.groups.io/g/main/message/5998)) — Expert PCB desoldering/repair techniques to avoid damaging traces and ICs.
@@ -728,7 +732,6 @@ Threads flagged as having high long-term reference value — the technical solut
 - 15 volt PS for TS2068 ([#1389](https://ts2068.groups.io/g/main/message/1389)) — Finding a suitable tip-negative 15V power supply with polarity changer for TS2068
 - Horizontal bars display on power up ([#579](https://ts2068.groups.io/g/main/message/579)) — Horizontal bars diagnosis: bus held improperly by I/O interface logic
 - update regarding ZX81+38 problems ([#7175](https://ts2068.groups.io/g/main/message/7175)) — Fixing ZX81+38 clone build with schematic errors, RP1 resistor pack correction
-- Sucessful replacement of AY-3-8912 with AY-3-8912A ([#3325](https://ts2068.groups.io/g/main/message/3325)) — Replacing defective AY-3-8912 with AY-3-8912A in TS-Pico project
 
 ### [Hardware projects & new boards](topics/hardware-projects.md)
 
@@ -830,6 +833,7 @@ Threads flagged as having high long-term reference value — the technical solut
 - [Pinout of Oliger expansion board](threads/t/pinout-of-oliger-expansion-board-583.md) ([#583](https://ts2068.groups.io/g/main/message/583)) — Checking Oliger expansion slot wiring against a new experimenter's bus board
 - [ZX81/TS1000/TS1500 System ROM Replacement Cartridge and Interface PCB running SP](threads/t/zx81-ts1000-ts1500-system-rom-replacement-cartridge-and-inte-7465.md) ([#7465](https://ts2068.groups.io/g/main/message/7465)) — ZX81/TS1000 ROM replacement cartridge and interface PCB running SPonZY
 - [New Replacement Faceplates / Keyboard Overlays](threads/t/new-replacement-faceplates-keyboard-overlays-1004041.md) ([#1004041](https://archive.org/details/ts2068messages)) — New replacement faceplates and keyboard overlays being produced for the TS2068.
+- [Modified Openspand - Sneek Peak](threads/t/modified-openspand-sneek-peak-9471.md) ([#9471](https://ts2068.groups.io/g/main/message/9471)) — Sneak peek of a modified Openspand expansion board project for the TS2068.
 - [TS1500 cost reduction version Diagram](threads/t/ts1500-cost-reduction-version-diagram-9393.md) ([#9393](https://ts2068.groups.io/g/main/message/9393)) — Schematic for the TS1500 cost-reduced version from Timex Portugal.
 - [ZX81+38 clones](threads/t/zx81-38-clones-6757.md) ([#6757](https://ts2068.groups.io/g/main/message/6757)) — Debugging ZX81+38 clone wiring of 27C256 ROM chip-select shorts
 - [TC 2068 no bright black mod](threads/t/tc-2068-no-bright-black-mod-6721.md) ([#6721](https://ts2068.groups.io/g/main/message/6721)) — TC2068 NoBRIGHT Black video mod PCBWay project, possible TS2068 use
@@ -877,8 +881,8 @@ Threads flagged as having high long-term reference value — the technical solut
 - [Obstacle Run](threads/t/obstacle-run-788.md) ([#788](https://ts2068.groups.io/g/main/message/788)) — David's zmakebas type-in of Warren Fricke's Obstacle Run, with PEEK/movement bug fixes, drifts into Dane Stegman history
 - [QuickFont](threads/t/quickfont-1590.md) ([#1590](https://ts2068.groups.io/g/main/message/1590)) — Ryan develops and iterates QuickFont 2068 font editor in BASIC, adding machine code through v2.4.
 - [A work in progress software catalog](threads/t/a-work-in-progress-software-catalog-9137.md) ([#9137](https://ts2068.groups.io/g/main/message/9137)) — Building a software catalog with Claude-generated BASIC descriptions and screenshots for the website.
-- [Sinclair BASICs: DEF FN, Beginner](threads/t/sinclair-basics-def-fn-beginner-8093.md) ([#8093](https://ts2068.groups.io/g/main/message/8093)) — DEF FN beginner tutorial that gets hijacked by a for-sale TS software list
 - [Creating a work space for Machine Code in a Basic Line](threads/t/creating-a-work-space-for-machine-code-in-a-basic-line-3301.md) ([#3301](https://ts2068.groups.io/g/main/message/3301)) — Creating a workspace to POKE machine code into BASIC lines, documented
+- [Sinclair BASICs: DEF FN, Beginner](threads/t/sinclair-basics-def-fn-beginner-8093.md) ([#8093](https://ts2068.groups.io/g/main/message/8093)) — DEF FN beginner tutorial that gets hijacked by a for-sale TS software list
 - [T/S 1000 and T/S 2068 - How Compatible?](threads/t/t-s-1000-and-t-s-2068-how-compatible-2707.md) ([#2707](https://ts2068.groups.io/g/main/message/2707)) — TS1000 vs TS2068 BASIC compatibility, conversion tools like Firstloder, and quick-reference cards
 - [Five more detailed questions about creating a TS2068 AROS cartridge image](threads/t/five-more-detailed-questions-about-creating-a-ts2068-aros-ca-1797.md) ([#1797](https://ts2068.groups.io/g/main/message/1797)) — Detailed Q&A on building TS2068 AROS cartridge images with BASIC and Z80 code.
 - [Assembly Language Idea and Build Tools Example](threads/t/assembly-language-idea-and-build-tools-example-4429.md) ([#4429](https://ts2068.groups.io/g/main/message/4429)) — Assembly build-tool workflows: PASMO, hex2rem/hex2tap utilities, embedding code in BASIC REM
@@ -974,8 +978,8 @@ Threads flagged as having high long-term reference value — the technical solut
 - [Z80 Cross-Compiler for Spectrum/TS 2068?](threads/t/z80-cross-compiler-for-spectrum-ts-2068-1055.md) ([#1055](https://ts2068.groups.io/g/main/message/1055)) — Z80 cross-assemblers for 2068/Spectrum/ZX81: zmac, Pasmo, z88dk, TASM; assembly book recs.
 - [Help with Androids 2764 and EPROM cart; was Convert Dock File to BIN File?](threads/t/help-with-androids-2764-and-eprom-cart-was-convert-dock-file-593.md) ([#593](https://ts2068.groups.io/g/main/message/593)) — Converting Androids dock file to BIN and burning EPROM; detailed LROS/AROS header byte explanation.
 - [QuickFont](threads/t/quickfont-1590.md) ([#1590](https://ts2068.groups.io/g/main/message/1590)) — Ryan develops and iterates QuickFont 2068 font editor in BASIC, adding machine code through v2.4.
-- [Z80 TS2068 Emulator Overflow & Half Carry Flags](threads/t/z80-ts2068-emulator-overflow-half-carry-flags-2881.md) ([#2881](https://ts2068.groups.io/g/main/message/2881)) — Z80 overflow/half-carry flag help for a C# emulator, ending with Aerco cartridge board scans
 - [Creating a work space for Machine Code in a Basic Line](threads/t/creating-a-work-space-for-machine-code-in-a-basic-line-3301.md) ([#3301](https://ts2068.groups.io/g/main/message/3301)) — Creating a workspace to POKE machine code into BASIC lines, documented
+- [Z80 TS2068 Emulator Overflow & Half Carry Flags](threads/t/z80-ts2068-emulator-overflow-half-carry-flags-2881.md) ([#2881](https://ts2068.groups.io/g/main/message/2881)) — Z80 overflow/half-carry flag help for a C# emulator, ending with Aerco cartridge board scans
 - [That "Dragon Warrier-Looking" Game](threads/t/that-dragon-warrier-looking-game-6243.md) ([#6243](https://ts2068.groups.io/g/main/message/6243)) — Identifying a Dragon Warrior-style RPG being written in Z80 assembly as a learning project; book recommendations.
 - [Five more detailed questions about creating a TS2068 AROS cartridge image](threads/t/five-more-detailed-questions-about-creating-a-ts2068-aros-ca-1797.md) ([#1797](https://ts2068.groups.io/g/main/message/1797)) — Detailed Q&A on building TS2068 AROS cartridge images with BASIC and Z80 code.
 - [TS 2068 ROM Disassembly book](threads/t/ts-2068-rom-disassembly-book-1422.md) ([#1422](https://ts2068.groups.io/g/main/message/1422)) — David's TS2068 ROM disassembly book; Burrell reformats home ROM/EXROM to reassemble byte-for-byte, bank-switching notes.
@@ -1063,8 +1067,8 @@ Threads flagged as having high long-term reference value — the technical solut
 - [Elite?](threads/t/elite-876.md) ([#876](https://ts2068.groups.io/g/main/message/876)) — Long saga getting Elite running on TS2068 in Spectrum mode; LensLock protection and Goat Soup generator
 - [That Guide to Games book and a new fun toy](threads/t/that-guide-to-games-book-and-a-new-fun-toy-9261.md) ([#9261](https://ts2068.groups.io/g/main/message/9261)) — Shaun McClure's TS1000/1500 games book chat drifts into developing the PixelPaste/Retro Pixel image converter app.
 - [TS2068 Music Maker; was: Thank you, Tim Swenson!](threads/t/ts2068-music-maker-was-thank-you-tim-swenson-736.md) ([#736](https://ts2068.groups.io/g/main/message/736)) — zmakebas ASCII-to-Sinclair BASIC conversion of Music Maker drifts into OCR tests and a ZX81 Wordle game
-- [Core War](threads/t/core-war-3900.md) ([#3900](https://ts2068.groups.io/g/main/message/3900)) — Website-update note becomes a full Core War (Redcode) port to the TS2068
 - [Inspired to Play the 2068](threads/t/inspired-to-play-the-2068-1003902.md) ([#1003902](https://archive.org/details/ts2068messages)) — Playing the 2068 leads to a Terra Cresta translation attempt and color-adjustment tips.
+- [Core War](threads/t/core-war-3900.md) ([#3900](https://ts2068.groups.io/g/main/message/3900)) — Website-update note becomes a full Core War (Redcode) port to the TS2068
 - [Twister w/ ROM](threads/t/twister-w-rom-1003604.md) ([#1003604](https://archive.org/details/ts2068messages)) — Twister ROM cartridge thread drifts into S-video output mod and a newcomer question.
 - [Obstacle Run](threads/t/obstacle-run-788.md) ([#788](https://ts2068.groups.io/g/main/message/788)) — David's zmakebas type-in of Warren Fricke's Obstacle Run, with PEEK/movement bug fixes, drifts into Dane Stegman history
 - [A work in progress software catalog](threads/t/a-work-in-progress-software-catalog-9137.md) ([#9137](https://ts2068.groups.io/g/main/message/9137)) — Building a software catalog with Claude-generated BASIC descriptions and screenshots for the website.

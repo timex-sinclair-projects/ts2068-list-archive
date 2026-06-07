@@ -76,9 +76,9 @@ What most clearly separates the recent era is that eBay finds now routinely beco
 | [VCFSW - Timex/Sinclair documentation and hardware](../threads/t/vcfsw-timex-sinclair-documentation-and-hardware-9441.md) | [10 💬](https://ts2068.groups.io/g/main/message/9441) | 2026-06-02 | David Anderson |
 | [Wanted: SINCLAIR ZX SPECTRUM BASIC Programming, By Steven Vickers](../threads/t/wanted-sinclair-zx-spectrum-basic-programming-by-steven-vick-8765.md) | [9 💬](https://ts2068.groups.io/g/main/message/8765) | 2025-11-26 | Adam Trionfo |
 | [Byte-Back Keyboard / Zebra Keyboard](../threads/t/byte-back-keyboard-zebra-keyboard-4416.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/4416) | 2025-06-01 | Mitchell Sharkey |
-| [Ebay auction](../threads/t/ebay-auction-1000011.md) | [9 💬](https://archive.org/details/ts2068messages) | 2002-09-14 | Louis Florit |
 | [Interesting EBay auction](../threads/t/interesting-ebay-auction-1308.md) | [9 💬](https://ts2068.groups.io/g/main/message/1308) | 2022-04-26 | Greg Skuza |
 | [2068 with micro drive on ebay](../threads/t/2068-with-micro-drive-on-ebay-1259.md) | [9 💬](https://ts2068.groups.io/g/main/message/1259) | 2022-04-18 | David Anderson |
+| [Ebay auction](../threads/t/ebay-auction-1000011.md) | [9 💬](https://archive.org/details/ts2068messages) | 2002-09-14 | Louis Florit |
 | [Simple Needs...](../threads/t/simple-needs-1000461.md) | [8 💬](https://archive.org/details/ts2068messages) | 2004-07-27 | Jack Boatwright |
 | [TIMEX SINCLAIR 1000 INTERFACES AT EBAY?](../threads/t/timex-sinclair-1000-interfaces-at-ebay-2107.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2107) | 2022-10-18 | Luis Alberto D'Ardis |
 | [List of people from the Timex-Sinclair days?](../threads/t/list-of-people-from-the-timex-sinclair-days-1002682.md) | [8 💬](https://archive.org/details/ts2068messages) | 2010-06-28 | Jack Boatwright |
@@ -183,11 +183,11 @@ What most clearly separates the recent era is that eBay finds now routinely beco
 | [***SPAM*** [ts2068] Sinclair items For Sale (?)](../threads/t/spam-ts2068-sinclair-items-for-sale-1001191.md) | [12 💬](https://archive.org/details/ts2068messages) | 2007-02-04 | jboatno4 |
 | [Anyone interested in keyboard?](../threads/t/anyone-interested-in-keyboard-7289.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/7289) | 2024-11-21 | Paul Holmgren |
 | [old hardware](../threads/t/old-hardware-5654.md) | [9 💬](https://ts2068.groups.io/g/main/message/5654) | 2024-04-11 | Paul Holmgren |
+| [Introduction](../threads/t/introduction-7051.md) | [8 💬](https://ts2068.groups.io/g/main/message/7051) | 2024-09-25 | thhynes |
 | [Other Timex T-Shirts?](../threads/t/other-timex-t-shirts-2949.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2949) | 2023-03-07 | Adam Trionfo |
 | [Neat ebay items...](../threads/t/neat-ebay-items-1000237.md) 📎 | [8 💬](https://archive.org/details/ts2068messages) | 2003-08-13 | Louis Florit |
 | [ZX Interface 1 for sale](../threads/t/zx-interface-1-for-sale-1001971.md) | [8 💬](https://archive.org/details/ts2068messages) | 2008-11-28 | zxbruno |
 | [E-Z Key 60 on ebay](../threads/t/e-z-key-60-on-ebay-7912.md) | [8 💬](https://ts2068.groups.io/g/main/message/7912) | 2025-04-06 | andy |
-| [Introduction](../threads/t/introduction-7051.md) | [8 💬](https://ts2068.groups.io/g/main/message/7051) | 2024-09-25 | thhynes |
 | [A terrible mistake..](../threads/t/a-terrible-mistake-9043.md) | [7 💬](https://ts2068.groups.io/g/main/message/9043) | 2026-02-28 | Christian Mann |
 | [ts2068 relisted](../threads/t/ts2068-relisted-1003090.md) | [7 💬](https://archive.org/details/ts2068messages) | 2011-12-01 | Mark Scheck |
 | [Finally selling the Didaktik Gama](../threads/t/finally-selling-the-didaktik-gama-1002749.md) | [7 💬](https://archive.org/details/ts2068messages) | 2010-12-12 | Mark Scheck |

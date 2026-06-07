@@ -156,6 +156,7 @@ A recurring thread across both eras is software preservation and format conversi
 | [PAL Software on my T/S 2068](../threads/t/pal-software-on-my-t-s-2068-676.md) | [2 💬](https://ts2068.groups.io/g/main/message/676) | 2022-01-22 | Adam Trionfo |
 | [.SNA Files with Spin Spectrum emulator](../threads/t/sna-files-with-spin-spectrum-emulator-3844.md) | [2 💬](https://ts2068.groups.io/g/main/message/3844) | 2023-06-20 | Adam Trionfo |
 | [Eightone emulator](../threads/t/eightone-emulator-1001043.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-10-13 | Stephen Wenzler |
+| [Another Spectrum and Timex emultor](../threads/t/another-spectrum-and-timex-emultor-1000927.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-09 | Jarek Adamski |
 | [The Elwro 800 Junior emulator](../threads/t/the-elwro-800-junior-emulator-1000891.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-02-06 | Jarek Adamski |
 | Eightyone program | [1 💬](https://ts2068.groups.io/g/main/message/3245) | 2023-04-22 | larry lorenson |
 | [ESPectrum](../threads/t/espectrum-6948.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/6948) | 2024-08-20 | David Anderson |
@@ -176,7 +177,6 @@ A recurring thread across both eras is software preservation and format conversi
 | eightyone loading issue | [1 💬](https://ts2068.groups.io/g/main/message/3401) | 2023-05-06 | larry lorenson |
 | [MLT format in ZXVGS](../threads/t/mlt-format-in-zxvgs-1000977.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-06-14 | Jarek Adamski |
 | [ANN: Spectrum SE 0.39/128 Basic for Spectrum SE](../threads/t/ann-spectrum-se-0-39-128-basic-for-spectrum-se-1000939.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-04-05 | Andrew Owen |
-| [Another Spectrum and Timex emultor](../threads/t/another-spectrum-and-timex-emultor-1000927.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-09 | Jarek Adamski |
 | [Living room gaming](../threads/t/living-room-gaming-5407.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/5407) | 2024-01-02 | Adam Trionfo |
 | [Wanted: TS2068 twister boards](../threads/t/wanted-ts2068-twister-boards-1003455.md) | [1 💬](https://archive.org/details/ts2068messages) | 2013-05-02 | rga24us |
 | [Eightyone Debug window](../threads/t/eightyone-debug-window-2127.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/2127) | 2022-10-16 | JEFFREY L BURRELL |

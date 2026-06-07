@@ -4,9 +4,9 @@ A searchable archive of the Timex/Sinclair 2068 community mailing list across bo
 
 <div class="grid cards" markdown>
 
-- :material-forum: **13,549** messages
-- :material-comment-multiple: **2,381** threads
-- :material-calendar: **2001-09-30 → 2026-06-04**
+- :material-forum: **13,554** messages
+- :material-comment-multiple: **2,383** threads
+- :material-calendar: **2001-09-30 → 2026-06-06**
 - :material-history: **876** Yahoo-era threads preserved
 
 </div>

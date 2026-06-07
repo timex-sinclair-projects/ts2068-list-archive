@@ -166,6 +166,7 @@ A throughline worth noting is that the group has also been documenting *how* the
 | [there's Gold in them there archives](../threads/t/there-s-gold-in-them-there-archives-7515.md) | [2 💬](https://ts2068.groups.io/g/main/message/7515) | 2025-01-07 | Paul Holmgren |
 | [What’s ew at TimexSinclair.com](../threads/t/what-s-ew-at-timexsinclair-com-265.md) | [2 💬](https://ts2068.groups.io/g/main/message/265) | 2021-07-25 | David Anderson |
 | [What's new at TimexSinclair.com](../threads/t/what-s-new-at-timexsinclair-com-250.md) | [2 💬](https://ts2068.groups.io/g/main/message/250) | 2021-07-21 | David Anderson |
+| Timex 2068 article | [1 💬](https://ts2068.groups.io/g/main/message/7050) | 2024-09-24 | qwertyfan2000 |
 | Great Timex Database | [1 💬](https://ts2068.groups.io/g/main/message/2789) | 2023-02-02 | Adam Trionfo |
 | Some updates to TimexSinclair.com and other fun things | [1 💬](https://ts2068.groups.io/g/main/message/2373) | 2022-11-20 | David Anderson |
 | magazine Ham Radio and Timex computer content | [1 💬](https://ts2068.groups.io/g/main/message/5856) | 2024-02-03 | Paul Holmgren |
@@ -181,7 +182,6 @@ A throughline worth noting is that the group has also been documenting *how* the
 | [Data Expansion Forth Worth Newsletter, vol. 3, no. 9 (Audio Comments)](../threads/t/data-expansion-forth-worth-newsletter-vol-3-no-9-audio-comme-3653.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3653) | 2023-05-27 | Adam Trionfo |
 | QZX Magazine | [1 💬](https://ts2068.groups.io/g/main/message/3604) | 2023-05-22 | Paul Anderson |
 | [Byte Power Tape Magazine (Fall 1987)](../threads/t/byte-power-tape-magazine-fall-1987-3440.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3440) | 2023-05-08 | Adam Trionfo |
-| Timex 2068 article | [1 💬](https://ts2068.groups.io/g/main/message/7050) | 2024-09-24 | qwertyfan2000 |
 | [Search in Dave's Website](../threads/t/search-in-dave-s-website-1899.md) | [7 💬](https://ts2068.groups.io/g/main/message/1899) | 2022-09-03 | David Anderson |
 | [Sign up for a monthly(ish) email/newsletter](../threads/t/sign-up-for-a-monthly-ish-email-newsletter-1433.md) | [7 💬](https://ts2068.groups.io/g/main/message/1433) | 2022-05-09 | David Anderson |
 | [8bitnews](../threads/t/8bitnews-3813.md) | [7 💬](https://ts2068.groups.io/g/main/message/3813) | 2023-06-17 | Floppy Days Podcast - Ra |
@@ -200,8 +200,8 @@ A throughline worth noting is that the group has also been documenting *how* the
 | [SyncWare News](../threads/t/syncware-news-3609.md) | [2 💬](https://ts2068.groups.io/g/main/message/3609) | 2023-05-22 | Paul Anderson |
 | [ZX81/TS1000,  WHAT'S NEW !](../threads/t/zx81-ts1000-what-s-new-1001094.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-11-22 | zx81ab |
 | [What's New at TimexSinclair.com?](../threads/t/what-s-new-at-timexsinclair-com-3373.md) | [2 💬](https://ts2068.groups.io/g/main/message/3373) | 2023-05-03 | David Anderson |
-| [THE JANUARY ZX81 PROGRAM](../threads/t/the-january-zx81-program-1000872.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-01-02 | zx81ab |
 | [ZX81,  THE MARCH PROGRAM...](../threads/t/zx81-the-march-program-1000926.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-08 | zx81ab |
+| [THE JANUARY ZX81 PROGRAM](../threads/t/the-january-zx81-program-1000872.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-01-02 | zx81ab |
 | Digit Magazine 1984 | [1 💬](https://ts2068.groups.io/g/main/message/8891) | 2026-01-01 | Richard Rowland |
 | Timex holiday card | [1 💬](https://ts2068.groups.io/g/main/message/8849) | 2025-12-20 | larry lorenson |
 | Z-Term 64 Manual Scan? | [1 💬](https://ts2068.groups.io/g/main/message/6116) | 2024-02-20 | Adam Trionfo |

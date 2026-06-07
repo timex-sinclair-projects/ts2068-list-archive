@@ -38,8 +38,8 @@ Genuinely native-mode 2068 games remain rare, and Adam's perennial question "is 
 | ⭐ [Elite?](../threads/t/elite-876.md) 📎 | [25 💬](https://ts2068.groups.io/g/main/message/876) | 2023-10-26 | Adam Trionfo |
 | ⭐ [That Guide to Games book and a new fun toy](../threads/t/that-guide-to-games-book-and-a-new-fun-toy-9261.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/9261) | 2026-04-29 | David Anderson |
 | ⭐ [TS2068 Music Maker; was: Thank you, Tim Swenson!](../threads/t/ts2068-music-maker-was-thank-you-tim-swenson-736.md) [↳ #941](https://ts2068.groups.io/g/main/message/941) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/736) | 2022-03-07 | Adam Trionfo |
-| ⭐ [Core War](../threads/t/core-war-3900.md) [↳ #4036](https://ts2068.groups.io/g/main/message/4036) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/3900) | 2023-07-29 | David Anderson |
 | ⭐ [Inspired to Play the 2068](../threads/t/inspired-to-play-the-2068-1003902.md) 📎 | [20 💬](https://archive.org/details/ts2068messages) | 2017-04-14 | Adam Trionfo |
+| ⭐ [Core War](../threads/t/core-war-3900.md) [↳ #4036](https://ts2068.groups.io/g/main/message/4036) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/3900) | 2023-07-29 | David Anderson |
 | ⭐ [Twister w/ ROM](../threads/t/twister-w-rom-1003604.md) | [19 💬](https://archive.org/details/ts2068messages) | 2015-04-06 | david |
 | ⭐ [Obstacle Run](../threads/t/obstacle-run-788.md) 📎 | [19 💬](https://ts2068.groups.io/g/main/message/788) | 2022-02-18 | Adam Trionfo |
 | ⭐ [A work in progress software catalog](../threads/t/a-work-in-progress-software-catalog-9137.md) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/9137) | 2026-04-04 | David Anderson |
@@ -152,6 +152,7 @@ Genuinely native-mode 2068 games remain rare, and Adam's perennial question "is 
 | [Vintage Computing Christmas Challenge 2024](../threads/t/vintage-computing-christmas-challenge-2024-7424.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7424) | 2024-12-09 | qwertyfan2000 |
 | [30 Games for the Timex/Sinclair Computer Book](../threads/t/30-games-for-the-timex-sinclair-computer-book-3628.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/3628) | 2023-05-27 | Adam Trionfo |
 | ["BOMB" the ZX81...](../threads/t/bomb-the-zx81-1000974.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-06-08 | zx81ab |
+| [Horace Games on the T/S 2068](../threads/t/horace-games-on-the-t-s-2068-1003938.md) | [1 💬](https://archive.org/details/ts2068messages) | 2017-04-14 | Adam Trionfo |
 | [Hi-Colour Games](../threads/t/hi-colour-games-1000888.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-02-05 | Andrew Owen |
 | Calliope Software/Dan Tandberg Copyrighted Material | [1 💬](https://ts2068.groups.io/g/main/message/3161) | 2023-04-18 | Adam Trionfo |
 | [ZX81: THE DECEMBER 2005 PROGRAM(S)](../threads/t/zx81-the-december-2005-program-s-1000819.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-12-07 | zx81ab |
@@ -183,7 +184,6 @@ Genuinely native-mode 2068 games remain rare, and Adam's perennial question "is 
 | ["Freeway Frog" and ML Monitor (from Spectrum ML for Absolute  Beginner)](../threads/t/freeway-frog-and-ml-monitor-from-spectrum-ml-for-absolute-be-1001399.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-12-03 | Adam Trionfo |
 | [BASIC Program: The Sound of Breaking Glass](../threads/t/basic-program-the-sound-of-breaking-glass-200.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/200) | 2021-07-02 | Adam Trionfo |
 | [MLT format in ZXVGS](../threads/t/mlt-format-in-zxvgs-1000977.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-06-14 | Jarek Adamski |
-| [Horace Games on the T/S 2068](../threads/t/horace-games-on-the-t-s-2068-1003938.md) | [1 💬](https://archive.org/details/ts2068messages) | 2017-04-14 | Adam Trionfo |
 | [Christmas wish lists](../threads/t/christmas-wish-lists-5136.md) 📎 | [21 💬](https://ts2068.groups.io/g/main/message/5136) | 2023-12-11 | Adam Trionfo |
 | [Spectrum demo/Kraftwerk cover](../threads/t/spectrum-demo-kraftwerk-cover-3030.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/3030) | 2023-03-25 | David Anderson |
 | [Not really related to Timex or Sinclair, but this is a documentary about the cre](../threads/t/not-really-related-to-timex-or-sinclair-but-this-is-a-docume-3798.md) | [7 💬](https://ts2068.groups.io/g/main/message/3798) | 2023-06-16 | Adam Trionfo |

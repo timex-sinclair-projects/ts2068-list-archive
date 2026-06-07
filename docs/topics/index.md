@@ -4,7 +4,7 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 
 ## Machines
 
-- [TS2068 / TC2068](ts2068.md) — 504 threads
+- [TS2068 / TC2068](ts2068.md) — 506 threads
 - [TS1000 / ZX81 / TS1500](ts1000-zx81.md) — 258 threads
 - [ZX Spectrum](zx-spectrum.md) — 151 threads
 - [Timex Computer (European: TC2048/3256)](timex-computer-euro.md) — 56 threads
@@ -25,8 +25,8 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 ## Video & Hardware Mods
 
 - [Video upgrades (composite, RGB, HDMI)](video-upgrades.md) — 143 threads
-- [Repair & restoration](repair.md) — 183 threads
-- [Hardware projects & new boards](hardware-projects.md) — 260 threads
+- [Repair & restoration](repair.md) — 184 threads
+- [Hardware projects & new boards](hardware-projects.md) — 261 threads
 
 ## Software
 
@@ -39,12 +39,12 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 
 ## Archiving & Media
 
-- [Tape & library archiving (TAP/TZX)](archiving.md) — 170 threads
+- [Tape & library archiving (TAP/TZX)](archiving.md) — 169 threads
 - [Newsletters & documentation](newsletters.md) — 190 threads
 - [Books & manuals](books.md) — 137 threads
 
 ## Community
 
-- [User group meetings & events](meetings.md) — 359 threads
+- [User group meetings & events](meetings.md) — 360 threads
 - [For sale, wanted & collections](marketplace.md) — 297 threads
 - [Other retro computers](other-retro.md) — 107 threads
