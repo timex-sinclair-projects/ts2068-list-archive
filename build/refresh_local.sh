@@ -53,8 +53,9 @@ if [ "$NEW" -gt 0 ]; then
   fi
 fi
 
-log "rebuild topic pages + deploy"
+log "rebuild topic pages + project tracker + deploy"
 "$PY" build/apply_topics.py
+"$PY" build/projects.py
 "$PY" -m mkdocs gh-deploy --force
 
 log "commit canonical data"

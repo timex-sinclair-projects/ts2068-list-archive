@@ -270,6 +270,7 @@ markdown_extensions:
   - tables
   - attr_list
   - md_in_html
+  - admonition
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
