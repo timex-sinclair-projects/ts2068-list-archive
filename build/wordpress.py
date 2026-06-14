@@ -112,6 +112,7 @@ STYLE = """<style>
 /* Tuned for a DARK site background: white text, translucent boxes. Links are left
    unstyled so they use the site theme's default link color. */
 .tsx-projects{max-width:60rem;margin:0 auto;line-height:1.55;color:#fff}
+.tsx-projects a:where(:not(.wp-element-button)){color:var(--wp--style--color--link,inherit)}
 .tsx-projects h2{margin:1.8rem 0 .6rem;border-bottom:2px solid rgba(255,255,255,.25);padding-bottom:.2rem;color:#fff}
 .tsx-proj{margin:0 0 1.6rem;padding:1rem 1.2rem;border:1px solid rgba(255,255,255,.18);border-radius:8px;background:rgba(255,255,255,.05)}
 .tsx-proj h3{margin:.1rem 0 .3rem;font-size:1.2rem;color:#fff}
