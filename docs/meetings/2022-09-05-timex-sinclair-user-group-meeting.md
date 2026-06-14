@@ -2,9 +2,9 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/HDIoAGnK1bY)**
 
-*David Anderson, Tim Swenson, Andy Radeski, Joe, Carl Miles, Jamie, Adam Trionfo, Ryan Gray, Evie, Tim Horner, Jeff, Andrew, Willie*
+*David Anderson, Tim Swenson, Andy Hradesky, Joe, Carl Miles, Jamie, Adam Trionfo, Ryan Gray, Evie, Tim Horner, Jeff, Andrew, Willie*
 
-Two new faces joined the meeting: Andy Radeski — formerly of the San Francisco group, the last editor of its *Timelines* newsletter, and famous on the list for once selling QLs door-to-door through the Air Force — and Joe, who told the story of trying to mount a 64K ZX81 (with a Memotech RAM pack) inside a salvaged Hazeltine 1500 terminal, rebuilding the Stackpole keyboard from TI-99/4A donor switches before frying the RAM card on a power-supply capacitor. Andy is rebuilding his QL setup: he's tracked down both a North American and a European QL (the latter with a Trump Card and Sinclair 3.5" floppies), plus Minerva ROMs, a 640K expansion board, and a 386SX with a QXL card so he can network three QLs again. The group discussed QL emulators (QemuLator, SMSQ/E emulator, sQLux) and SMSQ/E on a Gold Card.
+Two new faces joined the meeting: Andy Hradesky — formerly of the San Francisco group, the last editor of its *Timelines* newsletter, and famous on the list for once selling QLs door-to-door through the Air Force — and Joe, who told the story of trying to mount a 64K ZX81 (with a Memotech RAM pack) inside a salvaged Hazeltine 1500 terminal, rebuilding the Stackpole keyboard from TI-99/4A donor switches before frying the RAM card on a power-supply capacitor. Andy is rebuilding his QL setup: he's tracked down both a North American and a European QL (the latter with a Trump Card and Sinclair 3.5" floppies), plus Minerva ROMs, a 640K expansion board, and a 386SX with a QXL card so he can network three QLs again. The group discussed QL emulators (QemuLator, SMSQ/E emulator, sQLux) and SMSQ/E on a Gold Card.
 
 The technical centerpiece was Evie's Backbit cartridge, which now boots and runs TS2068 DCK (dock) files — she demoed Crazy Bugs and Q-Bert. The key to TS2068 support, versus the simpler Spectrum bus, was honoring the ROSCS (ROM chip-select) signal, plus an 8-byte handshake that tells the 2068 to bank-switch to the cartridge and jump to its code. Q-Bert needed a workaround (jumping to the top of memory instead of resetting). Discussion turned to using the BANK ENABLE pin to substitute a Spectrum ROM and turn the 2068 into a Spectrum emulator — Evie plans to offer BIOS-ROM selection from the Backbit menu and will re-add the Kempston joystick port she had dropped from the 2068 adapter. The new boards ship in a couple of weeks; she has roughly 10 cartridges left before her next STM chip order arrives. Brazilian developer Ariel Ranieri's multi-game TS2068 cartridges (menu-selectable via dip switches or a boot menu) also came up.
 
@@ -14,7 +14,7 @@ Other threads: Carl shared his recipe for repainting silver TS2068 / 2040 cases 
 
 ## Highlights
 
-- Andy Radeski rejoins the community — former editor of San Francisco's *Timelines* newsletter and one-time door-to-door QL salesman — and is rebuilding a three-QL network.
+- Andy Hradesky rejoins the community — former editor of San Francisco's *Timelines* newsletter and one-time door-to-door QL salesman — and is rebuilding a three-QL network.
 - Evie demoed Backbit running TS2068 DCK files (Crazy Bugs, Q-Bert), using the ROSCS signal plus an 8-byte cartridge-handshake; Spectrum-ROM substitution via BANK ENABLE is on the roadmap.
 - Tim Horner has both a ZX Printer and TS2040 printing from an Arduino, with a Python ESC/P emulator in progress to let any Windows app print to them.
 - Tim Horner is running a Raspberry Pi + CPLD RGB-to-HDMI converter (Hoglet/IanS design) across several retro systems; TS2068 sync timing still needs work.

@@ -2,7 +2,7 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/_XTUspzI5dM)**
 
-*David Anderson, Jeff Mazur, Frank Mora, Jeff Burrell, Ingo, Tim Swenson, Stuart Newfeld, Ricardo Calcagno, David Solly, Larry Lorenson*
+*David Anderson, Jeff Mazur, Frank Mora, Jeff Burrell, Ingo, Tim Swenson, Stewart Newfeld, Ricardo Calcagno, David Solly, Larry Lorenson*
 
 This meeting drew several new faces around the 40th-anniversary milestones for the ZX Spectrum and TS2068. Jeff Mazur — author of the Sams book *Mastering Your Timex/Sinclair 2068* — found the group via the anniversary buzz and recounted how he and Fred Blackman came to write the beginner/advanced pair: Sinclair shipped them prototype 2068s (essentially NTSC Spectrums), and the advanced book ended up packed with ROM-routine and chip-level detail that nearly didn't get published when Timex pulled out of the computer business in February 1984. Mazur also pointed people at theromexchange.com, the Apple II ROM-replacement board he develops with a collaborator in Australia.
 
@@ -10,7 +10,7 @@ On the project side, Jeff Burrell demoed progress on a Raspberry Pi Pico–based
 
 Software preservation was a recurring thread. David has cataloged roughly 3,000 Timex/Sinclair software and hardware products from period magazines and user-group newsletters into a 543-page reference, and David Solly is digitizing his user-group library cassettes — finding that some old transfers don't load and have to be re-captured. The group also dug into language tooling: Tony Baker's *Mastering Machine Code on the ZX81* (the corrected HTML version by "Thurner" recommended over the print book), Tim Swenson's ZX81 assembly write-ups (TASM under DOS, PASMO under Linux), Semper Software's quirky Partial Pascal for the TS1000 (manual finally OCR'd and a YouTube walkthrough now exists), Forth on the 81/2068 (Hog-Wild's 2068 Forth, the Minstrel Forth Jupiter Ace clone kit, and the ZX81 "Husband Forth" identified as a lifted version of Tree/Multi-Forth), and the limits of HiSoft/Eversoft C and MegaBasic on emulators.
 
-Ricardo Calcagno introduced himself from Portugal — a TC2068 owner and broader retro collector — and was pointed at the SinclairQL Forums chat/Discord. Stuart Newfeld (Zebra Systems) confirmed he still has a couple of second-printing copies of Mazur's book. Tim Swenson did a show-and-tell of his Sinclair TV80 pocket television (bent-CRT design, black-and-white, no longer useful now that analog broadcast is gone) and his QL Gold Card, with a side discussion of Metacomco Pascal/C dongles turning up on eBay and a poorly-scanned Metacomco C manual that someone is currently re-ordering into a readable PDF. Next meeting: Monday May 2, 9 p.m. Eastern.
+Ricardo Calcagno introduced himself from Portugal — a TC2068 owner and broader retro collector — and was pointed at the SinclairQL Forums chat/Discord. Stewart Newfeld (Zebra Systems) confirmed he still has a couple of second-printing copies of Mazur's book. Tim Swenson did a show-and-tell of his Sinclair TV80 pocket television (bent-CRT design, black-and-white, no longer useful now that analog broadcast is gone) and his QL Gold Card, with a side discussion of Metacomco Pascal/C dongles turning up on eBay and a poorly-scanned Metacomco C manual that someone is currently re-ordering into a readable PDF. Next meeting: Monday May 2, 9 p.m. Eastern.
 
 ## Highlights
 

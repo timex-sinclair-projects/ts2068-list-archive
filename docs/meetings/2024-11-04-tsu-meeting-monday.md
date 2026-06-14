@@ -2,7 +2,7 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/HkXzyGRLRl4)**
 
-*David, Hugo Pinto, Johnny Red, Adam Trionfo, Ryan Gray, Stuart, Gustavo, Peyton, Paul, Bob Fisher, Mark*
+*David, Hugo Pinto, Johnny Red, Adam Trionfo, Ryan Gray, Stuart, Gustavo, Peyton, Paul, Robert Fischer, Mark*
 
 The Monday meeting was dominated by a guest presentation from Hugo Pinto of the Load ZX Spectrum Museum (Portugal), who walked the group through the museum's multi-year recovery of TENET — a classroom networking system designed by Timex Portugal in 1986. TENET was pitched at the Chinese railway-system schools and aimed to undercut PC-based networks by tying together a TC2048/Spectrum teacher station (with an FDD 3000 floppy system) and up to 24 student stations over cheap 2.5mm audio jacks, with an 8031/8051 co-processor handling polling and packet routing transparently to the Z80. The project shipped a demo to China but the deal collapsed (Sinclair sold to Amstrad; Timex Portugal's finances) and the system was effectively lost until the museum reverse-engineered the PALs (brute-forcing the truth tables with an Arduino and re-deriving the logic), disassembled the Z80 and 8051 ROMs, rebuilt the board, and — via a chance Timex-Portugal employee reunion — recovered the original teacher software (master-control program, demo geography lessons, etc.).
 

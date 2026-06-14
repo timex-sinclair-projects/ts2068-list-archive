@@ -2,9 +2,9 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/GFoWiCwpIFc)**
 
-*David Anderson, Steven Reed, Ryan Gray, Gustavo, Jim, Michael, Paul Anderson, Jeff Burrell*
+*David Anderson, Steven Reid, Ryan Gray, Gustavo, Jim, Michael, Paul Anderson, Jeff Burrell*
 
-The Monday meeting centered on a guest interview with **Steven Reed**, who runs the long-running ZX81 blog *Read for Fun* (211+ posts tagged ZX81). Steven walked the group through his origin story — a ZX81 bought in Europe around 1983, then a hiatus while he moved through Commodore/Amiga/PC machines — and the decision in 2006 to publish at least one ZX81 program write-up every month, a streak he has now kept up for nearly twenty years. He talked about coming to Z80 assembly as an adult after a CS degree, his in-progress Ultima-style RPG "Jim Quest" (his vehicle for learning machine code, with compression for maps, pathfinding and a Chroma colour mode), and his recent Truchet-tile program (BASIC version published, faster machine-code version in the pipeline). Asked for assembly learning resources he recommended Toni Baker's *Mastering Machine Code on Your ZX81* and Rodney Zaks' Z80 book, plus the TI-calculator (Z80-based) forums for code examples.
+The Monday meeting centered on a guest interview with **Steven Reid**, who runs the long-running ZX81 blog *Read for Fun* (211+ posts tagged ZX81). Steven walked the group through his origin story — a ZX81 bought in Europe around 1983, then a hiatus while he moved through Commodore/Amiga/PC machines — and the decision in 2006 to publish at least one ZX81 program write-up every month, a streak he has now kept up for nearly twenty years. He talked about coming to Z80 assembly as an adult after a CS degree, his in-progress Ultima-style RPG "Jim Quest" (his vehicle for learning machine code, with compression for maps, pathfinding and a Chroma colour mode), and his recent Truchet-tile program (BASIC version published, faster machine-code version in the pipeline). Asked for assembly learning resources he recommended Toni Baker's *Mastering Machine Code on Your ZX81* and Rodney Zaks' Z80 book, plus the TI-calculator (Z80-based) forums for code examples.
 
 The other big segment was a hands-on demo from **Ryan Gray** of his new menu / file-browser program for the **TS-Pico**, written entirely in TS2068 BASIC. Ricardo Calcagno's idea was to bundle it inside the Pico's built-in "no file mounted" TAP, so a bare `LOAD ""` on an empty Pico brings up a colour cheat-sheet of TPI commands and offers SPACE to jump straight into the menu — no manual `LOAD "menu"` step. The browser is a Timex-styled (cyan/black/white) Norton-Commander-ish two-column view with arrow navigation, jump-by-letter, jump-by-index (`&N`), tap/doc mount detection (it prompts for a type when the extension is missing or mangled, e.g. `%20`-encoded filenames pulled from the web), an embedded help screen, and hooks into the Pico's `GET INFO` / help. Ryan is tweaking command bindings ahead of TS-Pico firmware v1.2.
 
@@ -14,7 +14,7 @@ Side topics included **Jim's** plan to build an RS-232 / TNC interface for the T
 
 ## Highlights
 
-- Guest interview: Steven Reed (Read for Fun blog) on 20 years of monthly ZX81 posts, learning Z80 as an adult, and his in-progress Ultima clone "Jim Quest"
+- Guest interview: Steven Reid (Read for Fun blog) on 20 years of monthly ZX81 posts, learning Z80 as an adult, and his in-progress Ultima clone "Jim Quest"
 - Ryan Gray demoed a new Norton-Commander-style TS-Pico file browser written in 100% TS2068 BASIC, bundled into the Pico's "no file mounted" TAP so LOAD "" auto-presents it
 - Gustavo recounted writing his TS2068 TPI storage protocol and ROM patches in 1984 after Timex Portugal closed — the codebase Ricardo later built the TS-Pico software on
 - Recommended Z80 learning path: Toni Baker's ZX81 machine-code book + Rodney Zaks' Z80 reference, plus TI-calculator forums for worked Z80 examples

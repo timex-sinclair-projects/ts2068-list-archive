@@ -2,7 +2,7 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/dI7NEjM3ITQ)**
 
-*David Anderson, Adam Trionfo, Carl Miles, Jeff Burrell, Stuart Galanter, Tim Swenson, Jeff Fetta, Mark Sheck, Jeff Teel, Rich Sutherland, Greg Bennett, Francois Lancio, Kevin Steinhaus, Willie Jones, Leroy, Paulo, Thomas Skopinski, Bob, Al*
+*David Anderson, Adam Trionfo, Carl Miles, Jeff Burrell, Stuart Galanter, Tim Swenson, Jeff Fetta, Mark Sheck, Jeff Teel, Rich Sutherland, Greg Bennett, Francois Lanciault, Kevin Steinhaus, Willie Jones, Leroy, Paulo, Thomas Skopinski, Bob, Al*
 
 Second Zoom meeting of the reconstituted Timex/Sinclair user group, hosted by David Anderson. After a long round of introductions, Adam Trionfo recapped the prior meeting (June 29 — 12 attendees) and noted that he and Carl Miles have been scanning a backlog of 2068/1000 books (including Sharon Zardetto Aker's TS2068 reference) and uploading them to archive.org.
 

@@ -2,7 +2,7 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/AluumyapYHM)**
 
-*David Anderson, Tim Swenson, Adam Trionfo, Carl Miles, Paul Anderson, Dave Green, Mike (Michael), Mowgli (Vokely), Ricardo Calcagno, Rich Burt, Larry Lawrenson, Joe*
+*David Anderson, Tim Swenson, Adam Trionfo, Carl Miles, Paul Anderson, David Green, Mike (Michael), Mowgli (Vokely), Ricardo Calcagno, Richard Burt, Larry Lorenson, Joe*
 
 Most of the meeting centred on Tim Swenson's first-ever hard-copy print run of **ZXZine #11** — 75 saddle-stapled, full-colour, 22-page copies, paid for from the Bill Miller Collection fund (about $11/copy to print, ~$3/copy to ship). David contributed a feature on the TS-Pico (including the behind-the-scenes development history and Gustavo's role), and Tim wrote up Carl Miles' TS1510 cartridge-interface clone with Carl reviewing for accuracy. Tim walked through his production workflow (QL + Quill on a netbook → Quill-to-PC → LibreOffice for final layout) and confirmed the zine will continue, with code/listings shipped in a companion zip rather than printed in the magazine. Ricardo Calcagno volunteered to contribute a series on low-level / assembly programming and the TS-Pico API for an upcoming issue.
 

@@ -2,7 +2,7 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/jv2xA5igcR0)**
 
-*David, Adam Trionfo, Paul Holmgren, Dave Scott, Stuart Newman, Ryan Gray, Keith, Larry, Gustavo, Tim Swenson*
+*David, Adam Trionfo, Paul Holmgren, Dave Scott, Stewart Newfeld, Ryan Gray, Keith, Larry, Gustavo, Tim Swenson*
 
 The meeting opened with two newcomer introductions. Paul Holmgren — co-owner of Mechanical Affinity with Frank Davis, the Indiana mail-order outfit and TS2068 Disk Update newsletter that hung on until roughly 1991/92, and co-author with Willie Jones of the Indiana Sinclair/Timex BBS software — joined for the first time. Paul shared two pieces of Timex trivia: a US Supreme Court justice (he believes Souter) was a TS2068 customer in the late 80s/early 90s, and any order shipped to South America had to be doubled because customs officers would keep one of every item. Dave Scott (Glasgow → Bellingham, WA), found the group via TJ Ferrari's Patreon, came up through the Spectrum and ZX Next side and is looking for a 2068; that detour pulled in a long aside on the Enterprise 64, the Hungarian Z80 machine with cartridge-swappable Spectrum-emulating ROM. David also announced that Danny Ross, former VP of Timex Computer Corporation, has agreed to present on Sunday Feb 19, with George Grimm (Timex software manager who approved third-party titles) also being lined up; the Ross talk will be streamed to YouTube, and a Google Doc was opened for questions to coalesce in advance.
 

@@ -29,6 +29,25 @@ for _old in glob.glob(os.path.join(ODIR, "*.md")):
 topic_title = {d["slug"]: d["title"] for d in json.load(open(os.path.join(DATA, "topics_def.json")))}
 proj = {p["slug"]: p["name"] for p in json.load(open(os.path.join(DATA, "projects.json")))["projects"]}
 
+# hand-curated name fixes (data/name_corrections.json) — whisper mishears member names
+_NAMEFIX = []
+_nf = os.path.join(DATA, "name_corrections.json")
+if os.path.exists(_nf):
+    for k, v in json.load(open(_nf)).items():
+        if not k.startswith("_"):
+            _NAMEFIX.append((re.compile(r"\b" + re.escape(k) + r"\b"), v))
+def fixnames(s):
+    for rx, v in _NAMEFIX:
+        s = rx.sub(v, s)
+    return s
+def fix_attendees(names):
+    seen, out = set(), []
+    for a in names:
+        a = fixnames(a)
+        if a not in seen:
+            seen.add(a); out.append(a)
+    return out
+
 MONTHS = ["", "January", "February", "March", "April", "May", "June",
           "July", "August", "September", "October", "November", "December"]
 
@@ -62,11 +81,11 @@ for meta_fp in glob.glob(os.path.join(MDIR, "*.meta.json")):
         "title": meta.get("title", "").strip() or "Meeting",
         "folder": meta.get("folder", ""),
         "words": words,
-        "summary_md": mask_text((s.get("summary_md") or "").strip()),
+        "summary_md": fixnames(mask_text((s.get("summary_md") or "").strip())),
         "topics": [t for t in (s.get("topics") or []) if t in topic_title],
         "projects": [p for p in (s.get("projects") or []) if p in proj],
-        "attendees": [mask_text(a) for a in (s.get("attendees") or [])],
-        "highlights": [mask_text(h) for h in (s.get("highlights") or [])],
+        "attendees": fix_attendees([mask_text(a) for a in (s.get("attendees") or [])]),
+        "highlights": [fixnames(mask_text(h)) for h in (s.get("highlights") or [])],
     })
 
 # ---- curation: data/meetings.json is hand-editable (titles + visibility) ----

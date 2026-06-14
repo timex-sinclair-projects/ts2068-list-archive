@@ -2,7 +2,7 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/rDwrsaWKnp4)**
 
-*David, Mike, Jeff Burrell, Jeff Coleman, Joe, Ingo, Roland, Ryan, Adam, Mike Kutzner*
+*David, Mike, Jeff Burrell, Jeff Coleman, Joe, Ingo, Roland, Ryan, Adam, Michael Kutzner*
 
 Jeff Burrell gave a full status on the 2060 Bus Expansion Unit: an FPGA-driven board with 1MB SRAM, VGA output, stereo audio, SD card, USB keyboard/gamepad/mouse, WiFi, RTC and a serial port, designed to host swappable cores (2068, enhanced 2068, Spectrum, possibly Spectrum 128) and to run standalone as a CP/M or 2068 emulator machine as well as plugged into a 2068. Version-2 boards are with the hardware-group testers; the rev-3 layout (a joystick-connector and minor placement rework) ships to fab in June, with first boards expected back late fall/winter. Joe showed off the 3D-printed enclosure he designed — the 2068 inserts under an overhang, echoing the original Timex stack picture — and confirmed it's sized to support a 13-inch CRT on top. The whole package will ship with a ~16V laptop-style brick that powers the BEU and the 2068 together.
 

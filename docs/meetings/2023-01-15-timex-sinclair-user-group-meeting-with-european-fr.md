@@ -2,7 +2,7 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/2ZiUItNdFmM)**
 
-*David Anderson, Tim Swenson, Jeff Burrell, Joao Diogo Ramos, Gustavo, Francois, Carl Miles, Ryan Gray, Andy Kardesky, Adam Trionfo*
+*David Anderson, Tim Swenson, Jeff Burrell, Joao Diogo Ramos, Gustavo, Francois, Carl Miles, Ryan Gray, Andy Hradesky, Adam Trionfo*
 
 The headline session was a Sinclair QL deep-dive from Tim Swenson, who walked the group through the QL's hardware (microdrives, the 128K base machine, the gold card / Aurora / Q40-Q60-Q68 family) and demoed two emulators in detail: SQL UX (a C-based QDOS emulator for Linux, recently given an essential speed-throttle option) and SMSQ Emulator (a Java-based SMSQ/E emulator with the pointer environment, preemptive multitasking, multiple virtual WIN drives, NFA pass-through, floppy-image mounting, and configurable color depths up to 24-bit via Aurora modes). He showed Exchange (Quill/Abacus/Archive/Easel), discussed compilers (Turbo, QLiberator, C68, small C), and demoed his own Structured Super BASIC preprocessor that lets you write QL BASIC without line numbers and with conditional compilation and includes. For newcomers he recommended starting with SMSQ Emulator plus a QXL.WIN image.
 

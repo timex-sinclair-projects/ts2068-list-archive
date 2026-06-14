@@ -2,7 +2,7 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/JQ0Ld1NiCzc)**
 
-*David Anderson, Adam Trionfo, Ryan Gray, Carl Miles, Stuart Newfeld, Paul Anderson, Greg, Tim Swenson, Tim Horner, Gustavo, Jeff Burrell, Mark*
+*David Anderson, Adam Trionfo, Ryan Gray, Carl Miles, Stewart Newfeld, Paul Anderson, Greg, Tim Swenson, Tim Horner, Gustavo, Jeff Burrell, Mark*
 
 The first meeting of 2023 opened with a tribute to Bob Swoger, who passed away shortly after the December 18 meeting; David recapped Bob's roughly twelve years keeping the community alive through *Sir Clive Alive* and his later work with the Glenside Color Computer Club.
 

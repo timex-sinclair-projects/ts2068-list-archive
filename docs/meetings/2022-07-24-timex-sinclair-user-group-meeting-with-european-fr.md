@@ -2,7 +2,7 @@
 
 **[:material-youtube: Watch on YouTube](https://youtu.be/UHREI_HWhGg)**
 
-*David Anderson, Adam Trionfo, Jaroslav Švelch, Stanislav Hrdý, Evie Salomon, Jeff Burrell, Tim Horner, Tim Swenson, Ryan Gray, Stuart Neufeld, Keith Watson*
+*David Anderson, Adam Trionfo, Jaroslav Švelch, Stanislav Hrdý, Evie Salomon, Jeff Burrell, Tim Horner, Tim Swenson, Ryan Gray, Stewart Newfeld, Keith Watson*
 
 This meeting was anchored by two European guests. Jaroslav Švelch (Charles University, Prague), author of *Gaming the Iron Curtain*, walked through his book's account of how the ZX Spectrum became the dominant home computer in 1980s Czechoslovakia — over 100,000 users in a country of 15 million, driven by affordability, versatility, smuggleability, and the rise of computer clubs that filled the gap left by the absence of a legal software market. He covered the role of self-imported and self-built peripherals (homemade mice, joysticks), the Slovak-made Didaktik Spectrum clone, the dominance of Czech-language text adventures, and the activist/satirical games that came out of the era (Šatochin, the Indiana Jones game set on Wenceslas Square).
 
