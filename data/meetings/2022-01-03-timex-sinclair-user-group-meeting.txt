@@ -1,1 +1,1313 @@
+ to this computer um that doc file format is from the warrievo emulator
+ it added a couple of you know bytes to the header to indicate whatever and one of the
+ funny things about that is that um the the site that adam lists for all of those uh cartridges
+ has a an image for a 32k and a 64k uh ram cartridge right but the file itself is like nine
+ bytes long right it would be nothing in it right yeah i noticed the doc file is all you know mainly
+ zeros because i think you know kevin was mentioning it but uh i guess it's just for that particular
+ program right to tell it what's in there because that has nothing to do with the uh you know the
+ aros or the lros bites those are still there no matter what but yeah okay yeah those first nine
+ bites are are specific to that worry was okay a dos emulator david you know about that right
+ i think we talked about that once or twice
+ or or maybe uh gunter's emulator i think we maybe talked about that
+ you're muted david or maybe you're not muted you're just not working
+ i've used off sparks on occasion yeah but i don't know really very much about the insides of it or
+ how it modifies files or uh i'm just uh pretty much just a user okay yeah no adam was just trying
+ to i guess he got his what the end what is it it's android android program yeah um but it was
+ in a docker you know the doc like i keep saying docker because linux but but uh you know it was
+ in whatever that doc format was and i've never you know i've never really done any kind of timex
+ simulation um i mean when you have the machines you know it's kind of might as well just use the
+ machine but it is more convenient obviously but i just never you know my experience with making
+ cartridges like i said when i made my diagnostic cartridge yeah you have to follow the um you know
+ the lros or the aros rules right right and he didn't know what lros meant and what aros and i
+ was like honestly i couldn't remember either so i had to brush up on that but but basically yeah i
+ guess if you wanted to take like a spectrum rom um and make a cartridge out of it where auto booted
+ right that would be an lros because that's a language specific or language application
+ so that could actually overwrite the timex rom you can you know say chunk zero um auto start it
+ um obviously they don't do that with the portuguese one right or do they do that in the
+ portuguese i can't remember now i'm gonna have to try that so i think it automatically starts up
+ into into spectrum mode well so yeah the portuguese um spectrum i i don't remember which
+ which model is but it is slightly different the the portuguese 2016 and then it'll it'll auto boot
+ um a spectrum rom right um jeff um jeff feta who's not here and i were talking about this
+ a while back and we were having a very heated discussion about whether or not the 2068 could
+ be made to auto boot a spectrum wrong and um and i was having a conversation just recently
+ with um ariel ranieri and uh don superfo on facebook and um the the the signal that's
+ necessary for this is is the slash be which is the um it's actually bank enable on the on the
+ expansion port and on the cartridge port um and so it occurred to it occurred to me that if you
+ pull the bank enable low from the cartridge port you could in theory get the spectrum rom to auto
+ boot and i got it to a certain point i got it to the two large white bars on the screen that that
+ um is okay kevin kevin strickland is not here um or maybe it was keith uh that this other person
+ on facebook ran into with his his 2068 and then we were talking a little bit more and it occurred
+ to me that the problem i was having was uh that it was sort of stalling in the memory um testing
+ process and it wasn't releasing um the ram you know the ram space right so what i've what i've
+ not built yet but i'm going to try is uh probably using a 74 ls-138 to select the lowest two banks
+ and putting the spectrum rom in there on a cartridge so that when the thing boots you know
+ and pulling de low um when the thing boots it will um it will
+ boot but then when it's outside of those two banks it'll release and that might actually work
+ when i was building my interface i ran across somewhere on the web that
+ said that if you're booting the spectrum rom you may have to write you may have to write to port ff
+ and i can't remember the name or the value to write to that because the video won't necessarily
+ won't necessarily boot to a spectrum compatible mode and i did that in my interface and i'm able
+ to reliably get the Spectrum ROM to boot using the BE signal
+ and all the stuff that you're talking about.
+ So it may not be a problem with the hardware.
+ It may be an issue that you have to, it said somewhere,
+ poke to port FF some value.
+ And I can look at my code and find that.
+ Is this off the expansion bus, Jeff?
+ It's off the expansion bus, yes.
+ yeah um so the way i have it um set up with a little twister board that i make is a 74 ls 138
+ uh set to activate the rom when the lowest the two lowest banks are working and then it acts like a
+ you know it acts like a spectrum so i just need to move that over to a cartridge and it should
+ do the trick but i don't think you should have to poke any special value to um
+ i forget which which i think that's the that's not the horizontal select register but i know which
+ one you're talking about port f yeah the video select register right right um the the bank enable
+ signal um uh bypasses that um the the thing that i saw on the web said though that the
+ that you may not that the scld may not boot in always boot into a compatible mode and since the
+ spectrum rom knows nothing about the timex video modes you may never get video up oh that's
+ interesting okay very interesting i don't know it might be and it might be interesting like i said
+ i have to try you know i got my portuguese 2068 here and the emulator cartridge but i have to see
+ i think i think it auto boots you don't have to do the like the out 244 or 244-whatever f3 but
+ that's 244 is port fe and jeff is talking about port ff right right he's talking about the video
+ ports but i mean i how do they get that emulator cartridge to boot because i mean like you say when
+ you make a cartridge you have those extra i think it's eight bytes right for the l ross or the aros
+ i mean those are the header bytes that have to be there for any cartridge so all the code will be
+ offset a little bit right eight bytes offset but um yeah i don't i don't that's kind of interesting
+ to think about you know how would you get it to you know like boot from a zero zero you know
+ because that z80 boots from zero right um address zero when it boots and so how would it um uh how
+ would that memory map or does the cartridge you know automatically kind of put that
+ to zero zero zero zero the cartridge zero zero eight if you uh if you design it so that be is
+ being held low on boot then you completely bypass all of the boot code in the 2068 rom
+ and when you when you enter you'll enter into address zero of the spectrum rom okay well maybe
+ that's how the portuguese one does it and i didn't take the cartridge apart but um you know
+ i'm sure there's no extra circuitry in there other than maybe like you said holding the be low
+ so that when that cartridge turns on that it just goes straight to the you know the cartridge
+ right obviously be has to be um has to be configured so it'll only go low when you're
+ looking at the low 16k okay so it's got to have some decoding logic on it right yeah yeah that's
+ where the 138 comes in right right yeah huh it looks like i found the wrong link by the way and
+ a few folks are not not with us yet may explain where adam is trying to get in
+ might be playing androids he was the one playing with the cartridge which is great you know i mean
+ honestly i wish i had more time to kind of just play around with the system like
+ the old days but you know life being what it is it just kind of
+ it happens very sporadically yes
+ that's why retirement's nice yeah where you are jeff you're in retirement
+ yeah i um i'm what 68 this year so oh wow okay okay there's a lot of things i'm saving up just
+ for retirement to get done looks like adam can't join the meet i think he's using the other because
+ i did the same thing and it says the hostess that has another meeting in progress i had to go to
+ another link yeah that's bizarre so I sent I just resent a link from this session
+ let me just copy this and put it in are you like chatting with Adam
+ oh yeah he sent me a text so let me I'm going to copy the one that I used
+ And then I'll just put it in to the text for him.
+ Yeah, I'm not sure what screw up I made, but clearly I did.
+ Hi, Stuart.
+ I ran into one of your customers on the internet, Stuart.
+ You're muted.
+ oh my lord there you are steward yeah yeah can you hear me yep yep so what was he interested in
+ 2068 very few of my customers buy things for 2068 i have much less
+ but mostly what i have is for the 1000 zx81 um he has an 81 that he's uh i think a kit
+ or something that he's had for a long time that he's building and um
+ um people generally don't build the kits in recent years i think he got the the zx video
+ thing from you oh yeah a lot of yeah those are uh popular yeah yeah um i'm hoping to get more
+ of these keyboards for the zx81s um uh they have to make an um car has to make another batch in
+ germany and then i'll be getting them uh yeah are these the keyboards with uh with the little
+ micro switches in them yeah cool i like the way they feel they're very they work really well
+ unlike the original they have feel
+ yeah and i was kind of thinking of uh you know dktronics had one you know the little case with
+ the real keyboard right like maybe they got a like a ti 99 4a keyboard or something like that
+ and uh or just try and find one of those original but they're they've come across ebay once in a
+ while but they're they're not cheap they're not horrendously expensive but uh they're certainly
+ you know you're talking to three hundred dollars for some of those little keyboard things for the
+ for the 1000 right i was nice to have one i was actually working on an adapter to um to go to a
+ you know a full sight a regular keyboard just use a 102 you know oh okay like a pc keyboard
+ um when i discovered this product but it fits you know it doesn't change the form factor of the zx81
+ yet it's sufficiently tactile to be a pleasure to use so i think it's like i really like it um
+ so i know they made the same thing i think the same guy makes the same thing for the spectrum
+ the rubber key you know the 48k i actually have them for yeah i have them i have the one for the
+ zx 81 i have that with a different overlay for the z80 but i haven't put it on ebay because i never
+ had a z80 and i'm not sure i could you know i don't know i haven't done that i also have them
+ for the spectrum and for the um what you can use on the 1500 oh that's right yeah i just haven't
+ put them up either because um as a matter of fact i never owned a spectrum and i actually
+ bought one on ebay very recently i haven't even plugged it in got it from egypt of all places
+ and it came very promptly.
+ And it was actually advertised
+ to be a bad keyboard.
+ So I figured, oh, I'll order this.
+ I have the keyboard to replace it
+ and I'll take pictures while I do it
+ and make some documentation.
+ So that's one of my projects that I do.
+ How much does the Spectrum go for nowadays?
+ Well, I don't know.
+ They're all over the board.
+ This one went for something like $120, and I think I paid $30.
+ And it came very promptly by UPS from Egypt, from Cairo.
+ But I don't know that it works.
+ He said it worked.
+ I had video and everything with a bad keyboard.
+ It was exactly what I needed.
+ So I'll let you know.
+ Hopefully, you have a pal TV or working.
+ Do you have a pal TV, Stuart?
+ i i think i have a tv that i believe will work with it okay okay last time i did one years ago
+ it's tv is uhf 33 oh really yeah so i this is god this is back in 1990 91 when some gave me
+ spectrum but i had a regular tv and i think it came in black and white mostly on uhf 33
+ i did get some signal i was going to do a mod but never got around to it
+ my experience is if you buy the cheap chinese tvs a lot of them are built so they're just
+ can be run nationwide to across the the whole globe and a lot of them will do pal if you feed
+ it a pal signal they don't advertise it so that's something to look for too go to your clothes you
+ know used you know thrift store and sometimes you can pick up something like that
+ yeah well another another option actually uh that um i first got my hands on were channel 33
+ um and then and and the case of course they never any switch for channel 23 it also wasn't
+ um it wasn't metallized for shielding right when they started to sell them in the united states
+ the precursor of the ts 1000 that they punched a hole with a channel two three switch in it
+ and they metalized the inside of the case and also the modulators were different so
+ like here's the two modulators uh i don't know if i can put them on the camera um but
+ um they're the holes are off in other words when they mount on the pc board like that
+ yeah one has the hole here and the other has the hole here and you can see on at least most of the
+ moles uh that they were prepared to punch them either way right yeah yeah one's a uhf you know
+ the spectrum one's uhf and the other one's bhf three uhf yeah yeah those are hard and
+ almost impossible to find nowadays those aztec modulators i actually have a bunch but i've never
+ been wanting to sell 10 items on you know ebay i try to i i sell books at 15 but i have spare
+ parts i just haven't had the maybe in the summer when it's easy well there might be a market for
+ those because i mean other things use them you know not just the timex things you know the other
+ yeah it's true oh i didn't know that these were in common with them oh yeah
+ and uh because i i have uh many dozens not hundreds but i have i have dozens of of these
+ okay that's good to know maybe i'll put them up and find out what happens i'll learn from who
+ buys them what they're good for i remember seeing the aztec uh modulators in something else and i
+ just can't remember what it is off the top of my head right now it was a long time ago
+ yeah i mean the channel two four the channel two three one is fairly common in other computers too
+ or you know maybe i think video game consoles things like the astrocade actually uses one too
+ okay not the exact same one but the same brand and uh very similar aztec made a bunch of you know
+ there's a bunch of models of modulators they made but that timex one probably would work you know
+ for anything that's ntsc and black and white anyway right so and no sound right
+ like i said i was trying to look for you know i think the pow ones you can find uh there's
+ there's still selling those but the vhf ones i couldn't find any so just just to let you know
+ so so adam you you finally had success uh are you talking about getting onto the meeting or
+ getting my cartridge port to work what are we talking about your cartridge is working yeah yeah
+ somebody else somebody else mentioned in that too that they couldn't get in but i think hopefully
+ they are now yeah it turned out the link i had was it was posted um i don't know as a continuing
+ link and when i would try to join it would uh there was already a meeting somehow i messed that
+ up oh okay well it's all right but however i'm in i'm in now so um but uh yeah i got the cartridge
+ port to work well the cartridge to work i was able to burn uh just a test rom and uh i messed around
+ with that today um i'm not confused anymore but i was confused on how the um the bank switching
+ worked or how to choose a bank and um i guess you have to examine the doc file every single time
+ and when i say doc file i don't mean doc i mean dck or dsk or whatever it is the first nine bytes
+ so we were just talking about that adam the the doc file format is uh for the warievo
+ uh spectrum emulator okay and um those extra nine bytes are are for that emulator and the place that
+ you found all those you know cartridge images yeah probably saw that there's a 32k and a 64k ram
+ cartridge image i saw a whole bunch of stuff there's like a ton of images there yeah and so
+ when you go when you go back there look at those things and you'll see that the file size for those
+ two ram images is something like nine bytes each okay because they're not actually uh you know
+ images of a ram because there would be nothing there right sure it's it's just for the emulator
+ okay so is there a different place i should be downloading these rom images no no that website
+ has has the best list i've seen so far okay of of uh cartridge images but you do have to cut off
+ the first nine bytes okay yeah and then as you know as kevin and uh carl were saying you have to
+ then examine the next what is it eight bytes or so there's eight bytes yeah for the header and
+ the first one i think you know tells you whether it's going to be a language rom operating system
+ and that's what LROS stands for, or an application ROM operating system.
+ Okay.
+ And the application stuff is usually, you know, in chunks four through seven.
+ And LROS is zero to, well, not three.
+ Because use all of it.
+ Up to two.
+ Is this because some of the cartridges has RAM on them then or something?
+ No, it just has to do with whether it's written in machine language.
+ Okay, so for instance, the Zebra 64-column ROM, that is LROS, and it sits in the first two chunks, 0 and 1.
+ okay um there the spectrum rom sits in chunks zero and one okay and that's the one you have to
+ do the out two four four comma three or whatever right but that's that's because it doesn't have
+ the eight byte prefix that you know that everything else has it's just the straight
+ spectrum rom and you then have to physically tell i think the 2068 that you want it to that out
+ tells the the the 2068 to switch uh from uh using the the internal rom to using
+ the rom that's in the in the cartridge okay i see yeah i think technically it would be called the
+ home home bank yes the home bank to go to the uh not the x-rom bank to the but the doc bank yeah
+ doc bank yeah right and so then things like like you know android or the hot z um cartridge which
+ i've done what that is what's the hot z cartridge disassembler assembler disassembler okay that
+ might have been one i pointed out then there was it was a ton of stuff on there uh there's a
+ there was only actually four releases right for the 2068 of cartridge like official releases or
+ five or something like that what cartridges no there were there was more than that
+ i don't know about that many really cart yes i thought there might have been seven seven or
+ eight i think that actually really existed yeah i don't think it was 15 that many i think it was
+ probably like six or seven or eight
+ somewhere in that range. Yeah, I think
+ there was six or seven.
+ Yeah, there wasn't quite that
+ many. I mean, I'm sure they would have looked
+ to had more, but yeah,
+ I think it was six or seven
+ cartridges that ever made it out.
+ It wasn't
+ only Timex also.
+ Sorry?
+ Wasn't it only Timex that made them?
+ That made the cartridges?
+ Well, I mean, the official
+ cartridge format, but
+ obviously anybody could make a board
+ and throw in there.
+ Right, which a bunch of folks did.
+ Yeah.
+ But so
+ Android
+ and the Hot Z thing,
+ Hot Z is actually written in BASIC.
+ Okay.
+ It's a BASIC program that's been moved over to a cartridge.
+ That's cool.
+ And so it has to start
+ at Chunk 4.
+ And there's a whole
+ sort of routine that you have to do in order to make this happen because basic programs actually
+ start at around 28k and chunk four starts at 32k so you have to you know do this little song and
+ dance of a program to move your thing up in memory before you actually port it over uh you know to
+ the cartridge that's already been done for the for the hot z cartridge image that's available
+ right um i i would suspect that most of the game um programs are actually cassette programs that
+ were converted to cartridge yes it was a little song and dance and probably from the spectrum as
+ well rather than being absolutely yes yeah yes um there's a chess that was a scion chess program
+ for the spectrum okay yeah yeah but the big the big thing is is i don't know about the doc you
+ know those those nine doc files bytes the header bytes for that that's one thing for the doc
+ program to understand but like i said you can always go to the aros well they're just called
+ cartridge header bytes there's eight bytes that every cartridge has to have right and that and
+ within those eight bytes you can tell if it's an l ross and a ross you know what chunks are supposed
+ to be enabled or not that way you can find and understand you know well what do i need to set on
+ my little cartridge board right to run that properly yeah i figured that i'd burn the rom
+ correctly and all that stuff because i i've used this rom burner quite a bit um and i dumped i got
+ off the nine bytes and then i was trying to look at where the code might start you know and i'm
+ familiar with z80 but i i didn't know where to start looking for the code and i figure it wasn't
+ the first byte which turned out i was right and uh so i was like well yeah this is the third and
+ fourth byte tell you where the machine yeah i read or skimmed your email or right post yeah it
+ was pretty long and lengthy but very good i'll have to print it out and keep it for files well
+ there's also that site and i know when i went to that site it says well this is a bad site but you
+ know you can continue on but anyway uh maybe there's some bad things on it okay yeah okay okay
+ well it's only bad from your side of town well i've got i've got like i've got like norton
+ running and all that stuff too so you know you never never know but anyway that one is a really
+ good explanation i think the technical doc the technical manual kind of talks about it pretty
+ well too but um uh you know that's a good write-up on the web that kind of really goes into explaining
+ you know, the L ROS, the A ROS, and we were kind of talking about at the beginning of the meeting
+ that maybe we could run the Spectrum ROM, but then I was, you know, well, you have those extra
+ eight bytes, right? So now all the code shifted by eight bytes, so things won't line up. So I don't
+ know, you know, but then they were talking about, you know, well, just pull the bank enable down low,
+ you know, when you're accessing the first two chunks, and then it'll access the Spectrum ROM,
+ And it should work, you know, without having to do the out command.
+ You should just be able to plug that cartridge in, turn it on, and it'll boot right into Spectre mode.
+ Although I think Jeff was mentioning sometimes the SELD might be in a different video mode, right?
+ And so it may not be, you may not get video.
+ So I guess.
+ Well, that's important.
+ Yeah.
+ In his adaptation, you know, this is an interface thing.
+ I guess you write the code.
+ you know you send that out before right jeff sorry i'm muted yeah um that uh i have a little
+ z80 stub that automatically does that so that way you can actually and now like i said i know
+ on my portuguese machine i think when i put the cartridge in there for the emulator spectrum
+ emulator it just it just boots up into spectrum mode so you know i i don't know if i want to take
+ my cartridge apart to see what they did in there or maybe somebody else has one that's already
+ kind of falling apart or something like that but you know to see how they you know connected it
+ because i'm sure you know it's just a spectrum rom that they have inside there i don't think it's
+ any you know there may be some decoding circuitry like uh you know david and jeff are mentioning to
+ you know to enable the bank enable when it's looking at the rom you know the home rom area
+ so instead of going to the timex rom it goes to the cartridge rom so
+ so but um go ahead well i was gonna say that i'm looking at the the list of uh files that
+ uh is on that site it's i forget what the guy's name is it's carl something or other
+ who i'm gonna put it in the chat and um so adam one for instance one of the games uh
+ Horus and the Spiders and Hungry Horus are originally Spectrum games.
+ Yeah, I actually played those from tape, from Wavefile, just a few days ago, because I've been going through,
+ and I think I've played all the original Timex releases except for one or two now.
+ I think I mentioned this two weeks ago, and I've been playing one or two, three a week, maybe.
+ It only takes, the original games only take like two or three minutes to load, which is, it's not as fast as a cartridge, but it's not too bad.
+ So you should do Popeye and Qbert next and report back.
+ All right, I'll do that.
+ Last time you kind of gave me homework and I said, I'm not going to do it.
+ But then I decided I was going to try to get the cartridge to work before the next meeting.
+ So that's why I was like, I'm going to do it.
+ And you might want to look into a zero insertion force socket.
+ Yeah, I thought about that, actually.
+ That's what I have on my Astrocade.
+ Maybe I'll order another one of those cartridges from you
+ and just solder one of those on there myself or something.
+ The problem is that there's two styles.
+ There's the 3M style, which has...
+ Here, I'll just pull one out.
+ Might be too tall.
+ Right. Well, there's this 3M style, okay?
+ And the problem with the 3M style, you can't...
+ Yeah, that's what I have. Yeah.
+ You can't really see it.
+ The pins are not round.
+ And they are sort of rectangular shapes.
+ And you have to, I've tried more than once.
+ It doesn't fit into a regular socket footprint.
+ Yeah.
+ There is this old Aries style, I believe, which you might be able to see here.
+ And it's got this little lever.
+ Oh, okay.
+ I thought of this off as something really old.
+ They don't show up very often.
+ but look on ebay for it because this does actually have round pins well maybe you can
+ point that out in like that like a the chat or put it in tomorrow or something like that oh by
+ the way i meant to ask earlier does the um like when you put posts and things in there or like
+ links but they get saved somewhere after the meeting no they don't okay i was hoping that
+ i try to remember them okay you know what and tonight i will just copy there must be a way i
+ can just copy. I think there's a way you can save the chat too. I will figure out how to do that
+ because it'd be handy. I thought I thought I was just overlooking it but okay. Yeah I'll figure it
+ out. But let me show you I don't know how well these come out but this is let's see this is an
+ Astrocade cartridge which has basic on it and here is this ROM I don't know this is that what
+ you were talking about so I have this you know so I have currently I have on here what I have an
+ Astrocade demo that was programmed in 2019. So this would be handy to have but I don't even
+ if I guess you just wouldn't be able to close the door but the door doesn't have to be closed on the
+ 2068 to actually make the cartridge work right it's just gonna be handy right there's yeah there's
+ no connection yeah decorative yeah so you know what I stand corrected Aries sockets are available
+ from DigiKey, Newark, oh and Mouser too so all the popular all the popular folks carry Aries
+ Yeah, because you kind of want to get one that's skinnier, right?
+ Or not as tall, obviously, because then you probably would be able to show it.
+ Yeah, that's the great thing about this Aries socket.
+ It's not much higher than a regular socket.
+ Yeah, right.
+ It looks like it's very breakable, however, but I can't really tell.
+ It's pretty sturdy.
+ Is it?
+ Yeah, yeah.
+ I mean, I recognize this one as being from, like I said, I desoldered this from something,
+ and I know the person who soldered it onto a circuit board did that back in the 80s.
+ oh okay but you know i think that what kevin was mentioning too you know get you a big
+ you know flashy prom you know right memory and then you can just program a bunch of crap in there
+ and i do and i do have a whole bunch of um 256k uh um eeproms or double eeproms whatever people
+ call them but they're not i don't think they're going to be compatible with that timex thing
+ i mean i don't think what's the model number of the chip you have oh i don't know offhand
+ Is it a 20-C256 or something?
+ Hold on. I can get it handily. Hold on.
+ Yeah, it should be compatible unless it's something totally whacked out.
+ But all the 27-2800 series should be fairly compatible.
+ The only problem with this particular design
+ is that it doesn't support multiple images in one ROM.
+ I mean, you could burn, say, eight different things to one ROM,
+ but it's only going to see the first one.
+ Yeah, I did notice that, yeah, which is fine, really.
+ I mean, all I need is 40 different EPROMs, and I'll be safe.
+ Well, you know, I mean, you know, the circuit to be redesigned to use, say, a dip switch to select different, you know, different sections of a ROM or, you know, a rotary switch or whatever.
+ I think there's some out there, aren't there?
+ Isn't that one guy in Portugal that has multiple games on his cart kind of doing something like that?
+ He uses slide switches.
+ He's in Argentina.
  Thank you.
+ Oh, Argentina.
+ Yes, I was hoping he was going to join us tonight, but he says he's traveling.
+ I saw one of them that had the dip switches on there, so you could pick which one you wanted.
+ This is an Astrocade multi-cart, which is what you're talking about.
+ So this uses the dip switches, and it's pretty handy.
+ I like it.
+ so i did i did find my um uh uh these i think they're 256s but i even with i've got my freaking
+ magnifying glass here and i still like got maybe if i change in my reading glasses here dang you
+ know you know what's good for those two is the phone and you can zoom in on it here's the sexy
+ look you want to rock i'm well past that i have to use my binocular microscope anymore
+ well let's see actually i can read it now it's um it's i don't know it's the 39 sf 040 from sst
+ i don't know if that means anything to you yeah yeah so that's uh um you said zero four
+ uh shoot i i forgot you're supposed to be writing this down for me david
+ i know what you're talking about yeah zero four zero uh that's a four meg four meg chip i think
+ no i think it's a well it's a four mega bit i think or something like that yeah divide divided
+ by eight yeah yeah yeah that's a big ass chip not to put too fine point on it but yeah
+ yeah i have a whole bunch of them i actually bought them um because i bought them in a lot
+ on um on ebay like new old stock or something like that and it was easiest way to get them for
+ me at the time that's uh that's an eight megabit chip yeah move okay all right well um well i mean
+ getting new chips it's not a problem i mean i'm sure i can find them around yeah yeah good luck
+ the the 27 uh c256s are in short supply are they okay mouser and digikey right now and
+ they are if you can find them astoundingly expensive for what they are really okay that's
+ too bad yeah yeah yeah i don't i don't order stuff from china but i do hear that like a lot
+ of times people are getting screwed over by um getting chips that aren't even really what they're
+ labeled as they're just fake, completely fake. Yep. Yep. Yep. Big market for that in China. Yep.
+ Yep. Yep. I ordered some 2726s from, um, AliExpress and I got a bunch of EEPROM,
+ windowed EEPROMs when what I wanted were non-windowed one-time programmable EEPROMs.
+ That was the image I had, you know, that they showed was the non-windowed and it's that got, you know, devices that were probably from 10 years ago.
+ Yeah, good time.
+ That might be something to think about, you know.
+ I think there might be a little market for that, having, you know, multiple cartridges on one board.
+ Multiple images, yeah.
+ Plus, you know, especially if somebody explains, you know, especially with a basic program, right?
+ That's really easy, I think, to convert it to a cartridge, I think.
+ I can't say that I've done it personally.
+ I've done machine language on a cartridge personally, but that's easier.
+ But I can't see why it wouldn't be that hard to make a basic, you know,
+ copy the basic code out of, you know, capture RAM,
+ move it over to a cartridge, put your header bytes in there,
+ and see if it works.
+ There's a program, and I don't remember where it is,
+ put this program in one of the magazines
+ or newsletters for doing
+ exactly that.
+ Tim might remember.
+ There's a lot of magazines
+ out there, so holy crap, that's a lot
+ to go through. I'm not much of a
+ hardware guy, so I didn't really keep tracking
+ any of that stuff. In fact, I'm not a
+ hardware guy at all.
+ Yeah, but that's software.
+ Yeah, that's software.
+ But it deals with the hardware.
+ an all software deal with the hardware uh no way can't have one without the other
+ distraction that's why i'm pure 100 emulator i don't have to worry about giving out
+ my worry about hardware is if it breaks i remember as a kid making models like oh look i got this
+ model snap
+ the one piece
+ you needed is gone so
+ no I prefer emulators only
+ yeah
+ those teeny tiny little plastic bits on the airplanes
+ yeah yeah
+ or you're working on something late at night
+ and you need something else and it's like
+ oh I can't the hobby store
+ is closed so what I like about software
+ is oh I need that library
+ hey go download it off the internet oh we need
+ a new compiler download it off the internet
+ done deal you know i don't know if anybody's looked into the you know the div mmc of course
+ but um you know i think that runs
+ it has to run from the spectrum code right for for what it does because it creates a menu system
+ and all that kind of thing um i don't know if there would be any interest in maybe converting
+ that maybe to you know so you could just run it on the 2068 directly you know using the 2068 calls
+ so the the div mmc uses something called esx dos which is some kind of closed source thing okay
+ yeah i mean i think that the people person responsible for it you know would
+ give you the source if you asked and you know but yeah and it's the trouble of going through but
+ you know i was just kind of thinking if that would be you know because we don't really have anything
+ like that for the the pure 2068 right obviously for the spectrum it's there but well so so just
+ you know put a little you know a little teensy or um you know arduino in between the two of them
+ and do on the fly rom call uh translation yeah that that could be done too might add a little
+ latency in there i don't know how much but uh put a little 2068 between the two and
+ i don't know man i think a raspberry pi will blow the 2068 out of the water but
+ these days but yeah that's the good point you know i mean i have a dimmc you know but like i
+ i don't get around to using my things too much but i was just thinking that might be you know
+ along with adam's cartridge um and you may actually maybe can use yours maybe instead of
+ like the you know the jumpers you just have little you know the those jumpers but if you
+ got like a wire jumper couldn't you maybe like wire from bank five or chunk five to
+ four or something like that or like you mean so i could select a different chunk
+ like off the cartridge like or excuse me off the uh eprom so like if i put two different games or
+ whatever i could do it that way is that right you'd have to you'd have to put it in a different
+ address space in the eprom obviously right they can't pile on top of each other but you know when
+ you're adjusting the address lines on those jumpers right or maybe you're enabling certain
+ address lines yeah i don't know how those jumpers work actually they just come out of the decoder
+ right and it's just uh but i think if you if it's decoding you could say well when chunk five turns
+ on i want it to go to my chunk four so you need a little not the same kind of jumper but you need
+ a jumper with a little wire on it right so you can jump from uh but i don't know i don't know
+ i'd have to see the schematic for for that thing but the schematics available look for this yeah
+ yeah so what you have to do is i've done this is um you have to put
+ the enable uh let's see is it address line 13 i think you have to send one of the address lines
+ to a switch and then uh switch between uh 13 and 14 on the rom if you have a if you have a 32k
+ eprom and that'll select that'll select between you know the upper the lower and upper 16 right
+ right um and then if you wanted to do you know a 64k or or something bigger you know you just need
+ a bigger you know more switches more switches just like the one you have with your value
+ cartridge there yeah you know you just kind of have to make sure that the banks are the same on
+ on the different programs oh right of course yes they all have to sit in the same spot
+ or put a 2068 between the two and then you know do some on-the-fly translation
+ well you could you could probably hook a decoder chip but you know use the decoder chip because
+ you get eight outputs out of it right so on 138 you do anyway and then you could hook that to
+ you know three dip switches there's your you know your eight possible things and that would that
+ would that would go to the proper you know set up the proper addressing yeah so that you could
+ fill that eprom one eprom up and then you're you're kind of manually selecting the uh the higher
+ address lines right so that it would pick whichever one you had well by the next meeting
+ you'll have that ready for us carl is that is that what you're saying i don't know about that
+ maybe maybe uh i don't know david's got a better workflow for oh this is too bad i've got these
+ i've got these crazy little um rotaries rotary switches and they go they go to 10 but they've
+ only got uh six pins so if one is common that leaves you with five and two to the power of five
+ it's probably some of those are some of those are like bcd yeah exactly or
+ or something right i'll have to put it on a circuit board and see what it does
+ you got any other to go to 11 no
+ wait wait this one this one goes to 11
+ we're gonna make it one louder but you know
+ but that might be interesting that way you could put a bunch of
+ games on one cartridge right
+ that was just not that
+ there's a lot of games to begin with
+ on cartridge to be you know but
+ oh there's Hubert and Popeye
+ and
+ Star Wars one
+ you know
+ the multiple
+ Horace's
+ and multiple
+ horses what do you mean by that
+ they made like three or four
+ of those games Horace goes skiing
+ Horace
+ oh horus yeah yeah yeah horus goes home horus home alone i do remember uh reading in retro
+ gaming magazine a few years ago that for that little scion um lap not laptop but like palm
+ top that came out in the 90s um that they made a horus game for that and like a few years ago
+ they ported it to the spectrum which is kind of interesting do you guys know what i'm talking
+ about by the scion like little yeah the organizers series three or series five i don't know what
+ it's called but it's like it's a little it's about this big i think yeah it's like a calculator it
+ looks like a calculator yeah that was a series three three and five and yeah yeah i don't know
+ if they were ever released in america i don't think so they did release the series three in
+ the series five these were clamshell pdas yeah that's what it looks like in the picture
+ i knew a guy you know i was in ohio that had one um symbiose i think was the operating system that
+ was on it that then went on to do other things yeah that's right you know i've been seeing some
+ things pop up on my youtube that some guys recreating that that scion um i guess he's
+ using new hardware so kind of like maybe with similar things just doing with the with his
+ hardware and emulating the 2068 huh crazy yeah he's got like think he's up to like i don't know
+ 13 or 14 you know parts in the series so
+ this is a youtube video that you can watch or what yeah yeah he talks about yeah i haven't really
+ watched them because i'm not you know that interested i mean i i do remember those from
+ back in the day i don't know anybody that had one but i think they did sell them here um
+ but it's just like you know you just had to know that's what you wanted you know and or you were
+ interested in that kind of thing to really know where to buy them from they weren't terribly cheap
+ um hp made a similar pocket computer but for lack of better terminology it was another
+ carm shell atari made the pc pocket yeah which was i mean these were four or five six hundred
+ dollars years ago they weren't yeah they weren't cheap yeah i had the atari one the little yeah
+ their little pocket computer and then i had you talking about the portfolio is that what you're
+ yeah basically i did the same thing yeah uh and then i had the uh you know uh the hp the 200 lx
+ which was their dos based little palm top they called it a palm top pc yeah um one of the
+ one of the timex folks went on i think it was a guy named bill skirm went on to scion after timex
+ folded and but that was the the early scion devices like you know the calculator looking ones
+ with one line of lcd i don't think those ever made to the u.s but i know they're fairly common in
+ britain yeah well they made a lot of software too you know they made a lot of pretty good software
+ actually too and from what i recall that was some some pretty high class software that they made for
+ the timex i think because they didn't they make like view calc and i was gonna say yeah i think
+ they did view and uh view 3d or the one where you could you know the demos like the cup you know
+ the wine glass it moves around on the screen and everything i think scion made that and yeah yeah
+ they made the four major programs for the ql yeah oh yeah because archive and easel abacus archive
+ easel and what am i doing amicus okay quill that was yeah yeah yeah yeah i still use quill to this
+ day really i was looking for a i wanted a word processor at a black background yeah all the ones
+ i tried to use for different platforms wouldn't work that well but they didn't have great black
+ black black you know everything's white background just too rough on the eyes so i said bag it i'll
+ just basically throw on an emulator on my little netbook and run quill uh you can there's another
+ program that will convert from quill to rtf rtf into open office i'm good so what do you got against
+ wordstar uh no black background trust me wordstar on cpm was black background oh okay i use workspar
+ back in the day yeah i i don't know i think i might prefer quill over word star so tim i have
+ a question you run ql on an emulator so you can use a water processor yeah that that is absolutely
+ the coolest thing i've heard all day i have a little um eight uh asus netbook they use on my
+ semi my cinema recliner i have my little netbook on a piece of wood so i have a surface for my mouse
+ uh and then i run uh smsq emulator uh which is actually a smsq emulator not a true q dos
+ emulator fire that up far and i just start actually start exchange which is all four
+ programs put into one and then just do all my word processing i save it locally i save it instead of
+ inside a q excel win file i save it to the to the file system of the linux netbook and then uh run
+ um uh jeff wicks wrote the program that right converts from uh from dot doc for you know the
+ quill format to rtf which is unusable about anything and then i'll typically copy it to my
+ desktop by going through my nas box nice so just copies it from an ad you know you know they got
+ chromebooks now even windows now but you know the thing with dark modes you know i mean you know
+ yeah yeah browser has dark mode now and i use it on my word yeah but word processor i mean i tried
+ to open up open office in dark mode it doesn't really work very well it just sort of thanks it
+ so i really like having dark mode word processors tim you you have the advantage too if someone
+ decides they break into your file system what are they going to be able to get nothing they're going
+ gonna be like what is this what is this security yep security well i actually wrote something many
+ years ago called complex ascii rotation whereas with most most computers if you seed the random
+ number generator with a certain value the next value is predictable meaning if you get the next
+ value and then a month later you do the exact same thing with the exact same scene then the next few
+ values can be the same so basically you can take a text file rotate each character by a certain
+ amount by the random number it looks like garbage but then you run through the program again with
+ the same starting uh seed and it'll then untranslate it because you know what the
+ random value is you undo it so oh it's too bad david solly signed off because that's one of his
+ topics is uh is encryption so i want to know tim the the piece of wood that you have it on that
+ solves the rompac wobble problem no i'm talking about my netbook not my zx although i did solve
+ the zx81 rompac wobble with pegboard uh-huh and duct tape nice i duct taped the the zx81 plus the
+ memory onto a board and that way it solved the problem yeah i also have the other problem of
+ you guys ever have the uh shag carpet problem with your x81 where you set on the shag carpet
+ and then suddenly after five minutes it disappears and you're like what's going on you're like oh
+ the heat thing is underneath i'm putting on shag carpet oh that's probably not a good idea
+ i learned that early on when i first got it yeah one of the first things i learned was how to
+ replaced the heat sink on the um on the computer and actually would desolder the
+ desolder the the regulator and mounted it on a much larger heat sink the other one i found was
+ i had a um a cassette player built into my stereo you wanted to record from the t from the radio you
+ hit the record button right when i went to the zx81 i got one of those little uh portable units
+ the typical desk unit right well you push record there and you can hear things being recorded later
+ but it didn't actually record loud enough you had to push play record so my first time is trying to
+ save the x81 programs i'm like i can hear it why are you going to load play record that's all i
+ have to just read the manual kind of getting back to just stewart's keyboard thing for the spectrum
+ one at least i know they make them with lights yes right because i think rw rwap or whatever
+ over there they make the overlays you know the keyboard rubbers that are transparent
+ right so these led lights shine through them so you can get uh you know some very interesting
+ looking spectrums with all the lights and uh you know all that kind of thing i don't think they
+ you know that i kind of was looking at that for the 1500 but the overlay i think is a little you
+ know obviously different right it's not a it's not a spectrum it's a ts 1000 really right with
+ so the overlays on that particular rubber piece you know are unique to the 1500 right so you
+ couldn't just uh throw a a spectrum one in there and i don't know maybe i'm sure all the letters
+ probably line up right but i don't think the the uh the tokens will be right yeah that's correct
+ the the i mean the the the rubbery bit is exactly the same um there's a there's a guy
+ whose name escapes me right now who makes all those things and then um by delight carries some
+ of them yeah like to be nice it'd be nice if they made some 1500 ones that would be kind of cool
+ um but um the 1500 that's pretty rare machine am i right it seems like it
+ uh there's three on ebay right now yeah i don't know if it's particularly rare but um
+ it's rare in the sense that it's the only machine that's kind of cobbled together with spectrum
+ parts right and it's other than the spectrum well the spectrum they made they made millions of those
+ right but you know the the 1500 has a unique um you know the the metal piece that goes you know
+ because of the tokens and everything so it has to have a unique metal cover that goes over the
+ keyboard key you know the chiclet keys and then the actual chiclet key late the the rubber itself
+ you know the silk screening on that's totally different well not totally different but you know
+ mostly different but um and then like i said they made some like i said that are kind of
+ transparent now yeah okay there's stewart showing the keyboard and then you you're on mute stewart
+ so if you're talking i've got my 1500 in the garage should i go get it yeah yeah go get it
+ yeah how many were that were made of the 1500 i'd say i don't know how many but 1500 that's
+ got its name well i know i know there's two motherboard revisions right for that so they
+ must have made you know enough of them to make you know probably i don't know four or five thousand
+ maybe who knows now on the timing on the timing of that that that came out at the same time as
+ the 2068 or before the 2068 it came out before it did come out before it yeah it came out in the
+ summer basically of 83 and it was really a flop i mean yeah they didn't really sell you would think
+ that many of them but i don't know what that many of them really you know well they had 10 000
+ they'd cut the 1000 down to like you know 39 yeah and they brought the 1500 out at 79
+ dollars and it's like you know for i mean granted it had the 16k it had the you know the squishy
+ keyboard but you know it was too late yeah it was too late there it is there it is in all its glory
+ ah he's missing the label yep i of course i couldn't get the label when i found this one
+ years ago oh you know what i can help you out there
+ where did i put those here we go actually i've actually got a sheet that's got timex sinclair
+ you know i've got every uh in a word file or something but you know it's got 2020 2010 2030
+ 20 i mean things that never existed you want me to cut one of these off and send it to you there
+ you go i'm fine i don't worry about it okay you guys ought to recognize this one right oh there
+ you go um so when i bought this one it was sitting on top of an apple 3 at a computer show
+ oh wow eyes lit up yeah this guy goes oh he's gonna buy the apple 3
+ i sort of did it wasn't what i was looking at these like and i think this one had uh has a
+ zx81 uh rom in it rom and it had an overlay of the zx81 so i went to my one box and let's see
+ nice oh nice so it's a plus yeah cool very cool that's that from a guy in virginia
+ of course there's also
+ hey oh where did you get that what what is that everything i've got is at least 25
+ been like 20 to 25 years ago this is the pc 8300 the hong kong special yeah yeah so there was a
+ there was a company that that you know ripped off the 1000 roughly um and and that came out
+ with a gazillion different names like the futura and the unit lambda yeah the lambda 8300 was was
+ one of them um and this little sinclair calculator yep it's the programmable calculator
+ yeah wow nice the guy in england owe me some money so he sent that
+ so he's gonna break his legs oh you got a tv wow the sinclair tv yeah wow that's pretty rare
+ and that's the large screen version that's a true crt right yeah they made the microvision
+ which was the the long one regular crt that um what's his name for the football player
+ oh uh terry bradshaw actually advertised okay that's the sideways screen uh
+ the microvision has straight on crt yeah the one you just showed us was the sideways right
+ yes where basically the beam comes along yeah it's pushed into the into the phosphor
+ on a regular tv you're looking at the other side of the phosphor where the beams hit
+ this side you're actually looking at the phosphor and there's a magnifying lens right
+ across here to make it a little bit bigger it takes a funny it takes a funny battery if it's
+ in here and of course it's analog so um it's not gonna work i guess i couldn't hook up it does take
+ ac adapter and yeah it does have ac and hit earphone so i could like hook up a you know a
+ computer to it tim is that a polo pulse battery that it takes it is i want to say it might it's
+ a flat battery pack yeah it was a battery um polaroid made a battery for their uh one of their
+ cameras it could be something like that it could be called a pulse battery yeah they might want to
+ check the caps in that thing especially in a high voltage they may not be too uh too happy i'm not
+ gonna fire it up yeah add to my collection somewhere i've got the x1 button radio that
+ fits in your ear oh wow wow i know sony obviously with the watchman right they kind of
+ continued on with that that train of thought with the sideways crt hitting a curved piece
+ of phosphor yeah they came out with a bunch of sony watchman's right that were little nl tvs
+ i have a question about that radio like you're saying the radio fits in your ear
+ the whole radio yeah look up the x1 x dash one sinclair x dash one radio button i'll trust you
+ i trust you and you can tell me anything apparently i'm like oh okay it's got a wire
+ that hangs down this year antenna and it's got like a single button click to advance to the next
+ station oh you know iowa iowa had you know headphone stereos like that that had radios
+ built into the headphone you know so that yeah you could you didn't weren't carrying around
+ anything it was all part of the headset itself and i'm sure other companies didn't do but yeah
+ yeah i bought that years ago when it first came out wasn't terribly expensive
+ i think i know what boxes in but it's the bottom of about five others yeah yeah you need a sinclair
+ c5 scooter then you'll be i wouldn't mind getting one they are a bit pricey i only know of a few
+ that made it into the u.s yeah uh who would someone someone bought one in the u.s the guy
+ had one pardon the guy from time designs had one yes i think yeah uh um david letterman contacted
+ somebody in the u.s said i want one for my show they sold it to him so letterman i think was on
+ cbs at the time or nbc but the corporation bought it and there is an 80s tv show where some kid has
+ it and he's running it around the set as part of the tv shows yeah so he's a new thing he's working
+ on but it was actually just a c5 they basically got it and said oh hey we got this in the in the
+ back let's reuse that on the set so there's a few that made it to the u.s not many but they're still
+ kind of price a couple thousand i think yeah no dave jones has one because recently he did a
+ youtube video on it taking it apart and seeing what was inside of it is he oh man is he in the
+ u.s or outside uh he's in australia okay yeah besides lead acid batteries yeah well he shows
+ how the cabling was in the brakes because he takes it apart right because he's trying to
+ refurbish it and uh it's you know as he always likes to say a lot of it is pretty how you do
+ how you doing i was put together from a vacuum cleaner i think yeah something like that it was
+ my understanding it was uh you know pretty pretty i think it was a washing machine if i recall
+ something like that yeah just an off-the-shelf motor i mean yeah he he runs the eev blog but
+ yeah he's he's had a couple you know episodes on the on his c5 and just look at the wiki site it
+ was it's a washing machine motor okay well wait a minute uh uh that reminds me that that there was
+ an appliance manufacturer involved in that and that would explain it yeah it's like a company
+ that made washing machines was somehow one of his investors in terms of bringing it to the united
+ states i don't think they ever sold them in the u.s i know i would have i would have heard it because
+ I've kept an eye on everything Sinclair-wise since 1981, so.
+ Well, yeah, once Timex moved in,
+ I think Sinclair kind of moved out from his USA stuff.
+ Except for the QL,
+ because Timex was out of the market by then,
+ so they re-established Sinclair in the U.S.,
+ tried to sell the QL,
+ and then A-plus response bought all the surplus QLs once Amstrad,
+ because amstead didn't get the u.s rights i think and then a plus response in new hampshire
+ whatever it was bought whatever sinclair had left of the usqls because it used to be like i don't
+ know where physically it was but one sinclair plaza or somewhere like that i think that was
+ was that where it was yeah but it was actually you know sinclair one sinclair you know that was the
+ address right i think in my first i think my first or second e-zine i talked about the ql in
+ the u.s i think i have it documented along with a picture of the location or something yeah but
+ it was sinclair plaza i think one sinclair plaza and i was like wow that's that was back when uh
+ an address meant something you know hey they got their own you know plaza man i think initially
+ they were in boston and then later they were in new hampshire you know sort of may know more about
+ that he that was probably but more his time time right now that's pre-stuart oh is it really yeah
+ yeah because they were doing the zx31 you started in 83
+ yeah okay yeah that would be yeah because i know they were doing the kits the kits and the
+ built pre-built here yeah yeah yeah before timex really you know got their hands into things
+ so tim you you read the story about uh you must have read the story about american express because
+ you mentioned it in the zx zine did did you actually ever see an american express the
+ american express campaign no um no one that i knew of uh had any american express think back
+ in those days it was fairly
+ I remember somebody
+ giving me a copy of Syntax
+ Z8 from the Harvard group out of
+ Boston like one of the first
+ newsletters
+ that did the ZX81 I also got a copy
+ of
+ Sync magazine
+ that was a spinoff from computer
+ created computing
+ David All
+ is pretty active on
+ Facebook
+ book he's still around okay yeah he's still around exactly you know you you see him pop up it's like
+ oh my god that's you know that's mr creative computing and he did a couple of those books
+ on basic yeah i got the 101 and then the more one i'm not going to read through those all the time
+ yeah that was my first reading they're actually pretty good to look at um like uh since i go
+ through the history of the astrocade and stuff i realized that a lot of the programs reports from
+ those books and so like i can kind of trace the history of some of the basic programming that was
+ done in the late 70s on the astrocade because of those books that's kind of kind of neat oh that's
+ cool yeah that's cool sync magazine was the one that that was a lifeblood of zebra when we were
+ in uh in the timex market we had full page ads in sync magazine every month and uh yeah i remember
+ doing them with like a dot matrix printer at at double scale and taking the copy down the block
+ to where there was a local newspaper and they had a camera that could shoot a big and they would
+ accurately shoot it down and i'd send it down send them the artwork so wouldn't they think
+ it looked like decent resolution it looked like decent resolution without going to a type set
+ which they got in the block but was expensive yeah i used to like sync magazine because of the
+ the art all the covers i don't know who's drawing all those pictures but man those were those were
+ some awesome awesome pieces of art man yeah our own version of the bite magazine art similar yes
+ exactly right but but bite magazine was as big as a yellow the yellow pages you know oh man that
+ was good that thing was crazy big that was awesome never as big as computer shopper was
+ oh yeah that magazine was awesome yeah i built a lot of pcs using those ads in that magazine i
+ still have a few around somewhere i kept them just just for uh uh you know sentimental state
+ because yeah they're freaking you know inch and a half two inches thick some of those talking sink
+ yeah yeah yeah the art I mean all the yeah was great on all those though just one thing to look
+ forward to but uh you know that was a really good magazine I'm really disappointed that you know
+ pretty much all of them just pretty much when Timex called it quits they just stopped you know
+ I could see you know maybe a couple of them continuing on just because you know I mean the
+ support was still there and it actually got better right as as time went on for for a little while
+ there anyway and yeah but we just had no you know mainstream magazine what do you mean it got better
+ the support got better from what do you mean by that from who well you know the the community got
+ together because we were orphaned right and so i mean like the support and everything for the
+ machines you know rose up you know i mean at times wasn't making anymore but um you know the support
+ and the community wise really in my opinion kind of rose up uh for i'd probably say at least at
+ least five years after they they'd gone you know i need probably more after that but i think by the
+ probably by the early 90s i think everything was pretty much really starting to die out for that
+ i mean there were some hardcore people still supporting it but um i think for the there's
+ some hardcore people in this group who are still supporting it so it hasn't really died out if you
+ go look at the software that was available uh i mean timex died they went away and then later you
+ had pixel print which was a desktop publishing program he had uh i mean who was it did that
+ was it lemke or somebody yeah print he did a bunch of font programs the software was actually
+ better than it grew yeah it really got better so tim um lemke mentions in in one of the issues of
+ like time designs or something that you know he finally bought a disk system and and when he when
+ he says finally bought a disk system this is like very late in his development of uh of pixel print
+ and he talks about how you know all the versions prior to that were written using a cassette
+ that's a bit odd but yeah yeah
+ so he wrote this you know this decent desktop publishing program for the the 2068
+ using cassette well that that makes me wonder what there must have been i guess like on the
+ commoner 64 on the ataris and stuff people would write their own like um improvements for the
+ cassette uh output and input so they could like double the speed or quadruple the speed or
+ whatever did they have something like that on the i don't think so they have the the the winky board
+ which was so the zx1 and others others were known for being if your volume wasn't quite right you
+ couldn't load or save so the winky board was in between the two and if you got the volume quite
+ right the little green light a red light would go on saying good and then you could get there you
+ know help you guarantee you're going to get good saves or so um i learned by watching the screen
+ because when you did a save on the zx81 it showed up on the screen i knew exactly roughly where to
+ put the volume to get a good solid save so i do like start a save stop it go back and then do
+ actual save once i had the volume set then i left the volume alone yeah so uh on this basic here by
+ the way is this backwards to you guys or it's backwards to me is it correct to you it's fine
+ okay that's nice then um there's a little there's a little red led here and that does the same
+ function so when this is glowing red you know that the volume is set properly and so when you're
+ saving um you'll and loading actually you'll know so yeah very cool well i know for me once i got
+ to 2020 man that thing that thing was pretty rock solid to be honest with you oh yeah yeah
+ the tonics well i don't like i said we talked about it before who made that sampo or
+ somebody, but anyway, that thing
+ was pretty solid.
+ So, to your point,
+ Carl,
+ Timex Sinclair user
+ also gave up,
+ well, they sort of gave up a little bit
+ earlier.
+ I thought they gave up at the same time.
+ I thought Sinc and Timex Sinclair user ended
+ about the same time within like a month or two
+ of each other. Yeah, yeah.
+ Well,
+ well timex sinclair user was late to the was later to the game
+ they were sort of foundering at the end there yeah and i think they were kind of coming from
+ britain i think they're they their primary it was publishing was in britain oh was it
+ americanized version of of um of sinclair user and so uh and the the if you look at who did the
+ publishing you'll see some gladstone names okay okay and so it's you know it's the same guy
+ folks who did gladstone electronics yeah okay yeah those are pretty good magazines too from what i
+ you know i you know well that's all you had back in the day was was magazines right we didn't have
+ the internet or anything like that or books and magazines the time is the user came across a
+ more childish aimed at a younger audience yes yeah think sometimes again i was but yeah that
+ but then you know i was you know 14 at the time so i mean it was i mean i i understand there was
+ we were children tim we were we were you know the younger audience you're making me feel old guys i
+ was in my 30s when that thing came out oh my god you gotta be i was in college okay well you know
+ I mean, even though I was in high school, I could even tell then that, yeah, that seemed like some of those articles are made for, like, you know, grade school kids, right?
+ You know, younger kids.
+ But, yeah, you're right.
+ And where SYNC Magazine was much more, you know, there's some technical articles in there, you know, hardware articles and things like that.
+ That was a really good magazine.
+ And I think there was maybe one or two more.
+ I can't remember.
+ But in terms of Timex, was that it?
+ yeah well you had a syntax the one newsletter from new england and a few others but for glossy
+ those are the only two magazines okay okay right now the other ones like computer shopper microtimes
+ computer currents may have glossed over a little bit of the other home computers
+ a little bit but not much yeah because i know there was some coverage of the timex stuff you
+ know once in a while when they came out with something like in popular electronics or radio
+ electronics um you know but yeah you're they weren't covering timex you know day in and day
+ out that was just kind of a oh here's well i remember um do you guys remember a magazine called
+ um family computing yep oh yeah so that one i i think they used to well i know they would take
+ like one main main program say it was written for the commodore 64 or whatever and then they
+ would have like i don't remember if they did it for 2068 but i i think they did it for some time
+ x machines then they would tell you what program numbers to change or whatever to make it match or
+ or make it run on your computer you know what i'm talking about yeah occasionally compute would do
+ that too yeah who would magazine would sometimes say okay this is okay but once the the 1000 hit
+ the market hit the market it started talking about it then when the market died for the 1000
+ uh and they were down to ten dollars a piece compute just dropped them completely yeah yeah
+ and plus there was a sinclair you know because here we had a a store here called um uh page one
+ bookstand books bookstore and they actually had some of the british magazines that you could buy
+ here you know in albuquerque at the time so you know like your computer i think it was your sinclair
+ i would get and there's you know there's there's like five or six magazines right over there that
+ they had for the sinclair obviously because it was so popular but you know those magazines too
+ were were you know a good three quarters of an inch thick they weren't skinny little magazines
+ they were huge we had sense electronics here in san francisco oh that's where i bought my ql but
+ they also bought some zx monthlies from them too and they also carried other newsletters i bought
+ about a ts horizon for them at one point i would go over there okay it was a bit of a drive it's
+ about 40 miles near the san francisco wow i go over there occasionally uh as in the sunset distance
+ the parking wasn't too bad i think once or twice i went out on bart and then muni rail to get out
+ there public transit and then so i didn't go off all that often but i remember definitely buying my
+ ql there yeah they they were uh they were a vendor for a long time
+ it was nice to have them because i remember so on my ql i had a one copy of quill one you know
+ micro drive it died in the middle of working on a paper for college so i called the guy i said hey
+ uh do you have anybody in the east bay that might have a spare copy goes oh there's this guy robert
+ fingerly and he moved like a mile from my house but above tim's oh he's got a spare one here you
+ go he was the guy that did uh concept 3d the uh 3d uh graphics program for the 2l that had a sail
+ plane on the front cover he also did some uh stuff for the zx81 too yeah he did a bunch of things
+ i'm trying to remember what i'll find it yeah i never i unfortunately never got into you know i
+ remember seeing like the z88 right the laptop one and uh and the ql but i unfortunately never you
+ know i was i got out of high school and got a real job and i didn't have a lot of i didn't have a lot
+ of time for the you know those things so i never got one you know i never got a ql in the garage
+ oh see you know i'd probably like to get one of them one of these days but you know it's uh i like
+ like i have all the time in the world right now the ql that came out in like uh 85 or something
+ when did that come out came out 84 as a copyright date hit us market in 85 i bought mine at 86 when
+ the price dropped okay because so by then the st was out then in the amiga but of course it was
+ much cheaper well i remember what i liked about the ql is for 300 you've got a system with two
+ drives whereas you had a commoner 128 or some of the others it cost you a lot more for the
+ disk drive so even though there are micro drives it's still functioning like a disk drive for me
+ i could do all the other things i need to do you know it's two drives so it worked eventually went
+ to floppies but uh and then i got the ql vision monitor and the printer at the same time and those
+ are work those are great the ql vision monitor lasted for years if i'm not still working with
+ somebody else and the printer was pretty good uh near letter quality printer so reliable were
+ the micro drives for all of the work that you were doing say again jeff how reliable were the
+ micro drives because i heard that they would eat tapes i don't think i had a really much except for
+ the quill going bad i only have much of a problem uh the nice thing about the usqls they were built
+ from samsung in korea and they were pretty rock solid the ones from emi thorn in the uk were
+ shaky a bit i had a lot of problems with them but the one that i had survived an auto accident it
+ was in the passenger seat when i hit a redwood tree and slid down an embankment and it fired up
+ just fine same with the vision the monitor is my trunk i didn't survive the car crash well how did
+ you do in the accident apparently he survived as well i tell people don't hit a redwood tree
+ they're too big they won't move probably a four or five foot across tree so it was right next to
+ the roadway too so i kind of slid a bit it was wet i hit it and then went down the embankment i
+ went oh kind of spun the car then i went and i ended up going backwards into a fallen redwood
+ tree and then the car onto its side so i had to lift the the door up to get out you know if you
+ ever write this story down you need to title it something like the ql saved my life or something
+ like that i guess it was just along for the ride but it survived it yeah the monitor had a dent in
+ it and so did the ql it had another it also had both of them had dents of some sort but they worked
+ fine i could care less about the car i was at the computer yeah yeah but really put because inside
+ the micro there's only not much you know there's the rubber wheel right and then there's just the
+ tape head uh the caps and roller the felt you're right the felt's what really over time starts to
+ go bad right that's like in the cassette tape right in fact
+ second just like eight track tapes yes and cassettes cassette tape same thing the little
+ felt that's on the bottom of the tape yeah that pushes it to the head
+ that's a that's an endless loop like a like an eight track right like an eight track right
+ exactly let me turn it well turn it this way a bit get a better light on it
+ yeah that's what it looks like things are so small yeah the nice thing is it goes into
+ a hard metal cartridge of the size of a matchbox oh nice put this in your pocket
+ or your pants pocket with keys or whatever you're not going to have any problem just don't use a
+ magnet near it but it's you know indestructible almost and you can just throw that in the wash
+ right and came in a wall like this and then yeah with the four yeah yeah the four drives in there
+ or the tapes yeah these are the this is the original four this is the well did he give me
+ did he give me i don't think he gave me all four i think he just let me borrow one
+ so he's probably close to my original so and then you can get oh where's the other one
+ nope you could also get these that are just basically blank nothing printed on the front
+ that were your that were called wallets they were store four yeah that's crazy that's crazy
+ because i know in the sinclair i mean for the spectrum you know because i've i've
+ you know adam saw a few of them when i brought over the box but i saw his collection he brought
+ it over like it yeah i probably have about five or six at least six micro drives like i said some
+ of them i'm you know filing the thing so i can paint them silver blah blah blah yeah um but you
+ know then there's a guy that um there's a guy i can't remember his name but i it's called the v
+ drive um yeah yeah and it uses a it fits into a micro drive case actually he sells the cases which
+ are kind of cool i don't know if he sells them but somebody somebody mass produced uh you know
+ injection molded micro drive cases so you can get the you know a new one uh and then this thing
+ fits inside of it and it where the slot for the you know the cartridge goes you the sd card goes
+ in there so it reads it like an sd you know it uses the micro drive interface and everything
+ but you use sd cards instead of micro drives i think he makes that for both the the spectrum
+ ql right yeah he makes the ql yeah and and for the and for the spectrum yeah i think so i have
+ one of those what's that i think tj may have one of the v drives because he wanted to be
+ pure ql you know didn't want to do any emulators one just original hardware so when he got his ql
+ he just started playing around with micro drives and then i think he might have gotten a v drive
+ yeah i definitely have one of the v drives i haven't put it together anything yet but you
+ know i have all the you know i have it so it will be you know it should work but it's all
+ solid state and everything but that's just yeah there's also marcel kilgus who did qpc2 and all
+ emulator you know did do a something similar also he's out of germany so marcel did first
+ did qpc which was the dos based ql emulator or smsqe emulator then you're the one for windows
+ and he also helps maintain uh smsqe with a couple other guys so yeah because i think the one that
+ that guy makes you know that replaces your ql your drives in your ql you know the ones that
+ are built into the ql so now you have just little sd card slots instead of the cartridges which is
+ kind of cool so i have a question that's it's going to kind of sound ignorant because i don't
+ know much about these timex systems but the ql doesn't use any of the same peripherals right i
+ mean it's as as the spectrum right it's totally 100 different i mean obviously i know it's 68 000
+ based but i mean the only thing used similar was the micro drives but but they were like not
+ compatible with each other right different format but the same physical one could be
+ same physical one could be formatted in one or the other right not compatible format other than that
+ yeah totally different uh but one thing i think was a little used that was nice about the ql was
+ the built-in networking yes where from the get-go you could sit down and put up three qls network
+ them together have single floppy connected to one all three could access the floppy well too bad
+ too bad networking never caught on i think the spectrum did that too right the interface one has
+ the little uh little rs32 yeah the little well i don't know if it's rs2 maybe but it just uses
+ a rick tim or ring tim yeah ring tip slim that's right you know cable yeah and it just it's like
+ an earphone cable and it just plugs in to each interface one should i get the interface one out
+ garage no i have one too you have an interface too no just the one no interface too there was a
+ guy i think i got these from uh verne smith years ago he was a ql guy back in the back in the uh dc
+ i think he dumped a whole bunch of stuff onto me so wow so i got things i remember i was playing
+ with the spectrums because i was still in dc and doing the tv to channel 30 you know and playing
+ i think i got it from him but he had he had an interface one so he also ran the ql emulator on
+ the atari st uh and then use the st for the desktop publishing to do the newsletter
+ was that for cats yes okay and i actually used a sun three for doing the newsletter
+ well partially i used it for doing the headline stuff i would i had a sun three at work
+ running a program called alice by applix dust it was a office automation package i would do the
+ headlines and then uh print it out and then take it home yeah it was sun o'west sun o'west 3.5
+ we first got it i think it stayed on 3.5 too yeah i have a question if people don't mind me
+ bringing this to the group um i'm going to show you guys a i don't know if you can see this book
+ it's archived on the internet but i was hoping um because i've been wanting to check out some
+ of the video art that's in here and i was hoping maybe one of you could give me a lead to maybe
+ if there's a collection for this book on tape or on tape you know or disc or somewhere where i
+ have to because you know the programs programs are not short you know and um it's just an evening
+ it's like it's like 30 minutes worth it okay i'll send this to you all right and you get going on
+ this right away okay we'll break it up between the group you get started first next month someone else
+ gets a turn well don't type it directly into the sinclair i mean to the sinclair type it on a
+ a desktop running through uh zx well the point is i don't want to type i'm hoping like someone
+ typed this in in the 80s or maybe they even had a tape that was released with it i don't see that
+ i don't think so i doubt it most that scene is for tape type ins as magazines i don't know try
+ ocr yeah maybe i've tried ocr for that kind of thing before not for the this system but
+ it's not very successful on a desktop use zx make bet vas to convert from ascii to tap file
+ and then you can just transfer the top file to your your 2068 that way you still have it in a
+ nice digital format yeah format initially well if i'm going to go through the trouble of typing
+ this it's getting typed in on real hardware because hell i've never typed in an actual
+ program except for like little snippets of code you know it's faster to type it in on the real
+ hardware well once you learn all the keys are maybe
+ yeah you don't have to actually type out print yeah right just press it once as much as you guys
+ complained about the zx81 keyboard it wasn't designed for for typing like normal right learn
+ that you would swipe because you would you would hit above the key go hit the key itself and come
+ back out and then you would feel the depression so instead of typing you were swiping across the
+ keyboard and i actually got fairly quick at it by just doing again swiping across the key
+ instead of actually calluses too that would help you play the guitar at the same time
+ and then you had to memorize where things are you can almost touch type because you knew where
+ every single keyword was shift that shift whatever yes yeah and you know you know because
+ tim actually sent me a you know his uh or his old pc4 but you know i was looking at these my little
+ pocket computers here and i'm like you know this is probably why i didn't really bother or really
+ didn't bother me too much that they had the tokens because you know on on this on these you know they
+ have print and beep and go to and you know return and they're all on here but you know you have to
+ hit like a shift key to get it to happen right whereas the timex was more context sensitive right
+ it kind of knew what you know you had to be in the keyword mode right when it first starts up so
+ it's looking for a keyword unless you type a lump a number but anyway i was like wow these maybe
+ that's kind of why it didn't bother me because these little pocket computers they have you know
+ all these tokenized uh you know commands for basic on the keys themselves so but these you could type
+ them out in addition to type it you know just hitting the token but it's just kind of strange
+ You know, I was like looking at these like, well, you know, that's probably why it didn't bother me too much.
+ I just kind of figured that's how a lot of the machines were back then.
+ Because, I mean, most of these pocket computers are like that, you know, at least the Casio ones, the Sharp ones.
+ I don't know if they have that on there.
+ Yeah, I don't think the Sharp, I've got the TRS-80 version and it doesn't look like it does that.
+ Yeah, I don't have any fun things to pull out here.
+ Everyone's pulling out these products.
+ Here's an Asterkid thing.
+ That's all I've got.
+ I keep seeing, I keep seeing Keith pulling out things like, you know,
+ he's looking through old printouts and, you know,
+ yeah, this is the, for me, this is the original PC one, right.
+ You see how the screen on it gets black. And then, like I said,
+ some guy reverse engineered the, the, the, the key, the screen.
+ So he had it manufactured anyway. So I need to replace that, but yeah,
+ this is the original, well, this is the sharp version, the PC 12, 11,
+ but this is the same thing as the radio shack the original one but they're they just called it the
+ pocket computer back then yeah yeah depending which year you had it's either sure yeah once
+ it came yeah once but yeah looking at the keys on this it just has like symbols you know like
+ this you know dollar sign print you know parentheses there's no key you know there's no
+ tokenized um basic thing so i think for the sharps you're right they probably didn't do that
+ but the casios certainly did there's i've got you know probably five or six casios and they all have
+ those uh you know tokenized basic commands on their keys i'm pretty sure sinclair was the one
+ that invented that with his x80 that particular concept came from it could be yeah and i'm not
+ sure the casio kind of you know maybe the concept i mean not to bring up the astrocade again but it
+ was used in 78 on the astrocade in january was it you had the way the keywords were built into the
+ keyboard yeah and the basic on the astrocade that came out in uh january of well the system
+ came out in january of 78 and the basic came out that year and never seen an astrocade so i can't
+ i got i got one after my zx81 it's a it's a calculator keyboard yeah it was never meant to
+ have basic it was but they put it out there because they never came out with the like the
+ key the actual keyboard which they promised and so they kind of like in the television world where
+ they came out with some crappy keyboard yeah rather than what they had promised this is what
+ that happened on the astrocade adam you you every once in a while ask about you know
+ real world applications of yes of these things and keith sent me um some stuff that he did
+ with um with with some plots some very slow to plot plots um that he did back in the what early
+ 80s keith uh yeah i started with a timex 1000 in 83 but switched to the 2000 when i got it
+ and can you you want to talk a little bit about that because it was to generate uh horse power
+ curves for the operators in the compression station i worked at they were unhappy with the
+ curves because they were inaccurate for their pumping uh we pumped natural gas into storage out
+ during the summertime and pump gas out of storage in the wintertime. And the horsepower curves we
+ had were very poor and proved they were very poor by horsepower analyzers. And just using the
+ mathematics, I calculated what the horsepower should be. But we didn't have a computer to
+ hand out for everybody to use. And just like I said, it was in the early 80s. And the operators
+ were unexperienced and not experienced with the computers at all it was my hobby at the time
+ my boss encouraged me to do it so i i figured out a way to plot the horse car on paper
+ and generate it and gave it to the operators and they were happy with it
+ and it took you forever to make the plots uh yeah for 40 curves it took four days
+ You know, we would put up with it back then.
+ My wife wouldn't.
+ That's right.
+ You were running it off on a dot matrix, right?
+ Yeah, and I set it up at home in my bedroom
+ just so I could, every time they'd start printing,
+ I'd get up to see if it was printing correctly,
+ and she said, that's got to stop.
+ So I ended up getting it to work
+ and let it run for four days,
+ print out all 40 curves.
+ Wow.
+ I'm sure that went over well.
+ in that email that uh i put in a loop or a counter for loop coming loop that the program
+ is making it over 170 000 loops wow wow yeah that would have taken days do you have any of
+ those printouts available to show anybody or are they 40 years gone i i i uh forwarded two of them
+ to uh david but one of them was an early version of it that was actually one we used in the last
+ the one that I sent to you with the multiple horseback curves on it.
+ That one was one I was experimenting with and never finished it completely.
+ But yeah, all the rest of them I left with the company.
+ And I probably have some on disc in the basement, but I'm not sure where I'd find them.
+ Yeah, so Adam, the PDF that he sent me, I'm going to upload to the site.
+ And I'll send, make sure you get, you know, get a link to that.
+ It's really cool.
+ I mean, he threw the whole thing up and the plots are, you know, they have that characteristic Timex font look to them.
+ It's a six-page typewritten listing of the program.
+ Oh, my God.
+ I only get this out just to tell Adam that, hey, I typed in six pages of that programming for a couple pages.
+ It's nothing.
+ Come on over.
+ You can type with me.
+ can have a typing party adam will give you his address you just send it to him and he'll retype
+ it for you it wasn't fun on the the checklist keyboard i'll say that but i like this keyboard
+ i don't know if you can see it out but yeah oh wow keyboard that's right i forgot you were the
+ you're the auric keyboard did you get that at radio shack yeah when they were surplus yeah
+ that was cool and if you use jack delhaney's uh keyword program you can type them in like you
+ normally would on any computer just type in the keyword but it might take you longer to do it
+ without the uh without the regular chicken board but you got you you know your uh commands you can
+ type it in yeah yeah yeah jack tahini was a member of the uh peninsula user group here in the bay
+ area i remember meaning when i went to go meet that group he was one of the members there
+ so i only met him one time but boy he sent me a lot of information and we communicated quite a
+ bit either by phone or by mail and apparently his like main occupation was making wooden toys
+ like it was the merry toy yeah he's the merry toy maker yeah yeah for years i think he moved to
+ somewhere else outside the bay area and continued that for a number of years i do believe he's
+ passed away now yeah he retired to Georgia and then okay I thought something in the interview
+ I saw some stuff on him there yeah yeah yeah he would bring the toys to the uh to the just to
+ show off what he did at the uh user group meetings but he would go to local uh flea markets and
+ boutique fairs things like that and sell his toys I had a question Tim did he always wear
+ plaid flannel shirts blue jeans and work boots well hang on just a sec i'm going to show you a
+ picture i think he always did he always had that beard too yep yeah there you go yep yeah this so
+ he you know moved to georgia and this this woman wrote a blog post uh about him and yeah so there's
+ there he is with with her two kids and i think oh yeah here's another picture of him
+ but the as you said the plaid
+ yep
+ uh when i saw it was just a red flannel uh red flannel shirt but uh he looked like a
+ a woodsman that's what he looked like well maybe he changed his color palette when he moved to
+ georgia and while keith is talking keith would you you attended the dayton show at one point
+ didn't you i've been to the dayton show that's one in florida i've been the one in indianapolis
+ been the one in cincinnati been the one in washington dc one in cleveland that means you
+ were probably at my house at one point right yeah yeah okay because i would uh the dayton show i
+ about three or four years i would hold a barbecue at my house for all the attendants and claire
+ attendees i read that so i what happened was i went to one i was in dc drove the date and went
+ to one everyone goes to like the red roof inn or whatever it was to have dinner and they're at
+ three or four different tables you can't mingle once you're at one your table all you could talk
+ to you but i want to talk to him and so i said screw it next time and then when i live there
+ i'm just gonna invite people over i rented for eight bucks i rented a number of chairs
+ bought some burgers uh another guy locally donated a couple cases of soda and just had the event at
+ my house and then i could actually get the chance to meet everyone nice so there was there was a
+ method to my madness that's what i say when's when's the next one long drive for you guys
+ while you're in cali it's not too far in 1998 there was a west coast ql show
+ and it was all uh i mentioned marcel kilgus he's been here simon goodwin that name ring
+ yeah he was here stuart honeyball and uh stuart honeyball and who was the other guy
+ from miracle systems tony firstman i have a picture of myself and a couple of those guys
+ in my hot tub compromising positions what's the name of the guy that ran uh rmg is that the name
+ of the uh rod gallon of rmg yeah i never met him unfortunately he's from oregon i was in a motel
+ room was probably about 20 guys and i was showing some of my software and he was in the group i
+ didn't even know it was there and after the motor right left he came up to me and he wanted to sell
+ my program he would do that i mean they would find people here and there and sell it uh one of
+ my easings i mentioned there's one particular ql program that sold for thousands of dollars
+ it actually wasn't just a program you could buy the ql came with it it was a cad or cam or something
+ like that it was i think it drove a cc mill or something some guy must have as work wrote it for
+ some purpose and then tried to sell it i don't know how many copies but it was a couple grand
+ wow that's crazy that's that's similar to the way they sold the video toaster in the in the late
+ 90s um when the amiga came with it and they didn't even call it the amiga they it was just you got a
+ computer with the video toaster and it was you didn't have to know anything about the Amiga you
+ just used it for one one purpose and that was to do video so when I was at SGI there was a Japanese
+ manufacturer of some sort of hospital equipment that took an O2 SGI O2 desktop and just plunked
+ it inside their system hooked it all up and you had no idea there was an SGI desktop inside the
+ unit is totally encased it did some sort of uh x-ray or something or other crazy crazy
+ so uh we were talking about when we've gotten together recently well carl came over on friday
+ for a little while because uh he dropped off his rgb monitor with me since oh by the way i guess
+ uh have you guys did you guys get a chance to look at that little letter i typed out to the
+ community on the groups that i owe that was like a i took a picture of it and i typed it on my um
+ rgb monitor but it's or my hdmi monitor but if any of you guys get a chance to um pick up that
+ rgb mod it is it is fantastic i mean i cannot believe how good the software looks and it also
+ fixes that stupid problem that you get with composite which is when you have the two different
+ color not two different colors of gray or black but sort of there's supposed to be a black but
+ you don't get black you get like a gray you know what i'm talking about yeah the rgb fixes that
+ and it looks the bright black yeah it looks so good we uh we were playing a few games on rgb
+ next to the composite monitor and they just so nice it's like beautiful it's just so great what
+ really what really struck me was the color correction yeah right because you had like
+ yellow the hdmi monitor had yellow and your crt was like white it was like yeah it was kind of
+ yellow it's sort of it was yellow on the edges which is surprising because yeah no i was just
+ saying the fill was white and i'm like wow that's just and i of course the fringing you know with
+ the especially when you get like magenta and i think green or something some of these weird
+ colors would really fringe against each other yeah and of course you know you saw that a lot
+ and that's you know that's what i mentioned the uh the main clock crystal uh pot you know the the
+ you can adjust that to get the fringing to go really really fast and then it doesn't look so
+ bad you know i mean you can slow it down where it goes really slow but you know because those two
+ clock frequencies are different right the main clock for this for the scld and the cpu and then
+ the clock that the um the lm 1882 or whatever 1889 uses right there they're two separate clocks
+ so that's why you kind of get some of that fringing um you know it would be nice if they
+ would have derived that clock from the main clock right because then it would be locked together
+ yeah a little bit better but um uh in any case yeah i mean you're right the i had to get that
+ little board built that i got for the you know the ti 9940 you know i think dave you've got that too
+ but i got 50 of those yeah yeah i bought i bought six boards i think i had six boards made and then
+ i bought all the parts for six you know like so i could put six on the i even got the damn little
+ stencil right the solder mass stencil but anyway i got to put it together but then you know that
+ hopefully will bear some fruit because that takes the YPBPR, the video signal directly,
+ right? Which is what the SELD in the 2068 puts out directly, right? So then we should hopefully
+ be able to convert that into RGB and then you'll maintain the bright because it'll be getting it
+ right. From using the software that I've come across in the Timex, I mean, it seems to me like
+ stuff written for the Timex, hardly anything takes advantage of the extra colors. I mean,
+ am i wrong it's probably just not apparent i'm sure there's a lot of software out there that
+ does use it i mean i don't have a good example obviously but uh you know it was a feature of the
+ you know if you you had 16 colors right so i mean i'm sure there's things that took advantage of it
+ but um it's just at least on the timex side right we don't have we can't get that kind of digital
+ signal out of it and still maintain the the intensity bit yeah with rgb like i said the
+ portuguese ones that i have you know the portuguese pal or the scld they they did come out
+ with intensity in fact that's how they that goes into the video circuitry there to control the
+ brightness of the colors directly in the you know on the uh you know the video circuitry inside the
+ computer it actually uses that intensity bit to change the tank frequency or something like
+ that on the uh the LM1889 in there so when intensity is high you know changes the tank
+ frequency and when it's low it's a different tank frequency right and you get that's how it gets the
+ two different colors on the Portuguese ones right the you know but the Timex yeah it's all internal
+ the intensity never comes externally to the you know so that's why RGB was a good idea that's
+ kind of a half-baked thing if you ask me because I mean why come out with RGB and not come out with
+ intensity you know which tons of monitors back then could take rgb and they had an intensity bit
+ input right so they could actually do the uh you know brighter and lower colors directly within the
+ monitor they didn't do that um you know in the computer it was just done in the monitor you know
+ the computer said i want this to be bright black or whatever you know bright yellow bright you know
+ so it would turn the intensity bit on it would go to the monitor and the monitor would make that
+ choice right it wouldn't be inside the computer but the timex you know well it was built to be
+ on the tv so that there you go they didn't really you know i think rgb was what they were
+ probably looking for later and i think once you know obviously if they had some more time around
+ they would have fixed that right maybe they would have put an intensity bit somehow on a later
+ revision of the sld or something but because those would have been a much better monitor right display
+ device to have um is the spectrum the same with the colors so yeah i mean the spectrum has bright
+ and and non-bright colors as well but you know the spectrum never had any rgb directly coming out of
+ it the black there's two colors there there is no bright black on the spectrum yeah i think the
+ spectrum only has eight colors there's 15 colors because there's two two colors of black so right
+ all right that's where the 16 comes in yes um real quick uh
+ i think alt is trying to speak but he's on mute you're on mute
+ my 2068 had a internal mod with that mod circuitry you connect it to an ega
+ monitors not vga previous to that on an ega monitor and the screen is crystal clear
+ not cga not cga extended graphics adapter oh okay okay i have the monitor right there i'm not gonna
+ bring it down it was sold by sears but made by a i think japanese manufacturer
+ maybe sanya i believe okay okay but my 2068 is in the garage so one of these days when i lift it up
+ i'll send you guys uh notice if anybody wants to take a look at it be my guest yeah yeah it'd be
+ interesting to see the circuitry because like i said there is no external intensity bit so even
+ though it may go to your ega monitor it's just going to be the eight colors yeah i don't think
+ if you did like bright yellow back you know border or bright yellow paper it would just come up as
+ yellow you wouldn't be able to tell the difference between the two i'm pretty sure um but you know
+ like i said they fixed that on the portuguese machines obviously because that you do have the
+ intensity bit and i think on those machines it actually comes out to the back if i remember
+ right yeah the intensity bit comes out to the back so you know i think that's where timex was
+ heading but they just you know they needed to get that thing out the door right they were
+ you know like everything behind schedule and the beyond budget and all these other things so they
+ just uh you know that's why like i said the 2068 as we have it is really uh you know their best
+ effort you know they needed to get something out the door by that Christmas and that's that's what
+ they put together you know so there's still a lot of you know things that they wanted to do and
+ there's a lot of bugs in the machine obviously as we all know or maybe we don't all know but there's
+ a lot of bugs in that machine luckily they don't rear their head too much but you know like I said
+ they they really yeah they really were under the gun to get something out the door well and to be
+ fair under the constraints that they were working they actually did a pretty damn good job with with
+ what they had i agree i agree too that's i mean look it's still it's still the test of time
+ you know here we are 40 years later and uh you know we're still we're using him still using it
+ for his word processing although i guess that's the ql but you know right now that's that's him
+ he's ql remember in those days a year computer wise was almost like 10 years now because every
+ year you would just you know six months even you could have a whole change of of technology it was
+ so fast to go from from like zix 80 to zix 81 the spectrum and just you know within a year there
+ came with new machines and they're all incompatible you look at the vic 20 versus the c64 versus the
+ Commodore 128. That was only a short
+ period of time.
+ You make a good point. The 128
+ was announced
+ at the same time as
+ the 2068.
+ I wasn't sure.
+ Yeah, I was doing some digging
+ recently and I came across that and I was like
+ what?
+ It was an issue
+ of InfoWorld or something where I saw that.
+ I didn't follow the Commodores all that closely.
+ I had a friend that had a 128.
+ I had a 128.
+ They had a Coco.
+ That wasn't good enough about the 128.
+ That wasn't good enough about something else.
+ He kept playing.
+ They kept getting slower over time.
+ No, your perception is getting faster.
+ It's not getting slower.
+ Well, the 128 is actually two machines in one, right?
+ There's a Z80 processor in there.
+ and uh we could do cpm right but the problem with doing cpm because i did play around with cpm on
+ there is it runs at um half speed uh because of they use the the rom calls to the 6502
+ somehow with the z80 so it slows it down tremendously it's well i mean it works still
+ but it's the other problem the other problem as well is that it takes three-ish clock cycles for
+ z80 to do anything so you get a big slow down there too right right um reminds me of since
+ making ctm i bought a a club i want to manufacture oh intertech superbrain 2 oh my god machine wow
+ it looks like an atom 3 i bought it in it looks like an atom 3 is that what you said
+ adam oh like a calico adam three yeah okay no no no lear sigler adam three adm okay
+ you're just making up computers now i know it i know it probably must have bought that like in 90
+ then i saw the price for i bought it 90 for like for like 50 bucks that was kind of my limit at
+ the time does it cost a little more than 50 think about so maybe 50 maybe 75 it sold for like
+ two thousand dollars and like 82 oh like you know five years it went from like actually it was like
+ three thousand because it came with the extra so it went by three thousand to fifty bucks in five
+ years that's the depreciation i didn't realize the time that's the serious depreciation yeah
+ and that's how things happened back then so it's it's 11 so it's time for you know it's 11 on the
+ east coast let me rephrase that you know it's time for some of you guys to go like dinner um
+ we have a meeting coming up in two weeks on on a sunday i'll have to double check the 60 yeah
+ on a sunday at 2 p.m on a sunday so that the folks in europe can join us and the guy who does
+ the load zx museum uh is gonna is gonna join us oh that's too bad and whomever else
+ i'll send out reminders about that one too i have a sci-fi book club meeting that day at that time
+ actually so i won't be there but that's too bad go ahead and just cancel that you can give us an
+ update on the programs while you probably have moved yes sci-fi books will be around forever too
+ we're just talking about kravana get so paper lasts for me he's not a sci-fi author
+ i agree with you you should talk about it that's cradle
+ it's horrible well you can come to the club i'm telling you we're all going to get together in
+ albuquerque we'll take our 2068s we'll talk about sci-fi get those people from europe to come to
+ i'm down i think we got to make the go to new mexico so i'll send a reminder about that
+ i have a local friend whose father knew some author to the point where one of the books was
+ dedicated to him i wish i remember what author it was was it haldeman i can't remember who it was
+ i have to go find out tony haldeman the the no joe haldeman okay joe oh that's right joe yeah
+ yeah i know who you're talking about yeah i've got to go find out who it was and i'll let i'll
+ pass it on so yeah cool if anybody anybody has any uh 1500 cartridges man let me know
+ uh stuart i don't know stuart ever had any of those but you know i got the i got the 1510 but
+ i don't have any cartridges you know because they only made two miles i think i have i think i have
+ one carl but i'll have to go dig okay okay i'm pretty sure i have i have nothing to put into it
+ you know well it's not a good one whatever it is i have it's it's you know right right
+ yeah i don't think uh they only made two cartridges and i don't think they were either
+ of them were really anything great but uh i'll go dig i know i have something odd some oddball
+ cartridge that's looks like a 2016 but it's not yeah they i think they're identical i think they
+ look exactly the same yeah yeah okay um but anyway thank you everybody just close out with
+ one quick thing um if anyone stays up late um tonight at four o'clock in the morning um local
+ time wherever you are uh there's going to be the peak of the meteor shower so if you head out you'll
+ be able to see like 20 or 30 uh meteors uh i don't know an hour or so if any of you are into
+ that it's 10 degrees well it's about 18 degrees here so it's cold
+ yeah you probably have a better view out there yeah lord is too hot
+ and the cockroaches all right all right all right have a good one guys
+ hi guys hey dave i haven't forgotten to send you the documentation i have cool but i haven't
+ gotten to my garage yet so whenever i do that i'll pack it okay sounds good all right bye
+ try try and get that try and get that chat there too uh i did i captured it yeah okay
+ i know there's a way yeah i know there's a way to get captured in there too
+ All right. Anyway, guys, good meeting. We'll see you next time. Good night.

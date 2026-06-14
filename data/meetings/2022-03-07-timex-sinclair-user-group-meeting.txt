@@ -1,1 +1,1426 @@
+ Okay, so it looks like we've got nine folks tonight.
+ I expect we'll be getting some more.
+ I see Jeff just joined us.
+ So I wrote down a few things for an agenda.
+ I thought we'd ask Jeff Burrell to talk about his experiments.
+ And I thought we'd talk about the ZX81 Wardle.
+ and typing in programs with our trans translating trans what was the word you used him transpiler
+ transpiling right right um programs using zmake base um i'm hoping that that jim
+ jimmy ipok will join us to talk about his store demonstrator and if he doesn't i'm
+ I'm prepared to talk about that.
+ And then Jimmy and I were talking on email about ZX81 feet.
+ And it occurred to me that it would be easy to get a sheet of self-adhesive rubber and cut them to that size.
+ But what thickness are they?
+ So if anybody knows what thickness a ZX81 foot is, let me know.
+ who's that that just joined us okay so um let's talk let's talk about wordle
+ yeah okay um i was just screwing around with the
+ with the utility of the zmake base uh utility and i'm like i i've been playing with the z88c
+ compiler I was going to write Wordle for that and I'm like hey because there was no way I was going
+ to type that thing you know I was not going to make it in basic on the zx81 and as it turns out
+ it's impossible to type because I'm hiding every all the text in a rem statement and you can only
+ type one page which is why I had to modify the zmake base somebody just I guess everyone assumed
+ that you'll never have a line that exceeds more than a little over 2k when I looked in the thing
+ you the way the zx basic is set up it can actually handle up to 16k on a single line
+ so I just I just modified it so that it could handle a larger line a larger buffer and mysteriously
+ it started working and originally I started with a dictionary of 2,500 words and as I added code I
+ I had to keep shrinking things down.
+ I got to the point now that when I use the ZMakeBase,
+ you can specify what the starting line number is
+ and what kind of increments you want to use.
+ I actually started at one and increment by one
+ because I can save bytes by having less characters for the line numbers.
+ That's how close it is because I just wanted as many words.
+ I think it has 2,249, I believe is what I ended up.
+ I can actually show you if you want to see the code
+ that i put in yeah let me just uh make sure that everybody can uh there we go i can share
+ someone else's i'm gonna change this to okay take it away greg yeah so
+ okay so so this is the the z make case i as i said i was planning on doing it in c so i kind
+ of worked out how i was going to do all the functions which is what i kind of did let's see
+ this first line here if you look we're still looking at you greg i mean is it right we're
+ still looking at you did you watch there we go okay there we go i just needed to click the share
+ button yes oh my lord with the right screen okay so this is the first line as you can see it's just
+ a rim statement and it's just characters okay it's it's i thought it was right it's it's a little
+ Well, it's around 11K, actually, of just five character words that are just packed in there.
+ And it's pretty easy to figure out where that memory offset is of the first line where the data actually starts.
+ So through peeking in memory, I can grab those letters really easy.
+ I also made sure this thing's in alphabetical order.
+ One of the things Wordle does when you play it, if you're not familiar with the game, is that it verifies the word that you typed in is correct.
+ there's no way it might be a good idea to explain what wordle is because i only heard of it this
+ weekend actually okay i know it's like a meme kind of game that everyone's played except for me
+ maybe other people here don't know what it is either well actually just let me bring it up then
+ here um on this machine
+ Greg, you use the use the label function as you make base to yes, yes, no line numbers
+ and all labels.
+ Nice.
+ Yeah.
+ Well, it's because I was adding and deleting and things along the way.
+ If you had used line numbers, you just asked me for trouble.
+ It's the route to madness.
+ Rearrange the code.
+ Everything still works.
+ One question I've got.
+ So why didn't you use the ZX text to P instead of Z make base?
+ because that's what I found available I didn't I just didn't realize zmake base could actually
+ handle zx81 because it creates a tap file not a p file no it has a minus p function that will allow
+ you to do W files and it also has a if you use the dash a function it will do an auto run when
+ loads as well so so when i bring the stuff in okay there we go so greg you might have just
+ shared oh no there we go i can see it there we go so this is the this is the game i said it's
+ I also made a WAV file that works.
+ It takes almost four minutes to load, but it did work.
+ I actually did it on my actual hardware just to see that it was working.
+ So the whole idea is, if you're not familiar with the game,
+ is you have six tries to guess a five-letter word.
+ It's kind of like Mastermind.
+ You put in a word, and it tells you if you've got a letter in the right position,
+ or if you have a correct letter but it's in the wrong position so um one of the options
+ i can give here is to verify input i'm limited to like 2200 words in the vocabulary if you
+ don't want it you can cheat this way if you want but if you don't want it to verify the
+ word that you're typing in and if you know you're an honest person you can skip it and
+ it runs a little faster but we'll play it with the verification turned on so it's got a grid of six
+ it shows uh what letters you've used and then the legend if it's solid like that that means
+ it's correct later in position and it draws a little cursor so i'll i'll just pick a word
+ and it's checking internally one of the things it's doing when it's checking the reason why i
+ keep it in half-back order is because it would be way too slow for me to search through all
+ 2,200 words to match it against what you put in.
+ So it does it like you would a number guess.
+ It does a binary search.
+ It finds the middle of my list as well as this word greater or less than.
+ And it just works its way until it actually goes through.
+ So here it shows that I have an R and an A that are correct,
+ but they're in the wrong positions.
+ So.
+ Surely you've remembered all the words by now.
+ you would you would say you know well let's just i know this isn't going to be right but let's just
+ see if it just so you can kind of see i'm just so it checks if it's not in the dictionary it
+ doesn't come against you but you have to do
+ just checking against the list in 2200 words so so what does it does it pick the word at the
+ beginning yes and then why does it need to check against the entire it's checking the word you
+ typed in it's checking the word you typed in as valid word so i understand it okay yeah so if i
+ just type in a nonsense word you know something like this and now if i turn off the verify this
+ would be a perfectly legitimate word it wouldn't it wouldn't check it against the dictionary
+ you know greg um your uh um dictionary isn't much smaller than the official one because i think
+ when i was reading the wikipedia article it's like 10 000 or 12 000 words that are five letter
+ words in english but the new york times one which is like the official one if they only use like
+ 2500 words because so many of the words are so obscure people would never get them so you know
+ yours is just as good as the one that someone just sold in february for a million dollars or
+ something like that yeah yeah it was just bought out by time the new york times yeah
+ anyway i'm not going to play the whole game i i haven't actually i could cheat and so it just
+ shows me the word but but it's randomized okay here we go so the a is in the right position
+ and it doesn't have any of those but i know it has an s and an r somewhere in there so if you
+ guys haven't suggested well adam you're you're now the expert on this well i i played it this
+ afternoon and i i am not any my vocabulary is pretty small so i just i got a piece of paper
+ And like whenever I work things out on paper, so I was able to get it by the, my first game
+ I played was on the New York times website and I got it on the fourth time.
+ And if you work it out on paper, you'd get it every time.
+ I think, I mean, it's, but if you don't trying to do it in your head, I think it would be
+ extremely difficult and I would probably fail every time.
+ So, and I don't, it's hard to like think of the words, like, especially now that there's
+ a word with the number one or the third word has the first position.
+ correct he um it starts getting hard because you i mean harder and easier because you have to um
+ narrow down your list in your own head which for me is difficult but once you look at a piece of
+ paper you're like well wait a second which which words are available in this position or which
+ letters then you know i'm sure there's some system that people have worked out already you know
+ and you were making a joke about people memorizing it but i know people who play
+ scrabble memorize the scrabble dictionaries so i'm sure they can
+ Anyway, as I said, there was just kind of a thing I just started playing with because I was never going to do it in basic, but I could see I could actually type something.
+ Greg, you mentioned you had to make a code change to ZMakeBase?
+ Yes, yes. As I said, the ZMIC base buffers the line that it reads before it kind of parses it over. And it was limited to a little over 2k. And my initial tests when I was using the text, I only had like 200 words or something like that, just to verify it was working.
+ But as I added a lot more, all of a sudden it broke.
+ And it was because it couldn't handle a line this big.
+ This first line here is just too long for it.
+ It didn't see how many characters are we talking here.
+ So did you publish the change at all?
+ No, I'm going to.
+ It looks like they have a Git repository.
+ So I was going to push that change back.
+ So right now, I have a copy if someone wants the one I have.
+ But you can see the code itself is relatively clean and with no line numbers, it made it much easier and more readable.
+ However, if you look at the actual output itself, not quite so readable here.
+ We'll kill it.
+ We'll start with line two.
+ Good luck trying to read that with the numbering.
+ It's very difficult but I mean that's I don't think that's a problem I mean I think it gets difficult to read something when it's not set up and like in your actual text file it seems to be set up and functions.
+ Yes, in the text file it's very readable and that's why the line numbers actually have.
+ Actually, I guess I'm used to basic so it looks readable to me, especially since there's only one is the x81 basic limited to one thing per liner.
+ line or yeah it's limited one thing per line so it's it's it's very basic you can sometimes cheat
+ things by using some boolean logic by using the and and then getting it to do two things at once
+ but generally speaking no that's pretty much it so i i did it very similar so if i write the c
+ version it will be very similar functions very close except i don't have any local variables
+ And all this stuff's global, so I can't do it.
+ And if you notice, all but a couple of the variables,
+ I ended up making just two characters as well
+ because I was hurting for bytes.
+ So I didn't want a single character.
+ It's too easy to overwrite them or not understand.
+ So almost all of them, with the exception of where I'm doing
+ the binary search, is all things.
+ This is the little function that does that binary search right there.
+ kid looks at the two ends finds the middle one says if it's higher or lower than the middle and
+ that switches if it's higher than the new bottom is now your minimum and it finds uses the last
+ upper and so forth anyway it was just kind of a fun exercise it wasn't for any other particular
+ reason uh where you can convert it to c i have i have started i haven't done it because i've what
+ is it dk i think it's the dk for zx anyone works fairly well yeah yeah so i yeah i ran a couple of
+ tests but you know i might even try going with the high res because it supports that as well but
+ if you want to see what it would look like if you actually could list it you can't list the code in
+ thing because it only lists one line thing but you can see this first part is all the rem statement
+ as opposed to the code i did an l list you know to a bitmap file through the ambulator so you can
+ see what the code looks like if you could look at it through zx81 which is why i'd never create it
+ with the actual hardware because it's good luck trying to type all that even if you could
+ So Greg, I have a question. Which version of CMakeBase are you using? Is it 1.5.2?
+ 1.5.2, yes.
+ Okay. Did you get that from, is that the Chris Y?
+ It was the link that was in the email that was sent out because I was unfamiliar with it.
+ I'm like, oh, cool. I'll actually try making something with that because I don't want to type
+ it years ago i made a i made a game for the zx81 and did it on the zx81 that was an exercise in
+ futility especially i had the ram pack wobble on top of it all and then i went to save i was saving
+ on cassette this is when i was back in the 80s i always save three copies just in case with the
+ hope that and rotate cassettes just in the hope that the one of those would reload so
+ So I have a question about, I mean, in the end, this is written in basic.
+ I mean, you're just talking about the input method, right?
+ Yes.
+ Yeah.
+ It's still basic.
+ I imagine it would probably be much faster if I compile it in the C.
+ Sure, I understand.
+ What I was going to ask is, since you have that, quote, long line at the beginning,
+ that's just all the words, let's say you wanted to change a statement on real hardware,
+ can you do that, or is it going to screw everything up?
+ no i'm actually i can show you what happens if you try to so this is what happens if you try
+ to list the function uh something unslong it will cut up itself off and there if i try to edit that
+ line.
+ This will be fun.
+ Oh, it deleted it accidentally.
+ Anyway, it weirds out.
+ It can't handle you editing a line that long.
+ It just breaks it.
+ so which is why you could never do it on the hardware itself you have to do some more external
+ way to get it in there but it keeps people from cheating and seeing the text they can see the first
+ they can see the a's and b's i think that's about it
+ i like that keeps people from cheating
+ so i posted a link to the to the github that has this version of cmake base
+ in the chat so that's as much as you're going to see looks like you can see up to armor and
+ alphabetical order so okay um i guess my i guess that kind of answered my question but if you wanted
+ if you wanted to leave the list the same and not not change the word list but just want to change
+ a statement like let's say there i mean could you change a statement on real hard that word
+ it's not part of the word list or it just screws up any listing you can change any of the others
+ because i'm using them by numbered by one yeah that makes it really difficult right i understand
+ i was just curious because i on the astrocade in basic if you like you something similar is done
+ like if you want to add move leave room for machine language at the beginning of your basic program
+ you just have a whole bunch of REM statements and you then you know where in and i guess not it
+ shouldn't be in quotes in in memory that those REM statements are and you just make as much room as
+ you want and then you manually put in your machine code there and that's how that's where i came up
+ with the idea to do this okay i knew that's how you store machine stuff in the with the zx81 oh
+ oh okay that way so okay it works the same way if you know the memory office all right so so adam
+ the the technique that you know you used to use back then was you would create a rem statement as
+ your first line and you would insert spaces to create you know literally the you know the space
+ character to create space for your machine code program and so you really had to know you know
+ how big it was, right? And then there were people who wrote utilities that would do that for you.
+ You'd say, I want a REM statement that's going to have 250 spaces in it, and the little program
+ would run and do this, right? But as Greg has pointed out, there is a limit to how many lines
+ you can edit or you know how long a line you can edit uh on this on the cxd1 before the computer
+ just says forget it right and clearly he's he's way over the limit um to put a small thing the
+ other thing is greg you know i'm kind of surprised but that you don't remember by heart that uh the
+ start of the first line uh the first character of the first line is 16 514 in memory there it is
+ exactly it's from you know when you started talking about that it's like i know that number
+ from memory yeah that's the first yeah i think that's that's right after the first line number
+ Yeah, 0.9 I think is the start of memory, but yeah.
+ So I'm looking at this code here.
+ Oh, the X81 programmers have that tattooed somewhere.
+ Yes, right.
+ Since you're programming this or cross, I guess it's not cross compiling it, sort of, I guess, or translating it from here.
+ Is there a way to leave comments and I'm pointing, you can't see what I'm pointing at, but I'm pointing at your code in the screen here.
+ is there a way to leave comments that don't get make it into the final basic program yeah anything
+ that starts with the pound is just comments for this okay doesn't picture there is um and i've
+ got a few of those i actually had um i didn't know how fast the zx81 was going to be and uh so i had
+ it sort of debounce so if you just if you held the button it wouldn't just keep repeating the character
+ but as it turns out the input so slow i took a rid of got rid of the debounce and bought back the
+ bytes which is what some of this stuff's commented out for because but i imagine for the c version
+ i'll have to i'll have to do that but yeah you can make your own comments and of course you know all
+ of your labels you can make meaningful as well i broke them up so they're kind of by function you
+ so it's meaningful here but once it exports you know they're just numbers and and none of the
+ comments but if you need to get rid of all those go subs and replace them with go to's what are
+ you doing what are you doing he's running up the stack is what he's doing well i that was actually
+ a concern but there are several things that i use in more than one place and a go to would actually
+ have added more characters than the stack space it's going to use because if i was only using the
+ subroutine once i would have definitely used go to's but as it turns out where i'm drawing some
+ of the boxes and the opening box for the start of the game and a few of those things, their
+ subroutine. Same with when I grab the word. I have a subroutine to go get the word, but
+ I also use it to grab the word while it's going through the verification, the word you
+ put in. So it gets reused, which, yeah, I had to be careful to make sure I didn't reuse
+ those variables because everything's global. So anything that goes out had to be unique
+ or know that it's temporary.
+ Adam, you discovered that the space broke out of the program.
+ I think anyone with the CX81 learned that the first day.
+ Yeah, right.
+ But what method are you using for input, Greg?
+ Because you should be able to track that if you're using inkeys.
+ I'm using the, yeah.
+ Well, yeah, I am using the inkey.
+ but uh so it will but i'm not doing anything with you want to hit a space and break out you're more
+ than welcome to do so yes there were there was several things i could have thrown in i just chose
+ not to because of memory it was so tight i tried to put the minimal amount in there but put as much
+ as i could words were the big for me but it's really easy for me to change out that library all
+ All I have to do is on that library
+ is have an alphabetical list, put it in there
+ and then change this little value right here
+ of how many words that I actually have.
+ I guess it's 2205 is the final count.
+ - It makes it easy because all the words
+ are exactly five letters, so.
+ - Yeah, yeah, so it's real easy with the offset
+ where I, which is why to grab the word,
+ I have WP as my word position starting with zero.
+ So I just use a random generator to find the word, zero between and one less than a thing, and then I just take that word possession, multiply it by five, and add it to the 16504, and that points to the first character in memory.
+ Then the rest is just peeking into the string one byte at a time for the next five bytes.
+ That's fantastic.
+ I'm going to upload it to the website
+ when you're ready.
+ Yeah, I'm just going to let people
+ fiddle with it. Let's see if they find anything.
+ I think it's done.
+ I just call it beta because I haven't really
+ played it a whole lot.
+ Has anyone else played it yet?
+ My kids have.
+ I've played it in kids
+ and anyone here that has looked at it,
+ that's it.
+ As I said, it was just something
+ for myself to screw around, but it ended up
+ working out all right and other people might be interested.
+ - Do you know how 81 supports the ZXpand interface?
+ - I'm used, that's how I tested it.
+ I used everything on the emulator
+ and then I copied the .p file to my ZXpand
+ so I could test on real hardware.
+ But even then I still wasn't completely confident.
+ So I actually exported the WAV file
+ and threw one of my computer tablets
+ play that back into i disabled the the rom for the zxband and actually loaded in and so i don't
+ know about 81 but i know with the uh sz81 it supports the zxband and also allows you to load
+ any file into memory so instead of your your wordless being in a rem statement you could
+ throw it into upper memory if you wanted to and just that we want to have multiple dictionaries
+ yeah well yeah well i actually i actually thought about that with the zx band i don't know how it
+ would be pretty limited of the people who would actually be able to use it but okay but yeah i
+ thought about that and i also thought about doing a 32k version but with basic it's still a little
+ tricky because you cross that 16k barrier there's some issues and a few things but
+ as i said it's been just kind of a reawakening of the things that i did clear back in the 80s just
+ now i program in c plus plus for a living so it's a bit of a jump to go back to simple basic which
+ i haven't done for 30 plus yeah it comes across as rather limiting so you're used to doing
+ structured programming yeah well you can see this is a structure just like you get it with
+ the z make base which is why there's no line numbers as well yep and spaces that's why yeah
+ zxtxtp i think is will looks like it'll take the same code has the same features the same
+ functions uh and i did something similar in the ql to basically do the same thing
+ yeah i actually exported a tap to see if like what would happen if i loaded the thing into
+ the spectrum emulator and it loaded just fine so it probably wouldn't take that much to convert it
+ work with the spectrum so i think zx anyone basic should be run on a spectrum it's it's you know
+ spectrums it's very similar except you don't have all your inverse character stuff okay which because
+ you use colors so which is what i use pretty extensively here and the other thing is is that
+ you can do it like the rim statement but the memory offsets different right all right you're
+ You're right about that.
+ So, yeah, I could do it that way.
+ I've already looked into it.
+ I just have, it was just a curiosity.
+ Greg, what did your alpha testers think about the ZX81?
+ Well, my daughter, who's only seen technology from the 2000s forward,
+ I think was a little shocked at how slow and basic it was
+ the fact that it was 16k which is you know less space than an icon of anything that she uses
+ but i i did have my zx band i did uh load up the dragon's lair on the zx band to show her that
+ yeah even old technology can still if you haven't seen that it's pretty darn impressive
+ to see a dragon's lair running on zx81 well you need to remind her that you back in the day you
+ used to program in the snow uphill both ways so well i i don't even have to make up stories i had
+ to deal with rampak wobble and ginger gingerly tapping so you know it's like you know it was like
+ going through a landmine typing anything on that thing that's right you can really say back in my
+ day we didn't have keys in our keyboard it was just on board we had no dollar signs
+ we had to go with pound symbols when i was a kid
+ thanks greg that was really cool
+ um one step away from punch card it would seem one step away yes
+ so that's that's kind of a good segue to uh uh you know i read tim's article about um using tx base
+ and I thought, oh, I'll have a go at this
+ and started typing things in
+ and Adam apparently volunteered to be my program tester.
+ Yeah, I've tried quite a few of them.
+ All of them except for the one about audio.
+ I haven't tried that one yet.
+ Oh, you don't have a...
+ See, I figured you'd want to run a tape in and test it out.
+ I do plan to use it, actually.
+ I can't.
+ I just haven't.
+ Not a real tape, though.
+ I guess I could.
+ Let's see what happens
+ if I try to put in an AstroCade program into it,
+ see what happens to your screen.
+ the resolution will approve i actually ordered an astro cable program to the zx81 back in the 80s
+ it was a maze game it was a 2k maze game and i wanted it to the zx81 that's when i realized that
+ the the arrays are zero based on on the valley and one based on the zx81 because it would crash
+ miserably when it got to that zero that makes me wonder how did you encounter like was there
+ a magazine or something that you saw like that yeah i think it was off creative computing or
+ something i was gonna go see it's probably on my website somewhere but there's so much crap on
+ there it was a 2k it was a maze game it's like you tried to find something through this maze
+ cool yes you find it to post it uh i guess on the valley group but
+ maybe don't tell anybody but post it on the timex group
+ so yeah you know thank you tim for for for documenting that and doing that work because
+ turns out it's really easy to work with i'm a real fast instead of changing the code i'm like
+ i don't want to change this code let me just write a wrapper that converts things and it was
+ the easy way out oh so that did remind me that i discovered um i discovered one little issue and
+ that is if your text matches a um a keyword which is going to be rare except i typed in something
+ that had the word freeze it was it freeze um i typed in something that had that had uh a keyword
+ as as a substring basically and you know it matched because um because you have the global
+ and the insensitive switches turned on so i just for my own programming i decided i turned off the
+ insensitive switch and that solved that solved the problem for me but you go yeah exactly there
+ you go right right i mean it's said so you know there's not much to be uh you know there's not
+ much to be said for it as it were you turned it off by did you have to recompile it is that what
+ you're saying no tim's tim's script it's just a bash script or or whatever shell you have um
+ but the way that the code works is it um i think i thought i think i see yeah it's got the it's got
+ this you know replacement string right and the last two options are g and i and the g is is global
+ meaning that it will search the entire thing and replace all instances right and the i means match
+ any any mix of of upper and lowercase characters and so uh i took out the i and i make sure that
+ I type in all my keywords in uppercase
+ and, you know, it works out
+ just fine because a
+ substring match is less likely
+ to be
+ full uppercase on the
+ 2068 because,
+ you know, we got lowercase, so we're going to use it.
+ We went
+ years without lowercase with
+ the 1000 and the ZX81, so
+ you know.
+ So I don't think, Jim,
+ he has joined us but i i'll talk a little bit about this uh jimmy ipok um emailed me
+ because he discovered this thing that he had that was he didn't know what it was
+ uh was the little um rom unit that timex uh uh developed to demonstrate the 1000
+ And this was inside of the kiosk that you as Kmart could buy to display and sell lots and lots of 1,000s to your Kmart customers.
+ And after Timex got out, E. Arthur Brown got a hold of a bunch of these and listed it in their catalog.
+ and it was 20 bucks right you could send off for this you know single purpose piece of hardware
+ that would you know entertain you for minutes at a time um and so so jimmy had one of these he had
+ no idea what it was and it was in that book that i put together and so uh he recorded a video of it
+ which i've uploaded to youtube uh he dumped the rom and took some really nice photos and
+ sort of that's as far as we got right and um you can see in the in the video that he recorded that
+ it's it's a basic program right there's and it has some of the the the machine code in a rem
+ statement right there the first rem first two lines i think are rem statements full of machine
+ code um although i think the first one is actually a collapsed display file because of all the blank
+ characters anyway so um i posted it on on one of the facebook groups and some of the guys
+ in portugal got really interested in trying to start figuring out how to get it to run as a tape
+ file and um they kind of stalled so i went over to sinclair zx world which is a forum that is
+ largely about the zx81 and that is that is the the place where uh the zxspand kind of originated
+ uh one of the guys that that the guy that did that is very active over there uh and i posted
+ it and i said you know we need your help figuring this stuff out now as it turns out somebody had
+ already uh uh drawn a schematic of the of the circuit board several years back i think i think
+ it was don uh don dinding who posted that to the thing and they had also re-reverse engineered the
+ rom and so so these guys you know these english guys figured it out and posted and it's it's on
+ its way being sorted out from what i understand you can't run it as a tape file because
+ one part of it loads at uh at a very low section of ram that's below where basic usually starts
+ and then another section of it is in an entirely different section of memory both actions of which
+ are bizarre to me but uh it must have made sense to someone at some time at timex to do this
+ and that all took like a week and a half it's crazy so does that mean this isn't exclusive
+ for the united states this wasn't actually released in right so it's right so it's it's
+ it's a timex thing um and i don't know if it was made you know here in the u.s or if it was made
+ in portugal um but yeah it's it's it's just timex
+ uh so that was pretty cool um i'm gonna see if i can find a picture for the folks who've not seen it
+ that to a new window and if you're not familiar with z sinclair zx world it is
+ it is a super super deep dive into um just all manner of of complicated and crazy things
+ Like I said, like the ZX band is built by a guy from there.
+ All right.
+ So I'm going to share this real quick.
+ Here we go.
+ So this picture in the upper right is from the ad, actually.
+ Here we go.
+ So here's a clipping of the ad or the listing in the E. Arthur Brown catalog from, I think, 1984.
+ Right.
+ It says it comes up running some nifty graphics and human interactive computer exercises, i.e. it will ask you to solve some math problems and tell it how much you want to divide a recipe into.
+ And so you can see, you know, there's not really much here that identifies it as Timex, except for this label on the EEPROM chip, which is an 8K memory, 8K EEPROM.
+ You don't know what A, W, et cetera, on the right-hand side.
+ You know, there's no real markings on the back to indicate, you know, who made this or why.
+ do we know where that 8k in memory goes well like i said it gets let me just um pop over to
+ does it go below basic because there's a gap you know the 8k rom there's a gap and then there's
+ where basic starts what if it goes in the that's right yeah if it goes in the gap um here we go
+ here's my let me go back to the first page of this so i i posted this stuff and uh jimmy posted
+ and um so at 2000 um hex which don't ask me to convert that to decimal
+ and then like i said here's the here's the schematic although this looks like don's
+ schematic drawing if i recall correctly
+ right so the hardware replaces the pointer for where the basic program starts
+ and so now it's looking at this other rom address 83 yeah there you go tim
+ 8317 instead of 16509 which is the standard start of basic uh programs
+ so it is an 8k gap all right yeah yeah so that's probably right right that that would be just above
+ right right the end of the rom um and then
+ not only have they done the work but somebody actually recreated it unfortunately yeah
+ unfortunately we can't get at that so i'm going to post back to this guy and see if there's a more
+ publicly available uh version of this so you know we can create it for or recreate it rather for uh
+ anybody who wants this i'm not going to bother showing you the video but you'll you'll find the
+ video on the same place on youtube where i post these things which is it's an amusing video
+ that's the video that like has a recipe file or something uh-huh yeah the challenger the recipe
+ file yep yeah when i watched that i was like this is the early 1980s in a nutshell like that's what
+ they thought we were going to use computers for i i guess or they didn't know what we're going to
+ use them for so like recipes recipes recipes was a big thing yes i used to get a family
+ computing magazine i don't know if anyone remembers that one but like uh they used to have pretty
+ cheesy programs in it and like they they was what that was the kind of place you'd find a recipe
+ file or something like that that's what mom always wanted right i've always wondered if anyone
+ actually used it i mean you wait 10 minutes to load up something if you're lucky and then pull
+ it up and then if you if you can't remember it you're going to pull out your printer and your
+ zx printer is going to be pretty damn slow i've just always been curious exactly i don't think so
+ like view count did anyone use view count for their business
+ nope it was pretty limited you really couldn't use it for business
+ although there was this guy in in florida who wrote uh software i think he was an accountant
+ and he wrote software for the the you know 1000 to do your business on he wrote a word processor
+ and a spreadsheet and i forget what the what the third thing was um and and he must have sold it
+ because he advertised everywhere like you know seeing her was that herb bowers no but he wrote
+ the he wrote the tax stuff uh no it was afr oh all right yeah i know a dutch lady who used to
+ run a cafe and she used the zx81 for the longest time to keep all her business records including
+ her staff hours
+ and how much she paid them
+ and various things like that
+ and she's
+ 88 years old now but she
+ still uses the program
+ so maybe
+ I should convince her to join
+ the group. That would be
+ hilarious. I would love
+ to. Well, those are people who use the UNIVAC. I guess it
+ seems modern but other than that.
+ So, Jeff
+ um if you're there do you want to talk to us a little bit about your uh experiments uh sure
+ i think i sent you down a rabbit hole that might be one way of putting it
+ but after talking with david about uh the possibility of porting over the uh uno dos
+ well actually he started with esx dos but the sources for that weren't available and then he
+ pointed me to UNODOS, which now looking at the code, it looks like it's essentially a disassembled
+ version, slightly modified of ESX-DOS. So what I've been doing lately is modifying my FPGA board
+ for my 2068. So now it will boot up as a Spectrum, essentially. And it also has the,
+ it'll run either UNO-DOS or ESX-DOS, depending on what I have loaded in the FPGA.
+ So I did that to be sure that I could get all of my hardware to work properly,
+ and it boots up UNO-DOS and ESX-DOS just fine.
+ So I can load programs and save programs and do whatever I want to do.
+ So after that, I did a little bit of other stuff because I have some other things that I want to use FPGA for.
+ But over the last three or four days, I've been tiptoeing through the source code for UNODOS with a harvester and a combine to try and find out what's going on.
+ And so far, it hasn't been too bad.
+ Essentially, the problem with the source that I have right now is it uses absolute addresses for almost everything in there.
+ So I'm having to go through the code and effectively figure out what it's doing, assign new labels and memory addresses symbolically so that when it comes time, I can go ahead and recompile UnoDOS for the 2068.
+ But looking at the code, for those of you who ever want to do something like this, assuming that you've either smoked or injected too much of something, one of the problems with this is that the read tape and write tape routines reside in XROM, as everyone knows.
+ And unfortunately, UNO-DOS and ESX-DOS both use those to load data in for loading and saving programs.
+ The only issue is that the position that they put those software routines in the XROM makes it rather difficult to get UNO-DOS or ESX-DOS working easily.
+ For instance, the write-tape routine in XROM actually shows up right after the non-maskable interrupt vector.
+ It's NMI's at like 6-6 hex, and the write-tape routine shows up at like 6-C hex.
+ So it's going to be interesting.
+ But I think overall, porting that, porting UNO-DOS to the 2068 so it can operate natively is a doable thing.
+ So that's, I'm basically just getting familiar with the code right now and ensuring that I can compile the code so that the baseline code is the same as the distribution code is.
+ And then when I start making changes to the substantive changes to the code,
+ then I at least have a fighting chance of having something that'll work.
+ I should have set you up by saying that this is the software that makes the
+ div MMC work on the spectrum for the folks who don't know that.
+ Oh, sorry. Everyone knows that, right?
+ Well, now they do.
+ It's actually not the exact,
+ it's a freely distributable version because the other one's not,
+ It's closed source, right?
+ That's correct.
+ Yeah, but as I said, it looks like UNO-DOS is a slightly modified disassembly of ESX-DOS.
+ In the end, is the idea like I would take my div MMC and just be able to reflash it or something?
+ Or not even reflash it, you just take that file and just put it right onto the SD card,
+ and then I can start using that one instead with my 2068 and 2068 mode?
+ No, not really what you would, the problem is that, that the hardware for, uh, div MMC actually snoops the bus and it looks for instruction accesses at specific addresses.
+ Um, and the really, the, the tough ones are, are for reading and writing tape.
+ The other ones, it looks for the restart addresses for reset and error and writing various things down around the 00 to 66 area.
+ So in order to deal with the memory banking scheme that the 2068 uses, you actually have to modify the CPLD on the Div MMC.
+ Because, for instance, if you're using, if you want to use the load and save routines in XROM, those are addresses that are not currently monitored by the DIVMMC.
+ So, essentially, you'd end up having to modify the CPLD, modify the code in the EEPROM on the DIVMMC.
+ And you'd still need a twister board from David in order to get all the signals sorted out.
+ But the upside is that you could run it in native 2068 mode and not have to drop into spectrum mode to do that.
+ But so what are you working towards a non-twister interface?
+ But ultimately, yeah, the real question is whether or not how it makes financial sense to do something like that.
+ You'd probably have a better handle on that, Dave.
+ Yeah, we'll figure that out.
+ There's also all of that 2068 software that people need to load up.
+ I mean, yeah, there's there's not an awful lot of it.
+ There's there's a lot of spectrum software, but there's a although I do have to say, David, your site has a list,
+ but not that much is archived, or is that just because you haven't added it to the site?
+ No, it means I don't have it.
+ So what I have access to is part of the groups.io list, there was a group on Yahoo, right?
+ And when Yahoo shut down, I requested a copy of the entire database, and I uploaded that to Archive.
+ And so over the course of time, some folks had archived some stuff, like I believe one of the drawing programs that you tested out was...
+ Yeah, the TechDraw Junior or something like that?
+ I think TechDraw Junior comes from Yahoo, but it was the other one that you...
+ Oh, Multidraw 2068?
+ That's it. Yes. That was from the Yahoo group for sure.
+ And I think there are a couple of programs that are converted from the 20, from the spectrum to the 2068, you know, video games like that, I think probably came from Knighted Computing, who did, they converted a whole bunch of things.
+ The drawing program they did, that multi-draw 2068, they did that?
+ I don't know for sure, but I remember.
+ Oh, they did do that one for sure.
+ Oh, they did, okay.
+ and there was another thing called tomahawk which was a video game of some sort that was converted
+ from the spectrum that you know i remember seeing large ads in the yeah that came out in the common
+ 64 and stuff as well oh okay yeah um since we got some hardware folks here i'm going to ask
+ jamie mcbeth to unmute himself because he has a question about his 2068 not booting and the um
+ problem that he described to me sounds like um uh a ram problem possibly but but i see carl's on
+ and so there are greater experts than that there's greater experts than me
+ so jamie take it away yeah david thanks for giving me the floor um my daughter's asleep so
+ i gotta keep my voice down um yeah uh basically my uh my uh 2068 was working as of i think three
+ or four years ago but more recently i was trying to i was using the new twister board um and uh
+ one of those newer uh one of those video connectors uh for um uh for a sega one of those
+ Sega Genesis, I think, video connectors.
+ And, yeah, I got the, I didn't get the basic screen.
+ I just got the horizontal black and white bars, thick horizontal black and white bars across the screen.
+ And that was it.
+ And it wasn't the twister, for sure, because I took the twister off and used RCA coaxer, the normal.
+ uh the built-in video signal um and and saw the same thing so um i heard i i did some searches
+ and it looked like a ram issue but figured i'd ask you all
+ so you're saying when you boot it up it just you have the big black you know it's like a i don't
+ know yeah two two inch bars but there's like two or three of them right if i yeah four four or five
+ or six of them yeah and and wide horizontal bars yeah because it starts to check the ram and then
+ you'll get the you'll get the horizontal ones after that i think the little bitty horizontal ones
+ um yeah so it could be uh it may just be maybe your cpu's dead i don't know what it
+ because, you know, the CPU doesn't really do any video, right?
+ All that's done in the SCLD.
+ So it's just looking at the video memory
+ because the CPU and the SCLD can access that 16K RAM,
+ that lower 16K at the, well, not at the same time,
+ but, you know, they both can access it directly, right?
+ The CPU and the SCLD.
+ And then the upper 32K that's left, right?
+ that's just program memory the cpu can only the scld has no effect on that so what you're seeing
+ is basically what's in the video ram um and yeah it's possible that one of the ram chips are bad
+ usually if they go bad they get they can get pretty hot they start to get toasty right so if
+ you uh you know open it up and turn it on leave it on for you know a few minutes and and use the
+ back of your finger on uh the ram chips i think are closer to the left side they're all kind of
+ in a row but two of them or four of them are kind of closer together than the other two right the
+ other two are closer to the left side or that's the video ram the lower 16k and uh i mean you can
+ you know try your finger on on all of them just so you can get an idea you know what they i mean
+ they do kind of i think they all kind of get a little warm anyway but they i mean i've seen them
+ get hot i mean where they'll you know they'll they'll burn you i mean yeah they can i was just
+ gonna say they can get so hot they can burn you so like right the timex group does not recommend
+ doing this without signing the the release okay yeah they do get hot yeah they they can get you
+ You know, they get warm in normal operation, but not like burning hot, right?
+ So, I mean, I can kind of tell you that's just one indication one of those two chips could be bad and stop in the system.
+ But other than that, it's really, you know, kind of the way I do it a lot of times is I'll just, you know, check the voltages, you know, make sure you got your 5 and your 12 volts.
+ that's kind of obvious but it sounds like you've got something because it's working
+ at least it displays something right i don't think you're uh dead on that standpoint but then
+ you know other than that i might um you know pull those two ram chips out gotta be kind of careful
+ you don't want to um since it's a double-sided board right you've got the vias in there and if
+ you don't get all the solder off on both sides you can rip the vias out or the traces along with them
+ So, uh, you know, be careful when you desolder them, take the video chips out.
+ And then, uh, you know, I've got a tester actually that I can throw those in and run
+ the test on them and, uh, you know, it'll tell me if they're good or bad.
+ Um, kind of another thing that, you know, since, uh, kind of an easy thing to do is maybe
+ just unsolder the, uh, the plus five volt line to it.
+ I think it's pin 24 or how many pins are on those chips, but anyway, that,
+ That way you're not giving it five volts and it won't, you know, maybe the machine will still boot up at that point because it's, you know, the bus lines aren't really shorted out.
+ But, you know, there's just a couple of other things.
+ So you might want to, I don't know if you can do that yourself or if it might be something better done, you know, if you ship it off.
+ Back up a second there.
+ So, Carl, like if you disconnect one of the RAM chips, you're saying this machine was booted into basic?
+ No.
+ Well, no, but it could.
+ it could help it get further right because now the bus is not shorted out or whatever you know
+ because it's got all the address and data lines that go to it right so if you have a plus five
+ bolts going to it it can either ground them or pull them high right and then that'll just stop
+ the machine in its tracks if the you know if the cpu can't basically is no longer in control of
+ you know the address of the data bus then it's just going to hang right it's just going to not
+ do anything so that's kind of uh i mean the chip still could be shorted internally and it's
+ so it might not do anything but at least you won't be drawing that power if it's getting really hot
+ right so that's what i mean if they get if the chip gets really hot see if you can just take
+ the five volt leg off right the pin 24 or 22 or whatever one i think they're 24 pin chips 16
+ oh they're 16 okay yeah yeah yeah you're right you're not that big yeah so pin 16 you know take
+ the you know cut it off you know you could probably just re-solder it really quick if you wanted to
+ uh you could just cut the pin you know don't cut it close to the body right cut cut it close to the
+ board and then you still got the leg that comes out of the chip that you could still solder it
+ back but i mean if it's getting really really hot then it's probably bad anyway and you might want
+ to check you know check the other ones too because they may be uh you know bringing the bus down too
+ that's kind of another thing you know you could run a meter maybe on all your data and address
+ lines and make sure they're not like shorted to ground or you know shorted to the plus five line
+ that's another thing that shouldn't really be shorted right they can't be i mean you've got
+ pull-ups in there on a lot of those lines but those are probably through i don't know one or
+ 10k resistors. So you shouldn't be getting, you know, if you hook your meter to ground and then
+ start probing all the address and data lines, you shouldn't have a short to ground. And if you hook
+ your meter up to five volt line and start probing all those, you shouldn't have a short to the five
+ volt line. If you do, who knows, you know, it may not be that chip because of all, you know, the rest
+ of the system connects to that. So it could be another chip, right? Could be the CPU could be the
+ problem uh you know and most people don't have like a micro ohm meter right where they can I
+ actually have a tool it's called a leak seeker that some guy EDS made and it actually measures
+ in micro ohms and it uh it comes with a sound and lights so as you get closer and closer to where
+ the short is you know you can trace it that way with a tool like that but normal people you know
+ most people can't you know it's shorted and shorted I don't know where it's shorted at you
+ You just got to kind of start to, you know, de-solder that particular line from the different chips, right?
+ At least you can in that one in the 2068.
+ The only thing really surface-mounted is the SCLD, so everything else is through-hole for the most part, so it's pretty easy.
+ But anyway, that's some suggestions.
+ If you do go the route to pull the chips out to test them,
+ there's fairly inexpensive testers out there for that 4416 chip out there
+ because it's just a 16-pin.
+ So I use that quite a bit.
+ But I think I'm going through the service manual now.
+ Does anyone know in the service manual if they actually show the video?
+ I'm not seeing it.
+ I'm not seeing any troubleshooting on the video output.
+ No, not really.
+ what do you mean the service machine in the technical manual yeah the technical manual okay
+ because i know i don't think sam's sam's did did sam's do a 2068 uh computer facts yeah it's not
+ great but they did oh okay i don't have that one i know they did one for the the zx81 but uh i
+ don't have that one either but um the 2068 one's on the archive oh okay i'll have to check that out
+ but uh because i would think they would might have done some video you know some scope captures of
+ different things but they there's nothing really in the technical manual other than maybe just a
+ general hey this is what the video is signal supposed to look like right the ntse signal but
+ um yeah yeah like i i don't know specifically about the 2068 but some of those other sam's
+ guys they have troubleshooting uh charts so you'd like uh go to you know your problem where you're
+ at you know follow the flow chart down and some of them are pretty good i don't know what's the
+ 26-8 one like but well another thing is if you got a scope you know i mean you've seen this done
+ probably on maybe some of these other youtube channels that these guys have i know like adrian
+ black you know adrian's digital basement he does it a lot on the commodore stuff you know you'll
+ take a scope and you'll scope the probe scope the chip leads right you shouldn't have again
+ shouldn't have something that's stuck low all the time or stuck high all the time especially on your
+ right your address or data lines um if you're getting something like that then like i said you
+ know the system can't run because you know an address well depends on which one's shorted but
+ you know especially like a data line is shorted i don't think it's going to work at all right if
+ one of the higher address lines are shorted now you might get away with it for a little bit right
+ but uh that's just another way to check to see if it's shorted not only that if you get like a you
+ know a fairly cheap logic probe you could just stick a logic probe and make sure you're getting
+ you know the thing's running the opera you know it's operating if it's just you know start probing
+ data lines and it's dead then you know the machine's just um you know stuck and it's probably
+ because, like I said, usually you got a data line or an address line shorted somewhere and it just
+ can't work. But, you know, I've never seen an SCLD go bad. CPEs don't generally go bad. They
+ can. The most common is probably going to be the RAM chips, yeah, that are bad.
+ So, Jamie, is that something that you feel comfortable doing?
+ I don't know. Let me, let me think about it. I do have a soldering iron somewhere that was
+ hand me down from somebody. Yeah. Okay. Let's, let's talk afterwards and see if we can't find
+ a solution for you. Thank you. Thank you so much. Yeah. So I put the, the link for the Sam's
+ um photo facts in uh in the chat uh and they have their own version of a schematic which is actually
+ kind of interesting because it does show as carl was saying uh here let me just pop this up on the
+ screen for y'all uh it does show uh waveforms at specific places right uh where's my zoom i forgot
+ how to do this and uh when the window a little smaller here we go single page there we go so um
+ yeah you can you know see the clock and you can see uh what is that q8 switch this is out of the
+ video uh section no no q8's not video that's the joystick speaking of which adam the joysticks
+ are wonky for the um in clear versus the versus atari joysticks um wait wait a second so you're
+ saying like my joystick is not the same i mean it works no no it'll work it's not it's not that
+ i've read i've read about this somewhere and i can't remember exactly what it is
+ that this affects diagonals is that what we're talking about here because i ran into diagonal
+ problem with um what is it the drawing program the 2068 yeah and like i mean you have to be
+ ultra precise but the but the manual for it which by the way i don't know if the person
+ is here who uploaded that that was awesome to scan it so thank you if you're here i'm not sure
+ which manual for that drawing program multi-drawing yeah yeah it was rich that was like
+ yeah it's rich here yeah well yeah well thank you thank you thank you thank you because i used the
+ program it was fun to use even though it's kind of a pain i could see how like um if in 1985 or
+ something you were laying out your program on graph paper and um or something like that to draw
+ your screen this would be a much faster way once you get used to the input method to draw but it's
+ not really a drawing program per se yeah yeah unlike the other one that the one that was sold
+ by stewart back in the 80s right the tech draw yeah which is awesome by the way everyone should
+ try it it's cool i would love to see the the full version of tech draw because i understand that
+ there's you know some that's got qualipad support or some something stewart you remember what the
+ differences were? Or Al? I think Al's still with us. Al Hartman? Well, the instructions for
+ the one say the only difference is one supports joystick and one doesn't.
+ Okay. Okay. But Stuart's here. Let's ask him. I don't actually remember exactly what we did. I
+ know at one point we made a little analog to digital converter board. And I think it was that
+ board that we used with the tech drawer so it wasn't just up down left right like the mechanical
+ joystick it had eight bit resolution on both x and y um i this summer i'm trying to look into it
+ more i think i still i know i have some of those analog to digital converters um i i'm hoping i
+ habit, a tablet, you know, uh, and I'll try to figure out this summer that stuff's in my summer
+ house storage. And this summer I'm slated to actually start digging into some of that
+ miscellaneous and try to get it figured out. Um, um, also I, I, if I can find a tech drawer tape,
+ I could put that into the public domain, you know, formally, so that people can copy it.
+ That'd be great. That'd be great.
+ You know, I'd ask on the group, but I didn't get an answer. Who was it? Who's the author of that?
+ I'm pretty sure Jeff Street wrote it.
+ Jeff Street. Yeah.
  Thank you.
+ so and to your other question uh uh adam somebody's got to have a bunch of cassette tapes
+ full of 2068 programs but they're just they're just waiting to digitize yeah yeah you know
+ in the advocate community like once in a while there'll be a treasure trove that turns up with
+ 60 tapes or something like that and sometimes they're unlabeled and stuff like that but like
+ that's how we've gotten some of the programs archived otherwise they would you know there's
+ like about 500 or something programs that have been archived from tape format for that system
+ and there's that's just like compared to the 2068 i'm sure there's way more programs for the 2068
+ you know especially if people like have did home conversions of basic programs um changed the peaks
+ and pokes to be wherever they have to be for the 2068 or what have you well i was a librarian for
+ the 2068 uh or the ottawa hall user group and i was their librarian so i've got a whole bunch
+ of tapes that were doing uh were donated to me it's just a matter of finding the time to
+ digitize everything but uh yeah we had quite a few people who did original programming so uh
+ Bit by bit, I am digitizing stuff and I will try to get it up or pass it on to Dave for posting wherever it needs to be posted.
+ But you'll have to be patient with me because my time is a little bit like this.
+ What I find works best for digitizing the tapes isn't, it's just to dump them, like just dump them as the plain WAV file, do the whole 30 minutes of a side or whatever it is, and don't even care what's on it.
+ Just get it off the media before it deteriorates further because that stuff is like 40 years old.
+ And then like between cleaning your heads or what have you, you can maybe save it that way.
+ when you look at the audio file you'll see that it's messed up and you can hopefully save it
+ digitally but that's it's um it's time consuming so don't spend time on that just get it off the
+ tapes if possible i'm not saying do it now tonight but tomorrow please you know well i've been doing
+ it but unfortunately yeah um i've been coming across uh tapes that have suffered too badly
+ from bitrod i think i was just doing one today that had um zx81 machine code in a in a rem
+ statement and i think uh even trying to transfer it uh um to a tzx file or a p file i think
+ the uh the machine code was uh unfortunately too badly corrupted to to port it over so
+ yeah you'll you'll find that there's people in this community probably even people here who can
+ take a uh and um what is it called take a high pass filter digitally or a low band filter and um
+ put it somewhere in in there and they can get it out the hiss and the noise i mean even they only
+ have to do it sometimes just a tiny bit at least with the astrocade i don't i don't really know
+ the standard um that's used on the 2068 but it sounds similar yeah i don't know and um
+ so there's probably great tools to do it i've been using the adobe i never get the name quite right
+ a lot of people use a audacity yeah it's pretty good works great yeah you can just rip it you know
+ play it into a wav file and then import it into that audacity and then you can break out your
+ individual programs that way you know i've been using the adobe edition and that seems to be
+ quite a fully loaded program. I've been able to recover tape simply by
+ recording it into a wave file and then using the
+ the helmet filter and sometimes the uh uh amplitude boosting uh get it louder yep yeah
+ but what i uh what i find is when i look at the a lot of these um tapes the um
+ you know
+ the
+ waveform
+ the waveform tends to go like this
+ yeah it's gonna
+ like you'll have four
+ you'll have nine spikes up here
+ and then you'll have four spikes in here
+ and then another four spikes here
+ and another four spikes up here
+ you know I mean
+ it's all very
+ all very uneven
+ well
+ you know David
+ Maybe upload one of your WAV files and we can, you know, create like a shared drive, Google Drive or whatever, so a bunch of folks can take a crack at it.
+ Yeah, yeah, yeah, yeah.
+ Because I'd like to be able to show you what I've been getting.
+ Just give me two seconds here.
+ Go along with the conversation when I'm ready.
+ Okay, we'll come back to you.
+ You know, I'd like to add, I mean, I'm sure everyone here knows, but I should just, for the benefit of anyone who doesn't, WAV file is probably the best way to save it, or FLAC file, because it's uncompressed.
+ And there's some people who, for some reason, they know MP3s, and they want to save it as MP3. Just don't. Don't. You just can't get that data back once it's lost, just like with the JPEG, for instance.
+ Right, right.
+ Yeah, MP3 is highly compressed.
+ Well, you can go with this glossy format, sure.
+ Kind of speaking about tape, I was watching another YouTube channel that I watch is Joel's Retrolab.
+ And I guess there's some guy in Australia that he's come up with a tape playback device, right?
+ It's got a touchscreen.
+ There's no buttons on it.
+ It's all a touchscreen, but it can play back audio formats from, like, I don't know, you know, like a dozen or two dozen machines, right?
+ Commodore, Atari, I think even Sinclair's part of that.
+ And I actually wrote the guy because I just watched, it was recently on his, Joel's Retro Lab, I think it's a SVX machine or something like that that he originally made it for.
+ And I wrote the guy and, you know, because you have to write to him directly to buy it.
+ He doesn't sell it, you know, through a website or anything like that.
+ So, and he's like, well, you know, I'm having a hard time getting all the parts, right?
+ Obviously.
+ And, but I'll put you on the waiting list to get one of these.
+ Cause I, you know, it looked really, really interesting.
+ If you watch the, his review of it, right.
+ And you can actually record into it, you know, so if you have a machine, you could save the
+ file into this thing and it digitizes it right away right so it doesn't um and you can hook up uh
+ well you know i i'd never had an atari or or even a commodore where they have he has adapters that
+ you can you know buy from him that'll plug right into the cassette port for instance on the big 20
+ or the commodore 64 right because they they use the uh a proprietary well you know just an edge
+ card connector right to go to their cassette players right it was a kind of a proprietary
+ thing but anyway some of these other machines actually use the remote uh line right to actually
+ stop the tape while the machine's processing things so it'll load like the header and it'll
+ stop the tape and process the header and then it'll start to tape back up again well you can
+ connect the remote into this little device that he makes and it'll stop them you know it won't just
+ keep playing right it knows that it's wants it to be stopped and it'll stop the tape or stop the
+ playback and start to play back when the machine wants more playback right so it's kind of that's
+ you know i just really thought that was interesting i think it's like you know it's not a cheap thing
+ it's not too expensive but it's like i think it was like 85 australian so that's like 60 something
+ you know us but there's going to be shipping involved and things like that so it'll probably
+ end up being you know 80 90 bucks in the end but uh anyway that's just kind of you know something
+ to think about with it wouldn't really help in this case trying to archive old tapes right but
+ if you ever make new programs right you could just save them to that little device and it'll
+ it'll just make you know if you make your own program or if you type something in you know we
+ can save it uh of course you could just i guess save it into a way file anyway right so that's
+ what i was going to ask carl like what's the advantage of that device or i mean for the 2068
+ you don't need to stop and start to record automatically you don't yeah well the advantage
+ of this device i think is that it can play back so many different you just put an sd card in with
+ all these files right okay and then so you know if you've got a commoner 64 you can pull that out
+ and play back you know commoner 64 stuff or uh you know amstrad you know or sinclair or you know
+ It covers dozens of machines as far as the tape part of it, right?
+ It's basically an all-in-one tape recorder for all these different retro machines.
+ I got you.
+ That's kind of what I'm saying.
+ It doesn't really apply so much for the 2068 specifically because we're just talking this one machine.
+ I'm sure the ZX81 will probably work too.
+ But the ZX81 uses a kind of weird tape format, right?
+ Because it's so limited in its resources that it doesn't really, but I think that it would work for that as well.
+ But anyway, I just kind of wanted to bring that up.
+ Another thing is I kind of got some boards in because I was really, I don't know, looking at doing cartridges on the ZX-81, right, or the TS-1000.
+ Because they did make the cartridge, Timex made the TS-1510, and they made a few cartridges.
+ And I've got those basically hex files or bin files.
+ I don't have Flight Simulator.
+ I guess they made Flight Simulator as a cartridge,
+ but nobody ever got or has one to pull a bin file from it.
+ And then I was looking at maybe, well, I loved 3D Maze, 3D Monster Maze.
+ I'm sure anybody that had a ZX81 played that.
+ And if I could make a cartridge out of that, that'd be great,
+ But it's just getting the heading information because the Timex Sinclair 1500 actually changed some stuff in the ROM, right?
+ So that it actually figures the machine has 16K of RAM all the time, right?
+ Because they're shipped that way.
+ So it doesn't need to check how much RAM the machine has, right?
+ It just assumes that it has 16K and they changed the machine language in there to check for the cartridge.
+ That's why when you use that device on the 1500, it can auto boot the cartridge, right?
+ You do it on a 1000 or ZX81, you actually have to type the randomized user, you know, 8192 to get the cartridge to start.
+ But there's a little bit of header information in there that I can see in these bin files, but that's, I can't find any information from Timex, you know, what they really, it's not a very long header, I think, but it probably needs to tell it, you know, there's got to be system variables that are kind of copied into there, right, because it needs some of that information.
+ um but um anyway it's just something you know i've made like well i ordered like 25 boards
+ because it was like the same price as ordering five boards so i was like well how many boards
+ can i get for that price and oh crap 25 well sure send them to me um but you know i'll make
+ i'll make some of those up when i get some time and try and get you know it's going to be easy
+ enough to program you know because i got 256 kilobit chip or k-byte chips so i can put four
+ cartridges right four 8k cartridges uh images on that one chip and it's got a dip switch on it
+ where you can just say you know zero you know both down you'll get the first one you know the first
+ one up you'll get the second one so you can um you know make it boot those cartridges up but the
+ thing is i kind of wanted to do is figure out how to make new cartridges or new programs into
+ cartridge format because i don't know is there a really uh maybe there is is there a some type
+ a soft or a modern day loader for the zx81 i can't remember i think there is
+ kind of like a dibmmc for the zx81 i think there is a well there's the zx band which is
+ yes right sd card based and then there's like the easy x duino style devices which just
+ playback files but it'll play you know a tzx file i i assume that one of the formats that
+ that those things will handle is a p file but i'd have to go i have to go digging yeah the zx81
+ usually has just i think they're called 81 files right they're just basically you know the 81 and
+ the p are the same files okay just interchangeable okay this is what yeah i have looks like by the
+ way yeah i have a zx expand actually i just never i've never used it i bought it and it's in it's in
+ the box it's one of those things i'll get around to but now that you mentioned that you're right
+ that's why i kind of got that you got to dig it out it's really nice yeah i'm sure but anyway i
+ just wanted to you know do 3d monster maze with that because that's a long ass program to load
+ i mean it's fun it's easy enough to do it in an emulator it takes no time but you know to
+ actually do it on the real hardware loading it up with the tape is like oh my god so david you have
+ um a wave a sample of tape a program rather and it looks fine in terms of uh you're muted david
+ it looks fine in terms of amplitude and burst length
+ i'm going to ask you to unmute and hopefully that'll help you
+ ah yeah okay can you hear me now yes yeah this is actually one of the better ones
+ this is one of the usually one of the better ones but uh most of them like you'll get you'll get um
+ you'll get a bunch of um waves if you could put it up here and then you'll get a bunch of waves
+ with the with the tops down here and then another one with it up here and then another two with the
+ points down here this one i i i modified a little bit but if you see here um
+ if you see the you know can i do this honestly looking at that waveform that looks freaking
+ beautiful if that's like a pure waveform without having i mean that's obviously been digitized
+ right I mean okay so this is I mean it's been digitized but I mean it's gonna it's been cleaned
+ up because like I've never seen a recording of an analog file look no that yeah this is uh this is
+ I use the uh 81 emulator to resave the program and you can see the difference in the in the
+ waveforms you know from from the original and as I said this uh this particular file though I had
+ doctor a little bit I had to boost it and I had to boost it and I had to use the hum filter to
+ get it that way before it would would finally load but I think even at that this was the one that had
+ the machine code in it and I think the and the transferring from the original tape to the wave
+ file the machine code somehow got corrupted and so david it's actually possible to harsh this by
+ hand um because you can you know look at and and see that for instance the one with the four peaks
+ is is a certain thing and the one with i think that's nine if i recall correctly nine peaks
+ is is another thing and even if you're not able to get it to work there's somebody else
+ you know who probably can get it to get to work and get it decoded
+ because what we definitely need is another magic square solution
+ that's what we need in our lives is another magic square program
+ David are you sure that are you sure this program are you sure that the the program
+ originally actually worked could load and work I mean is this just maybe a bad recording out of
+ the box? Well, this, from what I understand, was typed in by hand by one of the members
+ of the Ottawa Tomy Sinclair user group. So he may have made a mistake in it, but he donated
+ it to the library and I had to take it on trust that would work. So maybe if I do upload
+ it uh somebody can look at it and say oh there's where he made its mistake or maybe somebody has
+ what is a disassembler
+ and probably i i i want to say before you dive in that deep i mean it's a rare rare program
+ in astrocade world anyway that you cannot fix somehow with some filters and post-processing i
+ I mean, you can get garbage tapes to process, but you can't just run them into the, like
+ if there's a, on the 2068, there's make TZX, which takes your raw WAV file and makes it
+ into a TZX file.
+ And I use it whenever I type in something by hand, like I did this week.
+ And it works great now because I'm using a WAV file that I just recorded off the 2068.
+ But if I was going to take a program or tape from 40 years ago, it wouldn't work.
+ I don't think, I mean, so what you have to do
+ is you have to process that raw file.
+ Keep the original because you're not gonna get it processed
+ right the first time.
+ Run it through some processing until you get it to work
+ and then you'll feed it to or make TZX
+ and all of a sudden you'll be like, it worked.
+ And then you check it out, see if it loads.
+ And it, I pretty much think that if it processes
+ what make TZX doesn't mean it's perfect.
+ It's gonna work in some fashion, take a look at what you see.
+ And also I recommend if you haven't done this already
+ to just take your 81 and just save a WAV file
+ as a plain audio and just record it.
+ So you can see what you can expect to see
+ from a point of view of it not being processed yet.
+ Because what I'm looking at here,
+ when the screen is saved, it's obviously, it looks perfect.
+ And that's not what you're going to...
+ - Well, this is the one I finally got to load.
+ - Right.
+ So you're not going to see that.
+ Even if I have the best WAV file recording I can have, you know, analog recorded on my computer over there, it's going to have mistakes.
+ Not mistakes, but it's not going to look like that at all.
+ It's going to look like an analog file that's been recorded digitally.
+ And this looks like it's been perfected and is digitally perfect now, which is what you want ultimately, but it's not what you're going to get off of a tape.
+ And, and really eventually, you know, like I said, these, these shorter bursts are probably zero. The longer burst is probably a one, right? And then you've got the gap in between. So, I mean, even if you're missing some gaps or, you know, the spacing is a little bit weird, you know, you could go in and fix that, right? Because there's, you, once you know the, you know, the gaps, what they're supposed to be and, you know, how many, how many peaks are supposed to be for a zero, how many peaks are supposed to be for a one, you can go in there and look at that.
+ and you're you know something only had seven peaks and maybe the tape dropped out or something like
+ that right it didn't capture it right you can just add that in you know post-processing you
+ know you know that's a one so just put a good version of the you know what a one's supposed to
+ be right on top of it yeah exactly because in theory that works but like that is the most
+ time-consuming thing you can do like you want to fix it some other way like we've messed around
+ with that and it does work carl it does you don't want to do that like it's it'll take the rest of
+ your life to save a few programs that way well true because it's going to be a a nightmare to
+ go through the thing and find out where those things are but you know it's just uh you know
+ i'm kind of thinking if you found them you know then you could fix them that way that's just one
+ like and carl makes a good point there too he talks about tape dropout and you might be having
+ that and there's no there's really nothing you can do if you have tape dropout or tape bleed
+ just just yeah you're not going to fix that it depends upon the machine that was used to record
+ the uh the file in the first place because i think uh the quality of the uh cassette players
+ that were used at at times you know were i mean there were things like this and some of them whoops
+ sorry there were things like this and some of them were good and some of them were bad and some of
+ them you know uh were very very unsteady the way they they drew the tape if you play the tape back
+ on that machine it sounded great you put it on another machine that had a little bit better um
+ control if i may put it that way it sounded terrible so but one thing that really you know
+ you might want to you know you're going to be doing a lot of this is to get a tape player that
+ you that you can adjust the azimuth on right for the head yeah that's really really yeah really
+ really easy to get to that way you can play it back and then tweak the head so you get the most
+ treble out of it right so you're kind of aligning the head back to you know because you're exactly
+ right because who knows what they recorded it on if the azimuth of that machine was off right and
+ yours is different from that machine i mean there's just so many variables with these tapes
+ that it's just crazy well they've very kindly repaired a data recorder that i have that does
+ have easy access to the azimuths and yes i have tweaked the azimuths on occasion and usually what
+ i do is i start running it uh into uh audiotron or audacity and i look at the wave and i just tweak
+ it until i get the highest wave from where the volume i've set it at right i've done that quite
+ often and i've been able to rescue a lot of tapes that way and then i forgot to and then i'll forget
+ to turn it back now we're trying to program on my own yeah that's why you probably want to dedicate
+ that machine as playback only you know don't don't don't do more recordings another thing too is as
+ you're adjusting the azimuth that screw is going to kind of get loose right unless you put some
+ kind of uh at least in my experience that's why they use some type of loctite or something like
+ that on those once they get them out of the factory so uh you know and if you go in there
+ tweak it a lot you're just gonna it's just gonna get kind of loose so you're going to strip the
+ screw well you don't really strip it but it just um you know it's it's you're kind of wearing it
+ out a little bit it's not designed to be twiddled with all the time like that and it'll just kind of
+ it may not hold its position right and so that's uh you know that's why you know you might want to
+ use that tape for a couple hundred hours of playback and then if the little screw gets too
+ loose you're gonna have to uh get another one they look like this no yeah and um go ahead
+ carl can you if you remember the name of that um website or the person making that thing can you
+ share it with us at some point because yeah let me go find that out it sounds very much like a
+ solution that stewart is trying to find that is something that you know we'll both save and record
+ um you know for the the 81 or the 2068
+ well we we had uh david solly come forward with some tapes there that he has is anyone else in
+ this group have have tapes or i mean i have zero tapes zero well i take that back i have one that
+ has the one that comes with 2068 so i i you know i've got three programs on there i've got a typing
+ tutor or whatever it is on there but um does that does do other people have tapes or i mean i'm even
+ more curious if some people have stashed away some stuff they wrote in say 1984 that like they
+ wrote themselves and no one else has seen in the world except for them and their son and daughter
+ and their wife and they're like what is that i would like to see that i think greg admitted to
+ that right i think i think greg needs to greg needs to uh you know unarchive his stuff for us
+ yeah i actually looked at my tape years ago but we had a big one of my neighbors happened to light
+ my shed on fire and i think it's a whole story but needless to say i lost about 24 000 dollars
+ with the stuff so i know this is going to sound audacious but the first thing i'm going to say is
+ he said that you know only programs that your your wife or your children have i mean the programs i
+ wrote are i wrote 40 years ago and you know i've upgraded machines over the years so i think the
+ the first program was written in 1982 and the last program was written in 1984 so the the only
+ people who would have seen those programs would have been my parents because at that time you
+ know 40 years ago i was in high school yeah good point there damn good point
+ well the only one that i wrote that i actually used and this is kind of getting back to the
+ other conversation about people who actually use their timex for business and at the time i had a
+ newspaper route and i have over 100 customers and it was very easy for me to print off uh just
+ Literally, they were mailing labels that I took off, you know, on a tractor feed format.
+ I had the Memo Tech Centronics parallel interface on mine and a full-size keyboard and an Epson RX80 printer.
+ So I just printed off my newspaper receipts on those mailing labels and stuck those into the receipt book so that people had, you know, when I went door to door, you know,
+ we're talking 45 years ago when i went door to door and collected my three dollars and 75 cents
+ at the end of the month for the newspaper they still got a receipt that was a denver post
+ newspaper receipt but it had all of their information printed on a mailing label from
+ that epson rx80 and it was smart enough you know at the start after after you spent 15 minutes
+ loading the program you uh you you entered the date so it was you know january it knew that
+ january was 31 days it knew that january had five weekends so it even billed the sunday only
+ subscribers the proper amount because that was you know it was x x amount of money per week
+ like five cents a week and you wrote that yeah okay good but uh i i doubt if it even exists if
+ it does it's on a tape that's probably has been sitting in a shoebox for 45 years and it's probably
+ a pile of rust now don't dig it out tim dig it out see if you can you know see if you can find
+ it and then see if you can make a wave file and and uh you know let us know we'll we'll work with
+ you on it you know this this would be a great reason to start a paper route you know right
+ well uh individuals don't do paper routes anymore so so by agencies tim i have i have
+ i have a question about your paper route or actually two questions did you ride a bmx bike
+ no oh we okay we were kind of a uh it was interesting i'm one of eight kids
+ so at any one point in time there were at least four newspaper routes that were being delivered
+ to our house oh boy probably between 400 and 500 newspapers dropped off by the uh you know
+ big yellow denver post paper truck every morning oh my gosh um we had the giant schwinn heavy duty
+ bikes with the basket on the back and the bags on the front and you know back then the sunday
+ newspaper was a size it was probably about two pounds and you know size of a loaf of bread
+ and uh you you were lucky to fit 25 of those on the bike so you you know it would take you an hour
+ to deliver oh my god 100 newspapers on a sunday oh and like tim i did a paper route as well when
+ i was a kid and and i didn't use a bike i just walked oh you know you put the you put the bag
+ on you know it's filled in the front it's filled in the back it's because the worst thing to do is
+ apartment complexes from what i remember those are just a bitch houses are easy you know you just
+ walk down the road and throw the paper in there you know but apartment complexes oh my god that
+ was just well for us apartment complexes were easy because you literally just you know if you
+ had a passcode to get into the lobby you dumped five newspapers in the lobby and then took off
+ if you if you had to put them in a um you know mailbox then you know there were 20 mailboxes
+ that you would stuff 20 newspapers into right there you you know you could deliver 20 newspapers
+ in one stop but delivering house to house and especially the area i delivered half the houses
+ were horse property so you would ride your bike for you know 700 yards before you
+ yeah i couldn't i couldn't drop them off in the mailbox i had to go up to each door and drop it
+ I think I hung it on the door because it came in a little sack.
+ The Monday newspapers were small enough that you could literally, from the street, you could throw them and they'd land on the porch.
+ You guys are like experts at Atari's paperboy, aren't you?
+ Well, you have to own an Atari to be an expert at anything that's on an Atari.
+ So, Tim, the other question I have is, you know, did you chase after your customers for $2?
+ Well, yeah, my debt was very strict.
+ You know, if I came back with a receipt book that had two or three unclipped receipts in it, he sent me back out until the receipt book was empty.
+ Tim, did you ever see the movie Better Off Dead?
+ Yes.
+ That's what I'm referring to with the $2 and the BMX bike.
+ No, I understand. I wasn't that kid, but my dad made me that kid.
+ That's awesome.
+ No, I had really great subscribers on my paper out there were a couple of guys that in the horse property area that would, you know, they'd give me, you know, 375 for the newspaper and then a $20, you know, this is Christmas when you get all your bonuses and Christmas cards and stuff like that.
+ they'd give me 375 for the newspaper and then they give me 20 bucks tip so for you know december
+ instead of making 100 bucks you make 250 300 dollars and make your month wow there was one
+ guy who every christmas he'd give me a 20 dollar bill and he'd tell me don't spend it on cigars
+ telling he's saying this to a 14 year old kid
+ that's awesome so uh now back to adam's question do the other folks have
+ tapes sitting in shoeboxes somewhere i've got some old zx81 tapes let's do it
+ i even have some i think i still have some for the software company i owned
+ oh did you find them uh they might be still running out i know i think i've got some
+ cassette tape somewhere in a little old radio shack uh cassette holder so when was it
+ 82 83 i actually went and did a uh down to the you've gone to the um city hall filled out a
+ business statement business license and that sort of stuff so so tim i i read that in your um
+ in your in your magazine remind me what the name was again mtd software mtd software that's right
+ mike as an m yeah mike tango david or something like that delta okay and actually stood for mike
+ tim and doug because i was hoping my friends would join but they didn't so just me right okay
+ so i read about that and as far as i'm concerned that makes you an official uh publisher and i think
+ i sold maybe less than six cassettes well you said you sold two at a computer show yes that
+ was actually a local high school and that was a year after i graduated so yeah i've marked this
+ as rare in the rare scale i'll have to go see if i actually have some of i actually went to uh
+ costco to buy the cassette tapes because costco was actually it was price club that would say
+ the cassette tapes wholesale uh i bought from capwell's a uh dual cassette player so you can
+ basically put in one in and record the second one uh what else did i do i think i had i had a printer
+ do the business cards no boy do labels i think labels were hand typed if i remember correctly
+ just get the little labels rims and old ibm's electric typewriter manually so that was years
+ ago well i've got to dig out what i've got one one technique i used was so as you know with the
+ zx81 you didn't have the remote feature you had to know where things were on your cassette tape
+ you know one two three four and five what i would do is i would just audio say the name of the
+ program then save the program and then do audio for the next one then save it so as you go through
+ the tape i would wait to the okay fast forward fast forward fast forward end of data what's next
+ oh it's i hear my own voice saying whatever the program was well that's the one i want
+ after that i do the audio i can then start loading that's a good idea that's a good idea
+ i just use the tape counter yeah i had a ge tape recorder that had a counter on it so i was able
+ to fast forward within five or six numbers from where you started the recording and then hit the
+ play button and hit the load button or type the load and you you know 99 times out of 100 it would
+ work well the good thing is you could tell what the program was in case you ever you didn't write
+ it down or you know you didn't have an index of what was on the tape at least you had a verbal
+ index that's the only that's the great thing about doing it that way other than the tape
+ counter yeah i actually had a problem where i couldn't save for the first i don't know a couple
+ weeks uh because uh i had a stereo that had a cassette recorder and you pushed to record that
+ was all you needed on the handheld the little ones you had to play record well if you just
+ push record it would record but not at an audio level that it would play back on it was really
+ you know i i hear stuff there but i couldn't load to learn away stand play record boom and then i
+ then load that was definitely i don't follow what's the difference between you would play
+ then record but then what would happen what do you mean no no so the stereo one used to hit a
+ record button push the little button red button boom it would record especially if i was on cassette
+ record off radio to cassette but the little cassette units that were handheld you had to
+ push play and record at the same time actually most of the tape record yeah i remember because
+ like most of like the record button was like a little red button inside the play button usually
+ right is that what you mean on mine it was uh uh they were separate okay we had to push them both
+ at the same time yeah it's sort of recorded but not at a level high up to then playback yeah but
+ most of the tape recorders i ever had you had to push both because if you just hit record it'll
+ it'll switch the little switch inside over to the record stuff but the play button is the one that
+ actually moves the tape right so if you just hit record it would it would it would put the record
+ but the tape wouldn't wouldn't be playing so you wouldn't be record well you'd be recording on that
+ a little piece of sliver of tape that was just stuck under the head you know mine did did actually
+ run when i pushed record okay one of those aha read the manual moments you know tim i think with
+ with with the unit that you had and i think this was the case with some units where
+ like you said you press the record button and it would move the heads up a little bit
+ but not fully in contact with the tape and so the heads were close enough that the you know the
+ magnet uh magnet action on the record head would record a weak signal yeah i think that's that you
+ know but when you put the play that like really locked everything in place yeah on my tape recorder
+ it wouldn't start rotating the tape until you hit the play button right but you couldn't record
+ anything until you know and the record button was like a giant red button same size as the play
+ button right next to the play button so you'd press both of those at the same time and a lot
+ of times if you push for chord on a lot of these little it'll push the play down with yeah yeah or
+ it wouldn't let you press record alone like some of them have a special little sort of interlock
+ that you had to press to get both at the same time yeah i don't remember what what uh what tape
+ recorder i had i just remember i bought it at i want to say it was woolworth years ago for like
+ 25 bucks it was like okay i bought the computer great oh god now i gotta buy a tape recorder
+ more money okay now i gotta buy oh okay more money so i also found out that the zx city one
+ did not do well on shag carpet
+ well it does have some slots
+ down there you know so it gets some convection
+ cooling
+ not on shag carpet
+ it's going to overheat
+ type type type type type
+ five minutes later zap
+ it would overheat like why is it overheat
+ what the heck then I'm like oh
+ there's vents underneath
+ okay yeah there's Rick
+ looks like maybe a
+ it looks similar to the timex recorder it might be a mini set maybe it's a radio shack mini set
+ nine i don't know yeah mine was the opposite where it was long right short edge or whatever
+ was where the things were it was yeah the shoebox recorder yeah shoebox recorder typical at that
+ time whatever you got um that is like radio worth radio shack had their cassette recorder for the
+ computers right this is basically the same thing but it was a shoebox recorder but like you know
+ they called it a ccr82 or whatever but it was a cassette computer cassette recorder that's what
+ they called it yeah i actually uh right before i don't know about a year before radio shack went
+ out of business i needed a kind of a backup recorder for my astrocade and uh so yeah they
+ still carried them like up until now so i was able to just go to a local store and pick one up and
+ yeah i i would say i kind of missed that but i radio shack i don't know they mostly turned into
+ a telephone company before or telephone selling company before they went out i used to i used to
+ love radio shack man that was well if you were into electronics that was that was the place to
+ hanging out and you know i was kind of hoping to get back to greg for a minute because something i
+ did today is i like here i don't know if you can see it but this is his manual it's it's two-sided
+ and it's it's really nice and if he can if he can somehow bring that up on a pdf and share it with
+ us or share with everyone so we can check it out because i mean he went like obviously he went
+ through a lot of work to make his program but he didn't mess about with like making a manual like
+ and i mentioned when i posted that i'd played it that you could i could have pictured it coming in
+ a baggie well like this is awesome i mean like i learned how to play the game like for the system
+ with this i was like well look at this like you know i asked you know in the group i was like
+ oh here it comes let's check it out greg this sounds like a challenge should is this something
+ that we should like package up i think you might be muted craig yeah you're muted
+ you're still muted greg
+ well i like how we use the uh the timex font there the font yeah font yeah yeah it's available
+ craig you're muted
+ what do you what do you want to do with this it's already in a pdf
+ oh no i don't want i just wanted him to show it because i think like i don't think he
+ like realizes that we don't realize the effort he put into it like
+ he made a real manual for this thing i mean this would have been something you would have gotten
+ with your system back you know 40 years ago if you know it looks like a vintage it'd be printed
+ on the cassette uh the cardboard that goes in with the cassette you know all of these things
+ can be arranged you know we can that was that was before what they call read me files
+ like look at the date right there 2022 you see that yeah yeah that's awesome
+ greg let's let's make these we'll make six of them just like um um set tapes yeah yeah yeah
+ the only thing is i know i noticed there's like a little a little line between the d and the l
+ up there in wordle yeah well that's to separate the la from word so it's in french if you change
+ somebody just needs to go in there and uh with a little you know black program and yeah you can
+ actually see that in my printout too actually yeah yeah i'm sure it's probably how we uh oh no that
+ that adds the the quintessential 80s character to this right the only the only thing better would be
+ if you could simulate dot matrix oh yeah uh you can yeah there's a there's a sinclair ql font
+ There's a number of other fonts you can get unloaded into whatever word processor.
+ What you need to do, really, to be period correct is just hook up your TS2040 and then print it out on the thermal paper and send it.
+ Just don't send it on a hot day.
+ Yeah, it'll be gone, but.
+ I'll get my MX80 ready to print these out.
+ I think I still have some old printers running around somewhere.
+ what was last i mean i know carl and i we got together a few months ago and i saw uh we printed
+ on his printer has anyone else done any recent printing like on actual hardware yes yeah um i uh
+ i went on a spending spree after i because basically i'm the tim cynical that was on the
+ timex and clear uh forum who a couple of weeks ago posted about a bunch of memo tech stuff
+ because back in 1983, I actually went to the MemoTech USA offices and bought a boatload of
+ MemoTech stuff because they were literally just down the street from where I lived. Their offices
+ were in Denver, Colorado. So I bought a bunch of MemoTech stuff. And at the time I had an Epson
+ RX80 printer, but that has long since disappeared. I don't even know how long ago it disappeared, but
+ one of the coolest printers I can think of that was actually available in the late 80s and the
+ early 90s was the very first HP inkjet printer that's called the thinkjet and they make a version
+ of that that is the syntronics parallel interface and I picked up one of those off at ebay for 80
+ bucks and plugged everything in just to make sure everything worked and i've got hp thinkjet print
+ out that's three days old yeah there's still many cartridges for that unbelievably yes that's one
+ of the reasons why i picked that printer because that's like basically a uh hp 500 or 520 printer
+ right or something no no it's the first ink it's the first inkjet that they came up with but it's
+ not it's it's it's its own it's a nine pin yeah it's a nine pin dot matrix print head it's they're
+ tiny they're well they're they're barely small yeah about 90 of the size of an eight and a half
+ by 11 inch paper and they're about three inches tall so yeah they're okay that's new to me then
+ interesting yeah and they had a version that actually had a battery pack so it could it could
+ run without being hooked up to anything there there were four different versions of the printer
+ because there was one that had an RS-232 interface somebody made a Macintosh printer
+ driver for that because that was the only printer that would plug into a Macintosh then they had
+ the parallel Citronix version which worked with you know DOS compatibles and anything else that
+ had a parallel printer port then they also made one for their own HP computers that had the HP ID
+ which stands for interface bus for like an HP 150 or an HP 85 and then they had one that had HP IL
+ and that was also the one that had the battery pack because the HP IL interface was the one that
+ was on their HP 40 series calculators so you could literally plug this full-size dot matrix
+ printer into your calculator and print off your graphs. Yeah I think it was optical right it used
+ uh you know ir leds well there was there was an ir out interface for the calculator but there was
+ not an ir interface for the printer okay the printer is the hpil which was basically it was
+ just a tiny little cable smaller than a usb cable and it had it was a loop so it was a daisy chain
+ kind of thing where you had a cartridge that plugged into the back of the calculator and it
+ had two connectors on it that were I would say the connector itself was between the size of an
+ USB-A and a USB-C connector and that there were two cables because it was a loop so you had to
+ plug one into the printer and then plug the printer back into the calculator and the whole
+ reason I know that is because I sold all of that crap when I was working as a I worked in the
+ college school store when I was in college and I kind of that reminds that reminds me too because
+ I used to go to uh they have an auction site here because we've got a big government you know here
+ in Albuquerque there's a lot of government facilities right and uh I probably had about
+ you know two dozen of those things and all the different forms back in the 90s and i you know i
+ couldn't really sell them you couldn't are you talking about you went to bentley's is that what
+ you're talking exactly that was auctioned back in the day and i i had a bunch of those i couldn't
+ sell them for crap you used to be able to buy pallets of computers they're like literally well
+ you still can you still can but i wish i could get the older stuff that they were selling back then
+ you know now you now it's hard to get a machine that's older than you know before 2000 i mean
+ That's still old, by the way, Carl.
+ Well, you know, it's not, you know, I'm kind of getting on a Tandy laptop kick.
+ So I've got some Tandy old Tandy laptops that are running off of DOS 3.3, you know, and things like that.
+ And from the late 80s and early 90s.
+ But I digress.
+ I'm just saying I had a bunch of those.
+ I mean, literally, you know, probably 20 or 30 of them.
+ And I ended up having to throw most of them away, unfortunately.
+ do you have the tandy 100 do you have the tandy 100 i actually had that when i was a kid
+ that was my first well one of the first and then i've got a 200 here now i've got a
+ a 1400 hd uh yep there's the mono 100 i've got the uh 1500 hd and the 1110 hd so
+ yeah but a baller would have a 600 yeah i haven't i haven't got the 600 yet
+ i had one a long time ago i've got the uh 100 with the uh briefcase yeah yeah i've got the 100
+ with the soft-sided briefcase now this is the hard-sided plastic one so uh it's it's 11 but i
+ want to before we go i want to show um i want to show this uh these images that um willie sent
+ willie has a uh a lark oligar system and um he has that's the drive yeah yeah oligar disk drive
+ and he's um looks like he's working on building himself a little silver box to put them in
+ so let me just see where did i put that window um and it it looks it looks pretty cool
+ it looks pretty cool um let's see there it is right there okay so um
+ i made this um i made this expansion card and uh sent willie a couple of them and uh as it turns
+ out uh the way i designed the card uh it has an external 5 volt supply and um the oligar cards
+ need to be powered from the 2068 so he sent me his cards we we figured that out um so this is on
+ the this is on the groups.io email he just sent this five less than 10 minutes ago awesome yeah
+ you can see there's there's a little expansion bus there he made a right angle uh turn
+ which you can see this this this portion here um with the fingers connects to the back of the
+ the 2068 and then off i'm not writing a left angle and then off to the left is where he
+ expand he plugs in his expansion uh cards and let's see is this going to open in a window that
+ you see you guys see the picture enlarged or no no okay let me switch let me switch
+ to where did that go that somebody else that painted their 2040 silver
+ right right yeah he painted an alpha com can you see that oh that's alpha com yeah yeah and he's
+ got a 2020 yeah um and this is the silver box that his you know he's constructed with the
+ and he's put a little time x sinclair label on it and i'm assuming that red button is either power
+ is that like a pc box from the 90s or something like no no this is wood box oh yeah let me let
+ me just open another one um that has an open top picture and uh go back to zoom
+ in just a second there we go so he kind of made his own dmu right his own bus expansion unit as
+ they would have called it yep that's right uh-huh so you can see you can see that blue circuit board
+ down there right that's his that's his left hand turn and the let's see the second standing up
+ circuit board with the red button is the oligar dos card the circuit board behind it is the
+ floppy controller thank you floppy controller card i'm not sure what's in that first slot
+ and at the end is a video do jigger now are these cards these are like original 80s cards right
+ these aren't remade ones that's correct but he scanned the manual and the manuals have schematics
+ So, if we can find a source of Western Digital 1770 chips, you know, yeah, we could build a disk-based system.
+ Right, and those chips, aren't they the ones that are compatible with those, like, USB adapters that they have that people use for classic computers now?
+ Like, they have, like, you can just plug them into the, just, you take, somehow you take off your drive and just plug this.
+ yes thank you yes yeah yeah right mm-hmm floppy emulator yeah that's what i mean yeah i actually
+ have i have one right here oh well we'll be at your house in 10 minutes
+ what's for dessert again like i said going back with these little candy laptops uh yeah
+ they don't even have one four four drives in them oh they're not 360 they're at least 720k but
+ they're just double density
+ I thought
+ Willie's pictures looked fantastic
+ go check them out
+ in the email
+ is that the same Willie Jones
+ yeah
+ Willie why don't you say hello to us
+ are you there
+ he's here
+ ask us if he'll unmute
+ well somebody might
+ there you go
+ beautiful job Willie
+ it looks great thanks it's been a lot of fun messing with it
+ did a good job matching the silver well i inspired you to do that i was just i was listening to all
+ you guys talking about color here like three or four of our meetings ago and spouting off color
+ names and i was writing those down so it looks like i got the right silver nice did you did you
+ get the little shortcuts is that what you ended up getting you what did you end up getting the
+ shortcut silver the little they call them shortcuts i did i did actually yeah okay and yeah
+ yeah that's the best one that i saw that matched yeah i was surprised how close it matched the
+ actual original uh like if you look at the tape deck next to the printer i mean they're almost
+ identical i was pretty close yeah yeah that's that's the closest match i've found carl did the
+ hard work for us yeah just another way to waste my money
+ other than buying beer yeah can you tell us can you tell us about the process about how you
+ actually apply the paint is just sprayed it on there or how does that work well yeah i mean on
+ the printer yeah i just i just completely disassembled it down to just the shell and then
+ you know i cleaned the shell real well and just it was real easy actually to do the shell because
+ it's already plastic the box itself which i made out of wood now that was a whole different animal
+ because every time you'd hit it with that spray paint it would just suck right in like it was
+ going to a sponge so i actually had to primer that box twice before i could paint it to get
+ the sewers to show silver but uh that's problem with working with wood i want to try to do another
+ one i think with plastic and see if it comes out better but anyway it's a lot of fun but the neat
+ thing i like is my circuit boards are now in something and they're not exposed and um but
+ everything worked great i mean it's it was a challenge i had a couple little issues i noticed
+ the sequence of the boards the oligar system is real sensitive to the timing so you got to get
+ those boards as close to the bus as you can that's why they're the first card you see
+ um and then the empty slot is actually for the 2040 printer or in my case i guess it's the
+ alphacom printer but so those things have to be a specific order for it to work properly
+ because that left-hand card actually moves it away from the bus
+ just enough that it slows down some of the timing on the signals,
+ and the Ollicker's pretty finicky to that.
+ But I was able to figure all that out and got it to work, and it works really well.
+ So the button on the front is for the MMI.
+ It's basically just piggybacked onto the one that's on the board.
+ So, yeah, it's kind of neat.
+ That looks fantastic, Willie.
+ So you're now ready to start uploading some software, right?
+ Hey, absolutely.
+ If somebody could teach me how to make a...
+ We need to get papers to stop begging for that software.
+ The process of transferring it over to tape is easy.
+ I got to learn how to transfer it from...
+ To get it into digital format.
+ What program do you guys use for that?
+ Oh.
+ I can make the WAV files all day long.
+ I just don't know how to convert them into, you know, the TZ or TAP files or the TZ, whatever it is, files.
+ I don't know how to do that.
+ I haven't figured that one out yet.
+ Well, we're going to meet again in two weeks.
+ Let me look up the calendar here.
+ Today is the 7th.
+ The 20th is when we do the Sunday afternoon.
+ So, you know, whoever wants to show up on Sunday, we can maybe talk with Willie about that.
+ Well, Adam mentioned the program that he uses to convert them to tap files.
+ Well, yeah, but that's not from disk.
+ That won't do the disks.
+ Well, he was saying WAV files.
+ Well, yeah, but he said he can do that all day.
+ So what he needs is he needs to somehow get the data off of his floppy disks.
+ i don't i don't have any clue how that works no it's not like convert from if we can if he has a
+ dot wave file then just a matter there are some tools out there that'll convert from wave to
+ dot tap or they're they're probably spectrum based of the best way to loop them up because
+ but that should work but i mean this doesn't get output to a wave file i don't think right
+ but he said he can create a dot wave file already of tapes i think yes i can i can create the wave
+ files i just can't create the tape files or the tz files or whatever they are right so once you
+ read it from just formats so once you read from disc you then saved it into a quote-unquote tape
+ format audio wise as a dot wave file i got you i think you can just give someone the group the
+ dot wave file they can probably convert yeah or just use that little device just use that little
+ device that i was i put the link in there you can record straight into it and it digitizes it right
+ there it never it never sees tape it goes right to an sd card yeah that might that might work too
+ yeah it's pretty simple if you send me one tomorrow on the group or something or just put
+ it in the file section i can try it out for you and just recover one of your files because i'm
+ guessing what so what do you do like let's say you have a floppy disk with like eight files on
+ you have to load one file at a time export it to quote a tape that's a way file and then
+ and then that's what you do like you can't save yeah yeah basically i go backwards i take it from
+ floppy to tape and i just take tape directly into my computer so i thought you were trying to avoid
+ that i thought you were trying to recover or save the disk file somehow like there's no method to
+ do that not necessarily i just like i do i'm starting to do some of these type in programs
+ like you guys have been doing and it'd be nice to be able to share those with everybody
+ i can eventually get those into a wave format i just don't know how to how to go to that next
+ step but if you guys can do or somebody could teach me how or tell me what to go to and i can
+ even do that as well but that's what i'm kind of trying to get ready to start doing is typing in
+ some of these just like a lot of music programs and things like that just to give you know folks
+ a little you know tidbit on you know like archiving tapes or i mean archiving discs
+ that you can do look up something called a chiroflex i actually have one in the garage
+ somewhere that i was using years ago but basically it reads the magnetic fluctuation on the disc
+ itself right and it records that it makes a you know i don't i can't remember the file it is but
+ chiroflux measures the actual magnetic flux that's why they call it chiroflux because it measures the
+ magnetic flux that's on the tape so it doesn't matter what format it is right if it's an ibm or
+ if it's an apple or if it's a doesn't matter the format that the tape is that the tape that the
+ disc is recorded in uh but you can make an image of the disc so the disc that you're making in that
+ timex you could read them on a chiroflux you know and actually you know make an image of those discs
+ what that ends up doing in the end is it makes a raw file of what you're talking about and then
+ you have someone still has to write the software to translate that chiroflux image you can or you
+ can just write it back to a disk so what about just using dd i've used dd for ql disks uh because
+ i'm assuming that the disk drive saves the data the same no matter what the computer is probably
+ if it uses that western digital right if you use that western digital controller it probably is a
+ shoot cart it's using shoot cart format drives i would imagine like if the drives are three and a
+ half they you should be able to throw into any three and a half inch floppy drive attach it to
+ a system a linux system or on dd there's basically there's basically two formats that the three and
+ a half inch disks live in it's gcr and mfm and if it's an mfm format you're never going to read it
+ with a gcr drive if it's a gcr format you're never going to read it with an mfm drive i wonder what
+ That is the only constraint.
+ But almost all Western Digital-based drive controllers are MFM.
+ So Tim Swenson is correct.
+ If you can hook it up to your Linux box,
+ in theory, you can use DD to image the disk into a raw...
+ digital file there's also a thing called a grease weasel that acts like the cryoflux
+ and it's got there's some software for it that that works well then it's a matter of just figuring
+ out what software will then read that image file i know for the ql a floppy image a number of
+ emulators support it i do not know for the 2068 if any of those would be able to read a floppy
+ image file you'd have the oligar and the larkin both have their own crazy disc image formats
+ one of which is reasonably well documented
+ yeah the gotech might work for you then for that because the gotech and especially with the flash
+ floppy firmware it can do all kinds of file formats you can create your own whatever you know
+ so yeah all right gentlemen yep that's the end of your evening
+ before we go i got one quick question oh good rw rw johnson who looks like are you on the west
+ coast mr johnson on your background um yes matter of fact i am whereabouts um san diego county
+ oh you're down south okay i thought you're close to the bay area because by your background so
+ i'm in the bay area myself okay well you could put you could put the coronado bridge
+ then i would know where he is yes yes that's from the marine headlands so i thought maybe
+ he was more closer to the bay area so yeah david is there is there a way for us to personally save
+ the uh the chat window or not um go pop up the chat and there's a three dots on the right hand
+ side of where you type in your own
+ we mean where it says save chat yeah
+ did it work for you
+ well I don't know if it works for everybody
+ but you know
+ yeah RTFM Adam
+ let's see well it's just
+ it says it saves it I don't know where it went it didn't ask me
+ so it went into zoom I just
+ did it it went into zoom
+ all right I'll check it out later thank you guys
+ document zoom yeah
+ see you guys later thanks guys
+ all right have a good one guys
+ Thanks for seeing you all.
+ Bye-bye.

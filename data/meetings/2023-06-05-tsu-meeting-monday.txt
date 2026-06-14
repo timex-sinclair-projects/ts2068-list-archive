@@ -1,1 +1,1158 @@
- Thank you.
+ spotlight myself everybody this is uh david anderson this is the monday june 5th meeting
+ of the timex sinclair online user group we don't have an agenda tonight so it's going
+ to be freewheeling craziness um i am actually going to call on jeff because i know jeff
+ has made progress on his really cool project and i see we have a new person here bob and i'll
+ probably call him bob to tell us about himself um but other than that it's going to be who knows
+ what um jeff are you are you ready to show us anything you have a or do you need a minute
+ you talking me or burrell burrell although jeff jeff cave you've got something to show
+ i'll call on you too
+ jeff burrell
+ oh you're muted i'll need a few minutes david you'll need a few minutes okay all right well
+ you know what um i'll tell you uh i've done a bunch of of archiving and i think i talked about
+ this a little bit at the last meeting and since then um i've been doing more uh tape archiving
+ and loading them up to archive.org all sorts of craziness uh there's a program called sound design
+ that was released to let you adjust the settings
+ of the AY sound chip inside the 2068,
+ you know, to make it program to make laser noises
+ and the other crazy noises.
+ And it was actually kind of cool.
+ This sound design program,
+ not only did it let you adjust the registers
+ and make different sounds,
+ but it had examples of things like bomb drops or you know crashes and explosions that required a
+ for loop in order to generate the the sounds it would do not just the registers but change those
+ registers over time that was an interesting little program if your heart's desire is to word process
+ on your 2068 um there are several versions of mscript available and i know we we must have at
+ least one or two veterans on tonight who have used mscript um there was this cute little program
+ so actually i'll back up for a second uh there was a magazine called sinkware news
+ and Syncware News was started by Fred Nachbauer and it was it was more of a technical
+ magazine newsletter for for Timex Syncware users and it had a lot of of articles on how to
+ build hardware devices for your for your computer so for instance
+ um john oliger and fred nackbauer teamed up to make a um expansion a set of expansion boards
+ that would plug into the back of the the 1000 to uh let you uh that added a
+ texas instruments tms 9918 video display chip so the same chip that was used in the ti 994a
+ i think in the coleco atom oh yeah yeah definitely in the coleco atom and maybe some other you know
+ home computer game systems it was popular in the msx computers so they um it teamed up
+ john oliver did the hardware uh fred wrote um
+ um modifications to the 1000 rom that would integrate it so that this the 9918 became
+ native right you know what it was like it was just an extra display um it was um it was the
+ display you know it changed the how the display file worked and stuff uh so that was one of the
+ kind of articles that appeared in sync where news so anyway um tom they had a they had a
+ contest they have contest for two years in a row i think for programs you know they i think they had
+ a couple different categories and that people could submit stuff to um and uh people sent in
+ all manner of crazy programs on cassette you know in um for this this contest one of those programs
+ was that um basic uh 64 column basic that wes brzowski wrote that jeff k was trying to get to
+ work um that that turned out to be turned out up on a cassette tape and i was able to archive that
+ um and one of the other very amusing little things was this virus program that tom woods wrote for
+ uh for the the 2068 and you would run it and this little
+ one line you know uh eight bits worth of of character would work its way across your screen
+ and then jump to another place and work its way across your screen eating away at the characters
+ on the screen so these are the some of the high quality downloads that you can now get on archive.org
+ uh there's a bunch of other cool stiff too um i really enjoyed tom wood's buggy software as he
+ called it um there was a guy named harry peters i think we talked about this last time who wrote
+ this little dog animation thing that was very cute so there are oh gosh i don't know looks like 20
+ ish uh things that i've uploaded in total just to that and i've been using as adam suggested the
+ it's called the old and you know toesick and what does it stand for it's the oh gosh where
+ something collective it's a naming convention that they came up with where it puts a lot of
+ useful information into the name and you know after having seen it was like oh yeah that's a
+ really good idea tells you who wrote it and when it was wrote written and uh all those sorts of
+ things also what system it's for what system it's for yes and adam you you convinced me i had started
+ out with just 2068 and i changed it to ts 2068 because um there's the 1000 which i'll be archiving
+ software for and theoretically that could be you know a name collision 1000 exactly right as if
+ anybody would confuse the timex sinclair 1000 with the amiga 1000 happens to me all the time
+ i'm like it happens all the time is way better way better more powerful who needs a 68 000 cpu
+ anyway well you know um uh andy warhol was a famous timex sinclair 1000 user yeah real famous
+ um hey jeff burrell you got stuff on your screen yes oh i'm gonna focus on you now
+ look at that stuff so um this is uh this is uh i guess an update uh for my video uh my video board
+ and uh i've pretty much got everything taken care of uh i've been working with the wednesday
+ after or the wednesday group to try and make my board compatible with theirs so there's a little
+ bit more fpga work there needs that needs to be done for that but um this is uh this is the high
+ res screen that is available in in my fpga it's a 256 by 192 uh uh 256 color mode and i just
+ wrote a real quick program in uh in c88 dk and c since that's a lot faster um to uh just go ahead
+ throw up a uh and throw up is probably the operative word here a display uh to show what
+ the capabilities are and um i've also included a 128 by 192 16 color mode that i don't have a demo
+ for but i've uh i've been i've checked out using some some software and there's also a 256 by um
+ 192 four color mode as well the intent on these is is that is that this high-res screen as i've
+ demonstrated before can work in conjunction with the timex display so that one of them can be a
+ background one of them can be a foreground and um you know you're able to uh uh use that in games or
+ or whatever else you might want um this thing also handles the standard timex modes um
+ just give me a second here yeah so jeff what i want to know is why you didn't write a video game
+ uh for us with you know jumping characters and whatnot um as i've said before i'm a real wear
+ guy not a software guy your idea of programming is solder that's right
+ so uh this is uh this just demonstrates the standard modes on the timex yeah
+ and then and you have two video outputs right oh yeah uh the the high res the high res and
+ the timex can be displayed simultaneously on two different monitors uh uh i can't remember have we
+ gone over the feature set on this board you you did but you know what there's there's folks who
+ are who haven't seen it yet so oh all right it's a quick recap um the board itself um uh has an fpga
+ that incorporates all the video circuitry it also has two simultaneous uh vga outputs um in this
+ particular case i have one i have output a uh tied to the the timex display output b is tied to the
+ high res display although in software you can you can swap them around however you want um the the
+ fpga also allows you as i said before to overlay the timex and the uh high resolution displays on
+ one another there's also a vdp 99 16 core in the fpga that um allowed that would allow you to do
+ that so uh either a or b can be any of those different options okay and then uh i won't load
+ up mscript simply because it takes forever for it to load but um uh it allows you to use the standard
+ uh 512 by um 512 by 192 display uh for high resolution i've also added a mode in the fpga
+ so that you can do the 64 column mode but also use the um uh use the attributes in the uh video
+ memory area as well so you're not just limited to one color uh that's that's again an expanded
+ video mode that you can select via software and writing to the io ports that's crazy that's crazy
+ so um how how far along to when do you think you'll be running the boards off um
+ as soon as we as soon as we sort out uh the compatibility with um not be signal yeah um
+ i'll probably need to add some extra lines to the to the uh the daughter board but after that then
+ uh it uh the design i think is pretty much done wow wow i will want to relay the board out because
+ i made a an unfortunate choice of memory chips um and it's only because they're kind of difficult
+ to solder onto the board i've i've always hated soj chips but they're cheap there's a reason for
+ that that's pretty amazing that is pretty amazing uh i i you know each time you show me this i'm
+ like my mind is blown as to about how how cool and you know when you said you added that that
+ new sort of lower res mode uh i said to you that you know both the the two folks into computer art
+ on this um on this you know little meeting would certainly enjoy playing with that
+ everybody loves computer art everybody everybody loves computer art
+ if anyone has any questions i'm open as long as i'm not
+ encroaching too much on david's time here my time no this is your time
+ yeah does anybody have any questions uh for jeff
+ well uh how much time have you put into it since two weeks ago i know that you are
+ you're further along now than you were i mean i just logged in but you know
+ didn't catch the whole thing i don't quite think oh probably um probably about six hours
+ over the last week or so
+ trying to get some of the options incorporated.
+ Does that include writing your little high-res demo there?
+ Yeah, actually, it does.
+ Wow.
+ So actually, yeah, Jeff, tell me,
+ how did you find using Z88-DK?
+ Actually, it's pretty transparent.
+ Z88DK handles some very tricky stuff for you.
+ For instance, when I use Z88DK to do some stuff on the 64-column mode,
+ and it turns out that you can set a compiler switch
+ so that Z88DK will automatically load a small stub program
+ that takes care of changing the video mode service and that whole thing.
+ And then when you, when you boot in, it's moved all the stuff up to high memory.
+ And then you can start, you know, using 64 column mode, um, very easily.
+ So that that's a big advantage.
+ Um, but other than that, um, they've, they've made it pretty easy for use with the 2068.
+ Yeah.
+ Yeah.
+ And for those who don't know, ZD8DK is a compiler, cross compiler, cross compiler, right?
+ Yeah, it's a C cross compiler and assembler.
+ Yeah.
+ And it can target a bunch of things, including the 2068.
+ A lot of other Z80-based computers.
+ I've had problems, though, with that.
+ It'll do high res in the 2068, but it won't do native resolution in the 2068 that I could get to work.
+ And what do you mean, Tim?
+ You have to.
+ There's a compiler switch that I can send you.
+ I have a batch file that allows you to switch between the two.
+ There is a way of compiling it so it uses the standard 32-column mode.
+ All right, because I posted online about a year ago how to do this,
+ and it's got all these different things, and none of them work.
+ But, yeah, I like to see that.
+ Okay, I can post that.
+ I basically abandoned it for the 26 days because I couldn't get it to that 32-column mode.
+ Okay, I'll post that to the I.O. group then.
+ All right, sounds great.
+ Yeah, that's cool.
+ That's cool.
+ I used it a lot for the ZX81, but not for the 2068.
+ Did you really?
+ What did you write for the...
+ In C, there's your starting point, C, for the ZX81.
+ A bunch of things.
+ So I'm working on something now where I need...
+ Things in basic run slow.
+ I convert the code over to C, and it runs a whole lot faster.
+ Yeah.
+ By a factor of 10 or more.
+ Yeah.
+ And you're doing it on Linux, I assume, Tim.
+ yeah yeah okay and jeff are you on linux or windows um i'm on windows okay and and i can't
+ remember i assume it's available for the mac which is unix basically wow well this is great because
+ i've i've long wanted to learn uh you know how to use it and now i know that there's a support
+ system i could call up tim and jeff and say what the heck this won't help me with the fact that i
+ know hardly any c
+ but cool all right there's some good tutorial books out there you can find something i have
+ heard that there might be a book or two about c yes i even have a first and second edition
+ can uh kernahan richie books that are on pdf because if you try and buy them now they're like
+ 40 or 50 bucks i think oh you're buying those old things that the definitive books on c
+ i know i'm just being a smart aleck
+ cool very cool all right hey adam how did it go with you and ryan and your crazy experiment the
+ other night well uh remind me what you're talking about i just i mean i got home like a minute
+ before i joined this meeting yeah i'm santa fe and a rainstorm and things like that uh i am not
+ on the ball right now okay it's like you love your timex meeting so um you got to be home for
+ it i'm like okay i'll make that happen if you can make that happen so very nice uh ryan and adam
+ are meeting um um you're referring to exactly what exactly like you were trying together for
+ some some kind of um um meeting software i think oh that's the only thing i talked to you about
+ personally i thought i didn't bring that up to the group but i guess i could talk about that here
+ if you want okay so i haven't brought this up in the group publicly um but like three nights ago
+ ryan and i um he gave me a call on was it thursday or friday night because for those who don't know
+ i've repeated this several times but ryan lives local to me and we get together a couple times a
+ month and uh so he gave me a call when i was posting some stuff to the group and he's like hey
+ let's talk about this because i was posting about it um and we talked for like two hours and i was
+ like you should have just come over because he lives like five minutes away uh but what we ended
+ up doing was using the software because keep in mind that ryan is a linux user and he has some
+ issues using zoom because he's using it on his um raspberry pi 400 okay which isn't supported
+ anymore it used to be no longer i guess i mean ryan's on the meeting if i'm making any mistakes
+ here he's actually not he's on the road he's on a road trip right now but he's on the train he told
+ us earlier he's on the train going to disney on a train okay i didn't realize he was on a train
+ but that's cool hopefully he's on amtrak i've taken that a few times that's cool um
+ but while we're on this um phone call he's like hey uh check your email i sent you a link
+ using some software which i forgot the name of it ryan if you're there jump in and tell me what
+ it was called again that um he was basically it's kind of similar to zoom but it's open source
+ and um he and i we had a meeting a quote a meeting not exactly a meeting oh he's screen sharing he's
+ trying to figure out how to use his phone okay we'll see how that works out in the meantime uh
+ but we we basically had a private zoom meeting that lasted about an hour um and mostly it was
+ just to test the capabilities of him using his raspberry pi um and the software wow is that
+ that's where i was i was on the way from santa fe to albuquerque about 40 about an hour and a half
+ ago and um so he's actually i guess heading west or east excuse me he's on his way to texas
+ or no he's going to disneyland california right yeah that's west yeah yeah i'm thinking of texas
+ because he and i were talking about possibly going there so to the vcf yeah that's that's a
+ far that's far go wait no hold on but jeff jeff you said you might go what okay i think on the on
+ the list yeah yeah i'm working with a buddy from work to try to get over there we bought our tickets
+ for the vcf we're trying to get the lodging figured out what well ryan just said to drive
+ it is 12 hours though it's 12 hours from here it's a long ways i just like about a month ago
+ in fact the last monday meeting we had i got back from texas from a 10-hour road trip about
+ half an hour before the meeting started from um cross planes and it's it's a long drive i mean
+ right field drive i'll go hold on hold on but tim how long was that drive to rhode island with
+ with um paul um it wasn't quite all that long wasn't the the 12 hours it was it was close though
+ but for me company um yeah for me was it the terror in college i used to drive from here in
+ the bay area down to phoenix many times a couple times a year and that's a 13-hour drive
+ and that's just to the next state so well you know to be fair you can you can start driving
+ in one state one one side of texas and not reach the other side in 12 hours that is true
+ and california is a big state too oh yeah yeah yeah north the south is quite long
+ uh the shortest if i want to go to nevada it's only three hours i think just about three or four
+ hours um larry you there larry oh i'm sorry i was mistaken i was thinking of paul who said he
+ might join us it's okay um but you've been a little active larry
+ yeah um i haven't really i've been still kind of playing with the high-res high-res stuff
+ yeah you know different people who've come up with um you know i had put it the wrx
+ uh which was interesting now i'm trying to figure out how to use hrg but
+ but again because i'm not much of a i'm not really a programmer per se so i like building
+ staff so uh i mean made lots of projects over the years so but but i haven't got too much else going
+ i mean the keep trying to find stuff for myself to keep myself busy you know since i'm retired you
+ know like some of the other guys on there so but no that's probably it right now i mean fascinated
+ by some of the stuff that guys come up with
+ I mean
+ the height
+ for the 2068
+ although I never had one, never touched one
+ only seen pictures of it
+ but I like
+ the ZX81
+ just like Adam does
+ because it's simpler, it's black and white
+ you know
+ the color stuff
+ where they colored some high
+ resolution graphics for the 81
+ and I said, I don't know
+ just didn't do anything for me so i like it black and white it's terrible ain't it nothing wrong
+ with that nothing wrong with that you know fun to play with you know the but no i wish i had
+ something else going on but not at the moment my you know last meeting i showed my 8k i call it
+ nvm but i didn't have the battery backup built into it and i don't know why it worked the first
+ couple of times when it's plugged right in the back of the 81 but later i try to use it again
+ later and it get this it's still working but it because there's nothing wrong with it i've tested
+ it but with high resolution graphics it has this problem i put it hooked my little 8k ram
+ my static ram on extender cable i had built years ago and it seemed to work better i said what's
+ what's the difference between now and before you know it's like the early days with that zx west
+ speed i like the video output it had but i had so much problem one day it worked great next day
+ it was sort of work okay then it is you know how stuff like so what am i doing differently you know
+ how stuff is like i didn't change anything i haven't really touched anything but stuff changes
+ the way it reacts interesting i don't think it's just because of power issues or what it is i'm
+ resolving that so well so yeah actually larry what are you using for power right now i'm actually
+ overkill actually i got like a 10 amp power supply running through a 338 um uh just what was your
+ regulator just what's very good drops it from it takes 19 volts in and drops it down to nine
+ okay okay yeah so that should be pretty clean you know steady you know you have to worry about
+ overload anything but i think it's 10 apple i forgot how many power supply i've got
+ and what are you using on the um on the motherboard for a regulator
+ just a five volt i've i tried to find those five volt digit those um like the traco or the rayon
+ but i'm able to find a five volt when i find 12 volt ones and they see when you do find one
+ they're out of stock so yeah but it would be nice to get rid of that heat sink yeah yeah i swapped
+ out that for a you know whatever one of those modern devices um a few years back and it's it's
+ really nice you know you can power as much as you want to hang off the bus but if you're still
+ running off that 7805 you might be running into some power challenges i mean well i mean that
+ guys were up to date you know a new you know 8k uh static ram chip so it'd be very low power
+ you know um and if it can stand by power with the 3.3 volts you know those those uh what 2332 is
+ what the batteries are yep yeah you know um which i haven't done yet so okay but yeah i mean i was
+ looking for another extender board yeah i had made one i showed it last time or time before i
+ showed the standard i had made back in the 80s yeah you know it worked fine but it's it's only
+ like a 44 pin connector and there's four of them and i you know like what's his name jeff had their
+ what the um standard for his 2068 this uh what was his name newfail um
+ he had he had extended board you know years ago you can plug modules into it you can do your
+ spare mini but you know uh i mean we actually could get some of that stuff we could you know
+ get it made again we we should teach you the ways of easy eda it's very easy eda and i asked you
+ last time what were you using and i haven't tried it since then because i had a hard time getting
+ tk tcat i've tried them both right attached the components the wires it's like what is it there's
+ like off a half a spot between the two dots it's like eight won't attach easy eda i haven't played
+ with much yet i would like to make you know because it's nice to have these nice pretty
+ boards they're like so pretty and you don't have to worry about wires falling off and yeah
+ you know when you build stuff as i have you know um and and you know what
+ Larry, I have to admit, I have not built anything like on a breadboard or any kind of flying wires in several years.
+ I just put the circuit up in Easy 80K and run off a circuit board, and I'm perfectly fine waiting two weeks and paying 20 bucks rather than doing a bunch of flying wires.
+ yeah it's true i agree because you don't make you know those you check and make sure there's no
+ connection issues because flying wires you can screw up yep you know but who makes your boards
+ for you who you send them off to uh jlc pcb okay you glc okay yeah they're hooked up with
+ easy easy eda so you can order directly from the software which is what i do so the boards cost
+ you 20 how much it costs you it's you know the 20 bucks is actually the shipping i just ordered
+ some boards today it was five boards um and there was like some sort of coupon going on for a couple
+ days now the shipping was $20.50 the coupon was $8 I actually paid $19.50 for five five boards
+ that'll get here in two three weeks so them their boards are really cheap I mean them boards are
+ really cheap yeah i mean it's nice i mean i ain't fussing about that at all it's nice
+ yeah uh what one of the things i've been wanting to do is make a new keyboard because i showed my
+ old keyboard i had made back in early days with big hunky keyboard you know and making something
+ much smaller because it's it's kind of awkward i have i got it sitting on top of an old computer
+ here half leaning over it and it's propped up in six years so it doesn't fall off and i kind of
+ it's rude and true but it works well i'll try to run it on the real stuff instead of the emulator
+ ingo can't make it tonight because he's got a job um he has to work on and he's driving to it right
+ now he called me earlier um but the next time he's on um we'll get him to show his keyboard
+ and updates you know on his project because he's done exactly that he's designed uh you know a new
+ keyboard for the 1000 uh he did a really cool job it looks really awesome it's on his website
+ and i can i can um you know look up that url and put it in the chat in a few minutes
+ um but he's got that really nice he did a great job it looks fantastic and that might work for
+ you i saw what he demonstrated at one time yeah it was some time back and it looks really nice
+ yeah you know um and i bet if you ask him nice he'd send you some boards
+ here i am committing him you know to doing such a thing but what the heck he's not here you can
+ say anything you want david that's right exactly cool all right um okay yeah because i like to do
+ that i mean um i say kind of neaten things up because i'm getting tired of this stuff hanging
+ over here stuff hanging over there you know like you i mean i like trying breadboard first and see
+ if i like it or not you know it's gonna fly or not you know no such gonna make it a board because i
+ i've made several circuit boards by hand recently but not for the computer for some simple circuits
+ you know i mean i got drafting aids and press rub down stuff from the 80s it's still it's still
+ good shape and i actually made it you know it's still fairly simple board i just took the board
+ and they just kind of measure okay that line should be as long compared to the drawing that
+ whoever put it in the magazine or whatever and you know i've missed a couple messed up a couple
+ places hey that's what jumping wires for sadroman and
+ i was going to ask you larry um were you able to find uh on my site other articles by
+ will richter about the wrx stuff there i found a few i've looked through i i spent a lot of time
+ digging through those publications searching you know i've downloaded a lot of them but
+ it's easier to switch on through through yours what you've got to set up
+ you know or some i did find one thing you'd miss but that's okay hey i don't see how you did all
+ that that is consuming task and putting all those articles and references you know doing the stuff
+ you gotta do but the stuff that we can't see you know that your lips so yeah that's a little bit of
+ work um i'm gonna see if i can okay good um i'm gonna share my screen real quick and show you
+ oh there it is okay um so since since we know it's wealth um the way that i would go about do
+ this is go to community and go to people and then just search on the page for his name he's got a
+ unique i forgot about i have seen that page before i just forgot about yeah okay and then click on
+ his name and you know you'll see that high-res extended basic is one of the things but there's
+ multiple articles he's written about and this is the including several about the wrx stuff
+ yeah i wonder if i wonder if a search for wrx would be productive as well
+ and who's got the highest article count on that one link one page
+ i think it may be tim swenson
+ let's go back yeah who's got the let's see what's let's see what the old tim
+ 208 tim i think you are pretty good board i think david you added me back there a little
+ while ago which is pretty impressive like i think i have one or two you are yeah i was like look at
+ there you go you're how many do i have well okay so you got two articles right yeah what i started
+ doing is adding um our videos oh okay our meeting recordings because someone pointed out that um
+ you know it's a little hard to navigate on youtube and um from here it would make make sense
+ actually so i'll just pop over there remember i took that screen capture a few weeks back there
+ it is okay uh and so here's the meeting recordings i'm a little behind as you can see april 3rd is
+ the most recent one listed here and uh you know as i remember to add people to the member list
+ i add people to the members list basically if you show up to a a zoom meeting like you're a member
+ that's it oh look at that that's cool see jeff jeff braille and you know what let's we'll take a
+ side trip jeff um has been working with this fpga stuff for a really long time uh he wrote some
+ articles that appeared in sir clive alive back in the 90s and he was active in the yahoo group
+ with the exact same sort of um ideas uh anyway larry yeah look okay yeah and look for um go back
+ i'll just search for jeff or will i had come across that one day and you know you forget stuff
+ yeah that's that was there because that anything because you know searching can be you know tedious
+ yep oh you know how when you go looking for stuff it's like oh man i'm see me just you know on google
+ you might just keep seeing the same stuff over or bing or whatever you know yeah so and if you're
+ looking for hardware projects, Larry, go to the page for the 1000 and go to articles about the
+ 1000. And then, okay. And then there's a list of hardware projects that will keep you busy for the
+ next 15 minutes. At least just a general gist. Yeah, that's nice. There's a few listed here.
+ I mean, there's some repetition, of course, right?
+ Yeah, that's about to happen.
+ I mean, I don't know how you couldn't.
+ Right, right.
+ But there's a couple here about adding sound to your 1000.
+ I don't think that you're going to be able to get a Polaroid P100 Polo Pulse Power Pack for your 1000 anymore, though.
+ Because those were from the Polaroid SX-70, which was long since discontinued.
+ but you know there's there's still some options here of things that you could investigate
+ uh 64k internal non-volatile ram upgrade you know joysticks in case you want to play video games
+ yeah i'm looking at joysticks i've been trying to find there was a um on github i think it is
+ there was somebody who apparently designed one but there's just not enough information there to
+ figure out how to do it what you can although i did find saw one for spectrum yep they had a
+ just go switch you could set for different settings depending on what sets of keys you
+ wanted to use yeah there was a really nice little device for the spectrum that plugged into the back
+ and it had all these little jumpers and you could you know set the jumpers based on what game the
+ game you were playing expected whether it was you know five six seven eight uh you know the arrow
+ keys on those um on those numbers or if it was like say q and w and p and o or whatever there's
+ a whole bunch you know everybody it seemed like everybody had their own uh idea of what should
+ control before before the spectrum got a real joystick uh port okay this one i'm referring to
+ actually had a little switch probably had maybe 10 positions okay the board you know it was just
+ one or two one big chip i think maybe a couple little chips and a switch i found it and then
+ i couldn't find it again so okay i mean i hate when you find something first time and then you
+ go back to look for it again it's like can't find it where did it go yeah i know we've all been there
+ time so yeah you know david you're looking at the page currently for um the magazines and the
+ newsletters and such which brings me something i want to talk about actually if we have a second
+ do you mind if i ask well and let me just show you something real quick because the reason i'm
+ bringing this up is i wanted to show you this feature that i added over the weekend oh and and
+ please don't uh you know criticize my javascript skills i created this from some other site and
+ It's kind of brute force, but one of the things that, um, I, you know, did early on to try
+ to help you as you're looking at this long list of articles that were published in, in
+ sync magazine, right.
+ Is, um, I added these little chips over on the right-hand side to indicate whether it
+ was a type in program and what the platform was.
+ right yeah so i found a um i found a bit of javascript code that will let you filter by this
+ right so if you are looking for something just about the 2068 you click on that and it will
+ narrow this list down to just things that have been tagged with the 2068 right this is only
+ one of these little chips at a time right so if i switch to type in programs it's going to show you
+ all the type in programs and not you know just the ones for the 2068 um or if you click on hardware
+ projects the same sort of thing but it is at least you know some kind of of uh improvement
+ i'll get to the point where i can i can make it multi-select but yeah
+ okay adam fire away hold on let me get my speaker back on can you hear me yeah yeah
+ um well i was wondering like what is do you think is the best way um i'm not sure how it's and it's
+ not through your site but the best way to present articles and just like updates that you upload
+ like i know you'd like wrote a list of like you know just basically a you know an email that or
+ excuse me a post that you made to the group that said the magazines that not magazines the newsletters
+ and the books that you've uh scanned recently and i think you were talking about this when i
+ joined the meeting. I'm not sure what you covered exactly, but like there's so much material. I mean,
+ even one update, I think you added like 27 books. I don't know if that's quite right, but it was
+ some absurd number. Like what is the best way for people like us to even absorb any of that?
+ So I would start here. This page you can get as an RSS. You can, if you use RSS feeders or
+ um rss to email or something like that um this page updates whenever i up and
+ there's a caveat to whenever i update but um
+ i do all my i do all my work on a local instance of wordpress running on my home computer
+ and then i run this this export process and upload it to upload it to the web these are all
+ actually just flat html files um but this page shows when the thing was originally added to uh
+ the website and then when it was updated and in this case you know for this computerware software
+ letter this was added and uh on one day and i did my export the next day um but you see i added a
+ bunch of references to these Larkin disk manuals that are on archive and I did some updates to like
+ so this was originally October of 2020 and for whatever reason I updated it over the weekend
+ so this is probably the short and easiest way to see what kind of changes and this will probably
+ update about once a week okay and that's just the what's new page i mean so i can just well it's
+ what's new or what's updated okay yeah yeah basically but that's actually a little less
+ than my question my question is even like if okay so now there it is i see everything what's new
+ how do i absorb one-tenth of that you know what i mean yeah yeah um well uh you if you want one
+ 10th if you want one 10th um go over to um sorry you got to move this controller here we go and i
+ think it's great it's just so much information and it's like all of a sudden it's all of a sudden it
+ just appears and i'm like what do i look at first what do you look at yeah right yeah um so uh if
+ you go to this page this will in most cases give you by default what is truly new okay uh and so
+ for instance you can see by these dates here you know june 3rd when i when i did those upload those
+ things in the may 28th or so uh and i say and here's those books you're talking about adam
+ um lots of books lots of books lots of books oops that was um so this will tell you
+ about 80 of what's new um the one thing that frustrates me about
+ archive.org is if you add something to an existing collection and um a good example is
+ maybe this jrc software if i'll click through to this and you see it says there's nothing here in
+ theory but if you click on show all yeah let's see because because there's zip files if i come
+ across another piece of software from john coffee that's the john richard coffee jrc if i come
+ across another piece of software from him i will add it to this collection but the problem is that
+ internet, the archive does not see that as new. So it doesn't mark this as has been having been
+ updated. So basically, yeah, yeah. And so you can get an RSS feed from this page as well.
+ And it'll just, you know, pop up in your pop up in your feeds. And it will literally be just the
+ things that are truly and entirely new, which is less, if that helps, less help.
+ yeah well even just looking at the books i mean obviously you can't look at all those books and
+ absorb even one one of them in any short amount of time so yeah which also brings up another point
+ like how much of that software from some of those books is archived like let's that's what i thought
+ practically none yeah yeah this hasn't been typed in um i mean some of it is like very
+ elementary level and like unless someone's like learning from the very basic and they decide to
+ start with that book there that stuff probably won't ever be typed in because it's so primary
+ yeah but some of it's really interesting um and if somewhere down the road if uh there was some
+ way to make it so there was a group effort to type in say one program per person it could be done in
+ a short amount of time well and there's just so many programs you know like from sync or from
+ you know syncware news or even the magazines aren't done i'm sorry even the magazines
+ the sync is well right so so um syncware news uh is parts of syncware news are an exception
+ because paul you know has some of the last editor of syncware news brought paul this
+ box full of cassette tapes and these are these are the cassette tapes that have been submitted to
+ uh you know to the magazine for publication and i'm you know i'm having great success
+ in recovering stuff from those so you know and jeff as jeff can attest um you know that that 64
+ column basic program uh works and so now i've attached the record that i created this um the
+ cassette information as attached to the article so you know if you go to that article now on the
+ website you'll see oh i can go download the program from archive.org um that's you know
+ again a tiny tiny subset of everything that was published and there are so many interesting
+ programs out there so many interesting programs that folks wrote in the magazines
+ i don't know i think yeah it would be great if uh we could figure out a way to sort of split it up
+ and and you know chip away at it a little bit that'd be really cool
+ so uh anybody else want to jump in i want to live here john if we have if i just want to hear about
+ his road trip to yeah john to talverky you were in adam's neighborhood yeah yeah i i think i texted
+ with adam a little bit and i and carl i had a telephone conversation with was it carl yeah
+ yeah i had a good conversation with him he was willing to come meet me at a pizza joint in front
+ of the hotel i was at but um i think by the time i got back to the hotel uh maybe the restaurant
+ was closed anyway so it didn't work out and my wife didn't want me meeting that late at night
+ with somebody so especially with Carl well I don't know but um but anyway um but yeah those
+ those people in Albuquerque are fine people um I plan to go back in two years and spend a little
+ bit more time maybe um there's a mountain there apparently there's some trails on a mountain
+ maybe there's all around all around us there's mountains everywhere around here
+ and then there's a cable car that takes you oh yeah sandia tram yeah yeah um so um
+ so yeah where the plan is that the the younger the younger son uh the younger nephew is graduating
+ from high school hopefully in two years so we can go back and do it again if we can afford to do it
+ again um so yeah yeah call ahead at this time and give us a little bit more notice and i only found
+ out like you're going to be here like i think a day before i called you or something or day of and
+ you were leaving the next morning so i was like i can't do that but crawl was barely able to and
+ just didn't work out yeah you could have had a extended your your club membership by one
+ just right hey that's 25 at least or something maybe more i don't know the math
+ but i did find a sinclair gas station so
+ yeah yeah there's a couple out there right yeah i don't know where they are you took
+ pictures of them i don't know where they are yeah they're somewhere between i guess albuquerque and
+ and Dallas-Fort Worth, maybe.
+ Or was it after we left Dallas-Fort Worth?
+ It might have been after we left Dallas-Fort Worth.
+ Okay.
+ But yeah.
+ I found that there's one podcast I listen to
+ that I can speed up to 1.5 speed
+ and I can get through it a little faster.
+ I have a 25-minute trip, or a 20-minute trip, and the podcast is like 25 minutes long.
+ So if I speed it up to 1.5, I can get through it in the time of my trip.
+ But I've tried to listen to stuff while I sleep, and that doesn't work for me.
+ You're talking about a Sinclair-related podcast, this 25 minutes?
+ Well, it's a preacher from Chicago that I listen to, and he talks real slow.
+ And if I speed him up to 1.5, he's almost normal speed.
+ His IQ goes up so much.
+ And my wife and I have like a 20-minute ride to church, and he takes 25 minutes to get through half of his sermon.
+ And so if I speed him up 1.5, I can get halfway through his sermon on the way to church.
+ And on the way home, I can listen to the other half, and so it works out.
+ You were talking about how can you consume all this information.
+ Yeah, if you know a special trick.
+ So if you could convert it to audio and listen to it while you sleep.
+ But I tried that, and it doesn't work.
+ I'm dyslexic, and I got my books at school, high school, on cassette tape.
+ And I didn't really have time to listen to the history, and I didn't really like history when I was a child.
+ So I tried to listen to it while I slept, but it just didn't help.
+ Hey, Bob, are you there?
+ Yes.
+ I have a new person, Bob.
+ Or actually, are you new?
+ Have you joined us before, Bob?
+ I think I came to one meeting earlier.
+ Okay, okay.
+ So tell us what your connection is.
+ How did you get in?
+ Not into the meeting.
+ Well, you know, the secret letter arrived.
+ yeah right uh-huh we'll teach you the handshake next
+ no i had a zx81 when i was a kid so i'd gotten one off ebay and it obviously didn't work so i was
+ fixing it and in the course of fixing it i uh i needed to replace the keyboard and i i stumbled
+ on ingo's blog yeah with his keyboard project so i posted a comment on his blog asking about
+ the keycaps that he was designing to have printed and i think he said those didn't work out but it
+ turns out i had i'd found a different youtube channel i think it's called nimble sloth the
+ guy had done some adobe illustrator files with all the zx81 keys and i had a set of those made
+ at was the keyboards and i i wanted to learn how to do circuit boards so i did a circuit board to
+ hold all the keys and basically replace replace the zx81 keyboard with an extra one more or less
+ exactly like what ingo did and it worked so in the course of talking back and forth with ingo he
+ so bob the system worked but your keyboard didn't work is that what it was uh well it it it worked
+ but i never i didn't have a tv that could display rf modulated so the first thing was the composite
+ video mod yeah and then that worked but then the uh the keyboard was dead that's not unusual
+ and i didn't want to get another membrane one i'm not a purist about keeping it original if you if
+ you see my composite mod it's it's literally just transistor lead soldered floating in space yeah
+ yeah the classic so do you have your you did you get your keyboard assembled yet or
+ it is and it works it's just the uh the zx81's out of the case just on a table
+ connected by a ribbon cable i think the my ultimate plan when i was working on the composite
+ mod what i really enjoyed was hooking up the oscilloscope and seeing what was happening on
+ the chips so my plan is i think i think this is another copy of some stuff ingo's done but i'm
+ gonna he's 3d printing a case i was gonna laser cut an acrylic case with holes and etch in it
+ what the pin designations are so that i hopefully can drop my probes down in onto the pin without
+ risking hitting something else shorting it out yeah i mentioned shorting it out because someone
+ did that recently with with a device but i won't name any names it would be easy to do it would be
+ very easy to do yes you might might want to think about how you can double up the thickness or
+ something in order to create a bit of a guide yeah they make uh they make pins that i guess
+ people use for testing circuit boards or but they're very expensive logo pins yeah yeah those
+ that i i knew that they existed but then when i looked at what they cost i can buy another zx81
+ for not very much on ebay right right the price of you know three or four pins so how did your
+ keys come out what did you get them printed um on like a gray or white key i had them printed on a
+ gray and uh they're very close to what the the you know i guess the uh uk version of the keyboard
+ is okay it's rub out instead of delete for example new line and uh you know it was fun because
+ i'd only done a few circuit boards so this was a larger circuit board and it like it was i got it
+ from jlc pcb and it was like yours it was five dollars for the boards and fifteen dollars for
+ shipping and but it worked and just basically desoldered the ribbon cable connectors and just
+ put straight pin headers on so that i could run ribbon cable to it cool cool well you know
+ obviously you're welcome here uh we're type in a program bob type in that is that is the price
+ of mission yes we'll assign you a program you know the the better keyboard doesn't make you
+ any faster because the keyboard's not the limiting factor
+ it actually makes it worse because you'll it's very easy to type characters faster than the z80
+ is picking them up and can go yeah well you know um there's uh there's a sort of another path for
+ typing in programs and that is you can type them into uh you know a text editor and run it
+ run it through basic is yeah zmake base uh which will turn it into i know it works for the 2016.
+ does it work for the zx81 i don't use it i am using that's right you're the you're the
+ i'm hardcore you're the hardcore i'm dumb core really if you ask me
+ i think zmake base does work for the zx81 but also zxtxtp does also create a .p file
+ i use zxtxtp forever uh don't use original hardware so converting from that to a wave
+ file to get to the hardware don't know but you guys probably know about that more than i yeah
+ yeah there's probably a well but you can put a p file onto an one of those little arduino tape
+ emulators i think like the r2 or the back bit too or the back bit yes um and then load them super
+ quick or you know uh when the z expand the very rare z expand shows up on like sell my retro or
+ ebay um those things are david we explain what that is to me because ryan and i were talking
+ about that like looking at the emulations and things like that there are so many things that
+ are emulated and i think it's fuse that like i've never heard of that were i think maybe made in the
+ 90s in the early 2000s that are emulated but like well but no i can't find any information about
+ them the expand is this this uh hardware device that goes on the back of your um 1000 and kind
+ of like a back bit um it maps its own version of the the rom in and extends the basic a little bit
+ to give it some dossi commands um so you can then load stuff from sd cards it also has i want to i
+ I want to say it has an AY38910 or equivalent built-in.
+ It was a long time ago that that was an option,
+ but I think it's included on all of them now.
+ I'm not entirely positive.
+ I think it simulates the Zon X81 sound device.
+ Okay, that makes sense.
+ So you get sound, you get SD card, load and save.
+ I know there's some other features, and I've never explored them.
+ But most folks get it for the fact that, you know, load and save from SD cards.
+ Put as many P files as you want on the SD card.
+ There's one.
+ What's that?
+ Yeah.
+ Joe's got one.
+ Oh, Joe's got one.
+ Okay.
+ Yeah.
+ Do you need my address, Joe?
+ This is the one I just got.
+ Okay.
+ And so, that's new to you or that's new?
+ That's newly made or new to you?
+ It's new, actually.
+ Somebody purchased a couple of them and sold one on eBay.
+ I think it came from Poland.
+ This one has the name of Charlie Robinson, 5th edition.
+ Charlie is the person who designed this thing.
+ Yeah.
+ So what's the 9-pin connector on the end?
+ The 9-pin is the joystick.
+ Joystick, okay.
+ Right, and it has audio out on the side.
+ uh of course the sd card and uh it works with every
+ modified zx81 that i have so far it's worked 100 percent uh i also recently got the back bit
+ because i missed out when everybody else got their back bits i was like i think she made up
+ six of them and i was number seven so i'm trying to order it it's so small that's what i'm having
+ trouble with i can't get it to work with about half the machines i own really i i only have the
+ one so yeah but the machines that i have uh have different composite mods they have different uh
+ ram upgrades on the boards on the motherboards and ryan had some problem with his like when he'd
+ plug it in he would get static basically on the screen you'd be able to see the screen but do you
+ have that problem i'm curious no i usually just get a blank screen that's completely crashed
+ um and i i just need to get the boards over to the oscilloscope and see what's going on but
+ yeah the i've had a whole lot more luck with the zx fan than the back bit
+ and it is kind of fun to play a video game on my zx 81 and actually have sound and
+ and a real joystick so yeah well how many games support sound on the zx81 uh i've found two so
+ far okay i don't know a lot does the expand also do the chroma but no no no no no no video just
+ it's just uh programs and and sound and a joystick tim don't go crazy don't go crazy over there
+ and and joe i can tell what you're doing with that thing i'm going to spotlight you real quick
+ again okay uh you want to show yeah yeah let me pull out all right so that's a that's an old is
+ that aluminum or is that 3d printed no that's 3d printed okay it's very much like the um memo tech
+ Yeah, MemoTek.
+ Yeah.
+ In fact, I want to steal this because I have a MemoTek that's missing the side panel.
+ Nice.
+ I want to steal that print.
+ But yeah, that's what you can see that.
+ So one of these devices, is the 40-pin one next to the jack?
+ Is that the sound chip?
+ Yeah, that's the AY38910.
+ okay and then the 40 pin device at the top is a probably a microchip microcontroller
+ it's a pick of some kind yeah yeah 18 lf uh 45 25 yeah okay what's the thing to the left of that
+ is that ram that's ram okay ram is over here and uh this one is uh probably a gal
+ yeah it's a gal okay and then there's a cpld i think is right there okay yeah so there's a lot
+ of glue going on in there oh yeah there's a lot going on there i'd like to explore it a little
+ bit more but i haven't found a really good article on it yet well and it's you know uh charlie did
+ all the work and it's he's not uh to my knowledge made that information um you know available to the
+ the public at large and so that's part of the challenge is that when he finds time and etc
+ is when they show up on semi-retro or or ebay yeah so david when when did they first appear
+ a few years back um i think i got mine three or four years ago i thought they dated back to the
+ 90s for some reason okay so not that long no i remember seeing like 2016 yeah first uh thing and
+ i missed out on it then and yeah so i've been wanting one for a while yeah it's a nice device
+ um but the back bit does seem to be also you know a good alternative uh the back bits load
+ only right adam so far yeah yeah okay yeah yeah i also i think it's it has some i mean we brian
+ and i have found workarounds to be able to get around some issues we've had loading stuff but
+ it's i mean i think it has some and i that actually reminds me of like what's come up on
+ the group about loading um just uh cart images like crt files yeah um uh and like from eproms
+ just onto cartridges that people have like your cartridge remember and i brought this up um like
+ because there's different kinds of LROS and AROS files.
+ Yeah.
+ It's probably not really worth exploring right here, right now.
+ But it's a subject that's pretty deep once you start diving in.
+ It's not as simple as it first appears, I think, to me.
+ Really, really complicated.
+ And, you know, on the groups list, there was a bunch of activity a year ago.
+ Is that about right, Jeff?
+ and and jeff uh did a lot of work even came into the python world and wrote this really
+ cool program where it'll turn your basic program into a cart ready image
+ um and that's you know that's a pretty amazing thing because there's a lot of craziness that
+ you have to do in my opinion um and yeah uh if you if your heart's desire is to make
+ a cartridge out of a basic program um then then go to the groups uh that uh io list and look for
+ jeff's code jeff is your do you have your stuff up on github or is it just in the group uh just
+ just in the group okay okay and does that oh i remember you know vaguely some some chatter
+ uh does that only work for basic programs does it work for anything else
+ was it i i think that was only for basic programs that was the question at the time
+ okay okay and so if you had a basic program that also had machine code probably a good solution
+ would be to put the machine code into data statements and poke the thing um you know once
+ once it's running yeah the problem is that um is that basic normally runs down in uh around 24 26
+ 000 yeah and when you move all that up to 32 000 any of your machine code is is all of its addresses
+ are going to be hosed in the wrong place yeah yeah yeah yeah non it's a seriously non-trivial
+ task i mean even just to get like if you're like myself when i was messing around with it
+ with the cartridge that you make david yeah just getting the already created doc files to work
+ like you have to start looking at the header file of the doc file to figure out how to burn
+ into an eprom then move jumpers around and like it just it's not as easy as like just burning an
+ eprom and bam it working and that's that was the that was the issue that that that person who posted
+ on the list was having you know he there's some of the images he was working with worked okay
+ on that cartridge that he had but some of them were um somebody pointed out that they were aros
+ which meant that they run in the basic memory space starting at 32 k um and so there's a like
+ you said adam jumpers and right and i didn't realize until this week just a few days ago that
+ um i think is it johnny red sites that uh all the informations about it he said like one of the
+ he put the zero and the one backwards i was like really so in other words all this time
+ yeah yeah um that's been up there for a long time that's been up there since
+ the early 2000s even later so ryan said the series one doc files have more than one part
+ but not sure if the back bit is loading them correctly yeah that i that's a thing i'm not
+ having a back bit i couldn't tell i couldn't tell you did you hook the back bit up to your 2068
+ adam yeah yeah okay if you want i can so that's how yeah i can send it to you and you can try it
+ out if you want to if you don't have access to one i i thanks to john and paul and other folks
+ um paul who's not here and paul both pauls who are not here today uh i have piles and piles of
+ piles of stuff to work through literally behind me there's a pile of bankers boxes that's five
+ boxes tall you're talking about things for scanning scanning or tapes or whatever yeah
+ yeah the tapes take forever like in the astrocade world like i i wouldn't say i gave up but i gave
+ up and so there was someone else who was willing to step forward because it's working with the
+ tapes can be very very time consuming well and and um fuse so there was there was two things that
+ are working out well in that respect one is that fuse will load things uh that like tzx tools has
+ difficulty with and um a lot of programs had a built-in um line at the end of the program
+ you would say go to 9999 for instance and that would save the program out the tape like it would
+ if and especially if it was a program that had a machine code portion you know it would save both
+ of those things out to tape and a lot of uh a lot of folks you know did that to their own programs
+ um and it didn't really dawn on me you know why they would do that as as because you would see
+ this printed in the magazine articles like they you know would have that thing and you know it
+ didn't make any sense to me at the time and now it does because you know instead of sitting down
+ with two tape recorders and doing a tape you're using you know the machine to generate its own uh
+ its own copy and so zebra software has a lot of that like when you bring up zebra software one of
+ the first things that asks you is you know do you want to make a backup copy of this i'm like oh yes
+ yes i do that's exactly what i'm doing right now thank you very much i'd like hitting tzx and tap
+ please and it works it's great uh fuses is really good in that respect in that you can uh you can
+ open a wave file load the stuff in from the wave file and then you close the thing and um have it
+ create the backup and then you just save the backup as the two the two formats and it's it's just so
+ fast it's so so good to to work with um so you'll see more more of those things uh even games
+ even games even that's what i like man that's what i like
+ and i and i say this um uh dario's not here today uh dario is also in argentina and dario
+ is working on archiving um quicksilver games that had been ported to the 2068
+ and so those made their way you know to argentina just like a bunch of 2068s did
+ there was um there was a point in time in which quickselva set up an aus an office in
+ san antonio i think uh texas um and then timex you know left left and i think quickselva left as
+ well um but there was a company called knighted computing in the binghamton new york area uh
+ that imported a bunch of uh quicksilver programs and then they had somebody um edit them so that
+ they would work natively on the 2068 and i don't know if it was um i think it's from from bob's
+ collection that there's a there's a cassette tray box full of just quicksilver games so one day you
+ will be able to play tomahawk on your 2068 whatever tomahawk is some kind of flight thing
+ maybe involving helicopters i don't know you know i got that up with the bob swover uh and john
+ uploaded not to youtube but um i think not eight or nine videos he showed um uh of from the dallas
+ fort worth computer show and i haven't yet to watch them because i've um but this is from 11
+ years ago did you not download those yeah well i saw them so what what what have you you said you
+ haven't had a chance to look at them well i know what they are but john is like he's here he can
+ talk about them a little better than i can yeah john tell us what you what you uploaded because
+ no well um he he has this database of sorts of of his different boxes of disk yeah and he's got
+ like 20 boxes of disk and then not only is it what box the disk is in but the disk are even in
+ a certain order within the box and the database tells him how to locate the program that he's
+ looking for to load into his floppy drive so that he can run it yeah so part of logical
+ is this database of all the programs
+ that he's got on all these different disks.
+ Oh, okay.
+ Yeah.
+ And he's got some strange ability
+ to press the M key or something
+ and have it go into spectrum mode
+ and load and run spectrum programs
+ using the spectrum ROM and the ROM cartridge.
+ I want to say the Larkin DOS isn't in the ROM cartridge, but I'm not sure.
+ I think the Spectrum ROM is in the ROM cartridge.
+ Well, so the Larkin cartridge had a socket for the Larkin ROM, but it also had a spare socket.
+ And you could put a Spectrum ROM in there, or you could put an OS64 ROM in there, or anything else.
+ And I'm not entirely sure, you know, how you switched between one and the other, but Larkin's disk system did work with the Spectrum ROM in the 2068.
+ Yeah, and in this video, Bob shows you how to do it.
+ Okay, cool.
+ All right.
+ Well, we'll have to go grab those and check those out.
+ It's probably an hour's worth of video.
+ Yeah, it's about an hour, yeah.
+ Okay.
+ The camera kept shutting off and my wife had to keep restarting it.
+ And this was how long ago, John?
+ 2011 at the Vintage Computer Festival Midwest in Lombard, Illinois, which is the Chicagoland area.
+ Okay.
+ In the Heron Point building, in the basement of the Heron Point building, close to the elevator, in the lunchroom of the Heron Point building in the basement, close to the elevator.
+ You can hear people running around and you can hear the elevator go ding.
+ i think you can hear this wind and i'm not sure what the wind is but it might be the elevator
+ shaft as the elevators are working up and down or something uh if you listen carefully you can
+ hear a lot going on around us as we're filming this it sounds like those vcfs out there and
+ in your area really get the the prime locations um well um uh the heron point building was just
+ the basement of a building. It wasn't very big and we quickly outgrew it. And, and I think they
+ didn't want us back anymore. And so it was, it worked out well because we moved on to another
+ place that was larger and, and we quickly outgrew that. And so we've now moved to the Waterford
+ banquet which is really large and and we've really outgrown that wow um uh but it's gonna start to
+ get real expensive to go to anything larger yeah this is for vcf midwest not not for the one size
+ show yeah this is the vintage computer festival midwest okay um yeah it's uh it's got all kinds
+ of stuff there was somebody from your group telling me about your website there last year
+ um i don't i haven't seen his face but um but yeah he told me about the website and um um
+ so yeah um um okay yeah um so i don't know where where we're gonna move next parking has become a
+ real problem i had to park like maybe three blocks down just to get to the show last year
+ and and it said i could only park for two hours and so uh that that kind of affected my
+ my time at the show uh i went back on sunday and i could get a parking parking space in the
+ parking lot so that worked out okay that's cool they're expanding into the basement this year
+ um so we're going to have a little bit more room but there's still not the parking we needed and
+ and all the rooms in the hotel have been sold out already so we're having to find another hotel for
+ people to stay at so i guess we've got to find something bigger but uh they currently aren't
+ charging admission or anything and so they're just making money off the auction and donations i think
+ oh boy okay so if they go to something bigger they might they might have to start uh charging
+ admission or something or sell more t-shirts cool hey tim you were gonna say something when
+ we were joking around about tomahawk oh just it was a it's as far as members say helicopter
+ simulator i think something like an apache type style okay okay well you know if that's your thing
+ uh one day you two can run tomahawk i never liked flight simulators they're quite horrible
+ flight simulators have always been bad even good ones aren't anywhere near as good as you really
+ need for flight simulators i've not done i've been in professional flight simulators and they're
+ still a little worried not great good for instrument but that's about it
+ well maybe that's what this i don't know i don't know i've not even looked at it uh and you know
+ I don't have a joystick connected to my Mac,
+ so I have no idea.
+ I will not be able to play it.
+ Adam will have to test run it.
+ I'll try it.
+ What the heck?
+ I tried playing Elite a couple of months ago on the Spectrum,
+ and that's like a flight sim in space with, of course,
+ space trading and things like that.
+ And my buddy was here, and he played it on the C64,
+ and we did get it to work, and we played it.
+ and i was actually amazed that like a little 48k spectrum was able to do what it was doing it was
+ i mean it was actually kind of blowing my mind but it was not easy and it has a keyboard overlay
+ that like you know they what are their 48ks in the 2068 42 42 anyway like i would say
+ three quarters of them are used something like that and like i didn't have the overlay i had
+ the manual printed out oh come on it's difficult but amazing like in 1985 or whatever
+ that it was available yeah yeah yeah there's another show that y'all ought to know about
+ it's called candy assembly and they they a lot of them are using the z80 so i would think that they
+ would they would allow the sinclair people a few not maybe too many but a few sinclair people
+ not david that's for sure not david
+ well they'll let a few of y'all in but not not too many i don't think you want to overwhelm them
+ and and make up 50 of the show but but you know to have a little bit of other sinclair people
+ i i mean yeah sinclair people would probably sorry yeah that's funny so tell me david are you riff
+ or Raph?
+ Am I Riff or Raph?
+ I think he's both.
+ Yeah, a little bit.
+ That's not which day you get me.
+ I'm Hoi and Ploi.
+ I have a question.
+ Willie, I see that you're here.
+ I don't know if you can hear me.
+ If you can,
+ I'd like you to talk about
+ the pictures you uploaded
+ this last few days ago
+ of your disk system.
+ you there for the jlo yeah absolutely yeah tell us about that what do you whatever you guys what
+ question do you guys have well so willie uh when when you when you first bought your system when
+ was that i was late 80 i think 87 okay and so both uh john oliger and larry kenny was erico still
+ around at that point yeah okay so all all three of the big you know adam calls them diy but you
+ know independent uh diy yeah yeah disc system uh vendors were around yeah yeah yeah in fact there
+ was a couple people in our group and one of them had an arco airco system or how do we call it
+ and he he demonstrated it for everybody a few times um and it was okay but the
+ the structure for doing the same thing that you do with the jll to me was a lot more complicated
+ there was a lot more text and things you had to put on this on the string to get it to do the same
+ thing where uh john's system is pretty straightforward and uses a lot of the tokens
+ that's already into 2068 so to me it was a real easy system to pick up uh plus he only lived about
+ 15 minutes from me at the time so i spent a lot of time in his basement learning about all this stuff
+ it was pretty neat i was able to do some you know testing beta testing for him and stuff like that
+ or just you know which is really neat but uh what did you beta test that makes me curious just in
+ itself yeah i agree well he before he would do an update and he only did like four updates to the
+ rom i believe the basic they call it or whatever um i mean man this guy was just he would burn it
+ to the ground before he would release something because he didn't like any kind of bugs or
+ anything like that and so i mean he really went through his stuff and then if you ever found one
+ reported it to him i mean he was all over it it's like he just couldn't stand to have his software
+ have a bug somewhere so it was it was amazing how fast something would get fixed a lot of times
+ people didn't even know it existed to begin with but um in some cases the you know the ones that
+ did find it or whatever if they let him know i mean he'd dive right in and fix it right away and
+ and send them you know an update or whatever so as far as that goes that was the the user-friendly
+ part of the system. Like I said, it's just pretty straightforward. You don't have a lot of
+ open and closed commands and all this other stuff like I see in the Larkin system.
+ I personally never used the Larkin system, but Neil, who used to join us, I haven't talked to him
+ in several months, but he uses a Larkin system and a JLO, but he likes the Larkin. I guess that's
+ kind of what he got used to back in the day but he still uses both systems and the neat thing about
+ John's system is you can actually take the cartridge ROM that has the
+ the DOS portion of it or whatever you want to call it that operating system for the Larkin
+ and actually run the GLO drives with that cartridge
+ if you know all the commands and that kind of stuff.
+ It actually lets you access the drives
+ and you can run with the Larkin command.
+ I'm going to try to tell you that.
+ Just for curiosity, I have no desire to go to a Larkin system,
+ but now that you've posted all this information,
+ I figured I'd read some of it
+ because I actually have one of those cartridge ROMs for a Larkin.
+ I think it's version three of their 3L, I think it is, of their latest release for the Larkin system.
+ And then there's some rim switching and things like that that you can do with that little cartridge from the Larkins that, like I say, I don't know a whole lot about it.
+ Neil knows that stuff a lot better than I do, but we've got plenty of stuff to read.
+ Maybe I'll play with it and see what it does just for curiosity.
+ But, I mean, I really like the John Olliger stuff because it's just so easy to use.
+ And I like the built-in printer interface that it has.
+ You know, basically, he made a little Syntronix printer interface card.
+ But all the command and software and stuff like that for multiple printers is in the wrong way.
+ Yeah, it was all built into it.
+ So, I mean, literally, I just have to, you know, put a backslash in before my prints or my L list or whatever, and everything goes directly to the Centronics.
+ And you can also do same graphics and stuff like that to your Centronics if you select the right printer driver.
+ So, it's pretty interesting.
+ I mean, there's a lot of thought went into it when you put all that together.
+ So, Willie, just, you know, for the sake of argument and, you know, letting people know a little bit.
+ the larkin uh command structure requires typing rand user 100 and then you know whatever your
+ command is um and once you've initialized it in a certain way you can instead use print number four
+ and then your commands but as you were saying with with oliger i think he leveraged the same
+ kind of mechanism that the uh the interface one and uh the zebra system the or the portuguese the
+ fdd uh three and 3000 system used with the asterisks where uh you know you would you type
+ in load asterisks whatever and that would be the signal to load from disk versus um you know with
+ with with um yeah ryan it's it's using the reset 08 mechanism um versus with larkin it's a i think
+ you said it's a backslash you type load and there's a backslash involved and it loads from
+ the disk is that right yeah that pretty much in a nutshell uh uh the jlo the only he uses a forward
+ slash instead of an asterisk or any of that other stuff but all the tokens it's on the 2068
+ so load merge erase any all the commands that are already incorporated into the 2068
+ i i just have to put a forward slash in front of that and what that that does is it actually
+ creates an error in the 2068 triggers john's uh software and the dos and the disk commands
+ but it it it does it in a way that it's it's it's just seamless i mean it's it's really pretty
+ interesting and pretty fast on how it does it so every there's a lot less i guess text or whatever
+ you have to type in to do things like for me i noticed on the and like i say i don't know a lot
+ about the larkin but just put a little bit of playing around i did i have done you've got a
+ number one when you boot when you initialize a system you've got to load some stuff in there
+ that actually loads into memory for the larkin even work yes then you have this structure that
+ you have to use like you were alluding to earlier in order to just load a simple file you've got to
+ do all this stuff and then finally you get to the part where you're loading the file and the jlo was
+ just so much easier because all that all i had to do was hit load put a forward slash in there and i
+ can you know load code screens whatever basically all the commands that you're used to doing in basic
+ you can do with this system with just adding that little character forward slash character
+ that's the neat part about it it was just it was very simple to use and back when i first started
+ unit i absolutely knew nothing about it so it was real easy to pick it up and i liked easy
+ and and it was that the sort of the complexity of the larkin um command structure that
+ led to bob writing that logical as a menuing front end basically for larkin yeah yeah i did
+ watch one of those videos it was really interesting to see what he was doing with that
+ or the inner hit-in part you put together.
+ There's a program called DOSdex
+ that was written for the Oligar system.
+ Basically, it's just a fancy catalog version
+ that allows you to do,
+ once you catalog a disk,
+ you know, list all that,
+ but it allows you to move on,
+ rename on, do some things
+ that you don't have to type out.
+ You just basically get to select it
+ on the DOSdex menu
+ and you can do it all that way.
+ very similar not quite as it not quite intuitive as some of the lark and stuff because he had a lot
+ of cool commands in that yeah interface that he had written for it or whatever you want to call
+ it medium system or whatever which to me would have made the system a whole lot easier to use
+ without having to know all the other stuff up front so now you're talking about bob's logic
+ launch call yeah yeah yeah so i did see one or one or two of those youtube videos that was
+ flashing around out there i don't even know how i got i think i got off on the website or something
+ but um it was interesting to watch that and all those things he was doing with it so um willy we
+ can see you're you're teasing us with views of your 2068 system behind you when you turn a little
+ bit. We can see your system. Yeah, I was playing around with a 64-column cartridge and seeing
+ if some of the other programs I had been playing with would actually run in 64-column mode.
+ Surprisingly, some do, some don't. You can actually see his disk drive hooked up back
+ there and everything, I believe. And a printer with a parallel cable. Pretty cool. I like
+ it works really well but of course I've got a bunch of stuff on the back that you can't see
+ I've got the printer interface you get both the boards for the JLO and there's a relay board on
+ there some other couple other things plus a 2040 printer and a Centronics oh yeah I see the 2040
+ printer right there behind the yeah is that a floppy drive that's sitting in front of it
+ maybe on the floppy drive i use two drive system it has support four but i only need
+ i never see the need in four four drives so yeah yeah so that's a three and a half inch floppy is
+ that yeah three and a half yeah yeah you know when i first got five and a quarters and then i got
+ away from those real quick because the three and a half they've got less space and you don't have
+ to have this monstrous power supply to run i mean the three and a half is real easy to run i can run
+ two of those on a single you know two-day power supply so you know i was in santa fe earlier today
+ and we went to meow wolf which is like this uh art exhibit and they have one in las vegas now
+ nevada and stuff like but anyway they had this it's all these art exhibits and it's supposed to
+ be like a it doesn't matter what the point it is but they have these three and a half inch discs
+ that are being used for art all like stapled or glued or i don't know how they're connected
+ oh really yeah and so like there's a whole bunch of and i hear this little kid
+ little 15 year old going are those floppy disks you know and i was like oh man what does the world
+ come to yeah the ceiling actually had cds all over it like they were like uh yeah it was pretty
+ neat pretty cool were these all aol disks adam i don't think they were they were obviously same
+ thing where else there are many more thomas's than a well i have to find that exhibit i might
+ need a drive uh a cheap source of uh three and a half um ryan asked in the chat if it'd be
+ possible to emulate the drive hardware for these systems and you know um alan says basically no
+ because the the folks who are working on the emulator off the emulator authors are mainly
+ spectrum focused and they're not really aware of our stuff or how it works um that's one thing
+ about uh john's system it works in spectrum mode too so yeah that's kind of nice too but uh i'm i
+ was hoping that all these sd guys and brains that are making these systems where we're going to have
+ sd cards and stuff which would be absolutely great that they would they could follow that
+ command structure that uses the tokens that's already in the 2068 which to me would be really
+ cool because uh that's what i'm used to using anyway so i'm kind of spoiled there but i just
+ think everybody wants to kind of create their own little thing when they when you start talking
+ about dsd cards and things like so reinvent the wheel you know i don't know if it's uh appropriate
+ quite now but we're getting toward the end of the meeting and i wanted to bring up something that
+ it's kind of fringe Timex related but Timex related nonetheless so a few meetings ago we had
+ the co-author kind of of the Timex manual on and he brought up the Kingston Trio the band I don't
+ know if you all remember that but unless you were present no one probably knows what I'm talking
+ about but he was talking about like listening to the music in 1958 and Ryan happened to have one
+ of their reel-to-reel tapes and he just happened to have it next to him and he just brought it out
+ and said look at this well like two saturdays ago ryan was in the neighborhood shopping and he
+ brought by he's like oh i found this record like at a local um yard sale and i was like i thought
+ of you so i don't know if you can see what it is but it's the kingston trio it's their first two
+ albums and for stereo oh yes it was it's actually mono but they did something to it and um i was
+ like hey ryan how's it going cool you brought me a record then we hung out and did sinclair stuff
+ you know so well so now that's what you'll listen to as you're uh typing in uh programs
+ for magazines right uh yeah because i've typed in two as where i was i was on this call
+ what's funny is i don't have a record player so of course i just listened to this on my ipod and
+ um and it's funny like this this record has like i think i don't know six songs per side or five
+ songs and like there's all these extra tracks like when i listen to it on my ipod so it's like
+ an hour long and of course you can never hold that much music on an lp so
+ yeah so cool very cool thank you ryan
+ um so i want to mention something uh i am not a collector of things i'm trying to be even less
+ a collector of things and i have become an accidental uh temporary owner of a lot of stuff
+ um as i am working my way through these uh tapes and magazines and whatever it is uh i you know
+ file it away if if there's only one of that thing it you know goes into a box and i'm gonna
+ to save it in case I need to go back to it and rescan it or whatever. But I have multiples of
+ books, of cassette tapes, of stuff. I don't want stuff. Some of you may be aware that I have
+ another website called andertone.com. And I'm going to be putting that stuff up there.
+ And the reason that I'm going to put it there and not eBay is twofold.
+ One is that I want to make sure that everybody in the group who has an interest in, you know, for instance, owning a Spectrum video game tape has that opportunity, right?
+ Whereas if it goes on eBay, you know, it's the great unwashed.
+ And the other half of that is that I'm not really interested, you know, folks who put stuff on eBay, they, you know, they're trying to obviously make a few dollars.
+ And I'm not really interested in making a few dollars.
+ I'm interested in making a few dollars to cover the hosting bill.
+ But that's a reasonably easy thing to accomplish.
+ So when I put stuff up there, I'm not going to, it's not going to be eBay prices.
+ um and i want to make sure that like i said anybody who is in the group that you know
+ wants to get it you know wants to own physical objects i'm happy to accommodate you
+ um so but what i don't want to do is spam the group list and i don't want to use the email
+ uh uh meeting announcements for for this stuff i want to keep it all separate so that people aren't
+ you know don't get upset because there's commerce going on in a meeting announcement
+ um so there's a list uh if you go to andertrone.com you can sign up on that list
+ and that is the list upon which i will uh announce that that something is available
+ um there's probably uh 15 or 20 books that i'll be putting up soon and i'll just send out a notice
+ and say you know i put a whole bunch of stuff up have at it um there's a whole bunch of spectrum
+ tapes that are going to go up there because they've already been archived and i don't need
+ to make copies of those things um and then you know some hardware i've got like two or three
+ 2040 printers or parts or something oh right and that reminds me there's also some um
+ obscure bits like for instance uh i have a drawer full of a drawer when i say this
+ willy knows what i'm talking about those drawers behind willy in parts drawers electronic parts
+ stores i have one of those that's full of um sclds that are prototypes uh most of them are 1500 scld
+ prototypes but there's a couple 2068 prototypes um i'm going to send uh some over to joao for his
+ museum and figure out what the extras are and put them up you know so if you're a person who wants
+ to hold a little tiny scld uh i will facilitate that um i also for some reason have a drawer full
+ of timex sinclair roms i mean literally it says you know timex 1983 and sinclair 1982 on it
+ um that kind of thing uh and and anyway so sign up on that list because i don't want to
+ pollute any of the other lists i don't want to pollute the you know the email that i send out
+ in theory once a month that says here's new stuff on the website
+ or these um group meeting lists with that kind of junk um will you like to collect
+ i got a bunch of attention
+ so um that'll be that'll be where that happens if that's your thing
+ i'll be happy to help you out i'll be happy to put more basement ballast in your house
+ well david we're down to about 10 minutes is there anyone else who wanted to bring up anything that
+ we have uh before david tells us what's going on in the next meeting and when it is and who's going
+ gonna show up yeah yeah anybody going once hey maybe you want hey i was just gonna say the air
+ code system was the easiest to implement it doesn't require any extra commands that are not
+ already available in the computer all you do is turn the computer on and it automatically installs
+ itself and changes the error code intercept so that it recognizes all the commands that are not
+ J commands, intercepting J commands is what it does.
+ The only disadvantage of the Airco system, it was not compatible with the OS64 or the Spectrum ROM.
+ I had to rewrite the Airco ROM so it wouldn't be compatible with it.
+ I have the Millennial K, and I have the Larkin system, and I have the Airco system, and the Airco is the best one.
+ Keith, I have a tape to send you.
+ so um i don't know if you were were um if you were listening earlier uh paul bingham sent me
+ a box full of tapes that had been sent to sinkware news and one of those tapes is your
+ um tape that you sent in with um with the uh horsepower curve program that you wrote
+ so if you would like that tape back i will be more than happy to send it to you
+ this is the other thing i'm hoping to do is reunite people with with things they had you
+ know submitted somewhere i don't remember remember sending a tape i i sent you some
+ images on the screen yeah yeah no this is this is your tape with uh if i recall correctly i think
+ that there's a 2040 uh printout um giving some explanation this is from the 80s you're talking
+ about that this is from the 80s that i'm talking about yes it would be from the 80s that's when i
+ wrote that program a long time ago i bet you want that alan were you about to say something you want
+ if you had something to add there too yeah i want to solve some uh cognitive dissonance i have here
+ because I've been forgiving David in the last few meetings
+ for calling John Elijah or John Oligar.
+ Oh, really?
+ Oh, thank you.
+ Then Willie Jones comes on, and he knows him,
+ and he's saying John Oligar, too.
+ So I'm wondering if I've had it wrong for 30 years.
+ Willie?
+ Oligar's where I've always called him,
+ so I don't know his son.
+ And he didn't correct you?
+ Uh-uh.
+ No, he never has.
+ Okay.
+ Oh, okay.
+ yeah well maybe you know what we need to do we just need to get him on yeah
+ that'll solve it that'll solve the problem we'll start start by calling him john elijah and see
+ what happens right right you know what i'll i'll i'll do that this week uh because
+ i don't i believe you know he hasn't moved really according to the internet and you can
+ get his phone number from the internet so i'll call him and say is this john eliger or john
+ after you hang outside i'll call him back right right i'll make sure adam's adam's queued up
+ oh my god that would be hilarious but i will yes i will get a hold of him and ask
+ him to come and talk to us because i think it would be just he did so much cool shit you know
+ and i would love to hear about that um okay so as adam mentioned uh on the 18th we're gonna have
+ richard booth and richard wrote a book um about doing complex math on the cx81 slash
+ uh 1000 um and i think sort of halfway through the process he got a 2068 and so he you know
+ revised his things to uh also work on the 2068 and when i say complex math this is the kind of
+ shit that i avoided in high school that i did not take college courses for um but you could type in
+ some programs that make some really nifty images and i fully intend to do that using jeff's hardware
+ when it's finally available and it will make pretty pictures which is all that matters in my mind
+ that look like computer art um so anyway richard richard wrote this book he advertised in a bunch
+ of the magazines for for quite a while um and he was at um he was at a university at the time so
+ the address for uh you know for ordering this was somebody's some guy's lab at the university
+ um just call hey ingo you made it i talked to ingo earlier and i teased him a little bit uh you
+ know because he had this long drive ahead of him and i said well ingo you know just check in from
+ the hotel room i think he may be on his phone or something so we have reached the end i want to
+ make a comment about about richard's uh book uh yeah it was self-published am i correct yeah yeah
+ and you scanned it in and it's available for all of us to look at well yeah actually uh another guy
+ um who had i want to say edwin uh whose last name is escaping me right now uh he was the one that
+ reached out to richard and got a copy of the book uh from richard and you know told him about the
+ website and so i reached out to him and said you know would you would you you know be willing to
+ come and come and join us and and listen to us ask you dumb questions um and he he seemed pretty
+ excited about it but he was also concerned about i don't remember that much stuff is what he said
+ i'm like richard that's that's the case for a lot of folks but you know we'll ask you enough
+ questions that you'll remember stuff um yeah i personally you know i'm just curious you know
+ to find out what was his motivation for doing this i mean i think part of the motivation was
+ you know, educational, um, and showing that you could do some real, to me, it looks like really
+ complicated math, but then again, I'm not a math guy. Um, it looks like really complicated math
+ on the, on the, um, 1000 in basic, not, not even going into machine code. Well, you know, if, um,
+ before the next meeting, uh, if you want to, I, I think I mentioned this when you brought up the
+ book before but i would be willing to type in a couple of those little programs um maybe at least
+ one uh just let me know which one you want me to type in and i'll type yeah and i'll type in a
+ couple too we can have a little demo like use it under emulation because it'll take forever
+ to run on real hardware but i'll type it in on real hardware because i like to do that because
+ why else do i have it like otherwise it's just sitting right there you know i don't know but um
+ i type it on real hardware and um you know get it to do something under emulation running at a 10x
+ speed or something like that yeah absolutely absolutely can you um can you uh switch your
+ your zoom to to a phone like uh like ryan does i could but you know i i suppose i could yeah
+ okay okay so maybe we can watch it run really really really slow oh you want no you mean to
+ show you running it on too slow to watch it on real hardware well okay yeah we'll see i mean
+ if you want to suffer
+ it'll be like the old days
+ when we were kids
+ I wasn't there in those days
+ well you can always build the suspense
+ through the zoom call
+ show it at the beginning
+ every 10 minutes
+ another pixel
+ can we photoshop him into the pictures
+ maybe that will make him feel better
+ there we go
+ yeah yeah um and also i guess what the last thing i wanted to ask um if there's anyone here who's
+ present who wants to do a discussion or something in any upcoming meetings that's always open yeah
+ like we're always open to listening to people who are who are out there who want to uh talk to us
+ and um because gosh knows otherwise it's going to be him and i talking all the time and forget
+ no no as a matter of fact um um we have talked in the past about a guy named jeff street he's
+ the guy that wrote the os64 uh cartridge and wrote some other stuff for zebra and um bruno
+ florina who's been on some of our meetings has tracked down uh jeff and gave me the contact
+ information so i reached out to jeff and jeff responded back so i'm gonna try to get jeff
+ for a future meeting and that'll be cool because you know hey david can you highlight ryan he's
+ like actually showing us pictures of himself right now yeah let's see where's ryan
+ uh how's it going spotlight ryan gallup mexico oh you guys are paused wow that's awesome can you
+ hear me yeah damn yeah are you taking the amtrak or what are you on yeah we just uh having a break
+ that's oh you guys didn't jump a freight train
+ so for those who aren't aware uh gallup is about two hours uh west of albuquerque
+ so you must have just got on there because it's a pretty fast little ride to have gallup from here
+ i've done it yeah well we have of course the train was like a couple hours late because
+ because it's amtrak we're lower priority than the freight trains
+ have a safe trip man yeah yeah sorry well i wanted to be on talk talk a little more about
+ the disc the disc drive stuff but maybe do some of that on the group chat yeah well and we can do
+ we can you know do that at another meeting too on top of the yeah yeah maybe when we get john
+ oliger
+ or is it oliger
+ oliger
+ oliger
+ i'm a tiger i don't know
+ john tiger
+ john may just have one of those names
+ where he's given up and he'll answer to anything
+ that begins with a o and it ends in a
+ her
+ poor john
+ maybe he's a
+ irish or something oliger
+ right
+ oh my god that'll be funny it'll be good well i guess that's about it it is nine o'clock or
+ excuse me eleven o'clock eleven o'clock my time i guess uh eight o'clock for some of you
+ yeah yeah so so tim can go off and watch uh you know watch some reasonable hour tv
+ all right thank you all thank you all and we'll see you on the 18th at 2 p.m eastern
+ good care everybody thanks bingo bingo later bye

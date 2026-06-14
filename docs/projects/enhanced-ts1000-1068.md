@@ -26,7 +26,7 @@ This effort is discussed mostly in the monthly Zoom meetings, so the mailing lis
 
 ## In the meetings
 
-Discussed in 24 meeting recaps:
+Discussed in 25 meeting recaps:
 
 - [April 26, 2026 — TSU Meeting SUNDAY](../meetings/2026-04-26-tsu-meeting-sunday.md)
 - [April 6, 2026 — TSU Meeting MONDAY](../meetings/2026-04-06-tsu-meeting-monday.md)
@@ -52,6 +52,7 @@ Discussed in 24 meeting recaps:
 - [February 5, 2024 — TSU Meeting MONDAY](../meetings/2024-02-05-tsu-meeting-monday.md)
 - [January 21, 2024 — TSU Meeting Sunday](../meetings/2024-01-21-tsu-meeting-sunday.md)
 - [November 19, 2023 — TSU Meeting SUNDAY](../meetings/2023-11-19-tsu-meeting-sunday.md)
+- [May 1, 2023 — TSU Meeting MONDAY](../meetings/2023-05-01-tsu-meeting-monday.md)
 
 ---
 

@@ -20,7 +20,7 @@ An ongoing preservation effort, anchored by Adam Trionfo with help from Ryan Gra
 
 ## In the meetings
 
-Discussed in 28 meeting recaps:
+Discussed in 34 meeting recaps:
 
 - [June 1, 2026 — TSU Meeting MONDAY](../meetings/2026-06-01-tsu-meeting-monday.md)
 - [April 26, 2026 — TSU Meeting SUNDAY](../meetings/2026-04-26-tsu-meeting-sunday.md)
@@ -42,12 +42,12 @@ Discussed in 28 meeting recaps:
 - [February 18, 2024 — TSU Meeting SUNDAY](../meetings/2024-02-18-tsu-meeting-sunday.md)
 - [November 19, 2023 — TSU Meeting SUNDAY](../meetings/2023-11-19-tsu-meeting-sunday.md)
 - [July 16, 2023 — TSU Meeting SUNDAY](../meetings/2023-07-16-tsu-meeting-sunday.md)
+- [July 3, 2023 — TSU Meeting MONDAY](../meetings/2023-07-03-tsu-meeting-monday-2032.md)
+- [June 5, 2023 — TSU Meeting MONDAY](../meetings/2023-06-05-tsu-meeting-monday.md)
 - [May 21, 2023 — TSU Meeting SUNDAY](../meetings/2023-05-21-tsu-meeting-sunday.md)
+- [May 1, 2023 — TSU Meeting MONDAY](../meetings/2023-05-01-tsu-meeting-monday.md)
 - [April 16, 2023 — TSU Meeting SUNDAY](../meetings/2023-04-16-tsu-meeting-sunday.md)
-- [January 15, 2023 — Timex Sinclair User Group Meeting with European Friends](../meetings/2023-01-15-timex-sinclair-user-group-meeting-with-european-fr.md)
-- [December 18, 2022 — Mtg](../meetings/2022-12-18-mtg.md)
-- [December 5, 2022 — Timex Sinclair User Group Meeting](../meetings/2022-12-05-timex-sinclair-user-group-meeting-2104.md)
-- …and 3 more
+- …and 9 more
 
 ---
 

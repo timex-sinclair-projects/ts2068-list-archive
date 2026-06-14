@@ -1,5 +1,3941 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.680
+00:00:00.000 --> 00:00:10.880
+ to this computer um that doc file format is from the warrievo emulator
+
+00:00:12.400 --> 00:00:18.800
+ it added a couple of you know bytes to the header to indicate whatever and one of the
+
+00:00:18.800 --> 00:00:26.640
+ funny things about that is that um the the site that adam lists for all of those uh cartridges
+
+00:00:28.000 --> 00:00:38.980
+ has a an image for a 32k and a 64k uh ram cartridge right but the file itself is like nine
+
+00:00:38.980 --> 00:00:47.560
+ bytes long right it would be nothing in it right yeah i noticed the doc file is all you know mainly
+
+00:00:47.560 --> 00:00:54.340
+ zeros because i think you know kevin was mentioning it but uh i guess it's just for that particular
+
+00:00:54.340 --> 00:00:59.000
+ program right to tell it what's in there because that has nothing to do with the uh you know the
+
+00:00:59.000 --> 00:01:05.240
+ aros or the lros bites those are still there no matter what but yeah okay yeah those first nine
+
+00:01:05.240 --> 00:01:15.280
+ bites are are specific to that worry was okay a dos emulator david you know about that right
+
+00:01:15.280 --> 00:01:19.000
+ i think we talked about that once or twice
+
+00:01:19.000 --> 00:01:27.880
+ or or maybe uh gunter's emulator i think we maybe talked about that
+
+00:01:27.880 --> 00:01:34.020
+ you're muted david or maybe you're not muted you're just not working
+
+00:01:34.020 --> 00:01:43.100
+ i've used off sparks on occasion yeah but i don't know really very much about the insides of it or
+
+00:01:43.100 --> 00:01:53.480
+ how it modifies files or uh i'm just uh pretty much just a user okay yeah no adam was just trying
+
+00:01:53.480 --> 00:02:01.060
+ to i guess he got his what the end what is it it's android android program yeah um but it was
+
+00:02:01.060 --> 00:02:07.660
+ in a docker you know the doc like i keep saying docker because linux but but uh you know it was
+
+00:02:07.660 --> 00:02:12.820
+ in whatever that doc format was and i've never you know i've never really done any kind of timex
+
+00:02:12.820 --> 00:02:18.300
+ simulation um i mean when you have the machines you know it's kind of might as well just use the
+
+00:02:18.300 --> 00:02:23.580
+ machine but it is more convenient obviously but i just never you know my experience with making
+
+00:02:23.580 --> 00:02:28.420
+ cartridges like i said when i made my diagnostic cartridge yeah you have to follow the um you know
+
+00:02:28.420 --> 00:02:34.640
+ the lros or the aros rules right right and he didn't know what lros meant and what aros and i
+
+00:02:34.640 --> 00:02:40.700
+ was like honestly i couldn't remember either so i had to brush up on that but but basically yeah i
+
+00:02:40.700 --> 00:02:46.520
+ guess if you wanted to take like a spectrum rom um and make a cartridge out of it where auto booted
+
+00:02:46.520 --> 00:02:50.900
+ right that would be an lros because that's a language specific or language application
+
+00:02:50.900 --> 00:02:58.660
+ so that could actually overwrite the timex rom you can you know say chunk zero um auto start it
+
+00:02:58.660 --> 00:03:03.840
+ um obviously they don't do that with the portuguese one right or do they do that in the
+
+00:03:03.840 --> 00:03:07.940
+ portuguese i can't remember now i'm gonna have to try that so i think it automatically starts up
+
+00:03:07.940 --> 00:03:17.960
+ into into spectrum mode well so yeah the portuguese um spectrum i i don't remember which
+
+00:03:17.960 --> 00:03:24.460
+ which model is but it is slightly different the the portuguese 2016 and then it'll it'll auto boot
+
+00:03:24.460 --> 00:03:38.820
+ um a spectrum rom right um jeff um jeff feta who's not here and i were talking about this
+
+00:03:38.820 --> 00:03:44.840
+ a while back and we were having a very heated discussion about whether or not the 2068 could
+
+00:03:44.840 --> 00:03:54.560
+ be made to auto boot a spectrum wrong and um and i was having a conversation just recently
+
+00:03:54.560 --> 00:04:09.680
+ with um ariel ranieri and uh don superfo on facebook and um the the the signal that's
+
+00:04:09.680 --> 00:04:18.000
+ necessary for this is is the slash be which is the um it's actually bank enable on the on the
+
+00:04:18.000 --> 00:04:23.820
+ expansion port and on the cartridge port um and so it occurred to it occurred to me that if you
+
+00:04:23.820 --> 00:04:29.460
+ pull the bank enable low from the cartridge port you could in theory get the spectrum rom to auto
+
+00:04:29.460 --> 00:04:36.980
+ boot and i got it to a certain point i got it to the two large white bars on the screen that that
+
+00:04:36.980 --> 00:04:47.040
+ um is okay kevin kevin strickland is not here um or maybe it was keith uh that this other person
+
+00:04:47.040 --> 00:04:53.240
+ on facebook ran into with his his 2068 and then we were talking a little bit more and it occurred
+
+00:04:53.240 --> 00:05:00.820
+ to me that the problem i was having was uh that it was sort of stalling in the memory um testing
+
+00:05:00.820 --> 00:05:10.860
+ process and it wasn't releasing um the ram you know the ram space right so what i've what i've
+
+00:05:10.860 --> 00:05:23.880
+ not built yet but i'm going to try is uh probably using a 74 ls-138 to select the lowest two banks
+
+00:05:23.880 --> 00:05:31.380
+ and putting the spectrum rom in there on a cartridge so that when the thing boots you know
+
+00:05:31.380 --> 00:05:39.940
+ and pulling de low um when the thing boots it will um it will
+
+00:05:39.940 --> 00:05:47.140
+ boot but then when it's outside of those two banks it'll release and that might actually work
+
+00:05:47.140 --> 00:05:53.840
+ when i was building my interface i ran across somewhere on the web that
+
+00:05:53.840 --> 00:06:02.400
+ said that if you're booting the spectrum rom you may have to write you may have to write to port ff
+
+00:06:02.400 --> 00:06:08.140
+ and i can't remember the name or the value to write to that because the video won't necessarily
+
+00:06:08.140 --> 00:06:16.680
+ won't necessarily boot to a spectrum compatible mode and i did that in my interface and i'm able
+
+00:06:16.680 --> 00:06:23.200
+ to reliably get the Spectrum ROM to boot using the BE signal
+
+00:06:23.200 --> 00:06:24.940
+ and all the stuff that you're talking about.
+
+00:06:25.260 --> 00:06:27.200
+ So it may not be a problem with the hardware.
+
+00:06:27.380 --> 00:06:30.720
+ It may be an issue that you have to, it said somewhere,
+
+00:06:30.840 --> 00:06:32.900
+ poke to port FF some value.
+
+00:06:32.960 --> 00:06:34.660
+ And I can look at my code and find that.
+
+00:06:35.440 --> 00:06:37.380
+ Is this off the expansion bus, Jeff?
+
+00:06:37.820 --> 00:06:39.620
+ It's off the expansion bus, yes.
+
+00:06:39.620 --> 00:06:51.700
+ yeah um so the way i have it um set up with a little twister board that i make is a 74 ls 138
+
+00:06:52.500 --> 00:07:01.140
+ uh set to activate the rom when the lowest the two lowest banks are working and then it acts like a
+
+00:07:01.140 --> 00:07:07.220
+ you know it acts like a spectrum so i just need to move that over to a cartridge and it should
+
+00:07:07.220 --> 00:07:17.780
+ do the trick but i don't think you should have to poke any special value to um
+
+00:07:19.700 --> 00:07:23.700
+ i forget which which i think that's the that's not the horizontal select register but i know which
+
+00:07:23.700 --> 00:07:30.020
+ one you're talking about port f yeah the video select register right right um the the bank enable
+
+00:07:31.300 --> 00:07:39.860
+ signal um uh bypasses that um the the thing that i saw on the web said though that the
+
+00:07:39.860 --> 00:07:47.500
+ that you may not that the scld may not boot in always boot into a compatible mode and since the
+
+00:07:47.500 --> 00:07:53.680
+ spectrum rom knows nothing about the timex video modes you may never get video up oh that's
+
+00:07:53.680 --> 00:07:59.720
+ interesting okay very interesting i don't know it might be and it might be interesting like i said
+
+00:07:59.720 --> 00:08:05.180
+ i have to try you know i got my portuguese 2068 here and the emulator cartridge but i have to see
+
+00:08:05.180 --> 00:08:15.020
+ i think i think it auto boots you don't have to do the like the out 244 or 244-whatever f3 but
+
+00:08:15.020 --> 00:08:25.160
+ that's 244 is port fe and jeff is talking about port ff right right he's talking about the video
+
+00:08:25.160 --> 00:08:31.400
+ ports but i mean i how do they get that emulator cartridge to boot because i mean like you say when
+
+00:08:31.400 --> 00:08:37.940
+ you make a cartridge you have those extra i think it's eight bytes right for the l ross or the aros
+
+00:08:37.940 --> 00:08:42.960
+ i mean those are the header bytes that have to be there for any cartridge so all the code will be
+
+00:08:42.960 --> 00:08:51.000
+ offset a little bit right eight bytes offset but um yeah i don't i don't that's kind of interesting
+
+00:08:51.000 --> 00:08:55.240
+ to think about you know how would you get it to you know like boot from a zero zero you know
+
+00:08:55.240 --> 00:09:03.540
+ because that z80 boots from zero right um address zero when it boots and so how would it um uh how
+
+00:09:03.540 --> 00:09:08.580
+ would that memory map or does the cartridge you know automatically kind of put that
+
+00:09:08.580 --> 00:09:16.960
+ to zero zero zero zero the cartridge zero zero eight if you uh if you design it so that be is
+
+00:09:16.960 --> 00:09:23.740
+ being held low on boot then you completely bypass all of the boot code in the 2068 rom
+
+00:09:23.740 --> 00:09:31.980
+ and when you when you enter you'll enter into address zero of the spectrum rom okay well maybe
+
+00:09:31.980 --> 00:09:37.440
+ that's how the portuguese one does it and i didn't take the cartridge apart but um you know
+
+00:09:37.440 --> 00:09:41.660
+ i'm sure there's no extra circuitry in there other than maybe like you said holding the be low
+
+00:09:41.660 --> 00:09:46.380
+ so that when that cartridge turns on that it just goes straight to the you know the cartridge
+
+00:09:46.380 --> 00:09:52.820
+ right obviously be has to be um has to be configured so it'll only go low when you're
+
+00:09:52.820 --> 00:09:59.180
+ looking at the low 16k okay so it's got to have some decoding logic on it right yeah yeah that's
+
+00:09:59.180 --> 00:10:07.180
+ where the 138 comes in right right yeah huh it looks like i found the wrong link by the way and
+
+00:10:07.180 --> 00:10:15.320
+ a few folks are not not with us yet may explain where adam is trying to get in
+
+00:10:15.320 --> 00:10:21.780
+ might be playing androids he was the one playing with the cartridge which is great you know i mean
+
+00:10:21.780 --> 00:10:25.700
+ honestly i wish i had more time to kind of just play around with the system like
+
+00:10:25.700 --> 00:10:29.520
+ the old days but you know life being what it is it just kind of
+
+00:10:29.520 --> 00:10:34.660
+ it happens very sporadically yes
+
+00:10:34.660 --> 00:10:44.040
+ that's why retirement's nice yeah where you are jeff you're in retirement
+
+00:10:44.040 --> 00:10:54.200
+ yeah i um i'm what 68 this year so oh wow okay okay there's a lot of things i'm saving up just
+
+00:10:54.200 --> 00:11:02.480
+ for retirement to get done looks like adam can't join the meet i think he's using the other because
+
+00:11:02.480 --> 00:11:06.880
+ i did the same thing and it says the hostess that has another meeting in progress i had to go to
+
+00:11:06.880 --> 00:11:18.080
+ another link yeah that's bizarre so I sent I just resent a link from this session
+
+00:11:18.080 --> 00:11:27.620
+ let me just copy this and put it in are you like chatting with Adam
+
+00:11:27.620 --> 00:11:32.680
+ oh yeah he sent me a text so let me I'm going to copy the one that I used
+
+00:11:32.680 --> 00:11:36.840
+ And then I'll just put it in to the text for him.
+
+00:11:40.320 --> 00:11:45.780
+ Yeah, I'm not sure what screw up I made, but clearly I did.
+
+00:11:46.300 --> 00:11:46.700
+ Hi, Stuart.
+
+00:11:51.480 --> 00:11:54.280
+ I ran into one of your customers on the internet, Stuart.
+
+00:11:57.400 --> 00:11:58.180
+ You're muted.
+
+00:12:02.680 --> 00:12:21.840
+ oh my lord there you are steward yeah yeah can you hear me yep yep so what was he interested in
+
+00:12:21.840 --> 00:12:27.560
+ 2068 very few of my customers buy things for 2068 i have much less
+
+00:12:27.560 --> 00:12:38.680
+ but mostly what i have is for the 1000 zx81 um he has an 81 that he's uh i think a kit
+
+00:12:38.680 --> 00:12:43.200
+ or something that he's had for a long time that he's building and um
+
+00:12:43.200 --> 00:12:52.000
+ um people generally don't build the kits in recent years i think he got the the zx video
+
+00:12:52.000 --> 00:13:02.440
+ thing from you oh yeah a lot of yeah those are uh popular yeah yeah um i'm hoping to get more
+
+00:13:02.440 --> 00:13:10.420
+ of these keyboards for the zx81s um uh they have to make an um car has to make another batch in
+
+00:13:10.420 --> 00:13:15.980
+ germany and then i'll be getting them uh yeah are these the keyboards with uh with the little
+
+00:13:15.980 --> 00:13:22.340
+ micro switches in them yeah cool i like the way they feel they're very they work really well
+
+00:13:22.340 --> 00:13:24.980
+ unlike the original they have feel
+
+00:13:24.980 --> 00:13:36.420
+ yeah and i was kind of thinking of uh you know dktronics had one you know the little case with
+
+00:13:36.420 --> 00:13:41.580
+ the real keyboard right like maybe they got a like a ti 99 4a keyboard or something like that
+
+00:13:41.580 --> 00:13:47.080
+ and uh or just try and find one of those original but they're they've come across ebay once in a
+
+00:13:47.080 --> 00:13:54.080
+ while but they're they're not cheap they're not horrendously expensive but uh they're certainly
+
+00:13:54.080 --> 00:13:57.800
+ you know you're talking to three hundred dollars for some of those little keyboard things for the
+
+00:13:57.800 --> 00:14:06.900
+ for the 1000 right i was nice to have one i was actually working on an adapter to um to go to a
+
+00:14:06.900 --> 00:14:13.560
+ you know a full sight a regular keyboard just use a 102 you know oh okay like a pc keyboard
+
+00:14:13.560 --> 00:14:22.500
+ um when i discovered this product but it fits you know it doesn't change the form factor of the zx81
+
+00:14:22.500 --> 00:14:31.000
+ yet it's sufficiently tactile to be a pleasure to use so i think it's like i really like it um
+
+00:14:31.000 --> 00:14:35.780
+ so i know they made the same thing i think the same guy makes the same thing for the spectrum
+
+00:14:35.780 --> 00:14:43.340
+ the rubber key you know the 48k i actually have them for yeah i have them i have the one for the
+
+00:14:43.340 --> 00:14:53.960
+ zx 81 i have that with a different overlay for the z80 but i haven't put it on ebay because i never
+
+00:14:53.960 --> 00:14:59.740
+ had a z80 and i'm not sure i could you know i don't know i haven't done that i also have them
+
+00:14:59.740 --> 00:15:10.280
+ for the spectrum and for the um what you can use on the 1500 oh that's right yeah i just haven't
+
+00:15:10.280 --> 00:15:17.360
+ put them up either because um as a matter of fact i never owned a spectrum and i actually
+
+00:15:17.360 --> 00:15:25.440
+ bought one on ebay very recently i haven't even plugged it in got it from egypt of all places
+
+00:15:25.440 --> 00:15:27.960
+ and it came very promptly.
+
+00:15:29.320 --> 00:15:33.020
+ And it was actually advertised
+
+00:15:33.020 --> 00:15:35.120
+ to be a bad keyboard.
+
+00:15:35.340 --> 00:15:37.360
+ So I figured, oh, I'll order this.
+
+00:15:37.760 --> 00:15:39.880
+ I have the keyboard to replace it
+
+00:15:39.880 --> 00:15:42.000
+ and I'll take pictures while I do it
+
+00:15:42.000 --> 00:15:43.120
+ and make some documentation.
+
+00:15:43.940 --> 00:15:46.520
+ So that's one of my projects that I do.
+
+00:15:47.520 --> 00:15:50.420
+ How much does the Spectrum go for nowadays?
+
+00:15:52.940 --> 00:15:54.380
+ Well, I don't know.
+
+00:15:54.600 --> 00:15:55.940
+ They're all over the board.
+
+00:15:56.380 --> 00:16:02.720
+ This one went for something like $120, and I think I paid $30.
+
+00:16:03.200 --> 00:16:06.820
+ And it came very promptly by UPS from Egypt, from Cairo.
+
+00:16:07.540 --> 00:16:09.180
+ But I don't know that it works.
+
+00:16:09.240 --> 00:16:09.980
+ He said it worked.
+
+00:16:10.200 --> 00:16:12.300
+ I had video and everything with a bad keyboard.
+
+00:16:12.300 --> 00:16:13.920
+ It was exactly what I needed.
+
+00:16:15.140 --> 00:16:16.300
+ So I'll let you know.
+
+00:16:17.000 --> 00:16:19.560
+ Hopefully, you have a pal TV or working.
+
+00:16:20.540 --> 00:16:22.720
+ Do you have a pal TV, Stuart?
+
+00:16:24.600 --> 00:16:34.660
+ i i think i have a tv that i believe will work with it okay okay last time i did one years ago
+
+00:16:34.660 --> 00:16:43.920
+ it's tv is uhf 33 oh really yeah so i this is god this is back in 1990 91 when some gave me
+
+00:16:43.920 --> 00:16:51.400
+ spectrum but i had a regular tv and i think it came in black and white mostly on uhf 33
+
+00:16:51.400 --> 00:16:55.920
+ i did get some signal i was going to do a mod but never got around to it
+
+00:16:55.920 --> 00:17:02.200
+ my experience is if you buy the cheap chinese tvs a lot of them are built so they're just
+
+00:17:02.200 --> 00:17:08.560
+ can be run nationwide to across the the whole globe and a lot of them will do pal if you feed
+
+00:17:08.560 --> 00:17:14.260
+ it a pal signal they don't advertise it so that's something to look for too go to your clothes you
+
+00:17:14.260 --> 00:17:21.360
+ know used you know thrift store and sometimes you can pick up something like that
+
+00:17:21.400 --> 00:17:30.440
+ yeah well another another option actually uh that um i first got my hands on were channel 33
+
+00:17:30.440 --> 00:17:38.760
+ um and then and and the case of course they never any switch for channel 23 it also wasn't
+
+00:17:38.760 --> 00:17:45.260
+ um it wasn't metallized for shielding right when they started to sell them in the united states
+
+00:17:45.260 --> 00:17:52.540
+ the precursor of the ts 1000 that they punched a hole with a channel two three switch in it
+
+00:17:52.540 --> 00:18:00.140
+ and they metalized the inside of the case and also the modulators were different so
+
+00:18:00.140 --> 00:18:06.560
+ like here's the two modulators uh i don't know if i can put them on the camera um but
+
+00:18:06.560 --> 00:18:15.020
+ um they're the holes are off in other words when they mount on the pc board like that
+
+00:18:15.260 --> 00:18:22.540
+ yeah one has the hole here and the other has the hole here and you can see on at least most of the
+
+00:18:22.540 --> 00:18:32.860
+ moles uh that they were prepared to punch them either way right yeah yeah one's a uhf you know
+
+00:18:32.860 --> 00:18:40.220
+ the spectrum one's uhf and the other one's bhf three uhf yeah yeah those are hard and
+
+00:18:40.220 --> 00:18:47.560
+ almost impossible to find nowadays those aztec modulators i actually have a bunch but i've never
+
+00:18:47.560 --> 00:18:57.800
+ been wanting to sell 10 items on you know ebay i try to i i sell books at 15 but i have spare
+
+00:18:57.800 --> 00:19:04.080
+ parts i just haven't had the maybe in the summer when it's easy well there might be a market for
+
+00:19:04.080 --> 00:19:08.440
+ those because i mean other things use them you know not just the timex things you know the other
+
+00:19:08.440 --> 00:19:12.340
+ yeah it's true oh i didn't know that these were in common with them oh yeah
+
+00:19:12.340 --> 00:19:21.420
+ and uh because i i have uh many dozens not hundreds but i have i have dozens of of these
+
+00:19:21.420 --> 00:19:26.620
+ okay that's good to know maybe i'll put them up and find out what happens i'll learn from who
+
+00:19:26.620 --> 00:19:33.080
+ buys them what they're good for i remember seeing the aztec uh modulators in something else and i
+
+00:19:33.080 --> 00:19:36.460
+ just can't remember what it is off the top of my head right now it was a long time ago
+
+00:19:36.460 --> 00:19:43.440
+ yeah i mean the channel two four the channel two three one is fairly common in other computers too
+
+00:19:43.440 --> 00:19:48.140
+ or you know maybe i think video game consoles things like the astrocade actually uses one too
+
+00:19:48.140 --> 00:19:54.780
+ okay not the exact same one but the same brand and uh very similar aztec made a bunch of you know
+
+00:19:54.780 --> 00:20:00.540
+ there's a bunch of models of modulators they made but that timex one probably would work you know
+
+00:20:00.540 --> 00:20:07.920
+ for anything that's ntsc and black and white anyway right so and no sound right
+
+00:20:07.920 --> 00:20:16.320
+ like i said i was trying to look for you know i think the pow ones you can find uh there's
+
+00:20:16.320 --> 00:20:23.040
+ there's still selling those but the vhf ones i couldn't find any so just just to let you know
+
+00:20:23.040 --> 00:20:30.380
+ so so adam you you finally had success uh are you talking about getting onto the meeting or
+
+00:20:30.380 --> 00:20:34.460
+ getting my cartridge port to work what are we talking about your cartridge is working yeah yeah
+
+00:20:34.460 --> 00:20:38.840
+ somebody else somebody else mentioned in that too that they couldn't get in but i think hopefully
+
+00:20:38.840 --> 00:20:43.620
+ they are now yeah it turned out the link i had was it was posted um i don't know as a continuing
+
+00:20:43.620 --> 00:20:48.100
+ link and when i would try to join it would uh there was already a meeting somehow i messed that
+
+00:20:48.100 --> 00:20:55.020
+ up oh okay well it's all right but however i'm in i'm in now so um but uh yeah i got the cartridge
+
+00:20:55.020 --> 00:21:00.780
+ port to work well the cartridge to work i was able to burn uh just a test rom and uh i messed around
+
+00:21:00.780 --> 00:21:06.540
+ with that today um i'm not confused anymore but i was confused on how the um the bank switching
+
+00:21:06.540 --> 00:21:13.500
+ worked or how to choose a bank and um i guess you have to examine the doc file every single time
+
+00:21:13.500 --> 00:21:21.020
+ and when i say doc file i don't mean doc i mean dck or dsk or whatever it is the first nine bytes
+
+00:21:21.020 --> 00:21:27.980
+ so we were just talking about that adam the the doc file format is uh for the warievo
+
+00:21:28.780 --> 00:21:40.540
+ uh spectrum emulator okay and um those extra nine bytes are are for that emulator and the place that
+
+00:21:40.540 --> 00:21:47.340
+ you found all those you know cartridge images yeah probably saw that there's a 32k and a 64k ram
+
+00:21:48.140 --> 00:21:52.880
+ cartridge image i saw a whole bunch of stuff there's like a ton of images there yeah and so
+
+00:21:52.880 --> 00:21:57.460
+ when you go when you go back there look at those things and you'll see that the file size for those
+
+00:21:57.460 --> 00:22:07.440
+ two ram images is something like nine bytes each okay because they're not actually uh you know
+
+00:22:07.440 --> 00:22:12.000
+ images of a ram because there would be nothing there right sure it's it's just for the emulator
+
+00:22:12.000 --> 00:22:17.200
+ okay so is there a different place i should be downloading these rom images no no that website
+
+00:22:17.200 --> 00:22:25.120
+ has has the best list i've seen so far okay of of uh cartridge images but you do have to cut off
+
+00:22:25.120 --> 00:22:32.580
+ the first nine bytes okay yeah and then as you know as kevin and uh carl were saying you have to
+
+00:22:32.580 --> 00:22:40.240
+ then examine the next what is it eight bytes or so there's eight bytes yeah for the header and
+
+00:22:40.240 --> 00:22:46.060
+ the first one i think you know tells you whether it's going to be a language rom operating system
+
+00:22:46.060 --> 00:22:50.840
+ and that's what LROS stands for, or an application ROM operating system.
+
+00:22:50.840 --> 00:22:51.220
+ Okay.
+
+00:22:51.220 --> 00:22:58.260
+ And the application stuff is usually, you know, in chunks four through seven.
+
+00:22:59.540 --> 00:23:04.620
+ And LROS is zero to, well, not three.
+
+00:23:04.700 --> 00:23:05.620
+ Because use all of it.
+
+00:23:06.080 --> 00:23:06.860
+ Up to two.
+
+00:23:08.120 --> 00:23:11.800
+ Is this because some of the cartridges has RAM on them then or something?
+
+00:23:12.040 --> 00:23:16.860
+ No, it just has to do with whether it's written in machine language.
+
+00:23:16.860 --> 00:23:31.600
+ Okay, so for instance, the Zebra 64-column ROM, that is LROS, and it sits in the first two chunks, 0 and 1.
+
+00:23:31.600 --> 00:23:45.200
+ okay um there the spectrum rom sits in chunks zero and one okay and that's the one you have to
+
+00:23:45.200 --> 00:23:50.480
+ do the out two four four comma three or whatever right but that's that's because it doesn't have
+
+00:23:50.480 --> 00:23:56.020
+ the eight byte prefix that you know that everything else has it's just the straight
+
+00:23:56.020 --> 00:24:02.880
+ spectrum rom and you then have to physically tell i think the 2068 that you want it to that out
+
+00:24:02.880 --> 00:24:12.680
+ tells the the the 2068 to switch uh from uh using the the internal rom to using
+
+00:24:12.680 --> 00:24:18.300
+ the rom that's in the in the cartridge okay i see yeah i think technically it would be called the
+
+00:24:18.300 --> 00:24:27.140
+ home home bank yes the home bank to go to the uh not the x-rom bank to the but the doc bank yeah
+
+00:24:27.140 --> 00:24:35.440
+ doc bank yeah right and so then things like like you know android or the hot z um cartridge which
+
+00:24:35.440 --> 00:24:42.660
+ i've done what that is what's the hot z cartridge disassembler assembler disassembler okay that
+
+00:24:42.660 --> 00:24:47.960
+ might have been one i pointed out then there was it was a ton of stuff on there uh there's a
+
+00:24:47.960 --> 00:24:53.600
+ there was only actually four releases right for the 2068 of cartridge like official releases or
+
+00:24:53.600 --> 00:24:58.440
+ five or something like that what cartridges no there were there was more than that
+
+00:24:58.440 --> 00:25:05.500
+ i don't know about that many really cart yes i thought there might have been seven seven or
+
+00:25:05.500 --> 00:25:11.680
+ eight i think that actually really existed yeah i don't think it was 15 that many i think it was
+
+00:25:11.680 --> 00:25:13.700
+ probably like six or seven or eight
+
+00:25:13.700 --> 00:25:15.560
+ somewhere in that range. Yeah, I think
+
+00:25:15.560 --> 00:25:16.720
+ there was six or seven.
+
+00:25:18.220 --> 00:25:19.640
+ Yeah, there wasn't quite that
+
+00:25:19.640 --> 00:25:21.280
+ many. I mean, I'm sure they would have looked
+
+00:25:21.280 --> 00:25:22.700
+ to had more, but yeah,
+
+00:25:22.800 --> 00:25:25.300
+ I think it was six or seven
+
+00:25:25.300 --> 00:25:27.700
+ cartridges that ever made it out.
+
+00:25:29.100 --> 00:25:29.860
+ It wasn't
+
+00:25:29.860 --> 00:25:31.040
+ only Timex also.
+
+00:25:32.300 --> 00:25:32.700
+ Sorry?
+
+00:25:33.580 --> 00:25:35.440
+ Wasn't it only Timex that made them?
+
+00:25:35.760 --> 00:25:36.560
+ That made the cartridges?
+
+00:25:38.360 --> 00:25:39.760
+ Well, I mean, the official
+
+00:25:39.760 --> 00:25:42.400
+ cartridge format, but
+
+00:25:42.400 --> 00:25:44.300
+ obviously anybody could make a board
+
+00:25:44.300 --> 00:25:45.220
+ and throw in there.
+
+00:25:45.640 --> 00:25:48.200
+ Right, which a bunch of folks did.
+
+00:25:48.960 --> 00:25:49.180
+ Yeah.
+
+00:25:51.280 --> 00:25:52.000
+ But so
+
+00:25:52.000 --> 00:25:54.320
+ Android
+
+00:25:54.320 --> 00:25:56.120
+ and the Hot Z thing,
+
+00:25:56.240 --> 00:25:57.560
+ Hot Z is actually written in BASIC.
+
+00:25:58.100 --> 00:25:58.420
+ Okay.
+
+00:25:58.920 --> 00:26:01.820
+ It's a BASIC program that's been moved over to a cartridge.
+
+00:26:02.260 --> 00:26:02.840
+ That's cool.
+
+00:26:02.840 --> 00:26:04.580
+ And so it has to start
+
+00:26:04.580 --> 00:26:06.120
+ at Chunk 4.
+
+00:26:07.120 --> 00:26:08.640
+ And there's a whole
+
+00:26:08.640 --> 00:26:15.780
+ sort of routine that you have to do in order to make this happen because basic programs actually
+
+00:26:15.780 --> 00:26:26.260
+ start at around 28k and chunk four starts at 32k so you have to you know do this little song and
+
+00:26:26.260 --> 00:26:32.880
+ dance of a program to move your thing up in memory before you actually port it over uh you know to
+
+00:26:32.880 --> 00:26:39.540
+ the cartridge that's already been done for the for the hot z cartridge image that's available
+
+00:26:39.540 --> 00:26:51.900
+ right um i i would suspect that most of the game um programs are actually cassette programs that
+
+00:26:51.900 --> 00:26:57.480
+ were converted to cartridge yes it was a little song and dance and probably from the spectrum as
+
+00:26:57.480 --> 00:27:05.140
+ well rather than being absolutely yes yeah yes um there's a chess that was a scion chess program
+
+00:27:05.140 --> 00:27:12.180
+ for the spectrum okay yeah yeah but the big the big thing is is i don't know about the doc you
+
+00:27:12.180 --> 00:27:18.100
+ know those those nine doc files bytes the header bytes for that that's one thing for the doc
+
+00:27:18.100 --> 00:27:23.200
+ program to understand but like i said you can always go to the aros well they're just called
+
+00:27:23.200 --> 00:27:28.400
+ cartridge header bytes there's eight bytes that every cartridge has to have right and that and
+
+00:27:28.400 --> 00:27:33.180
+ within those eight bytes you can tell if it's an l ross and a ross you know what chunks are supposed
+
+00:27:33.180 --> 00:27:38.900
+ to be enabled or not that way you can find and understand you know well what do i need to set on
+
+00:27:38.900 --> 00:27:44.340
+ my little cartridge board right to run that properly yeah i figured that i'd burn the rom
+
+00:27:44.340 --> 00:27:50.200
+ correctly and all that stuff because i i've used this rom burner quite a bit um and i dumped i got
+
+00:27:50.200 --> 00:27:53.640
+ off the nine bytes and then i was trying to look at where the code might start you know and i'm
+
+00:27:53.640 --> 00:27:57.220
+ familiar with z80 but i i didn't know where to start looking for the code and i figure it wasn't
+
+00:27:57.220 --> 00:28:02.040
+ the first byte which turned out i was right and uh so i was like well yeah this is the third and
+
+00:28:02.040 --> 00:28:08.260
+ fourth byte tell you where the machine yeah i read or skimmed your email or right post yeah it
+
+00:28:08.260 --> 00:28:11.980
+ was pretty long and lengthy but very good i'll have to print it out and keep it for files well
+
+00:28:11.980 --> 00:28:16.200
+ there's also that site and i know when i went to that site it says well this is a bad site but you
+
+00:28:16.200 --> 00:28:21.460
+ know you can continue on but anyway uh maybe there's some bad things on it okay yeah okay okay
+
+00:28:21.460 --> 00:28:28.140
+ well it's only bad from your side of town well i've got i've got like i've got like norton
+
+00:28:28.140 --> 00:28:33.440
+ running and all that stuff too so you know you never never know but anyway that one is a really
+
+00:28:33.440 --> 00:28:38.600
+ good explanation i think the technical doc the technical manual kind of talks about it pretty
+
+00:28:38.600 --> 00:28:45.340
+ well too but um uh you know that's a good write-up on the web that kind of really goes into explaining
+
+00:28:45.340 --> 00:28:51.020
+ you know, the L ROS, the A ROS, and we were kind of talking about at the beginning of the meeting
+
+00:28:51.020 --> 00:28:55.060
+ that maybe we could run the Spectrum ROM, but then I was, you know, well, you have those extra
+
+00:28:55.060 --> 00:29:00.440
+ eight bytes, right? So now all the code shifted by eight bytes, so things won't line up. So I don't
+
+00:29:00.440 --> 00:29:05.020
+ know, you know, but then they were talking about, you know, well, just pull the bank enable down low,
+
+00:29:05.440 --> 00:29:10.520
+ you know, when you're accessing the first two chunks, and then it'll access the Spectrum ROM,
+
+00:29:10.520 --> 00:29:15.300
+ And it should work, you know, without having to do the out command.
+
+00:29:15.720 --> 00:29:20.620
+ You should just be able to plug that cartridge in, turn it on, and it'll boot right into Spectre mode.
+
+00:29:21.860 --> 00:29:26.720
+ Although I think Jeff was mentioning sometimes the SELD might be in a different video mode, right?
+
+00:29:27.140 --> 00:29:31.420
+ And so it may not be, you may not get video.
+
+00:29:31.700 --> 00:29:32.040
+ So I guess.
+
+00:29:32.240 --> 00:29:32.880
+ Well, that's important.
+
+00:29:33.700 --> 00:29:34.100
+ Yeah.
+
+00:29:34.280 --> 00:29:38.100
+ In his adaptation, you know, this is an interface thing.
+
+00:29:38.400 --> 00:29:39.600
+ I guess you write the code.
+
+00:29:39.600 --> 00:29:48.300
+ you know you send that out before right jeff sorry i'm muted yeah um that uh i have a little
+
+00:29:48.300 --> 00:29:55.600
+ z80 stub that automatically does that so that way you can actually and now like i said i know
+
+00:29:55.600 --> 00:30:00.060
+ on my portuguese machine i think when i put the cartridge in there for the emulator spectrum
+
+00:30:00.060 --> 00:30:05.760
+ emulator it just it just boots up into spectrum mode so you know i i don't know if i want to take
+
+00:30:05.760 --> 00:30:09.440
+ my cartridge apart to see what they did in there or maybe somebody else has one that's already
+
+00:30:09.440 --> 00:30:14.280
+ kind of falling apart or something like that but you know to see how they you know connected it
+
+00:30:14.280 --> 00:30:19.360
+ because i'm sure you know it's just a spectrum rom that they have inside there i don't think it's
+
+00:30:19.360 --> 00:30:24.940
+ any you know there may be some decoding circuitry like uh you know david and jeff are mentioning to
+
+00:30:24.940 --> 00:30:30.300
+ you know to enable the bank enable when it's looking at the rom you know the home rom area
+
+00:30:30.300 --> 00:30:35.320
+ so instead of going to the timex rom it goes to the cartridge rom so
+
+00:30:35.320 --> 00:30:44.280
+ so but um go ahead well i was gonna say that i'm looking at the the list of uh files that
+
+00:30:44.280 --> 00:30:51.260
+ uh is on that site it's i forget what the guy's name is it's carl something or other
+
+00:30:51.260 --> 00:31:01.080
+ who i'm gonna put it in the chat and um so adam one for instance one of the games uh
+
+00:31:01.080 --> 00:31:05.120
+ Horus and the Spiders and Hungry Horus are originally Spectrum games.
+
+00:31:06.960 --> 00:31:12.560
+ Yeah, I actually played those from tape, from Wavefile, just a few days ago, because I've been going through,
+
+00:31:13.200 --> 00:31:16.620
+ and I think I've played all the original Timex releases except for one or two now.
+
+00:31:17.080 --> 00:31:21.660
+ I think I mentioned this two weeks ago, and I've been playing one or two, three a week, maybe.
+
+00:31:22.200 --> 00:31:29.280
+ It only takes, the original games only take like two or three minutes to load, which is, it's not as fast as a cartridge, but it's not too bad.
+
+00:31:29.780 --> 00:31:34.940
+ So you should do Popeye and Qbert next and report back.
+
+00:31:35.360 --> 00:31:36.100
+ All right, I'll do that.
+
+00:31:36.340 --> 00:31:39.540
+ Last time you kind of gave me homework and I said, I'm not going to do it.
+
+00:31:39.560 --> 00:31:42.640
+ But then I decided I was going to try to get the cartridge to work before the next meeting.
+
+00:31:42.640 --> 00:31:44.860
+ So that's why I was like, I'm going to do it.
+
+00:31:47.180 --> 00:31:54.340
+ And you might want to look into a zero insertion force socket.
+
+00:31:55.420 --> 00:31:56.720
+ Yeah, I thought about that, actually.
+
+00:31:56.760 --> 00:31:57.980
+ That's what I have on my Astrocade.
+
+00:31:58.580 --> 00:32:01.180
+ Maybe I'll order another one of those cartridges from you
+
+00:32:01.180 --> 00:32:03.960
+ and just solder one of those on there myself or something.
+
+00:32:04.180 --> 00:32:06.680
+ The problem is that there's two styles.
+
+00:32:06.820 --> 00:32:09.800
+ There's the 3M style, which has...
+
+00:32:09.800 --> 00:32:11.120
+ Here, I'll just pull one out.
+
+00:32:13.760 --> 00:32:14.940
+ Might be too tall.
+
+00:32:15.520 --> 00:32:19.040
+ Right. Well, there's this 3M style, okay?
+
+00:32:19.460 --> 00:32:21.400
+ And the problem with the 3M style, you can't...
+
+00:32:21.400 --> 00:32:22.480
+ Yeah, that's what I have. Yeah.
+
+00:32:22.760 --> 00:32:23.580
+ You can't really see it.
+
+00:32:23.940 --> 00:32:26.000
+ The pins are not round.
+
+00:32:26.000 --> 00:32:29.400
+ And they are sort of rectangular shapes.
+
+00:32:29.620 --> 00:32:35.320
+ And you have to, I've tried more than once.
+
+00:32:35.480 --> 00:32:40.140
+ It doesn't fit into a regular socket footprint.
+
+00:32:40.900 --> 00:32:41.040
+ Yeah.
+
+00:32:41.140 --> 00:32:49.300
+ There is this old Aries style, I believe, which you might be able to see here.
+
+00:32:49.400 --> 00:32:51.540
+ And it's got this little lever.
+
+00:32:52.020 --> 00:32:52.460
+ Oh, okay.
+
+00:32:52.460 --> 00:32:54.140
+ I thought of this off as something really old.
+
+00:32:54.620 --> 00:32:55.960
+ They don't show up very often.
+
+00:32:56.000 --> 00:33:01.220
+ but look on ebay for it because this does actually have round pins well maybe you can
+
+00:33:01.220 --> 00:33:06.340
+ point that out in like that like a the chat or put it in tomorrow or something like that oh by
+
+00:33:06.340 --> 00:33:11.360
+ the way i meant to ask earlier does the um like when you put posts and things in there or like
+
+00:33:11.360 --> 00:33:16.420
+ links but they get saved somewhere after the meeting no they don't okay i was hoping that
+
+00:33:16.420 --> 00:33:22.340
+ i try to remember them okay you know what and tonight i will just copy there must be a way i
+
+00:33:22.340 --> 00:33:27.400
+ can just copy. I think there's a way you can save the chat too. I will figure out how to do that
+
+00:33:27.400 --> 00:33:32.460
+ because it'd be handy. I thought I thought I was just overlooking it but okay. Yeah I'll figure it
+
+00:33:32.460 --> 00:33:37.660
+ out. But let me show you I don't know how well these come out but this is let's see this is an
+
+00:33:37.660 --> 00:33:42.460
+ Astrocade cartridge which has basic on it and here is this ROM I don't know this is that what
+
+00:33:42.460 --> 00:33:46.540
+ you were talking about so I have this you know so I have currently I have on here what I have an
+
+00:33:46.540 --> 00:33:52.280
+ Astrocade demo that was programmed in 2019. So this would be handy to have but I don't even
+
+00:33:52.280 --> 00:33:55.880
+ if I guess you just wouldn't be able to close the door but the door doesn't have to be closed on the
+
+00:33:55.880 --> 00:34:01.580
+ 2068 to actually make the cartridge work right it's just gonna be handy right there's yeah there's
+
+00:34:01.580 --> 00:34:08.000
+ no connection yeah decorative yeah so you know what I stand corrected Aries sockets are available
+
+00:34:08.000 --> 00:34:18.460
+ from DigiKey, Newark, oh and Mouser too so all the popular all the popular folks carry Aries
+
+00:34:18.460 --> 00:34:20.980
+ Yeah, because you kind of want to get one that's skinnier, right?
+
+00:34:21.000 --> 00:34:23.600
+ Or not as tall, obviously, because then you probably would be able to show it.
+
+00:34:23.800 --> 00:34:26.920
+ Yeah, that's the great thing about this Aries socket.
+
+00:34:27.160 --> 00:34:29.340
+ It's not much higher than a regular socket.
+
+00:34:29.420 --> 00:34:30.260
+ Yeah, right.
+
+00:34:30.500 --> 00:34:34.740
+ It looks like it's very breakable, however, but I can't really tell.
+
+00:34:35.020 --> 00:34:35.640
+ It's pretty sturdy.
+
+00:34:36.000 --> 00:34:36.500
+ Is it?
+
+00:34:36.820 --> 00:34:37.680
+ Yeah, yeah.
+
+00:34:39.000 --> 00:34:43.160
+ I mean, I recognize this one as being from, like I said, I desoldered this from something,
+
+00:34:43.160 --> 00:34:47.480
+ and I know the person who soldered it onto a circuit board did that back in the 80s.
+
+00:34:47.960 --> 00:34:54.960
+ oh okay but you know i think that what kevin was mentioning too you know get you a big
+
+00:34:54.960 --> 00:35:01.540
+ you know flashy prom you know right memory and then you can just program a bunch of crap in there
+
+00:35:01.540 --> 00:35:08.640
+ and i do and i do have a whole bunch of um 256k uh um eeproms or double eeproms whatever people
+
+00:35:08.640 --> 00:35:11.800
+ call them but they're not i don't think they're going to be compatible with that timex thing
+
+00:35:11.800 --> 00:35:17.600
+ i mean i don't think what's the model number of the chip you have oh i don't know offhand
+
+00:35:17.600 --> 00:35:21.320
+ Is it a 20-C256 or something?
+
+00:35:21.880 --> 00:35:24.660
+ Hold on. I can get it handily. Hold on.
+
+00:35:25.860 --> 00:35:29.200
+ Yeah, it should be compatible unless it's something totally whacked out.
+
+00:35:29.460 --> 00:35:37.360
+ But all the 27-2800 series should be fairly compatible.
+
+00:35:37.360 --> 00:35:44.360
+ The only problem with this particular design
+
+00:35:44.360 --> 00:35:52.280
+ is that it doesn't support multiple images in one ROM.
+
+00:35:52.500 --> 00:35:57.340
+ I mean, you could burn, say, eight different things to one ROM,
+
+00:35:57.660 --> 00:36:00.120
+ but it's only going to see the first one.
+
+00:36:00.580 --> 00:36:02.940
+ Yeah, I did notice that, yeah, which is fine, really.
+
+00:36:03.320 --> 00:36:06.860
+ I mean, all I need is 40 different EPROMs, and I'll be safe.
+
+00:36:08.120 --> 00:36:29.040
+ Well, you know, I mean, you know, the circuit to be redesigned to use, say, a dip switch to select different, you know, different sections of a ROM or, you know, a rotary switch or whatever.
+
+00:36:29.880 --> 00:36:31.300
+ I think there's some out there, aren't there?
+
+00:36:31.380 --> 00:36:36.260
+ Isn't that one guy in Portugal that has multiple games on his cart kind of doing something like that?
+
+00:36:37.200 --> 00:36:39.660
+ He uses slide switches.
+
+00:36:40.100 --> 00:36:43.500
+ He's in Argentina.
+
+00:36:43.900 --> 00:36:44.280
  Thank you.
+
+00:36:44.340 --> 00:36:44.920
+ Oh, Argentina.
+
+00:36:44.920 --> 00:36:48.960
+ Yes, I was hoping he was going to join us tonight, but he says he's traveling.
+
+00:36:50.780 --> 00:36:56.900
+ I saw one of them that had the dip switches on there, so you could pick which one you wanted.
+
+00:36:57.220 --> 00:37:00.660
+ This is an Astrocade multi-cart, which is what you're talking about.
+
+00:37:00.700 --> 00:37:04.420
+ So this uses the dip switches, and it's pretty handy.
+
+00:37:04.560 --> 00:37:05.260
+ I like it.
+
+00:37:05.440 --> 00:37:14.300
+ so i did i did find my um uh uh these i think they're 256s but i even with i've got my freaking
+
+00:37:14.300 --> 00:37:21.080
+ magnifying glass here and i still like got maybe if i change in my reading glasses here dang you
+
+00:37:21.080 --> 00:37:27.740
+ know you know what's good for those two is the phone and you can zoom in on it here's the sexy
+
+00:37:27.740 --> 00:37:37.420
+ look you want to rock i'm well past that i have to use my binocular microscope anymore
+
+00:37:37.420 --> 00:37:44.760
+ well let's see actually i can read it now it's um it's i don't know it's the 39 sf 040 from sst
+
+00:37:44.760 --> 00:37:49.300
+ i don't know if that means anything to you yeah yeah so that's uh um you said zero four
+
+00:37:49.300 --> 00:37:53.060
+ uh shoot i i forgot you're supposed to be writing this down for me david
+
+00:37:53.060 --> 00:38:02.760
+ i know what you're talking about yeah zero four zero uh that's a four meg four meg chip i think
+
+00:38:02.760 --> 00:38:09.020
+ no i think it's a well it's a four mega bit i think or something like that yeah divide divided
+
+00:38:09.020 --> 00:38:15.880
+ by eight yeah yeah yeah that's a big ass chip not to put too fine point on it but yeah
+
+00:38:15.880 --> 00:38:21.200
+ yeah i have a whole bunch of them i actually bought them um because i bought them in a lot
+
+00:38:21.200 --> 00:38:26.540
+ on um on ebay like new old stock or something like that and it was easiest way to get them for
+
+00:38:26.540 --> 00:38:38.100
+ me at the time that's uh that's an eight megabit chip yeah move okay all right well um well i mean
+
+00:38:38.100 --> 00:38:43.580
+ getting new chips it's not a problem i mean i'm sure i can find them around yeah yeah good luck
+
+00:38:43.580 --> 00:38:53.600
+ the the 27 uh c256s are in short supply are they okay mouser and digikey right now and
+
+00:38:53.600 --> 00:39:01.840
+ they are if you can find them astoundingly expensive for what they are really okay that's
+
+00:39:01.840 --> 00:39:07.800
+ too bad yeah yeah yeah i don't i don't order stuff from china but i do hear that like a lot
+
+00:39:07.800 --> 00:39:11.640
+ of times people are getting screwed over by um getting chips that aren't even really what they're
+
+00:39:11.640 --> 00:39:18.380
+ labeled as they're just fake, completely fake. Yep. Yep. Yep. Big market for that in China. Yep.
+
+00:39:18.660 --> 00:39:29.720
+ Yep. Yep. I ordered some 2726s from, um, AliExpress and I got a bunch of EEPROM,
+
+00:39:29.960 --> 00:39:36.800
+ windowed EEPROMs when what I wanted were non-windowed one-time programmable EEPROMs.
+
+00:39:38.920 --> 00:39:48.540
+ That was the image I had, you know, that they showed was the non-windowed and it's that got, you know, devices that were probably from 10 years ago.
+
+00:39:50.380 --> 00:39:51.860
+ Yeah, good time.
+
+00:39:51.860 --> 00:39:53.580
+ That might be something to think about, you know.
+
+00:39:53.660 --> 00:39:58.940
+ I think there might be a little market for that, having, you know, multiple cartridges on one board.
+
+00:39:59.280 --> 00:40:00.860
+ Multiple images, yeah.
+
+00:40:02.440 --> 00:40:08.420
+ Plus, you know, especially if somebody explains, you know, especially with a basic program, right?
+
+00:40:08.480 --> 00:40:13.220
+ That's really easy, I think, to convert it to a cartridge, I think.
+
+00:40:14.280 --> 00:40:16.660
+ I can't say that I've done it personally.
+
+00:40:16.880 --> 00:40:20.380
+ I've done machine language on a cartridge personally, but that's easier.
+
+00:40:22.840 --> 00:40:26.240
+ But I can't see why it wouldn't be that hard to make a basic, you know,
+
+00:40:26.300 --> 00:40:28.640
+ copy the basic code out of, you know, capture RAM,
+
+00:40:29.060 --> 00:40:32.220
+ move it over to a cartridge, put your header bytes in there,
+
+00:40:32.260 --> 00:40:33.060
+ and see if it works.
+
+00:40:34.620 --> 00:40:36.900
+ There's a program, and I don't remember where it is,
+
+00:40:36.980 --> 00:40:38.760
+ put this program in one of the magazines
+
+00:40:38.760 --> 00:40:40.940
+ or newsletters for doing
+
+00:40:40.940 --> 00:40:41.700
+ exactly that.
+
+00:40:43.100 --> 00:40:44.020
+ Tim might remember.
+
+00:40:47.800 --> 00:40:48.840
+ There's a lot of magazines
+
+00:40:48.840 --> 00:40:50.960
+ out there, so holy crap, that's a lot
+
+00:40:50.960 --> 00:40:52.880
+ to go through. I'm not much of a
+
+00:40:52.880 --> 00:40:54.680
+ hardware guy, so I didn't really keep tracking
+
+00:40:54.680 --> 00:40:56.780
+ any of that stuff. In fact, I'm not a
+
+00:40:56.780 --> 00:40:57.900
+ hardware guy at all.
+
+00:41:01.280 --> 00:41:02.700
+ Yeah, but that's software.
+
+00:41:03.480 --> 00:41:04.220
+ Yeah, that's software.
+
+00:41:04.860 --> 00:41:06.280
+ But it deals with the hardware.
+
+00:41:06.980 --> 00:41:16.900
+ an all software deal with the hardware uh no way can't have one without the other
+
+00:41:16.900 --> 00:41:23.080
+ distraction that's why i'm pure 100 emulator i don't have to worry about giving out
+
+00:41:23.080 --> 00:41:28.300
+ my worry about hardware is if it breaks i remember as a kid making models like oh look i got this
+
+00:41:28.300 --> 00:41:29.260
+ model snap
+
+00:41:29.260 --> 00:41:32.400
+ the one piece
+
+00:41:32.400 --> 00:41:34.140
+ you needed is gone so
+
+00:41:34.140 --> 00:41:36.180
+ no I prefer emulators only
+
+00:41:36.180 --> 00:41:38.140
+ yeah
+
+00:41:38.140 --> 00:41:40.440
+ those teeny tiny little plastic bits on the airplanes
+
+00:41:40.440 --> 00:41:42.440
+ yeah yeah
+
+00:41:42.440 --> 00:41:46.400
+ or you're working on something late at night
+
+00:41:46.400 --> 00:41:48.440
+ and you need something else and it's like
+
+00:41:48.440 --> 00:41:50.300
+ oh I can't the hobby store
+
+00:41:50.300 --> 00:41:52.380
+ is closed so what I like about software
+
+00:41:52.380 --> 00:41:54.140
+ is oh I need that library
+
+00:41:54.140 --> 00:41:56.260
+ hey go download it off the internet oh we need
+
+00:41:56.260 --> 00:41:58.120
+ a new compiler download it off the internet
+
+00:41:58.120 --> 00:42:04.700
+ done deal you know i don't know if anybody's looked into the you know the div mmc of course
+
+00:42:04.700 --> 00:42:07.000
+ but um you know i think that runs
+
+00:42:07.000 --> 00:42:14.700
+ it has to run from the spectrum code right for for what it does because it creates a menu system
+
+00:42:14.700 --> 00:42:22.920
+ and all that kind of thing um i don't know if there would be any interest in maybe converting
+
+00:42:22.920 --> 00:42:29.000
+ that maybe to you know so you could just run it on the 2068 directly you know using the 2068 calls
+
+00:42:29.000 --> 00:42:37.720
+ so the the div mmc uses something called esx dos which is some kind of closed source thing okay
+
+00:42:38.520 --> 00:42:47.480
+ yeah i mean i think that the people person responsible for it you know would
+
+00:42:49.560 --> 00:42:56.520
+ give you the source if you asked and you know but yeah and it's the trouble of going through but
+
+00:42:56.520 --> 00:43:00.120
+ you know i was just kind of thinking if that would be you know because we don't really have anything
+
+00:43:00.120 --> 00:43:06.680
+ like that for the the pure 2068 right obviously for the spectrum it's there but well so so just
+
+00:43:06.680 --> 00:43:12.680
+ you know put a little you know a little teensy or um you know arduino in between the two of them
+
+00:43:12.680 --> 00:43:19.240
+ and do on the fly rom call uh translation yeah that that could be done too might add a little
+
+00:43:19.240 --> 00:43:23.900
+ latency in there i don't know how much but uh put a little 2068 between the two and
+
+00:43:23.900 --> 00:43:30.520
+ i don't know man i think a raspberry pi will blow the 2068 out of the water but
+
+00:43:30.520 --> 00:43:39.660
+ these days but yeah that's the good point you know i mean i have a dimmc you know but like i
+
+00:43:39.660 --> 00:43:43.820
+ i don't get around to using my things too much but i was just thinking that might be you know
+
+00:43:43.820 --> 00:43:50.960
+ along with adam's cartridge um and you may actually maybe can use yours maybe instead of
+
+00:43:50.960 --> 00:43:55.340
+ like the you know the jumpers you just have little you know the those jumpers but if you
+
+00:43:55.340 --> 00:44:00.180
+ got like a wire jumper couldn't you maybe like wire from bank five or chunk five to
+
+00:44:00.180 --> 00:44:05.780
+ four or something like that or like you mean so i could select a different chunk
+
+00:44:05.780 --> 00:44:11.240
+ like off the cartridge like or excuse me off the uh eprom so like if i put two different games or
+
+00:44:11.240 --> 00:44:14.800
+ whatever i could do it that way is that right you'd have to you'd have to put it in a different
+
+00:44:14.800 --> 00:44:19.800
+ address space in the eprom obviously right they can't pile on top of each other but you know when
+
+00:44:19.800 --> 00:44:25.400
+ you're adjusting the address lines on those jumpers right or maybe you're enabling certain
+
+00:44:25.400 --> 00:44:29.720
+ address lines yeah i don't know how those jumpers work actually they just come out of the decoder
+
+00:44:29.720 --> 00:44:35.420
+ right and it's just uh but i think if you if it's decoding you could say well when chunk five turns
+
+00:44:35.420 --> 00:44:40.340
+ on i want it to go to my chunk four so you need a little not the same kind of jumper but you need
+
+00:44:40.340 --> 00:44:44.980
+ a jumper with a little wire on it right so you can jump from uh but i don't know i don't know
+
+00:44:44.980 --> 00:44:49.720
+ i'd have to see the schematic for for that thing but the schematics available look for this yeah
+
+00:44:49.720 --> 00:44:59.060
+ yeah so what you have to do is i've done this is um you have to put
+
+00:44:59.060 --> 00:45:10.260
+ the enable uh let's see is it address line 13 i think you have to send one of the address lines
+
+00:45:10.260 --> 00:45:24.620
+ to a switch and then uh switch between uh 13 and 14 on the rom if you have a if you have a 32k
+
+00:45:24.620 --> 00:45:32.080
+ eprom and that'll select that'll select between you know the upper the lower and upper 16 right
+
+00:45:32.080 --> 00:45:42.960
+ right um and then if you wanted to do you know a 64k or or something bigger you know you just need
+
+00:45:42.960 --> 00:45:49.000
+ a bigger you know more switches more switches just like the one you have with your value
+
+00:45:49.000 --> 00:45:54.480
+ cartridge there yeah you know you just kind of have to make sure that the banks are the same on
+
+00:45:54.480 --> 00:46:00.860
+ on the different programs oh right of course yes they all have to sit in the same spot
+
+00:46:00.860 --> 00:46:12.420
+ or put a 2068 between the two and then you know do some on-the-fly translation
+
+00:46:12.420 --> 00:46:18.020
+ well you could you could probably hook a decoder chip but you know use the decoder chip because
+
+00:46:18.020 --> 00:46:24.000
+ you get eight outputs out of it right so on 138 you do anyway and then you could hook that to
+
+00:46:24.000 --> 00:46:29.040
+ you know three dip switches there's your you know your eight possible things and that would that
+
+00:46:29.040 --> 00:46:34.160
+ would that would go to the proper you know set up the proper addressing yeah so that you could
+
+00:46:34.160 --> 00:46:40.880
+ fill that eprom one eprom up and then you're you're kind of manually selecting the uh the higher
+
+00:46:40.880 --> 00:46:45.540
+ address lines right so that it would pick whichever one you had well by the next meeting
+
+00:46:45.540 --> 00:46:49.240
+ you'll have that ready for us carl is that is that what you're saying i don't know about that
+
+00:46:49.240 --> 00:46:58.480
+ maybe maybe uh i don't know david's got a better workflow for oh this is too bad i've got these
+
+00:46:58.480 --> 00:47:07.960
+ i've got these crazy little um rotaries rotary switches and they go they go to 10 but they've
+
+00:47:07.960 --> 00:47:14.880
+ only got uh six pins so if one is common that leaves you with five and two to the power of five
+
+00:47:14.880 --> 00:47:19.800
+ it's probably some of those are some of those are like bcd yeah exactly or
+
+00:47:19.800 --> 00:47:24.360
+ or something right i'll have to put it on a circuit board and see what it does
+
+00:47:24.360 --> 00:47:27.840
+ you got any other to go to 11 no
+
+00:47:27.840 --> 00:47:32.960
+ wait wait this one this one goes to 11
+
+00:47:32.960 --> 00:47:37.760
+ we're gonna make it one louder but you know
+
+00:47:37.760 --> 00:47:42.940
+ but that might be interesting that way you could put a bunch of
+
+00:47:42.940 --> 00:47:45.440
+ games on one cartridge right
+
+00:47:45.440 --> 00:47:47.000
+ that was just not that
+
+00:47:47.000 --> 00:47:49.080
+ there's a lot of games to begin with
+
+00:47:49.080 --> 00:47:50.720
+ on cartridge to be you know but
+
+00:47:50.720 --> 00:47:53.000
+ oh there's Hubert and Popeye
+
+00:47:53.000 --> 00:47:53.800
+ and
+
+00:47:53.800 --> 00:47:56.960
+ Star Wars one
+
+00:47:56.960 --> 00:47:58.960
+ you know
+
+00:47:58.960 --> 00:48:00.180
+ the multiple
+
+00:48:00.180 --> 00:48:03.100
+ Horace's
+
+00:48:03.100 --> 00:48:04.980
+ and multiple
+
+00:48:04.980 --> 00:48:06.360
+ horses what do you mean by that
+
+00:48:06.360 --> 00:48:09.120
+ they made like three or four
+
+00:48:09.120 --> 00:48:10.900
+ of those games Horace goes skiing
+
+00:48:10.900 --> 00:48:11.420
+ Horace
+
+00:48:11.420 --> 00:48:20.760
+ oh horus yeah yeah yeah horus goes home horus home alone i do remember uh reading in retro
+
+00:48:20.760 --> 00:48:26.020
+ gaming magazine a few years ago that for that little scion um lap not laptop but like palm
+
+00:48:26.020 --> 00:48:30.460
+ top that came out in the 90s um that they made a horus game for that and like a few years ago
+
+00:48:30.460 --> 00:48:34.600
+ they ported it to the spectrum which is kind of interesting do you guys know what i'm talking
+
+00:48:34.600 --> 00:48:40.760
+ about by the scion like little yeah the organizers series three or series five i don't know what
+
+00:48:40.760 --> 00:48:44.860
+ it's called but it's like it's a little it's about this big i think yeah it's like a calculator it
+
+00:48:44.860 --> 00:48:50.780
+ looks like a calculator yeah that was a series three three and five and yeah yeah i don't know
+
+00:48:50.780 --> 00:48:55.840
+ if they were ever released in america i don't think so they did release the series three in
+
+00:48:55.840 --> 00:49:00.720
+ the series five these were clamshell pdas yeah that's what it looks like in the picture
+
+00:49:00.720 --> 00:49:09.920
+ i knew a guy you know i was in ohio that had one um symbiose i think was the operating system that
+
+00:49:09.920 --> 00:49:15.340
+ was on it that then went on to do other things yeah that's right you know i've been seeing some
+
+00:49:15.340 --> 00:49:20.660
+ things pop up on my youtube that some guys recreating that that scion um i guess he's
+
+00:49:20.660 --> 00:49:26.040
+ using new hardware so kind of like maybe with similar things just doing with the with his
+
+00:49:26.040 --> 00:49:33.280
+ hardware and emulating the 2068 huh crazy yeah he's got like think he's up to like i don't know
+
+00:49:33.280 --> 00:49:38.600
+ 13 or 14 you know parts in the series so
+
+00:49:38.600 --> 00:49:46.460
+ this is a youtube video that you can watch or what yeah yeah he talks about yeah i haven't really
+
+00:49:46.460 --> 00:49:51.300
+ watched them because i'm not you know that interested i mean i i do remember those from
+
+00:49:51.300 --> 00:49:56.140
+ back in the day i don't know anybody that had one but i think they did sell them here um
+
+00:49:56.140 --> 00:50:02.360
+ but it's just like you know you just had to know that's what you wanted you know and or you were
+
+00:50:02.360 --> 00:50:07.800
+ interested in that kind of thing to really know where to buy them from they weren't terribly cheap
+
+00:50:07.800 --> 00:50:14.460
+ um hp made a similar pocket computer but for lack of better terminology it was another
+
+00:50:14.460 --> 00:50:22.360
+ carm shell atari made the pc pocket yeah which was i mean these were four or five six hundred
+
+00:50:22.360 --> 00:50:27.600
+ dollars years ago they weren't yeah they weren't cheap yeah i had the atari one the little yeah
+
+00:50:27.600 --> 00:50:31.340
+ their little pocket computer and then i had you talking about the portfolio is that what you're
+
+00:50:31.340 --> 00:50:39.340
+ yeah basically i did the same thing yeah uh and then i had the uh you know uh the hp the 200 lx
+
+00:50:39.340 --> 00:50:47.480
+ which was their dos based little palm top they called it a palm top pc yeah um one of the
+
+00:50:47.480 --> 00:50:59.060
+ one of the timex folks went on i think it was a guy named bill skirm went on to scion after timex
+
+00:50:59.060 --> 00:51:05.340
+ folded and but that was the the early scion devices like you know the calculator looking ones
+
+00:51:05.340 --> 00:51:13.180
+ with one line of lcd i don't think those ever made to the u.s but i know they're fairly common in
+
+00:51:13.180 --> 00:51:23.200
+ britain yeah well they made a lot of software too you know they made a lot of pretty good software
+
+00:51:23.200 --> 00:51:28.380
+ actually too and from what i recall that was some some pretty high class software that they made for
+
+00:51:28.380 --> 00:51:32.220
+ the timex i think because they didn't they make like view calc and i was gonna say yeah i think
+
+00:51:32.220 --> 00:51:39.580
+ they did view and uh view 3d or the one where you could you know the demos like the cup you know
+
+00:51:39.580 --> 00:51:44.860
+ the wine glass it moves around on the screen and everything i think scion made that and yeah yeah
+
+00:51:44.860 --> 00:51:51.660
+ they made the four major programs for the ql yeah oh yeah because archive and easel abacus archive
+
+00:51:51.660 --> 00:51:59.960
+ easel and what am i doing amicus okay quill that was yeah yeah yeah yeah i still use quill to this
+
+00:51:59.960 --> 00:52:07.880
+ day really i was looking for a i wanted a word processor at a black background yeah all the ones
+
+00:52:07.880 --> 00:52:12.480
+ i tried to use for different platforms wouldn't work that well but they didn't have great black
+
+00:52:12.480 --> 00:52:17.500
+ black black you know everything's white background just too rough on the eyes so i said bag it i'll
+
+00:52:17.500 --> 00:52:23.380
+ just basically throw on an emulator on my little netbook and run quill uh you can there's another
+
+00:52:23.380 --> 00:52:30.180
+ program that will convert from quill to rtf rtf into open office i'm good so what do you got against
+
+00:52:30.180 --> 00:52:42.440
+ wordstar uh no black background trust me wordstar on cpm was black background oh okay i use workspar
+
+00:52:42.440 --> 00:52:51.240
+ back in the day yeah i i don't know i think i might prefer quill over word star so tim i have
+
+00:52:51.240 --> 00:52:59.960
+ a question you run ql on an emulator so you can use a water processor yeah that that is absolutely
+
+00:52:59.960 --> 00:53:05.820
+ the coolest thing i've heard all day i have a little um eight uh asus netbook they use on my
+
+00:53:05.820 --> 00:53:11.360
+ semi my cinema recliner i have my little netbook on a piece of wood so i have a surface for my mouse
+
+00:53:11.360 --> 00:53:21.960
+ uh and then i run uh smsq emulator uh which is actually a smsq emulator not a true q dos
+
+00:53:21.960 --> 00:53:28.080
+ emulator fire that up far and i just start actually start exchange which is all four
+
+00:53:28.080 --> 00:53:34.540
+ programs put into one and then just do all my word processing i save it locally i save it instead of
+
+00:53:34.540 --> 00:53:42.780
+ inside a q excel win file i save it to the to the file system of the linux netbook and then uh run
+
+00:53:42.780 --> 00:53:48.620
+ um uh jeff wicks wrote the program that right converts from uh from dot doc for you know the
+
+00:53:48.620 --> 00:53:55.740
+ quill format to rtf which is unusable about anything and then i'll typically copy it to my
+
+00:53:55.740 --> 00:54:01.740
+ desktop by going through my nas box nice so just copies it from an ad you know you know they got
+
+00:54:01.740 --> 00:54:06.620
+ chromebooks now even windows now but you know the thing with dark modes you know i mean you know
+
+00:54:06.620 --> 00:54:13.980
+ yeah yeah browser has dark mode now and i use it on my word yeah but word processor i mean i tried
+
+00:54:13.980 --> 00:54:19.260
+ to open up open office in dark mode it doesn't really work very well it just sort of thanks it
+
+00:54:19.900 --> 00:54:25.100
+ so i really like having dark mode word processors tim you you have the advantage too if someone
+
+00:54:25.100 --> 00:54:29.740
+ decides they break into your file system what are they going to be able to get nothing they're going
+
+00:54:29.740 --> 00:54:38.500
+ gonna be like what is this what is this security yep security well i actually wrote something many
+
+00:54:38.500 --> 00:54:47.360
+ years ago called complex ascii rotation whereas with most most computers if you seed the random
+
+00:54:47.360 --> 00:54:52.740
+ number generator with a certain value the next value is predictable meaning if you get the next
+
+00:54:52.740 --> 00:54:57.420
+ value and then a month later you do the exact same thing with the exact same scene then the next few
+
+00:54:57.420 --> 00:55:03.920
+ values can be the same so basically you can take a text file rotate each character by a certain
+
+00:55:03.920 --> 00:55:09.560
+ amount by the random number it looks like garbage but then you run through the program again with
+
+00:55:09.560 --> 00:55:16.760
+ the same starting uh seed and it'll then untranslate it because you know what the
+
+00:55:16.760 --> 00:55:22.160
+ random value is you undo it so oh it's too bad david solly signed off because that's one of his
+
+00:55:22.160 --> 00:55:28.620
+ topics is uh is encryption so i want to know tim the the piece of wood that you have it on that
+
+00:55:28.620 --> 00:55:36.400
+ solves the rompac wobble problem no i'm talking about my netbook not my zx although i did solve
+
+00:55:36.400 --> 00:55:45.660
+ the zx81 rompac wobble with pegboard uh-huh and duct tape nice i duct taped the the zx81 plus the
+
+00:55:45.660 --> 00:55:52.680
+ memory onto a board and that way it solved the problem yeah i also have the other problem of
+
+00:55:52.680 --> 00:55:58.540
+ you guys ever have the uh shag carpet problem with your x81 where you set on the shag carpet
+
+00:55:58.540 --> 00:56:03.900
+ and then suddenly after five minutes it disappears and you're like what's going on you're like oh
+
+00:56:03.900 --> 00:56:08.720
+ the heat thing is underneath i'm putting on shag carpet oh that's probably not a good idea
+
+00:56:08.720 --> 00:56:14.620
+ i learned that early on when i first got it yeah one of the first things i learned was how to
+
+00:56:14.620 --> 00:56:20.080
+ replaced the heat sink on the um on the computer and actually would desolder the
+
+00:56:20.080 --> 00:56:27.260
+ desolder the the regulator and mounted it on a much larger heat sink the other one i found was
+
+00:56:27.260 --> 00:56:34.060
+ i had a um a cassette player built into my stereo you wanted to record from the t from the radio you
+
+00:56:34.060 --> 00:56:39.740
+ hit the record button right when i went to the zx81 i got one of those little uh portable units
+
+00:56:39.740 --> 00:56:45.960
+ the typical desk unit right well you push record there and you can hear things being recorded later
+
+00:56:45.960 --> 00:56:51.580
+ but it didn't actually record loud enough you had to push play record so my first time is trying to
+
+00:56:51.580 --> 00:56:57.740
+ save the x81 programs i'm like i can hear it why are you going to load play record that's all i
+
+00:56:57.740 --> 00:57:05.200
+ have to just read the manual kind of getting back to just stewart's keyboard thing for the spectrum
+
+00:57:05.200 --> 00:57:11.980
+ one at least i know they make them with lights yes right because i think rw rwap or whatever
+
+00:57:11.980 --> 00:57:16.840
+ over there they make the overlays you know the keyboard rubbers that are transparent
+
+00:57:16.840 --> 00:57:24.860
+ right so these led lights shine through them so you can get uh you know some very interesting
+
+00:57:24.860 --> 00:57:30.380
+ looking spectrums with all the lights and uh you know all that kind of thing i don't think they
+
+00:57:30.380 --> 00:57:36.620
+ you know that i kind of was looking at that for the 1500 but the overlay i think is a little you
+
+00:57:36.620 --> 00:57:43.260
+ know obviously different right it's not a it's not a spectrum it's a ts 1000 really right with
+
+00:57:43.260 --> 00:57:49.840
+ so the overlays on that particular rubber piece you know are unique to the 1500 right so you
+
+00:57:49.840 --> 00:57:56.800
+ couldn't just uh throw a a spectrum one in there and i don't know maybe i'm sure all the letters
+
+00:57:56.800 --> 00:58:03.020
+ probably line up right but i don't think the the uh the tokens will be right yeah that's correct
+
+00:58:03.020 --> 00:58:10.620
+ the the i mean the the the rubbery bit is exactly the same um there's a there's a guy
+
+00:58:10.620 --> 00:58:18.080
+ whose name escapes me right now who makes all those things and then um by delight carries some
+
+00:58:18.080 --> 00:58:24.260
+ of them yeah like to be nice it'd be nice if they made some 1500 ones that would be kind of cool
+
+00:58:24.260 --> 00:58:30.260
+ um but um the 1500 that's pretty rare machine am i right it seems like it
+
+00:58:30.860 --> 00:58:37.940
+ uh there's three on ebay right now yeah i don't know if it's particularly rare but um
+
+00:58:37.940 --> 00:58:44.800
+ it's rare in the sense that it's the only machine that's kind of cobbled together with spectrum
+
+00:58:44.800 --> 00:58:51.980
+ parts right and it's other than the spectrum well the spectrum they made they made millions of those
+
+00:58:51.980 --> 00:58:58.940
+ right but you know the the 1500 has a unique um you know the the metal piece that goes you know
+
+00:58:58.940 --> 00:59:04.680
+ because of the tokens and everything so it has to have a unique metal cover that goes over the
+
+00:59:04.680 --> 00:59:10.620
+ keyboard key you know the chiclet keys and then the actual chiclet key late the the rubber itself
+
+00:59:10.620 --> 00:59:15.160
+ you know the silk screening on that's totally different well not totally different but you know
+
+00:59:15.160 --> 00:59:20.780
+ mostly different but um and then like i said they made some like i said that are kind of
+
+00:59:20.780 --> 00:59:28.460
+ transparent now yeah okay there's stewart showing the keyboard and then you you're on mute stewart
+
+00:59:28.460 --> 00:59:37.640
+ so if you're talking i've got my 1500 in the garage should i go get it yeah yeah go get it
+
+00:59:37.640 --> 00:59:46.380
+ yeah how many were that were made of the 1500 i'd say i don't know how many but 1500 that's
+
+00:59:46.380 --> 00:59:55.580
+ got its name well i know i know there's two motherboard revisions right for that so they
+
+00:59:55.580 --> 01:00:02.620
+ must have made you know enough of them to make you know probably i don't know four or five thousand
+
+01:00:02.620 --> 01:00:08.400
+ maybe who knows now on the timing on the timing of that that that came out at the same time as
+
+01:00:08.400 --> 01:00:14.640
+ the 2068 or before the 2068 it came out before it did come out before it yeah it came out in the
+
+01:00:14.640 --> 01:00:22.200
+ summer basically of 83 and it was really a flop i mean yeah they didn't really sell you would think
+
+01:00:22.200 --> 01:00:26.620
+ that many of them but i don't know what that many of them really you know well they had 10 000
+
+01:00:26.620 --> 01:00:33.960
+ they'd cut the 1000 down to like you know 39 yeah and they brought the 1500 out at 79
+
+01:00:33.960 --> 01:00:40.200
+ dollars and it's like you know for i mean granted it had the 16k it had the you know the squishy
+
+01:00:40.200 --> 01:00:48.680
+ keyboard but you know it was too late yeah it was too late there it is there it is in all its glory
+
+01:00:48.680 --> 01:00:53.220
+ ah he's missing the label yep i of course i couldn't get the label when i found this one
+
+01:00:53.220 --> 01:00:57.660
+ years ago oh you know what i can help you out there
+
+01:00:57.660 --> 01:01:04.940
+ where did i put those here we go actually i've actually got a sheet that's got timex sinclair
+
+01:01:04.940 --> 01:01:11.820
+ you know i've got every uh in a word file or something but you know it's got 2020 2010 2030
+
+01:01:11.820 --> 01:01:15.800
+ 20 i mean things that never existed you want me to cut one of these off and send it to you there
+
+01:01:15.800 --> 01:01:21.560
+ you go i'm fine i don't worry about it okay you guys ought to recognize this one right oh there
+
+01:01:21.560 --> 01:01:30.400
+ you go um so when i bought this one it was sitting on top of an apple 3 at a computer show
+
+01:01:30.400 --> 01:01:36.000
+ oh wow eyes lit up yeah this guy goes oh he's gonna buy the apple 3
+
+01:01:36.000 --> 01:01:43.740
+ i sort of did it wasn't what i was looking at these like and i think this one had uh has a
+
+01:01:43.740 --> 01:01:53.360
+ zx81 uh rom in it rom and it had an overlay of the zx81 so i went to my one box and let's see
+
+01:01:53.360 --> 01:02:05.240
+ nice oh nice so it's a plus yeah cool very cool that's that from a guy in virginia
+
+01:02:05.240 --> 01:02:07.620
+ of course there's also
+
+01:02:07.620 --> 01:02:16.920
+ hey oh where did you get that what what is that everything i've got is at least 25
+
+01:02:16.920 --> 01:02:26.020
+ been like 20 to 25 years ago this is the pc 8300 the hong kong special yeah yeah so there was a
+
+01:02:26.020 --> 01:02:33.460
+ there was a company that that you know ripped off the 1000 roughly um and and that came out
+
+01:02:33.460 --> 01:02:40.160
+ with a gazillion different names like the futura and the unit lambda yeah the lambda 8300 was was
+
+01:02:40.160 --> 01:02:49.440
+ one of them um and this little sinclair calculator yep it's the programmable calculator
+
+01:02:49.440 --> 01:02:53.480
+ yeah wow nice the guy in england owe me some money so he sent that
+
+01:02:53.480 --> 01:03:05.280
+ so he's gonna break his legs oh you got a tv wow the sinclair tv yeah wow that's pretty rare
+
+01:03:05.280 --> 01:03:11.980
+ and that's the large screen version that's a true crt right yeah they made the microvision
+
+01:03:11.980 --> 01:03:19.620
+ which was the the long one regular crt that um what's his name for the football player
+
+01:03:19.620 --> 01:03:28.360
+ oh uh terry bradshaw actually advertised okay that's the sideways screen uh
+
+01:03:28.360 --> 01:03:33.960
+ the microvision has straight on crt yeah the one you just showed us was the sideways right
+
+01:03:33.960 --> 01:03:41.080
+ yes where basically the beam comes along yeah it's pushed into the into the phosphor
+
+01:03:41.080 --> 01:03:45.840
+ on a regular tv you're looking at the other side of the phosphor where the beams hit
+
+01:03:45.840 --> 01:03:50.540
+ this side you're actually looking at the phosphor and there's a magnifying lens right
+
+01:03:50.540 --> 01:03:57.000
+ across here to make it a little bit bigger it takes a funny it takes a funny battery if it's
+
+01:03:57.000 --> 01:04:04.760
+ in here and of course it's analog so um it's not gonna work i guess i couldn't hook up it does take
+
+01:04:04.760 --> 01:04:12.520
+ ac adapter and yeah it does have ac and hit earphone so i could like hook up a you know a
+
+01:04:12.520 --> 01:04:20.580
+ computer to it tim is that a polo pulse battery that it takes it is i want to say it might it's
+
+01:04:20.580 --> 01:04:29.700
+ a flat battery pack yeah it was a battery um polaroid made a battery for their uh one of their
+
+01:04:29.700 --> 01:04:35.160
+ cameras it could be something like that it could be called a pulse battery yeah they might want to
+
+01:04:35.160 --> 01:04:41.640
+ check the caps in that thing especially in a high voltage they may not be too uh too happy i'm not
+
+01:04:41.640 --> 01:04:49.140
+ gonna fire it up yeah add to my collection somewhere i've got the x1 button radio that
+
+01:04:49.140 --> 01:04:56.240
+ fits in your ear oh wow wow i know sony obviously with the watchman right they kind of
+
+01:04:56.240 --> 01:05:02.680
+ continued on with that that train of thought with the sideways crt hitting a curved piece
+
+01:05:02.680 --> 01:05:08.900
+ of phosphor yeah they came out with a bunch of sony watchman's right that were little nl tvs
+
+01:05:08.900 --> 01:05:13.800
+ i have a question about that radio like you're saying the radio fits in your ear
+
+01:05:13.800 --> 01:05:21.780
+ the whole radio yeah look up the x1 x dash one sinclair x dash one radio button i'll trust you
+
+01:05:21.780 --> 01:05:27.720
+ i trust you and you can tell me anything apparently i'm like oh okay it's got a wire
+
+01:05:27.720 --> 01:05:32.220
+ that hangs down this year antenna and it's got like a single button click to advance to the next
+
+01:05:32.220 --> 01:05:39.100
+ station oh you know iowa iowa had you know headphone stereos like that that had radios
+
+01:05:39.100 --> 01:05:43.600
+ built into the headphone you know so that yeah you could you didn't weren't carrying around
+
+01:05:43.600 --> 01:05:49.760
+ anything it was all part of the headset itself and i'm sure other companies didn't do but yeah
+
+01:05:49.760 --> 01:05:53.120
+ yeah i bought that years ago when it first came out wasn't terribly expensive
+
+01:05:53.120 --> 01:06:00.540
+ i think i know what boxes in but it's the bottom of about five others yeah yeah you need a sinclair
+
+01:06:00.540 --> 01:06:07.900
+ c5 scooter then you'll be i wouldn't mind getting one they are a bit pricey i only know of a few
+
+01:06:07.900 --> 01:06:14.720
+ that made it into the u.s yeah uh who would someone someone bought one in the u.s the guy
+
+01:06:14.720 --> 01:06:27.380
+ had one pardon the guy from time designs had one yes i think yeah uh um david letterman contacted
+
+01:06:27.380 --> 01:06:33.840
+ somebody in the u.s said i want one for my show they sold it to him so letterman i think was on
+
+01:06:33.840 --> 01:06:42.060
+ cbs at the time or nbc but the corporation bought it and there is an 80s tv show where some kid has
+
+01:06:42.060 --> 01:06:47.060
+ it and he's running it around the set as part of the tv shows yeah so he's a new thing he's working
+
+01:06:47.060 --> 01:06:52.100
+ on but it was actually just a c5 they basically got it and said oh hey we got this in the in the
+
+01:06:52.100 --> 01:06:58.080
+ back let's reuse that on the set so there's a few that made it to the u.s not many but they're still
+
+01:06:58.080 --> 01:07:03.760
+ kind of price a couple thousand i think yeah no dave jones has one because recently he did a
+
+01:07:03.760 --> 01:07:09.420
+ youtube video on it taking it apart and seeing what was inside of it is he oh man is he in the
+
+01:07:09.420 --> 01:07:17.720
+ u.s or outside uh he's in australia okay yeah besides lead acid batteries yeah well he shows
+
+01:07:17.720 --> 01:07:22.280
+ how the cabling was in the brakes because he takes it apart right because he's trying to
+
+01:07:22.280 --> 01:07:26.960
+ refurbish it and uh it's you know as he always likes to say a lot of it is pretty how you do
+
+01:07:26.960 --> 01:07:33.420
+ how you doing i was put together from a vacuum cleaner i think yeah something like that it was
+
+01:07:33.420 --> 01:07:39.800
+ my understanding it was uh you know pretty pretty i think it was a washing machine if i recall
+
+01:07:39.800 --> 01:07:47.900
+ something like that yeah just an off-the-shelf motor i mean yeah he he runs the eev blog but
+
+01:07:47.900 --> 01:07:54.980
+ yeah he's he's had a couple you know episodes on the on his c5 and just look at the wiki site it
+
+01:07:54.980 --> 01:08:05.400
+ was it's a washing machine motor okay well wait a minute uh uh that reminds me that that there was
+
+01:08:05.400 --> 01:08:10.880
+ an appliance manufacturer involved in that and that would explain it yeah it's like a company
+
+01:08:10.880 --> 01:08:17.800
+ that made washing machines was somehow one of his investors in terms of bringing it to the united
+
+01:08:17.800 --> 01:08:23.660
+ states i don't think they ever sold them in the u.s i know i would have i would have heard it because
+
+01:08:23.660 --> 01:08:27.340
+ I've kept an eye on everything Sinclair-wise since 1981, so.
+
+01:08:30.400 --> 01:08:32.520
+ Well, yeah, once Timex moved in,
+
+01:08:32.580 --> 01:08:38.180
+ I think Sinclair kind of moved out from his USA stuff.
+
+01:08:38.680 --> 01:08:39.840
+ Except for the QL,
+
+01:08:39.920 --> 01:08:42.720
+ because Timex was out of the market by then,
+
+01:08:43.360 --> 01:08:46.020
+ so they re-established Sinclair in the U.S.,
+
+01:08:46.020 --> 01:08:47.100
+ tried to sell the QL,
+
+01:08:47.100 --> 01:08:52.560
+ and then A-plus response bought all the surplus QLs once Amstrad,
+
+01:08:53.000 --> 01:08:59.140
+ because amstead didn't get the u.s rights i think and then a plus response in new hampshire
+
+01:08:59.140 --> 01:09:04.940
+ whatever it was bought whatever sinclair had left of the usqls because it used to be like i don't
+
+01:09:04.940 --> 01:09:10.120
+ know where physically it was but one sinclair plaza or somewhere like that i think that was
+
+01:09:10.120 --> 01:09:18.640
+ was that where it was yeah but it was actually you know sinclair one sinclair you know that was the
+
+01:09:18.640 --> 01:09:25.020
+ address right i think in my first i think my first or second e-zine i talked about the ql in
+
+01:09:25.020 --> 01:09:30.340
+ the u.s i think i have it documented along with a picture of the location or something yeah but
+
+01:09:30.340 --> 01:09:36.580
+ it was sinclair plaza i think one sinclair plaza and i was like wow that's that was back when uh
+
+01:09:36.580 --> 01:09:42.200
+ an address meant something you know hey they got their own you know plaza man i think initially
+
+01:09:42.200 --> 01:09:48.040
+ they were in boston and then later they were in new hampshire you know sort of may know more about
+
+01:09:48.040 --> 01:09:54.340
+ that he that was probably but more his time time right now that's pre-stuart oh is it really yeah
+
+01:09:54.340 --> 01:09:59.160
+ yeah because they were doing the zx31 you started in 83
+
+01:09:59.160 --> 01:10:05.800
+ yeah okay yeah that would be yeah because i know they were doing the kits the kits and the
+
+01:10:05.800 --> 01:10:14.900
+ built pre-built here yeah yeah yeah before timex really you know got their hands into things
+
+01:10:14.900 --> 01:10:24.120
+ so tim you you read the story about uh you must have read the story about american express because
+
+01:10:24.120 --> 01:10:30.720
+ you mentioned it in the zx zine did did you actually ever see an american express the
+
+01:10:30.720 --> 01:10:37.600
+ american express campaign no um no one that i knew of uh had any american express think back
+
+01:10:37.600 --> 01:10:38.780
+ in those days it was fairly
+
+01:10:38.780 --> 01:10:43.440
+ I remember somebody
+
+01:10:43.440 --> 01:10:45.640
+ giving me a copy of Syntax
+
+01:10:45.640 --> 01:10:47.600
+ Z8 from the Harvard group out of
+
+01:10:47.600 --> 01:10:49.760
+ Boston like one of the first
+
+01:10:49.760 --> 01:10:51.540
+ newsletters
+
+01:10:51.540 --> 01:10:53.680
+ that did the ZX81 I also got a copy
+
+01:10:53.680 --> 01:10:55.080
+ of
+
+01:10:55.080 --> 01:10:56.940
+ Sync magazine
+
+01:10:56.940 --> 01:10:59.280
+ that was a spinoff from computer
+
+01:10:59.280 --> 01:11:00.420
+ created computing
+
+01:11:00.420 --> 01:11:03.540
+ David All
+
+01:11:03.540 --> 01:11:05.440
+ is pretty active on
+
+01:11:05.440 --> 01:11:06.560
+ Facebook
+
+01:11:06.560 --> 01:11:12.840
+ book he's still around okay yeah he's still around exactly you know you you see him pop up it's like
+
+01:11:12.840 --> 01:11:17.400
+ oh my god that's you know that's mr creative computing and he did a couple of those books
+
+01:11:17.400 --> 01:11:23.860
+ on basic yeah i got the 101 and then the more one i'm not going to read through those all the time
+
+01:11:23.860 --> 01:11:29.680
+ yeah that was my first reading they're actually pretty good to look at um like uh since i go
+
+01:11:29.680 --> 01:11:33.940
+ through the history of the astrocade and stuff i realized that a lot of the programs reports from
+
+01:11:33.940 --> 01:11:39.480
+ those books and so like i can kind of trace the history of some of the basic programming that was
+
+01:11:39.480 --> 01:11:45.060
+ done in the late 70s on the astrocade because of those books that's kind of kind of neat oh that's
+
+01:11:45.060 --> 01:11:52.040
+ cool yeah that's cool sync magazine was the one that that was a lifeblood of zebra when we were
+
+01:11:52.040 --> 01:12:00.280
+ in uh in the timex market we had full page ads in sync magazine every month and uh yeah i remember
+
+01:12:00.280 --> 01:12:08.920
+ doing them with like a dot matrix printer at at double scale and taking the copy down the block
+
+01:12:08.920 --> 01:12:14.540
+ to where there was a local newspaper and they had a camera that could shoot a big and they would
+
+01:12:14.540 --> 01:12:20.300
+ accurately shoot it down and i'd send it down send them the artwork so wouldn't they think
+
+01:12:20.300 --> 01:12:24.900
+ it looked like decent resolution it looked like decent resolution without going to a type set
+
+01:12:24.900 --> 01:12:31.760
+ which they got in the block but was expensive yeah i used to like sync magazine because of the
+
+01:12:31.760 --> 01:12:37.640
+ the art all the covers i don't know who's drawing all those pictures but man those were those were
+
+01:12:37.640 --> 01:12:46.760
+ some awesome awesome pieces of art man yeah our own version of the bite magazine art similar yes
+
+01:12:46.760 --> 01:12:53.980
+ exactly right but but bite magazine was as big as a yellow the yellow pages you know oh man that
+
+01:12:53.980 --> 01:12:59.420
+ was good that thing was crazy big that was awesome never as big as computer shopper was
+
+01:12:59.420 --> 01:13:10.620
+ oh yeah that magazine was awesome yeah i built a lot of pcs using those ads in that magazine i
+
+01:13:10.620 --> 01:13:16.800
+ still have a few around somewhere i kept them just just for uh uh you know sentimental state
+
+01:13:16.800 --> 01:13:22.100
+ because yeah they're freaking you know inch and a half two inches thick some of those talking sink
+
+01:13:22.100 --> 01:13:31.060
+ yeah yeah yeah the art I mean all the yeah was great on all those though just one thing to look
+
+01:13:31.060 --> 01:13:35.280
+ forward to but uh you know that was a really good magazine I'm really disappointed that you know
+
+01:13:35.280 --> 01:13:41.320
+ pretty much all of them just pretty much when Timex called it quits they just stopped you know
+
+01:13:41.320 --> 01:13:45.920
+ I could see you know maybe a couple of them continuing on just because you know I mean the
+
+01:13:45.920 --> 01:13:51.500
+ support was still there and it actually got better right as as time went on for for a little while
+
+01:13:51.500 --> 01:13:57.940
+ there anyway and yeah but we just had no you know mainstream magazine what do you mean it got better
+
+01:13:57.940 --> 01:14:03.160
+ the support got better from what do you mean by that from who well you know the the community got
+
+01:14:03.160 --> 01:14:08.240
+ together because we were orphaned right and so i mean like the support and everything for the
+
+01:14:08.240 --> 01:14:14.660
+ machines you know rose up you know i mean at times wasn't making anymore but um you know the support
+
+01:14:14.660 --> 01:14:21.340
+ and the community wise really in my opinion kind of rose up uh for i'd probably say at least at
+
+01:14:21.340 --> 01:14:25.900
+ least five years after they they'd gone you know i need probably more after that but i think by the
+
+01:14:25.900 --> 01:14:31.220
+ probably by the early 90s i think everything was pretty much really starting to die out for that
+
+01:14:31.220 --> 01:14:36.460
+ i mean there were some hardcore people still supporting it but um i think for the there's
+
+01:14:36.460 --> 01:14:42.440
+ some hardcore people in this group who are still supporting it so it hasn't really died out if you
+
+01:14:42.440 --> 01:14:48.760
+ go look at the software that was available uh i mean timex died they went away and then later you
+
+01:14:48.760 --> 01:14:53.460
+ had pixel print which was a desktop publishing program he had uh i mean who was it did that
+
+01:14:53.460 --> 01:15:00.660
+ was it lemke or somebody yeah print he did a bunch of font programs the software was actually
+
+01:15:00.660 --> 01:15:12.240
+ better than it grew yeah it really got better so tim um lemke mentions in in one of the issues of
+
+01:15:12.240 --> 01:15:19.220
+ like time designs or something that you know he finally bought a disk system and and when he when
+
+01:15:19.220 --> 01:15:26.080
+ he says finally bought a disk system this is like very late in his development of uh of pixel print
+
+01:15:26.080 --> 01:15:31.800
+ and he talks about how you know all the versions prior to that were written using a cassette
+
+01:15:31.800 --> 01:15:34.640
+ that's a bit odd but yeah yeah
+
+01:15:34.640 --> 01:15:43.800
+ so he wrote this you know this decent desktop publishing program for the the 2068
+
+01:15:43.800 --> 01:15:50.440
+ using cassette well that that makes me wonder what there must have been i guess like on the
+
+01:15:50.440 --> 01:15:55.000
+ commoner 64 on the ataris and stuff people would write their own like um improvements for the
+
+01:15:55.000 --> 01:16:00.420
+ cassette uh output and input so they could like double the speed or quadruple the speed or
+
+01:16:00.420 --> 01:16:05.800
+ whatever did they have something like that on the i don't think so they have the the the winky board
+
+01:16:05.800 --> 01:16:12.140
+ which was so the zx1 and others others were known for being if your volume wasn't quite right you
+
+01:16:12.140 --> 01:16:17.580
+ couldn't load or save so the winky board was in between the two and if you got the volume quite
+
+01:16:17.580 --> 01:16:22.160
+ right the little green light a red light would go on saying good and then you could get there you
+
+01:16:22.160 --> 01:16:28.120
+ know help you guarantee you're going to get good saves or so um i learned by watching the screen
+
+01:16:28.120 --> 01:16:35.360
+ because when you did a save on the zx81 it showed up on the screen i knew exactly roughly where to
+
+01:16:35.360 --> 01:16:42.320
+ put the volume to get a good solid save so i do like start a save stop it go back and then do
+
+01:16:42.320 --> 01:16:48.040
+ actual save once i had the volume set then i left the volume alone yeah so uh on this basic here by
+
+01:16:48.040 --> 01:16:51.860
+ the way is this backwards to you guys or it's backwards to me is it correct to you it's fine
+
+01:16:51.860 --> 01:16:56.620
+ okay that's nice then um there's a little there's a little red led here and that does the same
+
+01:16:56.620 --> 01:17:01.380
+ function so when this is glowing red you know that the volume is set properly and so when you're
+
+01:17:01.380 --> 01:17:09.720
+ saving um you'll and loading actually you'll know so yeah very cool well i know for me once i got
+
+01:17:09.720 --> 01:17:15.760
+ to 2020 man that thing that thing was pretty rock solid to be honest with you oh yeah yeah
+
+01:17:15.760 --> 01:17:20.620
+ the tonics well i don't like i said we talked about it before who made that sampo or
+
+01:17:20.620 --> 01:17:23.060
+ somebody, but anyway, that thing
+
+01:17:23.060 --> 01:17:24.580
+ was pretty solid.
+
+01:17:28.780 --> 01:17:30.340
+ So, to your point,
+
+01:17:32.640 --> 01:17:32.840
+ Carl,
+
+01:17:33.560 --> 01:17:34.760
+ Timex Sinclair user
+
+01:17:34.760 --> 01:17:36.160
+ also gave up,
+
+01:17:37.140 --> 01:17:39.080
+ well, they sort of gave up a little bit
+
+01:17:39.080 --> 01:17:39.480
+ earlier.
+
+01:17:40.940 --> 01:17:42.880
+ I thought they gave up at the same time.
+
+01:17:42.980 --> 01:17:44.940
+ I thought Sinc and Timex Sinclair user ended
+
+01:17:44.940 --> 01:17:47.040
+ about the same time within like a month or two
+
+01:17:47.040 --> 01:17:48.440
+ of each other. Yeah, yeah.
+
+01:17:48.700 --> 01:17:49.020
+ Well,
+
+01:17:49.020 --> 01:17:54.040
+ well timex sinclair user was late to the was later to the game
+
+01:17:54.040 --> 01:18:00.340
+ they were sort of foundering at the end there yeah and i think they were kind of coming from
+
+01:18:00.340 --> 01:18:05.580
+ britain i think they're they their primary it was publishing was in britain oh was it
+
+01:18:05.580 --> 01:18:16.020
+ americanized version of of um of sinclair user and so uh and the the if you look at who did the
+
+01:18:16.020 --> 01:18:24.940
+ publishing you'll see some gladstone names okay okay and so it's you know it's the same guy
+
+01:18:24.940 --> 01:18:33.020
+ folks who did gladstone electronics yeah okay yeah those are pretty good magazines too from what i
+
+01:18:33.020 --> 01:18:38.700
+ you know i you know well that's all you had back in the day was was magazines right we didn't have
+
+01:18:38.700 --> 01:18:43.760
+ the internet or anything like that or books and magazines the time is the user came across a
+
+01:18:43.760 --> 01:18:50.640
+ more childish aimed at a younger audience yes yeah think sometimes again i was but yeah that
+
+01:18:50.640 --> 01:18:57.000
+ but then you know i was you know 14 at the time so i mean it was i mean i i understand there was
+
+01:18:57.000 --> 01:19:03.680
+ we were children tim we were we were you know the younger audience you're making me feel old guys i
+
+01:19:03.680 --> 01:19:12.880
+ was in my 30s when that thing came out oh my god you gotta be i was in college okay well you know
+
+01:19:12.880 --> 01:19:21.660
+ I mean, even though I was in high school, I could even tell then that, yeah, that seemed like some of those articles are made for, like, you know, grade school kids, right?
+
+01:19:21.740 --> 01:19:23.700
+ You know, younger kids.
+
+01:19:23.780 --> 01:19:24.560
+ But, yeah, you're right.
+
+01:19:24.560 --> 01:19:32.000
+ And where SYNC Magazine was much more, you know, there's some technical articles in there, you know, hardware articles and things like that.
+
+01:19:32.040 --> 01:19:33.260
+ That was a really good magazine.
+
+01:19:33.660 --> 01:19:36.260
+ And I think there was maybe one or two more.
+
+01:19:36.460 --> 01:19:37.060
+ I can't remember.
+
+01:19:37.500 --> 01:19:42.640
+ But in terms of Timex, was that it?
+
+01:19:42.880 --> 01:19:50.680
+ yeah well you had a syntax the one newsletter from new england and a few others but for glossy
+
+01:19:50.680 --> 01:19:58.260
+ those are the only two magazines okay okay right now the other ones like computer shopper microtimes
+
+01:19:58.260 --> 01:20:03.540
+ computer currents may have glossed over a little bit of the other home computers
+
+01:20:03.540 --> 01:20:10.820
+ a little bit but not much yeah because i know there was some coverage of the timex stuff you
+
+01:20:10.820 --> 01:20:14.840
+ know once in a while when they came out with something like in popular electronics or radio
+
+01:20:14.840 --> 01:20:20.680
+ electronics um you know but yeah you're they weren't covering timex you know day in and day
+
+01:20:20.680 --> 01:20:25.600
+ out that was just kind of a oh here's well i remember um do you guys remember a magazine called
+
+01:20:25.600 --> 01:20:31.200
+ um family computing yep oh yeah so that one i i think they used to well i know they would take
+
+01:20:31.200 --> 01:20:36.280
+ like one main main program say it was written for the commodore 64 or whatever and then they
+
+01:20:36.280 --> 01:20:41.360
+ would have like i don't remember if they did it for 2068 but i i think they did it for some time
+
+01:20:41.360 --> 01:20:45.820
+ x machines then they would tell you what program numbers to change or whatever to make it match or
+
+01:20:45.820 --> 01:20:50.220
+ or make it run on your computer you know what i'm talking about yeah occasionally compute would do
+
+01:20:50.220 --> 01:20:58.200
+ that too yeah who would magazine would sometimes say okay this is okay but once the the 1000 hit
+
+01:20:58.200 --> 01:21:02.920
+ the market hit the market it started talking about it then when the market died for the 1000
+
+01:21:02.920 --> 01:21:09.340
+ uh and they were down to ten dollars a piece compute just dropped them completely yeah yeah
+
+01:21:09.340 --> 01:21:16.760
+ and plus there was a sinclair you know because here we had a a store here called um uh page one
+
+01:21:16.760 --> 01:21:22.480
+ bookstand books bookstore and they actually had some of the british magazines that you could buy
+
+01:21:22.480 --> 01:21:27.880
+ here you know in albuquerque at the time so you know like your computer i think it was your sinclair
+
+01:21:27.880 --> 01:21:33.120
+ i would get and there's you know there's there's like five or six magazines right over there that
+
+01:21:33.120 --> 01:21:38.040
+ they had for the sinclair obviously because it was so popular but you know those magazines too
+
+01:21:38.040 --> 01:21:43.980
+ were were you know a good three quarters of an inch thick they weren't skinny little magazines
+
+01:21:43.980 --> 01:21:52.060
+ they were huge we had sense electronics here in san francisco oh that's where i bought my ql but
+
+01:21:52.060 --> 01:21:59.100
+ they also bought some zx monthlies from them too and they also carried other newsletters i bought
+
+01:21:59.100 --> 01:22:04.560
+ about a ts horizon for them at one point i would go over there okay it was a bit of a drive it's
+
+01:22:04.560 --> 01:22:10.100
+ about 40 miles near the san francisco wow i go over there occasionally uh as in the sunset distance
+
+01:22:10.100 --> 01:22:16.120
+ the parking wasn't too bad i think once or twice i went out on bart and then muni rail to get out
+
+01:22:16.120 --> 01:22:21.520
+ there public transit and then so i didn't go off all that often but i remember definitely buying my
+
+01:22:21.520 --> 01:22:28.500
+ ql there yeah they they were uh they were a vendor for a long time
+
+01:22:28.500 --> 01:22:36.700
+ it was nice to have them because i remember so on my ql i had a one copy of quill one you know
+
+01:22:36.700 --> 01:22:42.800
+ micro drive it died in the middle of working on a paper for college so i called the guy i said hey
+
+01:22:42.800 --> 01:22:46.980
+ uh do you have anybody in the east bay that might have a spare copy goes oh there's this guy robert
+
+01:22:46.980 --> 01:22:52.600
+ fingerly and he moved like a mile from my house but above tim's oh he's got a spare one here you
+
+01:22:52.600 --> 01:22:59.800
+ go he was the guy that did uh concept 3d the uh 3d uh graphics program for the 2l that had a sail
+
+01:22:59.800 --> 01:23:07.100
+ plane on the front cover he also did some uh stuff for the zx81 too yeah he did a bunch of things
+
+01:23:07.100 --> 01:23:11.560
+ i'm trying to remember what i'll find it yeah i never i unfortunately never got into you know i
+
+01:23:11.560 --> 01:23:17.600
+ remember seeing like the z88 right the laptop one and uh and the ql but i unfortunately never you
+
+01:23:17.600 --> 01:23:23.880
+ know i was i got out of high school and got a real job and i didn't have a lot of i didn't have a lot
+
+01:23:23.880 --> 01:23:28.940
+ of time for the you know those things so i never got one you know i never got a ql in the garage
+
+01:23:28.940 --> 01:23:36.940
+ oh see you know i'd probably like to get one of them one of these days but you know it's uh i like
+
+01:23:36.940 --> 01:23:42.160
+ like i have all the time in the world right now the ql that came out in like uh 85 or something
+
+01:23:42.160 --> 01:23:48.680
+ when did that come out came out 84 as a copyright date hit us market in 85 i bought mine at 86 when
+
+01:23:48.680 --> 01:23:53.780
+ the price dropped okay because so by then the st was out then in the amiga but of course it was
+
+01:23:53.780 --> 01:23:59.280
+ much cheaper well i remember what i liked about the ql is for 300 you've got a system with two
+
+01:23:59.280 --> 01:24:06.800
+ drives whereas you had a commoner 128 or some of the others it cost you a lot more for the
+
+01:24:06.800 --> 01:24:10.480
+ disk drive so even though there are micro drives it's still functioning like a disk drive for me
+
+01:24:10.480 --> 01:24:16.140
+ i could do all the other things i need to do you know it's two drives so it worked eventually went
+
+01:24:16.140 --> 01:24:21.840
+ to floppies but uh and then i got the ql vision monitor and the printer at the same time and those
+
+01:24:21.840 --> 01:24:25.540
+ are work those are great the ql vision monitor lasted for years if i'm not still working with
+
+01:24:25.540 --> 01:24:32.940
+ somebody else and the printer was pretty good uh near letter quality printer so reliable were
+
+01:24:32.940 --> 01:24:38.940
+ the micro drives for all of the work that you were doing say again jeff how reliable were the
+
+01:24:38.940 --> 01:24:45.440
+ micro drives because i heard that they would eat tapes i don't think i had a really much except for
+
+01:24:45.440 --> 01:24:50.960
+ the quill going bad i only have much of a problem uh the nice thing about the usqls they were built
+
+01:24:50.960 --> 01:24:57.120
+ from samsung in korea and they were pretty rock solid the ones from emi thorn in the uk were
+
+01:24:57.120 --> 01:25:03.220
+ shaky a bit i had a lot of problems with them but the one that i had survived an auto accident it
+
+01:25:03.220 --> 01:25:08.660
+ was in the passenger seat when i hit a redwood tree and slid down an embankment and it fired up
+
+01:25:08.660 --> 01:25:13.620
+ just fine same with the vision the monitor is my trunk i didn't survive the car crash well how did
+
+01:25:13.620 --> 01:25:22.340
+ you do in the accident apparently he survived as well i tell people don't hit a redwood tree
+
+01:25:22.340 --> 01:25:29.640
+ they're too big they won't move probably a four or five foot across tree so it was right next to
+
+01:25:29.640 --> 01:25:34.480
+ the roadway too so i kind of slid a bit it was wet i hit it and then went down the embankment i
+
+01:25:34.480 --> 01:25:40.040
+ went oh kind of spun the car then i went and i ended up going backwards into a fallen redwood
+
+01:25:40.040 --> 01:25:48.580
+ tree and then the car onto its side so i had to lift the the door up to get out you know if you
+
+01:25:48.580 --> 01:25:52.440
+ ever write this story down you need to title it something like the ql saved my life or something
+
+01:25:52.440 --> 01:25:58.900
+ like that i guess it was just along for the ride but it survived it yeah the monitor had a dent in
+
+01:25:58.900 --> 01:26:03.900
+ it and so did the ql it had another it also had both of them had dents of some sort but they worked
+
+01:26:03.900 --> 01:26:11.940
+ fine i could care less about the car i was at the computer yeah yeah but really put because inside
+
+01:26:11.940 --> 01:26:15.620
+ the micro there's only not much you know there's the rubber wheel right and then there's just the
+
+01:26:15.620 --> 01:26:22.420
+ tape head uh the caps and roller the felt you're right the felt's what really over time starts to
+
+01:26:22.420 --> 01:26:26.100
+ go bad right that's like in the cassette tape right in fact
+
+01:26:26.100 --> 01:26:33.100
+ second just like eight track tapes yes and cassettes cassette tape same thing the little
+
+01:26:33.100 --> 01:26:36.040
+ felt that's on the bottom of the tape yeah that pushes it to the head
+
+01:26:36.040 --> 01:26:43.280
+ that's a that's an endless loop like a like an eight track right like an eight track right
+
+01:26:43.280 --> 01:26:49.200
+ exactly let me turn it well turn it this way a bit get a better light on it
+
+01:26:49.200 --> 01:26:55.440
+ yeah that's what it looks like things are so small yeah the nice thing is it goes into
+
+01:26:55.440 --> 01:27:01.360
+ a hard metal cartridge of the size of a matchbox oh nice put this in your pocket
+
+01:27:01.360 --> 01:27:06.520
+ or your pants pocket with keys or whatever you're not going to have any problem just don't use a
+
+01:27:06.520 --> 01:27:12.420
+ magnet near it but it's you know indestructible almost and you can just throw that in the wash
+
+01:27:12.420 --> 01:27:22.700
+ right and came in a wall like this and then yeah with the four yeah yeah the four drives in there
+
+01:27:22.700 --> 01:27:28.660
+ or the tapes yeah these are the this is the original four this is the well did he give me
+
+01:27:28.660 --> 01:27:31.540
+ did he give me i don't think he gave me all four i think he just let me borrow one
+
+01:27:31.540 --> 01:27:36.460
+ so he's probably close to my original so and then you can get oh where's the other one
+
+01:27:36.460 --> 01:27:41.200
+ nope you could also get these that are just basically blank nothing printed on the front
+
+01:27:41.200 --> 01:27:48.960
+ that were your that were called wallets they were store four yeah that's crazy that's crazy
+
+01:27:48.960 --> 01:27:54.720
+ because i know in the sinclair i mean for the spectrum you know because i've i've
+
+01:27:54.720 --> 01:28:00.100
+ you know adam saw a few of them when i brought over the box but i saw his collection he brought
+
+01:28:00.100 --> 01:28:08.220
+ it over like it yeah i probably have about five or six at least six micro drives like i said some
+
+01:28:08.220 --> 01:28:13.200
+ of them i'm you know filing the thing so i can paint them silver blah blah blah yeah um but you
+
+01:28:13.200 --> 01:28:19.080
+ know then there's a guy that um there's a guy i can't remember his name but i it's called the v
+
+01:28:19.080 --> 01:28:26.560
+ drive um yeah yeah and it uses a it fits into a micro drive case actually he sells the cases which
+
+01:28:26.560 --> 01:28:31.640
+ are kind of cool i don't know if he sells them but somebody somebody mass produced uh you know
+
+01:28:31.640 --> 01:28:37.820
+ injection molded micro drive cases so you can get the you know a new one uh and then this thing
+
+01:28:37.820 --> 01:28:44.140
+ fits inside of it and it where the slot for the you know the cartridge goes you the sd card goes
+
+01:28:44.140 --> 01:28:48.720
+ in there so it reads it like an sd you know it uses the micro drive interface and everything
+
+01:28:48.720 --> 01:28:55.020
+ but you use sd cards instead of micro drives i think he makes that for both the the spectrum
+
+01:28:55.020 --> 01:29:01.840
+ ql right yeah he makes the ql yeah and and for the and for the spectrum yeah i think so i have
+
+01:29:01.840 --> 01:29:07.600
+ one of those what's that i think tj may have one of the v drives because he wanted to be
+
+01:29:07.600 --> 01:29:13.620
+ pure ql you know didn't want to do any emulators one just original hardware so when he got his ql
+
+01:29:13.620 --> 01:29:16.800
+ he just started playing around with micro drives and then i think he might have gotten a v drive
+
+01:29:16.800 --> 01:29:21.260
+ yeah i definitely have one of the v drives i haven't put it together anything yet but you
+
+01:29:21.260 --> 01:29:26.480
+ know i have all the you know i have it so it will be you know it should work but it's all
+
+01:29:26.480 --> 01:29:32.240
+ solid state and everything but that's just yeah there's also marcel kilgus who did qpc2 and all
+
+01:29:32.240 --> 01:29:39.500
+ emulator you know did do a something similar also he's out of germany so marcel did first
+
+01:29:39.500 --> 01:29:45.420
+ did qpc which was the dos based ql emulator or smsqe emulator then you're the one for windows
+
+01:29:45.420 --> 01:29:52.960
+ and he also helps maintain uh smsqe with a couple other guys so yeah because i think the one that
+
+01:29:52.960 --> 01:29:58.400
+ that guy makes you know that replaces your ql your drives in your ql you know the ones that
+
+01:29:58.400 --> 01:30:03.980
+ are built into the ql so now you have just little sd card slots instead of the cartridges which is
+
+01:30:03.980 --> 01:30:08.080
+ kind of cool so i have a question that's it's going to kind of sound ignorant because i don't
+
+01:30:08.080 --> 01:30:12.600
+ know much about these timex systems but the ql doesn't use any of the same peripherals right i
+
+01:30:12.600 --> 01:30:17.680
+ mean it's as as the spectrum right it's totally 100 different i mean obviously i know it's 68 000
+
+01:30:17.680 --> 01:30:23.660
+ based but i mean the only thing used similar was the micro drives but but they were like not
+
+01:30:23.660 --> 01:30:28.820
+ compatible with each other right different format but the same physical one could be
+
+01:30:28.820 --> 01:30:34.180
+ same physical one could be formatted in one or the other right not compatible format other than that
+
+01:30:34.180 --> 01:30:39.880
+ yeah totally different uh but one thing i think was a little used that was nice about the ql was
+
+01:30:39.880 --> 01:30:46.760
+ the built-in networking yes where from the get-go you could sit down and put up three qls network
+
+01:30:46.760 --> 01:30:52.740
+ them together have single floppy connected to one all three could access the floppy well too bad
+
+01:30:52.740 --> 01:31:00.060
+ too bad networking never caught on i think the spectrum did that too right the interface one has
+
+01:31:00.060 --> 01:31:06.000
+ the little uh little rs32 yeah the little well i don't know if it's rs2 maybe but it just uses
+
+01:31:06.000 --> 01:31:13.520
+ a rick tim or ring tim yeah ring tip slim that's right you know cable yeah and it just it's like
+
+01:31:13.520 --> 01:31:18.300
+ an earphone cable and it just plugs in to each interface one should i get the interface one out
+
+01:31:18.300 --> 01:31:27.060
+ garage no i have one too you have an interface too no just the one no interface too there was a
+
+01:31:27.060 --> 01:31:34.700
+ guy i think i got these from uh verne smith years ago he was a ql guy back in the back in the uh dc
+
+01:31:34.700 --> 01:31:40.980
+ i think he dumped a whole bunch of stuff onto me so wow so i got things i remember i was playing
+
+01:31:40.980 --> 01:31:45.260
+ with the spectrums because i was still in dc and doing the tv to channel 30 you know and playing
+
+01:31:45.260 --> 01:31:52.840
+ i think i got it from him but he had he had an interface one so he also ran the ql emulator on
+
+01:31:52.840 --> 01:31:57.140
+ the atari st uh and then use the st for the desktop publishing to do the newsletter
+
+01:31:57.140 --> 01:32:05.820
+ was that for cats yes okay and i actually used a sun three for doing the newsletter
+
+01:32:05.820 --> 01:32:15.600
+ well partially i used it for doing the headline stuff i would i had a sun three at work
+
+01:32:15.600 --> 01:32:22.460
+ running a program called alice by applix dust it was a office automation package i would do the
+
+01:32:22.460 --> 01:32:29.940
+ headlines and then uh print it out and then take it home yeah it was sun o'west sun o'west 3.5
+
+01:32:29.940 --> 01:32:37.620
+ we first got it i think it stayed on 3.5 too yeah i have a question if people don't mind me
+
+01:32:37.620 --> 01:32:41.860
+ bringing this to the group um i'm going to show you guys a i don't know if you can see this book
+
+01:32:41.860 --> 01:32:48.020
+ it's archived on the internet but i was hoping um because i've been wanting to check out some
+
+01:32:48.020 --> 01:32:52.160
+ of the video art that's in here and i was hoping maybe one of you could give me a lead to maybe
+
+01:32:52.160 --> 01:32:58.800
+ if there's a collection for this book on tape or on tape you know or disc or somewhere where i
+
+01:32:58.800 --> 01:33:05.520
+ have to because you know the programs programs are not short you know and um it's just an evening
+
+01:33:05.520 --> 01:33:11.600
+ it's like it's like 30 minutes worth it okay i'll send this to you all right and you get going on
+
+01:33:11.600 --> 01:33:16.000
+ this right away okay we'll break it up between the group you get started first next month someone else
+
+01:33:16.000 --> 01:33:22.400
+ gets a turn well don't type it directly into the sinclair i mean to the sinclair type it on a
+
+01:33:22.400 --> 01:33:29.200
+ a desktop running through uh zx well the point is i don't want to type i'm hoping like someone
+
+01:33:29.200 --> 01:33:33.180
+ typed this in in the 80s or maybe they even had a tape that was released with it i don't see that
+
+01:33:33.180 --> 01:33:38.920
+ i don't think so i doubt it most that scene is for tape type ins as magazines i don't know try
+
+01:33:38.920 --> 01:33:44.020
+ ocr yeah maybe i've tried ocr for that kind of thing before not for the this system but
+
+01:33:44.020 --> 01:33:54.680
+ it's not very successful on a desktop use zx make bet vas to convert from ascii to tap file
+
+01:33:54.680 --> 01:34:00.420
+ and then you can just transfer the top file to your your 2068 that way you still have it in a
+
+01:34:00.420 --> 01:34:04.720
+ nice digital format yeah format initially well if i'm going to go through the trouble of typing
+
+01:34:04.720 --> 01:34:08.340
+ this it's getting typed in on real hardware because hell i've never typed in an actual
+
+01:34:08.340 --> 01:34:12.780
+ program except for like little snippets of code you know it's faster to type it in on the real
+
+01:34:12.780 --> 01:34:15.140
+ hardware well once you learn all the keys are maybe
+
+01:34:15.140 --> 01:34:25.880
+ yeah you don't have to actually type out print yeah right just press it once as much as you guys
+
+01:34:25.880 --> 01:34:32.400
+ complained about the zx81 keyboard it wasn't designed for for typing like normal right learn
+
+01:34:32.400 --> 01:34:38.160
+ that you would swipe because you would you would hit above the key go hit the key itself and come
+
+01:34:38.160 --> 01:34:44.140
+ back out and then you would feel the depression so instead of typing you were swiping across the
+
+01:34:44.140 --> 01:34:49.420
+ keyboard and i actually got fairly quick at it by just doing again swiping across the key
+
+01:34:49.420 --> 01:34:54.400
+ instead of actually calluses too that would help you play the guitar at the same time
+
+01:34:54.400 --> 01:35:02.260
+ and then you had to memorize where things are you can almost touch type because you knew where
+
+01:35:02.260 --> 01:35:07.860
+ every single keyword was shift that shift whatever yes yeah and you know you know because
+
+01:35:07.860 --> 01:35:14.220
+ tim actually sent me a you know his uh or his old pc4 but you know i was looking at these my little
+
+01:35:14.220 --> 01:35:18.860
+ pocket computers here and i'm like you know this is probably why i didn't really bother or really
+
+01:35:18.860 --> 01:35:23.820
+ didn't bother me too much that they had the tokens because you know on on this on these you know they
+
+01:35:23.820 --> 01:35:31.300
+ have print and beep and go to and you know return and they're all on here but you know you have to
+
+01:35:31.300 --> 01:35:37.560
+ hit like a shift key to get it to happen right whereas the timex was more context sensitive right
+
+01:35:37.560 --> 01:35:42.800
+ it kind of knew what you know you had to be in the keyword mode right when it first starts up so
+
+01:35:42.800 --> 01:35:47.920
+ it's looking for a keyword unless you type a lump a number but anyway i was like wow these maybe
+
+01:35:47.920 --> 01:35:52.560
+ that's kind of why it didn't bother me because these little pocket computers they have you know
+
+01:35:52.560 --> 01:36:00.900
+ all these tokenized uh you know commands for basic on the keys themselves so but these you could type
+
+01:36:00.900 --> 01:36:06.580
+ them out in addition to type it you know just hitting the token but it's just kind of strange
+
+01:36:06.580 --> 01:36:10.340
+ You know, I was like looking at these like, well, you know, that's probably why it didn't bother me too much.
+
+01:36:10.400 --> 01:36:13.820
+ I just kind of figured that's how a lot of the machines were back then.
+
+01:36:13.820 --> 01:36:19.200
+ Because, I mean, most of these pocket computers are like that, you know, at least the Casio ones, the Sharp ones.
+
+01:36:19.340 --> 01:36:21.000
+ I don't know if they have that on there.
+
+01:36:21.080 --> 01:36:26.200
+ Yeah, I don't think the Sharp, I've got the TRS-80 version and it doesn't look like it does that.
+
+01:36:26.540 --> 01:36:28.580
+ Yeah, I don't have any fun things to pull out here.
+
+01:36:28.660 --> 01:36:30.100
+ Everyone's pulling out these products.
+
+01:36:30.460 --> 01:36:31.660
+ Here's an Asterkid thing.
+
+01:36:31.740 --> 01:36:32.440
+ That's all I've got.
+
+01:36:33.180 --> 01:36:36.180
+ I keep seeing, I keep seeing Keith pulling out things like, you know,
+
+01:36:36.180 --> 01:36:39.160
+ he's looking through old printouts and, you know,
+
+01:36:39.160 --> 01:36:45.780
+ yeah, this is the, for me, this is the original PC one, right.
+
+01:36:45.900 --> 01:36:48.420
+ You see how the screen on it gets black. And then, like I said,
+
+01:36:48.420 --> 01:36:52.900
+ some guy reverse engineered the, the, the, the key, the screen.
+
+01:36:53.080 --> 01:36:56.800
+ So he had it manufactured anyway. So I need to replace that, but yeah,
+
+01:36:56.800 --> 01:37:00.700
+ this is the original, well, this is the sharp version, the PC 12, 11,
+
+01:37:00.700 --> 01:37:05.660
+ but this is the same thing as the radio shack the original one but they're they just called it the
+
+01:37:05.660 --> 01:37:10.620
+ pocket computer back then yeah yeah depending which year you had it's either sure yeah once
+
+01:37:10.620 --> 01:37:15.380
+ it came yeah once but yeah looking at the keys on this it just has like symbols you know like
+
+01:37:15.380 --> 01:37:21.340
+ this you know dollar sign print you know parentheses there's no key you know there's no
+
+01:37:21.340 --> 01:37:27.200
+ tokenized um basic thing so i think for the sharps you're right they probably didn't do that
+
+01:37:27.200 --> 01:37:32.900
+ but the casios certainly did there's i've got you know probably five or six casios and they all have
+
+01:37:32.900 --> 01:37:39.400
+ those uh you know tokenized basic commands on their keys i'm pretty sure sinclair was the one
+
+01:37:39.400 --> 01:37:45.680
+ that invented that with his x80 that particular concept came from it could be yeah and i'm not
+
+01:37:45.680 --> 01:37:50.700
+ sure the casio kind of you know maybe the concept i mean not to bring up the astrocade again but it
+
+01:37:50.700 --> 01:37:56.480
+ was used in 78 on the astrocade in january was it you had the way the keywords were built into the
+
+01:37:56.480 --> 01:38:01.680
+ keyboard yeah and the basic on the astrocade that came out in uh january of well the system
+
+01:38:01.680 --> 01:38:06.180
+ came out in january of 78 and the basic came out that year and never seen an astrocade so i can't
+
+01:38:06.180 --> 01:38:11.880
+ i got i got one after my zx81 it's a it's a calculator keyboard yeah it was never meant to
+
+01:38:11.880 --> 01:38:15.600
+ have basic it was but they put it out there because they never came out with the like the
+
+01:38:15.600 --> 01:38:19.800
+ key the actual keyboard which they promised and so they kind of like in the television world where
+
+01:38:19.800 --> 01:38:25.020
+ they came out with some crappy keyboard yeah rather than what they had promised this is what
+
+01:38:25.020 --> 01:38:29.500
+ that happened on the astrocade adam you you every once in a while ask about you know
+
+01:38:29.500 --> 01:38:38.120
+ real world applications of yes of these things and keith sent me um some stuff that he did
+
+01:38:38.120 --> 01:38:52.200
+ with um with with some plots some very slow to plot plots um that he did back in the what early
+
+01:38:52.200 --> 01:39:00.360
+ 80s keith uh yeah i started with a timex 1000 in 83 but switched to the 2000 when i got it
+
+01:39:01.880 --> 01:39:08.920
+ and can you you want to talk a little bit about that because it was to generate uh horse power
+
+01:39:08.920 --> 01:39:14.440
+ curves for the operators in the compression station i worked at they were unhappy with the
+
+01:39:14.440 --> 01:39:19.800
+ curves because they were inaccurate for their pumping uh we pumped natural gas into storage out
+
+01:39:19.800 --> 01:39:26.600
+ during the summertime and pump gas out of storage in the wintertime. And the horsepower curves we
+
+01:39:26.600 --> 01:39:34.120
+ had were very poor and proved they were very poor by horsepower analyzers. And just using the
+
+01:39:34.120 --> 01:39:40.680
+ mathematics, I calculated what the horsepower should be. But we didn't have a computer to
+
+01:39:40.680 --> 01:39:45.960
+ hand out for everybody to use. And just like I said, it was in the early 80s. And the operators
+
+01:39:45.960 --> 01:39:50.840
+ were unexperienced and not experienced with the computers at all it was my hobby at the time
+
+01:39:52.680 --> 01:39:59.160
+ my boss encouraged me to do it so i i figured out a way to plot the horse car on paper
+
+01:39:59.960 --> 01:40:04.840
+ and generate it and gave it to the operators and they were happy with it
+
+01:40:07.480 --> 01:40:12.280
+ and it took you forever to make the plots uh yeah for 40 curves it took four days
+
+01:40:15.960 --> 01:40:18.020
+ You know, we would put up with it back then.
+
+01:40:20.180 --> 01:40:21.120
+ My wife wouldn't.
+
+01:40:22.480 --> 01:40:22.940
+ That's right.
+
+01:40:23.060 --> 01:40:25.020
+ You were running it off on a dot matrix, right?
+
+01:40:26.520 --> 01:40:29.500
+ Yeah, and I set it up at home in my bedroom
+
+01:40:29.500 --> 01:40:31.200
+ just so I could, every time they'd start printing,
+
+01:40:31.280 --> 01:40:32.880
+ I'd get up to see if it was printing correctly,
+
+01:40:33.020 --> 01:40:34.360
+ and she said, that's got to stop.
+
+01:40:34.740 --> 01:40:36.140
+ So I ended up getting it to work
+
+01:40:36.140 --> 01:40:38.420
+ and let it run for four days,
+
+01:40:38.540 --> 01:40:39.780
+ print out all 40 curves.
+
+01:40:40.620 --> 01:40:40.940
+ Wow.
+
+01:40:42.760 --> 01:40:43.900
+ I'm sure that went over well.
+
+01:40:43.900 --> 01:40:50.940
+ in that email that uh i put in a loop or a counter for loop coming loop that the program
+
+01:40:50.940 --> 01:40:58.900
+ is making it over 170 000 loops wow wow yeah that would have taken days do you have any of
+
+01:40:58.900 --> 01:41:05.640
+ those printouts available to show anybody or are they 40 years gone i i i uh forwarded two of them
+
+01:41:05.640 --> 01:41:12.840
+ to uh david but one of them was an early version of it that was actually one we used in the last
+
+01:41:12.840 --> 01:41:16.360
+ the one that I sent to you with the multiple horseback curves on it.
+
+01:41:16.420 --> 01:41:19.860
+ That one was one I was experimenting with and never finished it completely.
+
+01:41:20.120 --> 01:41:23.120
+ But yeah, all the rest of them I left with the company.
+
+01:41:23.300 --> 01:41:28.980
+ And I probably have some on disc in the basement, but I'm not sure where I'd find them.
+
+01:41:30.100 --> 01:41:34.180
+ Yeah, so Adam, the PDF that he sent me, I'm going to upload to the site.
+
+01:41:34.180 --> 01:41:37.900
+ And I'll send, make sure you get, you know, get a link to that.
+
+01:41:38.000 --> 01:41:38.620
+ It's really cool.
+
+01:41:39.060 --> 01:41:48.640
+ I mean, he threw the whole thing up and the plots are, you know, they have that characteristic Timex font look to them.
+
+01:41:51.120 --> 01:41:55.000
+ It's a six-page typewritten listing of the program.
+
+01:41:55.540 --> 01:41:56.200
+ Oh, my God.
+
+01:41:56.200 --> 01:42:04.280
+ I only get this out just to tell Adam that, hey, I typed in six pages of that programming for a couple pages.
+
+01:42:04.440 --> 01:42:04.780
+ It's nothing.
+
+01:42:06.260 --> 01:42:07.400
+ Come on over.
+
+01:42:07.500 --> 01:42:08.200
+ You can type with me.
+
+01:42:08.280 --> 01:42:13.240
+ can have a typing party adam will give you his address you just send it to him and he'll retype
+
+01:42:13.240 --> 01:42:21.480
+ it for you it wasn't fun on the the checklist keyboard i'll say that but i like this keyboard
+
+01:42:21.480 --> 01:42:28.200
+ i don't know if you can see it out but yeah oh wow keyboard that's right i forgot you were the
+
+01:42:28.200 --> 01:42:33.000
+ you're the auric keyboard did you get that at radio shack yeah when they were surplus yeah
+
+01:42:33.640 --> 01:42:41.240
+ that was cool and if you use jack delhaney's uh keyword program you can type them in like you
+
+01:42:41.240 --> 01:42:46.040
+ normally would on any computer just type in the keyword but it might take you longer to do it
+
+01:42:46.040 --> 01:42:53.000
+ without the uh without the regular chicken board but you got you you know your uh commands you can
+
+01:42:53.000 --> 01:43:00.680
+ type it in yeah yeah yeah jack tahini was a member of the uh peninsula user group here in the bay
+
+01:43:00.680 --> 01:43:04.360
+ area i remember meaning when i went to go meet that group he was one of the members there
+
+01:43:04.360 --> 01:43:12.020
+ so i only met him one time but boy he sent me a lot of information and we communicated quite a
+
+01:43:12.020 --> 01:43:20.400
+ bit either by phone or by mail and apparently his like main occupation was making wooden toys
+
+01:43:20.400 --> 01:43:25.520
+ like it was the merry toy yeah he's the merry toy maker yeah yeah for years i think he moved to
+
+01:43:25.520 --> 01:43:30.260
+ somewhere else outside the bay area and continued that for a number of years i do believe he's
+
+01:43:30.260 --> 01:43:35.300
+ passed away now yeah he retired to Georgia and then okay I thought something in the interview
+
+01:43:35.300 --> 01:43:44.160
+ I saw some stuff on him there yeah yeah yeah he would bring the toys to the uh to the just to
+
+01:43:44.160 --> 01:43:50.160
+ show off what he did at the uh user group meetings but he would go to local uh flea markets and
+
+01:43:50.160 --> 01:43:55.520
+ boutique fairs things like that and sell his toys I had a question Tim did he always wear
+
+01:43:55.520 --> 01:44:01.940
+ plaid flannel shirts blue jeans and work boots well hang on just a sec i'm going to show you a
+
+01:44:01.940 --> 01:44:12.120
+ picture i think he always did he always had that beard too yep yeah there you go yep yeah this so
+
+01:44:12.120 --> 01:44:19.580
+ he you know moved to georgia and this this woman wrote a blog post uh about him and yeah so there's
+
+01:44:19.580 --> 01:44:25.380
+ there he is with with her two kids and i think oh yeah here's another picture of him
+
+01:44:25.520 --> 01:44:29.060
+ but the as you said the plaid
+
+01:44:29.060 --> 01:44:31.380
+ yep
+
+01:44:31.380 --> 01:44:38.320
+ uh when i saw it was just a red flannel uh red flannel shirt but uh he looked like a
+
+01:44:38.320 --> 01:44:44.120
+ a woodsman that's what he looked like well maybe he changed his color palette when he moved to
+
+01:44:44.120 --> 01:44:51.420
+ georgia and while keith is talking keith would you you attended the dayton show at one point
+
+01:44:51.420 --> 01:44:56.080
+ didn't you i've been to the dayton show that's one in florida i've been the one in indianapolis
+
+01:44:56.080 --> 01:45:01.260
+ been the one in cincinnati been the one in washington dc one in cleveland that means you
+
+01:45:01.260 --> 01:45:06.300
+ were probably at my house at one point right yeah yeah okay because i would uh the dayton show i
+
+01:45:06.300 --> 01:45:11.160
+ about three or four years i would hold a barbecue at my house for all the attendants and claire
+
+01:45:11.160 --> 01:45:18.980
+ attendees i read that so i what happened was i went to one i was in dc drove the date and went
+
+01:45:18.980 --> 01:45:24.080
+ to one everyone goes to like the red roof inn or whatever it was to have dinner and they're at
+
+01:45:24.080 --> 01:45:28.340
+ three or four different tables you can't mingle once you're at one your table all you could talk
+
+01:45:28.340 --> 01:45:33.080
+ to you but i want to talk to him and so i said screw it next time and then when i live there
+
+01:45:33.080 --> 01:45:37.740
+ i'm just gonna invite people over i rented for eight bucks i rented a number of chairs
+
+01:45:37.740 --> 01:45:44.760
+ bought some burgers uh another guy locally donated a couple cases of soda and just had the event at
+
+01:45:44.760 --> 01:45:50.020
+ my house and then i could actually get the chance to meet everyone nice so there was there was a
+
+01:45:50.020 --> 01:45:58.040
+ method to my madness that's what i say when's when's the next one long drive for you guys
+
+01:45:58.040 --> 01:46:04.800
+ while you're in cali it's not too far in 1998 there was a west coast ql show
+
+01:46:04.800 --> 01:46:12.160
+ and it was all uh i mentioned marcel kilgus he's been here simon goodwin that name ring
+
+01:46:12.160 --> 01:46:19.500
+ yeah he was here stuart honeyball and uh stuart honeyball and who was the other guy
+
+01:46:19.500 --> 01:46:25.080
+ from miracle systems tony firstman i have a picture of myself and a couple of those guys
+
+01:46:25.080 --> 01:46:34.800
+ in my hot tub compromising positions what's the name of the guy that ran uh rmg is that the name
+
+01:46:34.800 --> 01:46:41.740
+ of the uh rod gallon of rmg yeah i never met him unfortunately he's from oregon i was in a motel
+
+01:46:41.740 --> 01:46:46.600
+ room was probably about 20 guys and i was showing some of my software and he was in the group i
+
+01:46:46.600 --> 01:46:50.420
+ didn't even know it was there and after the motor right left he came up to me and he wanted to sell
+
+01:46:50.420 --> 01:47:00.280
+ my program he would do that i mean they would find people here and there and sell it uh one of
+
+01:47:00.280 --> 01:47:05.420
+ my easings i mentioned there's one particular ql program that sold for thousands of dollars
+
+01:47:05.420 --> 01:47:12.340
+ it actually wasn't just a program you could buy the ql came with it it was a cad or cam or something
+
+01:47:12.340 --> 01:47:18.640
+ like that it was i think it drove a cc mill or something some guy must have as work wrote it for
+
+01:47:18.640 --> 01:47:22.720
+ some purpose and then tried to sell it i don't know how many copies but it was a couple grand
+
+01:47:22.720 --> 01:47:29.060
+ wow that's crazy that's that's similar to the way they sold the video toaster in the in the late
+
+01:47:29.060 --> 01:47:33.700
+ 90s um when the amiga came with it and they didn't even call it the amiga they it was just you got a
+
+01:47:33.700 --> 01:47:38.640
+ computer with the video toaster and it was you didn't have to know anything about the Amiga you
+
+01:47:38.640 --> 01:47:44.820
+ just used it for one one purpose and that was to do video so when I was at SGI there was a Japanese
+
+01:47:44.820 --> 01:47:52.780
+ manufacturer of some sort of hospital equipment that took an O2 SGI O2 desktop and just plunked
+
+01:47:52.780 --> 01:47:58.800
+ it inside their system hooked it all up and you had no idea there was an SGI desktop inside the
+
+01:47:58.800 --> 01:48:08.460
+ unit is totally encased it did some sort of uh x-ray or something or other crazy crazy
+
+01:48:08.460 --> 01:48:15.840
+ so uh we were talking about when we've gotten together recently well carl came over on friday
+
+01:48:15.840 --> 01:48:20.940
+ for a little while because uh he dropped off his rgb monitor with me since oh by the way i guess
+
+01:48:20.940 --> 01:48:24.600
+ uh have you guys did you guys get a chance to look at that little letter i typed out to the
+
+01:48:24.600 --> 01:48:29.720
+ community on the groups that i owe that was like a i took a picture of it and i typed it on my um
+
+01:48:29.720 --> 01:48:36.520
+ rgb monitor but it's or my hdmi monitor but if any of you guys get a chance to um pick up that
+
+01:48:36.520 --> 01:48:42.140
+ rgb mod it is it is fantastic i mean i cannot believe how good the software looks and it also
+
+01:48:42.140 --> 01:48:46.400
+ fixes that stupid problem that you get with composite which is when you have the two different
+
+01:48:46.400 --> 01:48:51.660
+ color not two different colors of gray or black but sort of there's supposed to be a black but
+
+01:48:51.660 --> 01:48:57.120
+ you don't get black you get like a gray you know what i'm talking about yeah the rgb fixes that
+
+01:48:57.120 --> 01:49:03.820
+ and it looks the bright black yeah it looks so good we uh we were playing a few games on rgb
+
+01:49:03.820 --> 01:49:09.840
+ next to the composite monitor and they just so nice it's like beautiful it's just so great what
+
+01:49:09.840 --> 01:49:16.020
+ really what really struck me was the color correction yeah right because you had like
+
+01:49:16.020 --> 01:49:22.640
+ yellow the hdmi monitor had yellow and your crt was like white it was like yeah it was kind of
+
+01:49:22.640 --> 01:49:33.080
+ yellow it's sort of it was yellow on the edges which is surprising because yeah no i was just
+
+01:49:33.080 --> 01:49:37.880
+ saying the fill was white and i'm like wow that's just and i of course the fringing you know with
+
+01:49:37.880 --> 01:49:42.020
+ the especially when you get like magenta and i think green or something some of these weird
+
+01:49:42.020 --> 01:49:46.000
+ colors would really fringe against each other yeah and of course you know you saw that a lot
+
+01:49:46.000 --> 01:49:53.280
+ and that's you know that's what i mentioned the uh the main clock crystal uh pot you know the the
+
+01:49:53.280 --> 01:49:58.140
+ you can adjust that to get the fringing to go really really fast and then it doesn't look so
+
+01:49:58.140 --> 01:50:02.840
+ bad you know i mean you can slow it down where it goes really slow but you know because those two
+
+01:50:02.840 --> 01:50:08.920
+ clock frequencies are different right the main clock for this for the scld and the cpu and then
+
+01:50:08.920 --> 01:50:17.460
+ the clock that the um the lm 1882 or whatever 1889 uses right there they're two separate clocks
+
+01:50:17.460 --> 01:50:22.060
+ so that's why you kind of get some of that fringing um you know it would be nice if they
+
+01:50:22.060 --> 01:50:27.320
+ would have derived that clock from the main clock right because then it would be locked together
+
+01:50:27.320 --> 01:50:35.660
+ yeah a little bit better but um uh in any case yeah i mean you're right the i had to get that
+
+01:50:35.660 --> 01:50:41.180
+ little board built that i got for the you know the ti 9940 you know i think dave you've got that too
+
+01:50:41.180 --> 01:50:48.940
+ but i got 50 of those yeah yeah i bought i bought six boards i think i had six boards made and then
+
+01:50:48.940 --> 01:50:53.500
+ i bought all the parts for six you know like so i could put six on the i even got the damn little
+
+01:50:53.500 --> 01:50:59.220
+ stencil right the solder mass stencil but anyway i got to put it together but then you know that
+
+01:50:59.220 --> 01:51:05.460
+ hopefully will bear some fruit because that takes the YPBPR, the video signal directly,
+
+01:51:05.600 --> 01:51:11.340
+ right? Which is what the SELD in the 2068 puts out directly, right? So then we should hopefully
+
+01:51:11.340 --> 01:51:17.860
+ be able to convert that into RGB and then you'll maintain the bright because it'll be getting it
+
+01:51:17.860 --> 01:51:22.780
+ right. From using the software that I've come across in the Timex, I mean, it seems to me like
+
+01:51:22.780 --> 01:51:26.860
+ stuff written for the Timex, hardly anything takes advantage of the extra colors. I mean,
+
+01:51:26.860 --> 01:51:34.840
+ am i wrong it's probably just not apparent i'm sure there's a lot of software out there that
+
+01:51:34.840 --> 01:51:39.440
+ does use it i mean i don't have a good example obviously but uh you know it was a feature of the
+
+01:51:39.440 --> 01:51:46.240
+ you know if you you had 16 colors right so i mean i'm sure there's things that took advantage of it
+
+01:51:46.240 --> 01:51:53.120
+ but um it's just at least on the timex side right we don't have we can't get that kind of digital
+
+01:51:53.120 --> 01:51:58.700
+ signal out of it and still maintain the the intensity bit yeah with rgb like i said the
+
+01:51:58.700 --> 01:52:04.380
+ portuguese ones that i have you know the portuguese pal or the scld they they did come out
+
+01:52:04.380 --> 01:52:10.720
+ with intensity in fact that's how they that goes into the video circuitry there to control the
+
+01:52:10.720 --> 01:52:15.800
+ brightness of the colors directly in the you know on the uh you know the video circuitry inside the
+
+01:52:15.800 --> 01:52:22.780
+ computer it actually uses that intensity bit to change the tank frequency or something like
+
+01:52:22.780 --> 01:52:28.200
+ that on the uh the LM1889 in there so when intensity is high you know changes the tank
+
+01:52:28.200 --> 01:52:32.560
+ frequency and when it's low it's a different tank frequency right and you get that's how it gets the
+
+01:52:32.560 --> 01:52:39.360
+ two different colors on the Portuguese ones right the you know but the Timex yeah it's all internal
+
+01:52:39.360 --> 01:52:46.860
+ the intensity never comes externally to the you know so that's why RGB was a good idea that's
+
+01:52:46.860 --> 01:52:52.120
+ kind of a half-baked thing if you ask me because I mean why come out with RGB and not come out with
+
+01:52:52.120 --> 01:52:58.900
+ intensity you know which tons of monitors back then could take rgb and they had an intensity bit
+
+01:52:58.900 --> 01:53:04.600
+ input right so they could actually do the uh you know brighter and lower colors directly within the
+
+01:53:04.600 --> 01:53:13.200
+ monitor they didn't do that um you know in the computer it was just done in the monitor you know
+
+01:53:13.200 --> 01:53:19.220
+ the computer said i want this to be bright black or whatever you know bright yellow bright you know
+
+01:53:19.220 --> 01:53:23.000
+ so it would turn the intensity bit on it would go to the monitor and the monitor would make that
+
+01:53:23.000 --> 01:53:30.240
+ choice right it wouldn't be inside the computer but the timex you know well it was built to be
+
+01:53:30.240 --> 01:53:36.880
+ on the tv so that there you go they didn't really you know i think rgb was what they were
+
+01:53:36.880 --> 01:53:41.940
+ probably looking for later and i think once you know obviously if they had some more time around
+
+01:53:41.940 --> 01:53:47.360
+ they would have fixed that right maybe they would have put an intensity bit somehow on a later
+
+01:53:47.360 --> 01:53:53.120
+ revision of the sld or something but because those would have been a much better monitor right display
+
+01:53:53.120 --> 01:54:02.280
+ device to have um is the spectrum the same with the colors so yeah i mean the spectrum has bright
+
+01:54:02.280 --> 01:54:09.320
+ and and non-bright colors as well but you know the spectrum never had any rgb directly coming out of
+
+01:54:09.320 --> 01:54:14.280
+ it the black there's two colors there there is no bright black on the spectrum yeah i think the
+
+01:54:14.280 --> 01:54:19.160
+ spectrum only has eight colors there's 15 colors because there's two two colors of black so right
+
+01:54:19.160 --> 01:54:25.640
+ all right that's where the 16 comes in yes um real quick uh
+
+01:54:25.640 --> 01:54:30.060
+ i think alt is trying to speak but he's on mute you're on mute
+
+01:54:30.060 --> 01:54:43.840
+ my 2068 had a internal mod with that mod circuitry you connect it to an ega
+
+01:54:43.840 --> 01:54:50.580
+ monitors not vga previous to that on an ega monitor and the screen is crystal clear
+
+01:54:50.580 --> 01:55:04.180
+ not cga not cga extended graphics adapter oh okay okay i have the monitor right there i'm not gonna
+
+01:55:04.180 --> 01:55:12.600
+ bring it down it was sold by sears but made by a i think japanese manufacturer
+
+01:55:12.600 --> 01:55:25.320
+ maybe sanya i believe okay okay but my 2068 is in the garage so one of these days when i lift it up
+
+01:55:25.320 --> 01:55:32.840
+ i'll send you guys uh notice if anybody wants to take a look at it be my guest yeah yeah it'd be
+
+01:55:32.840 --> 01:55:38.600
+ interesting to see the circuitry because like i said there is no external intensity bit so even
+
+01:55:38.600 --> 01:55:45.320
+ though it may go to your ega monitor it's just going to be the eight colors yeah i don't think
+
+01:55:45.320 --> 01:55:51.480
+ if you did like bright yellow back you know border or bright yellow paper it would just come up as
+
+01:55:51.480 --> 01:55:57.400
+ yellow you wouldn't be able to tell the difference between the two i'm pretty sure um but you know
+
+01:55:57.400 --> 01:56:01.480
+ like i said they fixed that on the portuguese machines obviously because that you do have the
+
+01:56:02.200 --> 01:56:07.720
+ intensity bit and i think on those machines it actually comes out to the back if i remember
+
+01:56:07.720 --> 01:56:14.760
+ right yeah the intensity bit comes out to the back so you know i think that's where timex was
+
+01:56:14.760 --> 01:56:19.340
+ heading but they just you know they needed to get that thing out the door right they were
+
+01:56:19.340 --> 01:56:26.460
+ you know like everything behind schedule and the beyond budget and all these other things so they
+
+01:56:26.460 --> 01:56:34.820
+ just uh you know that's why like i said the 2068 as we have it is really uh you know their best
+
+01:56:34.820 --> 01:56:40.380
+ effort you know they needed to get something out the door by that Christmas and that's that's what
+
+01:56:40.380 --> 01:56:46.520
+ they put together you know so there's still a lot of you know things that they wanted to do and
+
+01:56:46.520 --> 01:56:51.060
+ there's a lot of bugs in the machine obviously as we all know or maybe we don't all know but there's
+
+01:56:51.060 --> 01:56:57.560
+ a lot of bugs in that machine luckily they don't rear their head too much but you know like I said
+
+01:56:57.560 --> 01:57:03.620
+ they they really yeah they really were under the gun to get something out the door well and to be
+
+01:57:03.620 --> 01:57:09.160
+ fair under the constraints that they were working they actually did a pretty damn good job with with
+
+01:57:09.160 --> 01:57:16.620
+ what they had i agree i agree too that's i mean look it's still it's still the test of time
+
+01:57:16.620 --> 01:57:23.800
+ you know here we are 40 years later and uh you know we're still we're using him still using it
+
+01:57:23.800 --> 01:57:27.740
+ for his word processing although i guess that's the ql but you know right now that's that's him
+
+01:57:27.740 --> 01:57:36.040
+ he's ql remember in those days a year computer wise was almost like 10 years now because every
+
+01:57:36.040 --> 01:57:42.240
+ year you would just you know six months even you could have a whole change of of technology it was
+
+01:57:42.240 --> 01:57:50.380
+ so fast to go from from like zix 80 to zix 81 the spectrum and just you know within a year there
+
+01:57:50.380 --> 01:57:55.900
+ came with new machines and they're all incompatible you look at the vic 20 versus the c64 versus the
+
+01:57:55.900 --> 01:57:57.940
+ Commodore 128. That was only a short
+
+01:57:57.940 --> 01:57:58.600
+ period of time.
+
+01:57:59.540 --> 01:58:02.020
+ You make a good point. The 128
+
+01:58:02.020 --> 01:58:03.480
+ was announced
+
+01:58:03.480 --> 01:58:08.020
+ at the same time as
+
+01:58:08.020 --> 01:58:08.780
+ the 2068.
+
+01:58:10.960 --> 01:58:11.880
+ I wasn't sure.
+
+01:58:12.500 --> 01:58:13.900
+ Yeah, I was doing some digging
+
+01:58:13.900 --> 01:58:16.000
+ recently and I came across that and I was like
+
+01:58:16.000 --> 01:58:16.420
+ what?
+
+01:58:17.920 --> 01:58:20.060
+ It was an issue
+
+01:58:20.060 --> 01:58:22.020
+ of InfoWorld or something where I saw that.
+
+01:58:23.220 --> 01:58:26.080
+ I didn't follow the Commodores all that closely.
+
+01:58:26.240 --> 01:58:27.600
+ I had a friend that had a 128.
+
+01:58:28.080 --> 01:58:29.140
+ I had a 128.
+
+01:58:29.340 --> 01:58:30.180
+ They had a Coco.
+
+01:58:30.820 --> 01:58:32.940
+ That wasn't good enough about the 128.
+
+01:58:33.320 --> 01:58:35.580
+ That wasn't good enough about something else.
+
+01:58:36.120 --> 01:58:37.020
+ He kept playing.
+
+01:58:37.080 --> 01:58:38.660
+ They kept getting slower over time.
+
+01:58:41.160 --> 01:58:43.400
+ No, your perception is getting faster.
+
+01:58:43.480 --> 01:58:44.580
+ It's not getting slower.
+
+01:58:45.460 --> 01:58:48.540
+ Well, the 128 is actually two machines in one, right?
+
+01:58:48.600 --> 01:58:50.420
+ There's a Z80 processor in there.
+
+01:58:51.600 --> 01:58:56.680
+ and uh we could do cpm right but the problem with doing cpm because i did play around with cpm on
+
+01:58:56.680 --> 01:59:03.480
+ there is it runs at um half speed uh because of they use the the rom calls to the 6502
+
+01:59:03.480 --> 01:59:09.100
+ somehow with the z80 so it slows it down tremendously it's well i mean it works still
+
+01:59:09.100 --> 01:59:16.560
+ but it's the other problem the other problem as well is that it takes three-ish clock cycles for
+
+01:59:16.560 --> 01:59:24.120
+ z80 to do anything so you get a big slow down there too right right um reminds me of since
+
+01:59:24.120 --> 01:59:32.860
+ making ctm i bought a a club i want to manufacture oh intertech superbrain 2 oh my god machine wow
+
+01:59:32.860 --> 01:59:39.080
+ it looks like an atom 3 i bought it in it looks like an atom 3 is that what you said
+
+01:59:39.080 --> 01:59:47.600
+ adam oh like a calico adam three yeah okay no no no lear sigler adam three adm okay
+
+01:59:47.600 --> 01:59:55.360
+ you're just making up computers now i know it i know it probably must have bought that like in 90
+
+01:59:55.360 --> 02:00:01.380
+ then i saw the price for i bought it 90 for like for like 50 bucks that was kind of my limit at
+
+02:00:01.380 --> 02:00:07.120
+ the time does it cost a little more than 50 think about so maybe 50 maybe 75 it sold for like
+
+02:00:07.120 --> 02:00:14.000
+ two thousand dollars and like 82 oh like you know five years it went from like actually it was like
+
+02:00:14.000 --> 02:00:18.520
+ three thousand because it came with the extra so it went by three thousand to fifty bucks in five
+
+02:00:18.520 --> 02:00:23.600
+ years that's the depreciation i didn't realize the time that's the serious depreciation yeah
+
+02:00:23.600 --> 02:00:31.020
+ and that's how things happened back then so it's it's 11 so it's time for you know it's 11 on the
+
+02:00:31.020 --> 02:00:36.020
+ east coast let me rephrase that you know it's time for some of you guys to go like dinner um
+
+02:00:36.020 --> 02:00:45.620
+ we have a meeting coming up in two weeks on on a sunday i'll have to double check the 60 yeah
+
+02:00:45.620 --> 02:00:53.220
+ on a sunday at 2 p.m on a sunday so that the folks in europe can join us and the guy who does
+
+02:00:53.220 --> 02:01:00.820
+ the load zx museum uh is gonna is gonna join us oh that's too bad and whomever else
+
+02:01:00.820 --> 02:01:08.080
+ i'll send out reminders about that one too i have a sci-fi book club meeting that day at that time
+
+02:01:08.080 --> 02:01:13.460
+ actually so i won't be there but that's too bad go ahead and just cancel that you can give us an
+
+02:01:13.460 --> 02:01:22.660
+ update on the programs while you probably have moved yes sci-fi books will be around forever too
+
+02:01:22.660 --> 02:01:27.580
+ we're just talking about kravana get so paper lasts for me he's not a sci-fi author
+
+02:01:27.580 --> 02:01:31.720
+ i agree with you you should talk about it that's cradle
+
+02:01:31.720 --> 02:01:38.780
+ it's horrible well you can come to the club i'm telling you we're all going to get together in
+
+02:01:38.780 --> 02:01:44.240
+ albuquerque we'll take our 2068s we'll talk about sci-fi get those people from europe to come to
+
+02:01:44.240 --> 02:01:50.920
+ i'm down i think we got to make the go to new mexico so i'll send a reminder about that
+
+02:01:50.920 --> 02:01:58.360
+ i have a local friend whose father knew some author to the point where one of the books was
+
+02:01:58.360 --> 02:02:03.920
+ dedicated to him i wish i remember what author it was was it haldeman i can't remember who it was
+
+02:02:03.920 --> 02:02:11.600
+ i have to go find out tony haldeman the the no joe haldeman okay joe oh that's right joe yeah
+
+02:02:11.600 --> 02:02:16.040
+ yeah i know who you're talking about yeah i've got to go find out who it was and i'll let i'll
+
+02:02:16.040 --> 02:02:22.760
+ pass it on so yeah cool if anybody anybody has any uh 1500 cartridges man let me know
+
+02:02:23.640 --> 02:02:30.120
+ uh stuart i don't know stuart ever had any of those but you know i got the i got the 1510 but
+
+02:02:30.120 --> 02:02:37.240
+ i don't have any cartridges you know because they only made two miles i think i have i think i have
+
+02:02:37.240 --> 02:02:44.780
+ one carl but i'll have to go dig okay okay i'm pretty sure i have i have nothing to put into it
+
+02:02:44.780 --> 02:02:49.920
+ you know well it's not a good one whatever it is i have it's it's you know right right
+
+02:02:49.920 --> 02:02:55.320
+ yeah i don't think uh they only made two cartridges and i don't think they were either
+
+02:02:55.320 --> 02:03:01.780
+ of them were really anything great but uh i'll go dig i know i have something odd some oddball
+
+02:03:01.780 --> 02:03:07.520
+ cartridge that's looks like a 2016 but it's not yeah they i think they're identical i think they
+
+02:03:07.520 --> 02:03:14.920
+ look exactly the same yeah yeah okay um but anyway thank you everybody just close out with
+
+02:03:14.920 --> 02:03:21.880
+ one quick thing um if anyone stays up late um tonight at four o'clock in the morning um local
+
+02:03:21.880 --> 02:03:26.380
+ time wherever you are uh there's going to be the peak of the meteor shower so if you head out you'll
+
+02:03:26.380 --> 02:03:32.620
+ be able to see like 20 or 30 uh meteors uh i don't know an hour or so if any of you are into
+
+02:03:32.620 --> 02:03:38.460
+ that it's 10 degrees well it's about 18 degrees here so it's cold
+
+02:03:38.460 --> 02:03:46.920
+ yeah you probably have a better view out there yeah lord is too hot
+
+02:03:46.920 --> 02:03:53.380
+ and the cockroaches all right all right all right have a good one guys
+
+02:03:53.380 --> 02:04:02.360
+ hi guys hey dave i haven't forgotten to send you the documentation i have cool but i haven't
+
+02:04:02.360 --> 02:04:08.820
+ gotten to my garage yet so whenever i do that i'll pack it okay sounds good all right bye
+
+02:04:08.820 --> 02:04:14.900
+ try try and get that try and get that chat there too uh i did i captured it yeah okay
+
+02:04:14.900 --> 02:04:19.540
+ i know there's a way yeah i know there's a way to get captured in there too
+
+02:04:19.540 --> 02:04:24.000
+ All right. Anyway, guys, good meeting. We'll see you next time. Good night.
 
