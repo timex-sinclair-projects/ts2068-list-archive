@@ -62,7 +62,10 @@ def parse_folder(name):
 def pick_audio(folder):
     """Return (path, needs_extract). Prefer m4a; fall back to a video file."""
     files = os.listdir(folder)
-    m4a = [f for f in files if f.lower().endswith(".m4a")]
+    # ignore tiny/empty audio files — some older Zoom exports wrote an empty
+    # audio_only.m4a while the real audio is only in the video. >1MB ~= has content.
+    m4a = [f for f in files if f.lower().endswith(".m4a")
+           and os.path.getsize(os.path.join(folder, f)) > 1_000_000]
     if m4a:
         m4a.sort(key=lambda f: (f != "audio_only.m4a", len(f)))
         return os.path.join(folder, m4a[0]), False

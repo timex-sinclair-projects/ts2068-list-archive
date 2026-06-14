@@ -75,9 +75,16 @@ def has_page(t):
 num2thread = {t["first_num"]: t for t in threads}
 
 # meetings that discussed each project (from the AI meeting summaries; transcripts stay private)
+# honour the same public/hidden curation as build/meetings.py (data/meetings.json)
+_pub = None
+_cur = os.path.join(DATA, "meetings.json")
+if os.path.exists(_cur):
+    _pub = {e["base"] for e in json.load(open(_cur)) if e.get("public", True)}
 proj_meetings = defaultdict(list)
 for sfp in glob.glob(os.path.join(DATA, "meetings", "*.summary.json")):
     b = os.path.basename(sfp)[:-len(".summary.json")]
+    if _pub is not None and b not in _pub:
+        continue
     mfp = os.path.join(DATA, "meetings", b + ".meta.json")
     if not os.path.exists(mfp):
         continue

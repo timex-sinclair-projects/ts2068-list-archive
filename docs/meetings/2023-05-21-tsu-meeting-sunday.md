@@ -1,5 +1,7 @@
 # TSU Meeting SUNDAY — May 21, 2023
 
+**[:material-youtube: Watch on YouTube](https://youtu.be/XGwzM1BdICU)**
+
 *David, Adam Trionfo, Ryan Gray, Paul, Jeff Burrell, Ingo, Gustavo, Dario, Stewart, Tim, Larry Lorenson*
 
 The third-Sunday meeting opened with Adam recapping an Albuquerque get-together with Ryan and Carl, where Carl replaced a failed modern composite-video mod in Adam's TS1000 (the board's pot-adjustable section had died on a second machine too, so Carl is working on a fix). David then walked through PDFs Carl had recently uploaded — handwritten Z80 listings of a 2068 hardware-test cartridge Carl wrote as a teenager for a guy named Art, a Spectrum-ROM-in-2068 mod, and the discovery that "M&B Software" was Carl Miles (M) and John Brown (B). Adam, working from David's contact list, had just tracked down several local New Mexico Timex figures — John Brown, Dan Tanberg, and Alex Barber (publisher of the long-running QZX-flavored ham newsletter) — and urged others to try reaching people local to them.

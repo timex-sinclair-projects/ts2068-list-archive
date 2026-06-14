@@ -1,5 +1,7 @@
 # Timex Sinclair User Group Meeting with European Friends — November 20, 2022
 
+**[:material-youtube: Watch on YouTube](https://youtu.be/ZWq31z-y7Xs)**
+
 *David Anderson, Adam Trionfo, Ryan Gray, Jim March, Stuart Newman, Joe, Jeff Burrell, Jeff K, Carl Miles, Mark, Tim Horner, Larry Lorenson*
 
 Marking roughly one year of the online user group, the meeting opened with Joe walking through how he used a Greaseweasel to pull flux-level images off a stack of old floppies — including some CP/M and Amstrad three-inch disks — and the tooling (CPCDiskXP on a salvaged Windows XP machine, Unix utilities, GoTek/FlashFloppy on the playback side) needed to turn raw flux into usable disk images. The group compared Greaseweasel with the Kryoflux and noted that Joel House's enhanced FUSE build adds an FDD 3000 disk emulation, but only in Spectrum mode — for 2068-specific programs you have to extract via the companion 'tomato' tool to a TAP and switch FUSE back to 2068 mode.

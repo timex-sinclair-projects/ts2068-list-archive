@@ -21,6 +21,10 @@ MDIR = os.path.join(DATA, "meetings")
 DOCS = os.path.join(ROOT, "docs")
 ODIR = os.path.join(DOCS, "meetings")
 os.makedirs(ODIR, exist_ok=True)
+# meetings.py owns docs/meetings/ entirely — clear stale pages (e.g. now-hidden
+# meetings) so the published set always matches the current curation.
+for _old in glob.glob(os.path.join(ODIR, "*.md")):
+    os.remove(_old)
 
 topic_title = {d["slug"]: d["title"] for d in json.load(open(os.path.join(DATA, "topics_def.json")))}
 proj = {p["slug"]: p["name"] for p in json.load(open(os.path.join(DATA, "projects.json")))["projects"]}
@@ -50,16 +54,44 @@ for meta_fp in glob.glob(os.path.join(MDIR, "*.meta.json")):
         continue
     meta = json.load(open(meta_fp))
     s = json.load(open(sum_fp))
+    txt = base + ".txt"
+    words = len(open(txt, encoding="utf-8").read().split()) if os.path.exists(txt) else 0
     meetings.append({
         "slug": os.path.basename(base),
         "date": meta.get("date", ""),
         "title": meta.get("title", "").strip() or "Meeting",
+        "folder": meta.get("folder", ""),
+        "words": words,
         "summary_md": mask_text((s.get("summary_md") or "").strip()),
         "topics": [t for t in (s.get("topics") or []) if t in topic_title],
         "projects": [p for p in (s.get("projects") or []) if p in proj],
         "attendees": [mask_text(a) for a in (s.get("attendees") or [])],
         "highlights": [mask_text(h) for h in (s.get("highlights") or [])],
     })
+
+# ---- curation: data/meetings.json is hand-editable (titles + visibility) ----
+# Each entry {base, date, title, public}. EDIT THIS FILE to rename a meeting or hide
+# it (public:false). meetings.py auto-adds any new meeting (default-hiding empty
+# transcripts and non-public side meetings), and never overwrites your edits.
+CURATION = os.path.join(DATA, "meetings.json")
+cur = {}
+if os.path.exists(CURATION):
+    for e in json.load(open(CURATION)):
+        cur[e["base"]] = e
+JUNK = ("ts pico team", "personal meeting room", "david anderson's zoom meeting",
+        "david & joao")
+for m in meetings:
+    e = cur.get(m["slug"])
+    if e is None:        # new meeting -> sensible default, then it's yours to edit
+        default_public = m["words"] >= 200 and not any(j in m["folder"].lower() for j in JUNK)
+        e = {"base": m["slug"], "date": m["date"], "title": m["title"], "public": default_public}
+        cur[m["slug"]] = e
+    m["title"] = e.get("title") or m["title"]      # title override wins
+    m["public"] = bool(e.get("public", True))
+json.dump(sorted(cur.values(), key=lambda x: x.get("date", ""), reverse=True),
+          open(CURATION, "w"), ensure_ascii=False, indent=1)
+
+meetings = [m for m in meetings if m["public"]]    # publish only public meetings
 meetings.sort(key=lambda m: m["date"], reverse=True)
 
 # ---- match each meeting to its YouTube video (date ±1 day, exact preferred, 1:1) ----
