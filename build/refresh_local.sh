@@ -57,6 +57,7 @@ log "rebuild topic pages + project tracker + meeting recaps + deploy"
 "$PY" build/apply_topics.py
 "$PY" build/projects.py
 "$PY" build/meetings.py
+"$PY" build/wordpress.py
 "$PY" -m mkdocs gh-deploy --force
 
 log "commit canonical data"

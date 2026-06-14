@@ -22,8 +22,10 @@ echo "[5/7] apply AI topic classifications + summaries"
 python3 build/apply_topics.py
 echo "[6/8] generate community project tracker"
 python3 build/projects.py
-echo "[7/8] generate meeting recaps (from AI summaries)"
+echo "[7/9] generate meeting recaps (from AI summaries)"
 python3 build/meetings.py
-echo "[8/8] build static site -> ./site"
+echo "[8/9] build static site -> ./site"
 .venv/bin/mkdocs build -q
+echo "[9/9] export Community Projects page for WordPress"
+python3 build/wordpress.py
 echo "done. preview with: .venv/bin/mkdocs serve"
