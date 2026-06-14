@@ -1,0 +1,2846 @@
+ All right, it is Monday, August 5th, 9pm my time, whatever time it is, wherever you are, it's a different thing entirely.
+ We managed to get off to a rolling start before I started recording, so I am going to ask Carl and Ryan to talk for a moment about this.
+ They were talking about the TS-1510 clone, so I am going to ask Ryan to go first, because he was talking about his program that Ryan just said.
+ Well, it's probably best to start over, so.
+ Best to start over? Okay. All right, so Joe had a question about how you break up a program that
+ to get it onto one of the cartridges.
+ Carl, can you quickly recap?
+ Right.
+ So, basically, like I said, none of this design is mine, right?
+ It's Superflow design.
+ He basically just copied the Timex-1510 circuitry,
+ and then Claudius made a smaller cartridge, so that's his design.
+ I guess the Superflow design was kind of a really tall cartridge, so you could actually, I think, actually put it into the player, the original Timex player.
+ Whereas Claudius' design is much shorter, and you can't put those into the player, because they're just, the chip will hit the casing.
+ Anyway, so we were just discussing how you put a program, right, onto the flash chip on the cartridge.
+ And we were discussing, I don't know that that was ever discussed.
+ I know we've discussed it here in Albuquerque, you know, amongst ourselves, but not maybe the whole group.
+ Now that a lot of you guys have kind of, you know, you have some of these things, and if you want to put a game on it,
+ obviously, 8K cartridges are less than 8K, you know, are pretty easy.
+ You just put them, you know, starting at zero hex on the flash chip to, you know, in 8K chunks, right?
+ So, zero.
+ When you say 8K, you mean a game that is 8K or less in terms of how much RAM it uses?
+ Okay.
+ Right.
+ So, most of the cartridges, right, that Timex came out with, other than Flight Simulator, are 8K programs, right?
+ They don't take 16K.
+ Yeah.
+ They don't go beyond the 8K barrier, I should say.
+ You know, you still need a 16K RAM pack, obviously, because, you know, they're not 2K games.
+ They won't play in 2K of RAM, but they are certainly not large enough programs where they needed to have a separate, you know, 8K chip.
+ You know, we kind of mentioned that in, you know, other meetings where Timex original design was they actually had two physical 8K chips inside of the cartridge.
+ Or they had the capability to do that, right?
+ That's right.
+ I mean, most of them, yeah, most of the cartridges, like I said, three of the cartridges, Chess, what is it, States and Capitals, and I'm drawing a blank on the third one.
+ But, you know, they just needed 8K.
+ They needed one 8K die, right, that was stuck down onto the board in there.
+ Flight Simulator is the only one that was 16K, right?
+ What it needs, it goes beyond the 8K boundary, so it needs another 8K chip.
+ And so that's where the circuitry that either Superflow or Cloudit, whoever, they switch the address lines going into the circuitry, the decoding circuitry.
+ And so it would work with an 8K game, but if you tried Flight Simulator, it would not page in the upper 8K chip because the logic was kind of messed up.
+ Since he swapped the A15 and A14 address lines to the decoding logic.
+ So I bodged a fix for that on my board, and I know Joe, you know, redid that and fixed that problem.
+ I don't know, Joe, if you added, you know, the diode and gate on there.
+ I think you did.
+ I'm not sure.
+ That doesn't sound familiar.
+ I don't remember any talk of a diode and gate.
+ Okay.
+ Probably not.
+ So maybe, so, okay.
+ So if you don't have any two diodes and the pull-up resistor for it, then that's part of the fix for that as well.
+ Those are the ones on the bottom?
+ Right.
+ Okay.
+ So they basically, so, yeah, basically there's two outputs, right?
+ There's, on the original Timex design, there's a lower 8K chip select, right?
+ Or the first 8K chip select and the second 8K chip select.
+ And on Claudius' design, they really don't do anything with the upper 8K chip select, so that's why flight simulator never worked, or would never work.
+ Okay.
+ So basically, I just didn't want to add any extra gates on there, because they're actually all used.
+ You know, there's four gates in each of those chips, and they're all used.
+ So I just said, well, we'll do the cheap man's, or how do they call it?
+ Sinclair way.
+ Yeah, exactly.
+ And I just threw some two diodes in there and a pull-up resistor, and so, yeah, if either one gets selected, it'll enable the flash chip, right?
+ So that's kind of how that works.
+ The other thing is, is obviously...
+ Wait, hold on.
+ One second.
+ Go ahead.
+ When you say either one, are those diodes from A14 and A15?
+ No, they're after the decoding logic.
+ Okay.
+ Okay.
+ Right, so that kind of decodes, whether it's the lower AK or the upper AK chip, right?
+ And it would go to the respective die on the cartridge.
+ Okay.
+ Right, so there's actually an extra pin on the cartridge that would allow that, but we don't use that in ours, the clone, because we're using one big, huge chip.
+ So, you know, we don't have two physical chips there.
+ We don't need that in this day and age.
+ So we just add them together, let the decoding logic do its thing.
+ Where that comes into play is in the, you know, the program that's in the beginning of the cartridge, right?
+ It's the cartridge code, the loading code for the cartridge.
+ That's where, you know, it's designed to know that the lower AK is going to be from, you know, zero to eight, zero to, you know, one FFF.
+ And then the upper one, which will be, you know, selected when A15 comes on, that'll be, that'll enable the upper 8K, which is looking at 8,000 hex.
+ Okay.
+ Well, Carl, the first, in memory, the first one's at 2,000.
+ Right, but I mean, when the cartridge gets enabled, it's, it's looking at the, yeah, what does it copy?
+ Yeah, what does it copy?
+ Does it copy from, yeah, it's got a copy from 2,000 because it's, otherwise it's going to copy the ROM.
+ So, yeah, so basically, you know, the decoding logic will look at 2,000.
+ If you're looking in the 2,000 to 3FF address space, then that's going to enable that lower 8K chip, right?
+ That's going to enable the chip select for that.
+ When you go to 815, and, you know, well, it's going to look at 8,000 for the second half of the 8K.
+ So, 8,000 to 9FFF.
+ And so, that, that code there basically does a, you know, a copy, right, of that into the RAM.
+ And so, you have to kind of honor the address spacing that it's looking for in the original design, right?
+ If we made our own, well, then we can define that ourselves.
+ And the loading code would have to, you know, mimic that.
+ But, you know, since there's only four Timex cartridges, you know.
+ So, one thing, how does the, how does the, is there another sort of set of signals that are used to select the cartridge versus the RAM?
+ Like, I mean, if you had, you know, if you had, I don't know, a 32K RAM or something like that, would that mess it up?
+ If you had RAM, that interferes.
+ That interferes.
+ I've already proven that on my setup, so.
+ Okay.
+ Okay.
+ So, what's the max amount of RAM you can have then?
+ The 16K built in?
+ I believe, right.
+ Either that or, you know, if you had a 1500, it's going to have the 16K built in.
+ Or if you had the, you know, 81 or the 1000, you're either going to have 1 or 2K.
+ So, that's why you need to have the RAM pack if you're going to hook this up to a, you know, ZX81 or a 1000.
+ You don't need the RAM pack if it's on a 1500.
+ Granted, you can put the RAM pack on it, but I don't think the cartridge would work at that point because, right, it maps the built-in RAM to 8,000 hex and above.
+ Okay.
+ So, it would collide with that.
+ Very interesting.
+ Okay.
+ I didn't know that.
+ So, if you have the built-in 32K, onboard 32K, Wilf Richter design.
+ Yeah.
+ That works as well because it puts 16K where the normal RAM pack goes, and then there's a blank area.
+ That's where that second ROM would go.
+ And then there's another 32K above that.
+ Oh, really?
+ Okay.
+ That's interesting.
+ I've proven that that worked.
+ So, yeah.
+ Okay.
+ So, it does work.
+ I guess it depends on.
+ Two different modules.
+ One of them is just a ROM that just plugs right into an extended backplane that has decoding logic right on the board.
+ So, it's all self-contained into one card.
+ So, you can just plug it right into the backplane.
+ And the other one is the 1510 recreation.
+ I just, if you can send me a sketch of the AND gate, the diodes, I'd like to see that.
+ Just make sure I do it right.
+ Okay.
+ Because I can not have one that I put up there on EDA.
+ Sounds good.
+ Yeah.
+ And so, that's basically, okay.
+ So, yeah.
+ So, that's basically how you, you know, you have to split up a 16K cartridge.
+ And like I said, Flight Simulator was the only one that Timex made that was, you know, a 16K cartridge.
+ Yeah.
+ The other three were 8K.
+ They just had the one 8K chip in there.
+ And then, of course, any other games will be our creation, right?
+ The community's creation because there are no other cartridges.
+ Yeah.
+ There are no other cartridges because there were like the ones that I recovered from the stuff David sent me.
+ There were ROMs.
+ Right.
+ Yeah.
+ So.
+ You wanted me to pull and I copied those off and those actually work in the, in that 1500 or 1510 recreation.
+ I put them on the 1510 recreation and they worked just fine.
+ And what are these ROMs?
+ These are.
+ Did you do ROMs that came from like Red Knockbar?
+ Yeah, maybe.
+ These are, John Oligar made an expansion board for the, you know, 81-1000.
+ And he also made literally cartridges that you could plug into the expansion board, right?
+ That would hold one or two EPROMs.
+ And this is all stuff that, that came from Jack Boatwright.
+ These were these, these EPROMs that I think the Hot Z was on one of them.
+ Was it like about eight, eight of these different.
+ Yeah.
+ There were different programs that were already ROMified.
+ Yeah.
+ Yeah.
+ And, you know, they gave you the address that, you know, you needed to, to, you know, switch to, to run it.
+ But it's not a Timex cartridge.
+ It's a.
+ Right.
+ Different.
+ It just, it just maps the, you know, the EPROM to a place.
+ It'd be cool to get, you know, get those from you guys.
+ And then we can, you know, cause I gotta.
+ I guess we need to kind of put all of our stuff on out where everybody can get to it.
+ But, you know, right now we don't have all that there cause we were doing testing and, you know, I mean, we have quite a few that have been tested and they work.
+ We know that.
+ And then, you know, I know Ryan, I think that's kind of where Ryan may come in now and talk about his, you know, he created a program that basically kind of ROMifies a program.
+ Exactly the word I was going to use.
+ Yeah.
+ Right.
+ Ryan's ROMifier.
+ Right.
+ Because Timex never published a specification on how to make cartridges.
+ Right.
+ And I think they did that because, you know, looking at Ryan and how he's looked at some of these programs that I've asked him to ROMify that I would like ROMified.
+ They, they need different techniques to actually make them work.
+ So there's not just one catch all way of doing it.
+ I should, you know, that's kind of what it goes down to.
+ Whereas I thought maybe, you know, Timex was just doing it one certain way.
+ And that was the way they were doing it.
+ And so I think when Timex was doing it, they had to kind of do it the way we're doing it.
+ We had to, they had to look at the program, figure out how it's loading and create a loader in the beginning of the cartridge, right, to emulate, to load the program in properly.
+ So it would have been different probably for, you know, different programs.
+ Some programs probably can do the same thing, but other ones load a little funky.
+ And so Ryan was running into that problem and he came up with a program to do that.
+ And not only that, apparently he's come up with a program to actually, once that's done and created, he's made a program to split into two 8K pieces so that you can, you know, flash those onto the, onto the flash chip.
+ So I'll let him kind of talk about that.
+ I just want to interject real quick.
+ I've noticed that some of the programs, some of them run from ROM directly because they're written to run from a ROM directly.
+ I mean, there's no variables that need to be changed within the code or anything like that.
+ The variables are actually put in the variables area.
+ And then there's other ones that look like they need to be copied into RAM for them to run.
+ And those have a loader right in the beginning and especially anything that rewrites back into the machine code.
+ If it has to modify the machine code within the program, then it has to go into RAM because, of course, you can't write the ROM.
+ So, yeah, I've noticed.
+ So to be, to be clear, you're talking about these other ones that were found.
+ Yeah, not the time axis.
+ Carl?
+ Hi, hello.
+ This is Gustavo.
+ I entered with some delay to the conference today, but maybe you mentioned that.
+ The initialization process of the 1500 is a first test, the number one at the 2000 address in X.
+ If the value is 1, they detect that it's a valid cartridge.
+ Then, on the second and third location, you need to put 0 maybe, because when the timex jumps to the 2000 address,
+ the 1 in this location indicates LBC with a number.
+ And you need to put 0, because it's not crash, the champ.
+ And then you put the initialization of the cartridge.
+ Normally, you have a copy block to the RAM area, and then initialize as a new or any other entry point in the ROM,
+ depending if basic or is a machine code cartridge.
+ Gustavo, actually, Ryan was just about to talk about that.
+ Ah, okay.
+ Oh, sorry.
+ Yeah, go ahead, Ryan.
+ Yeah, just one thing, Gustavo.
+ You do mention the 01, and that's really just a dummy opcode, right?
+ So, I mean, it's not going to crash the machine.
+ It just loads PC with, yeah, the next two characters, the next two.
+ So, yeah, timex kind of took that in consideration.
+ And so, even if you, you know, run that code, it doesn't really do anything.
+ It's not going to crash the machine.
+ That's kind of smart on their part.
+ But anyway, take it away, Ryan.
+ Yeah, so the, basically, I looked at the disassembly of the four example ROMs that we had,
+ and the routines were very similar.
+ They were all a little different.
+ I think, like, I think two of them were just, it load, it has a block in the ROM, and it stores an address and says, okay, that needs to get copied to the beginning of the program area.
+ And then you need to initialize, you need to initialize everything and then copy this block to the program area, and then start basic going.
+ The CHESS program was written in the CHESS program, and the CHESS program was written in assembly, and that assembly is stored in the variables area.
+ And so that one had a program block and a much larger variables block.
+ My routine is very similar.
+ It just does the init and then copies what is a very small program to the program area, and then copies the variables block over.
+ So, otherwise, they're very similar, but not identical.
+ So, there were hints that these were kind of hand-done initially, and they hadn't got to the point.
+ Seems like these were the proofs of concept, and they kind of got those.
+ Okay, let's make those, and then those are the ROMs we have.
+ So, they may have had a different loader scheme in-house that we've not seen yet, and certainly didn't make into production in the cartridge.
+ And then the ROM for the flight sim was then the 16K, and so it's basically very similar in that it's just that it has a program block, but the program is too large.
+ So, it splits the program into two chunks and then loads those concatenated together.
+ And the original loader basically tries to save space in the ROM by not including it in the display file.
+ And then some of those, it doesn't include variables except for the chess program, which relies on that.
+ And so, what it does is it goes and does a memory zeroing, then sets a few system variables, copies the program in, and then on chess, it also, or at that point, at the end of the program,
+ it creates a collapsed display file, and then initializes things which will expand that and set the variables area.
+ And then in the chess program case, it goes to the variables, creates some room, and then copies the variables in.
+ And so, what I did is I basically looked at all that and kind of unified it and says, I'm just going to have one template that basically says, you can have a program and variables.
+ And I'll look at the length to determine if there's no variables area.
+ And also, depending on how big they are, each one might get split across the 8K boundary.
+ So, there's kind of like potentially four blocks.
+ But it was just casely kind of like an expanded version of that original loader.
+ And so, then you could say, and then you give it a P file, and it basically goes in there and says, okay, it looks at the system variables that are stored there to get information about links of the parts of the program.
+ And then gets the program data itself and the variables data if you're opting for that, and then copies a template of the loader into the beginning of the ROM image.
+ Sets all the variable code locations and their links as some data that it's going to use, and then puts the program bytes and the variable bytes in there.
+ And such that when that gets loaded for real, that's all starting at 2,000 hex, and that starts the loader, which then goes and grabs the stuff and does the business.
+ That was the first version, and then we had some programs that just did not work that way.
+ And so, they probably never had to solve those problems because they didn't get to them.
+ And so, basically, I had to solve that problem.
+ And so, one was...
+ Wasn't it view calc or view file or something?
+ Yeah, view calc and view file did a thing, perhaps for copy protection, perhaps for load verification is what it called it.
+ Now, these are the tape versions you're talking about.
+ Well, they're all tapes.
+ Yeah.
+ I understand.
+ But, like, some of the programs were later made into cartridges.
+ Yeah.
+ Not for the 1,000.
+ No.
+ Adam's saying you took P-files in order to make them into cartridges.
+ Cartridge images.
+ Yeah.
+ Yeah.
+ So, the P-file would be an image of the cassette version.
+ But the P-file, which are not snapshots, right?
+ And so, what I did was it says, well, P-file works.
+ So, the reason that's...
+ So, I just need to do what the P-file does.
+ The P-file loading, or basically the load from cassette tape.
+ And that is that the P-file stores system, nearly all the system variables.
+ And then the program, and then the display file, and then the variables.
+ And so, all I had to do was sum of the init, and then just put that block of data in the ROM, possibly split into the second 8K block, and just load it in that area, just like it would if it was loading from tape.
+ And after fixing some bugs in my initial version, then that worked.
+ That made ViewCount happy.
+ And that also fixed the strange issue with those Bobstuff newer programs.
+ They ever got a strange format error in the P-file that it works if it's loaded normally, but it was having trouble with that original loader.
+ And I couldn't figure it out why it worked if you told it.
+ An option I had in the first version was you could tell it auto-started a different line number.
+ Because I would get some P-files that were of a program, but it wasn't auto-started.
+ They just saved it.
+ So, I made a way to say, well, okay, figure out all you needed to know to start on line 10 or whatever it was.
+ So, if I told it, make that program start at this other line, it would just work for who knows why.
+ But once I did the tape loader, those worked without any other modification.
+ And so, that has been working solidly on everything so far.
+ And so, now the exceptions are, that I know about, which are the ones that, in the batch that Carl sent me, are the, I'm breaking on what that is.
+ Quicksilver games.
+ Quicksilver.
+ Quicksilver games are made to work with some Quicksilver hardware.
+ So, they load two programs.
+ There's an initializer that loads, and it's the hardware, and then loads the next program, which is the real game.
+ And I don't yet have a way of dealing with two programs loading like that.
+ But given that it recalls it requires special.
+ Can I ask a question about those Quicksilver games?
+ Don't they require extra hardware anyway?
+ Yes.
+ Okay.
+ So, since they require special hardware, I'm not really prioritized doing it.
+ Because, I mean, hands up who has the Quicksilver special hardware.
+ Well, it's just a matter of time.
+ Well, see, that's the other thing, too, since we're kind of getting into this now, is another thing maybe we were thinking of putting onto the interface cartridge, the interface PCB for the cartridge, is some of these Quicksilver hardware things.
+ Little characters mods.
+ Yeah.
+ Yeah.
+ Yeah.
+ I don't think it's very much hardware, but, you know, that's just, you know, I don't know what other games or games, what other programs for the 1000 or the ZX81 that needed extra peripherals for them to work.
+ I know the Quicksilver programs do have a version that will load without their hardware, but I guess they don't work very well.
+ You know, I don't, I'm not sure about that.
+ But, anyway, that's just one thought that, you know, since Ryan brought that up, we're thinking, you know, in addition to making a joystick port, which, since we were playing some of the games the other day, is almost like a no-brainer, right?
+ You got to kind of have that because it's just so hard to do it with the keyboard.
+ I mean, it's not so bad for me, but, you know, as Adam was kind of mentioning, you know, his hand would slip, you know, because you're looking at the screen and your hand moves around on the keyboard and you're not pressing the right key anymore, right?
+ Or if you have to move your hand.
+ The problem with a lot of those games is they also have awkward controls, which are the arrow keys, which really doesn't make a lot of sense.
+ Yeah, it's bizarre.
+ Yeah, my comment was, it seemed to me, it's like, why in the world, if you're supposed to use your fingers, would you use the arrow keys on the top row?
+ And my conclusion was that they assumed most people had bought one of those cursor joystick add-ons.
+ Oh, okay.
+ So that's why I told Carl, I said, why don't we just put that in there?
+ Because that's going to cover a bunch.
+ And the others that don't default to that, most of them, you can define the keys probably to be that.
+ Well, I have a question.
+ I missed the first couple of minutes of this meeting.
+ Did you guys mention that the three of us were together on Saturday and we played around with your 1510 player?
+ No, we didn't mention that at all.
+ Yeah, we got derailed by just talking about the hardware.
+ Well, we didn't, yeah, because we didn't do anything with the cartridges.
+ You know, that was more for the TS2000 prototype, which obviously we'll probably get to as well.
+ But, you know, we're kind of stuck with the, not stuck, but we're talking about the 1510 stuff.
+ Because, you know, Joe made a, I gave him all the documents that I had and he recreated it.
+ But I guess we're kind of, you know, he didn't put the AND gate that's on there, the diode AND gate.
+ So there's still some tweaking that needs to be done to get it, you know, up and working 100%.
+ But, you know, that's when we start talking about, well, maybe we should add some things.
+ You know, like you said, the joystick, you know, an Atari joystick thing that goes to the cursor keys.
+ Ryan also mentioned, you know, if they don't use those keys, maybe there's, I think you mentioned something else,
+ had little cards that you could plug in.
+ I don't know if I want to go that far, but, you know, where you could actually tell, you know,
+ you could program your own key for that particular, you know, up is this key, right?
+ And you can jumper it.
+ Yeah, somebody, I saw in a newsletter somewhere, someone made an interface that you put in these little wired cards that made a wire map.
+ And depending on the key map for the game, it's kind of fun.
+ But anyway, just looking at the 81 emulator, right?
+ Quicksilver had a sound card, and there were several others, of course.
+ The character string generator, which I don't really, I guess that's, it generates the, uses a different character table.
+ So Quicksilver and some others had that.
+ They also had a high resolution board, I guess.
+ And, of course, there were a couple others of those.
+ But I think it's all for Quicksilver.
+ And then there's obviously the, the, the color.
+ Ryan, when you're talking about the high res, the high res, are we talking about the ones that use like the Texas Instruments chip to do the high res mode?
+ No, I don't know what, I don't know what they use.
+ There's a WRX, the G007, Memotech.
+ Oh, you're talking about software high res then?
+ Yeah.
+ Yeah.
+ Oh, okay.
+ Well, I don't know.
+ Well, it intercepts, instead of using the ROM routines, it intercepts that and creates a different area in RAM.
+ Okay, so you're not adding a video chip then to it?
+ No.
+ No, I gotcha.
+ Instead of using the, the ROM to generate whatever shows up on the screen, you're using a section of RAM and you're intercepting that whole process.
+ Yeah, I gotcha then.
+ Earlier, Joe was talking about these cartridges that I sent.
+ I'm going to share.
+ Can you send them to some help?
+ One of these.
+ Here we go.
+ So this is one that, that I sent Joe.
+ And it's this, you know, John Oligar little thing.
+ And as you can see on the back, it says 2716 by four.
+ So, you know, because back in 83, I think this one is.
+ What's the date on this?
+ 83, yes.
+ You know, back in 83, 2716s were, you know, reasonably, reasonably, you know, easily available.
+ And this was one of the, we don't know what it does.
+ It's a tape duplicator.
+ Isn't that obvious?
+ Probably.
+ Yes, exactly.
+ And it's one of the ones I can't get to run.
+ Yeah.
+ And Joe, you didn't power this up.
+ You just pulled the chip out and read it, right?
+ Yeah, exactly.
+ I mean, if you flip it over.
+ Yeah.
+ Yeah.
+ It's got some weird.
+ Yeah.
+ It has all kinds of these bodge wires on it that, that change what the original cartridge was supposed to do.
+ Yeah.
+ And like I said, I never got any of those cartridges to work in the cartridge that they came with.
+ Okay.
+ I could dump the ROM and put them on another cartridge that, that I had created and then I could get them to work.
+ Yeah.
+ But, you know, I'm not exactly sure what was going on with, with all the bodge wires there.
+ That would take a, an afternoon of sitting down and mapping that out and figuring out what address it's actually mapping to.
+ And I haven't had that afternoon yet.
+ You copious free time.
+ Yeah.
+ Yeah.
+ I hear you.
+ But all the things that you sent, Joe, were on those cartridges?
+ I mean, the red board with the ROM?
+ Use the, use the, um, um, oliger cartridges like that.
+ There were several oliger cartridges.
+ Uh, that, that I was sent.
+ And, uh, there, there were different vintages.
+ So some of them were using larger EPROMs and some of them were using the smaller ones.
+ Yeah.
+ There's another one that uses a 2764, which is an 8K ROM, EPROM, rather.
+ Yeah.
+ Yeah.
+ But you got them to work on the 1510 clone, huh?
+ Okay.
+ Good.
+ Some of them, yeah.
+ Well, yeah.
+ 1510 clone just, just maps it into the same address space.
+ As the original one, so.
+ Okay.
+ Okay.
+ Interesting.
+ Yeah.
+ It'd be nice to get those from you so we can, you know, conglomerize all that stuff into
+ one place.
+ David, have you posted them out to your.
+ Yeah.
+ As a matter of fact, that's what I was just showing was, uh, they're, you know, they're
+ on the website.
+ They're already out there.
+ Okay.
+ I'll, I'll send a link to the, um, to the list for where those, where those things are.
+ So speaking of bodges, Carl, would you like to talk about your, your bodgery with, um, you
+ know, sure.
+ I mean, before we hop off of that, let's, uh, you know, one thing we kind of noticed,
+ um, when we were all meeting, uh, uh, on Friday was, or Saturday was, uh, uh, Ryan, I asked
+ Ryan because I wanted to get him the cartridge.
+ Finally, his cartridge, you know, I've been waiting to see what he, what programs he wanted
+ to program, program on it.
+ Uh, so I asked him earlier in the week and he gave me some programs, some of which are
+ his own.
+ I mean, not his own, but they're from this Bob's stuff, um, which I, I'd have no, I
+ have no idea what that is, but well, I've seen some of them now, but anyway, um, one was
+ impact.
+ He wanted impact on there.
+ And the other one was, I think that's an asteroid clone.
+ Yeah.
+ Cross, cross, cross the road or something.
+ Um, but anyway, uh, when we, when I did impact, I had two versions of it, right.
+ That we, in our own, you know, in our own, uh, Google drive and, uh, one was an earlier
+ version and I was asking, well, what's the difference, Ryan?
+ He's like, well, uh, the later one, I think, uh, I don't know, Brian, you probably explained
+ it better than me.
+ I'm not sure why there were the two versions.
+ Um, oh, that was, well, it, it depends, but that was probably because the first one was
+ done with my, with the loader that was like the original ROM.
+ Okay.
+ Builder ROMs.
+ But I had to, because of the way, whatever software he's using to make those P files, I had
+ to tweak it to auto start at a different line number.
+ Okay.
+ So basically I took the, I took the latest one that Ryan made.
+ And the later ones use the tape like loader.
+ Okay.
+ And we kind of found a, uh, it's not necessarily a bug, but it's kind of an interesting effect.
+ Uh, when, when he selected impact and hit reset, it just came up like instantly.
+ Normally when you do a cartridge and you reset it, you know, the, it's got to clear the memory.
+ It's got to do, you know, it takes a couple seconds to, before the cartridge actually plays.
+ Right.
+ Well, when he did impact, you, you hit the reset button and the game is running right away.
+ I mean, it's just that fricking fast.
+ It's like, wow, what the heck's going on here?
+ So we kind of figured that, you know, since the 1500, we were playing it on my 1500, uh, clone,
+ right.
+ Uh, the TS 1000 with the 1500 ROM in it.
+ And since the 1500 ROM doesn't really check memory, if the cartridge is there, um, that's
+ what we suspect was happening because in his loading code, he doesn't clear any memory and
+ do any of that extra stuff.
+ So the game is basically you hit reset, you know, the ROM starts, goes to the cartridge,
+ loads it and runs it.
+ There's no memory clearing or, you know, memory checking or cause that, I mean, we were kind
+ of theorizing that, you know, uh, I'm remembering the 1500 ROM basically sets RAM top at 16 K
+ because it assumes, right.
+ They're 16 K in the machine.
+ Um, whereas the 1000 and the ZX81 kind of figures out where RAM,
+ top is, right.
+ It's got to go and decrement or increment or, you know, as it's checking memory.
+ And then when it fails, that's what it says.
+ Okay.
+ Well, that's, that's what RAM top is.
+ Um, so, uh, it's kind of a side effect on the 1500 where that program would just load
+ instantaneously.
+ I'm talking, you know, it was just so fast.
+ We were kind of surprised.
+ It's like, what?
+ Well, it loaded like any cartridge would on any other system, which is, you know, instantaneously.
+ Right.
+ Right.
+ And so, you know.
+ Thanks, Adam.
+ Well, that gets to the difference here is that, you know, this, this system was designed
+ with the idea that, Hey, we don't have anything that's written to run from ROM because we didn't
+ have any way of, uh, previously of plugging them in and they said, well, we could build it.
+ Right.
+ Well, but then you would have to ask, you're trying to leverage all the games you have and
+ you'd be asking someone to go make a ROM version of the cartridge.
+ Um, and so then you'd say, well, where are we going to put that code?
+ Cause if many of those games were written to have like a basic loader and they'd have
+ to rejigger some things I suppose wouldn't be too hard.
+ And I think they just decided, well, Hey, what?
+ And they asked some guy and he said, Oh yeah, I could just, we can just put it here and here
+ and I'll just copy it in.
+ And it won't know the difference whether it loaded it from tape or not.
+ And that copy goes and takes a little bit of time, but it's not fairly that much time
+ that LDIR, although it's not the fastest copies you can do, it's pretty fast.
+ Yeah.
+ I was surprised.
+ I was surprised that it's, yeah, it's just basically instantaneous in my eyes.
+ And so the thing is that what gets leads to the question I was going to ask the more hardware
+ knowledgeable is I realized, Oh yeah, I skipped the, I skipped the memory and knit, but I think
+ my rationalization was, but I'm doing a tape-like loader so that the memory and knit in the original
+ loader, basically, I guess the TS-1500 ROM must've set RAM top at least.
+ Right.
+ It does.
+ And as, as Carl says, it's assumed it's got 16K, but, but eventually in the basic one,
+ it'll still do the test or I say test, it zeros it out.
+ It still does that.
+ And, or is it just that it expands the display file?
+ That may be what it is, but either way, the, for some reason, whoever wrote those, um, loaders
+ for the original cartridges put in the very first thing he does.
+ One of the first thing he does is he saves RAM top in a register, then zeros memory from 16K all
+ the way down to the start of 16K puts, puts RAM top back in the system variable and then sets
+ all the other system variables because they just got zeroed and maybe some of them weren't
+ set up anyway, but then, but since that loader doesn't restore system variables, he's got to
+ set the key ones that the minimum ones you need and the byte at the top of RAM and then copy
+ the program in.
+ I wanted the tape loader says, well, I'm loading most all the system variables and the ones I
+ don't, I think one of those should be zero.
+ And one of them, you, you, you, I'm going to set anyway.
+ Um, so I'm basically writing all of the system variables and I'm writing RAM up into at least
+ the length of the program.
+ Um, so I think I just decided to skip the zeroing of everything.
+ And so then the question was like, well, do I actually need to, is it something I should
+ do?
+ Um, there was the idea of perhaps perverse idea of being able to ramify a one or two K program
+ in which case I'll, uh, I guess you could always assume you had at least one K, but, uh, you
+ know, if I really need it, if you don't have one K, then I guess you're in trouble.
+ Yeah, I guess, I guess the point is, is I guess I can get away with not zeroing all that memory.
+ Well, certainly the other thing too, I'm certainly writing all the memory up to a point, but not
+ all the way to the end of RAM.
+ I'm not doing that.
+ Well, the thing is too, is let's look at why Timex or even Sinclair did that in the beginning.
+ Right.
+ So on the ZX81, they needed to know where RAM top was, right.
+ But you could have a 16 K RAM pack or you could have the one K.
+ So that's kind of how they're figuring out where RAM top is, depending on how much RAM the
+ system actually has.
+ Right.
+ We're on the 1500.
+ We know there's 16 K there.
+ It's built into the machine.
+ Granted, if, if some of the 16 K is bad, I don't really think that that program of initializing
+ memory is really for that, right.
+ I don't, why, if it's bad, it's bad.
+ Well, what's it going to do?
+ The thought was, the thought was whether or not it needs to zero it, because that's really
+ all the routine was doing.
+ Right.
+ But that's what it's doing.
+ It's decrementing it and making sure that it's actually writing to the RAM, right.
+ And it can read it back.
+ But does it read it back or does it just zero it?
+ That's not what that routine did though.
+ It just zeroes it?
+ I think it does write it back.
+ It reads it back because it needs to know if it failed.
+ So it knows where the end of RAM is.
+ Yeah, but it didn't do that.
+ End of RAM was already.
+ I don't know about the cartridge one.
+ I'm just saying in the Timex 1000 and the ZX81 ROM.
+ It does that.
+ The ROM does that.
+ But for the cartridge loader, it did not check.
+ It just, RAM top is already established.
+ Okay.
+ So in the case of a 1000, the unit routine has already been done.
+ Okay.
+ Right.
+ And that's another thing I'll talk about here in a second, because we found that bug too.
+ In a 1500, it says, hey, I got 16K, boom.
+ Yeah.
+ So probably.
+ Guys, we're going to be moving on to the next subject.
+ Right.
+ Well, I just want to, because there's, I mean, there's, these are important things to, to ask because we now may be able to change the cartridges to be able to load like impact does.
+ Instantly.
+ Right.
+ Right.
+ Instantly.
+ Why do we need to zero the RAM out?
+ Why do we have to wait five seconds?
+ Five seconds.
+ Well, it should be, it's a cartridge.
+ It should load instantaneously.
+ I find that, I didn't even think about that until I saw the impact.
+ Right.
+ We kind of, that's kind of a bug, so to speak, that it's a, it's a good bug.
+ Right.
+ Yeah.
+ What, we don't know that the state of the memory itself, when the computer turns on, we don't know that every, you know, a bite of RAM is already zero.
+ So, potentially, you know, like, especially with Ryan was saying, if you have a program that's smaller than, you know, 16K, if you have like a 1K program, but you're loading that into a 16K space, you know, the display file is going to get built because the RAM's there.
+ And then if the display file has stuff in it, that's not.
+ No, but the display file in either K, in the display file, when I load the p-file, I load what the display file and the p-file had.
+ Right.
+ So, I'm running over that.
+ So, I think the only mod I need to do is potentially zero the other couple bytes of system variables that don't get loaded from the p-file.
+ Okay.
+ There's only a couple.
+ And so, everything else is written and it's up to the end of the variable space.
+ And then I set the byte at the end of memory.
+ Anything in between is unused.
+ And so, the value there doesn't matter because it'll get paved over if it's getting used later.
+ So, I think I'm good except for a couple bytes that I need to zero.
+ Yeah.
+ My thing is we may be able to go into some of the programs that we've already converted and just knock out the memory zeroing, you know, part of the program.
+ And see if that program loads instantly and works okay.
+ Right.
+ Like flight simulator, for instance.
+ Right.
+ Or even check, you know, all of those things zero out the memory.
+ Right.
+ So, there is that, like Adam says, that three, four, five second delay before the cartridge actually starts.
+ Remember, that's only going to happen on a 1500.
+ Right.
+ Okay.
+ Right.
+ Yeah.
+ The 1000 is going to boot up itself and it's going to take its time.
+ Right.
+ But when the thing is on the 1000, it adds time because it does the same zeroing again.
+ Yes.
+ Right.
+ Plus on the 1000, you still have to start the cartridge by hand.
+ The RAND user.
+ Right.
+ Yeah.
+ Right.
+ Yeah.
+ That's the slow part.
+ Yeah.
+ That's the slow part.
+ But then again, you know, once you start the program with the randomized user, it still takes that five second, you know, we'll just call it five seconds before the program starts.
+ So, you know, if we took out that part of the initialization and these cartridges, it may start right away, you know, on a 1000.
+ Even on a 1000, it'll start as soon as you hit enter after randomized user 8192, bam, the program will just run.
+ Which suggests another, another, gee, nice to have feature of the new design would be an optional 1500 ROM to just switch out your old ROM.
+ Why not?
+ Why not?
+ Yes.
+ Because Carl alluded to that earlier.
+ Yeah.
+ The other thing I kind of wanted to mention real quick before we kind of get off of this is at one point, Ryan was making these programs, right, for me to test.
+ And I was mainly testing them on the 1500, but one time it failed.
+ And then I said, well, I'll try it on the 1000.
+ And the 1000, the program actually worked.
+ And so what's the difference there, right?
+ The difference is the 1000 actually goes through all of its initialization, all of its variable setting.
+ You know, it sets up all of the variables before you even try to start the cartridge, whereas, of course, the 1500 doesn't.
+ So that was the difference there.
+ The 1000 fully boots, what I call, quote, unquote, fully boots before the cartridges even tried to run, right?
+ And that was just the bug in my initial tape loader.
+ I wasn't doing a few of the inits that the other one did do.
+ Right.
+ But it was an interesting bug.
+ That was kind of a bad bug because obviously it didn't work on the 1500, but it did work on the 1000.
+ So it's kind of like, OK, now we need to understand why that is.
+ And, of course, Ryan found out why that is and fixed that.
+ But so I'm just kind of alluding to the fact that, you know, we're kind of finding some interesting, you know, bugs by this cartridge player just in trying to convert programs to run in the ROM.
+ Right.
+ So that's just kind of.
+ Can I maybe take the liberty to wrap this up by saying a couple of things about the cartridge player?
+ Would that be cool?
+ Sure.
+ All right.
+ So since we had the opportunity to use it on Saturday, we actually played four games, which might be the most time that these games have been played in quite a while on real hardware.
+ We played the Asteroids Clone Impact, a good game if anyone gets a chance to use it.
+ You guys alluded to earlier that I was losing my place on the keyboard.
+ So you're trying to hectically move around the screen with your little, you know, square spaceship to try to shoot with your little squares to shoot the other squares that look like asteroids that are outlined.
+ But you keep losing your place and then you die.
+ And what I found interesting about them, because we played one of these games made, Ryan, about 2013.
+ I think the more modern ones.
+ 2012, 2013.
+ Okay.
+ And then we also played Crazy Kong and the original official Frogger.
+ And they're so different.
+ They take such liberties with the gameplay.
+ For instance, Frogger takes two screens to play the game, which, you know, normally takes place on one.
+ And it's interesting because the Crossy Road game, the graphics are so, so primitive, but they move so fast and quickly that you kind of have to wrap your head around what's trying to be displayed on the screen at one time.
+ And so you're like, what is happening?
+ What am I seeing here?
+ And so we were all three of us interpreting what might be going on on the screen.
+ And we did figure it out.
+ And there's probably instructions which we could have read and they would have told us.
+ But why read those?
+ But it was a good time.
+ And I did, I posted a picture to the group where I played Crossy Road.
+ I think it was Crossy Road.
+ And I filled up every single high score in the high score table.
+ My top score was eight.
+ So if anyone wants to try to beat it, please do.
+ Because it's pretty damn hard.
+ That's all I've got to say about that.
+ Y'all didn't do States and Capitals?
+ We didn't.
+ Can I say a couple of things?
+ I've got to leave.
+ I'm sick.
+ I've got to go do some other stuff.
+ One, David, did you get my next box with those?
+ I did.
+ Good Lord.
+ Yeah.
+ Good Lord, right?
+ It's like I didn't have the heart to throw them away.
+ I thought I'd leave that to somebody else.
+ But maybe there's something useful in there.
+ Right, right.
+ Is that the melted box of tapes?
+ I was talking about two FDD 3000s.
+ Yeah, 3000s that I said.
+ They were in the fire at my place.
+ And they didn't come through it very well.
+ But like I said, I didn't have the heart to throw them away.
+ The other thing I wanted to say was to Johnny Red.
+ How's your vacation going?
+ Going strong.
+ Good.
+ Can you hear me?
+ Yeah.
+ Going strong.
+ Fine.
+ Okay.
+ You let me know when you get back so I can send you this box that I got here.
+ Okay.
+ All right.
+ Okay.
+ That's all I have to say.
+ Thanks, Jack.
+ I guess.
+ Well, get better, Jack.
+ Yeah.
+ I'm trying.
+ I've been down for three days.
+ Stomach flu or something.
+ I don't know.
+ Good thing this meeting is virtual.
+ Yeah.
+ Yeah.
+ No kidding.
+ Anyway, I'll see you guys all later.
+ Thanks, Jack.
+ All right, Jack.
+ It kind of alluded to that.
+ I mean, if you sent those to you, David, you know, that's kind of one thing I'd like
+ to get at some point is one of those floppy drive systems from Timex.
+ I don't have any of those.
+ They're melted, though, right?
+ Are they melted?
+ I will have to show you.
+ I'll bring.
+ Yeah.
+ It's more like an FDD3.
+ No kidding.
+ Let me put it this way.
+ The 203-inch floppy disks I had were just melted into a big lump.
+ Ugh.
+ Mm.
+ Yeah.
+ It was disgusting, man.
+ You can't believe how much I've thrown away.
+ And I sent a whole bunch to David.
+ Yeah.
+ Yeah.
+ So.
+ I'm sure he's thanking you heavily right now.
+ He's like.
+ Well, let me put it this way.
+ You know, I always assumed that the entire shell of a FDD3000 was steel.
+ And I opened Jack's box today.
+ And they're, you know, face side up are these two very burnt, very oxidized, you know, because
+ they've been through a fire, FDD3000s.
+ And one of them, the top shell has clearly melted away.
+ So I was like, oh, that part's aluminum.
+ Yeah.
+ You know, the aluminum that was in my shop, it just puddles.
+ Little puddles.
+ Yeah.
+ Anyway, I've got to go.
+ I'll see you guys later.
+ Okay.
+ Thanks, Jack.
+ Carl, I'm going to spotlight you.
+ Dive us into the world of recreating a specific computer.
+ Okay.
+ So I don't know how many of you have had the chance to look at Adam's, you know, we did a
+ pretty intensive video of basically kind of what I'll highlight here is, you know, everything
+ that I found differences of, you know, between the Cerenzi cases and probably like the, you
+ know, the UK cases for the Spectrum and also the 1500 for that matter.
+ So is there any show of hands here?
+ Anybody has seen that?
+ I mean, there's got, it's got like 80 views, which I was kind of surprised how many, how many
+ people are watching or what, who's watching that thing?
+ Who doesn't want to see that video?
+ I mean, 80 people come on.
+ I mean, I don't think it tracks doubles.
+ You know, I mean, if you watch it again, I don't think it counts.
+ It probably does.
+ I've watched it 79 times, so.
+ Oh, well then, okay.
+ So, I mean, if you haven't watched it, I would recommend that because, you know, it's like
+ 45 minutes long and it gets into, you know, great detail about all of these little things.
+ To give a little bit of background on that, we recorded it on Saturday evening for about
+ an hour or so and I edited it together yesterday and tried, I wanted it to, it took long to
+ edit because I added some info at the beginning, which ended up taking way too much time and
+ I should have just left off.
+ But yeah, Carl gave a nice little overview of what she's going to talk about now.
+ So, basically, yeah, I got some Cerenzi, I got a Cerenzi 1500, CZ 1500 and a Cerenzi CC 2000,
+ right, which are basically the Timex Sinclair 1500 and the ZX Spectrum respectively, right.
+ So, Cerenzi, you know, they imported a lot of their parts from Portugal, obviously, Timex
+ in Portugal.
+ Johnny Red can probably slap my hand here if I'm saying anything.
+ That's probably not true.
+ But, and so, the case design for the 1500, you know, obviously, that came from Portugal Timex,
+ right.
+ I think, I got somebody with a mic.
+ Go ahead.
+ And then, obviously, what they did is they just changed the plastic that they used to
+ black, right, and, or, I think they're still painted silver, but I don't know what plastic.
+ Anyway, they made him black and it uses the same case design as the 1500 did.
+ And so, which I, obviously, is a adaptation of the ZX Spectrum case, right, the rubber key,
+ 48K, 16K Spectrum case, because the Sinclair ones had, you know, Sinclair kind of embossed
+ on the top, you know, it was raised Sinclair lettering.
+ And then, of course, it had the little white, or the raised ZX Spectrum, and they painted
+ those white.
+ And so, Timex Portugal took that away and put those little flocks, little vents, fake vent
+ things on the top, right, like every Timex Sinclair 1500 has, and they, you know, made them
+ silver instead of black.
+ And, you know, my idea was to take a Timex Sinclair 1500 case, stick a Spectrum motherboard
+ in it, put my NTSC ULA in there, and change the crystals out to match, you know, NTSC color
+ burst and the 14.111, I think, megahertz main crystal, which is what's used in the 2068.
+ And then basically, you know, change the modulator out if I needed to, because the Spectrums use
+ a UHF modulator, right, so they're up in the UHF 34, 36 channel, whatever it is up there.
+ But the problem with the modulators, right, is we all, maybe we all don't know, but the UHF
+ ones, the output of the, you know, the RCA jack output is on the left side of the modulator.
+ And so you have to have the matching cutout on the case, right, for that.
+ So all the Spectrum cases, you know, they have the cutout on the left.
+ Well, the VHF modulators that we use here in the U.S., and apparently they use in Argentina
+ because these Cerenzi's have the VHF modulator in them, you know, the output of that, the RCA
+ jack on that is on the right side of the modulator.
+ So the hole for the casing has to be on the right side.
+ So you can see on the Cerenzi cases where, you know, they filled in the left side hole.
+ You can kind of see where the mold is there, and plastic is, you know, there still.
+ It's not, you know, they filled it in so that there's no hole there.
+ And then, so luckily the Argentina ones use the VHF modulator, so we don't have to do any
+ kind of changes there, which is nice.
+ The cases already have the hole for the right side output of the RF modulator, so no changes
+ need to be done there.
+ I mean, that wouldn't have been a problem with a 1500 case, right, because obviously North
+ America, it's going to be on the right side anyway, so the case would have the proper molding
+ output.
+ Hey, Carl.
+ Yeah.
+ I'm going to share some pictures, because people are putting them hopefully in the chat.
+ I think that would be better than looking at my mug.
+ Just sitting here, yakking.
+ All right, so here's the, and I think Gustavo has told us this, Cervaini, the W is a V sounding,
+ so this is the Cervaini 2000, right, the CZ2000, and Johnny Redd was saying that this particular
+ case, I'm going to switch to another tab, that they actually made a spectrum in it.
+ Yes.
+ Right, and so here's the spectrum, and I'm going to, and your end goal, just to jump ahead
+ a little bit, your end goal is to create, recreate the 2000 prototype.
+ Right.
+ Okay, so, and then here is this terrible photo from Creative Computing, the April, April 83
+ issue, and this is from the Consumer Electronics Show, that they took this picture, so it would
+ have been January-ish, and you can see the similarity, as you're saying, Carl.
+ Right.
+ Between these three things.
+ Okay, go ahead.
+ Right, so keep that picture up.
+ Can I say something about that picture, too?
+ Go ahead.
+ When I was putting that into the video, and it was enhanced and full screen on my screen,
+ just at Timex 2000, man, does it look pixelated.
+ It is, I thought, Carl's working with nothing.
+ I think that's the best picture we have, right?
+ I wanted to ask about that.
+ I think that there's another picture, too, but not great.
+ This is the case of the Serrani machine selling in Argentina.
+ That's the only, yeah.
+ The only minor changes is the level you have in color on the right side, apart the zero number.
+ This is a plastic sticker.
+ It's not an issue.
+ It's not volume.
+ Well, actually, Gustavo, we have another picture somewhere, and I don't remember where it is,
+ that seems to indicate that these little color dots on the right-hand side are raised.
+ Exactly, yeah.
+ Yeah, they're domed.
+ Okay, Carl.
+ And there's some other conversations that have been around that there actually may be a divot,
+ you know, a cutout, kind of similar to what the Timex Sinclair 2000 label, you know,
+ has a cutout that it goes into.
+ Some people were thinking that there's a cutout for those colors to fit into as well, you know,
+ and I'll say this much as far as that is I'm not going to make a cutout for them.
+ I am going to probably buy some domed stickers that I found on Amazon that are basically for
+ LGBTQ, whatever, their rainbow, right?
+ So, actually, yellow, green, and blue are right next to each other on that, on the, you know,
+ the LGBT rainbow.
+ The red is on the far end, and I think they have an orange color in between the red and the yellow.
+ So, I'll have to kind of cobble that out.
+ But I think that'll get me close to mimicking that part of it there.
+ I would say, Carl, given this was a prototype, and that that other existing case already had
+ a cutout for the label, that that color piece was probably just a sticker at the time.
+ I think it's a dome sticker because, like David said, we do have other pictures of it from other angles,
+ and it looks like it's domed, right?
+ And so is this LGBTQ decal.
+ It is a domed, it's like epoxy domed, right?
+ So, it'll match that very, very closely.
+ I don't think there'll be black in between the colors, like it kind of shows here.
+ You can see a little bit of black in between each color.
+ Maybe I can do that.
+ If I cut each color out individually, I could, you know, put it on a piece of black paper or something.
+ But the other thing is, if you go back to the CZ2000 case, yeah, you'll notice that it's, for one thing, it's black.
+ So, I'm going to have to paint my black case silver.
+ Yeah.
+ But I've thought about this a little bit more since I've met with the folks here in Albuquerque,
+ and I might have another solution for that.
+ But you'll notice over by the enter and the space key, there's the rainbow coloring, right, that we had on the spectrums, right?
+ The spectrums came with that just kind of as a – and on the 2000 prototype, that's not there.
+ No, that's why you covered the four dots.
+ Yes.
+ Right, right, right.
+ To indicate the color, yeah.
+ But my point is, is I had to paint my faceplate to paint over that.
+ To get the black.
+ Right, I got rid of the rainboing.
+ And you'll see that on the video that Adam did, you know, because I've already done that.
+ Carl, did you get a chance to watch that video?
+ I'm not even sure if you've seen it yet.
+ Yeah, yeah, I did.
+ Yeah.
+ Great job on that, really, considering how we were splicing that together.
+ But anyway, but I kind of mentioned to Adam on the video that I thought at the bottom of the case,
+ you see how the bottom of the case under the keyboard there, I thought that was all black.
+ But obviously, I'm looking at this one here, and it's silver like the rest of the case.
+ Um, in that case, I'm thinking I will use a 1500 case because it's already silver.
+ Um, and just the problem, well, yeah, can I derail you?
+ I can do that myself.
+ But okay.
+ I talked to Adam, and in looking at this photo, and David could help me here, is that this is obviously taken with, you know, the light from the front.
+ And I think that the matte plastic, black plastic is backscattering some of the flash to make the plastic look lighter than it is.
+ And I think this is just a black case with a flash.
+ Oh, I don't know.
+ Uh, I don't know.
+ But look at the difference between the, um, um, the, you know, the black metal plate and the, at the very front of the computer.
+ I don't know.
+ Which, which part?
+ The front edge?
+ Yeah, yeah, the front edge.
+ Yeah.
+ The front edge is just, the black metal plate doesn't go over the edge.
+ That's a, that's the rest of the plastic at the top.
+ And it's matte too.
+ Yeah.
+ Well, you could show the Cerenzi, the, the CZ2000.
+ And that's black.
+ Yeah.
+ What is the normal color of the, of the plastic in the, in the 1500 machine?
+ Let me, let me find another picture of the 2000.
+ Because in case, for example, the FDD3 system is silver, but if you have a screw or whatever,
+ you have a chance only mark the paint and then behind is black.
+ It's overpinting.
+ It's not the real color of the plastic for the FDD3 case.
+ So it's not bright silver, like this 1500, the Cervaini 1500.
+ So both, to me, both of the 2000s look like they have essentially a sticker overlaid on the plastic that is a different color.
+ And that contains the keyboard layout stuff.
+ Yeah.
+ I'm just saying that I think this top case.
+ Thank you, Joe.
+ Is, is black.
+ Hey, there's the other picture.
+ See how the colors are.
+ Yeah.
+ Here's the other picture.
+ This is from Johnny.
+ Brad, thank you, Johnny.
+ So, and this is what makes, this is why I think those color dots are, you know, sort of, you can see that there's some sort of weird recessing.
+ Yeah, they're like inlaid.
+ Let me, let me see if I can zoom in on this.
+ Okay, cool.
+ And, you know, in, if this were black and white, I mean, if this, if this were a black case, then wouldn't it appear more like the 1000 in this image versus the grayish it is?
+ In my opinion, use the same plastic like the 2086 or maybe.
+ Or, yeah, or the 2048 is black.
+ Or the 1500.
+ Or the, or the 1000.
+ Well, I think, I think they were going with the new design language, right?
+ Which was all silver.
+ That's right.
+ Everything was going to be silver.
+ And I think they were basically starting that with the 2000.
+ Other than the 2040 printer there, which they showed silver ones in the, in the pictures on the back of the, of the 2068 box.
+ But there were never, I think, any of those made.
+ Of course, I have, I have one, but that's just my own.
+ I painted.
+ But, yeah, I think anything in the 2000 line was going to be silver.
+ Look, look at the, look at the cassette.
+ 2020.
+ The 2020 is silver.
+ Silver-ish.
+ Whatever you want to call that color.
+ It's certainly not black.
+ Yeah.
+ You know, and the 2040 printer came out before all this.
+ So, I don't even know why they called it the 2040.
+ Maybe because 20 columns, 40 columns.
+ I don't know.
+ Anyway, of the 2050 modem, silver.
+ Yeah.
+ Right.
+ The 2060 never came out.
+ 2065, 2060.
+ But the 2090 joysticks, those are silver.
+ Well, no, I don't.
+ I can't.
+ Maybe those are black.
+ Yeah, that's.
+ Yeah, but the knob is silver.
+ The knob is silver.
+ I guess I would have to, I guess I'd have to ask David, you know, all the documents that
+ you're looking at, what was the timeline for the design language?
+ Because this could still be before that they did that.
+ Otherwise, why is the faceplate black, if that is the case?
+ Right, right.
+ Right, right.
+ So, to your point, Ryan.
+ Because you use the mask for the spectrum.
+ Remember, Timex created the spectrum in Dundell factory.
+ They built it.
+ Yes, exactly.
+ Maybe get one of those and then put here.
+ Same mold.
+ Gary was hired, if I recall correctly, he started in early January.
+ About the same time that they went to the Consumer Electronics winter show.
+ So, I think, I think that Carl is correct about, they had a new design language that they wanted
+ to do, that they wanted to go with, with silver.
+ Because the other thing here, too, is look at the Fox net, look at the fake fence, see
+ how black they are?
+ Yeah.
+ If the whole case was black, wouldn't that, more, there wouldn't be as much of a contrast.
+ There wouldn't be as much contrast, yes.
+ Yeah.
+ Are those, well, if the spectrum is black, maybe this machine was black.
+ Let me go back to the, I think it's because the inside of those is, is not matte.
+ It's, it's not textured.
+ And it's not reflecting, it's not backscattering the light, it's coming from the front.
+ Or, in that, in that previous photo, you can see it's coming from the left in the front.
+ Yeah.
+ Well, this is.
+ In this photo, the light's coming directly from the front, a flash on that camera.
+ Well, look at, no, look at the shadow, Ryan, the shadow down at the front.
+ There's a light clearly coming from overhead, because if it.
+ Well, not very, well, I mean, yes, overhead, but I'm, I'm saying it's not reflecting off
+ the smooth face plate back to the camera.
+ Right.
+ Okay.
+ Right.
+ And so, but the, the matted plastic of the rest of it has surfaces that will face the camera
+ and scatter, backscatter some of that light.
+ Yeah.
+ Making it look like a lighter color than it is.
+ So, so Adam says silver, gray, blackish.
+ Yeah.
+ Don't forget that this is the new.
+ Oh, I know, I know, I know what it is, David.
+ Yeah.
+ It's, it's space gray.
+ It's, oh, there we go.
+ Yes.
+ Apple stole the color.
+ No, it's, it's, it's a joke.
+ The joke is that the space gray keeps changing.
+ No, I think, I, I think it's black because if you see on the top, the lines, the vertical
+ lines, okay.
+ On the plastic, you see black inside there.
+ I think that those are filled with something.
+ I don't know.
+ I think they're filled with something to create contrast personally, but.
+ No, I'm saying, I'm, Carl, do you have, do you have the, the case there at hand?
+ I do.
+ Take a picture.
+ No, well.
+ Well, that's in the video as well.
+ You guys can definitely.
+ Well, but if you look, if you, if you look inside the, if you look inside the little fake
+ Vans, you'll either see a matte texture or a smooth texture.
+ Oh, I don't.
+ I'm looking at my 1500 and they look like a smooth texture.
+ Yeah.
+ It's probably not textured.
+ Well, if you look at the 1500, the CZ 1500, you still have that up there, I think.
+ Right.
+ Yeah.
+ That's what, that's what it looks like.
+ That's the silver.
+ Yeah.
+ That I plan to put the 2000.
+ Maybe it's a, maybe it's a darker, darker.
+ So maybe they put some, yeah, maybe they blackened out the bottom of the K of the vents, those
+ fake vents.
+ I don't know.
+ Yeah.
+ Fill them in.
+ But yeah, what I'm, what I'm saying is, because those are, because those are smooth inside.
+ Yeah.
+ They don't backscatter any light.
+ Okay.
+ So the light coming from that plastic is going to appear darker than the light coming
+ from the textured plastic.
+ You know, this is, this is feeling like an X-Files kind of thing.
+ You know, I was just going to ask if like, let's just pretend that we know the color.
+ What else do you have planned for this?
+ Like the insides?
+ Cause I know you want it to be more than just cosmetic.
+ You want it to be functional as well.
+ All right.
+ So, so this is your goal, Carl.
+ Right.
+ That is my goal.
+ And I think, yeah, I do think it's silver, but now that you're, yeah, I do see that the
+ vents are black.
+ So maybe I'll have to blacken those out with a Sharpie or something like that.
+ I don't know.
+ I do think it was silver just from the standpoint.
+ I think that was a new design language for them.
+ They wanted the 2000 to be silver because I think the case was designed for the 2000.
+ Let's, let's look at it from that standpoint.
+ The 1500 case was repurposed to be in the 1500 because that was already designed for the
+ 2000, I think.
+ Like, right.
+ You can't, how many slots you have on the cases.
+ You mean the, the speed vents?
+ No.
+ The, how many slots has in, in the plastic on top.
+ Oh, I think.
+ It's the same mold.
+ Are you sure?
+ It's exactly the same.
+ It's gotta be.
+ I don't see why they would make a separate mold for that.
+ It's so expensive and so time consuming to make molds that it's not worth.
+ I would absolutely love to find out that one has one more than the other.
+ I would just.
+ I would love to find out.
+ It will personally come and kill you.
+ You can, you can, you can count the slots.
+ Maybe it's much.
+ Okay.
+ I just think that by that argument that you, that you would conclude that the 2040 should
+ be silver and it's not.
+ Well, you're right.
+ But the 2040 came out way before, you know, that's why it is black because it came out
+ for the, it's so much darker though, Brian, but the 2040.
+ Okay.
+ So we've, we've spent like 20 minutes on the color.
+ I'm just saying.
+ I, I, I, you know, I had no doubt in my mind that it was silver, but now that you guys have
+ brought this up, I don't know.
+ I, you know, I'm still going to make it silver.
+ Okay.
+ Yes.
+ But, uh, I do see that there are black in the vents and, um, uh, but the other thing
+ too is, yes, I want to make it functional.
+ And I kind of mentioned that, that, uh, you know, I'm going to put an NTSC ULA in it,
+ change the crystals out, um, change it over, you know, modernize it, put new caps in it
+ because the CZ 2000 that I have, uh, one of the caps is blown, you know, it's, it's
+ exploded.
+ Um, so that needs to be changed.
+ Um, so some other.
+ Another notable things that I noticed is on those pictures that, that, uh, David had,
+ I think the, the keyboard mat is actually more gray.
+ Yes.
+ Right.
+ I think that's like the original, the original spectrums came out.
+ They were pretty gray.
+ Um, I don't think you can really get those mats anymore in the aftermarket.
+ Uh, they're more of a bluish gray.
+ Uh, they're kind of darker.
+ Um, so I don't really have an original one in there because looking at those pictures,
+ it really looks grayish to me.
+ Um, but anyway, um, and I think, and I do want to put something here in Carl's defense
+ about colors, uh, about colors when he was here on Saturday and something that the videos that
+ we created, um, don't show, um, at all, even though I, we tried to do it and some of
+ it was, you know, I cut out is that it, um, you can't tell the color differences really
+ in the video.
+ I mean, you can't to some extent, but like the just small color differences, um, or they
+ look like small color differences in the video are quite different in, in real reality.
+ And, um, it's, it's hard to tell colors and, um, like with the rubber mats he's talking about,
+ like they're completely different colors, um, in reality.
+ And in the video there, they don't look basically the same.
+ You just need to upgrade your video camera.
+ I probably do.
+ I'm accepting donations.
+ So, yeah.
+ So on the video, you'll see that I bought two mats, right?
+ I bought the mat that's supposed to be the gray one, like the original spectrum, but of
+ course it's not, it's not, it's, it's the, basically the modern equivalent that we can
+ get today.
+ Um, and I bought a black mat, right?
+ Because I kind of wanted to see, well, what does the black look like against the silver,
+ uh, casing?
+ Um, I, I kind of like it that way, but you know, like I said, I'm trying to
+ mimic more, um, you know, the original design because I actually even thought about getting
+ a silverish, uh, keyboard overlay, the metal, you know, make that silver as well instead of
+ black.
+ Like it is in the 2000 pictures, but again, that's, you're going off the, you're varying
+ from the design that they, that they did.
+ And I'm kind of thinking in my mind, you know, Hey, we're going to make this prototype.
+ They're going to be using parts that they already have.
+ Right.
+ And so they didn't have any other colors of overlays for the keyboard back then that they
+ were all black.
+ Yeah.
+ Right.
+ So why would they, you know, spare the expense of making a different color of that, right?
+ Because that's the underlying color.
+ So all the silk screening of the, uh, you know, the, the basic commands and things like
+ that, that has to go over that base color, right?
+ You would have to make, are they going to make a one-off of a different color before they
+ send it to be silk screened?
+ I don't think so.
+ Right.
+ They probably just, uh, it's a prototype.
+ They could change it later if they wanted to, but they needed to have something physical
+ to show to people at CES.
+ Right.
+ And so my intention is just to create a, as close as I think that we can get, right.
+ Maybe the color won't be right, or, you know, maybe there's one extra vent on the, you
+ know, the, you know, but it, you know, it really doesn't ultimately matter at this
+ point, but, um, uh, the other thing I kind of wanted to bring up is, uh, Adam mentions
+ the bottom half of the cases are different colors, right?
+ Except for the spectrum spectrums, all black bottom is black.
+ The top is black, which is all black.
+ Um, but on the time X stuff, I don't know why they did it that way, but you know, the
+ bottoms are different colors, right?
+ Uh, on the 1500, it's really pronounced, uh, because the bottom of the 1500 is kind of
+ like a tannish color, uh, as opposed to silver.
+ Um, it's not painted, right?
+ The bottom is not painted.
+ Right.
+ That's just the, yeah.
+ That's just the color of the plastic mold.
+ Right.
+ And then, uh, this, this reminds me, um, a question we had for Gustavo, because when
+ we were looking at the colors, uh, we figured Gustavo might be able to answer this question
+ since he's seen these in person.
+ Uh, Gustavo, was there a, like on the 2068, there's a little door that if you have a 2068
+ that still has it, that, um, fits over the expansion slot, do the 2000 the, have that
+ down in, uh, Argentina?
+ The 2000, uh, sorry, what is the question?
+ Did it have a little door that fit over the expansion slot?
+ Yes.
+ One of those.
+ Let me start.
+ Uh, yes, in Argentina, the machines sell here.
+ We have complete and also the, yes, with this accessory.
+ But with the Cervaini, Gustavo, did the Cervaini have that thing?
+ No, no, no.
+ The Cervaini, no, it's open.
+ Okay.
+ Okay.
+ Thank you.
+ I never see any adapter or, or close this.
+ And according to the, the, the slots there, uh, I assume that the 1500 have a 43.
+ There are three slots on, on the top.
+ Uh, I don't know if the Cervaini has 42.
+ That's why if you have the, the, the real case, please count the, how many slots you have
+ on, on the plastic.
+ Not, not, not right now.
+ This is awesome.
+ Okay.
+ This is the funniest thing.
+ Well, you know, I can still talk to you guys while I'm getting this, but you know,
+ work for home.
+ Oh, gosh.
+ Well, what else have other people been up to here?
+ We've got about a half an hour.
+ Yeah.
+ And, uh, what else have, uh, the group been doing in the last, uh, you know, two weeks?
+ Anybody?
+ I count 40.
+ I count 43.
+ I went to a couple of museums in the UK.
+ Ah, yeah, that's right.
+ I went to the computer festival this last weekend.
+ Awesome.
+ Oh yeah.
+ How was that?
+ I saw some pictures from, from that on the internets.
+ It was pretty good.
+ I was there about three hours.
+ So everything I needed to see, um, met one person I I've known for 30 years, but never
+ met him in person.
+ That was good.
+ Yeah.
+ I did the, uh, newsletter called historically brewed back in the nineties.
+ I also did a video on the history of the Lisa and he had that for sale there
+ long as they showed it at the, uh, at the music, at the festival, uh, ran across a gentleman
+ from Arizona, David, by the name, who has a bunch of British computers, uh, including
+ Sinclair's anatomic Sinclair.
+ Uh, he had a ZX81.
+ He didn't realize it was a U S ZX81 until I showed him the two, three switch on the bottom.
+ So he's happy about that.
+ Uh, then I met a British guy that's been in the U S for.
+ Six years, lives just a few miles South of me that has, um, BBC electron.
+ He has a spectrum of ZX81 with ZX band and has a QL and he started to play with the QL
+ with the V drive.
+ So he and I might be talking more neat.
+ So hopefully either one of these people to the, to the meeting.
+ Uh, I'm waiting for them to, I'm sure they're a little busy with the meeting.
+ Uh, so I'm waiting for them to contact me.
+ Cause I gave them, um, Hey, look up ZX zine to find my contact information.
+ I'm waiting for them to hear from them.
+ Then I'll invite them to this group.
+ I didn't mention the group.
+ Uh, but I, you know, I think, uh, the guy from local guys, uh, Steph, Steve is his name.
+ He knew about time.
+ So, but the other guy, I'm not too sure, but he's at temp from Tempe, Arizona, Davis's
+ first hand cameras, last name.
+ So he had a bit of a drive, but the guy, uh, other guy, a bunch of the British guy is actually
+ just five miles from my house.
+ I mean, like that.
+ So I'm hoping to get together with him, offered him as much of the, uh, the 268 software that
+ I've got left.
+ So, Hey, whatever you want, come grab.
+ So, cause I'm trying to get rid of the last of it.
+ So, and he and I might talk QL stuff along with, along with the time of Sinclair.
+ Very cool.
+ Okay.
+ I did count guys.
+ And what is, what is the, uh, what are we saying?
+ 42 or 43?
+ I don't remember.
+ 43 is the 1500.
+ Uh, so the CZ, the CZ 2000 that I have right here has 43, there's 43 vents.
+ Okay.
+ Same as the 1500.
+ Yeah.
+ And I have a 1500 right under it, the CZ 1500.
+ And it's like, you know, I'm just, I'm not, I didn't count it, but I mean, they're, they're
+ obviously exactly the same.
+ Yeah.
+ And like I said, you can see, um,
+ especially look at the 1500, the color on the bottom of the case is not silver.
+ Right.
+ And the, the, the, the, the slot wide is the same.
+ The, the plastic.
+ No, the slot's wider on the 2000.
+ It's only on, on the back part because you don't need to modify the top.
+ Right.
+ Right.
+ Exactly.
+ Cause the, uh, cause the, the expansion opening is only on the bottom half of the case.
+ Exactly.
+ Yeah.
+ You modify.
+ And you can see, yeah.
+ And you can see on the 1500, there's like little bitty indents on the top of the expansion
+ slot.
+ That's where the door goes.
+ The door goes.
+ But yeah, but like you said, there's not, they're not on the, uh, on the 2000 that really
+ just looks like a spectrum case, you know, and you can see on the back and everything.
+ Yeah.
+ And you can see that.
+ I mean, they both have the little, well, I can't really see what I'm, you're, you're,
+ you're, you're, yeah.
+ You're kind of pulling out there, you're teleporting, but, uh, you can see on the expansion, this
+ finger here, uh, see that it's got the little divots.
+ Yeah.
+ These little, and so does the spectrum one.
+ That's why I thought, well, maybe they came with a door, you know, maybe it came with a
+ door.
+ Um, but yeah, it doesn't have those little, um, notches in that.
+ The other thing kind of, since I have this picture is notice on the spectrums while on
+ the 2000, the writing is red.
+ Yeah.
+ Right.
+ And on the, on the 1500, they're underneath and they're white.
+ Yeah.
+ So that's, so that's, what's going to be kind of different where, depending on what shell
+ I pick.
+ Right.
+ So if I paint the black one, I'd have to mask off those, uh, labels, right.
+ So they still would be red and they would be on a back black, back, black ground, background.
+ Um, so, but then I was thinking, well, I can get some transparent label tape for my label
+ maker that is clear, but actually has red ink.
+ It prints on the clear with red ink.
+ Right.
+ I think it would be more authentic if you, um, bought a pad printer and, you know, set it
+ up in your garage.
+ Yeah.
+ I don't, I don't want this to cost me, you know, uh, $10,000.
+ Well, Carl, you're probably only about 2000 away from that, right?
+ Well, not even close.
+ But the square rubbers are the same rubbers that has in the, in the FDD3 system.
+ The power supply plus the driver and the controller use the same rubber, the square.
+ Yeah.
+ The foot rubbers are the same.
+ Yeah.
+ All the feet.
+ I mean, these are like ZX81 feet.
+ Yes, they are.
+ But the Cervaini has what?
+ Does it have the same feet?
+ Yeah.
+ Exactly.
+ Okay.
+ Yeah.
+ I don't think that's a real good distinguishing.
+ It's not around.
+ And also the FDD3 has a thousand expansion module inside.
+ Yes, it has a 1016 RAM inside.
+ Yeah.
+ A 16K module inside.
+ Timex never uses the parts.
+ So here's another thing I wanted to mention.
+ I mean, it's on the K, it's on the video as well.
+ But, you know, we had talked about FCC certification, right?
+ Yeah.
+ And on a spectrum, if you open up a spectrum, it's, there's no shielding inside.
+ It's just the same black plastic that's on the outside.
+ Well, if you open these up, guess what?
+ Oh, look at that.
+ They're shielded.
+ And, and it's on the bottom too.
+ I still have this motherboard screwed in.
+ So, but, you know, it's obviously silver on the bottom of that as well.
+ The other thing is, is let me see if I can get this onto the, you see them in the upper
+ where the modulator is up here.
+ Yeah.
+ You can see there's that black.
+ It's kind of similar to how Timex does it.
+ They, they kind of smear some kind of graphene or I don't, graphite coated something, but it's,
+ it's, it's smeared up here.
+ Interesting.
+ Right.
+ And so it contacts the, um, the silver paint or whatever that is there.
+ And if you notice the modulator has a tang on it, right?
+ It has this tang here and that touches that silver, that, uh, painted on stuff on the top
+ of the case.
+ And of course the whole modulator is grounded.
+ It's soldered here, but so it, it, you know, will ground out the top half of the case.
+ Right.
+ So that's kind of why I was wondering, you know, we had speculated that FCC certification
+ maybe was hard to get, but, uh, this is the same case that the 1500s in, right?
+ And that obviously has FCC certification.
+ They wouldn't be able to sell it here.
+ Otherwise, granted, there's a lot more going on in the spectrum, uh, than probably the 1500.
+ I mean, not a lot more, but, um, I was kind of speculating that maybe.
+ Uh, they did get FCC certification, but they were still already so far down the path of,
+ you know, adding all these features to the 2000 series, you know, the cartridge, the joystick
+ port, extra sound that they were like, well, uh, let's not do this.
+ But the history we've been told was the other way around that because they couldn't get the certification and that it was going to take extra time.
+ They decided to use that time to improve the design.
+ Right.
+ Well, that's what we've been told.
+ That's what I mean.
+ I don't, I don't know.
+ I think we were told that by, I think we were told that by, uh, what's his name?
+ Uh, Danny Ross.
+ Danny Ross.
+ Yeah.
+ Did he really say that?
+ I don't know.
+ But, you know, obviously they spent some time and effort and money to get this.
+ But I also think that, but am I wrong, but weren't some of the other countries that use NTSC also shielded in that, with that paint, but don't need FCC certification?
+ Well, no other country.
+ Yeah.
+ No other country would need FCC certification.
+ No, I know what I'm saying is I think they were painted though with a shielding paint.
+ Well, I think they were painted because these are 1500 cases.
+ I don't know if there's a 1500 case out there that's probably not painted, even though it goes to a country that doesn't require it.
+ You see what I'm saying?
+ Well, I guess I thought I'd seen some, uh, because they needed some shielding, but don't obviously have FCC certification.
+ Because, you know, this, this, this is, this is the Cerenzi CZ-50.
+ So let's, let's see what, let's see what it's also, it's also shielded.
+ Yeah, but you have a few components inside.
+ You don't have the same noise.
+ You do.
+ You're right.
+ At the spectrum.
+ You're right.
+ The numbers of components.
+ And also you have more than one oscillator.
+ Because the, because the, because the, the U.S. spec ZX81 that did exist was painted inside.
+ Yes, it was.
+ And had, and had FCC certification.
+ Right.
+ So clearly, clearly that was sufficient for the guts of an 81 and a 1000, but insufficient for what was inside a spectrum and a 2000 pro tag.
+ Actually, Ryan, they, they experimented with the 1500 case with several kinds of shielding coding.
+ There's that bright silver sort of, it looks like it's electroplated on.
+ There's an, there's another, at least one other instance.
+ I can't, there may be two others.
+ So, yeah, but the, the whole FCC thing really just did, you know, cause all my nerve grief.
+ I have another point to try to decode.
+ The point is the marketing issue.
+ Timex present the Timex 2000 series.
+ Okay.
+ Include the manual and the documentation published by, by David on the website.
+ That in every source code or manual or whatever, Timex mentioned 2000 series.
+ Okay.
+ One of the main difference regarding the, the marketing presentation is in all the documents, they mentioned that the resolution of the machine is high resolution mode.
+ Like a 2048 or 2068 machines.
+ Correct.
+ In, in, in, in a, in a previous document, they have.
+ The cartridge info or documentation, but it's not implemented apparently in one of those machines.
+ That's why it corresponds to the 2048 machine.
+ And if you have the expansion, the original expansion bus, maybe the 1510 module could be an extension.
+ And if you have an extension of the 2048 to use a cartridge.
+ Okay.
+ In this machine, you can plug in an adapter and use the same cartridge like 2068.
+ Because you have the, the, the, the, the, the, the, the, the, the, the plastic mold or whatever.
+ Okay.
+ Okay.
+ Okay.
+ And this is the main difference between the 2048 and 2068, but it's not correspond to the 20 or the, the, the, the, the, the 2000.
+ Because the 2000, yeah.
+ So, here's, here's the, here's the problem.
+ Um, they talked about the 2000 from the beginning, obviously.
+ And they talked about it as a series.
+ Uh, the documentation got, you know, they started writing that before they had the finished hardware.
+ Because they had to have the manual printed in order to be able to put it in the packaging when the thing finally delivered.
+ Uh, Danny Ross made up the number 2068 when he did the announcement and decided that he liked that better than the 2048 and the 2072.
+ And, you know, at some point in 1983, sort of, sort of towards the middle, they decided they're not going to make the 16K, the 2048 model.
+ They were just going to make the one model, which was at that point, still the 2072 before Danny Ross made up this number.
+ So, don't, don't focus too much on model numbers because they don't really mean a whole lot.
+ No, the idea is why present this machine on January.
+ Because they needed to show something at the Consumer Electronics Winner Show.
+ This was, this was a requirement to, you know, in essence, be in the market.
+ If you were not showing at the CES shows in the United States, you know, that raised the question of what is your future?
+ What are you doing?
+ And that's exactly what happened, you know, prior.
+ It got you a lot of free press is what it got you.
+ Absolutely.
+ Yes.
+ But if you, but if you didn't show, you know, the question was raised of, you know, what happened to them?
+ That is not the real machine.
+ No, it's absolutely not the real machine.
+ I mean, and actually Lon has told us that when they showed at CES that that was not actually the computer.
+ The computer was a bunch of boards underneath the table.
+ The computer realized that we have, the 2068 plus the 2048.
+ It was a, it was a probably a juiced up spectrum.
+ At that point.
+ Yeah.
+ But it was not, it was not the final hardware.
+ But also, yeah, in terms of the numbers, they clearly knew they were going to do multiple models.
+ Yep.
+ But they probably figured, hey, we might, we don't know what those numbers are going to be exactly.
+ And so you just generically refer to them as 2000 series.
+ And that's just, that's as simple as that.
+ There's not some sort of conspiracy of, oh, it was going to be the 2000.
+ No, that was just the generic.
+ Well, yeah, that, that part of it is true because it was a series.
+ They were, you know, the 2048, the number does mean something.
+ It means, right.
+ 48K of memory.
+ I thought it stood for the number of fins on the back, the AirVance.
+ I thought it was for that.
+ No, that's 17.
+ Because you had 16K of RAM and 16K of ROM, and you're, well, that's 32K.
+ But yes, you have XROM, the 8K XROM.
+ It didn't add up, yeah.
+ So, you know, the 2048 was basically the 16K version, and the 2072, which is what it was originally slated to be called, was the 48K version.
+ But yeah, as David mentioned, Danny said 2068 for whatever reason, and that stuck.
+ And then, you know, I think market-wise, they were like, it doesn't make sense to make two of these models.
+ It's just going to cost us more money.
+ Everybody wants the full RAM anyway, so they're like, why bother with the 16K model, right?
+ And they were competing against Commodore 64, which is the 4K and the Apple and everything else.
+ Real quick, we have about 15 minutes.
+ Yeah.
+ One of the things that we were theoretically going to talk about was, you know, issues around a real museum.
+ We can't cover that in 15 minutes.
+ Ryan, what we can do is look at pictures that Ryan took at the two museums that he went to in England.
+ Are you able to share?
+ Do you want to do that, Ryan?
+ Yeah, let me, oh, I guess I have to hit share.
+ Yeah, I'll spotlight you.
+ Screen.
+ Start.
+ And we'll talk, we'll talk on our Sunday meeting.
+ I'll try to go through this quickly.
+ So is that coming through?
+ Yeah.
+ Yeah.
+ That's a pretty sketchy looking museum.
+ Yeah.
+ Okay.
+ So that's, so that's the museum in Oxford.
+ This is in Bletchley Park.
+ Yeah.
+ It's Bletchley Park.
+ It's in Oxford.
+ It's on the, in one of the huts that was in Bletchley Park.
+ Yeah.
+ Yeah.
+ Okay.
+ I've actually been to it.
+ It is a very cool museum.
+ Ryan took this picture the other day.
+ And so a big thing that, that, that they have going on is restoration or recreation of some
+ of the old computers going on.
+ I noticed there was a lot of, a lot of activity in terms of restoration and recreation of old
+ machines.
+ I didn't, but I didn't spend a whole lot of time on these, but those are there and a Cray
+ one.
+ Yeah.
+ And then there was a Cray YMP.
+ They do have an 80 right there.
+ It is.
+ MK 14.
+ And I threw in here a picture of another era of the Heath kit, you know, microprocessor
+ trainer or whatever you want to call it.
+ Right.
+ There's the 81.
+ Now, Ryan, I, some of it looks like it's just out.
+ Like the last one of the Heath kit looks like it's like not even being on glass.
+ It's just.
+ Yeah.
+ Yes.
+ Yeah.
+ There's a few like that.
+ Yeah.
+ Huh.
+ Well, so when I was there, actually, they had those meat racks basically set up in the
+ hallway and they had just a bunch of computers sitting on them because it is a very small
+ space and unlike the, the compute, the museum out in California, which is sort of now a major
+ attraction.
+ Their goal here is to get you as in front of as many different computers that they have
+ as possible.
+ And so they literally kind of have them stacked in the hallways.
+ Oh, wow.
+ Yeah.
+ Well, there's some that, you know, they're, they're, they're cordoned off so that, you
+ know, some are behind glass, some are behind the rope, others.
+ I must point out, Ryan, that in this picture, that spectrum looks like it has gray for the
+ back, but we'll move on from there.
+ Yeah.
+ But the paper, but the paper is silver.
+ Paper is silver.
+ Yes.
+ I'm just kidding.
+ And here's a very rare Sinclair light gun.
+ Oh, look at that.
+ As well.
+ So there's a, uh, spectrum plus in action.
+ Oh, could you actually use some of these hands on?
+ Could you like play with that?
+ Oh, yeah.
+ Oh, that's cool.
+ There's hands on here is.
+ Okay.
+ There's a spectrum box.
+ Oh, yeah.
+ Um, then the 128 K.
+ And the micro drive.
+ Toast rack with a interface one micro drive.
+ There's a QL just kind of sad on the shelf.
+ Among its Omega friends.
+ Yeah.
+ I actually had a B box that he fired up to show me.
+ Neat.
+ These were behind a partition, but, um, a later series, I guess, under Amstrad, a professional
+ series PC 200.
+ Yeah, that was a PC compatible, IBM compatible.
+ Yeah.
+ Yeah.
+ Yep.
+ So we see here, though, there is some time X representation.
+ Oh, look at that.
+ And so a bit more than I expected, but no, uh, here, no 1500, no silver machines.
+ Um, then lots of this calculators and some I've not seen yet.
+ Um, you got your, uh, I'm not seeing the enterprise programmable.
+ For example, there's the gold sovereign.
+ No, that's the, uh, sorry.
+ That's the silver Jubilee sovereign.
+ Yeah.
+ And this is a calculator and not a, not a remote control, huh?
+ Yep.
+ I said the same thing to him on Saturday.
+ I was like, what the, right.
+ I mean, it's like, it's like a mini TV there.
+ Yeah.
+ This is one.
+ This is the one with the bent CRT, right?
+ Yeah.
+ Okay.
+ And here's, here's the tube.
+ Oh, wow.
+ Um, that's cool.
+ Cambridge Z 88.
+ Um, some Amstrad, I guess that's somewhat actually, okay, here we go.
+ This is the one per desk based on the QL with the micro drive ports there.
+ Oh, look at that.
+ Wait, those micro drive ports are built into the top of it.
+ Yeah.
+ Look at that.
+ That's crazy.
+ Can you go back to that one?
+ Do you mind?
+ Go back, Ryan.
+ We need to look at this.
+ What the?
+ Oh, yeah.
+ Um, it was also known as the Merlin Tonto, Merlin Tonto.
+ No, we'll see later.
+ Um, another one.
+ Okay.
+ Okay.
+ So in, in, what's nice is in all both museums, I knew since they had the out there, I showed
+ the, I told the guy says, yeah, you know, that I got a connection to this museum because
+ this machine, right.
+ Cause everyone knows where this machine was made.
+ Oh, that's right.
+ In Albuquerque.
+ And so I always have a, whoops, a connection back.
+ The Sol 20 sitting on the bottom shelf.
+ Nice.
+ Some Commodore pets of various vintages.
+ And Commodore 64s.
+ A little TI action.
+ Yeah.
+ More TI action since that came up recently.
+ The 59.
+ And it's printer dock.
+ Yeah.
+ That thing is huge.
+ It is huge.
+ Yeah.
+ Oh.
+ Yeah.
+ And then the Gloria.
+ Not as big as the Atari 800.
+ Yeah.
+ So then a bunch of others here.
+ New brain.
+ And that.
+ And that bizarre.
+ This thing.
+ Yeah.
+ Yeah.
+ Is that made of, is that made of wood?
+ Doesn't it look like it?
+ Yeah.
+ I haven't researched that one yet.
+ Apparently this guy was one of three, the BBC Micro and the Spectrum and this, I think, were
+ three computers that the education, schools could get discounts on under the education program.
+ But I've never heard of this machine.
+ Anyhow, there was plenty of stuff there in the center, BBC Micro and Commodores.
+ And the BBC has Teletext adapter and a second processor.
+ Yes.
+ What does the second processor do?
+ You can emulate an Spectrum machine with the second processor.
+ You can connect an adapter and use the machine as an Spectrum.
+ Yeah.
+ This was a 6502 add-on, but you could get a Z81 and an ARM one as well.
+ What was the processor in the BBC Micro?
+ Wasn't it a Z80?
+ No.
+ I think it was 6502, I think.
+ Okay.
+ But you can plug in.
+ I don't remember.
+ Yeah.
+ No, no.
+ It's correct.
+ It's 6502, but you can connect another processor and connect both.
+ And then the machine passed the control to the second processor.
+ So you can look it up.
+ It was famously that they designed that in.
+ And then that was how the ARM CPU first version was developed.
+ Right.
+ Dragon 32 hiding under there.
+ Yeah.
+ What is that?
+ Well, the Apricot.
+ Apricot something.
+ Original PC.
+ What is that piece of junk?
+ You know, from looking at these, I think, Ryan, we could do this ourselves.
+ We could have a national museum right here in between our two houses.
+ Yeah.
+ We have that computer right there.
+ Hey, we have the K-Pro.
+ Yeah.
+ Get Joe.
+ Yeah.
+ Get Joe to join you.
+ I don't know which Amiga this is.
+ I didn't get a...
+ It's a 500.
+ 500.
+ Okay.
+ So that's kind of the racks that some of these were on.
+ I like the size of those racks.
+ Those racks were behind the partition, but the guy was there.
+ Oh.
+ He did PDP-8.
+ Sitting on a pedestal.
+ Next cube.
+ Oh, I got another shot of this.
+ Yeah.
+ More of that junk.
+ These are the stands that some of those were in.
+ So when you were there, were there, like, a lot of other people, Ryan?
+ Yeah, there was a few people.
+ It was kind of afternoons.
+ There wasn't as many, perhaps.
+ Okay.
+ Some of the Magatosh portable.
+ Were you there for the demonstration of the bomb?
+ They had a guy doing some stuff in there.
+ Oh, Ryan.
+ That's a deck Gigi.
+ Yeah.
+ Oh, man.
+ I haven't seen one of those since a long time.
+ I don't know what that is, but I guess we don't have time to look at that.
+ So next time.
+ It's a color terminal slash computer that digital equipment made back in the early 80s.
+ So then we're off to Cambridge.
+ Those don't look like computers.
+ No.
+ They are.
+ They're just really advanced ones.
+ Are they very slow?
+ Wait, so this is in Cambridge?
+ Yeah.
+ No.
+ I also went to...
+ There's a museum?
+ Yeah.
+ I went to one in Cambridge.
+ And on the way to the museum is the Sinclair building, which is a bit overgrown now.
+ I'm clapping.
+ Big Sinclair sign is not on there.
+ And the hedge is too tall to see, like, some of the stuff.
+ But it's behind the gate.
+ I guess it's open, I don't know when, but we didn't have time for that.
+ So off to a little warehouse area where this place is.
+ Right next to the laundry cleaning place.
+ Great.
+ Wow.
+ So when I was in Cambridge, I went to a sewage museum, but I did not actually know there was a computer museum.
+ I don't know when this one has started, though, but...
+ Okay.
+ It's been a number of years since I was in Cambridge.
+ I can't remember when this museum started.
+ So BBC, their big thing was the world's largest CPU done in, like, whatever you call this.
+ It's got some discrete components and has all of the things.
+ That's insane.
+ And it's running some program that's got memory-wrapped graphics.
+ So they just display the memory bits.
+ And I forget, it was some little game going on.
+ And I guess you could play, but...
+ That is hardcore.
+ It's the joystick.
+ Yeah.
+ Wow.
+ What's the thing on the Rubik's Cube?
+ The round.
+ They were just some TV showing some video.
+ Ah, okay.
+ I kind of want the TV.
+ You're right.
+ An old apple for the mirror.
+ Nice.
+ David, you get the reference?
+ Mirror in the bathroom?
+ It's in the bathroom.
+ The bathroom, that's where the mirror was.
+ And you also get Mirror in the Bathroom is Tim Swenson.
+ So they had MK14 as well.
+ They also had the Acorn competitor.
+ Acorn system one.
+ English beat in person.
+ Nice.
+ CX80 with the lid off.
+ So I know we're about at time, but I would like to keep checking out some of these pictures
+ if you want to go over a few minutes.
+ Yeah, we're going to run over a little bit here.
+ Okay.
+ Just to let Ryan go through the rest of the series.
+ CX81 with the silver paper printer.
+ Yeah.
+ Last printed in 2009.
+ One in action.
+ I want to say that that joystick, I hated those kinds of joysticks, and they were very popular.
+ Oh, yeah.
+ Quickshot?
+ Oh, yes.
+ I don't know.
+ Yes, that's what they're called.
+ They're horrible.
+ And you're supposed to put it on a...
+ And that one has the suction cup.
+ Suckers.
+ Yeah, wait a minute.
+ Go back, Ryan, to the...
+ That's a J...
+ Yeah.
+ J.K.
+ I think that's running 3D Monster Man.
+ But anyway, go ahead.
+ I don't care.
+ Okay, so...
+ Again, Timex representation.
+ It looks silver, right?
+ Here we do have the 1500, but again, no 2068 we had, because it was US only, wasn't it?
+ Yes.
+ But also it was the 1500.
+ But even though there was 2048 and all that, I didn't see them.
+ Now that is awesome.
+ Yeah.
+ This is a prototype of the...
+ Spectrum.
+ Spectrum.
+ Yeah.
+ This turned up a...
+ Yeah, John Grant.
+ This turned up a couple of years ago, didn't it?
+ Yep.
+ Yep.
+ And so...
+ They dumped the ROM and apparently it was different?
+ Or is that a different one I'm talking about?
+ No, I think you're right.
+ I think you're right, Adam.
+ Here's the...
+ Here's the...
+ Details.
+ And if you read this...
+ Yep, they unveiled the prototype.
+ Got it.
+ Dumped the ROM.
+ So those are out there somewhere.
+ So get busy.
+ And basically, they kept working on it.
+ Sinclair shipped an earlier version and then decided not to update the ROMs, that it was fine.
+ So this has later ROMs than what we've all been using.
+ Right.
+ And it says, the basic was found to contain, amongst other things, disk drive support.
+ Now, obviously, there's details not here, but I'm sure in the archives that they published, we could find out more about that.
+ I think that would be an interesting thing to learn.
+ Yes, they published in the ROM, the Dump, and also the source code, and put on the public domain of this machine.
+ Yes.
+ Yeah.
+ It's official.
+ So here's this original Spectrum with the light gray.
+ Yeah, look at the gray keys.
+ Yeah.
+ Those are gray.
+ And then a Spectrum Plus behind it.
+ It does.
+ Yeah, that's a crazy keyboard.
+ And then the Spectrum you could use with another crap joystick, probably.
+ Did you get a chance to try it?
+ Like, what did they have running on it?
+ I didn't have enough time to do any of that.
+ Grundy, new brain again.
+ Yeah, we had very little time as in, so, and then this, oh, no, there's Spectrum Plus there.
+ Oh, that's a Spectrum.
+ That's a Toast Rack.
+ You have the found sign or the dollar sign?
+ Oh, it's a different case, Spectrum Plus.
+ Okay.
+ Well, no, that's a Toast Rack, because it's got the heat sink on the side.
+ The other one is the first, that's the first.
+ Yeah, they're both Spectrum Plus.
+ They're both Spectrum Pluses, but, yeah, one's called the Toast Rack.
+ Oh, look at this.
+ So, here we've got some CZ action.
+ Yeah.
+ 1,500, and then I guess what Picard explains a bit, this is a later Spectrum.
+ Later 2,000, or Spectrum, right?
+ Yeah, because they have some Plus, what they call Plus models, and they use that case.
+ Oh, neat.
+ Here's another one.
+ I have a 1,000 model on another case of the Shireni.
+ Yeah, the Plus.
+ Yes.
+ The 1,000 Plus.
+ 1,000 Plus.
+ Yes, I have one of those machines.
+ Wow.
+ Okay, now here's a Ukrainian Spectrum clone.
+ Wow.
+ It looks like it's from the 70s.
+ Which also uses a clone Z-80 processor.
+ There's a Russian, a Soviet, UA-8-88 is the clone that they use.
+ Here's a Spectrum clone.
+ Here's a Spectrum clone.
+ Here's a Czechoslovakian Spectrum.
+ Here's the Plus 2.
+ Yeah, look.
+ I have one of those.
+ That's beautiful.
+ Here's a shot of its QL.
+ Use it with program loaded.
+ I had like a demo, and you can load a couple programs.
+ But it was connected to a crappy CRT, though.
+ One per desk.
+ I want to say it's the one at Fletchley Park.
+ It's on the shelf on the hallway near the front, like you said, just so you could go and look.
+ You weren't really supposed to touch them, but they were just there.
+ It actually had a microdrive in there.
+ Or the tape, is that what you mean?
+ Yeah.
+ And a cartridge in there.
+ And I said, yeah, it's a microdrive.
+ And I pulled it out, and yep, there's the wafer.
+ They had a better one up close that you could use of this PC-200.
+ Oh, wow.
+ And I guess some Sinclair-branded model.
+ It looks so much like the 500, like the Amiga 500.
+ And then...
+ Oh, nice.
+ The multimeters.
+ Multimeter and frequency meter.
+ Portable oscilloscope.
+ Oh.
+ Wow, that's small.
+ And the amplifier that, in Sinclair fashion, was only capable of 3 watts instead of advertised 12.
+ I'm not sure how you fall that short, but...
+ Then more of the calculators.
+ We had the executive in white here as well.
+ Oh, that's right.
+ Ryan, why don't you tell them real quick about the keypad on that?
+ Because I didn't get it, and you had to explain it to me.
+ Oh, because they had the little micro switches poked through tiny holes.
+ And so to guide your finger, it has...
+ They're in the center of a well.
+ Square.
+ So that way your finger doesn't...
+ That way your finger stays there, and it's easier to press a tiny button.
+ That's the ultimate cheap Sinclair thing.
+ Exactly.
+ Because that's just a raw push button.
+ Thank you, Carl.
+ Yeah, but see, all of those other micro switch things that let the micro switches poke through,
+ they don't have the little wells around them to guide your finger.
+ They didn't think about that.
+ So here's the Oxford and a red Cambridge memory.
+ Wow.
+ Pretty cool.
+ Your wrist calculator.
+ You can see how much wider than the strap it is.
+ Pretty clunky.
+ I guess that's a cover.
+ I'm not sure.
+ Oh, that's what it looks like, sure.
+ Oh, that's the top case from the kit, I guess.
+ Huh.
+ Perhaps.
+ Not really sure.
+ It ran on six mercury batteries in what?
+ Said it lasted an hour?
+ For two seconds.
+ There's the executive.
+ Apparently their Jubilee edition is not in the case right at that time.
+ Did you take it?
+ So there was a silver Jubilee, a black, and a gold.
+ You mean sovereign.
+ Sovereign.
+ Oh, but just Jubilee edition.
+ Edition of the sovereign, yeah.
+ The president, a little horizontal.
+ So does anyone on this group have any of these kind of calculators?
+ Does anyone collect them here?
+ I have the RadioShack version.
+ I have the scientific calculator.
+ I'm Sinclair's.
+ There are a lot of them when you load this ZX museum.
+ Then the microquartz for your car.
+ So it's a car, digital car clock at a time when a lot of cars may not have had a good timepiece.
+ You had to look at the sun to tell what time it was.
+ A white version of the watch that probably never shipped because the watch itself was such a failure.
+ Yeah, right.
+ The earlier TV with a traditional kind of tube.
+ That one sold in the U.S. and was advertised by Terry Bradshaw.
+ Was it really?
+ Oh, that's crazy.
+ And so, again, they had an Altair.
+ And so, again, Mexico gets a shout out.
+ Nice.
+ Woo!
+ Albuquerque!
+ And I think...
+ Microsoft, yep.
+ In here.
+ That's the original.
+ Yeah, their logo.
+ That's the original logo.
+ Gosh.
+ I haven't seen that in a while.
+ Show me the logo.
+ I didn't notice which one you're talking about.
+ It says Microsoft right there.
+ That's their original logo.
+ Oh, really?
+ Well, I could have designed that one.
+ Right out of the 70s.
+ Yeah, but they do mention Albuquerque.
+ Oh, look.
+ Albuquerque again.
+ Imagine that.
+ Then they moved to Albuquerque and founded it in Albuquerque.
+ Yeah.
+ What is this Albuquerque place?
+ If you go to Redmond, Washington, and they claim that it was there, you can tell them they're lying.
+ Yep.
+ Because that's where Bill Gates has his mugshot was here because he got pulled over for speeding in his Porsche.
+ No, I have to read to you here.
+ I thought it was.
+ No, I'm thinking something else.
+ Never mind.
+ It was on the other ones.
+ I thought there was something in this text that was interesting.
+ But no, it was that prototype.
+ Okay.
+ Okay.
+ And C10.
+ And the French version.
+ Yep.
+ And the French.
+ I love that color.
+ I know.
+ Doesn't that look cool?
+ Yeah.
+ And I don't know.
+ This says it's some.
+ This was an upgrade to another Alice 32, but I don't know how that relates to the AMC.
+ Do you guys want me to paint my Sinclair 2000 red like that?
+ Well, yes.
+ Yes.
+ Yes, of course.
+ Duh.
+ At least then we wouldn't be arguing over gray, silver, or black.
+ I'd be like, is that orange or red?
+ Okay.
+ Wait, wait, just real quick for a second.
+ This keyboard.
+ This is the keyboard that was, you could get surplus at Radio Shack.
+ This Orc one?
+ Yeah, the Orc keyboard.
+ This is what it came from.
+ You could buy these at Radio Shack like around 1985.
+ And, you know, folks would take them and like, like Keith took it and put it in his 2068.
+ I remember they used to have the Coleco Atom keyboards.
+ That too.
+ Yeah.
+ They had like five or six.
+ I mean, you could get the Commodore keyboard, the TI keyboard.
+ Yeah.
+ Yeah.
+ Yeah.
+ They got to dump them somewhere, man.
+ Why not Radio Shack?
+ Yeah, it probably was a victim of 1984 and had to sell them off.
+ You see there.
+ It's interesting because those were never released in America, so.
+ No.
+ No.
+ A lot of these were not, you know.
+ Yeah.
+ There I didn't get a good picture of it, but one of other Sinclair's side companies was doing wafer scale stuff.
+ And this is a wafer scale SSD.
+ It's 160 megabytes, but I don't, I didn't get the year, but you can look that up when that was.
+ Jupiter Ace.
+ The infamous Ace.
+ Is that the one with fourth or something?
+ Fourth, yes.
+ Yeah.
+ Look at that keyboard on it, though.
+ That's a much better keyboard, don't you think?
+ That's nice.
+ Except for the 8-1 acorn on the Jupiter.
+ Is it?
+ Oh, yeah.
+ They took the, yeah.
+ They took the, well, it's the guys who worked on the spectrum.
+ Yeah.
+ So, Acorn Atom, in an unusual black case, it was normally a kind of a beige thing.
+ Does it have the right year for that, 1980?
+ The Acorn Atom?
+ I don't know.
+ I don't know.
+ Yeah, I don't know exactly.
+ Computer's Lynx, 96.
+ Never heard of it.
+ Yeah.
+ That was an obscure little one.
+ Here's Commodore 64 running a port of Manic Miner.
+ Oh, yeah.
+ I actually had that in the mid-80s, and I'm like, what is this crap?
+ The computer or the game?
+ I had both, so, you know, you decide.
+ I think their plus four was not there, and there's a 16 in its place.
+ Oh.
+ Kind of the same thing.
+ I don't know.
+ We'll go back to that picture for a second, Ryan.
+ Well, they have very...
+ Because I had a 16 in the 90s, and it was pure black.
+ So, that kind of can tell you, like, the color scheme.
+ Hmm.
+ Oh.
+ Amstrad 464.
+ Yeah.
+ There's a better...
+ They have a Dragon 32, but you can use it.
+ Now, you know, designed in Cambridge, it's pretty loose, because the 64 is essentially the same thing as a COCA, a RadioShack color computer.
+ Yes.
+ And both of those things are the Motorola 6809...
+ Reference design.
+ Thank you.
+ Thank you.
+ Reference design, yeah.
+ Yeah, we mentioned that.
+ When we were at our meeting, I was like, Dave, the color computer is basically the Motorola reference design.
+ That's all it is.
+ And so...
+ Actually, it's a colorful...
+ No pun intended, but a colorful history.
+ But, yeah.
+ Yes.
+ Here's an example of an MSX machine.
+ Yeah.
+ Or Siba.
+ With a car...
+ Z80, buddy.
+ Z80.
+ Yeah.
+ Yeah.
+ I'm surprised that thing didn't take off in the US, but...
+ Well, you know, we got the Spectra videos.
+ We got some what?
+ Spectra video.
+ Oh, we did, actually.
+ Which did not take off.
+ Here it says, the MSX stuff came too late to Europe.
+ And in the US, just anything had a hard time breaking into the market, period.
+ Yeah, at that point.
+ There's a Tatung Einstein.
+ Three Instructs.
+ I got a Tatung CRT right below me here.
+ My old TV.
+ Tatung.
+ That's what I wanted to say.
+ Tatung.
+ Tatung.
+ Oh, look at that.
+ Amstrad Color Personal Computer.
+ Isn't Tatung the sound that they're making Law and Order?
+ Notice the case here, guys.
+ This is really, really similar to the Spectrum 3 case, right?
+ With the disc drive in it.
+ Yeah.
+ Looks great.
+ So that's a three-inch floppy?
+ Is that what that is?
+ Yeah.
+ What the hell's that?
+ Oh.
+ Great.
+ Where's that from?
+ Maybe they need the beige one.
+ I got a couple of those I could send them.
+ Oof.
+ 520.
+ 520, Miga, D1200.
+ Yeah, that is a 1200.
+ There we go.
+ Hey, I got one of those.
+ I got two of those, actually.
+ A replica Apple I.
+ Yeah.
+ Easy.
+ Easy to replicate that, man.
+ Yeah.
+ Off-the-shelf parts.
+ Except for the PCB, but.
+ Oh.
+ Okay, yeah.
+ So then we got the Apple II.
+ Oh, man.
+ Apple III with profile drive.
+ Lisa.
+ Yeah.
+ Notice.
+ Don't those go for like 10K now or something like that?
+ Something like that.
+ That's what they did originally.
+ eBay price for Elisa is between, I think, 3 and 5K now, but if you poke around, you can
+ get them for cheaper, especially at like vintage festivals and things like that.
+ There's people who will sell them for more reasonable if they don't have to ship them.
+ That makes sense.
+ At least one up and running on Saturday.
+ Wow.
+ At the VCF West.
+ Yeah.
+ Yep.
+ Notice here, though, the original, just like the Mac, original Mac, those arrows are shifting
+ arrows.
+ There are no cursor keys on the original keyboards.
+ Oh.
+ This one has a later.
+ You're supposed to use a mouse for everything.
+ Yeah.
+ This one has a later keyboard on it, and it has the arrows now.
+ Yeah.
+ Steve Jobs forbid the arrow keys.
+ Yeah.
+ And PCAT.
+ And this was kind of cool.
+ Yay!
+ They had a room set up they called the 70s office.
+ And so here is a, I don't know if the, I don't know if this was working.
+ I didn't really have time to look.
+ That is a 70s coffee cup.
+ Yeah.
+ And next to it was a pet with a gigantic floppy drive unit.
+ And a Victor ashtray.
+ I noticed that, too.
+ Yeah.
+ That's awesome.
+ I kind of want the ashtray.
+ And once again, New Mexico, New Mexico represent for your landfill.
+ Oh, gosh.
+ Yeah.
+ Look at that.
+ By the way, I have one of the landfill cartridges.
+ Do you?
+ That's awesome.
+ Yes.
+ I have an actual one.
+ That landfill is very close to where I was born.
+ That's down in El Morgordo area.
+ Oh, wow.
+ 20th anniversary Mac.
+ Yeah.
+ And.
+ Oh, hi.
+ Yes.
+ Pi 400, like I use here.
+ Very nice.
+ What?
+ Oh, cord computer, cord keyboards.
+ So these are computers.
+ Oh.
+ Not just keyboard.
+ This is a computer, an organizer.
+ Yep.
+ Braille computers.
+ Braille computer and a picture of Mr. Wonder.
+ Look at that.
+ There was some other stuff like that, too.
+ I don't think I got photos of.
+ I'm sure that picture wasn't AI created.
+ Oh, sorry.
+ And so then you get off in these other things, like.
+ Comps.
+ Comix PC one based on the RCA 1802.
+ Wow.
+ Yeah, these were popular in the Netherlands.
+ This is a Chinese educational.
+ Kind of looks like an MSX kind of clone.
+ It does.
+ Here I got some China education computer.
+ And a Bandai RX-78 Gundam, because I guess the company owned that TV series, too.
+ Bandai, yeah.
+ Thompson.
+ 1609E.
+ France sold by Olivetti and Stanley.
+ So which of the museums did you prefer?
+ I kind of like this one just because you could get.
+ There was more hands on.
+ I mean, they had a whole education room.
+ I didn't really get a picture of it, I don't think.
+ And I guess part of it was kind of like 80s classroom.
+ And, you know, this had a big variety.
+ The Bletchley Park's a little more focused on those older, big, big vacuum tube kind of things.
+ And the obviously the code breaking stuff.
+ Bletchley Park is a combination museum of the Museum of Bletchley Park.
+ And then the computing museum is on the back side of it in a park across a parking lot on the back side of it.
+ Oh, I have one of those things, although it got kind of mashed on the way over.
+ The Robotron?
+ Yeah.
+ German, right?
+ I don't think so.
+ The one gentleman I met from Arizona has the microbeam, which is the first one I ever saw.
+ Probably the one with the best name maybe is the Hope Dolphin.
+ That's bizarre.
+ You see any Ferranti computer?
+ The Mercury one or Mercury 2?
+ I don't think so.
+ This was a cool one from Japan that ran NPM.
+ No, this is early.
+ No, this ran NPM.
+ This is right there.
+ Oh, okay.
+ Wow.
+ And so it could multitask because of NPM.
+ Yes, and also C-Basic.
+ Yeah.
+ I don't know much about this, and the placard got out of focus.
+ I'll tell you that those keys are – I love it.
+ I need one of those different keys.
+ Yeah.
+ That's pretty cool.
+ That's pretty cool.
+ I think the Timex 2000 needs that in the upper right corner.
+ Butterfly keyboard thinkpad.
+ Oh, yeah.
+ Oh, yeah.
+ I remember that one.
+ Gosh.
+ I think that's a 701.
+ Yeah.
+ And then some organizers.
+ They had a lot of – I don't think I included them.
+ Maybe they're on here.
+ But they had a lot of the Scion stuff that was really cool.
+ Yeah.
+ That sword is really small.
+ The sword was small, so the cartridge looks big.
+ Yeah.
+ Hey, but it had a cartridge.
+ Right.
+ Yeah.
+ Acorn Cambridge workstation.
+ That was a –
+ The hard drive in it.
+ Business computer.
+ It's got to be one of the very few computers to use that.
+ The Torch.
+ Torch did some interesting stuff.
+ That's a terrible name for a computer, like –
+ The Triple X?
+ No.
+ Torch.
+ I mean, like –
+ Okay, but remember, they named the hard drive Fireball.
+ Oh, this is Unix computer.
+ Well, tell me about this one, because –
+ Torch hard disk, which I guess there's a hard disk inside, and then obviously a floppy too, but I tried to make sense of this, is basically they put other stuff together.
+ So, this is basically a BBC Micro B with a Z80 coprocessor and a hard drive and a hard drive interface.
+ Well, they say SAS.
+ I think that's a – I don't know what that is.
+ It's a –
+ Well, ST506 is a competitor to SCSI.
+ Okay.
+ ST506, I think it's a Seagate drive.
+ Yeah.
+ Yeah.
+ And –
+ Yeah, they have an board.
+ It's a SCSI to ST506 controller.
+ Use a SCSI bus for the C80, and also then use ST506 for the disk.
+ Yeah.
+ Yeah, I had a – I had a similar hard drive set up for my Atari 520ST because Atari didn't exactly use SCSI, and so you needed to get a translator board to translate to the regular SCSI, and then use a SCSI board.
+ Yeah.
+ You didn't play some Pong?
+ Something else.
+ It looks like it's behind a glass.
+ It looks like it's behind a glass.
+ Yeah, that one was – I think – you could play some of these others.
+ PCS, of course.
+ Biggest piece of crap there.
+ Oh, that's the best one right there.
+ Hey, caught you.
+ That's the best one right there.
+ Apparently, in Europe, it was the CBS ColecoVision.
+ That's strange.
+ Naming rights, probably.
+ Another piece of crap one.
+ Yeah, when I was into the ColecoVision in the mid-90s,
+ I would run into CBS releases here in America, which was weird in the thrift stores.
+ That's a good album right there, man.
+ I was going to say, let's deal with the Human League album.
+ Comic-Con.
+ Yeah, there was one.
+ Okay.
+ And then they had some –
+ I'm going to break out in some Human League in just a second here.
+ That's our greatest album, man.
+ HP.
+ And SGI.
+ And SGI.
+ SGI.
+ Wow.
+ Probably pick these things up for a song, you know, people trying to get rid of them.
+ Well, it's just racks.
+ I used to work with those.
+ You have to try and get them before they decide to scrap them.
+ These days, they just scrap those things.
+ So how about the colors on here, you know?
+ Yeah.
+ Yeah.
+ That's pretty cool.
+ Can we get back to the SGI real quick?
+ I want to take a quick look at something.
+ So this is the Origin 2000 with some sort of – I couldn't quite read it – virtual reality.
+ It's a signal graphic one station, yeah.
+ So there's – each of those racks should have 16 processors.
+ Wow.
+ But one on the left is a little odd.
+ I've never seen that before.
+ Oh, it's got a storage on it.
+ With the 2000, you had eight processors in the top eight processors on the bottom.
+ And then a little monitor in the middle was basically a 386-powered console to manage the machine.
+ And you only needed one console per machine.
+ So that's really the two separate machines, not one.
+ Yeah.
+ Heck, I got 32 processors under the machine I'm watching this on.
+ I think there are – those are R10K, I thought.
+ Again, I was at SGI when that came out.
+ Wow.
+ Here's some sort of Sony terminal that it didn't really see anything.
+ Does one of those things say Gandalf?
+ Yes, it does.
+ It was a –
+ What the –
+ That's a modem, right?
+ They had a stack of old modems here.
+ Yeah.
+ I see they have the internet in a box right there.
+ That top modem is really strange.
+ The U.S. Robotics?
+ Yeah.
+ No, no, no.
+ It was Miracle Technology.
+ I don't know.
+ You can change the CCIT version.
+ Oh, wow.
+ Yeah, I think you can plug a guitar into it.
+ That's how you get the Kinect sound.
+ Unfortunate.
+ Very unfortunately.
+ This did not work.
+ That's the sound of dial-up.
+ Oh, my gosh.
+ On that last one, on the last one, does the BOD go to 11?
+ Ha!
+ I think if you turn around on the back on that top one, there's a micro drive slot.
+ Okay.
+ And then this other stuff.
+ Sharp MZ80.
+ Sharp MZ80.
+ They did a bunch of those in that series.
+ This has a little cute little tape in it.
+ Don't know what this was.
+ Yeah.
+ Yeah, I don't think they do either.
+ A ITT authorized clone of the Apple II.
+ Yeah.
+ Yeah.
+ In a silver case.
+ Oh, boy.
+ Here we go.
+ You have an LSI terminal there.
+ ADM file.
+ Oh, and there's a North Star down below this sword.
+ Yeah.
+ Oh, there it is.
+ North Star Advantage.
+ And the advantage was graphics.
+ That's crazy.
+ And a 8088 co-processor.
+ So I guess it ran CPM and DOS.
+ It could.
+ Oh, I remember that.
+ Original iMac.
+ iPluck.
+ And the next cube signed by Tim Berners-Lee.
+ Whoa.
+ I guess when he visited or something.
+ I know.
+ It was donated by some company.
+ Oh, so it was donated by CERN in Switzerland, probably.
+ No, it was Tynanware.
+ It says here.
+ Graphic design company called Tynanware.
+ Oh, okay.
+ In Tynanware.
+ Oh, in.
+ I'm sorry.
+ In.
+ Okay.
+ That makes more sense.
+ Whatever Tynanware is.
+ I think it was a city.
+ But I used to get the Tynanware user group, Atari newsletter from England back in the late
+ 90s.
+ You're making that up.
+ Workstations.
+ No, I'm not.
+ Some terminals.
+ And then I quite like, I don't know, I quite like keyboard and this one with a giant function
+ keys.
+ Oh, Evan Sutherland was a big graphics terminal maker.
+ Yeah.
+ Well, I tell you, I love a keyboard case that has this kind of finish.
+ That hammer.
+ Wasn't the mother of all demos done on Everland and Southern?
+ Yes.
+ Computer graphics in general started.
+ I did simulations for them when I got out of college.
+ They also made a Linux box, among other things.
+ Oh, I had one of the Indies at SJ.
+ And the top is the Indy cam that came with the Indy.
+ Oh, wow.
+ Yeah.
+ And then they mixed it with a Sun Java station, whatever it's called.
+ Oh, the Apricot F1.
+ Nice.
+ I don't know if I got it.
+ Saturday, there was somebody with those Apricots.
+ Schneider.
+ Euro PC.
+ We didn't get that here.
+ I'm guessing it's German.
+ Amstrad.
+ GW Basic.
+ Okay.
+ GD2.
+ That looks like a Radio Shack clone.
+ Yeah, it's a Model 1 clone.
+ The Genie?
+ Huh.
+ Yeah.
+ It was a bunch.
+ Especially out of Hong Kong.
+ Shouldn't it be back in the bottle?
+ Oh, that's the Exedy Sorcerer under there.
+ Look at that.
+ Yeah.
+ Sorcerer 2.
+ There's a Sun Spark station.
+ Pizza box.
+ That's a 5, I'm guessing.
+ 5.
+ Yeah.
+ And then, apparently, deck was, had a big thing in the UK as well.
+ Impressions.
+ There was a bunch of deck, a big deck presentation area over in the Bletchley Park 1-2.
+ 3 years, you get a PDP-11.
+ Well, they're big in universities.
+ My college had one up there.
+ Accessory.
+ Classic IBM key punch.
+ Craziness.
+ Oh, yeah.
+ I did get some of the, there's a Scion netbook.
+ Pretty cool.
+ Oh, there's the Blackwatch.
+ That display.
+ Hey, the little professor.
+ I remember those.
+ And the Data Man.
+ Yeah, that looks familiar, too.
+ Oh, there's Smothered Scion.
+ And the Atari.
+ Hey, the Portfolio.
+ Yeah.
+ I had one of those, but.
+ Oh, the Workslate.
+ Isn't that crazy?
+ That's pretty rare.
+ Yeah.
+ It's pretty.
+ It looks like the keyboard doesn't have any symbols on it.
+ No, they're printed next to the key.
+ Yeah.
+ Clearly inspired by Sinclair.
+ That made it easier to not have custom keys.
+ Some early digital cameras.
+ You got your Apple Quick Take.
+ Yeah.
+ And Kodak.
+ And I actually had that one.
+ Mega Pixel.
+ And some Walkman action.
+ And another great album.
+ Yeah.
+ Hey, yeah.
+ Real.
+ And something with another cool keyboard.
+ I love these old vintage ones.
+ We got some green.
+ And especially, you got keys that are just crazy.
+ Like error reset.
+ Numb.
+ Yes.
+ Skip.
+ F core.
+ C core.
+ Left zero.
+ Dupe.
+ Inhibit dupe.
+ Oh, is that a tab release?
+ Or whatever it is?
+ I don't know.
+ Carl, will you come over and paint my keyboard?
+ You're starting to inspire me.
+ I'm going to get a whole bunch of different color of the spectrum keyboard mats.
+ I'll cut them up and change all the key colors.
+ So, here was an iPhone prototyping board.
+ One of probably many, I think.
+ Yeah.
+ That's kind of cool.
+ Acorn.
+ Now, these last couple here are just PC things.
+ No, that's an ARM machine, though.
+ The 3000, isn't it?
+ No.
+ Well, I don't know.
+ It seemed like it was just a PC.
+ Maybe not.
+ It's not really clear.
+ The keyboard is similar to the co-model.
+ It's a replacement for the...
+ I think it's an ARM machine.
+ 3000.
+ It doesn't really say here.
+ Yeah.
+ So, maybe it is.
+ So, your time is up.
+ Just a Namstrad Mega PC.
+ Oh, wow.
+ With a Sega inside.
+ It has like a Sega inside.
+ Mega Drive.
+ Got it.
+ Wait, inside the computer?
+ Inside the computer.
+ It's got a Mega CD drives.
+ Yeah.
+ Yeah.
+ Well, of course.
+ That makes perfect sense.
+ There's Genesis in the U.S.
+ Mega Drive everywhere else.
+ Yeah.
+ But it's not normally inside of a computer.
+ That's the selling point, you see.
+ Well, you know, homes are smaller in the U.K.
+ Okay.
+ Cool.
+ So, there we go.
+ Thank you, Carl.
+ Now, I don't have to go to England.
+ All right.
+ Okay.
+ On that note, I'm going to...
+ Oops.
+ Our next meeting is 18th.
+ Let me double check.
+ Yes.
+ 18th.
+ 2 p.m. Eastern.
+ So, be there or be square.
+ And we will actually try to talk about museums.
+ Well, we'll have the ones set up in Albuquerque by then.
+ Don't worry.
+ So, what I was going to say about the photos I was showing was related to the museums.
+ They were museums.
+ Was, you notice that it's not a Sinclair museum.
+ It's a museum of computing.
+ Computing, yeah.
+ And so, the Sinclairs are part of that.
+ Okay.
+ And so, I think that's the only way you stand a chance.
+ Is that, you know...
+ You know, even if you just had tried to have a Commodore museum here, I don't think it would necessarily be a big draw.
+ Yeah.
+ That it needs to be part of an existing one.
+ And there are some.
+ And probably the more, the larger they get, maybe the better chance they have.
+ Yeah.
+ Yeah.
+ There are a lot of museums.
+ Official museums that are, like, open every day and so on and so forth.
+ The main one is probably the Computer History Museum.
+ A lot of the rest of them are private entities that are done, basically, by people like you and me that have huge collections of stuff, but are not necessarily an official museum.
+ They don't necessarily have paid employees and so on and so forth.
+ They don't have the kind of budget the CHS does to go out and do stuff like that.
+ And importantly, when the champion goes away, they go away.
+ Yeah.
+ Well, that's...
+ The Paul Allen lesson there is, if you're going to collect all this shit, make sure you have a plan for if you suddenly expire.
+ Succession.
+ That is very important, and that's been driven home by the whole Paul Allen problem.
+ Yeah.
+ Gentlemen, thank you very much.
+ See you on Sunday.
+ Two weeks hence.
+ Maybe.
+ We'll see.
+ Okay.
+ Monday night.

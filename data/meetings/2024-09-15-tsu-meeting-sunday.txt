@@ -1,0 +1,1157 @@
+ on this computer. Well, it's yet another Sunday afternoon. It's beautiful here in Buffalo.
+ This is September 15th. It's finally 2 p.m. We have somewhat of an agenda today.
+ Ingo is going to show us his KiloZ, which is a, if you imagine if you took a Timex Sinclair 1000
+ or a cx81 and um you know as the old snl nike sketch goes you pumped it up a little bit
+ um but it lasts longer than thanksgiving and uh so he's been working on this for
+ years i think at least a year maybe more um making steady progress uh so he's gonna show us
+ show us his progress um after that i'll i'll bring us all up to date on where the tspco stuff is at
+ um folks like adam and ryan have been and um francois have been helping data test the software
+ and we've made breakthroughs thanks to their efforts um and the prior sunday meeting we had
+ had sort of started talking about how can we do a better job of preserving our history that was
+ monday that was just this past monday no no no it was a sunday meeting oh i guess at the end sorry
+ august uh august 18th um so we started talking about that i've made some notes i started making
+ some spreadsheets i assigned adam a job you did oh you should be getting an email any minute okay
+ um yeah and you know then the usual freewheeling um craziness that we do
+ um so with that ingo are you ready to take over
+ i'm i'm ready i'm ready to take over okay i am spotlighting you it's all you
+ and screen sharing is on and screen share is on okay oh now i'm nervous now i'm nervous
+ the pressure is hard letting go oh no this is gonna be on record no matter what i say or do
+ this goes on your permanent record yes there's so much on there already
+ um hey guys uh been a while it's good to be here with everybody again um i don't know how
+ long it's been since my last meeting i've been so crazy busy lately um so first of all uh
+ my brother and i both have been working on the kilo said he's he's a massive contributor to this
+ project so the two of us have been playing with this thing yeah it's been over a year now uh
+ maybe two um i actually have to look back and see how far back it goes um but yeah so
+ it all started with the keyboard we wanted a mechanical keyboard instead of the membrane
+ keyboard so i started playing around with the keyboard and then uh keyboard didn't fit in the
+ original case obviously so we had to come up with a different case and the case was size just big
+ enough to fit the keyboard and uh let me switch to my other camera you guys can kind of see what
+ what it looks like today and i'm gonna have to turn off my virtual background
+ because otherwise it just won't show anything so there it is um so this is a my brother
+ did all the uh modeling in pro engineer and designed this thing and modeled it after the
+ zx81 case and you guys have probably all seen it throughout its different incarnations we went
+ from a mono body to a split case with a top and bottom half back to a mono body and uh but again
+ the main thing was just so the keyboard would fit and then we came up with the name kilo zed
+ because we actually have bigger ambitions for a full-size keyboard that's going to be the mega zed
+ But I figured, you know, at least get the standard keyboard in there.
+ So hence the KiloZ.
+ And these are all mechanical key switches.
+ They are actually hot swappable.
+ So I'll go over here and I can pull out an entire key switch.
+ So you guys can see here.
+ There's a key switch.
+ It actually has little ferrules inside that will flip the contacts, and I can just pop it back in, and there we go.
+ So, nice electrical feed switches.
+ It's got the Traco power supply in it.
+ Let me see if I can just put my camera here.
+ So, you can see it's got power supply upgrade here.
+ and I have some actually some photos I could probably scroll through will be a little bit
+ better but also this right here this is just a proto board version but this is a 32k REM upgrade
+ so two different separate banks of the the memory map where I've got 16k in each for a total of 32
+ And we've added the heatsink of all heatsinks for the ULA
+ to keep it cool.
+ The newest additions are the CX8 CCB Composite Video Mod,
+ which is right here.
+ And then the absolute newest addition is the ZX Westby.
+ So we've got a Wi-Fi-enabled file server that is also
+ outputting VGA graphics.
+ So we have a--
+ well, I'll show the photos later.
+ But so yeah, we've got VGA and Composite
+ out on this computer now.
+ So taking inventory, we've got a mechanical keyboard,
+ the switch mode power supply, 32K of RAM,
+ a Wi-Fi enabled file server and file storage, 32K RAM,
+ and a clean composite video signal,
+ all in a nice little 3D printed package.
+ I'm gonna switch to another camera here.
+ Or actually, yeah.
+ I think you guys might get a kick out of this.
+ So this is the VGA output.
+ I'm gonna turn on the computer.
+ we go. So what you guys are seeing is a screen capture device connected to the VGA output port.
+ And I also have my composite monitor going at the same time. And so the cool thing about the
+ WESPIE is all I have to do is type in the load command. I'm going to type load and then empty
+ quotes. And when I hit enter, the West B is going to tie into the load signal that normally would be
+ reading from cassette tape. It's going to take over and it's going to load its footloader into
+ memory. And it's going to put up the screen. The VGA capture device shows some goofy stuff that I
+ that I don't actually see on a composite screen,
+ but there we go.
+ So now this is the loader screen from the Westby,
+ and the ESP32 actually has a very simple web server running
+ that I can access from my modern day computer
+ that's on the same network.
+ So you can see it's, my router's assigned it
+ a local IP address, 192.168.1.154.
+ And I have one program that I created.
+ So if you look on top there, that memcheck.p,
+ if I type in zero, then it'll load that program.
+ But before I do that, well, okay, let's do that first.
+ I'm going to hit zero, and it's done loading.
+ So now if I hit list and enter, there's the mem check program.
+ This is how I confirm my 32K of RAM, and I can type run, enter.
+ So there's the first 16K.
+ It's basically just writing zeros to memory and then checking that the zeros are there.
+ And so, there's both banks of 16K that are available.
+ And let's see.
+ So, I'm going to switch to the browser here so you guys can see the web server.
+ Share my screen.
+ And there we go.
+ And let me zoom this in.
+ Maybe you guys can see it better.
+ So this is the ESP32.
+ It's actually running a very simple web server.
+ And it shows a listing of the files that are currently on the WESP.
+ And so right now, there's just that memcheck file that we saw, the program that we saw earlier.
+ And from here, this is where the cool connection is.
+ I could download any number of .p files.
+ In fact, somebody said, and I can't remember where I saw it, but they said that if you loaded the entire history of programs made for the ZX81, they would all fit on the Westby and still have room to spare.
+ You can see it's showing just under 900K of memory.
+ But from here, so I can choose a file and then through this little upload link, add it to the WESPY.
+ And then from the WESPY's interface, I can load it into memory and run it.
+ So, you know, any games, anything like that.
+ yeah yeah so um the first version i did was the uh what they call the minimally invasive
+ version there's an mi version and that one just has a couple of wires two three wires
+ and like three resistors and a capacitor and i did that one first that one doesn't have the
+ video output and i did load some games and as soon as i did that i was like okay i need to
+ do the vga version because i wanted to be able to screen capture and i also thought it'd be nice to
+ have the option of having vga output so when i when i uh set up this other esp uh i had i didn't
+ have time to load a bunch of stuff on it yet so i i won't be playing 3d monster maze oh and what's
+ the point, right? Yeah, I know, I know. Maybe, maybe a bit of a letdown, but
+ Bavarians are weird. Uh, so let's see here. Show you guys some photos here. Give you a little bit
+ of a, a better view of this thing. Um, start with this one. There we go.
+ okay you guys can see this okay yeah so yeah all right so this is this is the uh the zx
+ 8 ccb composite video mod yeah connected right here to the composite jack and then from there
+ uh just this morning i tied this in to my uh adapter board for the westby and this is just
+ on proto board right now um that's a little close up so i'm pulling the uh 5 volts dc
+ the video signal coming from the ULA.
+ Oh, okay.
+ And then my black wires are my grounds.
+ And so I made it so I can completely disconnect the adapter board for the
+ Westby.
+ And then I also just mounted the VGA jack on the back.
+ My brother's going to redesign the back so that we have the VGA jack,
+ You know, sitting vertical instead of in an ankle and a goofy ankle right now.
+ Close up of that.
+ There's the power switch.
+ So we have an actual power switch in the back of the case.
+ So you don't have to plug and unplug your power supply.
+ And it's a barrel jack for the power supply.
+ Here you can see it better.
+ I originally tried to put the VGA connector closer, but the wall right here was too thick.
+ And so I ended up moving it over a little bit further.
+ You can really see the layer lines here from the 3D printer.
+ Is the VGA jack right above your expansion port connector?
+ It is.
+ And so obviously this would not work in the final design.
+ I'm just, this is a total proto Frankenstein case.
+ I'm just messing around.
+ obviously that would be in the way of you trying to connect anything unless you put like a an
+ expander or jumper board in between to give you the room um so yeah this isn't final uh i just
+ wanted to have the up until now i've had that vga connector just hanging in the air and i thought
+ i'm going to mount it to the case but yeah you're absolutely right that that wouldn't work
+ we can make changes
+ that will go into that
+ bus so that
+ it will be cleaner
+ it will be 90 degrees
+ to the motherboard
+ yeah
+ so
+ here's kind of the motherboard
+ with all of its changes
+ so we've got the
+ the uh angled headers for the keyboard connector um i soldered the wires directly in for the westby
+ yeah and uh and here's the 32k ram expansion did you find it necessary to use that uh heat sink on
+ the ula um well i mean you know all for for more than 40 years they've been running without heat
+ sinks on them but they do run hot and i thought you know what maybe it'll uh prevent it from
+ dying a premature death uh i don't know but i i'm actually thinking about getting one of the uh
+ the cpld versions the vl a yeah okay yeah i i think because i'm i'm just you know trying to see
+ uh how modern we can make a zx81 and still have it be a zx81
+ at what point does it become something else yeah well because i mean i would yeah exactly
+ um and i i was able to buy two uh original you know old new stock uh ulas from stewart
+ a while back um but you know at some point those aren't going to be around either
+ uh and i don't know how long people are still going to want to play with these machines but
+ you know it'd be kind of and there are projects out there where you can build one completely from
+ scratch using you know discrete ttl and all kinds of stuff stay on stay on this picture for a minute
+ in the lower left uh right where your thumb and your finger is there's a lifted yes i'm glad you
+ i'm glad you pointed that out i was going to say something about that and i forgot so that's r30
+ and what that does is it it's it's a very low resistance it ties one of the pins of the ula
+ to ground and by doing that it sets the ula for the u.s or 60 hertz ntsc video right and if you
+ remove it or open it up and remove the uh the ground then uh it goes to 50 hertz and i was
+ just dying trying to get the vga output to work on this westby i was able to do all the file uh
+ you know i was able to connect to wi-fi and load and store files no problem everything all that
+ worked on the minimal invasive version without me changing anything okay but i couldn't get the
+ vga to work not for the life of me and it wasn't until this morning because i remember you and i
+ talking about that david and and i was like wait a minute i probably have to switch this miserable
+ thing over to 50 hertz and sure enough i desolder that one resistor boom it worked
+ i was under the impression that the um westby required the computer to be at 50 hertz for the
+ save and load as well that's what i thought but no apparently not because uh it's only i apparently
+ it's only for the pga output and probably also for the i haven't tried the lcd because you know
+ you can also connect an lcd to some of the other bins i haven't tried that yet uh because i don't
+ really see the point in having a small lcd screen when i can have a big vga screen um but you know
+ i know people have cut holes in their cases and put the lcd in there and you know who knows i
+ might change my mind i might get bored and want to try something else but uh for the time being
+ yeah i thought that was very interesting i thought everything would hinge on that frequency but
+ apparently it doesn't and uh so yeah and this is the bottom of your ram expansion and correct
+ you're using one of those old um like 300 mil wide uh static ram chips that i think used to be
+ real popular on motherboards for cash ram or something like that yeah i found it uh i can
+ remember where i bought the ram chip this is a cypress uh yes ram exactly yeah the cypress chips
+ were and i think i can't remember if this is actually a 32k chip or if it's a 64k chip but
+ either way obviously i can only get 32 and um and then there's you know uh some nan gates over here
+ uh i found this design online this is not my design um i found it online i thought it was
+ really cool to be able to have uh 16k in two different regions of memory because i i do have
+ very ambitious plans to start doing uh assembly programming uh with my zx81 something i've always
+ wanted to do thank you for that segue because i was going to point out that there is a rom that
+ supports doing exactly that thing and it will sit in parallel i mean you have to switch back and
+ forth it won't run in parallel but it'll sit in parallel with the um the built-in rom oh really
+ yeah it's um azmic a s z m i c and it's only 4k rom it's on the it's on the website so it's a
+ monitor it's a it's a uh assembly language development program and the manual is extensive
+ like three quarters of an inch thick i really it's amazing yeah oh yeah it's really good
+ um but when they sold it they sold um you know it was a little a little uh doodad that plugged
+ into your uh your 81 and you pulled out the existing rom and stuck it into one of the spots
+ and go so you want to actually program on the 81 like and torture yourself no no i okay
+ I don't. I don't, no. I just wanted to be able to access, you know, or store either data tables or other things in the other area of RAM that I have available so that I could have the full 16K for the, you know.
+ So you are going to cross-platform develop then?
+ I mean, you know what? I might do, I have to do a little bit of the old school way just to say that I did it. But yeah, I'm not going to torture myself.
+ i'll i'll uh i'll use a z80 uh assembler on my mac and then you know transpile the result
+ well actually i don't even know if i'll have to transpile anything but um yeah there's tools that
+ will turn um i don't know assembly into p files okay that's that's what i'll probably have to do
+ then but yeah uh all right since you don't you can kind of see the resistor this wasn't my intent
+ with this photo but you can see uh you know this uh one or what's it it's a uh it says it's 10 ohm
+ right brown thank you mowgli zero one zero times yeah 10 ohms that would be 10 ohms wouldn't it
+ yeah yeah um so yeah these saw it right there i was just trying to show the screws here where
+ we've got the motherboard screwed down to the case and you replaced the um the audio jacks with um
+ yes uh so i did i did some i did some experimenting around with uh with an old iphone to store
+ and load uh programs but from an iphone instead of a cassette player and i was successful in doing
+ that um i now that i have the westby i left those in there but you know i i don't see myself ever
+ doing it via audio anymore i don't really see the point when you can load stuff over
+ wi-fi and directly from the westby but yeah that's why those are there and uh you can see
+ over here i i slipped with the soldering iron and kind of melted the side of this guy a little bit
+ because you know those things happen um here's two more two more mounting screws here you can
+ see our our cases a little bit close on our tolerances there same with this resistor here
+ it's pretty close now those resistors weren't shoved over you had looks like you shoved them
+ when you sort of yeah i had to i had to kind of move them over just to make room uh that capacitor
+ and it just barely was in the right place.
+ You've socketed everything.
+ I was going to say, I'm looking right at that transistor.
+ I'm like, wow.
+ So the reason why I socketed this transistor
+ is because I wanted to be able to clock the CX81
+ from my homemade clocking circuit where I could single step.
+ And so I could pull this transistor out
+ and clock it from my own clocking device.
+ Nice.
+ and that's why that's the only reason this is socketed um it's it's been finicky like if i
+ bump that transistor just a little bit and it loses contact then the computer crashes
+ um probably come up with something more permanent but again it was just for experiment experimentation
+ um yeah close-up of the uh traco supply and those jacks um so there's a keyboard
+ and these are like you've you've cut printed something and cut it out and glued yeah these
+ are these are they look a lot thicker this close up but it's uh water transfer decals
+ really and uh yeah i i uh i drew up all the key caps in inkscape several years ago and i printed
+ them onto laser transfer water slide decal paper and then cut them out by hand and then water
+ transferred them onto plain black key caps and then hit them with about four or five coats of
+ clear coat of a matte clear coat so that they wouldn't come off right away um this obviously
+ wouldn't last a very long time for somebody who does a lot of typing but um it works for now
+ until i come up with a more permanent solution um but yeah that's the keycaps are still something
+ that i uh i hope to come with some better ideas with but works pretty good with the water slide
+ decals yeah and then so we've got this little opening in the case so the the front half of the
+ case and the back half of the case are pretty much sealed up um and so the the uh connectors just
+ slip right through that slot and then they come in and plug into the main board and the main board
+ sits in this
+ angled
+ riser.
+ Yeah, it's like a little
+ tray. That's my brother's
+ design. Works out really nice.
+ You slip the main
+ board into the slot where
+ you connect to the
+ interface
+ connector, and then you
+ lay it down in this tray, and then you
+ put in all the screws.
+ We'll go back for one second.
+ Oh, you want to go back?
+ yeah yeah i just want to uh so that um that glass thing next to the rom yes that
+ someone else had showed a circuit board and had one of those in it i thought oh what is that
+ that oddball thing it looks like an smd capacitor inside that's exactly what it is it's a surface
+ mount capacitor encapsulated in a glass you know enclosure to make it a so somebody made an smd
+ into a through hole into a through hole part yeah back in the early 80s i mean you know
+ surface mount was i think that was kind of um near the near the starting of surface mount it
+ goes back into the 70s but certainly yeah and then that that blue capacitor clearly you know
+ someone designed it for a different that's a what is that a radial and they designed it for
+ axial capacitor yep yeah typical Sinclair we'll just buy the cheapest part available that's right
+ just drop it in there and I'm glad they did all that you know I'm glad they made this the cheapest
+ computer they could make because I was able to afford one and it was my first computer you know
+ when I was like 13 yeah um so yeah I'm I'm very glad that they did that but you know there were
+ things that i wished it had and uh you know my buddy had an atari 800 with a with a actual keys
+ on his keyboard and it was basically a full-size keyboard and it had color and it had sound and
+ um but you know still i i love this computer and uh this this project has been a lot of fun for
+ both my brother and for me um we've we've been having a blast with this we meet we meet like
+ every sunday night on zoom and we plot and scheme what what next piece of sinclair conquest we have
+ in front of us oh so you guys don't live locally to one another no no we don't my brother lives in
+ southern california and i'm clear across the country in upstate new york
+ so zoom is a great thing because we wouldn't be able to do that otherwise
+ um so so yeah you can see you know how it kind of slides into the connector slot here and then
+ we've got like a little bit of that that l bracket here you know that ledge and then it just gets
+ screwed in um oh and this is showing the drop-in uh bezel here for the the keyboard covering up the
+ uh circuit board and all this is 3d printed on my 3d printer um
+ i think you can see kind of a back view with the westby inside yeah and
+ so ingo your little uh carrier board for the westby there are you gonna turn that into a
+ actual pcb yeah i'd like to i'd like to do that for the west bd and also for the uh 32k ram upgrade
+ um yeah this was just i proof of concept everything here is just proto as proto should be
+ well i ask because you know there are other people who are going to want who probably want
+ to do this but don't have you know perhaps the same level of skills and working with a
+ you know a carrier circuit board and yeah some simple instructions might be able to you know
+ i'd be able to tackle that of just yeah dropping it in so originally i i made my own composite video
+ mod um again not my own design found it online did it on a proto board it worked
+ um my focus so far has been how to be able to do all this stuff so that either somebody could
+ build one themselves and just order the boards and a few parts right and build it themselves
+ and you know download the stl files or if they don't want to bother with all the time to put
+ together their own kilos ad they could you know order one and uh right i don't know if there'll
+ ever be a market for that or not if people are going to be interested in that it's not something
+ i would do to you know try and make any real money but it would just be fun and but mainly
+ i wanted to make it so that anybody that has access to a 3d printer or 3d printing service
+ can have the case printed they can order the uh the keyboard circuit board the wespy adapter board
+ the ram upgrade board and uh you know and make it so that it's as plug and play as possible
+ obviously i did a lot of soldering and modification on the main board so you know somebody would have
+ to be uh not only capable but also not afraid to start soldering on their vintage computer
+ right um but yeah trying to make it so that anyone can do it and i think that's the last picture i
+ that yeah um so you mentioned um you know you can download files uh over wi-fi you know it just
+ puts up its own sort of web server and you just connect to that web server and you can download
+ files to the westby can you save from the you know a1 1000 whatever to the westby yes so that
+ that mem check excuse me the mem check program that i showed you guys i punched that in uh earlier
+ today okay and i saved it and then um saved it onto the westby wow yeah and and it works the same
+ way as you would from cassette you you you hit the you know hit save your open quotes you give
+ it a file name and you hit your close quotes and you hit enter and it saves and what's in memory
+ you get a p file on the westby you get a p file on the westby wow and so what's really cool too
+ is that now you can take that p file and you can post it somewhere online you could email it to
+ somebody you know you can put it on a on a google drive or whatever um so yeah it's really neat i
+ I mean, you don't have to do an SD card sneaker net.
+ You know, you don't have to go up on a cassette recorder or an iPhone.
+ You just do it over your Wi-Fi network.
+ When you, oh, hang on.
+ Let me see if I can find.
+ Aside from the soldering, it seems like this is a really simple solution to implement.
+ It really is.
+ mean the uh the video version was a bit more work but not not like not ultra difficult and uh but
+ but the the mi version the minimally invasive version um here i'm going to show my screen again
+ want to show you guys something uh david yes um
+ hang on one sec johan look johan you're very i can barely hear you but he's muted right now
+ well i could barely hear him before though i could hear him but just barely
+ oh nice
+ so you
+ am I on? yes I'm on I think
+ yeah
+ I was
+ called by the
+ guy who used the
+ WESP who built it
+ and he asked me
+ how much memory do you need
+ to make it work in 1k
+ so
+ it should be
+ possible to even connect
+ the WESP to a 1k
+ ZX81 and load up
+ to all my games in 1K
+ as well, because it's
+ so tight-coded
+ the routines to load and save
+ that it should be possible to
+ connect it to a 1K ZX81
+ and still play my games.
+ I didn't know that.
+ You bring up a really good point, Johan.
+ The Westby downloads a little bit
+ of code to the 81, correct?
+ And then that's
+ what makes the load
+ and save work.
+ yes okay all right and uh it should be possible uh to to do that i haven't tried it myself i don't
+ have a recipe so but when i i'm when i might get to a meeting somewhere in europe i might
+ work it out further and see how it's possible or what is needed or even how we can update the
+ routine but it was asked to me from what is the max size of a p file to load in a 1k zx81 which
+ is 949 bytes by the way so there is a bit of room to code everything and it should be possible as i
+ have understood awesome so for those with 1000s you know we just got acres of room yeah you've
+ You've got to not have 1K extra.
+ That's really cool because I thought you had to have 16K to use it
+ because I thought I read that in a couple of different places,
+ but that's really good news.
+ Yeah, that's really good.
+ Thank you for sharing that, Johan.
+ I'm going to try it now.
+ I'm going to try it.
+ I'm going to pull my 32K expansion out, drop in the 2K chip that I have,
+ and then set the jumper, switch it back to 1K.
+ and see if it'll work if it doesn't work there are still plans to make it work in one day
+ that's really cool that's really cool well i mean the project is open source so i mean anybody that
+ wants to tweak it and he even says so uh in in his uh readme doc you know it's like hey
+ um and on the forum too on the german forum he's you know basically said hey have at it right um
+ i think it's super cool that such a neat project that's so easy to implement and it's it's like
+ here you go everybody enjoy right uh it's just the neatest thing um so i i wanted to share the
+ screen here real quick this is when i when i first did the uh the minimally invasive version
+ This was August 12th when I first booted it up.
+ And this is, again, running at 60 hertz.
+ The first screen that comes up after you type load, before you set up, before you create your connection to your Wi-Fi network, you get this screen.
+ And you can see on the bottom here, it says Wi-Fi, a little arrow, W to config.
+ So you just literally just press the W key on your keyboard, and then it takes you to this screen, and it shows the Wi-Fi networks that it sees.
+ And then you select the Wi-Fi network by typing either zero or one.
+ And then when you type that, it asks you for the password, and you've got to punch in your password for the Wi-Fi network, and then you get the screen.
+ and it gives you you know it assigns uh your router assigns an ip address and uh
+ from here you can see it says use save
+ or load and um that's cool well here it says upload via wi-fi right so you go into
+ so you literally just go to this uh this ip address and that accesses the uh the file server
+ right which is which we saw earlier yeah so really really neat project and uh so i mean now
+ now i can finally start doing some bigger coding projects because i have a way to save my work
+ which i didn't have for quite a long time right and ingo i'm going to selfishly ask that you make
+ that pcb because i would like to make one for myself absolutely absolutely i i uh i i plan on
+ i plan on continuing in the spirit of how this started right and all the all the other people
+ that have you know kindly made their hard work available to everyone um i understand there's some
+ people out there that have made gadgets and gizmos and they're still charging for it and they're
+ they're still keeping it close to their chest i get it um but i definitely want to applaud the
+ people that said hey you know have fun where you go
+ cool thank you ingo yeah and uh johan points out that that this was probably developed because the
+ z expand which is a similar device um was short but one thing the z expand doesn't do is generate
+ video and this like you know solves so many challenges with trying to use a 1000 now i i
+ would like to add one thing on that on that very same note right uh i have bought three or four
+ different composite video capture cards and they're they don't work they just don't work
+ and so i thought i have that exact problem with the 2068 too i might i cannot capture
+ composite video it's all messed up yeah but i i went on amazon and i bought a vga capture device
+ and now that i have vga output and i mean it is really sharp very clean very steady noise free
+ um so now if i want to make a youtube video or right now share with all you guys right
+ it shows up as another webcam and all i got to do is switch to that capture device and i'm able
+ to share my screen with you guys so if you know we were coding something or messing around or you
+ know like i said making a youtube video makes it super easy and uh now people can without emulator
+ right I mean it almost looks like you're playing with an emulator it's so clean
+ yeah that's really nice it is really really nice
+ and Larry our other Westby expert yeah I built the Westby a couple two years ago this month and
+ I was happy with it some ways some ways I wasn't but a couple of things on notes and when you put
+ in your password if you have a lower case you have to use a graphics nine to do the lower case
+ yeah yeah yeah in fact my yeah my wi-fi password's all all lowercase so you have to
+ basically switch into uh right you have to use the shift key and yeah key them all in that way
+ and now aside of saving to this thing it creates a file on there quick you know a p file but it's
+ saving at normal save speed unless you found some way to get around that now i i haven't i haven't
+ messed around with it enough yet um i'm just just barely now you know got it working and uh but it
+ loads extremely fast yes just oh yeah it's great it's great and uh i know when you add files to
+ your server if you want to update the screen on your whether vga or composite you know hit the x
+ key up you probably discovered that maybe not it'll update the screen on your vga oh cool cool
+ no i i haven't i haven't done that yet um is that when you go into the sys menu well when you when
+ you bring up the you know when you load recipe onto your zx81 or whatever uh and you add a new
+ file and you want to get to it so you have to when you add it to your online on your file server
+ uh it won't show up on the screen on your zx81 so you get the x key and it'll update it oh okay
+ so it does a reload or refresh refresh yes okay and and i just noticed on the file server if you
+ want to update that screen you got to hit the f5 you know to refresh the screen otherwise it doesn't
+ show up there either at least that's what it just did just now so so yeah it's it's it's a nice
+ little device i like it it works it's more reliable than that my composite video out with
+ the hook mom one say when you got there you know that sometimes it gets erratic it didn't like the
+ vla 81 too much sometimes you got to reshut the various and that's a pain because i mean i get
+ those screwdrivers but they don't work real great for adjusting the you're sinking you know pixel
+ levels so um oh so you're using you're using the vla well right now i'm not i mean i went back and
+ forth. I haven't tried it with the Westby
+ yet because one of my, I got
+ like five of these DX81s
+ and I have two that I had
+ fully working and
+ one of them I did not like
+ the VLA at all.
+ So I'm still learning how to use that
+ thing.
+ Because what they show you pictures online
+ in the manual doesn't really
+ seem to
+ work, but it works fine otherwise
+ it's the ULA.
+ i got i ordered mine from us from new zealand so okay there's somebody over here and somewhere
+ united states is selling for about i don't know 70 dollars more i guess if you want them faster
+ order from him you want not in a hurry it'll take a couple weeks from new zealand so
+ larry um yeah have you put a bunch of files on your westby oh yeah right now i must have about
+ 1516 on there right now and does is there a point at which you know the the listing has to be paged
+ or something when on the screen of the zx81 yeah it'll just say down the bottom it'll have a little
+ inverted instance next so just hit the ant letter in uh-huh and it'll pop the next screen oh wow
+ if you got you know more screens you know get plenty more i haven't gotten that far yet
+ you just keep doing it just keep getting next all right all right so you could put the entire
+ internet oh sorry go ahead yeah i mean right now i've got i mean i don't have a lot of big
+ programs on here so it's i got 771 000 of 8.9 million bytes
+ Go ahead, Johan.
+ Can you use the SCARP wildcard to the P files?
+ That's your only results from every style.
+ That works with P files, yeah.
+ So it doesn't do TCX stuff.
+ It has to be P, right?
+ It doesn't do it.
+ Okay.
+ Because on my CXPC interface, you could use some wildcards.
+ uh and i think on the the pico it's uh oh i hope it's available as well because it's based on my
+ program i think it's possible too or isn't it to do wild cards i don't know that's a good question
+ i never even thought about that
+ i had coded it in my interface so it was possible to show all uh pack and variations or only uh the
+ the games with whatever so if you got a 1600 games on your file then it's easier to just
+ use some kind of wild card yeah that's a good point i i'll have to ask ricardo if that's in
+ the code because the the code for the pico is all micropython i don't think he i think he went
+ in concept, but not, you know, um, uh, not a perfect copy.
+ Larry, you were going to show us something.
+ Yeah, I showed this before some years, some time back.
+ This is now a device. I don't know if you can see this. Yep.
+ I mean, you see it, but you can't see the display. Um,
+ is that a TZX player or something?
+ that's a gtx uh arduino arduino thing this was the saxon version um you know it loads just uh
+ it doesn't save though i don't bet it will load at normal tape speeds maybe a little faster so
+ this is handy too but it's got the sd card and it's painting like there's zx band where you got
+ to take it out you know put it in your computer load the programs up put it back in and it's kind
+ you can have like directories where you can create a folder and put like items underneath
+ and then you can go that folder hit one of the keys and it'll bring up then you can go through
+ that folder and you can easily get out of it and it takes you back to the start it's a little more
+ clumsy it's not as friendly as the zx band or the zx westby is but um yeah like right now it
+ i just said select files on here and it's got a name of file as far as i know of now larry do you
+ do you select the file and then um like and then you hit load on the computer and then then you
+ then you hit on here there's a play play button you get to hit it twice down here and you play
+ it twice and then it'll start because the first time press it'll just say paused and then you
+ press it again and it'll start loading okay and so you can watch it you know um i haven't tried
+ using this with a zx westby as far as the display goes i haven't done that yet well and i was that
+ was my next question my guess is you can't use the two together because the westby downloads
+ well you would add uh you can um you can unplug it well see the westby once you load a program
+ you use it westby again you have to reload it okay it only stays just for that time like far
+ as i know it might be hiding somewhere but you know if you want to run it again you have to just
+ type load you know votes again and reload so okay and i believe you can tell the vet westby
+ quit listening uh you need to load something from tape and because i've i know i've done that before
+ i've loaded something from tape or off of a uh like a sound card on a computer because it was
+ in the wrong format uh loaded it onto the computer and then saved it to the westby
+ yeah i've seen people online that put switches in and they they basically disconnect i think
+ from the tape line i thought there was an actual command that you could send the west feed to
+ stop stop stop listening yeah that that that makes sense that that would be even nicer yeah
+ okay i haven't gotten i haven't dug that deep yet but i remember seeing on some of the forums
+ people put a switch and maybe that's something they fixed by putting it in software thanks joe
+ cool thank you ingo and larry and johan and joe
+ um adam did you want to know if this was the final or well uh i have a question like michael
+ that's your brother right he was on a meeting yeah yeah he is yep ad
+ pardon i my i was wondering if michael had anything to add is that that's your brother
+ yeah yeah where'd he go i think he pretty much covered it pretty well yeah okay we're a bavarian
+ better watch it give each other a hard sibling fight related you know
+ right
+ that let anything go easy
+ no i i think he did a great job well you did too man the case is awesome it wouldn't be possible
+ without the case well we're still finishing it up too right yeah yeah you didn't mention
+ about the uh the possibility of making a a cast case you tell them oh hey do you have an ability
+ to turn your microphone up a little bit michael i'm sorry do you have it can you turn your mic
+ up a little bit it's really low that's a really good question because i don't really know how
+ okay audio yeah no i'll just speak louder how's that okay yeah no we were we were considering
+ to do like uh you know uh a mold i don't know if you guys could see this oh yeah zx81
+ resin molded, you know? We were going to do that with the Helo Z, you know, like this one right
+ here. So this one is 3D printed. I don't know if you guys can see that. Yeah. And this is a very
+ good print
+ but you know as
+ for
+ production purposes
+ we were thinking
+ about doing
+ you know a resin
+ a resin
+ mold essentially
+ and
+ so we're kind of kicking that idea around
+ depending on how much
+ demand there is
+ you know
+ so Michael
+ how would you do the resin mold would it be one of those uh like soft molds like a silicone
+ silicone mold okay you have one there show them well you still have one of the molds in your
+ office this one you mean the one that we do no the mold the mold you still have the silicon
+ molds anywhere oh yeah well that was the first time i ever tried so you know it wasn't super
+ professional but you gotta start somewhere right well he's looking they do that in the automotive
+ world for the old vintage cars they make silicone molds and make new parts the lenses parking light
+ break light makes sense okay this this is the bottom half okay x81 for instance right
+ and then of course you have to vent it right yep there's a case inside of that
+ so the case would look kind of like this right here
+ you see the oh i was gonna ask you that screw it and then you inject you inject the uh the resin
+ into it and then the whole thing goes into a pressure pot you know yeah and then it stays
+ there for the next 35 years and then you pull it out not literally of course like you know 16 hours
+ something like that do you have to use a release agent oh yes well i mean when it comes to a
+ silicone this particular kind of silicone um you uh you really just need a release and agent
+ to get the master removed you know for the original when you're when you're taking the
+ original copy you need a religion release agent there okay when you're pouring
+ most of the time i should say with with that height the high-tech really expensive uh
+ silicone it will it will take uh there's no need for it it will only stick to itself
+ and silicone that's right and what about the resin i mean how do you do you have to force
+ it in you have to literally inject it or is it a poor well that you could put it under a vacuum
+ you know but depending how small the print of the port is um the the best way to do it is actually
+ So you have like multiple, multiple points where you could inject literally with hypodermic needles, really, really big ones.
+ Yeah.
+ And essentially make it so that you could vent all the corners, you know.
+ Right.
+ And when you're done, you're actually pulling out that thing that looks like a porcupine.
+ oh so it's got flash all around
+ it's got flash
+ all around
+ extension pieces and stuff like that
+ you've got to be mindful about it
+ because as you probably noticed
+ the ZX81 has these bosses
+ if you make it clear
+ you end up with this
+ crazy idea
+ and you can't just trim it
+ because you can see all the trim marks you know so you got to be mindful you got to reorient
+ orientate everything and it's a pain in the butt but that looks like a lot of work
+ yeah but when you're done it's pretty beautiful yeah yeah that looks fantastic that's really nifty
+ wow all right so ingo and michael we're expecting more from you how big is the mega zed going to be
+ physically well i think just like the kilo said it's gonna the the form factor is going to be
+ based off of the size of the keyboard so whether it's going to be just a full-size keyboard with
+ like the full space bar and shift keys on both sides or if it's going to have a numpad on the
+ side which i don't know might be overkill but um i think that's pretty much going to dictate
+ how big the mega z is going to be um the other the other thought though is thinking of something
+ like the apple 2 having an expansion plane in the back where you can put your own adapter cards
+ and play around and tinker and experiment you know if you wanted to officially that makes it
+ Not a ZX81 anymore.
+ That's where you've crossed the bar.
+ Nah, man.
+ Come on.
+ What if you wanted to turn your Zeddy into a PLC, right?
+ You want to put some IO cards in there.
+ You got to have our fun too, right?
+ Absolutely.
+ That's right.
+ Absolutely.
+ That's right.
+ When your ZX81 looks like an S100 machine, it may not be a ZX81 anymore.
+ Well, you know what?
+ it's funny you should say that because there was an article in in sync uh you know ages ago where
+ somebody had taken a um a micro ace and expanded it out into what looked like an s100 enclosure
+ and with a bus you know make it look like an altair there we go
+ i love that idea a bunch of switches and blinking lights
+ yes if you take away its keyboard it's even better yes that's right
+ paddle switches that's right that's right zx 75 oh my god the zx 75 i like that adam you gotta
+ you gotta coin that phrase
+ switches alone would you know triple the value of the computer oh yeah that's right
+ that's right
+ so so one question i had was um because there's there's always the fun of um there's different
+ platforms that are different retro platforms and stuff um and like i haven't seen any mention of
+ fujinet for the zx80 whatever or sinclair lately uh that seems to have died out a little bit
+ And I didn't know, because that platform is going pretty heavily on at least the Apple II and the Atari at the moment, and there's the Atom version, and then they're working on expanding it to, I think, the Cocoa, and the Cocoa and the C64, I think, are next, and things.
+ Does anybody know where that is, and if that may someday happen on the Sinclair?
+ funny you should ask i have an email from michael carter back in 2023 uh saying that he was working
+ with somebody in england to design the fujinet for the spectrum and then you know uh the 2068
+ uh but i haven't heard from michael on that since i can ping him see what he says
+ yeah because there hasn't there hasn't been discussion of that in any of the fujinet stuff
+ that i have seen right and so that's a little bit worrisome because they're they're kind of big on
+ putting out a newsletter every couple months at least to to say hey here's where these various
+ projects are and the sinclair project is not on has not been on the list for quite a while oh well
+ you know from the spectrum side of the world um they have so many solutions already that
+ they may be less motivated
+ i mean fair point yes that for the for the actual spectrums there are a lot of options
+ yeah um yeah i'll send i'll send michael an email and see where where he's at that'd be cool
+ that's really cool uh all right i'll give you a brief update on what's happening with the ts pico
+ ricardo um has done a ton of work well before you give it up i want you to say what it is
+ so um for those of us who don't know yet the ts pico is a device inspired by johan
+ coleman's work with the uh spectrum a number of years back and instead of connecting a spectrum
+ to a pc it connects a 2068 to a raspberry pi pico and what it lets you do is uh load and save
+ to uh an sd card um it supports a um you know the standard it's it's a fat 32 system on the um
+ on the sd card so basically dos uh file system on the on the card um so at the basic level is
+ being able to load tap files from an sd card directly into your 2068 so no more cassette
+ players uh you can also save your programs to the 2060 uh to the st card it has um
+ flash a 512k flash uh chip and a 512k static ram chip and um the flash
+ has slots in essence that can be mapped to uh the dock uh bank so it can be you can load a cartridge
+ image into one of these slots and then run that cartridge directly uh from from the pico on your
+ computer um and then i can't recall off the top of my head you can also load other um rom
+ images and so um there's a there's a clone of the zx spectrum uh from brazil called i think the tk90
+ or the tk95 you could load that that uh rom in there there's a zx spectrum rom in there so and
+ there's a set of commands for uh switching from the 2068 to the spectrum rom and you know running
+ that and the spectrum the spectrum rom has been updated uh just enough to support load and save
+ with the tsp code there's not as much free room in the spectrum rom so the full command
+ to be honest there is 1.5k free uh in the setting spectrum which you could
+ recode with an eprom or something like that yeah i used a bit of that part on my interface
+ and my interface was also capable of loading not just tape files but also z80s and snap files
+ all those formats were capable of selecting and loading into the game and for uh memory dumps
+ like a snap file or a z80 file it used it some registers on the screen to them
+ and then the pico will do something like that right and so and one of and as ingo was alluding
+ to the pico the vast majority of the code in the pico is um micropython that runs on the
+ the raspberry pi pico processor um gustavo has uh added some extensions to the 2068
+ to give some additional uh functionality like getting a directory uh changing directories
+ making directories you know dossi commands um and some other there's a load of other features
+ in gustavo's uh you know full vision for for his extensions
+ Which is about the same as my interface because you could also change directories, even change stations like the A station to the C station or something like that.
+ Oh, yeah, we don't have stations.
+ You could change everything.
+ You could change directory, make a new directory, delete files, everything was possible.
+ So there was some kind of DOS command you could send in
+ and then use it on your hard disk.
+ And this will be now the same on your disk,
+ which is used by the Pico.
+ - Now the key point, hi, this is Gustavo.
+ The key point of the TPI commands is
+ you can use any existing tape program
+ and running in this system without modification.
+ That is the main objective of the extension,
+ of the TPI extension.
+ That's why you can use save and load
+ or merge command as you write in tape.
+ The only command you need to add typing on the edit line
+ or add into the program is the save TPI colon
+ and then the specific command.
+ The ROM use the free space available on the 2068
+ And in ROM, home and XROM.
+ That's why we cannot port the system to the Spectrum
+ directly, because the Spectrum does not
+ have any room space on the ROM.
+ This needs more than 1.8k.
+ That is the reason.
+ And also, another functionality of the Capture Lprint
+ and Llist functions on ROM.
+ You can also in the future, when the Pico support this,
+ you can get a .txt file with the listing of any program,
+ or copy in high resolution the screen in a BMP file.
+ That is the scope of the modification of the ROM.
+ OK.
+ But the rest is only writing Python, this high level
+ language and also is easy to modify or patch or add functionality that's why we have a frontier
+ between the home rom assembly program and then the functionality micro python coding yeah yeah
+ and so as i was saying because it's written in micropython and it is um it's up on the githubs
+ as it were folks can do more than just you know what what ricardo and gustavo have initially
+ designed it to do you can add your own commands i mean there's a there's a built-in functionality
+ just to adding new commands and you know supporting snap files z80 files tcx it's all
+ relatively easy to add because it's just a matter of you know writing the necessary python
+ code so ricardo's made a bunch of updates um we have been beta testing them um adam and ryan and
+ uh francois in particular have been very good we discovered an interesting issue where not
+ everybody was using the same version of micropython and that may have been a challenge uh so
+ it turns out ricardo had one version and we had a different version um but uh yeah we're making good
+ progress um and the goal is that you'll be able to download um the update as a package put it on
+ the sd card stick it in the um in the in the pico turn your computer on and it will automatically do
+ do the update for you so that's what we're that's what we're shooting for uh i didn't actually know
+ that was the end goal that is the end goal yes can you tell us something about the speed it's
+ loading because when i loaded the 48k program it needed about seven seconds in my interface which i
+ was quite pleased with it but yeah what's the speed of the pico i feel like it's probably about
+ the same it's pretty quick i mean it's not obviously it's not you know slow like tape is
+ but um i haven't actually tried to time it you guys need to start doing some benchmarks
+ i don't know if we're that far along quite yet
+ come on let's put the cart in front of the horse let's do some benchmarks yeah yeah
+ that's a good that's a good question johan well what uh what did you use to to to test with what
+ was a 48k program but i mean literally was it 48k in size well i had several and what first of all
+ um the the program like uh z80 dump is exactly 48k but i had also 48k programs like um full position
+ or a 007 city hall uh view to a kill which is exactly 48k okay so those are blocks you could
+ use to test it with, if you can load them in one go because you should have been possible
+ because the ROM is a little bit altered so it should load in one go, but those are two
+ programs I can tell by heart are which are exactly 48k because I used, I made a program
+ to crack them into two blocks in smaller pieces to make, to copy them.
+ Those are by heart which I know.
+ I'll try them before the Wednesday meeting, David.
+ So those are Spectrum programs.
+ Yeah.
+ So you'll have to do that in the Spectrum mode.
+ yeah i understand it should load in the spectrum i mean it has enough support right yep yep yeah
+ yeah yeah yeah and it'll load as fast as you know is that like an atari soft game the pull position
+ game oh yes it's the one but you could have a version which is not exactly 48k so i would uh
+ try to see if you can find a view to a kill city hall 007 which is exactly 48k and you have to load
+ it with load code because it will load the screen and directly after that it will load the code it's
+ one block of code in one turn to load in this case you have a different approach because you can for
+ for example, load into the DocBank full 64K in memory.
+ And then when the Timex start, you switch the ROM.
+ It's a different appointment.
+ You can load all the code inside the RAM
+ and then map the full block of RAM into the Timex.
+ But that's not a...
+ That's not the issue.
+ it's about the time it needs to transfer from the pico into the 2068 which is okay yeah
+ yes okay if you guys really start complaining about like a couple of seconds here or there
+ i will find you and i will smack you on side the upside the head i'll send you a list of
+ addresses i don't mind a few seconds but it's just a question how long does it take
+ it's very quick it's it's probably a few seconds like yours yours was yeah no more than five
+ depend yeah yeah i expect it to be faster than my interface well
+ no but the the time depend of the sd card reading that is the time delay because in the c80
+ assembly language is very fast it's a loop with a three instruction in assembly that is very very
+ faster you read that i think i understand your question because you need to load from the
+ sd card into the memory and which was also an issue in my program to speed that up and i used
+ pascal which is well something like python it's it's quite the same i think in language and the
+ problem was that the reading routines which you use normally to read from a file will read up
+ until the end of the line or just character by character and i solved it with a routine which
+ could you could read a block in one go and the block could be smaller than the whole program so
+ you had to do partial read and again but i solved the reading from the sd card into the memory by
+ reading a bigger block than uh you would normally do i think if you do that it's small parts i think
+ it's possible up speed it with another read routine no in my in my rom you have a pre-heater
+ because but the basic low level communication is a is a frame communication you can send a block
+ and then receive the data or send more data if necessary depending on the function gustavo he's
+ talking about loading from the sd card so actually johan um to your point the way yeah the way that
+ the pico works is you have to mount the um um tap file first as if you are putting it yes into a
+ you know putting a tape into a cassette player right which is the same as my interface yeah and
+ so what it does in and python has um has a library for talking to sd cards and so we use that library
+ It just copies that file into the memory of the Pico.
+ And then when you issue the load command on the time to actually load the program, that's where, you know, the ROM load routine comes into play.
+ And it's very quick at that point.
+ But, yeah, it's a two-step process.
+ Also, we're probably getting just a bit too deep into this for this kind of a meeting.
+ This is like what we talk about during the hardware meeting.
+ like that is maybe an important point is i don't know if your routine support handshaking or not
+ because in north pico we support gustavo he's talking about he's talking about getting the
+ thing off of the sd card and into memory in some way not there's nothing to do with the handshaking
+ portion yeah yeah so okay um progress is being made uh and we're aiming to have you know an
+ upgraded thing available in the not too distant future it depends and i think we've already
+ talked about how it can um like you can use it with jeff's vga card and things like that right
+ yes we've mentioned that right right uh so yeah and jeff burrell i don't think jeff's here today
+ um well there's two jeffs jeff could be here um
+ jeff perel designed uh a board that also uses a raspberry pi pico to generate vga
+ for the 2068 kind of like what the westp does for the for the 1081
+ um yeah so the other thing that uh theoretically is on our agenda is continuing our discussion a
+ little bit about activities that we discussed a month ago, almost, August 18th, in terms of
+ how do we preserve our things? What do we do with our things? Some of us might be looking for a place
+ for our things to land and not just be stuck in a closet, but actually displayed where people can
+ see them um our world is very special and uh no other um microcomputing world is as special as us
+ this is widely acknowledged our machines are the most amazing that were ever made
+ and therefore need to be at the forefront of any microcomputer uh you know display and discussion
+ how do we make that happen we already have several things available so 2068 that are
+ shows across the country in the world more than that you mean yeah well right you know there's
+ displays at various museums um and i mean entire shows devoted to it have you not attended oh right
+ well you know i did miss uh the last one which i think was in 93 was there one devoted to the 26
+ day for real it was like the last uh timex that sounds about right with dayton it was the last
+ time i remember getting to it you know where we had a concentrated
+ yeah that's actually surprising to me that's awesome um and interestingly enough
+ um
+ it's like jack boatwright sent me a bunch of stuff uh some of which was um um
+ pins buttons from that from one of those shows as well as name tags from some of the folks who
+ uh who had organized those things uh johan uh for the pico it's ts-pico.com
+ i don't know off the top of my head if that also links to the github but we'll dig it up
+ um and so some of the things we talked about were adam you know you had mentioned making
+ a recording of the video of the cassette that came with the 2068 you know the this is how to
+ use the keyboard thing because you know we we have peyton who's exactly paul let me just spotlight
+ you for a second paul uh we have um we you know we have folks like peyton coming in you know who
+ may have used it in the past um certainly may not remember uh you know how to use the keyboard
+ and there is a learning curve, you know, it's a small one, but there is a learning curve with
+ using the Sinclair keyboard mechanism. I want to say something, because people talk about that
+ quite a bit, but when we all were introduced to typing on any computer, or even a typewriter for
+ some of us, like, we had no idea why the keys weren't in alphabetical order, we were like, what
+ is this keyboard so awkward for and we're eventually you know we can touch type now
+ hopefully and uh it just takes a little bit of time even i get used to it and i'm i feel pretty
+ clumsy about it but i just have to memorize where the uh keys are i mean i know how to use them but
+ there are some cheat sheets out there that help us find them yeah well and um you know we talked
+ about capturing carl's sort of repair savvy tips right um to make it easier for folks like
+ you know computer is showing just black and white bars you know what does that mean and you know
+ what can i do to you know get to an actual uh display um and and you were going to uh put
+ together a uh list of how to uh basically um digitize tapes yep yep yep actually i'm gonna
+ i'm gonna rope joe in on that because joe uh thankfully has been doing um doing the 81
+ slash 1000 tapes and he has joe did you did you um switch to using that that other uh tool that
+ could do it in the time domain or frequency domain i can't remember which one it was yeah it's uh
+ oh it's right here
+ But it's been pretty successful for you, Joe?
+ Well, it was a little hard getting going because it's not a plug-and-play type piece of software.
+ You have to load some stuff from the web, which acts as a framework for this application.
+ Yeah.
+ And that framework is being updated all the time, and I rapidly found out that the program was originally written for a version of the framework that apparently no longer exists.
+ And every time I open a tape, I get a warning that says, in the next version, your program's not going to work because these features are changed.
+ So I've been purposely not upgrading the framework.
+ But, yeah, it's the mvindalzx81.tape reader.
+ It's on GitHub.
+ I can put the link in the chat here.
+ Yeah.
+ And on our message board there, there was some back and forth of what we had to do to get it to actually work with the current version of the framework.
+ So there were some tweaks that had to be made.
+ I think somebody that's, you know, a programmer might need to look at that and say, oh, it's probably a simple fix and they just need to update it to work with the framework again and it would be a much better product.
+ But yeah, it is a lot more forgiving as far as bad tapes.
+ And even when it can't figure out, it gives you the option to go in there and search through the tape for missing bits or bits that were not understood and allows you to edit them directly in the data.
+ So you can actually pull the text data of what the program sees out and manipulate it and then put it back in.
+ it's very handy um in fact let me try to see if on this tablet i can bring it up with zoom
+ so to that end okay yeah here let me uh let me share my screen
+ okay can you see that now yeah okay so this is this is what I see you when I bring in a tape
+ and you can see like right in this area there's some noise right at the beginning of the tape
+ and it just puts a question mark or a dash there saying hey I don't understand this you need to
+ fix this um and then so you have the uh the bit which is right there right and then where it is
+ time wise in the tape and then how long it is so that's 159 ticks right so you can scroll down
+ through here and uh let me go ahead and get this is the error that i get every single time
+ you know indicating that like the automatic scrolling feature is not going to work soon so
+ but i can just ignore that but you can do it like a ctrl f
+ right and put in a question mark and it'll take you to the next question mark so here's a zero
+ that did not come in right and you can then just say okay well that's obviously a zero i can
+ see that that's a zero right so i can change the the question mark where my cursor is there to a
+ zero and then i can come over here and say oh well that really should have been like 72 ticks long
+ and then i can get rid of the rest of the garbage and now we have a good bit huh wow
+ and and yeah you can just scroll through there and look for all the errors this is the one i'm
+ currently working on it's it's pretty bad but yeah this is not how a normal read would look
+ in fact i can go way down here i think there's some yeah equally as ugly okay so this is what
+ a normal zero would look like something more like along these lines yeah nice and clean here's a
+ normal one over here yeah wow okay but this i mean some of the uh manufactured tapes that i have
+ versus some of the homebrew tapes uh the manufactured tapes they are almost look like
+ the bit pattern you get out of an emulator they're so crystal clear and then some that are noisy like
+ this one and it i think it depends on what machine it was produced on and what tape player it was
+ produced on all the different factors but yeah that's how i work on it and then when you're all
+ done you can come down here to the bottom and it's the save as tzx and you can click that
+ and it saves it off and then once it's saved you can import that into 81 or another emulator and
+ and turn it into a P file or turn it into a B81 text listing.
+ B81 files is just a text representation of the basic listing.
+ So, yeah.
+ Wow.
+ So this is actually a better interface than that other program, the name of which is case.
+ There's been several I've used, and this is probably the best interface by far for editing.
+ for editing yes yeah because it's it's it strikes me as a lot clearer than the one that's available
+ on the um the zx81 tape website yeah cool uh so like i said mostly i'm gonna rope joe in
+ yeah well if this works for zx81 it does not work for um
+ you know spectrum tapes or 2068 tapes or uh there was a product called zxlr8
+ accelerate yeah the accelerate and it um it basically patched the
+ save routine on the zx81 to make it more like the spectrum or the 2068
+ okay yeah so there's there's a bunch of tapes that are saved with it with that format that
+ are going to be right and i i don't have a tool that's letting me read the um
+ these though these decelerate ones um yeah so i i tried i think i tried it with a spectrum tool
+ and it just it didn't know what to do with it yeah we might have to use real hardware for those
+ right yeah okay so i'm seeing like uh two two different sets one the beginner version
+ and then one the more advanced version
+ mm-hmm yeah no and you make a good point mogli because um i have done the beginner version which
+ is just record the 81 tape into the computer and uh the emulator 81 will load from a wave file
+ and so that's what i've used uh is um it's a wave file how do i
+ are you gonna go and show us something joe uh i was gonna see if i could get
+ see if this will run still on this machine but yeah uh and 81's pretty good i mean it won't work
+ with some really bad tapes but it's pretty good and it also has this really neat feature of
+ when you load a wave file you can press one of i don't know which button it is but you can press
+ a button and it will just shoot through the file and if it can turn loads it into the um into the
+ computer and turns it also into a p file just super quick right yeah this is this is the other
+ program that david was talking about yeah and with this bad tape you can see that it should see one
+ program here and it sees all these different things because it's completely confused that's
+ what all the noise was and there's no way to go in there and and easily edit this and say oh well
+ that's a zero and or that's a zero and that's a one and you know so these where it's light blue
+ it says well i think that's a zero and where it's dark blue it says i think that's the one and here
+ it says i have no idea what this is so it just drops it off and this needs a relatively clean
+ tape in good condition to function to do with it's good conversion and the other one you can
+ do more editing so that's why it's uh that's why it's better for bad tapes yeah and honestly any
+ tape that's 40 years old is not a good tape i think i think i've come across three that were
+ actually just uh load it run it through the uh translator and it just worked the first time
+ there was no edits wow those are ryan's tapes right no no the tapes that that i had the head
+ ryan's uh software on it were pretty bad but again those were not mass manufactured they
+ weren't like uh from a software house those were from somebody copying tapes at a
+ user group or something like that yeah cool
+ so i um i started building a little spreadsheet in google sheets um hopefully
+ hopefully we can work together in um in google docs i have a space that i've created for
+ uh stuff for this group um it's where joe uploads the the things that he's uh converted and i upload
+ stuff for you guys to look at every once in a while and hopefully we can use this uh this google
+ docs space to work on um archiving stuff together um paul so uh i guess we need testers
+ yeah to try it too yeah yeah absolutely yeah there's all sorts of roles i mean you know
+ carl had mentioned making some videos you had mentioned making some videos i think a lot of
+ folks you know that's a good entree into you know the darkness of
+ the time mixing clear world here let me show you this video this is so easy to do
+ um but yeah we could do that um and then you know we can also use it as a place to capture
+ you know capture our knowledge capture um uh shortcuts i think brian had mentioned something
+ about finding some shortcuts uh you know buried in a document and you know we could surface those
+ into you know yeah he said he found them in some master tool for people you know new and old to
+ the 2068 yeah what shortcuts keyboard shortcuts uh keyboard shortcuts or pokes or something like
+ that you'd found some stuff yeah you mentioned it in the last meeting the last monday meeting
+ are you talking about the well the only one i remember was like i found in
+ newsletter of like oh there's a bug in the rom or something and here's how to fix it
+ that kind of thing yeah exactly that's a perfect kind of example right was it the was it the delete
+ uh key bug i don't remember which one exactly um i was just yeah i was just looking at another i
+ was just looking at some tabs in my browser cleaning it up and i found one on your site
+ was talking about the was the flaw in the x-rom addressing how you can add i guess you could go in
+ and add the lines for like whatever it is 13 14 15 whatever so that you could then address
+ the full otherwise otherwise it's it's all it just selects the 8k yes something like that
+ and then it had
+ it seemed like it had some good suggestions
+ for things too
+ that one made me
+ that one I looked at that and I thought boy you know
+ if we ever sort of get that
+ SCLD
+ you know
+ substituted the substitute
+ and just make a
+ you know
+ 2068 we could really
+ go in there and fix a lot of
+ things and make it
+ potentially pretty interesting
+ it seemed like
+ yeah
+ some of it like that addressing thing like that
+ and
+ some other bugs
+ which I don't know just fixing some of those
+ breaks I'm suffering
+ well
+ so I mentioned
+ this Gleet
+ bug and if you
+ have ever had to you know delete something in a command line you've experienced it where at a
+ certain point after you have deleted the first command uh and you're getting to the point where
+ you either want to delete the colon or the uh the line number something with a key with a k
+ key cursor yeah it pops up the oh in the manual in the manual it gave you the advice it says um
+ uh do it so you get the delete command yeah to appear and then then hold down delete
+ yeah so you get the delete command to appear and then the repeat would get you through it
+ right right that's a bit of a weird thing yeah i actually didn't realize that was a bug i thought
+ like you kind of need to have that in case you wanted to use that command or something
+ no no it was it's the deleting of it when you get to the colon it says oh you're pressing delete
+ you want the delete keyword and it keeps her appearing and deleting itself and so the trick
+ was to and it gets it gets caught up with the keyboard repeat so the trick was that it said
+ print let it do delete you know then do delete and then get off the key and then hold it down
+ to let the keyboard repeat take it
+ take it through
+ so if you got to delete through a colon
+ where you're going to get a K cursor
+ and delete will appear
+ or it's the line number
+ you let the delete appear and then
+ hold delete down
+ and then hold delete down
+ to let it repeat through that
+ consume those
+ yeah
+ oh yeah that was
+ things you did
+ now granted you know there were other things like you know the like i never experienced because i
+ you know i mowed a lot of lawns and got my bought mine with 16k ram pack
+ and so i never well not that i never because obviously you could just pull the ram pack off
+ to do some 1k programming um so that you would see that in the magazines that was fascinating so
+ that led me into oh it's talking about the storage and saving so many bytes and so i was
+ just actually looking at that program the galaxian one um and doing that what you're talking about
+ there ryan is uh the program someone typed in recently there was 20 line program that made a
+ laxian game and basic is that one yeah there seems to be a bug in it too um
+ at least for me was that everything's your ship and firing are all are all off by one column
+ no is that a bug or is it just uh you know a challenge well yeah so line what line is it
+ where it prints it prints i looked at the logic and it the logic so when it prints you it prints
+ a leading space so in line 200 where it prints you at column g it prints a space there and then
+ your ship starts well all the tests are for column g so they everything looks like it happens on the
+ space instead of on your guy that's in the next column and g plus one so it looks like but the
+ logic's all there.
+ So it looks like all what you had to do
+ is change 200 to print it V comma G minus one.
+ So we'll get that corrected in the email list, right?
+ Well, I don't think the program wasn't actually even posted.
+ I think he just talked about it.
+ Oh, no, I thought--
+ No, it's been posted.
+ Yeah, he posted it.
+ Yep.
+ want to ask paul asked a really cool question uh if you have a um 2020 uh cassette player
+ reporter right uh like all ancient cassette players and reporters there are these little
+ rubber or whatever belts inside of it and um sometimes those just disintegrate and turn back
+ into smeary old blobs of carbon or something it's terrible it's gross i found i found someone had
+ posted a message somewhere about all the belt sizes that you need they're commonly available
+ so and that would because the 2020 is the same thing as the mini set 9 and this cassette player
+ from ge and a cassette player that was available from sears in canada um these belts applied to
+ all of that and so paul was thinking was asking whether a tutorial on maintaining
+ tape decks um i don't know if he means in general or just that model would be too obscure i don't
+ know i don't think that's too obscure i think that's a sort of a valuable thing for
+ you know some folks still use tape decks i mean you you have to use tape decks joe and i have
+ to use tape decks in order to digitize the tapes so you know for me that's valuable information
+ that's really uh you know useful stuff and there are some youtube videos out there that already go
+ over the the the mini set nine oh do they oh i think you can just literally search youtube for
+ mini set and it'll come up with some somebody that's gone through because the first time i
+ tore my arm apart i remember watching a youtube video too oh cool so we can just uh we can just
+ link to prior work you can also you can also order you know assortments of belts too yeah you
+ have to be careful of that because i've gotten some from amazon and stuff that are just absolute
+ garbage they last for about a week yeah and then they start so yeah you want to order them from
+ someplace you uh you trust some of the chinese ones the you might as well just use a rubber band
+ the quality is so low uh but but there are plenty of places out there that sell really
+ high quality belts in in the right sizes okay i have one thing that i want to ask of y'all um
+ adam brought this up at the last meeting and adam's very good about asking do we have an agenda
+ um and um we could have an agenda we could have an agenda for um you know for for meetings um
+ but for that to happen y'all need to organize so i'm asking you to uh to help in that effort um
+ in terms of of you know putting together putting putting together agenda i am pretty fully tapped
+ right now um and so you know i can ask i mean i can send a message out to the list and say what
+ what do you guys want to talk about at the next meeting or the meeting
+ further out beyond that?
+ But it would be great if,
+ if you guys could think about what you want,
+ what you want to talk about.
+ If you have something that you want to bring and do a show and tell with,
+ you know,
+ raise your hand in advance and say at an upcoming meeting and just like send
+ it to the, to the general email list.
+ Don't send it to me directly,
+ but send it to the general email list.
+ and say you know i want to talk about this or i want i'm curious about this other thing and maybe
+ you know maybe some folks can step up and say yeah i would be happy to answer or talk about
+ you know this given topic because you guys know so much stuff um and i don't think you realize
+ how much you know and uh it just would take somebody asking the right question for you to go
+ Oh, yeah, I can definitely answer questions about that.
+ You know, something, a subject, and I've brought this up before, but it's never really happened.
+ It's like, I would like to hear maybe someone talk like for half an hour about their user experience.
+ Like from the day they got their computer, like in 1981, or when they got it in 1991 or whatever, their first Timex or Sinclair.
+ and just talk about what they did with it for a while because I didn't grow up with one I had
+ other systems and in a lot of ways like especially if you had an 81 you were like your hands were
+ like tied together and I know that like from looking through newsletters now and the magazines
+ people were able to do great things with these machines which I think are especially 81 with
+ those simple graphics um and you know it's now we have the high-res graphics that uh are being used
+ and uh i that's incredible to me but people like made this galaxian game you know in 20 lines of
+ code um and is it simple of course is it uh pretty cool that some person who just was playing around
+ probably didn't know programming came up with some galaxian game and um you know i would like to hear
+ from people and what they programmed um or maybe they didn't know how to program and they just
+ loaded games or loaded their what was the three the three uh things that came well that was with
+ the i was going to say the tape that came with the um with logo and um with the 2068 uh well not logo
+ turtle graphics but there was never a tape that came with the 1000 was there no but the 1500 did
+ yeah it did okay yeah but i find that interesting adam this is that's one of the things that i love
+ is hearing you know hearing people's origin stories is what i call oh that's a good name
+ you know uh and and actually there were some newsletters that uh you know they would do this
+ they would you know have somebody write up their their little history and it appeared in that
+ newsletter i think it was um it was the newsletter that's out of uh vancouver area that had a bunch
+ of those but yeah that i would i love hearing those stories yeah we i guess we can organize
+ it in some way like when you say we should organize something what do you mean by that
+ oh uh well it'll be great if someone uh would take on me you mean
+ if someone would take on the herding required to make an agenda the herding and the uh cajoling
+ and the pulling of fingernails.
+ Well, I think one of the issues
+ is people are embarrassed to talk sometimes
+ because there's people on this meeting right now
+ who haven't said a word,
+ which is fine and I understand it,
+ but I think people shouldn't be afraid to step forward
+ and don't be like me
+ and just start talking when someone's talking,
+ but maybe say something in the chat and say,
+ hey, would you mind if I step forward or something
+ and did something like that?
+ Cause it's not, it's fine to talk in these meetings.
+ That's what they're for.
+ Yeah.
+ Yeah.
+ Yeah.
+ And that's the other thing I, I, every time I start one of these things that, you know,
+ we just, where we started to think, this is not my meeting.
+ This is your meeting.
+ I'm just paying the bill to make it possible.
+ So, you know, I'm just making it possible for, for all of us to get together and hang
+ out and have a good time, you know, twice a month.
+ But really, really, really, this is, this is your thing.
+ You know, I'm happy to facilitate.
+ I'm happy to, you know, sit here and press the record button.
+ But please take over.
+ Okay, Joe, next time it's your meeting.
+ I hope to contribute myself with some troubleshooting guides of, you know, how to get one working.
+ Because I have a broken one and don't really know a whole lot about how to use it.
+ And, you know, I played some games back in the day, but I really don't think I did much else.
+ and I'm not even sure how I made that work.
+ So, yeah, I've been kind of looking through some articles and stuff
+ and got some ideas of maybe where to start,
+ but definitely have a lot of questions on, you know,
+ I'm not an electronics troubleshooting engineer,
+ so kind of working my way through that.
+ I hope to provide and kind of make a nice guide
+ that would maybe help somebody else in the same position.
+ Like a beginner's guide, you mean?
+ Yeah, I mean, essentially, I bought a broken Timex Sinclair 2068.
+ What do I do?
+ and just kind of basic steps of looking at it away like yeah absolutely well ship it to me and
+ i'll i'll take some time to figure it out but yeah and of course you know i hope to lean on
+ experience of people who've actually troubleshot and fixed these things of you know point me in
+ the right direction as i kind of create some of this documentation or guides yeah um adam you
+ mentioned you know what i call origin stories but i'm going to call out paul uh for a second here
+ there are those of us you know who still like to do interesting things with our our computers
+ and paul uh paul demelto and i have chatted a bunch through email we've had some you know
+ individual zoom sessions and he likes to use old computers to make music now and there's a lot a
+ lot of challenges with that i mean you you can you know there's a z expand that has the the ay
+ chip on it and so in theory you can make music with a 1000 but there's some big big hurdles and
+ i you know without speaking too much for paul i know that that's part of the interest for him is
+ using this old stuff to do that to do that new stuff um so keep it mine well i i actually like
+ that idea quite a bit because the demo scene you know in europe that really never made it across
+ the pond i guess um that they were all about doing that kind of thing and having flashy graphics
+ and it's not something that seemed to have caught on here even now paul i saw your mic come on do
+ you want to do you want to speak oh i was just you know i've had a lot of i've had a lot of
+ fits and starts and getting started i'm still actually working on my 1000 situation but once
+ i get things going a little bit more smoothly i'd be happy to talk about it in the future
+ yeah so yeah and i'm actually 1000 for other stuff with the original printer uh for various
+ reasons too so you know there's that also yeah yeah i mean you guys will be really fascinated
+ to hear what paul's doing without overselling paul well we have like five minutes left uh when
+ is our next meeting uh right so our next meeting is the first monday of the month which happens to
+ be um the 7th of october so that's uh looks like it's about one two three weeks away
+ and that'll be at 9 p.m as usual because it's monday 9 p.m eastern uh and i will endeavor to
+ send out at least two reminders one probably a week before and the other one a little closer
+ to the meeting itself uh i wanted to ask i'm glad i just remembered since you mentioned the date
+ um during that time period is the balloon fiesta um if there's if there's anyone who's going to be
+ out here for the balloon fiesta because people come from all over the world to see it um let me
+ know cool yeah all right on that note i think we have uh slid into home right it was nice to hang
+ out with everyone and ingo thank you for that talk and michael too it was awesome yeah you're
+ welcome that was fun thanks guys yeah thank you everybody thanks guys all right bye everyone
+ you in three weeks see you guys

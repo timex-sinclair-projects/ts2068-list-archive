@@ -1,0 +1,1454 @@
+ Hi everybody, I'm David Anderson. This is the, gosh, what is this? January 15th, 2023 meeting
+ of the Timex Sinclair Online User Group. This is our third big year of meetings. This year is
+ going to be bigger than ever, just because it's going to be bigger than ever. We're going to have
+ guests. We're going to get organized. We're not going to run this like an amateur hour like we've
+ in the past few years people are going to sign up more people are going to join us these are all
+ the things that i predict for this year anyway uh tim swenson is um is a long time sinclair ql
+ user he was a short time 1000 user an even shorter 2068 user because it crapped down on him
+ but he used the QL for a very long time and has continued to use QL emulators. So
+ Tim is going to give us a demo of what Sinclair QL emulators look like and what you can do with
+ them. And then after that, Jeff Burrell is going to give us an update on his FPGA project
+ to replace the video output of the 2068 by emulating the scld which is a pretty cool thing
+ because it allows adding on additional features i'll let jeff get deeper into that after tim
+ and then after jeff and tim we will have a open open chat and gustavo has already teased us with
+ some very interesting information about how many 2068s made it to Argentina, which is a thing that
+ just fascinates me to no end. All right, so with that. Actually, there's one other thing you left
+ out. You said you're going to give us also an update on the tape archiving. Oh, well, okay,
+ yes, yes. I'll go last if there's time. Okay. It's a very interesting process,
+ to say the least. It's cool. It's cool. Yeah, I'll give an update. I've got
+ I've got so many tapes now.
+ Tim, are you ready?
+ Actually, before sharing the desktop, so most of you have to know I'm logged in twice, one video, one without, because my desktop does have video.
+ Before doing switching to my desktop on the other machine, this, I don't have a QO.
+ I've got rid of mine some years back, but this is what the full, what you first software came with.
+ Little folding booklet with some, oh my God, it's so small.
+ I thought it was bigger.
+ No. And these, I'm going to do it such the light is right,
+ is the micro drive cartridges.
+ And you see this one says database.
+ Nice.
+ And then basically it comes out and there's your string floppy.
+ Wow.
+ That is really, really small, like smaller than a matchbox.
+ Yeah. The nice thing I liked about this was
+ you can drop them you can put them in your pocket with chains the keys because
+ it's a hard shell plastic yeah so um another thing i liked about them was the ql one i bought
+ it was 300 if you had something like a commoner 64 or something like that just getting a floppy
+ disc was like 100 150 dollars for one now so uh it was more efficient i mean it was cheaper to use
+ and they work better 100k per per tape so all right let's go ahead and i'll share my desktop
+ i'm gonna try to keep up with you
+ is compatible with the spectrum micro drive or not the the micro drives themselves are physically
+ you could put one in the spectrum one in the ql but the writing format was physically different
+ so if you had a blank one it would work in either machine just when you formatted it
+ at that point you can no longer to do it like putting an 8-track into a vhs kind of thing
+ all right let me go ahead and bring up um this emulator i'm going to make it a little bit larger
+ those that can see. For those that don't know, there are basically
+ two types of QL emulators. Tim, before you start talking about the emulators,
+ could you give like a two-minute introduction to people who've never used the QL or don't know
+ anything about it? Sure, sure. Let me go bring this picture up. This is what a QL looks like.
+ This is a QL vision monitor, which I used to have. There's the QL. It's a foot long,
+ about the size of regular keyboard on your right are the two micro drive cartridges and you see
+ this micro drives installed um of course there's the power brick in the back um on the back end
+ so the left hand side is expander for adding additional boards uh right hand size and expander
+ for adding additional micro drives but none were ever produced in the back you've got power you've
+ got video you've got composite video also rgb uh you also have two serial ports two joystick ports
+ and two network ports the nervous ran on kind of like a quarter it's like a stereo
+ the headphone jack uh type connector and you could uh plug in multiple qls in a network
+ uh at a show back in russian dc we had like four qls all and then one of the half had a floppy drive
+ and so you can have any one of those qls access the floppy drive on the fourth one
+ and then when you did you if you all did the same time it would queue up and whoever got in first
+ access the file then this guy would access the file and so on until everyone's able to access
+ the files in order for that to work with what were they daisy chained or something yeah yeah you base
+ yeah you um you ran from one ql to another then from that one so you had you had two ports so one
+ was essentially in and out so you'd plug in from one then out to the other guy and and daisy chain
+ them um i don't know the limitation was it might have been like an 8-bit so like 255 or something
+ like that it was something no one ever really would use so did the ql have a modem uh there
+ were a number um people did get modems i had one myself i think my first one was an acoustic modem
+ and the fun part was the telephone i had was a princess handset we know what a princess handset
+ was impossible to use with a telephone modem not as a creek yes i was able to do it because i would
+ be very quiet i said it as close as i could but if i sneezed i would get logged off
+ so uh all right so let's go back so while we're looking at this uh the ql came out in 1983 it
+ was announced uh okay more than the time it was announced and it wasn't right quite ready for
+ prime time they went through multiple roms uh so at the final the last rom was called the js
+ and then in the U.S. we had the JSU.
+ Thorne EMI built the machines in the U.K.
+ When they came out with U.S. ones, they went to Samsung in Korea.
+ Microdrives were known to have all kinds of problems until Samsung took over.
+ So the American QL, people complained in U.K. about all kinds of problems.
+ The Americans get our QLs and they're rock solid because they're built by somebody else.
+ So American QLs are quite good.
+ This is what we call a BBQL, a black box QL, standard machine, 128K.
+ The developer of the operating system, once it shipped out the door, kept adding things to it.
+ So there's this concept of toolkits that add additional features to the language, to the machine.
+ So later, he rewrote an entire new operating system called SMSQ slash E.
+ You can get it running on a regular QL, but you also had a number of emulators that picked up that operating system.
+ So your two primary emulators are either going to emulate the base QL or they're going to emulate SMSQE.
+ Biggest difference is base QL said, oh, screen memory is here, does not move.
+ qe screen memory moves so if you have something written for a base ql and assumes screen memory
+ is in its location it will not run on the other operating system so that said that's why i'm
+ going to first bring up s sms sql ux it's it's ql for unix um what you're seeing here is my own
+ personal boot um so let me just do it so let's also talk about how this works white screen is
+ window two red screen is window one window zero is where you type things in your basic and your
+ operating system commands are exactly the same so let's do here 10 print test
+ so no listen and white screen if i say run it shows up on the red screen i can also say
+ uh 10 print number zero test now it's printing down on window number zero so I can define which
+ window it's going to go to but by default it says oh number one the red one's where your stuff's
+ to be at all right um i'll still want to show so i mentioned the tool thing the add-ons is
+ something called tool well i should still let's do this before i get into that uh
+ So now I have procedure called foo, so I could go sub.
+ But the nice thing is when you type procedures and functions,
+ they're added to the name table in the system.
+ So if I just type foo, it runs as if I've got another command
+ at the operating system.
+ So you also have, let's see, if I do extras,
+ this is a command that lists all the extra,
+ the basis and name table list.
+ And so, if I go load the boot program, there's the list, you'll see that I'm, like, at line 310, I'm loading some, so LRESPR means to load in, basically loads in the memory.
+ You can load these bin files, and they become extra commands.
+ A popular one that everyone used was called Toolkit-2.
+ It was one of the first of these options, of these actions.
+ So my boot is I load all these different features, different signal extensions and so on from the base QL.
+ Tim, at the risk of insulting you now, do these L-RESPR programs operate somewhat like the old TSRs did during the DOS days?
+ where you could expand the OS?
+ Okay.
+ What you basically do is you're taking
+ basically a binary assembly compiled program.
+ When you LRest for it,
+ it basically looks at the binary,
+ knows what's code,
+ and then knows that,
+ oh, here's the extra commands
+ I'm supposed to add to the name table list.
+ Okay.
+ So you have to build it for that to be a toolkit.
+ It's just not like you're not like
+ building another executable.
+ you're building a special toolkit.
+ That's a powerful function.
+ It basically allows, so you, since this is ROM-based,
+ it allows you to extend your ROM, add new features,
+ new capability without having to change the ROM.
+ With 128K in memory, you've got plenty of space,
+ plus most people expanded their QLs to have plenty of memory for this sort of stuff.
+ Now, of course, another thing that QL has,
+ that the earlier machines didn't have, is file system.
+ and what i'm doing now is saying that wildcard directory window one uh win one uh your devices
+ were win for a winchester drive you have mdv for microdrive flp for floppy um those if you're
+ seeing here is those um angle brackets well greater than some whatever that actually defining a
+ directory so then i can say oh that what's inside that directory just so you know there is no dot
+ com dot whatever everything is underscore there is no periods allowed in that when you're
+ writing files everything is underscore so the actual the first one bt underscore env underscore
+ bin its real path name is win1 underscore bt underscore env underscore bin
+ so that's also how this is working is because i'm running an emulator there's something called a qxl
+ file because it was the firstly defined with a tool called qxl or hardware it is a virtual disk
+ it is a one two whatever meg file on disk that to the ql looks like a bunch of files
+ but to the operating system it's just one single big one big file so you can have multiple hard
+ drives quote-unquote hard drives for the ql and the different emulators by just having these
+ multiple qxl files all right um sam back in the the 80s or when you were using the system did you
+ have a hard drive eventually i did i primarily ran off of initially ran off of micro drives
+ then I got a floppy ran off floppy for a bit and then I mean that was five and a quarter then went
+ to three and a half floppies there was also something called the rom disc it was flash ram
+ that plugged into the rom slot of the back of the device so now you've got like a usb thumb drive
+ you can put in and maybe make that a bootable or something um that's what the rom disc was it was
+ a flash drive to put in the back and uh it would be the new how to basically be the boot so when
+ you boot up a ql it looks for a file called boot on whichever device you've got defaults to mdv1
+ but with hardware add-ons like the rom disk it knew to tell the ql no no no no boot on me
+ on the device.
+ And so with the emulators, you can define where you want to boot from.
+ And for SQL UX, I've defined it to boot from Win 1.
+ So now I want to show it.
+ So one thing about SQL X, one thing I like about SQL X
+ is it recently has a speed option.
+ So let me go ahead and close this real quick.
+ I need to go make a change.
+ here's where i define what the devices are the hard drives and i mean uncomment this option
+ speed option if you run the uh the emulator it runs as fast as possible well that's not so great
+ if you're running a program that requires uh i mean it's it's speed-based so let me show you this
+ just you know that minerva thing that's actually an additional rom but people get all right now if i
+ do hold on oh there it is
+ this is actually the first program i ever bought for the q world
+ let's go demo mode
+ if i hadn't turned that speed option on this would be running incredibly fast you wouldn't
+ be able to play because it is zipping through uh so in the last i don't know a few months
+ uh the person who someone actually added a feature to the software to slow it down
+ so if i go ask you want to play the game
+ i can actually start doing it
+ and of course i'm hit him and i'm dead so that's one neat feature that recently came out sqlx i
+ really like all right and tim was yeah was all the software released on the microdrive cassettes then
+ or everything yes uh later as as floppy became more predominant things were available on microdrive
+ and on floppies but after a while mic drives got rather expensive uh they were not cheap to make
+ and so the cost went up they would be you know a couple bucks it's like the early days of floppies
+ where you just you wouldn't buy a pack of 10 for 20 you buy one or two so um the cost did go up
+ and then eventually people did print transition to uh floppies five and a quarters were not common
+ it was mostly three and a half a lot of people went to three and a half i went to five and a
+ quarter because i got a hold of a five and a quarter for free it was an old 360 that's almost
+ tossing out and you also had to basically build your own case for the floppy drive you didn't
+ power it from the ql you powered it had a separate power supply for the for the floppy drive that was
+ interesting to go into a computer store and try and find a separate power supply and container
+ for a floppy so all right so let's go look at smsqe this is another emulator called smsq emulator
+ It's not a QDOS emulator. It is designed to run SMSQE. So it has all the extra features usually
+ built in. There's my typical boot program. This is actually runs on Java. So SQL UX is written in C
+ and you basically have to compile it yourself. For SMSQ emulator, it's written in Java,
+ and you basically download it, run as a Java.
+ It also has, I mean, I could run on SQLX, but also have what we call the pointer environment.
+ Let's see here. Where is my...
+ I want to do
+ Oh, if you need to run an executable, you have to type an exec.
+ You couldn't type an executable in and have a go look on disk like DOS does.
+ Everything you type in the command line here has to be in the name table.
+ So if you want to run an executable, you have to say exec, which is in the name table.
+ Now, Tony Tubby, who wrote the operating system, wrote all the extras, wrote the pointer environment.
+ This is basically a desktop without a desktop.
+ There is no actual background desktop, but you can actually run programs that are true Dewey programs.
+ Let's see here.
+ Probably die in a second.
+ yep uh and notice that the cursor can change too and then when you move out here that means you're
+ not it's locked back to your program there is your cursor because it's changing how to escape
+ and start all over again okay oh i exited was that actually a release program or was that like
+ a third party something this was open source okay uh they work a lot of so a lot of people
+ there was a lot of pointer environment programs that you developed them in the peer and assembly
+ or you developed them in basic there was a toolkit you could buy they helped you produce it in basic
+ but the whole operating system was based on assembly everything was assumed was designed to
+ be written in assembly um so if you had so a lot of the nicer words of what text editors written
+ and assemble a lot of that sort of stuff one thing i want to show is um
+ the operating system is multi single user multitasking
+ notice that i now have so everything has a job number a tag number owner and a priority
+ and then here's you so i've got the hot key systems running there's minefield so i go control c
+ i can swap back and forth so let me do this let's say i need to run editor
+ uh tim do you know whether this was cooperative multitasking or preemptive
+ um i'm not too sure it was what's the definition well preemptive oh go i'm sorry go ahead
+ You said it was preemptive?
+ Yeah.
+ In other words, many tasks can run at the same time with the priorities on each of them.
+ But the OS would interrupt the processes to let others run?
+ Yeah.
+ Okay.
+ It's not up to the task to give access to another one.
+ It's the OS that does it.
+ Okay.
+ Only downside was updating the screen for hidden jobs.
+ that was an issue so right now i'm in my i'm in an editor i can swap over to minefield back to
+ the operating system jobs i now see i have minefield and qed running and back and forth
+ so it was for me what i would do was i would always have my edit from programming i had my
+ editor up and running i get back to the os do the compile or do whatever do some testing oh i need
+ make a change just switch back to my editor play with it uh and then back to whatever i need to do
+ and just keep cycling through the control c to get to the different applications so that was a and
+ those uh another thing here let's do this i'll copy uh ring one i think we got boot two
+ so ram one is actually a ram disk
+ uh this has to have built in but there were utilities with the bare bones to all you had
+ so if you bought something like the gold card or you had extra memory it's better faster cpu
+ but with the extra memory you could use that memory for files so instead of constantly writing
+ to a floppy and and you know the same sector as you as you're you know you get into your word
+ processor you you add a few new lines if your lines okay you get out you want to compile
+ instead of going to a floppy drive you just do everything in ram and that way nothing's really
+ overwriting your floppy and then when you're done for your programming session you just copied
+ everything back from ram to floppy so uh a lot of times if i'm uh unzipping stuff i'll zip it to ram
+ first and then figure out what i want to do with it or play with it and then go fine i'm done i
+ don't need to put it anywhere um so i also want to show you is with this emulator there is a config
+ option, lots of config
+ options, but I want to look at basically
+ so here I've actually got three different
+ hard drives. That's my
+ primary boot. And then
+ each project I create a win file
+ for. So there's one
+ called life and one called sound. And I
+ can add additional, if I say here
+ go here, I can then scroll
+ through and pick
+ other of these win files.
+ I can also
+ So there are other devices besides Windows.
+ I can go to NFA.
+ That is for native file something.
+ So this actually is a directory on my system.
+ So I can now access and get files to and from Linux to this.
+ I also have, you guys know what a floppy is.
+ So you can basically take a QL floppy, put it in a Linux box,
+ run dv against it and create an image file and then what you do then is you go in here
+ fit devices go to floppy and then you can oh i actually do have one there and you
+ you basically tell it use it as an image file and if i do uh wdir flp
+ there's my files that are floppy you can probably write to it i use the floppies just as a way of
+ getting stuff off of floppy onto the ql into the emulators i do not write back to them uh and that
+ with dd you could write back the original floppy but i've never tried that so um
+ so tim i noticed uh you have a program there called uh pawn is that like a is that like the
+ pawn game that was uh later turned into like a i think so i think i was i was trying it out i think
+ I've got I've got a disflop file, but let me go do one thing I've done recently.
+ Spell it right.
+ To kind of show graphics on the QL.
+ So I'm going the second hard drive and running.
+ Oh, all right.
+ All right, I'm going to hit.
+ You guys all know John Conway's life.
+ I should know that.
+ now this is actually written in c compiled so it's about as fast it's going to go
+ and of course the emulator is fast based upon my whatever cpu i've got faster cpu faster
+ anywhere that's faster than a 1000 yeah although assembly but it is 512 by 256 yeah yeah you've
+ got a big field there um so it's 512 by 256 the ql will go higher res i'll also okay let me do it
+ So, I should not want to unpause and exit.
+ This mode is four color.
+ The standard is rolled in eight colors and four colors.
+ When I showed you that game, that was in eight color, 256 by 256.
+ But with the emulators, they allow a higher resolution.
+ So, let me think.
+ I've got to spend a while so I've done it.
+ You can actually do 24-bit color.
+ Let's do config here.
+ Window mode.
+ That's okay.
+ There is a way of setting the color mode.
+ Ah, there we go.
+ So you can do QL colors, 8-bit colors, and 16-bit.
+ See, it says 8-bit colors Aurora.
+ Aurora was, so you've got the basic QL.
+ you'd buy something called the gold card super gold card that was an add-on gave you additional
+ memory floppy drive intercept interface and it gave you a faster cpu well after a while motherboards
+ were getting kind of old so someone said well gee if i take the gold card and then i build something
+ called the aurora i no longer need the base ql i could take the gold card the aurora put them
+ together now i have a whole new system running a whole lot faster and it had better graphics
+ So I've got a set for 16-minute colors, but rarely use it.
+ I'm trying to think if I've got, how do I load in?
+ Oh, I think I know what to do.
+ You know, there were folks who ended up building their own sort of QLs inside of, you know, IBM clone boxes, right?
+ Yeah, yeah.
+ The Aurora card plus the gold card, you can throw it in.
+ There's also a couple clones called the Q40 and the Q60.
+ They were ATX mini motherboards
+ that would fit into a standard desktop.
+ But they were basically the Aurora
+ and the gold card in one single board.
+ It also had the Thor, an early emulator,
+ a compatible system that,
+ the CST Thor, which came out of Denmark.
+ That was like 86, 87.
+ I want to say 90, 1997, 98 was the Q40 and Q60.
+ Now there's the Q68, which is a smaller form factor hardware compatible system,
+ which I don't get into because I don't really like hardware.
+ In fact, I can run multiple emulators at once.
+ So, Tim, did you say now there's one?
+ And so there's actually someone who's making a clone currently?
+ Yeah, the C68, it's been out for a number of years.
+ I don't think you can buy it right now,
+ but I think the guy may be looking at building some more
+ or doing something, a newer version of it.
+ So I don't know if you wanted to buy one right now,
+ if you could get one or not.
+ You could get one, of course, used.
+ You can buy almost everything QLY is on eBay.
+ The prices are kind of steep.
+ Almost all of them come from the UK.
+ If you wanted to buy one, I would recommend getting a U.S. based system.
+ It's runs better.
+ It's physically built better.
+ It runs better.
+ It's designed to run in the U.S.
+ The British use a BT, British Telecom connector for serial ports.
+ The U.S. version used the standard nine pin D.
+ So
+ much better to get the U.S.
+ went off the rigmarole, but I don't know how much, you know, ones you may find online,
+ maybe British basically being sold in the, in the, in the, in the UK.
+ That's where the primary, I would say 80% of the QL users were in the UK and then some
+ in Europe, some in the US, some all over the other places, but primarily 80% like in the UK.
+ If you wanted to go to a computer show, you went to the UK.
+ There were some computer shows in the US.
+ I went to a number of them, even hosted one myself.
+ and you were lucky to have maybe 60 people there at a QL show and this would be like a nationwide
+ type show and Tim you used to uh at some point apparently uh distribute a version of small c
+ I really didn't distribute so much as I got a hold of it played with it and then
+ a tinker with it and made a wrote a a document on using it uh-huh so i say this because it's
+ available on ebay right now yeah i saw that something i sent out something a while back to
+ a number of people and someone picked it up and thinks oh this is really rare yeah it's not
+ it's just so i was trying to also encourage other people to use it
+ So, at the time, C68 really hadn't come out yet.
+ C68 is an ANSI C compiler for the QL.
+ It will do pointer-based programs like this.
+ You can actually use it to write this.
+ So, this program is either written in assembly or C68.
+ It might have been basic, one of the three.
+ But there were other C compilers.
+ small c was the first one to come out it later became digital precision later bought the small
+ c compiler from the author made a conversional version another called gst qc came out based on
+ small c biggest difference between c and small c a small c didn't do floating point didn't do
+ two-dimensional arrays did not do structures uh but it was it was neat to play around with and
+ eventually C68 came out and then some of the other compilers came out, got released as freeware.
+ Almost all compilers are now available. There's Fortran, there's two Pascals,
+ you can get Perl for the QL, APL, I don't know if I've ever tried that one before.
+ Lisp, there's a number of lists, there's a prologue, some of those were not commercial.
+ There was one GST prologue came out as commercial, one that was another one that wasn't commercial.
+ So there's lots of programming languages, but primarily what people are doing is they're going to write basic, because there's two compilers, Qliberator and Turbo.
+ Both were commercial, both are now free. Turbo was the first one to go free. That Qliberator eventually became free, some like 10 years after Turbo.
+ I helped with the Turbo project by taking all of the documentation that Simon Goodwin had, and then cleaning up, sprucing up, and, you know, making it look better.
+ And that was probably 2000, 2001 when I did that, because I was still at SGI.
+ And then, of course, so BASIC is popular and C60 is the other one, or an assembly.
+ Some of the authors describe pure assembly.
+ As far as other emulators, there is a Q emulator written by a guy in Seattle.
+ It is QDOS only.
+ And then there is QPC2, which is for Windows.
+ Was commercial, is now freeware.
+ It is also an SMS QE emulator.
+ It will not run some of the very early QL programs.
+ So that QL patterns I was showing would not run on that one,
+ will not run on this emulator.
+ It has to be a QL, not SMS QE emulator, for that to run well.
+ Just going to end the differences.
+ Tim, just to let you know,
+ Q emulator is also available for the Mac and Windows.
+ I think it was originally from the Mac
+ and then came out from Windows.
+ Daniel, I think, was a big Mac guy.
+ I think it is still technically commercial.
+ I think you have to buy a license from him still.
+ So it's the last commercial of the emulators.
+ Just to let you know, I installed it recently on my Mac
+ and it says that the license is free
+ until he decides to change his mind.
+ So right now, it's...
+ Oh, okay.
+ I bought mine 15, 20 years ago.
+ Maybe, yeah, about that.
+ Years ago.
+ So, and I don't have...
+ I think I'm on a newer desktop.
+ I don't think I've really installed Wine on here.
+ So I haven't tried it.
+ Nor have I tried QPC2.
+ This emulator and SQL UX
+ pretty much do everything I need QL-wise.
+ fast enough I have a small little netbook that also works for relatively well oh one thing I
+ didn't discuss let's just uh do this um one neat feature of the QL as I mentioned and showed you
+ those uh micro drives the QL came with four basic uh programs um there was a database spreadsheet
+ word processor business graphics they're actually called archive uh abacus quill and easel they
+ came with three four separate but then she got merged into one thing called exchange
+ so here i can go into quill give it a name and there's a word processor
+ and then you can use f6 let's go let's go to arc no abacus
+ and now i can type in a spreadsheet f6 back to quill i'm in my word processor wow so but i can
+ still task swap between the other things and if i do jobs you're going to see that i've got minefield
+ running qed the editor and exchange running i think let's go in here let's go f6 let's change
+ in order to do that tim do you have a memory expansion or are you just running on a bog
+ standard 128 system no no no um actually this was running about eight meg eight eight megabytes
+ yeah oh okay i would not so running a black a bare bones ql with no extra memory and nothing else
+ is like running dos 2 or running windows 2. it ain't gonna cut it you can't really do anything
+ on it you do a few things on it but you really need to expand it and the emulators emulators
+ just automatically expand the the base ql was 128k yes at the time that was a lot because you know
+ commerce 64 64k the camera 120 was 128k the mac was 128k whenever it came out that seemed a lot
+ but of course now no one's running a mac with 128k so uh i think i've got this one set for
+ let me go to config here config you also this one does do multi-languages where is memory memory set
+ memory size and i've got set but default is set to 8 meg but i've got i don't know how many gig
+ of memory here so it makes not a whole lot barely takes up any space what is the resolution of the
+ screen say that once again the the resolution of the screen at the moment on on my on the desktop
+ or are you talking about the ql no no and the ql the ql emulation it's five it's 512 by 256
+ oh it it will go higher um so what i've done with this particular emulator is i've told it to double
+ up uh because my poor eyes i i never run anything higher than 512 by 256 because it looks so small
+ to me but i could actually run it and then what you do so if you run it high resolution you get
+ this red white and black in the upper left hand corner and the rest of the screen is only usable
+ by pointer environment programs
+ because you can move them around the default screen.
+ So I don't really use the higher res.
+ It's possible, but I like the original 5.12
+ because it's easier on my eyes.
+ You mainly use it in this sort of command line,
+ semi-command line mode?
+ Yep, there is desktops you can do.
+ One of them, which I used to use, is called Cascade.
+ Let me talk about what a button frame is.
+ but notice this little sleep thing here okay let's move this move them up here now if I go
+ sleep that is called a button so what you can do is you could have a number of point environment
+ programs sleeping on your desktop and they can be all across the top and you want to go bring
+ it's like you know how down here I can go and bring up this thing this all the stuff down here
+ is stuff that I've set aside in Linux or Windows.
+ This is the equivalent to set aside in pointer environment,
+ getting it to sleep.
+ So there was one called Cascade.
+ It normally sleeps upper left-hand corner.
+ When you clicked on it, it would come up.
+ Oops.
+ It would come up,
+ And it was nothing more than a dropdown of programs.
+ You'd say you'd just do it like a start menu in a way.
+ It was the inverse start menu came down instead of up.
+ And the guy, Jonathan Hudson, wrote it years ago.
+ He also wrote a ton of stuff, very complex.
+ He wrote a voicemail system for the QL, email, that sort of stuff.
+ And he wrote this off-the-cuff, stupid little start menu thing.
+ And that's what everyone liked.
+ No one really wanted the voicemail system he created, where you could actually dial into a QL, leave a voicemail, and then listen to it.
+ Very complex.
+ But everyone liked Cascade.
+ The other one they liked was a Google Eyes thing, where you move your mouse, and the eyes would follow the mouse, wherever it was.
+ Just off-the-cuff graphics, but that was also popular.
+ So he was not a happy camper about that.
+ Tim, you know, back in the 90s and maybe the 80s, did you have much dealing with the folks in the states who were supporting the QL?
+ Like, for instance, there was this guy in New Hampshire, Bill Cable, who had a company.
+ Rendon Wood Computing.
+ Yeah, and he wrote like these extensions to that database program.
+ archive yeah to do all kinds of crazy things yep i met bill uh i have probably met
+ most of the u.s base qlers especially commercial folks i actually rode with paul holmgren
+ on a drive from he was in annapolis picked me up in dayton we drove over rhode island one time
+ straight through no stopping except for gas um i went over to england once met a number of qlers
+ over there they hope they had a usql show in the east coast and i said well gee let me see if i can
+ organ one on the west coast i did that in 1998 and somewhere i've got a picture even who is simon
+ uh goodwin is or tony firstman simon goodwin rings a bell uh simon did uh the compilers turbo
+ and he did a zip compiler for the spectrum oh yes okay uh then there's also 21st one was miracle
+ assistants no he was tf services uh um stewart honeyball was miracle systems who did the gold
+ card i got a picture of myself tony firstman and simon in my hot tub um marcel killgus who wrote qpc
+ and is now the main one of the maintainers of the operating system smsqe was also a lot of them did
+ they flew to the east coast show i think what simon did was he bought a ticket to san francisco
+ with a long-term layover in new jersey so he'd fly from london to new jersey stayed a couple
+ days for that ql show flew to san francisco stayed here for a couple days for the ql show
+ and then basie straight back so i met most of them um yeah bill cable i met him i met his wife
+ his son Rigel uh Phobos Dokus I mean it was like the Greek guy I met him um Erz Koenig was I think
+ the last one well Erz Koenig did was in Switzerland did Kowo as a company he is big into
+ preservation archiving QL stuff I met him he was over here about five years ago and he came over
+ to where in Sunnyvale I was working there we had dinner together um the guy that that so SQL UX
+ back in late 90s UQLX was created it seemed to be okay it sat dead for about 15 years Graham
+ um what's his last name oh I can't remember all of a sudden but he was out of the Scotland
+ picked it up converted it reworked it got it to run with sdl um and now it's much better some people
+ contribute so it's more a lot fresh and alive smsq emulator still relatively live it's about
+ updated about once a year it's still pretty it's fairly mature so those are still kind of going on
+ strong. There is a QL bulletin board to all the forums. We meet on chat. If you see this chat
+ here, this is the chat. Some are on people that say the QL bot, they are on Discord. I'm actually
+ logged in directly. If you really want to try it, there is a QL IRC client that you run
+ on one of these emulators and get into the chat.
+ It was written mostly by a gentleman by Dillwyn in Wales,
+ but I actually created the framework of it as a test version.
+ He really, really liked it, and he flushed it out totally.
+ So I did the framework, and he built the rest of the house.
+ So I gave him most of the credit, but I just did a proof of concept
+ to where you could actually join that chat room from the QL.
+ Because both emulators have hooks into the underlying networking
+ of whatever operating system you run, Windows or Linux.
+ So there's even a version of Lynx, L-Y-N-X,
+ the text-only web browser you can run.
+ So, Tim, which two emulators would you recommend
+ for somebody who's new to this and wants to learn?
+ I think
+ SMSQ emulator is probably the best
+ you won't run all the programs
+ but you can run most
+ because SQL UX
+ you have to compile it yourself
+ so SMSQ emulator, Java based
+ make sure you've got Java installed
+ and just run it
+ I'd recommend getting
+ hold of a
+ QXL wind file
+ I think I've got one running around that I can give
+ the folks, I think I built one also
+ for SQL UX because you need, so like the Mac, the QL executable has extra stuff attached to it in a header.
+ If you take a Mac, at least an old Mac binary, copy it to win DOS directory, DOS machine,
+ and then brought it back, it wouldn't run anymore because you lost that header information.
+ The same thing with the QL is you have to have that header information.
+ So the best way to get files back and forth between the different systems is you put everything into a zip file
+ which includes the header you transfer it via dos or whatever then you unzip it on a 2l and that
+ header style stuff comes back and so having a binary i mean a hard a virtual hard drive with
+ zip already running you don't need to do anything funny get zipped to run and then get all your
+ stuff so if anybody has wants to run these emulators contact me i've got a one meg
+ um qxl file i can send out have basically almost everything boot wise uh let me get out here let's
+ do
+ um i think i've got turbo installed oh let me demo one thing here
+ one thing the biggest thing i'm known for in the qr world is this
+ I don't like adding line numbers to programs.
+ I learned Pascal in college.
+ Let's do something right here.
+ I like spaces in between things.
+ So let's do this.
+ Let's go F3FA.
+ You need to put that as a next instead of next, I think.
+ Oh, you're right.
+ okay let me just oh you're right let's get back to the state
+ all right now f3save /ram1 test
+ oh f3 is it the same uh
+ there we go all right so let's get rid of this
+ okay let's go also get rid of this
+ pretty quick okay so this will not run on the ql
+ but
+ ram1 test it's going to default to ram1 test basic pick the defaults now if i say view ram1 test
+ there it is this is a really extremely simple demo but what my ssb is structured super basic
+ it's a preprocessor for basic that allows a number of things one allows you to write code
+ it doesn't have line numbers you have spaces in between sections of code
+ it also does conditional compilation so if i said if def something it may or may not include
+ that part of the code into the resultant code there are two types of marks marks that are put
+ in marks that are left out you also can include do an include statement so you can have
+ your you can break up your basic into multiple files when you run it through it will include all
+ the files which also means that you can run it through make you can basically take your basic
+ programs and use make program to then create a basic version of it and then you can compile
+ run or do whatever i really got tired after about line numbers i got tired of of using the
+ old style of Sinclair coding you know after doing Pascal and the learning C I really like
+ structured programming and so super basic is structured the only downfall was it required
+ line numbers and so by doing this pre-processer I can code how I like to do it and what you used
+ to see a lot in programs was something like this which I I'll just type something all right
+ they would do this colon part and that was how they would make space in between line numbers
+ i'm like that's just kind of ugly but that was the old traditional way and i had a gentleman
+ the one guy dylan who's doing the irc client i gave him my original code he's okay i'll try your
+ super basic but he kept putting colons in for space like don't do it don't do it just just add
+ spaces but he couldn't his brain was so wired and you had to have colons there because you know you
+ can do uh 40 let x equal one colon let y equal two a single okay then you list a single colon is
+ valid in a line so that was their way of adding additional spacing to make it look nice and like
+ Oh, I just just sorry, but that's kind of that's having done college for programming just didn't really look nice.
+ So that's why I prefer having it looking like this where there's actual space.
+ You Pascal find it.
+ And if you if you notice on the ram on indentation is also included, you can indent with super basic.
+ So with Structured Superbake, it leaves the indentation in.
+ A lot of people wouldn't indent in Superbake because there were spectrum programmers where there wasn't indentation.
+ And looking at that, it's just kind of horrible.
+ So it does leave the indentation back in.
+ Tim, I have a question that you haven't covered yet.
+ I thought maybe you'd cover at the very beginning.
+ In my 20-minute experience with the QL yesterday,
+ I noticed that when you turn the system on,
+ on your system today, it didn't do this,
+ which was it asked for composite or, what is it, RGB?
+ All right.
+ Can you explain that to me?
+ Let me go exit the simulator.
+ Let me go back to this one again and watch.
+ You see it right there?
+ And it disappeared.
+ So most emulators have found that hitting the F1, F2
+ is a pain you know what so there's a way of disabling that or just just assuming it's going
+ to be f1 for monitor because no one does tv anymore um so uh yeah let me did they have the
+ same resolutions or they they're not no so tv was uh 40 column versus 80 column on the monitor
+ yeah okay um it was so let me just actually see if i let me just fire this up again
+ and let's see if i can get
+ not taking it okay um it is much smaller and the only reason it did a tv mode because people
+ weren't buying the ql monitor i mean rgb monitors because they're rather expensive
+ If you go back to here, so when I bought mine, the list price of the QL was $500, $499 or something like that.
+ In the U.S., it was like 399 pounds in the U.K.
+ So it was $500 for just the base system.
+ Two years later, actually about a year after it came out in the U.S., it got dropped down to $299.
+ So when I went to Sunset Electronics in San Francisco, I bought the QL for $300.
+ The monitor was $300, and the Shikosha near-letter quality printer was $300.
+ And if you bought all three, you could get $50 off.
+ So I bought everything for $850.
+ And so the monitor was $300.
+ It was the same price as the QL.
+ So it was not a cheap monitor.
+ And this is the exact same monitor I had.
+ It was a great monitor.
+ Remember the Commodore 64 days and you had a Commodore monitor,
+ you turn the, if you want, you print all black,
+ and then you turn up the brightness, you would see this kind of fuzzy gray.
+ On this monitor, if you turned up the brightness,
+ anything that was black stayed black.
+ It did not go gray.
+ So it was a really great monitor for that.
+ So, again, it had a TV only because TVs were common,
+ but anybody who started to use it seriously,
+ obviously bought a monitor of some sort and used that, but monitors were kind of pricey.
+ And that kind of brings up something, Tim, is, I mean, I know a lot of people here obviously
+ know the history of the QL and why Sinclair wanted to make it, but I don't know if you
+ wanted to say something about that in your own words as to, you know, the evolution of
+ the Sinclair products and why he wanted to make this QL, you know, what was his purpose
+ for this product?
+ interesting about sir clive was he wasn't really a computer guy um so i don't really know the reasons
+ for the low level reasons for why he wanted to do all the search stuff i know that this was originally
+ supposed to be the super spectrum and he really wanted the z80 base but other people said it should
+ be 68 000 base and it went with the 68 000 eight for cost reasons um so i so i read that a bit you
+ can read more about that there's a couple books published about and i really have dug into why
+ there's been a lot of discussion in the ql forums about how that the ql was great it could
+ have done great things if they send this and they had done that and that well i guess my
+ i didn't really care i just i wanted it because i liked it right right and i and ultimately you
+ know machine falls into the hands of whoever you know really enjoys using it but you know in my
+ mind is just that you know ql or clive wanted to get out of the the game market right he didn't
+ he wanted a more professional machine right he wanted something that businesses would use
+ yeah he didn't like the fact that his legacy was a game computer and he was competing against
+ commerce 64s uh for as another game machine and the spectrum was really serious was a big game
+ machine in the uk that was you know most of the owners were probably in their teams a lot of games
+ no one was doing any serious serious work on it so ql was trying to be serious but then people
+ complained that well now you made it incompatible you can't run spectrum games on it and you've got
+ that's all your marketing and it doesn't play games so who's going to buy it um but once you
+ bought it and you got those four application programs um you actually did all right there
+ there were very few database programs that only came out years later because
+ archive did quite, quite well.
+ And it was, and I would compare archive with D base two any day.
+ It had that same capability and D base two was really popular and just archive
+ was a little late to the game, but it had the same power as D base two.
+ The only bad thing about archive was if you didn't close your file, you know,
+ you open the database file and you play with it and you didn't close it and
+ turned off the system, it wouldn't write a byte to the micro drive.
+ And therefore you couldn't open the file again. So it's already open, but no,
+ it's not. And so there was ways of tweaking with the micro drive and writing
+ that byte. And Oh, okay. It's closed. Now I can reopen.
+ That was the only really downside to archive.
+ It had a full programming language.
+ It's kind of a shame that Sinclair is the one who brought out the QL and only
+ because they didn't have the resources to really push it because this is this is a fantastic
+ machine especially put in its historical context yeah and it was introduced uh what a month before
+ the mac and early mac didn't have uh networking early mac didn't have multitasking um i'm not
+ about the st when it came out it didn't have any networking um but out of out of the gate the ql
+ had networking didn't really work very well initially it had some improvements later on
+ but still could you could access files and other machines by just plugging them in
+ not many people did because not many people have multiple qls uh but there were some people in the
+ uk that did use qls for professional reasons and dealer right again quill did fine uh it worked
+ You know, you buy the standard printer that came with it and did near-letter quality.
+ I used the QL for the last year and a half of college.
+ I actually, when I wanted to demonstrate one program, I took this entire configuration,
+ you know, QL and monitor into my professor's office to demonstrate it.
+ He was kind of impressed a bit that what it was doing.
+ I did have to buy extra memory because just the Pascal compiler and adding graphics capability
+ took up 100 more than 128 case i buy extra memory i can then do my my final project for my bachelor's
+ degree and uh and then demo to my professor wow so thank you yeah the closest thing i've gotten to
+ yeah the closest thing i got to a ql right is the industrial design when they started to put it on
+ the uh the spectrum plus i think or whatever they they copied that keyboard design right and they
+ made it into the into the spectrum 128 and all that kind of stuff plus the 128 i'm not sure about
+ the three or the two yeah those are more amstrad designs with the real real keyboard but yeah but
+ those i think the spectrum in the new case right has the same keys it's that same industrial design
+ that ian made right it's same thing they did with the with the spectrum next right he actually
+ designed that that those keys and things too before he passed so i mean i ran the ql as my
+ primary machine from 86 to 98 i did everything on it you're a you're a you're a purist man i don't
+ know i the only reason i really didn't get one for me was it was kind of expensive right it was
+ more especially when you know at that time in my life i couldn't you know it was barely enough to
+ support the uh timex machines let alone that thing i got lucky in the fact that college wasn't
+ that terribly expensive i had a decent job and at the time i had two i was debating do i buy
+ myself a hang glider or do i buy the ql that's right you made the right decision yes i did have
+ so i did some work for a local mission soaring son a local hang glider shop such that if i did
+ buy hang letter from then i would get free free lessons to my hang one rating i did some d base
+ two work or three work for them and um they're like i really want to buy the ql and i'm glad i
+ did because i ran it for a long time still tinkering with it if i do any programming
+ for fun it's usually going to be ql or zx81 based uh again the 26 state was fun to play with
+ but it died within six months and no one could fix it yeah so um and there weren't
+ the the sinclair community was mostly in the midwest maybe in oregon and so all the shows
+ were in the midwest and so yeah i hadn't there was really no in the bay area that was really
+ doing any repair work i really didn't know any other user groups there wasn't the internet you
+ can easily find user groups so um so i got i saved my money i got the ql and used it for the last
+ year and a half of college and the rest is i mean yeah that's history and kind of to speak to the
+ microdrive thing there's you know there's that guy and i can't remember where he's at but anyway
+ he makes the what they call the v drive right and he makes a ql version of the v drive the v drive
+ more for the spectrum but basically you replace the guts right it's all designed the way he made
+ it it's designed to fit right into where the guts are for the microdrive and it's a where the opening
+ for the microdrive is it's an sd slot for a for a full-size sd card and so you can you know modernize
+ your your your micro drives you know because they still work just like the the old ones the original
+ ones but now they are uh you know solid state right right so it keeps you keeps the quail
+ looking like a ql but yeah and i know he made an external version for the ql right because like you
+ said they did make i don't know if they ever made drives originally i think they might have but
+ you know he has an external case that you can plug into the ql2 to make more you know virtual
+ micro drives i don't think i've seen anybody who got a hold the external micro drives for the ql
+ the expansion slot is there i don't think anybody ever used it i ever saw so but for me since what
+ i like about all this is i can run my ql emulator my zx anyone emulator my sinclair any any emulators
+ on one single machine i don't have to swap i don't have felt my space with many monitors
+ i can still run on my laptop go sit on a recliner and sit back and uh do all the computing i ever
+ need to do on it so i'm definitely and all i really want is the software i'm not a i don't
+ have to have the hardware experience yeah i'm not like you because uh i don't use emulator that much
+ i prefer the hardware so i have the q68 i have about everything that was talked about
+ during the presentation and there's a there's a famous name i don't think we've ever seen each
+ other but i definitely know your name is francois right yeah yeah yeah i think you did perfection
+ the word processor no no i did yes okay yeah okay i mean you did something with with the uh
+ you did it with uh proforma the uh yeah other yeah but uh your presentation was great because
+ i must admit that the emulators are doing everything that anyone could or want for of the
+ ql but i like hardware so i still have my original ql with the v drives i have one with the gold card
+ and the ssd drive i have the another one with the super gold card and the
+ aurora board and i have the q68 so and all my four qls are networked together
+ so that's a fun francois did you ever make it to any of the west coast u.s shows
+ Yes, I went to one show in Rhode Island and I held my own show in Montreal at one point.
+ Which Rhode Island show?
+ What year do you remember?
+ I don't remember which one.
+ I think they did like two or three and I thought I went to all of them.
+ So we might have met.
+ But then there was also the Boston show I went to.
+ i think i went to two rhode island shows now that i think about it once with my son
+ and once with a friend i think so after i left to eat that one after i left dc went to dayton
+ i never went back to any wanted good i just want to do the rhode island shows
+ right so but there were some later shows i did not attend i did go to the oak ridge in 96
+ i went also to the niagara fall show yeah i i did not go to that one so maybe we never met
+ could be uh you're one of the few that i haven't met uh and on in the on the north american uh
+ ql i knew a lot of the mid i used to host in dayton i would host picnic you know barbecues
+ at my house to get people to come uh and you know i wanted to meet folks instead of just sitting at
+ restaurant and only meeting a few folks but uh the most interesting story I have about the Rhode
+ Island show was the first time I went to Rhode Island my wife and I drove with our daughter
+ came back long drive second time I got Paul Holmgren from Indianapolis to pick me up we drove
+ straight all the way he had a cooler he had a van with a bench seat in the back so he'd sleep while
+ I was driving he had a cooler make sandwiches and drinks and didn't have to stop at all for
+ up the piddle and get gas on the way back he as we're driving to new jersey he's like oh yeah my
+ mother was like a mile that way okay great we're driving in the middle of pennsylvania he calls his
+ wife hey dear i'm in you know i'm in pennsylvania we'll expect you home in 10 hours or whatever it
+ was just oh by the way my mother's had a heart attack and she's like you know oh and he's like
+ so can you come pick us up and take us back to new jersey okay we get on the road and it's it is
+ like nine o'clock at night it is thunderstorming he's driving like a madman to get to Indianapolis
+ to then turn around drop me off in Dayton get to Indianapolis to then turn around all the way
+ back to New Jersey without any sleep at all that's great and I'm like hey uh Paul can I drive for a
+ bit I don't want to really want to die in Pennsylvania on this highway Tim thank you
+ All right. I think I've had enough. I can give him an hour's worth.
+ Yeah, yeah. And I wanted to jump to Joao because he's limited for time.
+ So Joao Diogo Ramos is here and he's going to tell us a little bit about some goings on with the Lode CX Museum.
+ Hi, guys. Pleasure to be here with you again after a while away due to other commitments.
+ Nevertheless, I've been talking to Johnny Red, who is part of our team and he keeps participating.
+ And my good friend, Mark, who's also here and everyone.
+ So just perhaps I give you just before I give you a quick update, I can share just two things.
+ I've been writing down a few comments while we had this excellent presentation.
+ And there's probably just two things that it's nice to show.
+ And it's easier for me to share than to expect anyone to go afterwards searching for it.
+ So do you guys see my screen, my Chrome browser?
+ Let me just try to swap here for two things.
+ So one thing I mentioned was this.
+ So in the museum, we have the QL and we have the, so there's a printer, which is basically
+ the same as the ts 2080 um so which is a cosh 1000 as i believe i don't know if you can see it
+ here in front but so for anyone that knows the printer that timex launched um nine
+ what's the name i'm missing the word sorry the 2040 no it's not talking about it yeah 2080
+ the bigger one 2080 yeah uh but i'm missing the the word in english so you we had the uh nine or
+ 24 9 10 yeah 9 10 yeah that's the that's the word sorry so and this is the same basically just in
+ black of this one which is the timex one and then we have the i know you can't see it in detail then
+ we have below it we have the the seikosha original one because these are just rebranded printers so
+ this was just a tiny detail. I'm no QL expert. One thing I always tell to the visitors is what
+ Mark Kusserman also wrote, which is, so we have this famous Linux Torvald guide that created the
+ core of the kernel of Linux that speaks about using the QL also a lot. From what I could
+ understand, you guys had a much bigger usage of the QL from what was described. So over here,
+ The only relevant thing, and people were saying in the chat, oh, if IMAX had picked this up, it would be interesting.
+ Now, the fact is Timex got away from the business with Sinclair when Amstrad joined, and that was in 86.
+ And the QL is a machine with lots and lots of problems from 84.
+ So there wasn't time for Timex to have that opportunity, even if they could want it or not.
+ The only information additional that I have is that at least Timex Portugal, who did participate in the concept, not conception, but the validation, the tests of the QL.
+ We do have lots of paperwork from the, from the, between Sinclair and Timex about testing and some certification that they were doing to the QL and all the problems they were facing.
+ And so there was some participation.
+ One of the things I know that the guys in Portugal hated
+ was the investment, the choice to use the micro drives,
+ but Clive wanted to do it.
+ And so nothing to do about it.
+ One thing, another thing I mentioned in the chat,
+ just finally was, so the key guy for the QL in Europe
+ was David Carlin.
+ David Carlin is famous because he was hired
+ with a job profile, like something like
+ the best engineer in the world.
+ And he applied and got the job.
+ And David Carlin worked a lot, even with Timex, Timex Portugal,
+ creating what was the TENET, the Timex Educational Network,
+ which was that prototype of a system for computer classes.
+ So there are lots and lots of links in between.
+ When I first met you guys, I spoke a little bit about some of these things,
+ at least the TENET.
+ We are doing a lot of work to recreate it in the museum.
+ For now, we haven't announced it, but it's moving.
+ And there will be news this year for sure.
+ Now, what I asked David to talk about, just two brief things.
+ So, if I go to another window here.
+ So, we'll have on the 29th of January, online, the third edition of the GOTY,
+ which are the Planeta Sinclair Awards.
+ Planeta Sinclair is a very famous Portuguese blog
+ about all things Spectrum.
+ They have these awards going on for five or six years,
+ and we are basically pushing towards the direction of the Oscars
+ of the ZX Spectrum games.
+ So there are around 200 games being developed every year
+ still for the Spectrum, 200 to 300 in the best years,
+ which is crazy, coming from Eastern Europe,
+ coming from Spain, coming from UK, Brazil.
+ US, I don't know, honestly, I don't think.
+ Which also, it's not so hard to understand
+ because Spectrum was not so relevant.
+ But so we are hosting this event.
+ It will be at 3 o'clock London time and Lisbon time.
+ can you can be online if you want in our in our youtube the event is in portuguese but most of
+ the things will be also the main things will be written in portuguese and english so you'll get
+ the idea so if you are interested more in the gaming part i think it's an interesting event
+ and one that we are working a lot to to make happen uh just another curiosity another thing
+ happening in the museum we just um launched a podcast but it's in portuguese so i won't expect
+ anyone for now to to join us we are thinking about having can i ask you a quick question about the
+ the live uh awards how is you said it's a live what's what how is it going to be presented like
+ it's zoom or what is it no it's in the youtube streamed in youtube oh youtube in our youtube
+ channel so we did it in the last two years so if you go to to our youtube channel you can see the
+ the broadcast. The first one was my first live. So it was the first experiment. The year after
+ was a little bit better with the team already. Now this year we are doing it physically for the
+ first time. So it will be, so we'll have different people presenting the different awards, which will
+ be something new also. We'll have a red carpet and all those kinds of things, trying to bring
+ some glamour to the event see how it goes and it's um it's a preparation for next year really
+ next year i want to do it in a in a unique way um and it's funny to see that this still so
+ everyone excited about these kind of things 40 years after the after the spectrum so it's
+ it's i think very interesting to see um then i was talking about now about the podcast just
+ out of curiosity we will do some episodes in english because we intend to have people from
+ abroad being interviewed so probably i will start inviting also some of you this is not managed by
+ me it's a friend of ours it's a it's a former portuguese programmer the guy created one of the
+ first text adventures over here and so he challenged us uh to have a podcast which we accepted we just
+ launched the first episode nothing special just introducing ourselves and now let's see where this
+ takes us there have been many many other things happening in museum but that's not the focus of
+ this discussion and i don't want to steal your time so we'll in one of the next sessions we'll
+ have time to catch up if if relevant so these were the two highlights i i wanted to to give to
+ everyone so jay could you click on the last tab up there you got i noticed there's a yeah the
+ right there for the museum picture kind of in the first cabinet there there's a silverish
+ looks like a timex 1000 you see that's in the left side in the left side here yeah it's down by the
+ 1500 looks like but is that a silver no this is very so there's a couple of strange things here
+ so this cabinet here is from things that came from the timex portugal uh factory uh so these
+ are all let's say kind of um awkward things i'll just highlight two or three very quickly so this
+ device over here it's uh i think they call it a dice or something like that so what is this
+ this is a look i'm a computer science guy but i i'm not so technically technically
+ um my so i'm more a management guy nowadays but what i mean is this what does this do
+ this replaces the z80 in the machine and allows you to intercept all the calls made the processor
+ and by connecting a vt100 terminal you can basically debug code which is something they
+ couldn't because they they didn't have editors of code and put breakpoints and and all of that
+ that nowadays we can do easily back in the 80s that was very hard to do and so this this machine
+ came from the Timex Portugal unit was bought by a former employee of them from the R&D team and he
+ gave it to the museum we haven't tested yet because I need the VT100 terminal which we
+ we don't have and we didn't have the time to play with it regarding the 1500 that you see here
+ it's just a keyboard there's actually not it's yeah it's not that it's it's further over yeah
+ there you go looks like a silver 1000 it's uh this came from from their two room uh department
+ which basically meant where they played with everything so it's a ts 1000 black that was
+ painted because i don't know if you know uh i imagine you do they made a lot of experiments
+ with some special paints to deal with the with the certification for fcc for us because of radiation
+ so some of these things here are experiments they did to with those inks and things like that so for
+ example the other one here it's a argentinian one um but not the the one that later was sold
+ so it's an experiment with a label in blue and yellow which was never used really and the other
+ one like i was saying it's just a keyboard that was used to control in a football in a soccer
+ stadium to control a display a big display uh and they did it with a ts 1500 so all of these
+ are things that came from the their show yes gustavo um from argentina right here yes he has
+ an incredible interest in tenant okay so gustavo shoot okay okay so first uh thank you for for this
+ time um you can run or you can test the development tool they are if you're running a serial port
+ in a regular pc an emulator the bt100 this is just standard fancy terminal you don't need the
+ specific pt100 terminal you can emulate perfect only the escape controls need to re to use the
+ same but okay we'll eventually test it it's just a matter of also of time and priority but yes thank
+ you for the information it helped oh yeah another i don't know this is the missing of the of the
+ the SpectraNet hardware, SpectraSight, sorry, SpectraSight. Timex in US present any development
+ equipment, like you mentioned, it's a SpectraSight. Apparently it's a mixed hardware plus software
+ and you connect to the Timex machines, maybe the TS, and also you can debug and also you can monitor
+ all the programs step by step and also see the C80 register and connect with the development
+ system. I don't know. Maybe it's very similar like you have there or I don't know. Where is the
+ interface? I don't know that thing that you are describing. So any information would be
+ very welcome. Regarding this, just clarify one thing. This is not something developed by them.
+ This was just some very professional hardware that they bought to use in the R&D department, not something that they developed.
+ It kind of looks to me like back in that day it would be like an ICE, an in-circuit emulator.
+ Yeah, this is an ICE, DICE, probably digital ICE, I don't know.
+ Yeah.
+ Okay.
+ The question, my first question to David was how I can get the ROM image of the Tenet in the board.
+ are you showing the museum um but which board just out of curiosity i will answer your question but
+ which board i haven't showed anything about the tenet i mentioned it but it's not on display here
+ um so the story of the tenet which was never launched so uh we knew about it in portugal
+ because it was referred in some literature stewart who is also i think here um also had a brochure
+ that he took in one visit to Portugal.
+ So the Tenet was the concept of using basically the TC 2048,
+ but it could be other machines afterwards,
+ but using those machines and connect them in a network
+ to use in a classroom.
+ And that's a project that Timex Portugal tried to sell,
+ for example, in China, in India, in many other places.
+ We have documentation of all of that.
+ oh yes i i see a picture on the on the museum it's here yeah yeah there is more than one version
+ this is the first version so regarding this one the the roms exist and they were dumped already
+ and they are okay regarding the second version which was more like an interface to connect to
+ any computer though those ones are not we do have one prototype of it also but the roms are not okay
+ but so based on the information that exists we are working to rebuild it so eventually we will
+ release them don't worry we don't do anything to keep to ourselves that's not our idea we don't do
+ this for commercial means so that's not the intention but we don't have a timeline yet to say
+ when we will release it but the roms of those things exist i would like to only to investigate
+ and also to know the protocol that or the commands that timex try to to think on this solution that
+ is my i can put you in contact with the guy in the museum that is managing that that project
+ is a friend of mine called hulu perfect perfect and also it's possible to to see the the version
+ one of the of the rom that's great because i introduced in the method okay because i only see
+ the name that's nothing okay oh yeah yeah yes it's so i think i'll write my my contact in the chat
+ okay just drop me an email and i'll forward to google and you guys can talk and and check okay
+ please send to me at the chat or by mail or i don't know i send to you a direct message now
+ oh okay okay okay very well thank you show my pleasure yeah thank you david
+ so i'm gonna stop your sharing joao oh sorry sorry it's okay oh cool i was expecting you to
+ get control of this yeah done i've lost there's my mouse okay um thank you thank you and you know
+ to your point, we need to have a longer session where you can show off more cool stuff and tell
+ us more of your knowledge. So let's try to do that this spring, you know, in one of the Sunday
+ sessions. I might have to make a silver 1000. That's inspiring. Very cool. Very cool. Jeff,
+ are you ready for us yes cool all right let her rip okay just a second i want to
+ turn off my video for a minute so you guys don't get seasick
+ okay let's try this
+ okay so um uh my video interface i'm hoping that you can see that mess coming out of the
+ out of the back of my 2068 what i have displayed here is the output from the monitor on my 2068
+ and then this is the output from my video interface oh wow and
+ so right now it's it's uh it's able to um uh echo the the display from the 2068
+ i'm still working on the palette right now to make sure that the the colors are are reasonable
+ um i've only got three bits per uh per channel so it uh it's going to be a compromise and then also
+ sorry
+ and that screen looks horrible yeah that's that that's one reason why i wanted
+ to go into this oof i mean it's mostly black well it's yeah it's not not what i would have liked
+ sorry about this guy is that is that uh composite or is that that's the monitor output from the
+ composite yeah okay and then also in there i've included an 80 column um display there's enough
+ uh memory in the fpga so that i can i can maintain the uh the timex as well as uh an 80 column
+ display and basically what i've done is some modifications to grant searl's terminal that he
+ uses for his multicomp so essentially this will take a subset of some vt100 codes and allow you
+ to output 80 column video and i've also included a tms 9918 video display processor as part of the
+ fpga and i haven't done anything with it yet but i know that it works because i've uh i've i've used
+ it up in another project over the last couple of months just to check out to make sure that
+ that it'll work so that's where the the video project is sitting right now
+ and i did check uh the i can actually get fpgas um so i'll probably end up building some
+ some more FPGA boards just to verify the design and then after that I have another board that
+ a daughter board that's going to plug on to that FPGA board that will allow me to gain access to
+ the SD card and a serial port and right now this is a an old version of the Raspberry Pi Pico that
+ doesn't have wi-fi i did order some that did and ultimately i'd like to get wi-fi working as well
+ wow wow so that's kind of where we're sitting right now very cool so so one day we'll be able
+ to control our wi-fi enabled uh light bulbs from our 2068s that would be a perfect application
+ it would give out and in a whole new meaning
+ someone's going to create a 26 state based clapper there we go oh nice idea
+ and it's interesting to know that you know maybe if you've got like a blog or something
+ the technical aspects of how you got the you know the colors of the video because it looks like you
+ don't do anything internally right you it's just a stock 2068 hardware wise it's just your board
+ plugs in and takes you know whatever signals it needs obviously the rgb and i'm not sure how
+ you're getting the bright well actually what i'm doing is i'm snooping the bus so that anytime that
+ the 2068 writes to the video ram internally i intercept all those signals and it writes to
+ buffer ram in the fpga and then the fpga just sits in the background and and converts that
+ to a standard 640 by 480 compatible vga signal okay so i don't i don't even worry about the uh
+ about the signals coming out of the right okay gotcha well it'd be interesting to see if you
+ could do something you know on a minimalistic standpoint just for the video part you know it
+ doesn't need to be a big old beat, you know, that's just kind of one of the things I think
+ would be good to, you know, get out there is that way you don't have to, you know, you can hook it
+ up to a modern display and have all the capabilities, right, that we were promised.
+ Chef? Yeah. Hi, this is Gustavo. Congratulations for your board. I just only mentioned to you
+ one of my ideas regarding this project. Because many years ago, I think that we can do the same
+ that you finished, okay, now. And also, to do a compatibility between 64 and 80 columns that is
+ necessary to run CPM, for example, maybe you can add more columns or virtual columns that you design
+ only for scan in a high-resolution output, like HDMA or something, okay? But you cannot use more
+ memory for the TS-RAM because it's fixed in 64 column by 24 lines, okay? And the rest of the
+ column i can think in my project to add between the io instruction for the cad okay you can
+ address the in the different memory or located in the side of the of the scan
+ and access this memory through the input output ports okay yeah basically uh in this particular
+ application i have a text mode 80 column peripheral that's accessed using one um io port from the z80
+ and you just basically you just spit out uh ascii and it uses vt it uses the vt 100 codes to set
+ color and to move the cursor around and do some other things so you know essentially it does it
+ It does not use any of the 2068's memory for that 80 column mode.
+ Okay, no.
+ In my project, I think that capture or intercept the write in the screen area between the second chunk number two or chunk number four, the next four, the high resolution direction 4,000 or 6,000.
+ And also to create a bitmap, like you have in the memory, the exact bitmap inside the PGA.
+ Yes.
+ But this is for graphic mode, okay?
+ Yeah, and you can do that with this peripheral.
+ It has 16K of its own memory, so that whenever you write to video memory in the 2068, it just outputs it.
+ So you can do whatever the 2068 can do.
+ My FPGA video can do, plus I've incorporated ULA plus capability in that.
+ So you have extra palette commands.
+ And so essentially, as it sits right now, it's basically a 2068 video output with better quality, along with an 80 column display.
+ That's great.
+ Right, congratulations.
+ Yes, that's awesome.
+ That's awesome, Jeff.
+ That's really cool.
+ I wish I knew how to do that kind of stuff,
+ but I'll let you do it.
+ And it looks like you said,
+ you can probably get the FPGAs now.
+ It's the supply chain is kind of breaking loose.
+ Well, yeah, and this particular FPGA,
+ there's like 58,000 of them at DigiKey.
+ So if DigiKey has them,
+ generally they're available.
+ right right wow wow very cool all right well does anybody else want to jump in
+ tell us what you've been up to because we i see i see a bunch of names of people who've
+ been here and have been away for a little bit like andy well something we haven't done is there
+ anyone here who's never attended one of these meetings before francois who to us yeah why
+ why don't you introduce yourself? So Francois, tell us. No, it's my second meeting. Oh, is it?
+ Okay. Okay. You snuck in on an earlier one then, huh? I think I was there during the first
+ ever meeting and this one. So it's been a while. It's been a long time. Yeah. So tell us about
+ yourself and and how which what's your Sinclair history well I started the like everybody else
+ with the not the Timex 1000 but the real ZX81 modified factory modified to run in America
+ there were a few of those
+ so I got that first
+ and then
+ a few years later
+ I got the 2068
+ but
+ my main goal was
+ to program the beats
+ whatever computer it was
+ so as soon as the
+ QL was available
+ I switched
+ to that and and it's true that i've been using my ql much more than my 2068 for example so this is
+ the reason why i wanted to be here today to listen to a tim presentation so and i continue using my
+ QL up to these days. Every time I want to test something
+ quickly, an algorithm, I'll do it on the QL because I know it. I
+ know how to program it either in basic or in C or in assembly.
+ So and I don't really do programming on Mac or PC. So I do
+ that on my ql when i have time so that's it very cool thank you for joining us francois
+ and you're in you think you said you're in montreal right yeah oh wow wow i used to live um
+ gosh i forgot how far south it is i used to live in plattsburg which is directly south of you
+ that's pretty weird yeah pretty cool very cool real quick here
+ i think i got a mute oh okay i thought tim was going to tell us something
+ um the right machine here oh all right this is the dead air i was talking about that we'll be
+ be able to cut out so um while we're waiting for tim andy kardesky actually i'm sorry i was on mute
+ okay so um i'm holding up here this is the basic a book called in the sloop it's a history basic
+ is actually pretty good
+ I gotta
+ okay I'm spotlighting you now
+ oh yeah I've seen this I think I've seen this on
+ on Amazon
+ yeah it's actually I really enjoyed it
+ I sat down it took me like two or three days
+ to go through it pretty straight
+ so really enjoyable read if you're interested
+ in basic
+ does that go like back you know to the
+ source there of Dartmouth
+ yeah all the way back to Dartmouth
+ it goes into great detail about Dartmouth
+ talks about Sinclair's a bit
+ in passing but um talks about microsoft but yeah it really goes back to the very early days
+ wow okay yeah i read that book two a few years ago when it was new and i enjoyed it it was good
+ it was good mine has a slightly different cover but it's yeah all right well as as you
+ alluded to earlier adam i'll give a little update on the adventures in tape preservation
+ so uh i got one of these tiny little windows boxes and it's literally you know like four
+ five and a half inches square and about two inches thick and it's bolted onto the back of
+ my monitor right now um and um it has it has a headphone jack on it but it didn't have an audio
+ jack so it turns out i had this little um converter that i bought for a pi a few years back
+ but it's a USB audio in and out. And I stuck that in. And I tried first to use that little
+ Walkman like tape player that has USB out. And it played one tape, and then it just sort of gave up
+ the ghost and would not. It always went to go in the wrong direction. I could not quite figure out
+ what was wrong with it so i went old school and busted out my shoebox size style tape player um
+ and uh you know plugged it in and so what i and i've been using audacity and what i do is uh fire
+ up audacity and audacity has an ability to uh monitor the tape level so i would you know set
+ that on monitor mode and play the tape a little bit so that it was peaking out at about minus
+ six decibels because you don't have a whole lot of headroom when you're doing digital recording
+ so I'd get a nice you know nice audio level and then I'd rewind the tape and record the entire
+ thing into or at least until the signal stopped into audacity and I would save that as a wave
+ file. I did that for two or three tapes. Then I got curious about what was on them. So I downloaded,
+ I had to install Python on my Windows box. And I downloaded TZX tools, I think it's called,
+ which is written in Python. And it, it's kind of hit or miss in terms of how well it picks up the
+ the signal and converts it to stuff so like one tape it worked just fine converted a bunch of
+ things you know without a problem and then other tapes it just didn't work um so are you talking
+ about uh the cats uh tapes yeah i think so yeah that was that was so those are the first ones i
+ kind of fussed around with um so then i fired up fuse and discovered that fuse can uh open a wave
+ file and you can just load directly from a wave file in fuse us awesome um and fuse seems to be
+ better at you know decoding those wave files in some cases than the tzx tools uh and it's cool
+ because you can just type in load quotes and it'll load the next thing right and you just keep doing
+ this and it's it's when it gets to the last one it just loops back to the beginning and starts
+ loading the first one again whatever the first thing is you know on that virtual tape um and so
+ adam had posted a couple uh interesting graphics demos from one of those tapes and coincidentally
+ i had loaded one off of the exact same you know wave file um i did a little screen capture and
+ posted that to youtube yeah that was really uh did you just captured it from uh infuse and
+ export it as a file or how did you do that yeah so fuse has um you know one of the commands is
+ to record a movie and it records it in its own format but if you have fuse utils uh there's a
+ little command that you type in that converts it to um i think that it calls it quick time but it
+ it into an mp4 file which is quicktime or maybe it says it's youtube whatever regardless it converts
+ it into something that's not you know crazy uh and then i just added it edited it in in imovie
+ and then uploaded it to youtube so uh one of the things i want to do is take all those little
+ graphics demos off of that tape and string them together into one little short one short little
+ video and put that up um as a demo um so the the tapes come from largely from two people bob swoger
+ who was really really active in the chicago area timex sinclair user group for decades literally
+ um and who was responsible for one of the people responsible for the sir clive alive
+ newsletter that was published for 12 years up until about 2013. And the other was a guy named
+ Dick, might be mispronouncing it, Cultice, C-U-L-T-I-C-E. And he was with the Sinclair
+ Milwaukee Users Group, SMUG. And so one of the things that I recovered from one of Dick's tapes
+ was this registration form for signing up to be a member of the smug user group and expressing
+ your interest and he'd written it in it he typed it up in um in tasword too um and apparently he
+ had he had modified that version of tasword for i think his whatever issue his printer had with
+ with line feeds or form feeds or something um and dick also typed in a lot of programs that
+ have to do with materials engineering, things like beam strength and other mechanical engineering
+ things that I don't quite understand, but at least I recognized. Dick had a 1000. And one of
+ the things that I noticed, one of the cool things about Audacity is you see the waveform as it's
+ going across, right? And one of the things that I've noticed about Dix 1000 is that the audio
+ output has a, I think, a 60 hertz ripple on it. So in addition to the waveform, it also goes up and
+ down. And that makes for converting difficult. Some of the things load in 81, which is another
+ emulator some of them don't i think there are tools to help take that kind of ripple out well
+ and what i'm thinking actually is i'm just going to bust out my real 1000 and connect up my tape
+ player to it because i've got a zx expand i've got one of those little doob triggers that plugs
+ onto the back with us with an sd card i'm thinking i'll just record directly from the tape into the
+ 1000 and then save to the sd card and and maybe that'll do the do the trick i'm hoping that you
+ You know, that hardware will take care of the issue
+ in a way that Audacity and the emulators can't.
+ So I would show you,
+ I bought these big plastic bins
+ that you can get at like Home Depot
+ with the flip-top doors, right?
+ I have one and a half of those full of cassette tapes,
+ literally hundreds and hundreds of tapes.
+ none of them are labeled right isn't that what you said some of them are labeled some of them are
+ labeled right yeah i mean there'll be a little label on tape there's none of them have like you
+ know nice typed out directory of you know here's the things that are on this tape especially not
+ the cat's tapes the yeah well that was kind of interesting uh last weekend when i was messing
+ around with the cat's tape i think it was number eight they um and i was i loaded every single
+ program on there and there was like nine or ten of them or whatever yeah and since i had no idea
+ what was on them it was like this little discovery mission you know i was just going what's this one
+ going to be hmm and then i loaded up and most of them were utilities there was those got that
+ graphic uh demo which is pretty cool and um did you find the 3d print uh program yeah yeah yeah
+ yeah okay yeah so this is pretty fun it was like my wife went out of town and uh for a night and a
+ half and so i was like what am i gonna do and ryan came over that evening and showed him a couple
+ things and yeah speaking of ryan ryan should enter some of his games into the planet of sinclair
+ contest next year, I think.
+ Ryan, what do you say?
+ Okay, but now you're
+ going to make me want to
+ work on them.
+ That's right.
+ Look, someone's got to represent the U.S.
+ No pressure, Ryan.
+ No pressure, but hurry up.
+ You've got 364 days.
+ I was going to say,
+ David, that, yeah,
+ You found out what I found with the Fuse emulator was you can have, I mean, I'm because of the, well, at least for the, because, well, Fuse, of course, is a spectrum only.
+ Yeah.
+ And so it's not doing 81 stuff.
+ Right.
+ And so that load save mechanism uses the frequency method, right?
+ that i don't know i will say that 81 also lets you load a wave file and it gives you um you can
+ open a little dialog box uh with these two sliders one of which controls the amplitude how loud the
+ signal is and the other one i think lets you set the dc offset or something because you can then
+ move you can move that signal up or down um and i think increase the the loading reliability um
+ but one of the to me i i i think that the problem that i'm experiencing is that the tape recorder
+ that dick used a he had automatic gain control turned on and so what would happen is that the
+ signal would start out really loud and then drop because it was expecting a quiet signal and so
+ would compress that signal. And then the other thing was, I think related to the automatic gain
+ control is with 1000, the way the 1000 saves programs, there's two kinds of sort of signal
+ groupings that you can expect to see one of which is four peaks um you know of a sinusoid wave and
+ the other one is nine peaks and with a bunch of dictates those nine peaks will start out good
+ but they drop down and by the by the eighth or ninth it's like right at that line and if you
+ boost it to try to get the eighth and ninth above the line you're getting this initial swing that's
+ not really a peak but it's like this internal voltage you know comes above the line yeah so
+ what i meant was is that the zx81 that's the zx81's tape format saving yes yes okay and the
+ spectrum time or 2068 method was a pulse length frequency style yeah it's much nicer and it and
+ it's less sensitive to volume and but you sometimes it i found that even though you'll
+ you'll get some of those but it is ultimately going to need it above some level yeah or at
+ least relative and i found i've gone in and you'll see you know you'll see the long peaks
+ and the short peaks essentially for for 2068 program and you'll get the same kind of thing
+ of course the level fading and so sometimes i'll go in and basically i'm just zooming in
+ on the waveform and then look for these little empty very narrow empty pieces and sometimes the
+ volume will just have this dip i go in there and sure enough find that okay those peaks have faded
+ it a little bit there and then just go you can go in and select that part and well usually ramps
+ you have to select some of it and and you normalize that to a different level yeah until you get them
+ up and you have to select carefully the sample points so you don't get these discontinuities
+ you can get some practice with it and then you bring the you can bring those back up and sometimes
+ that can get you through at least for me i'll have just these little dropouts but i haven't
+ experienced the one where you've got the the maybe a 60 hertz
+ yeah this is pretty interesting i'll point one out to you ryan because i think i uploaded them
+ to the to the google drive um folder that i created which reminds me i created a google drive
+ folder uh where we can all do whatever share documents uh upload things um you know i mean
+ it's limited by by my current google drive limit switcher i think i have about seven gig used so
+ there's about seven gig free um and i sent out invites to you know a couple folks and if you
+ want to you know uh get in there and like download some of those uh tape images that i've made
+ send me a note through the groups.io list and i'll add you to the um the google drive folder
+ as a as an editor i don't want to open it to the world because i don't want you know
+ i don't want to lose all the stuff that we put in there um but um i figured i figured you know
+ it'd be good for us to have a common space that we could we could do stuff before finally finally
+ deciding okay this is ready to be set up to archive.org that's my report david before it gets
+ too late here or too much later you know i bought a bunch of stuff from your undertone site just
+ recently right i don't i think you kind of saw that yeah i didn't get any i sent you an email
+ but i never got a reply back to it i don't know maybe you didn't see it or um i didn't send it to
+ the right one but or maybe it got stuck in your junk folder i don't know i know how that that can
+ happen but you know what but you're the second person to say that you didn't get a reply and i
+ did send it you sent me a long email i remember reading that it's pretty long because it basically
+ goes through everything i bought from you you know my plans for those things and i noticed you sent
+ me something that you know wasn't on the on the list um it looks like a you know this is a um
+ yeah this is a little uh our i'm i don't have a schematic for it and i don't know
+ i'm gonna you know it's it's certain it has certain stuff populated on it already what is that
+ I don't know where he got this, but it's a little video board, right, that takes the, well, I assume it would take the TS-268s, you know, BY, RY, and Y outputs from the SCLD and convert it into, well, I guess it's another one of these mini DIN 9 things.
+ So I guess it goes to the Sega Genesis converter thing.
+ Yep.
+ um which is cool but i'd like to see if i could you know maybe use this just to go rgb straight
+ out but i i need the rest of the the the bomb here all these resistors and stuff i don't know
+ i don't know the values they're not written on here looks like a cool board i don't know if this
+ is your design or so um so carl look in your it went to your hotmail account right okay that's
+ you emailed me from i did look in maybe your spam folder uh if i did it's gone because i usually
+ empty that out every day or two okay i want to forward this to you again uh do you have but
+ anyway yeah i don't a schematic for this the other thing is you know on your spectrum board that i
+ got from you because i i saw ryan had one of these and i was like well that's pretty cool i guess this
+ is the uh you know you kind of copied uh what's his name's um don you're right right and this has
+ a video output on it and i noticed okay well it doesn't have the 1881 yeah right so you're not
+ really doing anything with the sync uh so what's it'd be nice to have the schematic for that just
+ i mean it's pretty simple i probably could just kind of reverse engineer it really quick but i
+ mean obviously you've got a schematic for this because you had to make the board so so in the
+ in the email that i wrote you um which i've forwarded to you again yes i see that oh good
+ good okay so in the email i told you about this little board and about how it's that it does the
+ yuv to rgb and that i need to get you the bomb and the schematic both of which are in easy eda so
+ um i will add you to that and you'll get an email from them and i'll add you to the um
+ the schematic for the twister so that you can see what what happens there but as you as you point out
+ it pulls the composite signal and straight from right most um sega to uh uh rgb converters work
+ just fine with that that composite signal um because i mean i've looked on your andertone
+ site and actually got into your e8 you know some of your public yeah uh shared files because because
+ of this right so this is kind of a simplified version because you have more you had more before
+ you used an analog devices uh where you took the rgb in and you so i mean you've right so you've
+ kind of uh you've kind of simplified these things over over time and that's that's fine but
+ the reason for these things you know is like i said i'm i'm woefully behind with atoms
+ you know i've got his his amiga monitor and i wanted to do direct rgb into that thing i know
+ we kind of talked about this uh in some emails but um you know and it takes i don't know what
+ it's going to take i know it takes the rgb it can take digital or analog rgb you can switch between
+ the two obviously the timex is a digital uh rgb signal i believe i don't think it's an analog one
+ right um and i my you know what i don't know is what kind of sync it's going to really take to be
+ able to get a good picture on there right so that's kind of where i need to uh you know i've
+ got the mini din connectors now uh i had a big old thing with amazon where they kept sending me
+ the wrong ones they were nine pin mini dins but they're a little different than this right there
+ yeah right they're a different uh orientation or something but anyway it was the right i was
+ ordering the right ones but they kept sending me the wrong ones and i would like hey this is the
+ wrong one and they wouldn't they didn't want the other one back they would just send me another one
+ which is the same one that i just got so i was like guys you get you know your inventory's messed
+ up or something you keep sending me the wrong one anyway and then obviously the keyboards uh i guess
+ you you gave me keycaps because obviously in your description you don't uh you say you don't don't
+ send them with keycaps they yes i had already populated them with keycaps and i figured you
+ know you could play with them and i had a question i you might have answered in the email but you know
+ why did you offset these shift buttons i did answer in the email so the issue is um the that
+ i don't have an open when you when you peel off peel off this right overlay right you'll discover
+ that um that there's a little notch on both sides uh but actually that that board fits perfectly
+ into the right space inside there right in order to get a reasonably sized uh shift key
+ i had to shift it down just a little bit in order to get it to fit okay and i've i've got another
+ design that uses a much smaller shift key but it's a it's a much smaller but it does bring it up
+ but it uses a much smaller shift key okay i haven't done the uh so that that thing is actually
+ three uh circuit boards there's this there's the the plate that the keys go into right then there's
+ the circuit board and then there's a black plate right on top that you know and those are all just
+ circuit boards um and so i haven't done the um i haven't done the the plate that the keys go into
+ yet i did the bottom board of what you're holding right and i need to do the next level up and then
+ the next layer up and then then we'd have one where the shift keys are in line with the rest
+ of the keyboard gotcha yeah i'm sure i'll see it when i pull it but like i said one of these i want
+ to actually kind of make to go to a 1000 i'm getting ready to buy the hammond cases you know
+ their little instrument sloped instrument cases similar to what they had back in the 80s right
+ and uh you know the the keyboard's already you know your board's already set up for it i mean
+ granted this is a 2068 connector but easily adaptable to a 1000 and uh because this would
+ be a top plate you can use that top plate uh to trace the design in the hammond right for what you
+ want to cut out like a cut out right so then i would be able to just yeah stick it through and
+ and then obviously yeah the other one i might actually you know take a 2068 and and use it as
+ intended and convert it to because i know these key caps are uh they're probably like half the
+ height of the uh the other one that you said the other ones are kind of like full height keys right
+ yeah so this one might yeah these these might actually be better in the 2068 that was the
+ whole idea with with the newer half heights yes right yeah so i appreciate all that that's for
+ sure so um and and i forgot to stick one of these little things in your in your box so i'd have to
+ send it to you separately uh it's tiny but it's a it's a you know a little keychain uh right
+ thing of the of the 2068 so nice again uh i think i can just get these little tiny padded envelopes
+ to put these in and send them for like 50 cents or something um so if something something else to
+ put on the merch uh site if you any of you you know would like one of these things just drop me
+ little line and yeah i'll put it up it'll be like maybe like a buck with with the with the shipping
+ um i gotta go find some tiny envelopes yeah yeah i'm trying to think what was the other thing that
+ you sent me uh so i sent you also a uh i believe i sent you an the video board without yeah the
+ cartridges i was thinking right right so you could do internal if you wanted to okay i see that was
+ the goal and also i don't think i soldered the uh the minigin to that one right it's loose that's
+ fine so you could do it internally if you wanted for for adam who's no longer here and and by the
+ way since we've gone over we'll go we'll go at least until 4 30 i do have to talk to a friend
+ of mine at five but you know for anybody else who wants to to hang out and jump in well the
+ other thing since ryan is on you know and we were kind of talking amongst the albuquerque group
+ um to to get to i guess the object isn't even stuart you know sent me some parts and stuff to
+ kind of help this is help this along yeah is to get ryan a i mean not ryan get adam a 1000
+ and and uh you know ryan kind of brought up the point that he wanted to kind of you know do a
+ project that we could actually do together so i was kind of like you know do you want to do that
+ you know like soldering and all that kind of you know swapping out the you know the guts of the
+ modulator and everything well yeah yeah sure i know so i mean we could do that i guess if you
+ one it's just i don't know how or is this how you hold it i forgot uh yeah try to do that when it's
+ on and you'll learn really quick but uh because i know you have the two right and obviously the
+ one that has the bad keyboard that needs to be replaced anyway all of them do well i mean that
+ one's for sure because they cut the s out so it's it's it's it's dead in the water that ain't gonna
+ work no matter what and i think and i said well my original thought was hey i'll do i'll take that
+ one and i'll just go crazy with it like maybe get i don't know i didn't know about this keyboard i
+ i was trying to follow what that key about this keyboard that's interesting what's like doing that
+ old school of like yeah get a keyboard put it in the case and put the board in the case um
+ well so joe is joe still here yeah joe joe's the joe's joe's your man on this because joe's
+ actually done the 99 for a to 1000 conversion yeah which is really the way to go for the for
+ the 1000 in my opinion of course you'd have to find one oh well and yeah 99 for a community
+ would uh be up in arms about uh there's plenty of those who's gonna use them
+ yeah and you have to get the right keyboard too because they made like three different designs
+ and that mitsumi one is uh you couldn't you couldn't adapt that because it's got a pcb with
+ the all the traces are on it so you wouldn't well i guess you could take it off and cut the traces
+ and rewire it somehow but it wouldn't be as elegant as the black ones right which actually had
+ uh keys you know physical keys that's why i got um david's because these things are you know i
+ mean they're nice keyboards you know i mean i don't really think too many people know about
+ them i mean i i kind of i know he talked about it at one point in time when he had his
+ yeah in in the 2068 but i mean that's not really a big uh yeah you don't yet you don't really
+ advertise it much so i don't know i don't know how many of those you've sold probably uh not very
+ many i would imagine yeah so i think about five or six i just don't right i mean i did it for
+ myself largely right right as an exercise and could this be done and then i was like oh well
+ you know maybe one or two people and then surprisingly one or two people have been
+ interested in that and i i every time you know someone says do you have one i'm like are you
+ kidding you really want one okay so yeah i apologize getting the two that you had but uh
+ yeah i have two different purposes for them but yeah so that's that's cool um that's uh
+ but um so yeah i don't know what we wanted to do with to get adam you know i guess if adam's gone
+ that's fine but uh you wanted to go hog wild with one you said ryan you know i don't know what you
+ wanted to do and i kind of wanted adam's input because i don't know if he wants a tactile
+ keyboard because steward sent me a few of those or do we want to build maybe two of them with a
+ regular membrane and one with the tactile and then he can decide which one he wants i don't know
+ yeah i had i had a membrane and a tactile i've done not done originally was for my original one
+ and then found about the microswitch one and then got that but i haven't done anything with it
+ i recently when i went in to fix the my old composite mod uh i had to go at doing the keep
+ cutting the the uh the uh the the ribbon keyboard tails the key what do you call them
+ the membrane uh connector yeah i call them the keyboard tails you cut them back right and that
+ seemed to work but by the time i got that back in because it's very hard to push that rope back in
+ and uh there seemed to be an i think i might have an intermittent thing and but that could
+ have been because when i peeled off that old uh rubber dome add-on might have messed up that my
+ original keyboard you know in on the top um but it mostly works i discovered this week that jst
+ has a zero insertion force connector series.
+ They have one that's vertical,
+ like the one perpendicular to the board,
+ like the one in the two to five and eight pins
+ in the Timex, ZX81.
+ They also have a horizontal one
+ and they're zero insertion force.
+ But I went to order them
+ And I cannot find a distributor in the United States that has them.
+ It's like 43-week back order from DigiKey.
+ RS Components in the UK has stock.
+ So I'm just trying to figure out the easiest way for me to order them and get them shipped from the UK.
+ But I'm dying to try them because for people who repair an old ZX81 membrane, it's certainly a lot easier if they could, you know, put a ZIF socket in place of the current socket.
+ I'm just curious.
+ And I have some new projects.
+ I personally find that if I want to reinsert a membrane in those, I usually get some thin double sticky tape and I just find a piece of plastic from a food container, you know, like they ship blueberries in or something.
+ and i cut a stiffener and i i glue that to the membrane and that makes it stiff um and uh and
+ then you can put it in there so the other oh what you have just described is what what they did what
+ timex did with the um the the 2068 um jumper which is really short it's only about three inches long
+ and it has um just like you you were saying it has a little stiffener at each end yeah there are
+ there are certainly companies who make um flexible cables um who offer um stiff connectors on them
+ I've, you know, stiffeners as part of it, but I've never been able to source a table like that other than custom making a run.
+ I've never seen one on that would work, you know, on a two and a half mil.
+ It's usually the smaller connectors.
+ I mean, certainly if you ever put a flexible connector inside of a laptop, you know how, you know, how tight those spacings are.
+ And those connectors, even though they're going into zero insertion force contacts, they usually do have stiffener on them.
+ Yeah.
+ The other thing I've seen some people do, or there was a suggestion, is that once you open the machine, is you put like a stiff tape, maybe like packing tape, on the whole tail, right?
+ That way, because really what happens is when you flex it, that's when it breaks, right?
+ That's the straight parts don't really break.
+ So if you can put something on there that stiffens the whole tail so that when you flex it, it has some more, you know, you're not flexing it.
+ And that, you know, the whole force of the flex is on, you know, the, right.
+ So now you've got something that's stiff, like a piece of packing tape or, I mean, it still needs to bend.
+ It can't be rigid because obviously, you know, when you put it in there, it needs to bend.
+ But you can just make it stiffer, right, than the factory ones, which are, I don't know, made out of that weird material.
+ I know the new ones that they make, it's different.
+ It's a plastic material.
+ It's not the membrane material on the original membranes, right, which is the clear.
+ I mean, if you look at the new membranes that they make, it's different.
+ They don't use the same process there.
+ I mean, the keyboard looks the same, but, you know, the material that comes out of it is like a green see-through plastic, right?
+ It's not that Sinclair design, whatever the material is there.
+ Well, probably, yeah, the plastic materials have probably come in advances in 35 years.
+ Yes, and I'm sure that's how it goes inside, too.
+ So, and I noticed people have said that sometimes they don't like the feel of the newer keyboards because they're not as sensitive, right, as the original membranes.
+ They say the original ones are more sensitive where you can just barely tap it and it'll register.
+ And the other ones you kind of have to, you know, push down and make sure that you, you know, push the key, which I don't have a new one to try.
+ You know, I just have the ones that you sent, which are original.
+ so and i do remember the original ones which yeah they're very sensitive to me when i if i recall
+ right they don't you don't have to push a lot hard on them you just basically basically basically
+ touch it right and it registers it on the screen yeah i've got both from the um and you're exactly
+ right the originals are quite easier to type one and the other one you have to put a bit of pressure
+ on okay i use captain tape either side of the yeah that there's two two flaps and i put right
+ tape with four layers of that yeah and that's yeah that's what i heard is that you know a lot
+ of some people will stiffen the tails right with capped on tape or something like that so that uh
+ you know it's easier to manipulate them and they don't they won't bend as easy and crack so
+ but um but the zero insertion force you know sockets would be nice too that way you don't
+ Because a lot of times I'll get a needle in those pliers, right?
+ That way I can grab a big chunk of the connector and just force it in there.
+ And that way it can't flex, right?
+ And so that kind of works too.
+ Most of the time.
+ Yeah, all these little, you know, hidden tricks and tips to get the tails back in there.
+ When I do the captain tape, the side that doesn't have the contacts, I run that right the way to the end.
+ So then if you do apply pressure, you don't crack that last.
+ right that's a good idea that's too bad we don't have some capton tape that's already pre-cut but
+ it's easy enough to make a template i guess and and do that oh well guys it's almost 4 30
+ anybody got any last minute uh things they want to chat about
+ you don't you don't you don't have any uh silver zx81 cases to it right
+ um no i saw that very few uh it's principally uh zx81 from you know yeah right right all cases
+ i just saw that silver one and i was like that looks pretty interesting that looks cool
+ i only had a couple i gave uh ingo got one i haven't heard from him he's still his brother's
+ still thinking of you know working on a mold for that we'll see my new zealand zx 81 is sort of like
+ a hybrid it's got the silver paint on the inside um but it's sort of you know the new zealand sort
+ of um frequency not the it's it's pal you know the uhf but pal uhf so okay okay yeah what i was
+ saying is the silver outside so instead of being a black yeah it would actually be a silver one
+ like the 2068 is silver you'd have spare paint from your 20 yeah well i did i did the 2040 so i
+ should be able to do the 1000 and since i got to change the keyboard out then i can pull it off
+ and clean it and uh like i can don't have to mask the keyboard off so then you're fully fcc compliant
+ i thought for a future meeting yeah i told you before that when i bought my kits one of those
+ boxes was not kits they were all assembled and we were speculating as to whether when i open them
+ the keyboards are going to be brittle and have broken or not so i think i should do that live
+ at one of the future meetings is like an unboxing they all get an unboxing of uh something that has
+ not been in out of the box since sometime in the 80s and we'll see if they're all broken or they
+ all work yeah so speculate they'll be fine but yes someone should start a pool uh to predict how
+ many of those keyboard cables are going to be bad yeah i'm trying to figure out a way to not
+ need to depend on having a channel 33 i don't have any way to see if the video is working so
+ without opening them but well actually i'm going to open one to spec the keyboard so we'll figure
+ out the if the video is working but yeah my theory is it's the heat from the regulator that um that
+ deteriorates the plastic and that's why your ones are fine they're not been well i think overly hot
+ inside there yeah i think if they're sealed originally and they're not flexed they will
+ they'll probably be fine it's when you open it and you flex it after 40 years that thing's going
+ a crack party you know more than likely so not to say that the whole tail won't be bad like i said
+ you could probably put caps on tape on what's left cut off the bad part and then you might be fine
+ okay well we'll find out maybe in two weeks i'll save it for me we'll open a couple live
+ there you go cool all right well thank you guys it's been good i'll cut out the dead air and
+ it'll probably cut down five minutes yeah it was a good meeting appreciate it guys thanks a lot
+ yeah and tim's already tim already bailed on us so i can't thank him again but
+ thank you tim when you see this all right have a good weekend guys all right guys have a good one
+ adios bye-bye

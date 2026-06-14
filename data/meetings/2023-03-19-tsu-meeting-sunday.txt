@@ -1,0 +1,1765 @@
+ I'll pin myself real quick here, Spotlight for everyone. Hi there, it's Sunday, April crap. I'll start over. What day is today? The 19th?
+ March, yeah. March, March, shit. We really are from the future.
+ Oh, okay. Hey there, it's April 19th, Sunday, our, uh, March, Sunday, March, March, shit, the future where we can't, the great future, we can no longer remember the date. March. Don't put us further into 23 than we really need to be. Yeah. Don't make you older than you are. Well, we don't know how this year is going to go. So let's not.
+ You're not kidding. You're not kidding. Okay. March, March 19th, Sunday. Got it.
+ Okay. Hi, this is the, uh, Timex Sinclair online user group. It is Sunday, March 19th, 2023. We have, uh, Claudius with us who is going to talk about a project that he did to recreate, um, the Timex, uh, computer 2048, maybe 2068.
+ Claudius will correct me on that in a second, I'm sure. Uh, which also involved recreating, uh, at the SCLD, which is sort of the magic chip inside the 2048 and 68, uh, in a, in a, in a, in a FPGA.
+ Okay. So, um, we'll talk to Claudius for a bit and, um, then we'll have some open time to chat amongst ourselves, I suspect. Um, and we'll have plenty of time, I think, to ask Claudius questions. So with that, I am going to pass it over to Claudius.
+ Okay. Thank you, David, for the invitation. Uh, as you mentioned, yes, I will be flipping a bit between some screens and as well, different camera. Uh, let's start from the beginning and show you the beast in the flesh.
+ Oh, yes. That looks 80s. Oh no, that's high res there.
+ So, yes, that one is a Timex computer 2048. What was manufactured by Timex Portugal. Uh, to be honest, it was my, the first machine, what I ever had.
+ So I had it in around 1986, till the beginning of, uh, 1991 or 1992, when I moved to the secondary school and why those projects generally started as everything started with this machine, because I broke it when I was younger, uh, because there was idea about upgrading to 80.
+ Kilobytes. Kilobytes of RAM. What was published one of the Polish, uh, magazine at the time. Of course I was young, not experienced. So I broke it. Definitely.
+ This is a different machine. Uh, what I purchase generally for this project.
+ So after the years I dig out in my parents' house in the loft, my original Timex, uh, Timex computer 2048 and I repair it and now it's perfectly working.
+ However, always I wanted to have a time as well to have 80 K of RAM instead of having 48 K of RAM.
+ Uh, generally the information, what you have for your Timex in class, I quite good quality, like a schematic diagrams, manuals, and as well, the technical manual, what is brilliant.
+ Most of the information what we have in Europe has been lost over the years. Nothing is really easy available or when you have a horrible scans, what you can't read anything from those.
+ Uh, a couple of years ago, one of the, uh, Polish, uh, group, uh, specky pearl, uh, red road from the scratches, the, the, the schematic is now currently available in quite good quality.
+ It was checked, uh, even by me when I did a clone creation and now it's really readable and it can be used for the service and so on.
+ So that one was a starting point.
+ However, for you, as you can see, the computer looks like any Timex.
+ So it was very familiar, very similar to Timex Sinclair, Sinclair 2068.
+ Timex Sinclair 2068 in Europe was Timex computer 2068.
+ However, I've got a slightly different redesign because your machines, they are NTSC.
+ We have PAL, uh, and as well, the extension port, what we go to TS 2068.
+ We go, it's more similar to ZX 81 or Timex Sinclair 1000 and Timex Sinclair 1500.
+ Those, what was done in Europe was more compatible with the ZX spectrum.
+ So especially this machine, the Timex computer 2048, the extension port is exactly the same.
+ It's nearly exactly the same.
+ What is, uh, uh, seen on the spectrum and can share the, all the peripherals.
+ What was available, how it's look internally.
+ Don't be surprised because this machine has been, uh, abused for years.
+ So that one is not complete one.
+ Uh, general setup for who is not fully familiar with.
+ Of course we have the power supply section, quite large, what generates 5 volts and 12 volts.
+ Uh, those four chips, they are upper RAM.
+ Those two chips are making the video RAM.
+ Here it should, should be just a buffer for the data line.
+ Uh, and now we are coming to the joystick port.
+ What is a campstone type because on larger machines, even Timex computer 2048, uh, joysticks available there.
+ They are not compatible with anything except Timex.
+ So there are not many games what can be played with.
+ So on this machine, everything was done to be 99.9 compatible with ZX Spectrum.
+ Of course we have RAM, what was, uh, ZX, ZX Spectrum ROM, uh, which was modified to, uh, reset the additional ports.
+ What are embedded in, uh, SCLDs.
+ That AT processor, some multiplexes, uh, those resistors are on the address bus.
+ What is missing here is SCLD chip, what I have somewhere.
+ That one is a broken one.
+ Uh, and we have as well, the section about the video circularity, all the analogs and as well, ear, uh, port and as well, mic port and, uh, joystick port.
+ However, I said that there is a joystick port.
+ However, this joystick port has got a different polarity what Atari joystick got.
+ So you are not shorting to the ground, you are shorting to the positive.
+ So any, uh, joystick with auto fire, they, uh, didn't work properly on those machines.
+ Uh, and of course, having the, um, buffers on the, uh, data line and the address line possibly make a lot of havoc with the compatibility with some software and some hardware.
+ Uh, because you couldn't, uh, directly inject anything on the CPU side of the data line.
+ When the data line was held by SCLD or ULA other terms, uh, in the different state.
+ Uh, of course we had as well, the composite video output and we have the modulator there.
+ So that one was a starting point.
+ Uh, and I haven't created a CLD replacement.
+ It was created by Mark Smith is the same person who did the ULA design from, uh, ZX Spectrum.
+ It says hollow range, what they're called slums.
+ So it's slam 48 slam one 28 K and end of the 2020 mark contacted me because he started working on the SCLD replacement for his broken timex computer.
+ 2068 because he was looking for the information, how the management, uh, memory unit works in the timex Sinclair 2068.
+ And as well, how the older ports have been embedded.
+ So we went through all the manuals, what were available.
+ We had the numbers of the email exchanges discussions, how they possibly could be done.
+ And of course the pin out of this chip is completely different.
+ What you can find on the DS 2000, uh, a CLD.
+ Uh, the main differences as well, because from what you can find in the American timex.
+ You have as well, a RGB output.
+ And as well, you have a differential output for the video on that one.
+ It's only, uh, RGB pure, nothing else.
+ Uh, of course this SCLD can generate as well NTSC because it's universal.
+ There are a few jumpers.
+ One is on this side.
+ Other is there.
+ It's here.
+ And the older is down there.
+ What can be soldered and switch the chip to generate 60 Hertz image.
+ Of course the, as well, the buffer of the, uh, crystal oscillatory to be replaced to match whatever you wish.
+ Because the idea was from timex to make it universal and as well selling in the South America.
+ What never happens.
+ I think, I believe.
+ Uh, so that one was a basis.
+ And as well, one of my friends sent me another interesting piece of thing.
+ What was completely stripped down the board for the same computer.
+ So when Mark decided to build the SCLD for himself.
+ Uh, so, uh, hit the bullet and decided, yeah, let's go and make the clone of this board.
+ What will be fitting inside of the timex 24 timex computer 2048 case using the same, uh, connectors in the same, uh, places.
+ Exactly.
+ So I was having the power switch, the power supply, uh, composite video.
+ Of course, I remove completely the modulator because it's no point.
+ These days have it having a joystick ports there and having as well.
+ The, uh, tape recorder input and output.
+ So what I told really I did.
+ Uh, so I take it out.
+ So this board.
+ Was designed with a few additional features.
+ Layout.
+ You can see it's nearly the same.
+ Uh, of course, it's a major change.
+ It's a middle section.
+ What we'll be talking in a second.
+ But generally what we have in this board, we have still power supply.
+ What is much smaller because I use a different, uh, pal encoder.
+ There is no need of 12 volts anymore.
+ Is that 80 processor?
+ Uh, I reduce the numbers of the upper RAM chips to two because I use four bits, uh, 64 K memory chips.
+ Uh, video RAM as it was the same.
+ What was previously, uh, still.
+ Uh, still we, I have, uh, buffers for the data line, the data bus and as well, the address bus.
+ Standard, the connector for a keyboard.
+ Still, there is a output for the composite video.
+ This one is energy RGB output and as well, audio output.
+ Uh, the encoder, what I use, it's a standard AD724JR.
+ What is quite popular is only one SMD components in this board.
+ Uh, there are a few changes on this side.
+ So still is a campstone port, uh, joystick port.
+ However, they changed the polarity.
+ What is expected from Atari.
+ So any joystick, what is used with Atari Commodores can be used with this.
+ One additional feature is what I added.
+ One additional feature is what I added.
+ I added already the PS, uh, PSG chip.
+ What is a, uh, equivalent to a Y three eight nine 10.
+ It's one of the clones which are available.
+ Still.
+ Uh, I will talk about the remaining two things in a minute.
+ Uh, and of course there is still the transistor to mixing as well.
+ The beeper, what is included and as well, a white, uh, sound to the speaker,
+ but I never installed the speaker there.
+ So, and that one is the replacement of CL, uh, CLD.
+ I will speak in a second because I start from the beginning.
+ One Hawaii is so large because that one is quite easily detachable, uh,
+ can be soldered to the board.
+ However, that one I can remove any time.
+ So it's as well on the radio on the pin headers.
+ However, the whole issue was, was to fit it inside the case.
+ If you use the standard pin headers, they were too high.
+ Uh, there are a few additional changes to this board because it's my working machine.
+ I'm trying a numbers of the things with those.
+ The first thing, as I said, the, I wanted the computer would always have as well.
+ The 80, uh, kilobytes of RAM.
+ So if this section is making the logic, what can be switched on or switch off?
+ And as well as using port 255 when it's enabled.
+ Those LEDs are showing which a bank of 32 K upper RAM is used because effectively it's a switching of the whole upper memory.
+ Just in the chunks of 32 Ks.
+ Uh, so that one as well, when that one worked.
+ So let's, let's go any farther because I'm tired with the finding and the additional, uh, piece of the equipment.
+ If when I want to load the game or when I load to even the short demo.
+ Yes.
+ We have these MMCs.
+ What are brilliant.
+ However, you need as well, the PC on the side.
+ Uh, I know the loading from the, uh, current mobile phones.
+ This as well, not reliable because the current, uh, the, these days mobile, mobile phones got a very low, uh, sound output.
+ It's effectively to protect our ears.
+ So the next thing was why not to use just a Bluetooth device.
+ That one is a two dollars Bluetooth module.
+ What you can buy in China, for example.
+ Uh, so I can load directly from my mobile, uh, using, uh, up.
+ What is play.
+ The ZX probably the name.
+ When you have the whole library of the ZX spectrum, different, uh, things, you can effectively tap a couple of the things and you can load up as using the, uh, a tape recorder.
+ And of course you can use your own files.
+ Uh, in this days, everybody's got a smartphone.
+ So there is no, no issues.
+ This additional small thing.
+ Okay.
+ Ay chips, they've got as well, the additional ports.
+ So that one, uh, it's still in the prototyping.
+ I would like to make kind of the USB connector directly to the PC.
+ So that one will be acting as a serial, a universal adapter.
+ That one will be converted to the USB connect directly to the PC because there is a few, uh, pieces of the software which can be, uh, used to load the, or exchange the information between the Timex or the Sinclair, uh, on the spectrums to, with the PC.
+ Uh, okay, fine.
+ So, so that one is the clone.
+ So you can see SCLD is already there.
+ I have another board.
+ What is another experimental board?
+ So it's, there's plenty of the wires.
+ As you can see, it's, that one is a fully working Timex.
+ Used to be fully working Timex 40, 2048 with a faulty SCLD.
+ So this SCLD replacement is effective working as well in the real Timex machine.
+ It's not just made for, uh, my clone as was made effectively for the Timex.
+ Uh, the whole difficulties with the designing of SCLD, I show on the one strip board is the size of the chip.
+ The case is, um, enclosed in PLCC 68.
+ In the Timex board, there is no socket typically.
+ Everything is soldered directly to, to the board.
+ Of course, if you take out the, um, faulty chip, you can fit the socket there quite nicely.
+ So brilliant.
+ However, it's not the best case.
+ And, uh, enclosure for any logic to be replicated these days.
+ It's not like we're using the, uh, through whole components.
+ It's quite easy to put the pin headers and do something with that one.
+ Really, there is nothing what we can attach to.
+ And the soldering to any Timex board is a nightmare.
+ If you're not careful with the heat gun or the soldering guy on, you are rolling all the tracks quite easily.
+ So on this board is already, as you can see, numbers of the tracks are broken already.
+ So what Mark did, Mark sent me, he did the whole implementation is in CPLT in the Xilinx type, uh, using 144 macro cells.
+ However, he struggled with the space there.
+ And he designed something what is effectively the size, what can fit quite nicely there.
+ That one is already, uh, redesigned using the Intel, the CPLDs.
+ However, we need to remember the SCLD or ULAs.
+ They are not purely digital one.
+ There is as well, the section, which is, uh, analog one, like a tape inputs, like the video outputs, like the, um, uh,
+ uh, tape output as well, because it's generating as well, the sound.
+ And SCLD can't do this.
+ So, and these days as well, very difficult to buy SCLDs, which can handle the five volts logic,
+ because everybody going down, uh, with them trying to make the chip smaller, more efficient.
+ So even these days, 1.2 volts is maximum with tolerance up to three, two point, 3.3 volts.
+ So the selection is not easy.
+ And as well, the chips are not available so easily.
+ And these days, uh, two years later, buying any of these chips is like, uh, six months lead time.
+ And the cost is over, uh, uh, recently I've checked in one of the decent reseller about $60 per chip.
+ So it's just for CPLD.
+ What is the rest?
+ So it's a, this board was, I can show you.
+ So everything was hidden underneath.
+ So all the additional bits and bobs, they are underneath.
+ And if we compare, they're exactly the same size.
+ If you possibly, if you use a brutal brute force properly, you can fit inside, but it's not the whole purpose of using it.
+ They should be replaceable in the future because we don't know what happens in a couple of years.
+ We don't know.
+ We want to just a replacement.
+ So what I started of doing, I started doing a slightly larger board.
+ So I have another.
+ So that one is, uh, as you can see, it's development board.
+ Still, it's a space for if someone who got the original one, because the boat was designed as a direct replacement.
+ So if someone got the boat, what is in very poor condition due to, for example, unlucky, likely replacement of the video RAM on the upper RAM, or there was a massive fault in the supply section, or there was something wrong with the video section.
+ To make even, I left the number reference of the components, the same as in original Timex computer 2048.
+ So someone can salvage as much, much as practically possible from the original board and put exactly for the same places when they can find it there.
+ I built, uh, two of those using original chips, and I know they are working as about five in the world currently working.
+ However, how to make it replaceable.
+ So I made that whole connections on the side.
+ What can be pin headers?
+ That one is one of the early prototypes and they can fit quite easily.
+ And you can take it out because numbers of the times when I, uh, did something with them, it was taking or even living here, reprogramming, doing again, uh, fault checking.
+ Probably there were about three or four different designs of the boards.
+ That one is as well.
+ You can see it's a number still of the mistake that was there.
+ So finally we, I end up with something like this.
+ And of course, always you can cut off the wings using the very dense, uh, pin headers.
+ What they are the holes on the round.
+ They are still can be soldered to the original board if it needed.
+ But to be honest, it's a pain in the back to do so.
+ I did this twice.
+ And I said, no, I'm not doing this anymore.
+ Of course, if someone wants, yes, can do such.
+ And of course I changed the sum of the components layout underneath.
+ So it's much smaller than the more dense.
+ So the latest board, what I have, even I went slightly farther.
+ So, because there can be standard pin headers with 0.1, 100 mil spacing.
+ There is as well the space for the pin headers for the 50 mils.
+ And as well if someone wants to steal the PLC, uh, socket.
+ The whole board was done as a project generally.
+ I don't like this word.
+ That's my hobby.
+ And as well around 2021.
+ The same year the Polish community of the Spectrum users celebrate 10 years of the, uh, of the existence.
+ And as well the forum.
+ Name was taken as well from one of the demos.
+ What was made by the Polish group around the 30th anniversary of the Timex 2048.
+ I spoke with the graphic designer.
+ So as well, I can use it on the board as the, the logo.
+ So it's as well, the name is Timmy.
+ And I've been thinking even to modify this board to having the full 128K run.
+ However, to leave the compatibility with the older chip is not the easiest one.
+ Uh, there is a space.
+ I have a few ideas how to do.
+ So, uh, I spoke with the guy who did in the past, you know, in the nineties.
+ What he redesigned some logic around the original SCLD.
+ I've got the full compatibility with, uh, Spectrum 128K Toastrack.
+ However, that one is not going as expected because some information probably is lost.
+ Still, uh, this pin header, it's, sorry.
+ It's quite universal.
+ It's as well described.
+ So there are four, uh, digital line from the PSG chip.
+ I taken away there.
+ There is a power supply.
+ So there could be connection of anything.
+ I've been thinking now about wifi because as well, there are a few, uh, projects associated with Spectrum using ESP12, uh, to make a small board and try to use it with the, as well.
+ There's some of the wifi features.
+ As I said, that one is only the pal encoder is only one SMD components on the board.
+ The rest I've been trying, even those sub boards got the space for the pin headers for the easy attaching and taking this away.
+ So I think that one is very short.
+ That is really, really cool.
+ That is.
+ I mean, that's just amazing what you've done there.
+ Uh, I have a, a question.
+ Yes.
+ Hi.
+ Uh, you add more extra RAM size.
+ Really, really appreciate your work.
+ It's really amazing.
+ Uh, it's difficult because I, in my case, I live in Argentina.
+ We maybe have the same problems like you with the respective documentation.
+ It's not easy to found.
+ And I understand you perfectly to, to do this.
+ Okay.
+ To do this job.
+ Um, my question is the port FF on the 2048.
+ I, I have one of that machine.
+ Uh, is used by the logic because the extent, the, the external, uh, extended resolution mode.
+ Uh, is using for the lower bits of the port FF.
+ I don't know how you use, uh, the empty bits to address the, the, the two bits upper direction in the memory using this port.
+ Uh, yes.
+ There was the whole article article in one of the Polish magazines in the end of the eighties.
+ Uh, to be honest, I don't remember the details.
+ Uh, when I did the design, but there is, uh, one comment, uh, first of all, to switch the, the whole chunk of the fair 32 kilobytes in the upper run.
+ You need to lower the ramp top, uh, to be on the edge, uh, of this, uh, video run.
+ Uh, and later on, uh, sending the commands, uh, out to five, five, uh, semi colon 64.
+ If I'm correct.
+ It's already switching to the second chunk.
+ And later on, you can lift up the ramp top back.
+ So you have still, it's always the 48 K machines with switchable 32 case on the top.
+ And that's it.
+ Uh, yes, it's using the port FF and as well as CLD, you've got all the features.
+ It's not only because Timex computer 2048.
+ It's a ZX spectrum.
+ So with this additional, uh, graphic, uh, modes, nothing else is used.
+ So there is no, uh, requirements about the switching the port to a 244.
+ There is nothing related to the, uh, a Y chip.
+ However, still this as CLD, we've got this feature.
+ However, as a standard feature, this as CLD is working with PSG chip
+ on ZX, ZX spectrum one 20 AK ports.
+ So if you load up any game or any demo, which use just a standards, uh, spectrum ports,
+ for the generation of the sound, yes, it will be half on the outputs.
+ So it would be, uh, behave as a ZX spectrum with attach already the,
+ a Y chip on the edge connector.
+ This is the, the, the spectrum 120A made by Timex.
+ Because.
+ Yes, but there is, uh, there is as well the, those two, uh, features.
+ What are there?
+ I can switch it back to the full Timex compatibility.
+ There is one thing.
+ What.
+ Uh, Mark.
+ And as well, later in me slightly playing with the, even the HDL code.
+ Uh, due to the size of the SCLD.
+ Because the limitations as well, effectively the space.
+ Uh, that one shows better.
+ We can't fit anything larger than 100 pin QFP.
+ They are largest with 144, but however, they eating much more space and there is really no way to fit it.
+ So, uh, I, we couldn't generate the interrupts exactly how the Timex did.
+ Because the Timex timing, even the European one as slightly different to ZX spectrum.
+ Especially with the timing of generating, uh, interrupt interrupts.
+ Uh, there is about 16, uh, TACs, uh, CPU TACs difference.
+ But that one is not implemented in this chip.
+ Due to the limitation of the macro cells, what you, which are available.
+ Because it's not only the, uh, those.
+ And as well, how to assign the, all the pins externally and wire the outs.
+ So there was, there was, uh, we couldn't, we could fit them in.
+ However, whatever we need on this side, we're already on the chip on the dead side.
+ With the size of the board, this small board, bear in mind, is only two layer board.
+ It's not a fourth layer.
+ Yes.
+ No, great.
+ Really great work.
+ Uh, I have a really hardware-ish, uh, question.
+ If you, uh, gain access to the port FF or the port FE or any port that, uh, addressing inside the SCLD.
+ Or in your case, this, this chip.
+ Um, the three-step buffer, uh, is enabled or, or not?
+ Because when you try to, to access at the, at the video memory,
+ the SCLD put in three state or separate the C80 bus respect to the memory, the lower part of the memory.
+ And in the case that you gain access to the IO port at the same time,
+ you stop the clock like SCLD do.
+ Uh, the question is in the port that is not defined, you stop the clock or not?
+ In this, uh, address.
+ It's the same.
+ How the Sinclair, to be honest, this is a good question to Mark, not to me, because he's the whole architect.
+ But what I can tell you, yes, I know because, uh, using those buffers, it's a pain in the back.
+ When you want to do a few tricks, what you can do with ZX Spectrum.
+ You can't do this on the Timex.
+ So already it's, especially when the SCLD is talking to port FE, like, uh, reading something from the keyboard or trying to load the game.
+ To make the, for example, uh, making the external, uh, Bluetooth device.
+ I did this and I spent even a couple nights, uh, back trying to figure out why I can't load via the edge connector.
+ And the issue is generally because it's a buffer.
+ So when port FE is called by, uh, ROM and as well by the CPU, SCLD is taking the presence and as well the switching off the direction, how the, uh, data can flow.
+ And that's, uh, on the data bus.
+ The only way is generally take out the buffer.
+ I put the resistors there.
+ Yes, no, I know because, uh, it's, it's a hardware issue.
+ All the Timex has this.
+ It's not a problem.
+ It's a design.
+ It's how the design, the design is brilliant.
+ However, that one is making some of the hardware hard to work on the not modified Timex.
+ Right.
+ Correct.
+ Really, really good job.
+ Again, it's, it's amazing.
+ Thank you.
+ So, this, the, the, the 2048 is, is really sort of a, very much a mishmash of the spectrum and the, the Timex design.
+ I mean, because the, the, the, you know, the layout on the backside is, is very Spectrum-y with the power connector on the right-hand side, for instance.
+ Um, what?
+ Yeah.
+ Yeah.
+ I mean, it's, this is, what's the level of compatibility with the Spectrum with like the original 2048?
+ There are few, few things which can't work correctly.
+ Uh, however, it's, it was around 99%.
+ Okay.
+ Wow.
+ Yeah.
+ Because as I said, uh, generally those buffers, when, especially on the address bus, it's not an issue.
+ Generally on the data bus, there was a main issue.
+ Yeah.
+ If you remove them and they put just the resistors across, what is, there is a, typically there was a easy way to do so.
+ The rest, if they remove them, there will be 99.9.
+ Because ROM is exactly the same like Sinclair ROM, plus additional six bytes to reset at the beginning, the port to FE.
+ The reason why, because the original ULA from Sinclair got as well the input for the reset.
+ On that one, on SCLD, especially the Portuguese one, there is no input for reset because all the pins are used anywhere.
+ Anyway, so when you called install just a normal Spectrum ROM, you don't know in which graphic mode the machine can be, uh, boot up.
+ Oh, right.
+ So the first thing what the ROM is doing is, as far as I remember, disabling interrupts, going down to the memory checks.
+ When this memory check is done, it's automatically as well descending out to 550 and effectively resetting the, uh, FF port here.
+ Hmm.
+ And the, I'm curious about your, um, AY, uh, compatible chip there.
+ Can you talk a little bit about that?
+ That one is a file company.
+ You can buy them, uh, as well from the wind bond and you can find them from KCF.
+ I have, and I've read as well, Yamaha.
+ Okay.
+ All of them.
+ Yamaha is slightly different, but the oldest, they used to be in the flippers and, uh, um, arcade machines.
+ Yes.
+ Even they were made recently, about five years ago.
+ So you can buy the brand new ones from the fraction.
+ And effectively they are not fake ones.
+ What typically you can buy these days from China.
+ Wow.
+ Yes.
+ It's 80, it's a version 10.
+ It's a full port.
+ It's two port.
+ They're different.
+ We use in the 2068 single port.
+ Uh, use some signals.
+ For example, in the Timex use the IO address seven and IO address low for, for the joystick.
+ In this case, you have two ports.
+ You can add a printer or another peripheral for communication.
+ Yeah.
+ Just, it's, it's, it's a nice standard.
+ Like a general instrument, uh, do in the eighties.
+ And this machine.
+ So effectively those what I did.
+ This is like you have in the large time access.
+ What you can find is the same using the same iOS on this chip.
+ So even the software, what is written for, for Sinclair.
+ It works about it.
+ I haven't fully tested.
+ Yes.
+ This extension yet.
+ Hey, if you guys have questions, you want to raise your hand.
+ Just so I can see, because I can only see five folks at once.
+ I have no idea if anybody's just itching to ask Claudia.
+ And I'll show you one thing, especially another.
+ What I did, because as I said, the replacement of this SCLD is a pain in the back.
+ As well, I did the, the template, how to fit the kind of the pin headers SMD type.
+ I have them as well.
+ So first of all, if you want to fit this chip, what is on the, uh, pin headers.
+ Yes.
+ However, how to, uh, solder everything on the SMDs.
+ So it's really, really hard.
+ So I bought the numbers of the types of the, uh, 50 mules, the pin headers, uh, female and male.
+ And as well, try the different designs.
+ Even I redesigned the boards, the size of the board, moving something like the 50 mules to effectively fit the soldering guy on inside.
+ And that's what I made the special frame.
+ What you can use to effectively put the pin headers around and position, wherever you wish.
+ And that will solder from the inside.
+ Hmm.
+ Hey, Jeff.
+ I use it once.
+ We used it once.
+ I use it once and I said, well, someone asked how many of those were built.
+ Not many.
+ Yes.
+ The board itself, the design is available on the GitHub.
+ However, the issue is mainly with SCLD, because it's a license by Mark.
+ To be honest, I don't, I don't run any business to make those replacements.
+ I have some discussion.
+ I had some discussions with Mark, much appreciated his work.
+ I have some, I can do something, but generally as a replacement, someone asked me, I have a faulty one, what you can do for me.
+ It's not like I'm not doing this in the large scale to sell it.
+ Hmm.
+ Because it's not my work.
+ It's Mark work.
+ He is a license holder.
+ And I want to keep in that way.
+ Okay.
+ If someone wants to make those chips, yes, please speak with Mark.
+ I can be able to help with the PCB design, for example, if someone wants.
+ Okay.
+ Okay.
+ Okay.
+ Yeah.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ between the five volts world with the low voltage DTO.
+ - Yes, maybe in the next, I don't know, next step,
+ to create a new board with 3.3 voltage in the older board,
+ use no translation and use a PCA with 3.3
+ and only put a converter on the bus
+ to externally, peripherally, that's it.
+ It's easy to simplify the board design.
+ - Yes, but to be honest,
+ I was even thinking about fitting the buffers around,
+ but this board need to be changed
+ from two layers board to four layers board,
+ what already increasing the costs.
+ Well, there are a few ways to do so,
+ or forget about those and make one of the specs,
+ and super fold it and make it in the discrete chips,
+ like Harlequin, it's the design, it's design in the world.
+ I can show you, I can show you, one second, please.
+ - Yeah, don't forget guys, I mean, we need to,
+ the hierarchy that was, you know,
+ the Timex computer 2068 came out first, right?
+ And that was, you know, Portugal's re-imagining of the,
+ you know, the Timex Sinclair 2068.
+ So they did redo the SCLD, you know, it's unique to the 2068,
+ but the 2048 uses the same SCLD, right?
+ So it has the video modes, but it can't do bank switching.
+ You're not like the, you know, the Timex Sinclair 2068
+ envisioned it, right?
+ And of course it doesn't have, well, the original 2048 computer
+ didn't have the sound chip, right?
+ It was really meant to be a spectrum, you know,
+ a revisioning of the spectrum is what the 2048 was supposed to be.
+ Right?
+ But it still used the 2068 SCLD.
+ So, you know, what Claudius is doing here, you know,
+ obviously he's added the sound chip back in, right?
+ And, and added some extra functionality there with, you know,
+ the, you know, the Bluetooth and the, you know,
+ using that IO port that's on the sound chip to do something else.
+ Right?
+ Whereas on the Timex Sinclair 2068, you know,
+ that IO port is used for the two joystick ports, right?
+ That's how we get to read the joystick ports on the,
+ you know, the TS 2068.
+ So, and yeah, showing here is the Harlequin,
+ which is obviously everything done in discrete logic, right?
+ There's no ULA at all on the Harlequin.
+ Yes.
+ But you can compare now the size because it was done as well
+ to fit the Timex computer 2048.
+ The case, as you can see,
+ I was not able to fit it in the same size of the board.
+ Another inch, yeah.
+ And that one is makes already the issues with the fitting inside the original case.
+ Because those chips probably need to be soldered directly to the board.
+ Yes.
+ Yes.
+ And also the routing, the route is incredible to,
+ to connect all the pins in this, in this board is crazy.
+ And the solution for the FPCA is, is better, it's clear.
+ It's, it's a new design.
+ Yeah.
+ The only problem is if you think to work in 3.3 voltage, that's great.
+ Because the Harlequin is all, all the sign of the Timex or the, the spectrum, the original spectrum.
+ What else?
+ Hey guys.
+ Jeff?
+ Jeff, you had a question earlier?
+ Yeah.
+ Claudius, I just wanted to know who fabricates your blank main board and how much does it cost?
+ So the boards are made in China these days.
+ Everybody's making in China.
+ So you can find a few fabrication facilities.
+ So the cost of this empty board, I don't remember now because this board I just made about one and a half year ago, the last batch.
+ But let's say the board itself is about $20.
+ Plus of course the, that one includes the shipment, but on top of it is as well the import duties, all the custom duties, what I need to pay in the UK.
+ Of course you can make it much cheaper.
+ You can make it as well, the shipment much cheaper, but I don't want to wait another six or eight weeks.
+ I prefer to have something, let's say in two weeks time.
+ So I'm paying a premium for the HR delivery.
+ And that's a two layer board you're looking at right there, right?
+ Yes.
+ Okay.
+ So there is American one.
+ The American PCB make, you know, OSH Park, right?
+ OSH Park.
+ They, they, they're here in the US.
+ So, you know, if you could get the Gerbers and all that kind of stuff, they may be able to make it.
+ Uh, I mean, it's no big deal that jail see PCB or, or even PCB way makes it.
+ But, um, you know, if you wanted to get something here in America, uh, you know, they certainly.
+ Yeah.
+ My experience both professionally and with hobby is that us PCB makers are almost an order of magnitude more expensive than China.
+ Yeah.
+ OSH Park's not too bad.
+ You know, check them out.
+ I mean, I, I haven't, I've used them for a couple of things, but, uh, yeah, my default is generally like, um, actually JLC PCB.
+ So, uh, Adam, you have a question?
+ Uh, yeah.
+ Uh, can you hear me?
+ Yes.
+ Yeah.
+ Claudius.
+ So I was, um, looking at your, uh, Harlequin.
+ Uh, now that's a different Harlequin.
+ So it's, it's like a combination between your Timmy board and the Harlequin board.
+ Is that kind of what that is?
+ Uh, that one is a design of the Harlequin.
+ What, uh, Don super for did, uh, effectively he designed as well, the timex in the Harlequin in this size of the board.
+ What can fit it is, uh, that expect room case.
+ I have a board from Don and I look, I spoke with him.
+ So I recreated this as well, which cannot be fitted in the original timex case.
+ Of course, probably the timex computer 2048 would be the better, uh, uh, place because the board is much larger,
+ but as well, the cost would be much more larger.
+ That one is just a prototype.
+ It was tested.
+ I found a few issues with the, I did the layout wrongly and as well, a few connections wrongly.
+ So that one is still in under development.
+ Uh, but the generally, yes, it's a Harlequin with having the timex modes.
+ Thank you.
+ Interesting.
+ Interesting.
+ But of course, there is nothing related to the MMU.
+ So it's just the graphics are embedded because if you would like to additional things, probably another row of the.
+ And, uh, this great logic will be needed down there.
+ Yeah.
+ That makes sense.
+ Yeah.
+ And the other thing too, you know, like, uh, going to 3.3 volts or even lower logic, you know, I don't know if there's any Z80 equivalents out there that run at that.
+ And also, you know, if you have the sound chip, I don't think, is there a sound chip that does the AY, you know, the 8910 that's a 3.3 volt part.
+ You know, there's, there's, there's sections, I think in there that you, you can't really get a lower voltage replacement for.
+ Right.
+ And so that would really kind of, you know, you don't want to have level shifters for all of that stuff.
+ Well, Carl, the, the FPG I am working with has the memory and enough logic resources so that if you wanted to have a 3.3 volt bus, you could basically put it all in one chip.
+ AY video, the whole smash.
+ Right, right, right.
+ Possibly you can use just, uh, ESP12 and you can put the whole Timex in the one chip, what was already VGA output, everything.
+ But, uh, that one is a kind of the hobby.
+ And it should be from the components, what we can afford, what we can buy with no special skill for the programming.
+ Uh, look what happens with ZX Spectrum next.
+ Now they're changing FPGA because the previous, uh, Spartan 6 is not available or the lead time is nearly two years.
+ Every who's making on the FPGAs.
+ Uh, I work for international company and we have facing issues with the availability of FPGAs.
+ What we use in our, uh, products.
+ So I think FPGA is brilliant.
+ However, for the normal user, if someone costs, uh, let's say the FPGA cost a year ago, about $10 or $20.
+ Now costs $100.
+ Um, yeah.
+ Uh, the thing is, if you look at, uh, eFenix, they're a Chinese FPGA manufacturer and they're actually the ones I'm using now.
+ And you can actually get the things at a reasonable price.
+ Um, yes, but you know, uh, I looking from as well, my professional world, we have some issues with the Chinese makers generally.
+ Oh yeah.
+ I, um, my professional work was with primarily Altera and some Xilinx and you're right.
+ I mean, you really want to go with a company you can trust.
+ So, Claudius, thank you so much.
+ Oh, Marcel's got a question.
+ You're gonna have to unmute yourself, Marcel.
+ Yeah.
+ Uh, first of all, uh, first meeting.
+ Hi guys from, uh, Montreal.
+ Cool.
+ Um, I'm pretty new around here.
+ And, uh, I'd like to know your opinion on the, uh, on the Alec one, because, uh, I was thinking of getting one, uh, to play with.
+ I already have a 2068 and a few, uh, that excited one.
+ And, uh, uh, I wasn't the verb of maybe getting their kit or the full built in and, uh, try it out in, in Canada.
+ So, uh, anyone that could give me some hints, uh, in there.
+ Does anybody else here own a Harlequin?
+ I'm sorry.
+ Not a Harlequin.
+ You said a Harlequin or a, uh.
+ Yeah.
+ He wants a, he wants a full discreet logic, uh, replacement, right?
+ Yeah.
+ So, um, Marcel, I've built, well, I've built three.
+ One was successful.
+ The other two are with Joe.
+ Um, and it uses the same, uh, analog to digital, uh, chip that, that Claudius is using on his design.
+ The 8724, uh, the color was a little overdriven, but I don't know if that's a spectrum thing or if that's a Harlequin thing.
+ Um, and it's, uh, you can get, you know, like the case and the keyboard and all the other jazz from ZX Renew, I believe.
+ Um, but if I'm wrong, I'll put the correct link in the, in the meeting notes.
+ Um, yeah, it's cool.
+ It's cool, but you know, it's not a 2068 and mine is sitting in the drawer.
+ So yeah, the big thing is too, is, you know, Claudius, that's his Harlequin is for the 2048 case.
+ Yeah.
+ Right.
+ Most of the Harlequins are for the, the original, you know, rubber key, uh, you know, the 16 K 48 K case.
+ So just keep that in mind.
+ Hey, Gustavo.
+ All right.
+ Yeah.
+ No, the question is, is the following that you have a plan to, to do a board to put inside the 2068.
+ The, the, the, the, the, the big brother machine or should only stop the design on the 2048.
+ Well, it's a good question.
+ Uh, uh, the size of the board is started.
+ Uh, it's a bit putting me off because the board, as you know, it's a massive board.
+ It's like a double of this size.
+ Um, I have five workings, uh, Portuguese 2068.
+ Even one, what was made in Poland is when you pull it one and they are working.
+ So currently I can't see need for those.
+ Yes.
+ I can do the design, but there was not on my horizon because typically, uh, my heart was with the small, the smallest time.
+ It's available.
+ Hey, Jeff.
+ Okay.
+ Yes.
+ Yes.
+ But yes.
+ The, the question is in America, we have many, many users for the original Timex computer.
+ Maybe we, we have the defective on the main board.
+ We replace all the board and continue with the machine working, except that it's not made by Timex.
+ It's made by you.
+ Uh, well, however, by mind you have a different SCLD.
+ Yes.
+ Because Timex 2000, TS 2000 and TS 2068 PAL, they are different.
+ It means they need to be redone.
+ In fact, not the, uh, CPLD itself, but the older interfacing around, and they could be even more difficult because we need to, uh, RGB is that one thing, but the older will be maybe a changing slightly.
+ There is, uh, I haven't thought about those, but the generally for me, Timex Sinclair 2068.
+ Yes.
+ A brilliant machine.
+ I have one in a very good condition, but it's like for your, for your side of the, of the pond.
+ I think, Oh, whatever they do in the Europe is a different.
+ We have it, but we stick with the American version for me.
+ It's interesting.
+ I have it.
+ I use it once or twice, but the generally it's not the machine.
+ What my heart is with.
+ If someone wants to make the redesign, the PCB, uh, David, uh, got more ready.
+ Already my email address.
+ If someone support.
+ Yes.
+ Uh, as far as I can, I could support.
+ Oh, yes.
+ But the, yes, I know what the Timex, the original, the NTSC version has a RGB.
+ Right.
+ That's what he was just saying.
+ Yeah.
+ There's some other issues that are, uh, you know, make it a bit, bit more.
+ Well, the, yeah, the North American 2068 had both.
+ Right.
+ It has RGB and it has YUV.
+ Yes.
+ But in the reality, how many users use these signals on the, on the bus?
+ The RGB or the, well, a lot of folks used it back in the day.
+ They, you know, would hook up monitors.
+ Um, yeah, the YUV outputs are only internal.
+ They, they don't come out.
+ Uh, they're, they're, they're not externally accessible.
+ So.
+ I want to give Jeff a chance.
+ Jeff K.
+ Yeah.
+ Real quickly.
+ You're talking about the USB support, Wi-Fi and Bluetooth, but the plus 15 and minus 15
+ were removed.
+ So there were never any plans to include a RS two 32 interface.
+ Then we're talking to other eighties computers that era.
+ Uh, there was no, because as you said, there is a way moving away of the plus minus 15, because
+ you can use the max two, five, three, uh, two, three, two, uh, cheap.
+ What effectively can work with plus five and you can quite easily generate minus five.
+ So it can make a swing slightly different.
+ Uh, however, there are the numbers of already the modules, what you can buy in China, for example,
+ with those chips, and you can stick directly to the, uh, a Y chip to the iOS there.
+ So the few projects are already on the internet.
+ They are published.
+ So it's really not the way what I wanted.
+ I wanted to simplify because this day is going to RS two free two.
+ Anyway, we end up with the translation to the USB.
+ Okay.
+ Hey, Jeff.
+ Jeff.
+ Are you familiar with the 2050 modem?
+ The time X from that.
+ Um, when you published the ROM disassembly, that other book, I think it kind of mentioned
+ the 2050 and I wasn't aware of it before I saw that other book that you published.
+ So, so time X, um, contracted with this company called Westridge to have to build a modem.
+ Right.
+ And it has an Intel 8251, which is a, a USR chip in it.
+ Right.
+ And, um, time X, time X went out of business or left, uh, before they can actually ship
+ any of these things.
+ And Westridge ended up being bought by anchor automation.
+ The other modem, you know, one of the other modem companies in the eighties.
+ And somehow these things ended up in, in, you know, the hands of folks like Stuart at zebra
+ and, uh, sunset electronics and all kinds of places.
+ People could, you know, people ended up getting to 2050 modems and using them.
+ But then they were also theoretically defective 2050s that a bunch of folks got and turned into
+ RS two 32 ports because, you know, it's 90% there.
+ Um, you know, and, uh, the, the voltage conversion, I think was done at, at, at, on that device.
+ Not, not within the computer itself.
+ No, I appreciate that.
+ Like say it's a very cool project.
+ It's very neat.
+ So I appreciate this.
+ Yeah.
+ Yeah.
+ Thank you, Claudius.
+ Does anybody else have questions for Claudius or would you like to chat about other things?
+ Oh, there's Ada.
+ Yes.
+ Ada.
+ Lay it on us.
+ You're gonna have to unmute.
+ Thank you.
+ Hi, Claudius.
+ Nice work.
+ Can, can you, or do you have any intention to put HDMI video capability on that board and
+ removing non HDMI video parts?
+ I know what you're coming from.
+ Uh, no, the reason why, because HDMI is licensed.
+ Uh, yes, you can build something.
+ However, if you want to resell it, you can do only one, uh, device per, uh, buyer.
+ If you want to avoid any licenses.
+ So everybody's doing slightly differently.
+ Like David, you did the kind of the, uh, uh, RGB converted to Ziga cable.
+ And later on using external HDMI device effectively being license free from HDMI.
+ Yes.
+ And to be honest, HDMI is quite modern.
+ It's not back to the, what we are talking about eight bit computers.
+ And as well, there are few projects what can be attached directly to the expansion board.
+ Uh, like, uh, TK PI from Victor Trucco.
+ And as well, what you're using, you're using raspberry PI effectively in the whole raspberry PI.
+ You can fit probably tensile X spectrum and time access together.
+ Yeah.
+ True.
+ So as far as these days composite output is still available in the many of the, even the modern TVs.
+ And RGBs sometimes they are available and the rest just a converter to someone use externally.
+ I think is the, the, the way what the kind of the retro computing still can be used.
+ Thank you.
+ And kind of getting back to Gustavo's, you know, making a board to fit into the 2068 case.
+ I mean, your pal, or I guess Mark's, is it Mark to develop it?
+ Anyway, whoever developed that, that SCLD chip, that's basically the 2068 SCLD chip.
+ Correct.
+ From the, from the Portugal version.
+ So it could be put into a, you know, a PCB that would fit into the 2068 case.
+ But like I said, it's somebody would have to, you know, do the development on it and get it to, you know, I don't know how much such a big board would cost.
+ I mean, even a bare board.
+ I mean, it probably could be simplified quite a bit in, in modern terms because, you know,
+ there's a, there's a lot of discrete components right on the 2068 port.
+ A lot of resistors, capacitors, things like that on there that we may be able to, to simplify, but, but I don't see why it wouldn't be possible to do that.
+ Obviously it's the same as CLD is used in the Portugal 2068, which has pretty much all the capabilities, right.
+ Right.
+ That the American version has the cartridge port, the joystick ports, the sound chip.
+ Unfortunately, Joe, a cartridge port is different.
+ Oh, is it on the 20, on the TC 2068, the cartridge, the cartridge ports, we know it's physically.
+ No, it's not, it's not only the physically as well, the few signals which you have available there.
+ They are not available in the European version, in the Portuguese version.
+ Hmm.
+ And as well, they are few swap over and the meaning is slightly different.
+ We're talking about one or two, uh, connectors there.
+ I know because I designed a few cards for Timex, like that one, what you have already the, uh, a pro, uh, rom for, from ZX Spectrum.
+ You have, uh, a white chip, you have a camstone joystick and you have audio output.
+ And that one works only with the Portuguese one.
+ Hmm.
+ So they are differences.
+ Unfortunately, they are not like for like.
+ Interesting.
+ Okay.
+ So Mark's SCLD is not a direct replacement for the 2068 then?
+ No.
+ Is what you're saying?
+ No, no.
+ It's not for American one.
+ It's for the European one.
+ To make the European one will be probably for me the first step because I can salvage something or strip the board.
+ Uh, because I have a few machines.
+ So Claudius, I'm curious about your, your cartridge.
+ And do you, do you have any documentation about the 2068s or the TC 2068s joystick port, uh, cartridge port?
+ Uh, yes.
+ There is a schematic available on the one of the Polish website.
+ Okay.
+ It's unfortunately scammed one.
+ Okay.
+ With a few markups.
+ If I can share the screen.
+ Let's make, if I show you the kind of the documentation, what we are dealing with in the Europe.
+ So you'd be a bit surprised.
+ Well, the reason I asked is I know that, um, I think Stuart bought, um, TC 2068, uh, Spectrum cartridges and shaved off the top because there's a physical, a physical, uh, size difference.
+ And sold those.
+ And they, they worked apparently for us.
+ I don't think he made any changes to the, to the, you know, what the connector or anything.
+ Uh, no, the, the, the, the, the small differences is, is more, uh, higher.
+ The, the cartridge for the Portuguese version.
+ Uh, I don't remember if the IO or Q or one of the signal was removed.
+ Oh, uh, because I'd use the chip select ROM to replace the, the ROM replacement.
+ Okay.
+ I don't know.
+ One of the, the similar different.
+ I will show you the, if the computer allows me.
+ I don't know if you can see my screen now.
+ Yes.
+ Yes.
+ I, we see your screen.
+ So that one is, uh, uh, schematic diagram for the Timex computer 2068, the Portuguese one.
+ Claudius, we're seeing your file, uh, finder, not, um, not an actual file.
+ Oh, well, why it's not showing it's on the correct screen.
+ Did you show your desktop?
+ Which one is showing?
+ Can you share?
+ Does not happen in the Timex machine.
+ There we go.
+ Now we got a schematic.
+ So you have the, uh, spectrum bus, what they call it in the Timex machine.
+ So effectively, whatever you have on the middle section, except two, uh, two connectors on the
+ side.
+ And as well, the free connectors on the back, six connectors on the back, the middle is compatible
+ with the ZX spectrum.
+ So anything what was related and specific for Timex were thrown away like X-ROM and, uh, uh,
+ bank enabled signal on the side.
+ And as well, the RGB's bright and the C-Sync is on the other side.
+ Mm-hmm.
+ This one is what you have.
+ The difference is definitely.
+ It's that, uh, rom, uh, CS and mem this, what you don't have.
+ Nope.
+ That's right.
+ And there is something else in the other position.
+ I don't remember now, but I went through this.
+ Uh, that one is as well.
+ The schematic with my markup.
+ So you can see when I did some, uh, trace checking, as you can say, it's the quality,
+ what we typically having.
+ Yeah.
+ Yeah.
+ That one is brilliant, but I show you the other one.
+ Uh, when we really struggle to have anything visible.
+ Hmm.
+ That one is a Timex, the Timex computer 2048, the scan of the original documentation.
+ Hmm.
+ Um, Claudius, I have a question, uh, regarding the machine selling in, in, in Europe.
+ Um, one of the models I have, uh, inside a new chip is a 8255.
+ Uh, uh, uh, maybe I use a Centronic port.
+ Uh, I don't know if it was in Poland or in what country.
+ Remove one joystick port, uh, not a parallel port there.
+ Uh, yes.
+ Uh, yes.
+ Uh, it was machine what effectively shared.
+ Uh, it was Polish, a joint venture company.
+ The end of the eighties, beginning of nineties.
+ Uh, uh, uh, was called Unipol Brit.
+ So it was United States, Poland and Britain.
+ Uh, it was the joint venture company.
+ They bought the numbers of the PCBs and the cases from Timex Portugal.
+ In the exchange, we trade the monitors for the Timex.
+ Uh, and those machines used to have the removed, uh, one, uh, port on the right-hand side.
+ And they installed, uh, the, as you said, the kind of the Centronic sports, the equivalent using the 8255, uh, chip.
+ Yeah.
+ And it was quite nasty board, uh, underneath.
+ I have this machine.
+ Oh, okay.
+ Right.
+ The question is the following because I never resolved at this point.
+ Uh, the handle of this port are integrated on the operating system or just only use as a program.
+ Unipol Brit machine.
+ We've got modified ROM.
+ Oh, okay.
+ Uh, I not sure.
+ Not sure if I have a manual for those.
+ Uh, however, documentation is not available.
+ So we did a number of the things, uh, in the Polish forum.
+ Uh, recently, even we recreated the schematic of the Timex FDD 3000.
+ The large, uh, large board when you have two Motorola chip.
+ The case as well from the stance, we draw it completely.
+ Uh, so.
+ Okay.
+ Okay.
+ The interface for the FDD.
+ Use the Motorola chip.
+ I was created in Poland.
+ No, no, no, no.
+ It was created by in Timex.
+ However, we redraw the schematics because there is no documentation available.
+ To be honest, uh, whatever Timex did.
+ There was a deal between the Portuguese government and the British government.
+ Uh, that.
+ Uh, that it was in the time when the Alan Sugar bought Sinclair.
+ Effectively, all the assets from R and the Timex Portugal went to Sinclair's and the Timex
+ stop making the boards and as well, all the computers, even for the Sinclair and themselves.
+ It was about 1987, 1988.
+ There was a government level done deal.
+ And after those, all the factories were shut down.
+ All the documentations were, were hand over to Sinclair.
+ And these days the, we don't know if it was scanned or digital, uh, digitalized anyway, and probably
+ in the, in the, some archives.
+ So whatever we have, we have from the different people, what can find in the lofts.
+ And that reminds mainly the Timex, uh, R and D department, probably this person.
+ So quite mature age or possibly they are not available anymore.
+ Even the contacts with them.
+ Claudius.
+ I want to thank you.
+ Gustavo, hang on just a sec.
+ Um, so Claudius, thank you so much for joining us and talking about your project.
+ It sounds like we should have another meeting.
+ We should have you back another time to talk about the Unipoll.
+ Brett, um, Ryan wants to know if there's a website for your project.
+ So can you drop the URL for your GitHub in the chat for everybody?
+ And we'll, that'll get preserved on the meeting notes.
+ I want to make sure that we have time for other folks to talk about their projects.
+ I'm particularly curious because we haven't heard from Jeff in a long time about his project.
+ Um, both the Jeff's actually.
+ Okay.
+ Thank you.
+ Thank you for all the responses.
+ Hey, Jeff Burrell.
+ Can I put you on the spot?
+ Um, sure.
+ Well, you, I mean, you've got that, that 2060 behind you with that fascinating looking circuit board.
+ At least tell us.
+ Um, I've been working away at it as time allows.
+ Um, I got sidetracked on, um, uh, writing a Python program to convert, um, to convert, uh, tap files to an audio format that I can spool out and load into my 2068.
+ So as soon as I get, I, it got to be a real pain trying to transfer software between my PC and my 2068.
+ So I just decided to bite the bullet and write a utility for that.
+ And so how are you planning on playing those audio files into the 2068?
+ Um, they go out of, I bought a, uh, a small USB, um, audio device.
+ So I have that plugged into my hub and it, um, I'm right now I'm using audacity to just spool it out.
+ Okay.
+ I needed, I needed to get a audio amplifier, um, as I forget who mentioned it, but the output of most PCs just doesn't give you enough oomph.
+ So.
+ Mm-hmm.
+ Very cool.
+ Very cool.
+ And, you know, just for the sake of, of, of catching everybody else up, who's not seen prior meetings.
+ Can you tell us the bigger picture of what you're doing?
+ Oh, yeah.
+ Uh, I'm designing an FPGA that, uh, will do two things.
+ First thing is it will, um, provide better quality, uh, video for the 2068.
+ That part is working.
+ It's locked down.
+ It's done.
+ So right now it has the standard 26, all the standard 2068 modes.
+ It has ULA plus capability.
+ I've also included a, um, um, a knockoff of Grant Searle's terminal program.
+ So that there's an 80 column, uh, display.
+ So, uh, when it comes time to do CPM, that'll be there.
+ And there's also, um, uh, VDP 99, 18 core in there that just, that, uh, I know works.
+ Um, and, uh, it's just sort of sitting around.
+ Then there's also an interface to a Raspberry Pi Pico.
+ And I've been working on the software so that it can download.
+ Um, it can download software from your PC via a USB serial port.
+ And there's also a port, uh, available for connection to a, uh, SD card to allow you to, um, load programs from the SD card as well.
+ Wow.
+ Wow.
+ And, and you'll have that ready next week.
+ Yeah.
+ I'm just wondering if there's, if there's any, uh, reason to, uh, just go ahead and release the video upgrades to the 2068 and, uh, essentially leave all this file stuff for, uh, when it gets done.
+ Um, well, you know, speaking for the people who have, you know, asked for such things for a long time, I would say yes.
+ Um, there's a lot of folks who, you know, really just want that better video and they're really, you know, everybody's frustrated by the, by the poor video quality of the, the 2068.
+ Okay.
+ I mean, that's, that's something I could, I could put on its own printed circuit board and, and release as a, uh, uh, as an option.
+ I think folks would love that.
+ I absolutely love that.
+ Hey, Adam.
+ Yeah.
+ How's it going?
+ Uh, Jeff, so I have a question for you.
+ So, uh, are you going to plan to, uh, support dot P files like the back bit cart does because the back bit cart just loads from dot P files.
+ So they, excuse me.
+ Oh, excuse me.
+ So they load basically instantly rather than having to deal with, uh, dot tap files or TZX.
+ Well, the, uh, dot, uh, well, I'd, I'd use dot tap files because, um, frankly, uh, for either the PC or the Raspberry Pi, you know, dealing with those is trivial.
+ It's, it's almost as fast as using any native format.
+ I'd have to look at the dot P files.
+ That would be an option.
+ Do you really use dot P for the 26, eight.
+ I thought these are primarily for the 81.
+ That's what I thought too.
+ Oh, you know, excuse me.
+ I've been using that 1000 for the last couple of days and well, sorry, it is that it is.
+ Yeah.
+ You're right.
+ And, and Jeff's upgrade.
+ Yeah.
+ The next step he'll make is it, it'll come make it available for the, for the 1000.
+ Right.
+ Jeff.
+ What the video.
+ Yeah.
+ Um, that's the thing is that the board is, the board is basically standalone.
+ It, it snoops the bus.
+ Um, and so it's possible that the 2060 or that the 1000 could get upgraded video.
+ Yeah.
+ Well, you mentioned that you have the, the TI 99, 18, um, core or whatever in there.
+ And that reminds me that, um, John Oliver and Fred knack Bauer, uh, designed an expansion for the 1000.
+ It was a two board, uh, thing.
+ Um, one board that had the 99, 18 and the other one, I think had some, um, some EPROMs on it.
+ Um, to let the, the 1000 use the 99, 18 natively.
+ And so like part of the, what they did was rewrite the, the 1000s EPROM to talk to the 99, 18, just for the video portion, which sped stuff up too.
+ Because, you know, the ZA, ZA is no longer generating video.
+ Uh, yeah.
+ I wouldn't want to promise anything except to say, well, no, except to say that since the 2068 bus is a superset of the 1000 bus, um, it would just require a little bit of modification to the video, uh, interface from the bus to deal with that.
+ Yeah.
+ Yeah.
+ Very cool.
+ Cool.
+ Thank you, Jeff.
+ I decided to put something other than the back end of my sunroom up.
+ Well, and, and Keith, Keith has his, uh, his 2068 for his background.
+ Um, with his, you know, his little auric keyboard and his and deck, uh, and deck disc drives.
+ Uh, actually, while I'm, while I'm sitting here, everybody's been talking about a replacement board for the 2068.
+ The really big issue there is the 3.3 volt, um, buses for FPGAs.
+ And so, you know, the real question there is that for the 2068, um, it wouldn't be hard to put the necessary bus buffers, um, on the output to allow five volt operation.
+ The real issue there is that there are some subtleties in dealing with, um, dealing with, uh, things like bus request and bus grant for the, the Z80 that makes that a little bit tricky to do.
+ But then the question is, um, you know, what's the, what would be the, I hate to use the term market, but what would be the market for a replacement board for 2068?
+ Well, I don't think, I don't think there's a big market in the United States, right? For the Timex Sinclair 2068, but I think there's a market for it in Portugal.
+ I think they made a crap ton of Timex computer 2068.
+ So, um, hey, Claudius, you have your hand up.
+ Well, uh, bear in mind that these days we have a plenty of this FPGA implementations and emulators even.
+ However, I haven't not, I noticed that implementation, what they have of any Timex is not really the right one.
+ Even if the, uh, ZX Spectrum next, the implementation, what is there is effectively adding just the, um, additional graphic modes.
+ They forget completely about MMU, different ports, what are used, even the differences with the generation of the interrupt.
+ Yep.
+ As a next owner, I'm not, I'm not happy about that, but that's okay.
+ So, yes, there is a niche, but like the recreating a board, what we discussed in my presentation.
+ Effectively, it's a cost because to be honest, I made four different boards before I was happy with the design.
+ Even if you make them in China, you need to have a deep pocket.
+ Mm-hmm.
+ Of course, if someone is, will be like, they can offset some money because we've got a running business of, with electronics and doing the spare time, brilliant.
+ But for example, I can't afford this.
+ Even if I would like to do so, I can draw the board, but really spending another $100 on the board, what will go to the skip in a week?
+ Three times?
+ It's already $300 spent.
+ Yeah.
+ Yeah.
+ I've been there, done that, got a lot of t-shirts.
+ Uh-huh.
+ Hey, Ada.
+ You're gonna have to unmute, Ada.
+ Thank you.
+ I'm thinking about money.
+ Since there are still these old Timex-Sinclair crazy folks, can we create a fund to encourage all these developers?
+ And if they come up with a product, more power to them.
+ If they don't come up with the product, so we burned individually $100 here, $200 there.
+ But if we could create a fund, I think we could really encourage even the young people to develop stuff.
+ That's it.
+ Yeah.
+ Yeah.
+ Or, as you know, Claudia says, you know, fund it out of your very deep or not so deep pockets.
+ Yeah.
+ You know, the big thing, you know, as far as a board replacement is concerned for the 2068 is, you know, what's really bad on there that you can't replace.
+ Right?
+ Everything is through hole except for one part.
+ Right?
+ The SELD.
+ If the SELD is bad on the 2068 board, you're kind of screwed.
+ Right?
+ Although, with Claudius and this SELD replacement, it won't work in the American ones, but it probably should work in the Portugal ones.
+ Right?
+ So, they could replace it there.
+ So, developing a new board, yeah, I don't know.
+ I think it'd be better to just replace the SELD in an existing board, right?
+ Because everything else is pretty easily replaced, unless you pull traces when you desolder things.
+ Then that gets a little tough, but...
+ Yeah, the real problem is that trying to find 5-volt operational or 5-volt tolerant logic devices that have the necessary resources to do an SELD is just...
+ Well, I think it was Claudius mentioned they're like 50, 60 bucks a pop if you can get them.
+ Yeah.
+ Yeah.
+ Yes.
+ It's that one.
+ And Carl, it's not the issue...
+ I could clarify this.
+ SELD replacement was done by Mark for his Timex computer 2068, what was in the poor condition.
+ So, it's originated already in TC 2068.
+ Okay.
+ Right.
+ So, I've got all the features, and I haven't tested because all my machines are in the good condition.
+ However, I know I have a few pictures from Mark, one that he tested in his TC 2068.
+ Yeah.
+ And to be honest, I've got about...
+ You know, I've had...
+ You know, I used to work with, like I said, Art, that bought a bunch of Timexes from, you know, when they went out of business.
+ And actually, to see failed SCLDs, in my experience, has been as very, very low.
+ I'm sure they fail.
+ You know, I'm not saying they don't, but I've replaced RAM and, you know, other things on 2068.
+ I've never replaced your...
+ Had to not throw one away because the SLD was bad, in my personal experience.
+ So, you know, I don't...
+ I think the failure rate for those is pretty low.
+ Yeah.
+ But it's nice to see that somebody's made one at least for the European version or the Portugal version.
+ It'd be nice for the, you know, to make one for the American version.
+ But of course, you know, the market there's probably even smaller.
+ Great.
+ Hey, we have about 30 minutes left.
+ Does anybody else want to, you know, jump in and catch us up on what you've been doing or talk about something that you've been doing?
+ I would like to hear from the new person from Canada.
+ Maybe he can tell us a little bit about himself.
+ Oh, he left.
+ Oh, did he?
+ Oh.
+ Yeah, yeah.
+ I hope he comes back.
+ Okay.
+ Maybe he saw us and that's why he left.
+ He's like, ah, the Adam guy.
+ Exactly.
+ Here it is.
+ He's like, that's enough of that.
+ Jeff, K, have you made much progress on your...
+ No.
+ Well, like the other Jeff B was talking about being there and like spending money and getting the t-shirt.
+ All I pretty much have to show is I bought a t-shirt, which I appreciate you doing the design.
+ But no, I mean, I'm still piddling away, but I haven't really asked any questions on the group because I haven't really done anything.
+ So that's why I appreciate the Albuquerque group to be an inspiration that, yes, there are people that get together in person, get that commodity going, you know, and just kind of do projects.
+ So, no, I appreciate that.
+ It should give me an incentive to do my stuff, but the last month or so I have not done anything of note.
+ I hear you.
+ And speaking of the Albuquerque group, perhaps the president of the group could catch us up on his learning the 1000 or ZX81.
+ Who's the president of the group?
+ That's you.
+ Oh, shit.
+ Well, I've been messing around with the 1000.
+ Yesterday I got in the mail.
+ It was kind of funny.
+ Ryan sent me a text message and I was walking back from the mailbox and I had just gotten the converter for the Backbit cart.
+ And I had some company come over yesterday, so I didn't really get to play with it other than trying it out.
+ So this morning I did try it and it works, obviously.
+ I've also been messing around with a really generically called emulator called the ZX81 app, which is really a weird name since it's got app in its title.
+ But that was pointed out to me by Ryan and I've been messing around with it on my iPad and it can't load software.
+ So it comes with just some free software that's freely available and I think is either PD or they've got the rights to it or whatever.
+ But I've been playing a game and they're called Alien Mind.
+ And I thought the ZX81 emulation was really good on the iPad.
+ But when I loaded the same game up on my 1000, my 1000 is over there, it plays quite a bit slower.
+ So I'm not sure if I'm using a different version of the software or what's going on there.
+ But it's been really helpful.
+ Carl has been doing all this work for us.
+ Ryan gave me this TS1000, which can take back any time.
+ So it's really nice to be able to have three people in the same room chatting and kind of understanding one another and nerding out, as my wife says.
+ She's like, you guys still nerding out?
+ I'm like, yeah.
+ Yeah, but it's fun.
+ It's great.
+ What do you guys think, Carl and Ryan?
+ Well, you know, like I said, I'm the hardware guy, right?
+ So I'm just, I'm the one that's doing all these modernizations of the, you know, the Timex 1000 and Ryan ZX81.
+ So kind of, you know, a lot of you probably read the posts, but you know, basically, you know, changing the linear regulator out for switching one, right?
+ So that helps get rid of the heat sink and some heat issues, putting a heat sink on the ULAs, right, which is probably going to not really help.
+ I've read stuff that says, you know, putting heat sink on it doesn't really matter.
+ It's going to, it's going to die sometime anyway, but hey, it can't hurt, right?
+ So we put heat sinks on the ULA.
+ We put, you know, Stuart sent me like a care package that has, he had a lot of parts in it, but the main thing was some of the composite mods that, you know, the ZX8-CCB.
+ And I initially, when we put it into atoms and adjusted the little bitty pots on there, we got it working really well.
+ And then we put it together and loaded 3D Monster Maze and it looked like it was tearing.
+ It was, it was pretty crappy video.
+ So I don't know what, what happened there with that.
+ But being that I put the board inside the modulator case, well, you can't adjust it anymore.
+ You have to take it apart.
+ Well, also Carl, remember it changed, it worked with some games and not others.
+ Like it would tear depending on whatever game was being used.
+ Right, right.
+ Yeah.
+ And I think it's really good boils down to the pixel clock.
+ I mean, if you look at the schematic for that thing, it's kind of a unique way that it's doing its, you know, video conversion.
+ But in any case, what I ended up doing is relocating that board.
+ I took the channel 2, 3 switch out, right, of the board and I lined up the pots so that you could actually get to them through that channel 2, 3 switch cutout.
+ Right.
+ So that way you didn't have to take it apart and you could still adjust it for, you know, different monitors or if you ever needed to adjust it, you could.
+ Right.
+ So, and I didn't want to.
+ Well, I was originally going to put it like under the keyboard and drill a couple of holes so that you could get access to it.
+ But I mean, why not?
+ I mean, the hole's already cut in the case that we don't have to modify it anymore.
+ And the other thing is, I think tomorrow I'm actually getting some boards for, if you ever go to, I think it's zx.zig.net, zx.zig.
+ And he has a, he put out a great video on the ZX81 video conditioning.
+ That's what it's called.
+ And he goes through with the oscilloscope and shows what the signal looks like without the back porch.
+ He developed a little circuit that uses the 555 timer, right, to create the back porch.
+ Somebody, you know, made a KCAD, you know, Gerber's and everything.
+ So I just ordered them from JLCPCB, which was kind of talking about that earlier.
+ But anyway, they come tomorrow and I've already got the parts for it.
+ So I'll throw, you know, one or two of those together.
+ I've got Ryan's third 1000.
+ And so I plan on putting it in that in addition to using the ZX8 CCB.
+ So I can kind of get an idea of, you know, how both work in the same machine.
+ I'm not sure what Claudius has shown there.
+ It looks like he's got a 2068 with the CLPD in there.
+ I think he was showing a power thing, Claudius.
+ Yeah, it looked like a power supply, the switching power supply.
+ Replacement.
+ So, Carl, you are using the, especially you have American ZX81 and TS1000.
+ They used to use the ULA, which have got already the back porch.
+ Because there were the addition to C210.
+ So you don't need any special conditioning.
+ And as well, the ULA, that one generated already the 60 frames.
+ If you remove the one of the resistors at 30, you will have a 50 Hertz frame.
+ So it will speed up about 30% of the machine quite easily.
+ Right, right.
+ So to make the component video out, you just need a transistor buffer.
+ You don't need any special feature like that one.
+ What is this NE555 conditioner?
+ What is for ZX81?
+ What can be fitted inside the modulator case?
+ It's exactly the size for the modulator.
+ I don't know.
+ Right.
+ So you need to, I did a modification of Timex Sinclair 1500 using just a transistor.
+ I will publish maybe on the group, the schematic, what I did.
+ Okay.
+ It was really the 20 minutes modification.
+ We were talking as well about the Timex 2068.
+ So that one is European version.
+ So as I said, the board is massive.
+ Don't look what they're sticking inside.
+ It's an adds on for 128k RAM, which doesn't work quite well.
+ That one is removing the, the black, the bright from the black.
+ Because this machine got the same flow.
+ What is in the TS American 2068.
+ So it's 16 colors instead of having 15 colors.
+ Okay.
+ So that's a, that's a Portuguese.
+ That's a Timex computer 2068.
+ Yeah.
+ Because you got an 85 date code on there.
+ So that's pretty late.
+ And so, yeah, so you, but you actually have a bright, there's actually a bright output on the, that 2068 SCLD.
+ So we don't have that on the American ones, unfortunately.
+ Yes.
+ So, and as well, the recreating the, um, SCLD for American ones.
+ Yes.
+ They could additional feature using a mark SCLD.
+ So effectively remove this, uh, a Y V, uh, component video completely.
+ Like a slightly different and make RGB and your output of 15 or 16 colors.
+ If someone wants, uh, and you can say it's much less of the screening.
+ Uh, and as well, the, um, EMC tests were done by the Portuguese because all the American machines are typically painted internally.
+ Metallic paints are everywhere.
+ Everything is screened.
+ So that one, they are not, but the size of the machine.
+ Yes.
+ It's exactly the same.
+ Even the, the ROM chips are exactly the same.
+ Right.
+ That's why I'm saying, you know, I know, cause I have a TC 2068 and I also have a TC 2048 and the, you know, the, the SCLDs that are inside of them are identical.
+ Right.
+ You look on the 2048 one.
+ You look on the 2048 one.
+ It says, you know, pal TS or TC 2068 on the, uh, yeah.
+ Yeah.
+ On the SCLD chip.
+ Yeah.
+ On the SCLD chip.
+ Well, our, our American SCLDs say, um, TS 2000, right.
+ The American ones are different.
+ Okay.
+ Right.
+ I'm sorry.
+ You're saying the internal.
+ Got it.
+ The American SCLD is unique to the American one.
+ And then the Portuguese one, they kind of redesigned it.
+ Like I said, and you know, it has RGB and it has a bright.
+ Yeah.
+ Right.
+ Whereas the American SCLD, it has both.
+ It has RGB and it has component video, but no bright output pin.
+ Yeah.
+ Plus obviously the American one uses the switching regulator.
+ The, uh, TC 2068 does not.
+ It uses all linear regulators.
+ So they get rid of that problem.
+ Uh, well, it's with the hiss, right?
+ It took the American 2068 always had that, uh, that audio hiss that you could hear.
+ Well, some people can hear it better than others, but, uh, but in any case, go ahead.
+ Carl.
+ Yes.
+ This is Gustavo.
+ A question.
+ When you set the bright, uh, you know, modify the, the Hey or the signal in analog part.
+ You don't need the pin to do that because the level of the, of the, of the video in analog is changed, but not in the TTL signals.
+ Well, the problem with the American 2068 says the RGB outputs don't have any kind of bright component.
+ They didn't put that in, uh, when they designed that as CLD.
+ And so the bright only really comes out of the component video.
+ And so, uh, you know, that's kind of.
+ The composite video you mean?
+ Well, it's, it's, it's component inside.
+ It's why are you are wired.
+ It's component video inside.
+ It's similar to what the TI 90 99 28 uses.
+ The 18.
+ Yeah.
+ Yeah.
+ The 18 is a North American version of using the TI 99 for a, and that has a composite.
+ And it, but, but doesn't put out component that the European 99 for a is they use the 99 28.
+ Yeah.
+ Or the 99 29 chip.
+ And that actually puts out component video.
+ Right.
+ And that's what that TMS dash RGB board is designed to convert to, uh, to, um, RGB.
+ Yep.
+ Right.
+ And that's kind of what I'm, I need to get around to that, but I've got a couple of those boards, you know, and then I got to build them, but they're all surface mount parts and are tiny.
+ And I got the stencil and all that, but anyway, that was, uh, an attempt to get, you know, the component video out of the American 20 68.
+ So that we could actually get the bright colors right out of it.
+ And so that's kind of the, you know, the nice thing about the Portuguese units is they have the bright pin right there.
+ It's, it's, it's easy to hook up to a monitor because a lot of monitors at that time had RGB I right RGB intensity.
+ That's the bright.
+ Right.
+ They had RGB I input.
+ So there you go.
+ You know, the 20 68 in America's, we can't get that signal.
+ It's internal to the SELD and there's no way that we can actually, you know, pull that out separately so that we can use it with our RGB monitors here in America.
+ Right.
+ So there's, you know, and I thought, I know David also sent me a little board.
+ I had to finish populating it out that also takes a component video and converts it to RGB.
+ In theory.
+ In theory.
+ I have another one to send you.
+ And, um, I have to go back to my email and they got the other person I need to send it to.
+ And, uh, you know, so all this was in, in trying to get better component video out of the 20 68 with bright.
+ Right.
+ Cause the, we obviously have the RGB things that we have now, you know, David has one.
+ And, uh, I think, uh, super flow also made his, which is basically the same thing.
+ You're just bringing the RGB out to a, you know, a mini den nine that goes to the, the, you know, the Sega Genesis converter, but there's no bright.
+ Right.
+ The bright doesn't work on there.
+ Right.
+ The bright doesn't work on there.
+ So, uh, you know, we're trying to actually okay, Carl, because when I load up spectrum software, like almost all the spectrum software, for whatever reason, it uses the bright black and the black.
+ And so the screens and the games look really strange.
+ And so I don't mind actually losing the colors from, from a lot of things.
+ So I lose what with the extra seven or eight colors.
+ Well, and that brings up a good question because the 2068 can't put out bright, even though you've got it going through a, you know, a twister board and, uh, you know, the RGB that's coming out of the SLD and the 2068 hardware to begin with.
+ There's no bright.
+ So I don't know how, you know, I did see that when we were playing that one game where the, the bright black is, you know, gets as the characters moving around, it gets blacked out.
+ Right.
+ But it's bright, but, but I'm not sure why, how you would consider that bright because the RGB output from the 2680 is not making a bright.
+ We, we're not getting, so I'm not sure how that artifact is happening on, on that case in that magic, magic.
+ Well, something's going on there, but, uh, you know, I, I don't have the cycles.
+ I see Claudia has had his hand up for a bit.
+ Yeah, Claudia's toes.
+ Oh, okay.
+ Maybe it's because we don't have 40 pins on the SLD.
+ It's not there.
+ It's not there on the SLD.
+ Yeah.
+ Uh, but if you would like to have, uh, all the colors on the HMI, please have a look on the TK PI project.
+ What was done in Argentina, um, Brazil, I think a couple of years back.
+ It's nothing, the, uh, data bus effectively on the extension port and the recreating the, uh, generation of the signal.
+ What ULA is doing.
+ Similar to what sounds like similar to what Jeff, uh, Braille is doing.
+ Yes.
+ So that one is using raspberry PI and giving the RGB output.
+ So that one can give you possibly the bright information.
+ The other way would be trying to recreate the bright from the component video signals, what you have on TS 2000.
+ So, uh, SLD generate, uh, GBs, TTL levels, do the differential components and you will be converting back to the RGBs.
+ Mm-hmm.
+ Yeah.
+ That's what these like the TMS, uh, dash RGB project.
+ Same thing.
+ It takes component video.
+ And converts it to RGB.
+ Um, and so that would preserve the bright colors.
+ Uh, I'm presuming we haven't, I don't know anybody that's actually built one or, and, and, and tried it out, but it should in theory preserve the bright because that's, what's coming out of those other component video out of the TS 2000 ULA.
+ As Adam would say, we have just more than 10 minutes left.
+ Um, was there anything that anybody else wanted to jump in on Joe you're good.
+ Okay.
+ Rich.
+ No, I have a question.
+ If, uh, if we're not going to wrap it up for maybe, uh, just anyone here who's, uh, I'm always interested in hearing how people are using their real hardware or even just emulation.
+ Like, uh, like I was saying, I was using ZX 81 app on my iPad and like it came with some free software and it's been really interesting to dive into that.
+ So, and it was, it's also free the emulator.
+ So, or maybe it was 99 cents or something, but it was practically free if it wasn't free.
+ So I recommend someone try that out.
+ It's, it works pretty good if you have an iPad and, uh, yeah, it works on your phone too.
+ Cause I've had it on my phone for a couple of years now.
+ Yeah.
+ I actually tried an M or not an emulator.
+ I tried a, uh, a demo called metropolis.
+ Um, which actually is, um, it just showed, you know, the movie metropolis from 1920s or whatever.
+ It, uh, it does a really high res screen, really high res.
+ It does a high res, a fake screen, uh, on the ZX 81.
+ I'm going to try that up on, uh, my time X 1000 this week and, uh, see how it looks on, on an NTSC television.
+ Uh, Adam, I have a question for you.
+ Um, regarding the CX 81 or TF 1000 machine.
+ Do you know if exists two or three version of the ROM?
+ Oh, that's something to ask Carl.
+ That's.
+ Gustavo, you're asking the man who just got it.
+ What?
+ Two weeks ago.
+ Yeah.
+ Last weekend.
+ Really?
+ Yeah.
+ Okay.
+ No.
+ Yeah.
+ As far as I know, there's only, I think there was like an early version of the ZX.
+ ZX 81 ROM that they, they had some bugs in.
+ Yep.
+ And that they fixed and they patched it and they, so there's, that's two versions.
+ Right.
+ And then, uh, the 1500, they changed it a little bit to check for the cartridge adapter.
+ Right.
+ So that it would auto start the cartridge.
+ Yeah.
+ But, um, other than that, that's the only ROMs that I know that are for the ZX 81 1000 line.
+ Didn't they, Carl, didn't they screw up, make another bug when they made the 1500 ROM?
+ No, because I, I think that they have a problem with the printer.
+ When you try to print the decimal number, maybe the, the operating system fail and print the letters in the middle.
+ Yeah.
+ Yeah.
+ There's the, yeah, there is a bug in the, in the, if you said, and it's, and it's, it's with really small numbers.
+ Yeah.
+ Correct.
+ Exactly.
+ Claudia is just going to tell us the right answer.
+ Yeah.
+ And I, I think that this problem was a solid on the 1500 machine because I know use, I know
+ have, I never use a CX 81 or 1000 machines.
+ I started the, in the beginning with the 2068.
+ That was my first machine.
+ Yeah.
+ Now I am working on that, but I'm not.
+ Well, I think, like I said, there was an early version of the ZX, the original version
+ of the ZX 81 ROM that had the bug in it, but I know they saw, found that and they fixed
+ it at some point.
+ I think it was fixed before the 1000 even came out.
+ Right.
+ Because that was way later in 82.
+ So I think all the 1000s probably don't have that bug either.
+ So it may be something Adam could try.
+ I don't know what, I'm sure that's documented somewhere.
+ I'm sure.
+ Well, show me later, you know.
+ No, yeah, no.
+ The idea is to see the real ROM.
+ I don't know if any of the group has the image ROM for the original DS, 50,000.
+ 1500.
+ 1500.
+ Well, maybe.
+ Hey Claudius, you, you had your hand raised a minute ago.
+ Yes.
+ But the main issue with the ZX 81 ROM, the early one was the ROM couldn't make the few mathematical
+ functions correctly, even the square.
+ So there was a main issue.
+ There is a video somewhere on the YouTube, what you can watch.
+ There is a interview with John Grant, who created effectively the ROM.
+ Oh.
+ Oh, there is a podcast.
+ I don't remember.
+ It rings me a bell, but I listened those about a couple of years back.
+ And looking at your hardware, Claudius, that kind of jogs my memory that they actually, they
+ put like a transistor or something like that on those ZX 81s that had the bug to fix it.
+ There was actually a hardware mod, wasn't there?
+ No, it was in early spectrums.
+ Oh, that was a spectrum.
+ Okay.
+ There were two bugs.
+ You're right.
+ There were two bugs.
+ The first one was a dead cockroach.
+ What everybody knows, there was about the issue.
+ And the second was, there was as well with the interrupt requests.
+ It was too harsh.
+ And they tried to use using just making or gate using a resistor and diode, which didn't
+ work.
+ So finally they put the fast transistors and this transistor exists in every ZX spectrum
+ board from revision three up to the revision six eight.
+ Hmm.
+ That's right.
+ That was on the spectrum.
+ Right.
+ Cause I remember.
+ Yeah.
+ There was like a cockroach.
+ That's what they called them.
+ The cockroach was for the ULA issue.
+ What they have early ULA that wasn't required for the series 5,000 in the series 6,000.
+ There was no need of the dead cockroach because there was a mistake inside the ULA itself.
+ Yeah.
+ And luckily Adam's machine, he has the latest ULA so that it does generate the back porch.
+ So his video seems to be pretty good on Ryan's machine.
+ Yeah.
+ His is a ZX 81.
+ Right.
+ Which was the date codes in that thing are early, early 82.
+ Um, so he has the 170 or the 182.
+ Uh, 184.
+ 184.
+ 184.
+ 184.
+ Right.
+ Which does not have the, well, none of them had the back porch issue until the 210.
+ Um, so I could get the video to work on his, but it was very, very picky.
+ And we found a little issue when we were trying the back bit cartridge.
+ Um, when the back bit cartridge boots up, you know, it has a splash screen, you know,
+ back bit, whatever has the version number.
+ Uh, and that's, that displays perfectly fine.
+ But then when it goes to the menu, right.
+ For you to pick what you want to load.
+ That's when you get all the tearing, all the, you know, the black tearing, which is a pixel
+ clock issue.
+ What I'm looking at.
+ Uh, and I, I think Brian, Ryan actually did some more, you know, messing around with that.
+ Cause I know he said the longer that it's on the worse that it gets.
+ Yeah.
+ Well, Evie actually ordered a, a ZX 81 to test this issue because I brought it up in her forums.
+ And so she's going to try to track it down and see if it's the composite mod or what have you.
+ So here, I'll show you guys.
+ Pin your video, Ryan.
+ So I'm going to plug it in with the back pin on.
+ Ooh, a tape player.
+ Wow.
+ It looks like a 16 K ramp pack though.
+ It does.
+ What happens if you wobble it?
+ Wow.
+ That was.
+ Oh, is this the, is this the noise?
+ Yeah.
+ This is the artifact and that it creates.
+ Okay.
+ So now I, the longer I leave, I did testing and it seems like the longer that longer the computer
+ is on.
+ So what's affecting it.
+ If I let the back bit be cold, but have the computer warm and then unplug the back bit
+ in, you'll get, you'll get the noise.
+ You'll get, it'll still have a lot of noise.
+ And it seems to be as the computer warms up.
+ What happens if you spray the ULA with compressed air, you know, really cold, compressed air?
+ Well, you would have to open it up and the, the, the tails of the keyboard are so short that
+ we don't want to do that.
+ Okay.
+ I would advise to buy the ULA replacement.
+ It's look like ULA is dying.
+ Oh, is that what that is?
+ Yes.
+ So, so Ryan, you can, you should get the VLA, the VLA 81.
+ And you can be, you can be the, the, the demonstrator of that.
+ Well, I have two of them.
+ Oh, and I haven't put them in because we're trying to keep these all original, right?
+ Because the VLA 81, uh, is an enhancement.
+ It's not just a replacement.
+ It's an enhancement, right?
+ There's, uh, you can do some expansion Ram, right?
+ For high-res graphics.
+ There's some mode switches on there.
+ And of course it fixes the video stuff.
+ So, uh, I suppose we could put one of those in Ryan's machine.
+ Um, and I have, like I said, his other one, which has the same ULA, the one 84.
+ Uh, and I have a back bit.
+ I have the TS 1000 adapter so I can try it on, on his system, but I was waiting for these boards to come in tomorrow with the five, five, five timer, because we need to regenerate the back porch.
+ Right.
+ Um, and I just don't really care for the way that the Z X eight CCB that we used in his generates the back porch.
+ If you look at the schematic, they're using logic gates.
+ Just they're using NAND gates.
+ There's no timer per se.
+ You know, I'm sure they're using an RC thing in there, but, uh, some guy even had a thing on the YouTube where he discussed in depth how that thing works.
+ And it's, uh, it's not precise right on the back porch, but Gustavo has his hand up again.
+ Oh, okay.
+ Oh yeah.
+ No.
+ Who knows why the CX 81 does not support the ASCII code like a spectrum?
+ Uh, Clive Sinclair.
+ Oh, I found that the reason because it's all the codes are changed.
+ I've used the same quantity of, of tokens or, or the codes inside the room.
+ That's crazy.
+ It is.
+ Yes.
+ Frustration for those of us who started on the 1000.
+ Gustavo.
+ I read more years back.
+ I read more years back than I can imagine that.
+ Um, part of that, part of the reason was that the codes were selected, uh, because of the way the video hardware worked.
+ Yeah.
+ Okay.
+ That's why that's basically zero.
+ All right.
+ Yeah.
+ Yeah.
+ Yeah.
+ Any of these questions like this, you know, it's, I think a lot of them go back to exactly that, that in order to achieve what they did, um, you know, they, there were things that compromises had to be made.
+ And I don't know the details of that, that would be an interesting thing, but the, uh, yeah, I mean, there would have been a reason because obviously ASCII was well, was well established, uh, back then.
+ So there was clearly reasons, um, you know, you think, well, then why, why would you have, why if you had an entire, uh, section of the character set that's inverse, why wouldn't you just have lowercase?
+ Well, that would have been that the inverse is clearly because you're duplicating the existing uppercase and inverted.
+ Well, that's much that takes only a few bytes to do probably versus all the extra bytes to store all the lowercase patterns.
+ And there was, you know, probably a combination of reasons in order to get, they said, well, we can't have lowercase just because we need the memory and the ROM.
+ Well, if you don't have lowercase that leads to, well, okay, let's do something else.
+ And then, well, if we don't have lowercase and we're already not ASCII really anyway.
+ So that's probably what they don't forget.
+ Don't forget too, that the ROM in the 81 is packed.
+ It is, it is, it is full there.
+ There, there is no extra space for lowercase anyhow.
+ So much less as an exclamation point.
+ Well, you know, they always could, uh, you just put a 16 K ROM in there.
+ I mean, it's not like that address spaces.
+ I mean, it's used for high risk graphics and some modes, but they could have put a bigger ROM in there, but then now there's your compatibility.
+ Yeah.
+ Hey, uh, maybe we can take one more question from Claudius or comment, and then we'll close it up.
+ And David can tell us when the next meeting will be.
+ Thank you.
+ Yeah.
+ So the one thing that you need to remember the ZX81 was the successor of ZX80 and the original ZX80, you've got only four kilobytes of ROM.
+ Uh, and so whatever we have in ZX81 is ZX80 plus the slow mode.
+ Uh, and, uh, uh, non masking interrupts in generator.
+ And that's it in the four chips.
+ So the, because you can quite easily convert that N is ZX80 into ZX81 with the, some additional logic and replacing the ROM.
+ Even Sinclair made some kind of the kits for whoever wanted in the eighties.
+ Yeah.
+ So there was like inherited.
+ So the new ROM, what do they created?
+ What was that X 82?
+ What does that X spectrum?
+ Yeah.
+ Yeah.
+ Yeah.
+ Wasn't a lot of the ROM to an 81 for math.
+ They, they up the math capabilities too.
+ Yes.
+ Yeah.
+ Yeah.
+ Well, yeah.
+ The, the 80 was integer math.
+ Um, right.
+ And so floating point.
+ Right.
+ But then the hardware was virtually the same.
+ Yeah.
+ And so that would have been, so other than, you know, other than slow mode, you've got a hardware design that was designed whenever that the ZX80 was, which I guess was late 79.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah, exactly.
+ On that note, we're over time.
+ Um, and I have to run.
+ Um, now our next meeting is, let me just double check.
+ It's the first Monday of April, April 3rd.
+ Um, and Adam loves to give me grief about this.
+ What did I do?
+ We're going to have, um, uh, uh, Robert Fisher, uh, joining us.
+ And Bob, as he goes by, um, was a teacher, um, band teacher.
+ Uh, he wrote a program for doing, uh, keeping, you know, track of your, your grade book and stuff.
+ Uh, but he was a, um, profile 2068 power user, uh, to such an extent that he put out his own newsletter, um, about the, you know, improvements that he did to the program.
+ Um, and he, and, um, um, um, Rod Gowan, um, from a company called RMG enterprises.
+ Eventually put out a cartridge based version of, um, of profile 2068 with all these improvements to it.
+ Um, and, and they were Bob and, and Tom Woods, who you may remember from a prior meeting, uh, used to correspond a whole lot because Bob was the power user.
+ So that'd be Monday, April 3rd at 9:00 PM Eastern and cascading across the time zones as it does.
+ Um, for those of us in America, this is not a problem for those of us in other countries who either do not follow the daylight savings time or whose daylight savings time changes at a different time print time point in time.
+ Um, all I can say is, uh, catch up to America because we're leading the role in screwing up time zones.
+ Um, that's the best I got.
+ Well, the other thing is too, they're like at least seven, eight hours ahead of us.
+ Yeah.
+ So if it's nine o'clock at night, it's going to be like, you know, four o'clock in the morning for them.
+ Well, Gustavo's in a, in, in Argentina.
+ And this year, if you Google, you know, Argentina and daylight savings time, there's this note about how they're not observing it this year at all.
+ That's some sort of weird, you know, political thing.
+ Um, so, um, on that note, we'll see you in two weeks ish, maybe a little bit less.
+ Excellent.
+ Perfect.
+ 15 days.
+ Cool.
+ Wow.
+ Carl.
+ Awesome.
+ Yeah.
+ All right.
+ Thank you guys.
+ Thank you everyone.
+ It was great meeting.
+ All right.
+ Thank you.
+ Thanks everybody.
+ Bye all.
+ Bye.

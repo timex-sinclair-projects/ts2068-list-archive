@@ -1,0 +1,6681 @@
+ I feel like I'm out of focus, but whatever.
+ Okay, so today is Sunday, but not Easter, because, you know, people like to do things on Easter, I guess. Easter egg hunts, eat lots and lots of chocolate, ham, other things, whatever.
+ So, and it looks like not everybody got the memo, but it's okay.
+ We don't have an agenda per se.
+ I want to talk a little bit about this amazing work that Jeff has started doing and some of the other guys in the Wednesday hardware project meeting that we have.
+ And so, and actually, I want to get your thoughts, I want to get some feedback on the project and some potential challenges and ideas.
+ But before we do that, does anybody have anything that they want to jump in and chat about, bring to the table today?
+ Well, it looks like everyone here has been here before, so.
+ Everyone has been here before.
+ Yeah.
+ That's correct.
+ All right, so Jeff, Jeff Borel, as you may recall, has been working on a sort of 2068 extended, what could have been the future version.
+ And as he's configured it, it's a little standalone box with a keyboard port and a monitor port and all the other jazz.
+ But a few weeks back, Jeff decided to take a left turn at Albuquerque and instead take all this work that he's done and throw an expansion bus on it and make it such that you can plug it into the back of the 2068.
+ One might even consider it a 2060, just based on the feature set.
+ And so we've been working through this in this Wednesday meeting that we have to talk about hardware projects and stuff.
+ It sort of started out as the project meeting for the TSPCO, and then it has morphed into projects.
+ And what it has done is, and we've pulled Carl into it too now so that hopefully he can get, you know, a lot of his explaining about hardware features energy expended on Wednesdays and be a little less, a little briefer on regular meetings.
+ We'll see what happens.
+ Hey, Jeff.
+ Can you talk about the features in the 2060s, sort of as it is today?
+ I mean, we still have some arguing slash discussion to do.
+ Your mic is off, though.
+ You're muted with Zoom.
+ I probably make more sense muted, so.
+ Well, at any rate, David was giving himself and the rest of the Wednesday crew too little credit.
+ This 2060 project originally came up because of a realization that 2068E, while it's an interesting project, is probably, you know, somewhat niche.
+ But a 2060 expansion board would take us kind of in the direction of what Timex was thinking about for the 2068, plus also add some extra features and functionality.
+ So, I'm going to go ahead and grab, if you don't mind, David.
+ I turned on the screen sharing.
+ Okay.
+ Wow.
+ And you didn't even have to be reminded by Adam.
+ No.
+ Okay.
+ So, this is the 2060 board design, the hardware design as it exists today.
+ I've been actually working on this, working on the hardware design a little bit.
+ So, essentially what we have is, we have a port to plug into the 2068.
+ This will have the standard female card edge connector.
+ And out the back, then we have a place for expansion boards if you want to plug them in.
+ We've also made provision for four slots for people who want to develop their own hardware for the 2068 with this expansion.
+ The capabilities that the board has are a serial port, RS-232.
+ The UART is actually going to reside in the FPGA.
+ We'll have VGA output.
+ And I know that there's a desire to have HDMI.
+ That may come in the next version.
+ The thing is that I haven't done HDMI in an FPGA yet.
+ So, I know this will work.
+ So, we have, as I said, VGA video.
+ Right now, this is designed to take over the function of the TS-PICO video to give you better video output.
+ There will also be an 80-column terminal display in here that could be switched in as well.
+ There is an I2S DAC that will allow us to embed two AY chips or, you know, whatever other sound hardware would fit into the FPGA.
+ So, you could end up with stereo sound coming out of this beast.
+ We have a new PICO processor.
+ This is part of the, this is one of the new 2350 PICOs.
+ This particular board has the advantage that it breaks out all 28 I/O pins for the PICO.
+ So, it allows quite a bit more functionality.
+ And this is going, along with the SD card, is going to take over the functions of the TS-PICO mass storage device that we have now.
+ We also have a, another mini PICO up here that's designed to handle a USB keyboard.
+ And if I can get the firmware hacked around well enough, it would also be able to do game controllers, mice, and mass storage as well.
+ You'd need a USB on the go hub to do that, but that's available.
+ Then there would also be a Wi-Fi chip available.
+ I'd like to not to go with a PICO W because some people may not want Wi-Fi.
+ So, again, this is something that people could add later on.
+ Let's see.
+ I've broken, then, of course, the FPGA is going to, is going to handle the interface with the TS-2068 data bus.
+ And it'll act as essentially the main switching point and allow the TS-PICO to concentrate primarily on mass storage, which is, you know, where it's best used.
+ I've also brought out the mic and the earphone in case you want to use tape on your 2068 yet.
+ Then over here, I've also brought out the composite video and the audio from the 2068.
+ So, you can use a standard composite monitor and external speakers if you would like.
+ So, those are the major functions on this board.
+ Other than the fact that this also has a power jack that will supply power to the 2068.
+ So, you know, you'll just go ahead and plug into the back here and you don't have to worry about snaking cables through.
+ There'll actually be an internal cable here that'll connect into the power.
+ So, with the power, with the tape, and with the audio and video outputs, you know, you'll have access on the back panel for essentially, I guess, anything that you would like.
+ So, that's where we're sitting right now.
+ Obviously, there's going to be a fair amount of software involved in this in both the mass storage PICO and in the PICO that deals with the joystick and the USB.
+ The joystick was added so that if you decide you want to load a Spectrum core, you would have a Kempston compatible joystick available.
+ The little headers for?
+ Yeah, that header is designed to break out to a 9-pin D-sub connector on the back panel.
+ Okay.
+ What's the header on the left of that one?
+ This one here?
+ Yeah.
+ That doesn't exist.
+ That's a PS2 keyboard connector.
+ Okay.
+ Well, that's to get a keyboard working in case all else fails.
+ Okay.
+ So, essentially, this is designed to have the functionality that the 2060 would have given the 2068 back in the day using more modern hardware and a few upgrades, you know, better video and possibly better sound.
+ For instance, I already have the AY cores working in the 2068E.
+ And, of course, the VGA has been around forever.
+ So, it's pretty straightforward.
+ So, you know, the question, I guess I'll turn this back over to you, David.
+ Well, I have a question for you because it has not occurred to me yet.
+ The DAC board, does it have an onboard audio jack?
+ Yeah, it does.
+ Okay.
+ Okay.
+ That's...
+ All right.
+ So, you know, obviously, this is a circuit board populated full of parts.
+ And that gets us, like, 50% of the way to a physical 2060 unit.
+ Oh, let me remember that spotlight.
+ Okay.
+ So, in order to get the rest of the way, you need an enclosure.
+ You need a thing that the circuit board goes in that, you know, potentially looks reasonably close to the one that, you know, that we have seen in the pictures.
+ And then there's just sort of all the ephemera that surrounds that, right?
+ So, with the enclosure, what we've talked about is that SD card slot will actually have a little riser that comes up.
+ And the SD card slot would be in the front bezel of the front, you know, sort of panel space of the 2060 enclosure.
+ And the other thing that we've talked about is a little OLED display unit, one of these really small units.
+ It's about 128 pixels across and 96 pixels tall.
+ It's big enough to, like, you know, display messages on the, you know, on the front of the enclosure.
+ The messages are going to be really small if you go with two lines or, you know, reasonably, you know, decent to read if you go with one line.
+ And it might be something like, you know, telling you what the current file is that you've mounted with the TSPCO feature set.
+ And then Ryan or Carl, I can't remember who suggested this, that we're initially thinking about a height that is similar to the height of the original 2060 that you, you know, have seen in the pictures.
+ That it's just a little bit taller than the computer itself.
+ And that'll give you room to make a board, if you want to, you know, build custom expansion boards of your own, they can be, you know, a certain amount of height and then a certain amount of length.
+ Or if you really want to go crazy, a taller upper half of the case.
+ And then, I don't know if you saw it, but there were some holes in the center of the circuit board.
+ And the point of those holes is that the case itself can bear a smallish load, like an LED screen or LCD screen.
+ Yeah.
+ Yeah.
+ The 2060 did not really exist, Adam.
+ There was a, actually, there's a specification document that we got from Lon Hildreth.
+ And the date on that document is like January 24th, 1984.
+ And of course, you know, kind of like four weeks later was like, we're out.
+ So the only thing that we know that exists is that picture, which, and that thing is probably just a mock-up, right?
+ I mean, it's probably made of balsa wood or something.
+ What's that?
+ It's probably made of balsa wood.
+ Yeah.
+ Yeah.
+ Whatever they make those things out of.
+ Right.
+ But the document that, that Lon preserved does have an engineering drawing of the rear of the thing.
+ And it shows, for instance, you know, the clear split between the two shells.
+ It shows a little channel, a sort of lifted channel where you would, you could run wires to the original connectors.
+ We're not doing that.
+ So 3D printing, at least, you know, outside of the home, 3D printing at the professional level has gotten to the point where they can make, they can make something that big, about, you know, 16, 17 inches wide, which is pretty amazing.
+ And so, and so we have to design a lower half and an upper half and Joe's, Joe's the point person for that.
+ Joe's been voluntold.
+ And, you know, I, you know, I, you know, I, you know, I, I, I, I, I pulled up Tinkercad and just fleshed out a shell the size of the bottom about, I think it was about 17 inches or 16 inches wide.
+ I don't remember exactly.
+ And then priced it off and then priced it on JLC.
+ It's not terrible.
+ It's not great.
+ I think that the, the production cost of the, just the enclosure itself is going to be about 45 bucks.
+ It might come down in volume.
+ And I want to have to shop around to see if there are other, other places that can do that besides, you know, besides them.
+ But they may be the cheapest, I don't know.
+ And then, you know, sort of working your way out from that.
+ Does it come with a box?
+ You know, it comes with a manual because there's going to be enough features in there that it needs documentation.
+ So the manual, you know, is, it's not terribly expensive.
+ They're probably about five-ish dollars for the production cost of the manual.
+ And the thing that I have been looking into is short run box printing, right?
+ And, um, um, um, our 2068 came in a box with flaps on the end.
+ Uh, but there was, I feel like there was some product that came where, um, there were no flaps on the end.
+ It was just a sleeve that slid over the foam, which is also an option.
+ Um, and then if you have a nice box.
+ Wait, this is going to have foam wrapped around it?
+ Um, I don't believe it's going to have foam.
+ It's not.
+ That's going to be a little bit of a stretch.
+ Although there are those, there are these, um, I'm, I've only started looking into this stuff, but there are those, um, there are these weird urethane packs.
+ I can't remember what they're called, but they have a plastic, uh, outer, you know, wrap as it were.
+ And, um, you can, you know, I don't know, you activate it in some way, right?
+ And you, you put your, you put your object in, in, you put your one pack down, put your object in, put the other pack down, somehow activate them in an enclosed space.
+ And the, you know, just fills up and becomes, uh, um, you know, a safety package.
+ Um, but again, you know, printing a nice box is, uh, not free.
+ And then, then you have to add another box on the outside to protect the box on the inside.
+ Um, so this is where you come in.
+ Is, um, how I should say something about the boxes.
+ Uh, I don't know if it might be helpful or connection I can make for you, David, but, um, in my Astrocade world, uh, and maybe you get the messages.
+ I'm not sure if you've kept up with some of them, but there's someone who's making a new Astrocade cartridge and, uh, is coming with a box and, um, a manual and, uh, the cassette, not a cassette, a cartridge with the, that's going to actually have a 3d printed stuff.
+ But the person is doing all of it locally.
+ Are you doing it locally too?
+ Is that how, or are you trying to do it?
+ How is it working for you?
+ I have not gotten to that point.
+ I haven't looked at any local printers yet.
+ Uh, just was like doing, but it's, it's not, it is not cheap.
+ I think he's spending like 45 bucks to do all that.
+ So if I bucks to do, to do the box, the manual, um, Oh, that's like total wholesale price.
+ Yeah.
+ Yeah.
+ Okay.
+ Yeah.
+ Okay.
+ So, but if you want, I can put you in touch with them.
+ Yeah, please.
+ Okay.
+ Right.
+ Because, you know, the boxes themselves, the ones with the inflaps, the folks that I found so far online cannot print.
+ Um, a box big enough in a short run capacity.
+ Um, that's, that's why I started looking at sleeves because maybe they were easier to do because there are tabs and whatnot.
+ Um, or it can be, um, um, a standard, uh, one of the, one, you know, sort of some, some standard size box that the thing comes in and that fits the thing itself reasonably.
+ Well, and then some full color label, basically, that gets applied to it, um, applied to the box and then a box that goes around the outside because, you know, you want that label preserved.
+ Um, so, um, ultimately my questions are, uh, and, and it seems to me like it's an automatic yes, but if you have the, if you have the 2060 board, do you want the enclosure too?
+ Um, and Mike, you're a collector.
+ Um, and Mike, you're a collector.
+ So I'm going to call on you.
+ You got your, you got your, your zoom muted.
+ I don't know.
+ I had to get the mouse.
+ There you go.
+ Um, well, I guess, uh, man, you want to know about, yeah, I would think I would like to have a case because it's protected because, you know, you never know if something flies, it hits the board, you know, circuit or something.
+ Okay.
+ Now, how about a pretty box?
+ How, how important is a pretty box to you?
+ I don't know.
+ I mean, because the, the, the Pico didn't come in a pretty box.
+ It just came in a, you know, storage box.
+ Yep.
+ Yep.
+ Absolutely.
+ I mean, because by the time you pay, you know, for the, the box, colorful box and this and that, how much is the whole unit going to cost?
+ And that's another question.
+ That's another question.
+ Right.
+ Exactly.
+ It might be $500, $600 by the time you get it all done.
+ I don't know.
+ Right.
+ Um, hey, Tom or Larry.
+ I'm on social security.
+ And that, that's exactly the point that I was making the other day, Mike, is that, you know, there's a sort of spectrum of us, right?
+ There's people who are still working and then people are retired.
+ And, and, and to me, uh, you know, there's, there's people who have a lot of, I don't know, romance for the, for the 2060 unit.
+ And that would sort of complete their collection.
+ Um, and so that's where I think, you know, the challenge between the features and the enclosure and then the price point, you know, um, Larry or Tom, do you guys have any thoughts?
+ No, I don't think they're there.
+ Are they there?
+ Tom says he would buy a box and a unit encased.
+ Okay.
+ All right.
+ Um, Larry, do you, do you even have a 2068 or are you, are you all one thousands?
+ Maybe you stepped away.
+ Okay.
+ Well, I think I'm the last one or maybe Jeff and Joe.
+ Uh, I would, I, the box to me is, uh, I mean, it's cool.
+ Uh, but they seem to get messed up no matter what you do to a box.
+ I mean, I've tried to take care of my boxes over the years, unless they're made of like something that's very durable.
+ They just fall to pieces on all my, all my things.
+ Um, so I think, um, I'd like to have the plastic case surrounding it like the TS Pico did.
+ Um, and the great manual that came with it, that was awesome.
+ And I think it's kind of, it's kind of outdated nowadays, isn't it?
+ And I think about it probably, but, um, maybe not.
+ And, um, yeah, but the, anything else would be bonus, you know, and you'd probably have
+ to do all or nothing because if you did it like, oh, if you want 10% of the people to
+ get boxes, then you guys can buy boxes, except you're not going to be selling thousands of
+ these, right?
+ You have to, everyone has to buy in the right.
+ And yeah, exactly.
+ Um, I mean, really start saving.
+ Hey, Larry.
+ Yes.
+ No, I'm not.
+ I've only had a ZX81.
+ So the 2068 or 60, whatever.
+ No, not interested.
+ Okay.
+ So he doesn't need that much power.
+ You don't need that much power, Larry.
+ Yeah.
+ I need to keep it simple.
+ You were, you were satisfied with the original, um, power price, uh, campaign.
+ I don't remember what the, I don't remember what the exact expression was, but there was
+ a, there was a, the something about the power and the price with, for the 1000 launch.
+ My case is still good.
+ Yeah, I got one of those.
+ It's a little eaten up in some corners and down.
+ Yeah.
+ But when I bought this one on eBay, as the, the son was selling them, his father had four
+ of them.
+ Oh my gosh.
+ And when I got it, it's a brand new unit.
+ That's craziness.
+ Could you show it up again?
+ Cause I, I actually didn't have you highlighted.
+ So could I, I didn't see the, uh, I didn't see it except in a tiny window.
+ I'll check it out.
+ Yeah.
+ I have one, but mine's pretty beaten up, pretty beaten up indeed.
+ Yeah.
+ Hmm.
+ As long as you have a family on there and I want to be part of that family, David, 2060
+ Fox, I want to be in there using the computer like this, computing away.
+ Well, you know, and the, the new, um, the new, uh, AI, you know, uh, picture model thingies.
+ They're, they're really good.
+ We could just, I know I've been using them all week actually to do some weird stuff for
+ the Astrocade and, uh, there you go.
+ Yeah.
+ Oh my gosh.
+ I want the family in the photo to have extra hands.
+ Six finger hands.
+ Um, okay.
+ Right.
+ And so Tom gets us to the next thing, which is what's the price point.
+ Right.
+ And, um, uh, I, I, the, the, the, the five, 600 is just right out.
+ That's, that's completely unrealistic in my opinion.
+ Um, I am shooting way lower than that.
+ I would like to shoot way lower than that.
+ Uh, there's going to be some.
+ Um, the head on eBay, you want $500?
+ Well, yeah.
+ You know, okay.
+ So it's still on here and you're looking for it.
+ Yes.
+ That, that, that, that's the thing is that there are people with, with crazy, um, okay.
+ So Tom, you're saying 200.
+ Okay.
+ Um, Mike, what, what seems like a reasonable number to you?
+ Well, 200 ain't too bad, I don't think.
+ Okay.
+ I mean, it's less than the cost.
+ The Pico is what, uh, well, the Pico and the others, like, you have a sale for 120.
+ Yep.
+ That's correct.
+ Um, okay.
+ And that's, and, but, um, you know, within your budget, is that reasonable?
+ Well, I'd probably go pay on PayPal.
+ Yeah.
+ Yeah.
+ Yeah.
+ But I mean, you know, you're, you're on a fixed income, right?
+ And so that's what I'm saying within your budget.
+ Does that seem reasonable?
+ Yeah.
+ It'd seem reasonable.
+ Okay.
+ Okay.
+ One less, uh, Starbucks for the month.
+ Not as many avocado toasts.
+ Um, okay.
+ Uh, this 2050, 2060.
+ Is that going to be, uh, the micro drives or it's going to be floppy drives?
+ SD cards.
+ Because there are no, there are no, um, micro drive tapes and, you know, floppy drives.
+ Impossible.
+ There's no, there's none being made new.
+ Right.
+ Um, and getting floppy drives.
+ Or CD.
+ Uh, no, stay away from that stuff.
+ No moving parts.
+ But you want, you want, um, a storage medium that you can, well, some people want a storage
+ medium that they can write to.
+ That's why it needs to be.
+ Right.
+ Um, but one of the things that, um, that we are looking at is a, um, micro drive enclosure that has an SD card slot in it.
+ For the people who are just, you know, I must have a micro drive looking thing.
+ Is this Carl's idea?
+ This is, well, actually, no, uh, someone, someone, a couple meetings back said something or was in an email and I looked and I was like, oh, uh, maybe it was you, Tom.
+ Maybe it was, yeah, I think it might've been you that said something recently in an email about micro drive enclosure.
+ And so I reached out to Joe and I'm like, Joe, is there an STL, you know, a 3d model of a, of a micro drive and we could take it and just adapt it and put a, you know, an SD card with one of those extension cables in it for people who have Picos.
+ Um, and it would work with the, the 2060 as well.
+ It's me.
+ Well, the 2060 have a, uh, USB so you can use the modern printers.
+ Well, it's hard to have a USB.
+ Using modern printers.
+ It's, it's funny you should ask that, Mike, because we had an extended, uh, discussion about that on Wednesday.
+ And the challenge is, of course, driving the printer from the 2068.
+ Because the 2068, only in its ROM, it only has routines to talk to the 2040, the, uh, or alpha comp printer.
+ Um, and making it talk to a, you know, anything that's USB, uh, using Epson's escape ESC2P protocol, um, is it boils down to a fair amount of, of work.
+ Um, you know, and, um, so there's, there's two, uh, there's two potential solutions to this.
+ One is that as it is now, the TS Pico, if you try to L print or L list or do a copy command, Gustavo's modifications to the ROM, they capture that.
+ And in, in theory, send it to the Pico.
+ The Pico doesn't capture it yet.
+ Um, that's just not a thing that, uh, Ricardo has implemented yet.
+ But, um, you can capture, uh, the printout to a text file, for instance, uh, and save it on the SD card.
+ Um, and then, you know, what about the special characters?
+ Um, I, Gustavo would have to talk about that.
+ Ah, I don't know that for sure.
+ And then the alternative is this card that, um, Tim in New Zealand has been working on that emulates a 2040 and has a web server on it.
+ This thing is insane.
+ Um, you, you print to it and it, like I said, it emulates a 2040 and the way that the 2040 data comes to the 2040 is, uh, is one row at a time.
+ It just writes, writes across the row of pixels and writes the next row of pixels and so on.
+ Tim software looks at that, captures that, and then essentially does OCR on the resulting content.
+ And, uh, he can, in, in, and then in the web server that runs, it generates, um, it generates an image that looks like a printout.
+ And you can choose, this is the, one of the parts that's really silly.
+ You can choose whether it's ZX printer or 2040.
+ And really all that does is set the background color.
+ So the ZX printer has this like gray, silver background color, but the 2040 has a white background color.
+ The other thing that he does is, uh, you know, behind the scenes, he, he turns that, that, um, if it's a printout into, um, into ASCII text.
+ And, uh, so you can, you know, download that and literally print it off.
+ And he maps, um, he maps, um, he maps the Timex, uh, funky graphics characters to the ASCII, uh, equivalents.
+ It's not perfect because the ASCII equivalents are taller than they are wide.
+ Um, but, you know, it gets you 80% of the way there.
+ It's your representation.
+ Um, but I think Ryan, you were making the argument about, you know, if you were using it for word processing, you'd want.
+ Um, yeah, I was trying to figure out what that really meant other than, I would imagine if you were using a word processor on the 2068 back in the day, you were, and you had a, say a parallel printer hooked up.
+ Um, the intention was you were just going to print on there, like you had a big computer now and not be some sort of trying to emulate the look and feel of, of the 2040 thermal printer.
+ So, um, you probably weren't going to use the graphics characters, um, unless perhaps somehow your printer setup supported this in some way.
+ Or had some characters you could use, um, you know, um, yeah, I know back in the day with the PC, you had the, the little, uh, line drawing characters that typically would connect on the printer.
+ I think, as I remember, um, so, but I, you know, I don't know that they ever really had all, or at least all the block graphic kind of equivalent.
+ Um, then again, I don't know what any of those did or if they ever did any graphics.
+ I don't think that that was ever a thing for that kind of setup, word processes and setup.
+ I think they were just text only.
+ Um, so I was just trying to think, you know, like, okay, if you had the printer hooked up by some data.
+ Well, I mean, I can speak to some degree about, I mean, the way I used my C64 back in the day, uh, getting Atari in there, Commodore in there.
+ But I used to, I used to have a couple of word processors and I used them with my Commodore printer.
+ And so I didn't have to have an Epson adapter, which you actually was a kind of a pain to use, but, um, and I could use a special print characters, but like if I was writing reports for school or whatever like that, I would, you know, I just use the text stuff.
+ I didn't even want to use the additional features like the, and plus you would have had to use special commands to go through all that.
+ And like, you know, you'd come like, you'd get like, you know, like in the old days when you'd have like word perfect and you'd get a little booklet and it would just have all the escape keys and not like all the controls and the alts and all that stuff.
+ So you could get all the things that you wanted.
+ And then you'd have this document that you couldn't read on your screen, but when you print it, you could see it fine, but it was, it was awful.
+ So I didn't bother with any of that.
+ I never, I could use bold.
+ Yes.
+ Did I want to, I guess I could, because like, that was, I think that was easy with like a slash in the front or the end, you know, but like, for the most part, like Ryan is saying, it wasn't, wasn't worth the effort unless for me.
+ I'm going to share my screen real quick, uh, because Lloyd Drager wrote these two, uh, self-published books about doing machine code on the 2068 and in the, the book, the document itself, you know, he tells you he did, he wrote this thing and this is 252 pages, uh, you know, did it on his 2068 with M script, which was one of the two word
+ processors that did, uh, 64 column, uh, mode and the Erico printer.
+ Yeah.
+ The Erico printer interface was separate from the Erico disc system.
+ Um, but yeah, to your point, it went to a Gemini, a star 10 X.
+ I don't know if you guys remember those things, but, um, and there were, he's got like full table of contents.
+ Um, I suspect he did this by hand, table of contents.
+ I don't recall it.
+ Emscript has that feature.
+ Uh, and there are.
+ Tables sometimes in here.
+ I mean, you know, it looks like it was done on any computer, not just a, not just a 2068.
+ Right.
+ Because that's what everything looked like in the eighties.
+ Is that actually only 68 columns of wide?
+ That's pretty good.
+ No, it's actually 64 columns.
+ I counted it when I looked at this document and it definitely looks like it was done on Emscript.
+ And that's what he probably saw on the screen was exactly that.
+ Mm-hmm.
+ Mm-hmm.
+ Yeah.
+ So he probably used the space bar to, you know, get these things lined up versus.
+ No, I bet, I bet it had a justify mode.
+ It looks like.
+ Oh, the, the justify.
+ Yes.
+ But, uh, but.
+ Use tabs.
+ Yep.
+ Yeah.
+ The left, right justification, but to do this, looking at like, you know, like Tim said,
+ tabs or, or spaces.
+ Um, but there's, I don't know if it's in this document or if it's in another document,
+ there's, you know, there's more of this kind of thing, but even more complex little tables.
+ There's one where he, it's not this one.
+ That's the intro one, uh, where he, um, it shows you how to, how to calculate from, um,
+ from binary to decimal.
+ There's like little arrows and, you know, drawn with carrots and minuses and whatever.
+ Um, and there, there were a number of, of, uh, printer interfaces available.
+ There was one from Tasman and there was one from a guy in Florida.
+ Uh, there were a couple that plugged into the cartridge port.
+ There were at least two that plugged into the cartridge port.
+ Um, I don't remember if Larkin did.
+ There was enough of them that, and each came with its own little piece of driver software.
+ Uh, there was enough of them that you had to, you know, account for it in your, in your program
+ for, for the printing.
+ And at one point, um, I think it was Fred Backbauer and someone else figured out, uh, how to write
+ what they called a universal printer driver that would talk to one of like six different
+ models of printer.
+ And you just, you know, loaded this little software first and then you loaded your, your word
+ processor or whatever.
+ Uh, but that's, that's the ultimate, uh, challenge there is that, um, you know, for printing
+ you have to tell the 2068 how to do it, how to talk to anything that's not a 2040.
+ And then you have to have something else on the, on the, um, board.
+ And, you know, that's something else that might be that smaller Pico that, that Jeff showed
+ us that is actually, is initially intended to read, um, you know, read keyboard, but as
+ he said, external USB.
+ So, um, the potential is there.
+ It's just, it's just, it's just a matter of writing the software.
+ I guess, uh, the question I have is, were there any programs for the spectrum or no, not
+ program, but I guess it would be, uh, were there any hardware add-ons in the spectrum for
+ video mode enhancements or were the only 64 column word processors like Taz word, you know, use
+ the tiny fonts.
+ Um, at the time the hardware add-ons were just, were not, there was not a video thing that,
+ you know, added more columns.
+ So it was software columns, just like, uh, Tazman did, um, now, uh, there's something called
+ a ZX HD, I think that, uh, Bike Delight, Ben at Bike Delight sells, and I'm not entirely
+ sure what's on the inside of it.
+ I think that there's a Raspberry of some sort on the inside of it that does the, the video
+ general, uh, video signal generation, um, and it might have additional features.
+ There's, uh, there's the ULA plus specification, which I think the ZX HD implements, and that
+ would get you 64, potentially 80 columns if you used it the right way.
+ Yeah.
+ Okay.
+ But those are all new things.
+ Those are all new things.
+ Yeah.
+ I, I remember watching the Spectrum show over the years and, uh, it, it was either using
+ compressed fonts or they would do the horse horizontal scrolling thing to get you, you
+ know, 80 columns.
+ Oh, really?
+ Yeah.
+ Oh, the old, uh.
+ Oh, so I was just wondering how much Spectrum software that may run on a 2068, or if anyone
+ knows what of all that other than Tazwords, the only one I know, but it was a Spectrum program.
+ Um, but I guess maybe it was a 2068 version they made.
+ I can't remember.
+ For Tazword?
+ Yeah.
+ Well, folks, there was a 2068 version, but there was also folks who used a, a Spectrum
+ ROM and ran the, the Spectrum version.
+ Yeah.
+ Um, so I'm wondering, like, so then the other thing I don't know too much about was these
+ different ways of connecting printers, were they all so super unique?
+ I mean, obviously you had the software you mentioned that talked to either one, but like,
+ what, what did you wind up having to do?
+ Or is it just that they were on different port numbers?
+ Uh.
+ That you had to send data to, or was it more complicated than that?
+ So the Tazman, um, off the top of my head, it used a Motorola 6821, I think, which is a kind
+ of a, um, I think it's a para, it's a parallel, um, interface doodad, um, so Tazman used the 6821.
+ I don't know what, um, I don't know what the Airco used, uh, let's see.
+ You're talking to that, those different chips.
+ Yeah.
+ Yeah.
+ Yeah.
+ So there was different chips then, and that's, you know, part of the challenge.
+ Yeah.
+ Um, well, the, back in the day, you know, everyone used, well, shouldn't say everyone,
+ but most people use the standard parallel centronics output, which an 8255 or, you know,
+ a Pico could easily bit bash.
+ So.
+ Well, I'm just wondering what would be practical in the sense of software that exists that people
+ might, you know, cause if you're going to do, if you're going to do, if you're going to
+ do word processing on it, to send to a printer, you're going to want some, use one of the
+ existing software packages.
+ So that's a question of what are those things talk, are able to talk to.
+ I know several of these things tend to be supported, you know, a couple printers, a couple of disc
+ systems.
+ Yeah.
+ Um, let's look at.
+ Well, you don't really need to send directly to a printer.
+ There's, uh, rich.
+ Timbers and last name, uh, Miller.
+ That's it over in UK built out of a raspberry pi, a printer driver.
+ Basically it just, it talks to the spectrum or the whatever, and then it basically runs
+ Linux on it.
+ So it then, uh, sends, use LPR or whatever the cups or, and, you know, so basically the,
+ the Linux box being this little raspberry raspberry gets data from the spectrum and then sends
+ it to whatever printer is configured locally.
+ So that, so the spectrum has no idea what the red printer is.
+ It just says, I'm going to send it out.
+ And then the, the raspberry pi just basically does all the processing and sends it to the
+ local printer or whatever it may be.
+ Something like that could be done where you let all the heavy.
+ And that's what I was, yeah.
+ Process.
+ That's what I've been thinking, been thinking about.
+ But the problem is what is, what printer does that thing emulate?
+ Because all the software is expecting some sort of printer interface.
+ Yeah.
+ Right.
+ It's not just going to send characters to a, to the bus arbitrarily.
+ It's, it's there, software is going to be designed for whatever that must thing must be emulating
+ one of the interfaces of the day, I would suspect.
+ Well, so there were, um, for some reason, the, this Oliveti inkjet printer, a 23 some,
+ 2300 something was really popular.
+ And, and when I say for some reason, it was probably cause it was really cheap.
+ Uh, but the Okidata, um, Gemini 10 X and that gorilla banana printer.
+ I don't know if you guys remember that.
+ That was real popular.
+ I remember the ads for that thing.
+ Yes.
+ Yeah.
+ Yeah.
+ Well, and, and that was, um, I think there's a Secosha printer and, uh, uh, there was a Commodore
+ version of it.
+ Um, I don't think there was an Atari version of it, but there were, oh, there was a Tandy
+ version of it, I think too.
+ Um, which is on different shelves basically.
+ Uh.
+ All right.
+ So I, looking to answer Ryan's question, uh, so the, if you look up, uh, RWAP, R-W-A-P
+ is the company name for which, uh, it was called the, uh, Retro Printer.
+ Uh, on GitHub, there's the printer to PDF and it says that it captures it Epson ESC slash
+ P or ESC slash P2.
+ ESC stands for escape because a lot of them, a lot of them were basing escape code, send
+ escape, send a code.
+ And that's the command to the printer that won't print the escape, you know, to the, to
+ the printer.
+ It says, oh, that's the command for me.
+ I'm going to interpret it instead of saying, oh, I need to print that on the paper.
+ So I think pickle is very similar to that.
+ Also, the HP, uh, printer control language is also escape oriented.
+ Well, that's the printer control language.
+ That's not the interface that the software that's running on the 26J has to talk to.
+ No, but you're going to basically the, so if you're saying, well, gee, I'm running, I'm
+ running, I'm running M script or I'm running, uh, whatever the word processors, what printer
+ do I define anything that is escape slash P?
+ And that could be, you have to, you have to define what hardware you have.
+ You're talking to physical, yeah, the physical interface, it has to know what port and what
+ protocol to talk to that parallel chip interface, the printer, the printer control language are
+ the bytes it's going to actually wind up sending for the target printer.
+ I don't know.
+ I never used a printer, uh, a large printer on a 2068.
+ So I don't know how they did it with the, with the, uh, printer interfaces.
+ But I'm assuming it would probably, we could probably emulate one of those or look more
+ into the retro printer.com and see what they do.
+ But again, printer to PDF is what's on GitHub and it's totally open source.
+ So there might be some information there.
+ I just took a quick read here.
+ So we could put that on there and not have to get a piece of hardware we have to put it
+ through a twister.
+ So I want to ask a question here.
+ So we have Jeff making a 2060 board that's going to get a USB keyboard so that we can
+ use M script so that we can get a printer interface so that we can use a line printer.
+ Do I got that all wrapped up yet in a nutshell?
+ Yeah.
+ What's wrong?
+ What's wrong with that?
+ Are you new to this group?
+ Uh, ultimately Ryan, uh, to answer your question, I guess you'd have to look at the documentation
+ for your particular word processor because they would, they would tell you, they would tell
+ you which interface it would be compatible with.
+ And at that point, uh, to get to, to get to Adam's snarky comment, it wouldn't be that, it wouldn't
+ be that difficult to, to spin a, uh, a raspberry pie Pico or, you know, Tim's, uh, you know,
+ Tim's suggestion just to have a hardware interface to get out to a printer.
+ Because, you know, ultimately we're going to have to go, we're going to have to interface
+ with modern printers anyway, because I sure don't want to have, bring my own Sequoia down
+ from the attic in the garage to, well, I like the idea that Tim of the hardware that Tim was
+ describing is that, yeah, it just sends, sends it off and ships that job off to a raspberry
+ pie print queue. Um, it's just the getting it to that device. Okay. And then he's saying
+ that the software is open source. So conceivably we might be able to actually run that on, on
+ this potentially, um, and just build that feature in, um, cause one sort of related thing was
+ like one, it always kind of surprised me. It seems like not, I don't know that any, but
+ it seems like none of these printer interfaces bothered to use the, uh, existing extensible
+ data stream feature called streams and channels that the system was designed to have with a way
+ to add a driver in it. But they all seem to avoid doing that and doing it their own way,
+ requiring your software to support it, especially, um, cause one of the things I thought would like
+ be nice to figure out at least a plan so that we can make sure the hardware supports this plan,
+ which is to be able to load a, a, uh, a channel driver that I can hook to through basic.
+ And I guess you could even do through machine code too. Um,
+ that, that, that talks through this board, some in some way that we can connect to an endpoint
+ on another machine.
+ And the endpoint then just receives data. And this endpoint could be a thing that turns it around
+ and throws it in a print queue or throws it into, you know, a serial input. Um, like I can, uh,
+ you know, kind of like connecting a terminal to your Linux box, you know,
+ you could use it, talk a terminal through there and then like, well, maybe that terminal got
+ connected to an FTP server running or whatever, um, that kind of thing, but it could just be
+ connected to a printer. And then you just open this, open a stream to the channel, I guess it is.
+ And then just start sending escape P to characters through it. Yeah.
+ Right. Um, but it could be,
+ I just sent anything I sent through there. It just gets dumped in a text file on the computer or whatever.
+ I mean, we could obviously do something like that on the board. Cause then you can say,
+ log it to this file on the SD card. There's always that too. I mean,
+ that could be one of the options at the other end point of the, or maybe there's different drivers
+ you load. Um, another option would be to, if you save, uh, files from your word processor to the SD card,
+ something can then just read that, understand the file format and, and send it to the printer.
+ In other words, you're not printing from a word processor. You're just saying, Oh,
+ I need to take this particular file and send it to the printer. And not something like the,
+ the Pico or some other part, handle that.
+ And then your, your, your, your word process software has no concept of what's going on.
+ And you have your, your, your print option is totally separate from that software.
+ So you don't have to modify it at all.
+ It just basically run your M script or, uh, Taz, Taz word, run,
+ save the file to a disc and then have something else come along and read that file and send it to
+ the printer.
+ Yeah, I guess this is where like, if, so like some of these kinds of things,
+ um, we've talked about before where, you know,
+ these are extensions that could be built into the Pico.
+ Um, like one was like,
+ give it a command and point it to a tap file.
+ And I think Ricardo was looking at it, maybe pretty close.
+ And I said, Oh, Hey, uh, whoever it was wrote the,
+ wrote the thing that would take a basic command,
+ a basic program at a tap file and turn it into a doc file.
+ And he wrote it in Python.
+ And guess what?
+ The Pico run,
+ our TSPico runs Python and he could just,
+ we just issue a command to it,
+ tell it which tap file and poof,
+ you got your doc,
+ your AROS doc file out of it.
+ Um,
+ so in theory,
+ you know,
+ some of that stuff could also be like,
+ Hey,
+ go look in this tap file,
+ read that.
+ And if it,
+ if it had visibility to some printer,
+ you could just turn around and then send it off.
+ Hmm.
+ Hmm.
+ Um,
+ I guess where I'm,
+ the things that I'm thinking about are like,
+ making sure we have the ability,
+ at least later with software to try to get that connectivity on,
+ uh,
+ to the computer.
+ Now,
+ in the case of if we don't,
+ I kind of like the idea of that one where basically it's,
+ it's a raspberry pie in the,
+ in the tiny system hanging off the back,
+ because that's a system that you can go in and definitely make talk to printers.
+ As an example feature rather than worrying about,
+ well,
+ I can get the data to the computer.
+ Okay.
+ Well,
+ do you have windows or Mac or Linux?
+ And so if you have windows,
+ yeah,
+ there's lots of development tools,
+ but also,
+ you know,
+ it's stinking difficult to get stuff to,
+ these kinds of things to work.
+ So then you have,
+ unless you wind up making the thing able to talk to,
+ of course,
+ a windows share or,
+ you know,
+ that kind of thing.
+ Um,
+ and maybe that's what you could do.
+ Um,
+ but yeah,
+ being able to get the data to,
+ and even from the computer easily,
+ I mean,
+ SD cards are nice,
+ but
+ ultimately it just feels
+ clunky,
+ you know,
+ shipping the,
+ the SD card back and forth.
+ But I mean,
+ I guess,
+ you know,
+ that's obviously a physical thing.
+ By the way,
+ I think those are a little too small.
+ I think we need to
+ put them in the,
+ uh,
+ adapter and then make that
+ what goes in the front.
+ The full size.
+ Yeah.
+ So it'd be a little.
+ My suggestion wasn't that you,
+ you would copy data to the SD card
+ and then move it somewhere physically.
+ You would have
+ the SD card readable
+ via the,
+ uh,
+ the,
+ on the Timex side
+ and also readable on the,
+ on the Raspberry side
+ or the Pico side.
+ So it wouldn't physically move.
+ You just have two different CPUs
+ being able to read the same SD card.
+ Yeah.
+ So I was just talking about
+ the Pico,
+ then if it has visibility
+ to other,
+ the other devices,
+ it can then,
+ you know,
+ grab that data
+ and send it off.
+ Well,
+ well,
+ and to get to,
+ uh,
+ Adam's point,
+ you know,
+ how many people
+ are actually going to want
+ to print a physical copy,
+ uh,
+ you know,
+ from their 2068.
+ I can see where
+ it would be nice
+ to be able to upload,
+ say,
+ a color picture
+ that's on the 2068
+ to the web
+ or something.
+ But
+ for me,
+ I think the biggest thing
+ is not so much
+ to get it to a printer,
+ but get the data out.
+ Yeah.
+ Uh,
+ so,
+ uh,
+ I looked at some things
+ on the ZX81
+ like,
+ um,
+ memo text,
+ a few things,
+ those word processors
+ and you can't get data
+ out for them.
+ They save the document
+ with the actual
+ program.
+ But I found that
+ with memo calc,
+ it
+ did,
+ it did differently.
+ It actually saved
+ the data separately
+ from the program.
+ So that could always
+ then,
+ if I wanted to
+ convert that
+ to something else
+ once I got it
+ on disk,
+ uh,
+ Asmic ROM
+ does the same thing.
+ You can take,
+ you know,
+ when you save
+ whatever's in the
+ Asmic ROM
+ locally,
+ I mean,
+ of course,
+ I'm using emulator.
+ It saves locally
+ and I can convert
+ that to,
+ to generally,
+ you know,
+ to text
+ because it's
+ just needed to
+ convert from the
+ Sinclair character
+ set to the
+ ASCII.
+ So,
+ remember,
+ I still,
+ when I write things,
+ I write on the
+ quill or exchange
+ using a QL emulator
+ for everything
+ and then I just
+ make sure I can
+ convert that out
+ to disk
+ and then convert
+ to RTF
+ and then get into
+ whatever word processor.
+ It's not the end
+ goals to print from there.
+ The end goal is just
+ doing my
+ writing there
+ and then process
+ it out later.
+ So.
+ Yeah,
+ and we do have
+ challenges with
+ character set
+ for special stuff
+ but obviously
+ not the basic
+ ASCII part.
+ Getting from
+ the CX81
+ to ASCII
+ is relatively easy.
+ I wrote something
+ that does that already.
+ Well,
+ it's still a piece
+ that would have to
+ be in the chain.
+ Yeah,
+ yeah.
+ So,
+ well,
+ I mean,
+ for the 2068
+ that,
+ you know,
+ by and large,
+ depending on what
+ characters you're using.
+ But,
+ yeah,
+ so like a lot
+ of the times
+ it would just be,
+ hey,
+ maybe I
+ type some text
+ on there,
+ I just want the text
+ over or,
+ you know,
+ in theory,
+ like I'm supposed
+ to be able
+ to just do
+ a,
+ you know,
+ what is it,
+ list to a stream,
+ right,
+ and just,
+ so if I just
+ had that,
+ if that stream's
+ endpoint was just
+ poof,
+ it went into a text
+ file that I could
+ just read,
+ okay,
+ now granted
+ for a program,
+ it's going to have
+ more special characters
+ and those are going
+ to be,
+ those will need
+ translation on the
+ other end.
+ And yeah,
+ I could,
+ it's probably,
+ given the tools now,
+ it's probably best
+ if I just save it
+ to a tap file
+ and there's a lot,
+ but then it would
+ be kind of cool
+ if,
+ and maybe I'm
+ thinking of this
+ the wrong way,
+ maybe it's the part
+ that I need is to
+ pull it from the
+ computer,
+ like to be able
+ to see the SD
+ card from the
+ computer,
+ maybe that's
+ more of the
+ approach.
+ Well,
+ I could also,
+ if you do L print,
+ so you're in
+ the 64 column
+ whatever program
+ and you then
+ use,
+ have it sent
+ out with L print,
+ why couldn't
+ the Pico
+ or whatever
+ is on the
+ other side
+ just capture
+ that?
+ So,
+ because I was
+ looking at,
+ you mentioned
+ streams and
+ channels,
+ did a quick
+ look on that
+ on the
+ spectrum,
+ and channel
+ three is
+ for the
+ printer,
+ so something's
+ monitoring
+ channel three
+ on the other
+ side.
+ I think that
+ kind of thing
+ is part of
+ what Gustavo
+ is doing
+ with his
+ ROM in the
+ TPI mode,
+ if I'm
+ correct on
+ that.
+ David,
+ do you
+ recall?
+ He just
+ hijacks
+ the
+ list,
+ L print,
+ and copy
+ entirely,
+ because he's
+ done a lot
+ of enhancement
+ to it.
+ I'm just
+ unclear,
+ like,
+ where does
+ it go?
+ I know he
+ intercepts it,
+ but okay,
+ what happens?
+ it gets
+ sent out
+ to the
+ IO port,
+ IO 14 or
+ something like
+ that.
+ So the
+ Pico software
+ has to
+ listen for
+ printing.
+ That's
+ correct.
+ Okay.
+ And you
+ know what,
+ Tim,
+ what you
+ just said
+ sort of
+ triggered
+ something for
+ me is
+ if,
+ because the
+ L
+ built-in
+ commands,
+ you know,
+ assume a
+ 32-character
+ line length,
+ but there's
+ nothing
+ preventing
+ you from
+ doing,
+ like,
+ you know,
+ Tim Horner
+ and listening
+ to that
+ data bit
+ stream,
+ and then
+ taking
+ line one
+ and tacking
+ line two
+ onto the
+ end to
+ get 64
+ columns.
+ You know,
+ you have
+ to do
+ some
+ So there's
+ a question,
+ David.
+ You say it
+ assumes 32
+ characters.
+ Does it
+ assume that
+ or just
+ as in,
+ I'll call
+ it actively
+ assumed,
+ like after
+ 32 characters,
+ it throws
+ a carriage
+ return,
+ or is it
+ just say,
+ hey,
+ 32 characters
+ went by,
+ it's going
+ to wrap,
+ and I don't
+ really need
+ to do
+ anything,
+ therefore,
+ if the
+ thing is
+ 64
+ characters
+ wide,
+ it'll
+ just
+ happen.
+ The routines
+ don't even
+ look into
+ display file two
+ for the
+ data,
+ so you
+ get whatever's
+ in display
+ file one,
+ and I
+ think,
+ I think,
+ I think
+ whether or
+ not it
+ prints a
+ carriage return
+ will depend
+ on,
+ Oh,
+ this is,
+ yeah,
+ it's in the
+ wall.
+ Yeah.
+ Those,
+ those always
+ do an
+ image print,
+ though,
+ don't they?
+ Yes.
+ Yeah.
+ So to
+ actually have
+ a print
+ characters to
+ a device,
+ we have to
+ have a
+ different,
+ you can't
+ use the
+ regular print
+ routines,
+ you have to
+ set up a
+ channel driver.
+ Yes.
+ because the
+ existing print
+ channel is going
+ to go rasterize
+ things,
+ we need to
+ set up a
+ new driver
+ that just
+ takes the
+ characters,
+ possibly does
+ some small
+ manipulation,
+ and then sends
+ that on to
+ the PICO,
+ and then the
+ PICO's
+ program in
+ some way to
+ say what to
+ do with
+ that data.
+ Yeah.
+ Ryan?
+ Hi.
+ This is
+ Gustavo.
+ Yes.
+ He's alive.
+ Yes,
+ he's alive.
+ I'm remote,
+ and I know
+ my home,
+ and that's
+ why I have
+ a low
+ bandwidth,
+ that's why
+ I don't have
+ video setting,
+ but interesting
+ discussion,
+ and just
+ only for
+ clarification,
+ the ROM
+ of the
+ TS-PICO,
+ if you
+ have
+ setting
+ the
+ TPI
+ colon
+ tape,
+ the ROM
+ automatically
+ switch the
+ printing
+ routines
+ to the
+ special
+ handle
+ of the
+ communication,
+ and then
+ send
+ any
+ character
+ or any
+ copy of
+ the screen
+ in low
+ or high
+ resolution
+ mode
+ to the
+ PICO.
+ Actually,
+ the
+ inside
+ the
+ PICO
+ is not
+ supported
+ to process
+ the frames
+ with the
+ data.
+ The
+ data is
+ possible
+ to handle
+ in the
+ same way
+ that you
+ storage
+ a file.
+ You have
+ a different
+ header
+ to detect
+ that this
+ is an
+ lprint
+ command
+ or copy
+ command.
+ Both
+ routines
+ and both
+ routines
+ are supported
+ by the
+ ROM,
+ standard
+ ROM
+ of the
+ PICO.
+ It's not
+ implemented
+ yet
+ in the
+ hardware.
+ The
+ only
+ enhancement
+ regarding
+ to the
+ original
+ ROM
+ is that
+ the
+ lprint
+ support
+ color.
+ You can
+ print
+ in color
+ to the
+ printer.
+ You can
+ put
+ lprint
+ ink
+ 7,
+ 4,
+ whatever,
+ or paper,
+ and then
+ change the
+ paper
+ and
+ ink
+ color
+ dynamically.
+ That is
+ no support
+ for any
+ printing
+ of the
+ Sinclair
+ Spectrum
+ or
+ Timex.
+ This is
+ an
+ enhancement.
+ And also
+ you can
+ send
+ UDC
+ on the
+ fly
+ because you
+ can define
+ the UDC
+ character and
+ then I'll
+ print this
+ character and
+ send out to
+ the printer
+ the bitmap of
+ this specific
+ character in
+ real time.
+ This is
+ another
+ enhancement.
+ You need
+ to not
+ set in
+ nothing.
+ You need
+ to load
+ any
+ driver,
+ nothing.
+ Just only
+ put
+ tpi
+ colon
+ table.
+ So
+ are you
+ saying that
+ it's sending
+ rasterized
+ images
+ to the
+ people?
+ Yes,
+ yes,
+ of course,
+ in high
+ resolution too.
+ Yeah,
+ so I'm
+ talking more
+ about
+ character
+ stream
+ as an
+ option.
+ OK,
+ you can
+ put,
+ for
+ example,
+ LPRINCE,
+ character
+ pesos,
+ character
+ dollar,
+ any number,
+ or you
+ can set
+ any number
+ up to
+ the ASCII
+ table,
+ not as
+ a token,
+ as a binary,
+ with the
+ prefix
+ over.
+ If you
+ use the
+ prefix
+ over,
+ you send
+ up to
+ 128
+ value,
+ the
+ over
+ ASCII
+ value.
+ OK,
+ for example,
+ to send
+ the code
+ 255,
+ you only
+ need to
+ print
+ LPRINCE
+ over
+ 1
+ and then
+ CH
+ character
+ 127
+ because
+ set the
+ bit number
+ 8
+ with this
+ prefix.
+ The logic
+ is very
+ complete
+ and I
+ suggest
+ use the
+ routine
+ inside the
+ TPI
+ ROM.
+ Yeah,
+ I guess I
+ didn't
+ understand
+ that last
+ example
+ completely.
+ OK,
+ I will
+ provide you
+ a reference
+ of this
+ if you
+ like to
+ see.
+ But are
+ you saying
+ that that's
+ a mode
+ that sends
+ characters?
+ Pretend like
+ I'm trying
+ to send
+ data to
+ a mode.
+ OK,
+ if for
+ example,
+ if you
+ put
+ as a
+ standard
+ mode
+ with this
+ TPI
+ tape,
+ you then
+ print
+ LLIST
+ ENTER,
+ any
+ character
+ of the
+ basic
+ program
+ is sent
+ in ASCII
+ form
+ with the
+ frame,
+ standard
+ header
+ and then
+ the data
+ to the
+ PICO,
+ character
+ ASCII
+ by character
+ ASCII.
+ You can
+ capture,
+ for example,
+ in text
+ form and
+ then put
+ that file
+ if you
+ like.
+ OK,
+ so it is
+ sending
+ the character
+ codes,
+ but you're
+ saying there's
+ also a way
+ it sends
+ the images
+ of the
+ characters.
+ Depends.
+ In case
+ that you
+ support UDC
+ because UDC
+ is out of
+ the ASCII
+ range.
+ Oh,
+ I see.
+ So it's
+ treating those
+ special characters
+ differently.
+ Yes,
+ because it's
+ a bitmap
+ in reality.
+ OK,
+ I get it.
+ All right.
+ Because I was
+ really just
+ thinking about
+ if we just
+ had a generic
+ way to get
+ character data
+ and I guess
+ additionally
+ image data
+ to
+ at least
+ to the
+ PICO
+ and the
+ PICO
+ can then
+ send that
+ data on
+ based on
+ how we've
+ set it.
+ You've
+ kind of
+ got a
+ generic
+ way of
+ getting
+ image data
+ and character
+ data
+ off to
+ some
+ other
+ machine
+ potentially.
+ Yes,
+ I understand.
+ But for
+ example,
+ the TPI
+ extended
+ commands
+ for AirPrint
+ is
+ very
+ flexible
+ and was
+ thinking of
+ developer
+ in the
+ beginning
+ to reroute
+ the
+ ASCII stream
+ to different
+ devices.
+ For
+ example,
+ actually
+ it's not
+ supported
+ in the
+ firmware,
+ but if
+ you type
+ save
+ TPI
+ colon
+ LPT
+ space
+ for example
+ Capture
+ or any
+ another
+ extension,
+ you can
+ create a
+ file inside
+ the storage.
+ Or
+ if you put
+ I don't remember
+ the name
+ is MDM
+ or something,
+ you reroute
+ the string
+ to the
+ modem.
+ To the
+ modem in the
+ peripheral,
+ not in the
+ modem on the
+ machine.
+ Because any
+ character is
+ passed to the
+ printer,
+ then is
+ routed in the
+ device to
+ the output
+ as a
+ printer,
+ modem,
+ or any
+ other device
+ connected
+ to the
+ peripheral.
+ That is
+ a powerful
+ of this
+ command and
+ this intercept
+ of the
+ data.
+ This is a
+ natural way
+ to send
+ out
+ information
+ from the
+ Timex.
+ Okay.
+ Okay?
+ And in the
+ release one,
+ we only
+ support the
+ save and
+ load
+ of the
+ storage
+ TPI
+ commands.
+ This
+ very powerful
+ tool.
+ And this
+ is another
+ reason because
+ it's impossible
+ to modify
+ nothing because
+ I have a
+ single byte
+ extra in
+ the ROM
+ space.
+ Because all
+ these
+ functionalities
+ are implemented
+ but not
+ used in
+ the
+ actual
+ firmware.
+ Okay.
+ Gustafo.
+ Yep.
+ Here,
+ Johan Kuldan
+ here.
+ I was,
+ yes,
+ I'm
+ joining
+ for the
+ short
+ time.
+ I can't
+ seem to
+ get my
+ picture on
+ it.
+ So you
+ have to
+ do it by
+ voice at
+ this moment.
+ As I
+ hear you
+ speaking,
+ I think
+ the Pico
+ is more
+ acting like
+ an
+ interface
+ one and
+ using the
+ streams to
+ exchange
+ exchange data
+ between
+ devices
+ and not
+ as much
+ as a
+ printer
+ device.
+ Am I
+ correct?
+ Yes,
+ yes,
+ correct.
+ I
+ reroute
+ only
+ the
+ standard
+ printer
+ device
+ output.
+ I
+ not
+ reroute
+ or
+ modify
+ any
+ channel
+ or
+ streams
+ different
+ for the
+ tree.
+ Okay,
+ tree is
+ the
+ printer
+ channel.
+ This
+ happened
+ because
+ the
+ implementation
+ of the
+ commands
+ TPI
+ 40 years
+ ago
+ was to
+ support
+ a
+ listing
+ in
+ another
+ computer
+ not
+ on
+ the
+ thermal
+ paper.
+ Okay,
+ the idea
+ was
+ extract
+ the
+ listing
+ of
+ the
+ programs
+ in
+ BASIC
+ or an
+ assembly
+ language
+ to
+ different
+ printing.
+ And
+ this
+ printer
+ in my
+ case
+ is not
+ connected
+ to
+ the
+ Timex.
+ That's
+ why
+ I
+ modified
+ the
+ ROM
+ and
+ create
+ this
+ specific
+ commands
+ and
+ ROM
+ also
+ to
+ storage
+ and
+ also
+ to
+ capture
+ the
+ program.
+ Okay.
+ Now
+ with the
+ past of
+ the
+ years
+ we
+ have
+ a
+ new
+ tool
+ that
+ can
+ use
+ these
+ specific
+ commands
+ to
+ enhancement
+ and
+ also
+ to
+ create
+ more
+ powerful
+ basic
+ functionality.
+ One
+ of
+ the
+ main
+ idea
+ with
+ this
+ command
+ is
+ used
+ from
+ the
+ basic.
+ You
+ don't
+ need
+ any
+ special
+ knowledge
+ to
+ use.
+ Just
+ only
+ save
+ load
+ and
+ then
+ enter
+ in
+ basic.
+ as
+ I
+ recall
+ it's
+ just
+ like
+ the
+ interface
+ one
+ is
+ acting
+ on
+ a
+ network
+ where
+ you
+ could
+ send
+ files
+ over
+ a
+ network
+ as
+ well
+ with
+ open
+ channel
+ one
+ two
+ seven
+ eight
+ whatever
+ and
+ then
+ you
+ send
+ it
+ over
+ that
+ channel
+ a
+ full
+ file
+ and
+ it
+ doesn't
+ matter
+ if
+ it's
+ a
+ picture
+ or
+ text
+ or
+ whatever
+ it
+ just
+ sends
+ out
+ the
+ file
+ and
+ I
+ think
+ that's
+ a bit
+ what
+ you're
+ saying
+ as
+ well
+ yes
+ of
+ course
+ and
+ we
+ thinking
+ to
+ support
+ the
+ rest
+ array
+ intercept
+ in
+ the
+ next
+ board
+ to support
+ this
+ feature
+ with
+ extended
+ commands
+ that
+ is
+ the
+ next
+ step
+ of
+ the
+ PICO
+ operating
+ system
+ but
+ not
+ in
+ the
+ actual
+ hardware
+ it's
+ maybe
+ new
+ release
+ and
+ what
+ about
+ don't
+ know
+ if
+ this
+ has
+ been
+ in
+ the
+ conversation
+ but
+ if
+ you
+ want
+ to
+ make
+ print
+ out
+ to
+ printer
+ and
+ it's
+ a
+ picture
+ or
+ something
+ like
+ that
+ then
+ you
+ need
+ to
+ send
+ out
+ control
+ codes
+ and
+ I
+ made
+ a
+ program
+ for
+ sending
+ a
+ picture
+ from
+ the
+ ZX
+ spectrum
+ to
+ a
+ non
+ ZX
+ printer
+ for
+ instance
+ an
+ absent
+ printer
+ or
+ whatever
+ and
+ it
+ had
+ to
+ send
+ some
+ control
+ codes
+ before
+ you
+ could
+ send
+ a
+ line
+ of
+ data
+ and
+ it's
+ not
+ working
+ like
+ the
+ copy
+ command
+ that's
+ not
+ working
+ on
+ not
+ ZX
+ printer
+ like
+ the
+ GP50S
+ or
+ something
+ like
+ that
+ yes
+ I
+ understand
+ but
+ this
+ is
+ different
+ internal
+ process
+ in
+ for
+ example
+ in
+ the
+ copy
+ command
+ is
+ the
+ more
+ low
+ level
+ instruction
+ I
+ send
+ if
+ you
+ are
+ working
+ in
+ the
+ standard
+ timex
+ mode
+ is
+ 32
+ columns
+ I
+ send
+ only
+ the
+ 6k
+ of
+ the
+ of
+ the
+ memory
+ the
+ video
+ memory
+ to
+ the
+ Pico
+ and
+ then
+ the
+ Pico
+ process
+ in
+ raw
+ the
+ data
+ to
+ send
+ out
+ the
+ printer
+ in
+ case
+ that
+ you
+ have
+ the
+ second
+ screen
+ enabled
+ or
+ high
+ resolution
+ mode
+ I
+ send
+ the
+ full
+ screens
+ to
+ the
+ Pico
+ and
+ then
+ the
+ Pico
+ need
+ to
+ interleave
+ the
+ memory
+ and
+ create
+ the
+ output
+ in
+ the
+ printer
+ that
+ is
+ the
+ process
+ how
+ this
+ work
+ you
+ have
+ the
+ data
+ as
+ the
+ computer
+ has
+ in
+ the
+ memory
+ that
+ is
+ the
+ idea
+ then
+ the
+ Pico
+ process
+ the
+ information
+ is
+ clear
+ or
+ yeah
+ so
+ I mean
+ the
+ portion
+ about
+ doing
+ the
+ screen
+ copy
+ is
+ reasonably
+ clear
+ to me
+ to
+ rephrase
+ what
+ you
+ just
+ said
+ you're
+ literally
+ dumping
+ whatever's
+ in
+ display
+ file
+ one
+ or
+ with
+ high
+ resolution
+ modes
+ do you
+ do
+ both
+ display
+ files
+ Gustavo
+ yes
+ of course
+ I
+ send
+ the
+ display
+ file
+ zero
+ and
+ display
+ file
+ one
+ okay
+ you're
+ just
+ doing
+ a
+ raw
+ data
+ dump
+ to
+ the
+ Pico
+ and
+ then
+ the
+ Pico
+ figures
+ out
+ what
+ to
+ do
+ with
+ that
+ exactly
+ exactly
+ I
+ do
+ that
+ because
+ I
+ don't
+ have
+ space
+ in
+ the
+ rom
+ to
+ process
+ any
+ interleave
+ or
+ nothing
+ well
+ I mean
+ you've
+ got that
+ 8k
+ in the
+ XROM
+ but
+ we'll
+ set that
+ aside
+ for now
+ but for
+ Lprint
+ and
+ Llist
+ what are
+ you sending
+ you're
+ sending
+ the
+ ASCII
+ data
+ characters
+ to
+ the
+ Pico
+ ASCII
+ plus
+ extension
+ of
+ the
+ tokens
+ as
+ the
+ standard
+ listing
+ work
+ for
+ example
+ if you
+ have
+ in
+ the
+ middle
+ of
+ the
+ basic
+ oh
+ you
+ expand
+ the
+ tokens
+ exactly
+ okay
+ you receive
+ ASCII
+ okay
+ plus
+ the
+ control
+ codes
+ yeah
+ so
+ what
+ about
+ what
+ about
+ the
+ three
+ or
+ four
+ characters
+ oh
+ yeah
+ yeah
+ what
+ about
+ the
+ characters
+ that
+ are
+ on
+ keys
+ one
+ through
+ eight
+ the
+ little
+ graphics
+ characters
+ I send
+ the token
+ of the
+ color
+ and then
+ the number
+ of the
+ color
+ oh
+ no
+ the little
+ graphics
+ in between
+ the
+ like
+ the
+ they're
+ just
+ the square
+ I think
+ he was
+ saying
+ that he
+ sends
+ a code
+ for those
+ plus
+ an image
+ is that
+ correct
+ standard
+ for
+ example
+ if you
+ type
+ the
+ color
+ in the
+ middle
+ of the
+ program
+ as you
+ can
+ set
+ in
+ yeah
+ in the
+ normal
+ behavior
+ on the
+ screen
+ you see
+ a different
+ color
+ of the
+ listing
+ of the
+ program
+ listing
+ right
+ yeah
+ okay
+ if you
+ change
+ the color
+ and then
+ set
+ blue
+ red
+ or
+ any
+ color
+ you
+ receive
+ a
+ prefix
+ token
+ with
+ the
+ color
+ of
+ ink
+ or
+ paper
+ and
+ then
+ the
+ number
+ of
+ the
+ color
+ you
+ need
+ to
+ process
+ this
+ to
+ create
+ the
+ output
+ but
+ what
+ if
+ you
+ used
+ a
+ special
+ graphic
+ token
+ that's
+ on
+ the
+ five
+ key
+ which
+ is
+ a
+ black
+ it's
+ if
+ you
+ take
+ a
+ square
+ and
+ divide
+ it
+ into
+ four
+ quadrants
+ the
+ two
+ left
+ quadrants
+ are
+ black
+ the
+ two
+ right
+ quadrants
+ are
+ white
+ on
+ the
+ five
+ in
+ this
+ case
+ if
+ you
+ have
+ a
+ special
+ token
+ I
+ send
+ the
+ prefix
+ you
+ remember
+ that
+ the
+ Pico
+ communication
+ has
+ header
+ plus
+ the
+ data
+ okay
+ in
+ the
+ header
+ you
+ receive
+ not
+ text
+ character
+ you
+ receive
+ a
+ binary
+ character
+ okay
+ and
+ then
+ the
+ bytes
+ of
+ this
+ specific
+ token
+ or
+ UDC
+ okay
+ and
+ then
+ you
+ need
+ to
+ pass
+ at
+ the
+ dot
+ mode
+ in
+ any
+ printer
+ and
+ select
+ the
+ dot
+ okay
+ okay
+ and
+ so
+ then
+ it's
+ up
+ to
+ the
+ Pico
+ to
+ sort
+ that
+ out
+ exactly
+ cool
+ so
+ for
+ example
+ David
+ you
+ could
+ take
+ in
+ the
+ case
+ of
+ the
+ block
+ graphics
+ the
+ Pico
+ could
+ take
+ does
+ get
+ the
+ code
+ for
+ the
+ character
+ in
+ the
+ header
+ it
+ could
+ opt
+ to
+ turn
+ that
+ into
+ the
+ corresponding
+ unicode
+ character
+ pass
+ on
+ if
+ it
+ wanted
+ to
+ do
+ that
+ right
+ or
+ if
+ it's
+ going
+ to
+ say
+ an
+ Epson
+ printer
+ it
+ could
+ opt
+ to
+ then
+ go
+ send
+ escape
+ codes
+ to
+ send
+ a
+ bit
+ pattern
+ and
+ use
+ the
+ bit
+ pattern
+ that
+ was
+ given
+ and
+ the
+ same
+ thing
+ for
+ the
+ UDGs
+ you
+ could
+ just
+ like
+ this
+ is
+ a
+ UDG
+ I'm
+ going
+ to
+ send
+ the
+ bit
+ pattern
+ in
+ escape
+ P2
+ magic
+ okay
+ okay
+ so
+ all we
+ need to
+ do
+ just
+ is
+ write
+ some
+ code
+ that
+ runs
+ on
+ that
+ mini
+ Pico
+ that
+ talks
+ to
+ talks
+ escape
+ P2
+ over
+ USB
+ for
+ example
+ if
+ you
+ change
+ the
+ paper
+ color
+ in
+ the
+ middle
+ of
+ the
+ listing
+ program
+ you
+ receive
+ the
+ first
+ character
+ is
+ 17
+ and
+ then
+ the
+ color
+ number
+ this
+ is
+ paper
+ control
+ or
+ 16
+ in
+ the
+ case
+ of
+ ink
+ control
+ or
+ bright
+ or
+ inverse
+ is
+ 19
+ or
+ 20
+ and
+ Gustavo
+ is
+ 16
+ or 17
+ I don't
+ know off
+ the top
+ of my
+ head
+ are
+ those
+ the
+ timex
+ codes
+ for
+ ink
+ and
+ paper
+ yes
+ okay
+ thank you
+ all right
+ and also
+ inverse
+ the
+ hex
+ code
+ I don't
+ know
+ hex
+ you mean
+ hex
+ Gustavo
+ do you
+ mean
+ decimal
+ 16
+ or hexadecimal
+ 16
+ no
+ decimal
+ in
+ hexadecimal
+ 11
+ 12
+ okay
+ so
+ that's
+ control
+ code
+ region
+ exactly
+ yeah
+ because
+ control
+ 8
+ is
+ like
+ bell
+ or
+ something
+ or
+ control
+ there
+ anyway
+ any
+ of
+ my
+ implementation
+ I'm
+ full
+ compatible
+ with
+ with
+ spectrum
+ and
+ timex
+ code
+ okay
+ consulting
+ my
+ reference
+ yeah
+ ink is
+ 16
+ decimal
+ paper
+ 17
+ decimal
+ oh
+ oh
+ I
+ was
+ thinking
+ the
+ inverse
+ never
+ mind
+ okay
+ yeah
+ those
+ those
+ those
+ those
+ control
+ codes
+ from
+ 16
+ to
+ 21
+ decimal
+ and
+ yeah
+ and
+ and Ryan
+ when you
+ say
+ consulting
+ your
+ reference
+ you're
+ you're
+ literally
+ talking
+ I'm
+ just
+ going to
+ spotlight
+ you
+ for a
+ second
+ you're
+ literally
+ I
+ want you
+ to plug
+ them
+ I want
+ you to
+ you know
+ tell us
+ tell us
+ the value
+ of this
+ thing
+ value
+ this
+ thing
+ is
+ I don't
+ have to
+ reach over
+ there
+ and open
+ up my
+ manual
+ to the
+ tab
+ paper
+ and
+ put
+ more
+ luckily
+ I'm using
+ one of the
+ extra ones
+ I got
+ to suffer
+ all the
+ wear and
+ tear
+ so but
+ this helps
+ because then
+ you got
+ your
+ decimal
+ hex
+ the character
+ well of course
+ we're in the
+ control area
+ so let's
+ look down
+ here so
+ you got a
+ character
+ I'll also
+ if that
+ character has
+ a
+ these are
+ the
+ what does
+ he make
+ base
+ equivalents
+ so if you
+ if you need
+ to put those
+ in a
+ source document
+ in your
+ computer
+ for source
+ code
+ you would
+ use those
+ instead
+ and then
+ there's also
+ how to
+ type them
+ there's a
+ little
+ there's that
+ little
+ cheat
+ for the
+ for the
+ cursor mode
+ and shifts
+ to get to
+ these keys
+ and then
+ you know
+ what some
+ of these
+ control
+ codes
+ are
+ and
+ I'm
+ seeing it
+ backwards
+ so it's a
+ little
+ difficult
+ but
+ but yeah
+ and then
+ then on
+ into the
+ graphics
+ block
+ graphics
+ and
+ keywords
+ so that's
+ really handy
+ if I'm
+ like
+ looking at
+ memory
+ and I'm
+ like
+ trying to
+ look for
+ a keyword
+ in memory
+ I can just
+ quickly
+ search
+ find it
+ and get
+ its code
+ to see
+ you know
+ if I've
+ got the
+ right keyword
+ that I'm
+ finding in
+ memory
+ or something
+ like that
+ or
+ simply just
+ translate
+ the
+ hex
+ and back
+ only for
+ your
+ reference
+ when the
+ Lprint
+ is in
+ text
+ format
+ I
+ exchange
+ with
+ the
+ Pico
+ the
+ character
+ type
+ the
+ character
+ type
+ could be
+ ASCII
+ is
+ value
+ as
+ one
+ two
+ is
+ a
+ bitmap
+ in
+ cast
+ UDG
+ or
+ different
+ printer
+ flag
+ listing
+ for
+ example
+ you
+ remember
+ on
+ the
+ on
+ the
+ variables
+ system
+ variables
+ you
+ have
+ the
+ attribute
+ color
+ attribute
+ permanent
+ I
+ exchanged
+ this
+ value
+ to
+ the
+ Pico
+ because
+ you
+ need
+ to
+ know
+ what
+ is
+ the
+ color
+ that
+ you
+ using
+ on
+ the
+ screen
+ to
+ reproduce
+ the
+ exact
+ copy
+ of
+ the
+ image
+ and
+ also
+ the
+ printing
+ flag
+ I
+ sent
+ to
+ you
+ also
+ the
+ exchange
+ of
+ the
+ system
+ variable
+ flags
+ you
+ have
+ all
+ the
+ information
+ to
+ recreate
+ the
+ exact
+ copy
+ of
+ the
+ screen
+ and
+ I
+ just
+ want
+ to
+ share
+ that
+ thing
+ that
+ you
+ just
+ showed
+ us
+ Ryan
+ is
+ on
+ the
+ website
+ if
+ you
+ go
+ to
+ Ryan
+'s
+ individual
+ page
+ and
+ it's
+ list
+ there's
+ one
+ for
+ you
+ have
+ one
+ for
+ the
+ 81
+ slash
+ 1000
+ and
+ you've
+ got
+ one
+ for
+ the
+ spectrum
+ 2068
+ right
+ yeah
+ so
+ it's
+ just
+ a
+ bit
+ who's
+ who's
+ going to
+ do
+ the
+ investigation
+ of
+ how
+ to
+ write
+ how
+ to
+ print
+ from
+ a
+ Pico
+ to
+ a
+ printer
+ over
+ USB
+ I
+ mean
+ the
+ ESC
+ P2
+ part
+ seems
+ like
+ the
+ easiest
+ of
+ that
+ I
+ wonder
+ if
+ that
+ even
+ exists
+ a
+ Pico
+ Raspberry
+ Pico
+ Pi
+ library
+ for
+ I
+ think
+ the
+ other
+ thing
+ Gustavo
+ said
+ was
+ that
+ he's
+ only
+ intercepting
+ stream
+ number
+ three
+ Gustavo
+ you're
+ intercepting
+ the
+ stream
+ or
+ are
+ you
+ just
+ no
+ I
+ replaced
+ the
+ ROM
+ routine
+ ROM
+ routine
+ right
+ I
+ not
+ working
+ with
+ the
+ stream
+ because
+ if
+ in
+ case
+ you
+ have
+ for
+ example
+ an
+ ARGO
+ printer
+ interface
+ you
+ load
+ the
+ driver
+ and
+ this
+ total
+ compatible
+ with
+ any
+ printing
+ driver
+ exists
+ in the
+ world
+ that's
+ that's
+ why
+ I
+ not
+ intercept
+ nothing
+ I
+ guess
+ I'm
+ confused
+ are you
+ saying
+ you're
+ compatible
+ with
+ the
+ other
+ drivers
+ because
+ you
+ don't
+ interfere
+ with
+ them
+ is
+ that
+ how
+ you're
+ saying
+ exactly
+ because
+ the
+ normal
+ output
+ in
+ the
+ ROM
+ of
+ the
+ ROM
+ routine
+ I
+ intercept
+ this
+ and
+ the
+ method
+ to
+ send
+ the
+ data
+ to
+ the
+ printer
+ is
+ different
+ in
+ case
+ that
+ the
+ thermal
+ printer
+ you
+ send
+ dots
+ okay
+ in
+ this
+ case
+ I
+ send
+ the
+ data
+ directly
+ to
+ the
+ Pico
+ that's
+ the
+ reason
+ because
+ it's
+ compatible
+ 100%
+ with
+ any
+ software
+ available
+ and
+ also
+ you
+ have
+ in
+ case
+ that
+ you
+ send
+ the
+ command
+ save
+ tpi
+ colon
+ tape
+ to
+ return
+ to
+ the
+ tape
+ output
+ you
+ can
+ use
+ the
+ standard
+ alpha
+ comp
+ or
+ 2040
+ printing
+ and
+ also
+ works
+ fine
+ with
+ the
+ terminal
+ printing
+ connector
+ in
+ the
+ standard
+ tape
+ output
+ you
+ use
+ the
+ standard
+ printer
+ in
+ the
+ machine
+ you
+ don't
+ lose
+ the
+ standard
+ communication
+ with the
+ thermal
+ printing
+ you
+ have
+ boats
+ depend
+ if you
+ are using
+ tape
+ or
+ SD
+ card
+ right
+ that's
+ when
+ it's
+ in
+ the
+ Pico
+ SD
+ card
+ mode
+ you're
+ capturing
+ the
+ data
+ and
+ saying
+ it
+ to
+ the
+ Pico
+ if the
+ user
+ switches
+ to
+ the
+ tape
+ mode
+ the
+ original
+ ROM
+ routines
+ are
+ there
+ basically
+ yes
+ okay
+ and so
+ it
+ sends
+ to
+ whatever
+ the
+ real
+ device
+ is
+ okay
+ I'm
+ just
+ a little
+ confused
+ in
+ the
+ Pico
+ mode
+ what
+ you're
+ I know
+ you're
+ saying
+ you're
+ replacing
+ the
+ ROM
+ routine
+ you say
+ you're
+ not
+ intercepting
+ I'm
+ just
+ you're
+ obviously
+ grabbing
+ something
+ is it
+ the channel
+ the stream
+ or something
+ else
+ because
+ basically
+ Lprint's
+ equivalent
+ to
+ printing
+ to
+ whichever
+ channel
+ that is
+ I forget
+ which
+ number
+ channel
+ 3
+ is
+ P
+ in
+ letter
+ or
+ 3
+ in
+ number
+ print
+ hashtag
+ 3
+ is
+ equal
+ to
+ Lprint
+ right
+ so
+ either
+ you're
+ intercepting
+ channel
+ 3
+ or
+ channel
+ printing
+ to
+ channel
+ 3
+ calls
+ the
+ ROM
+ routine
+ and you
+ just
+ replace
+ the ROM
+ routine
+ that it
+ winds up
+ calling
+ is that
+ what you're
+ saying
+ exactly
+ but
+ I know
+ replacement
+ the offset
+ in the
+ stream
+ table
+ because
+ stream
+ table
+ continue
+ pointing
+ to
+ the
+ ROM
+ original
+ ROM
+ address
+ so
+ for
+ example
+ if I
+ open
+ channel
+ 3
+ on
+ some
+ other
+ device
+ open
+ stream
+ 3
+ sorry
+ on
+ some
+ other
+ channel
+ it
+ won't
+ go to
+ the
+ printer
+ it
+ won't
+ go to
+ your
+ routine
+ anymore
+ if I
+ say
+ print
+ okay
+ go to
+ my
+ routine
+ if you
+ have
+ a
+ select
+ SD
+ card
+ if you
+ go to
+ the
+ original
+ timex
+ routine
+ if you
+ put
+ tape
+ on the
+ TPI
+ yeah
+ yeah
+ I
+ understand
+ that
+ part
+ I'm
+ just
+ trying
+ to say
+ figure
+ out
+ what
+ precisely
+ am I
+ directing
+ data to
+ whether
+ it's
+ and it
+ sounds like
+ it's
+ really
+ ultimately
+ the
+ channel
+ of
+ printer
+ points to
+ the ROM
+ and that's
+ where
+ your
+ routine
+ gets
+ it
+ steps
+ in
+ yeah
+ and if
+ you
+ changed
+ where
+ the
+ channel
+ pointed
+ to
+ you
+ had
+ another
+ you know
+ another
+ printer
+ you know
+ driver
+ sitting in
+ RAM
+ somewhere
+ else
+ and you
+ changed
+ where
+ that
+ channel
+ points
+ from
+ ROM
+ to
+ point
+ to
+ this
+ other
+ thing
+ then
+ LList
+ and Lprint
+ would go
+ to that
+ other
+ thing
+ yeah
+ I don't
+ know
+ that you
+ can
+ change
+ the
+ channel
+ pointer
+ for the
+ printer
+ though
+ I don't
+ remember
+ off the top
+ of my
+ head
+ if you
+ can
+ maybe
+ maybe
+ you can
+ I thought
+ that was
+ the idea
+ behind the
+ streams
+ is that
+ I could
+ ideally
+ tell
+ the
+ software
+ you know
+ hey
+ by default
+ print
+ to
+ stream
+ three
+ and you'll
+ get to
+ the
+ printer
+ and then
+ I could
+ just
+ open
+ stream
+ three
+ on
+ some
+ other
+ thing
+ and
+ redirect
+ it
+ but
+ if
+ it
+ prints
+ directly
+ to
+ the
+ device
+ the
+ channel
+ then
+ you
+ can't
+ do
+ that
+ sort
+ of
+ thing
+ redirecting
+ to
+ the
+ device
+ I
+ used
+ a
+ similar
+ trick
+ on
+ this
+ AT
+ emulator
+ from
+ Gertor
+ Lunter
+ where
+ you
+ could
+ redirect
+ output
+ to
+ a
+ text
+ file
+ and
+ using
+ channel
+ three
+ I
+ could
+ use
+ with
+ Lprint
+ to
+ make
+ listings
+ from
+ my
+ files
+ to
+ a
+ text
+ file
+ so
+ it
+ was
+ quite
+ handy
+ to
+ do
+ and
+ so
+ when
+ you
+ did
+ that
+ were
+ you
+ changing
+ where
+ the
+ stream
+ pointed
+ to
+ or
+ where
+ the
+ channel
+ pointed
+ to
+ first
+ you
+ had
+ to
+ select
+ on
+ the
+ emulator
+ the
+ interface
+ one
+ and
+ then
+ you
+ opened
+ channel
+ three
+ as
+ a
+ text
+ device
+ and
+ printed
+ the
+ data
+ you
+ had
+ to
+ that
+ channel
+ print
+ text
+ and
+ then
+ it
+ went
+ into
+ a
+ text
+ file
+ that's
+ how
+ I
+ created
+ a lot
+ of
+ sources
+ I
+ had
+ on
+ my
+ spectrum
+ into
+ a
+ PC
+ version
+ makes
+ sense
+ yeah
+ okay
+ and
+ there's
+ one
+ other
+ thing
+ I
+ think
+ in
+ I
+ hear
+ Gustavo
+ talking
+ about
+ using
+ the
+ alpha
+ com
+ printer
+ or
+ the
+ thermal
+ printer
+ what
+ if
+ you
+ connect
+ a
+ non
+ set
+ expect
+ a
+ printer
+ to
+ the
+ spectrum
+ with
+ the
+ printer
+ interface
+ for
+ instance
+ in
+ parallel
+ printer
+ I
+ had
+ back
+ in
+ those
+ years
+ if
+ you
+ want
+ to
+ make
+ a
+ print
+ to
+ that
+ device
+ then
+ you
+ have
+ to
+ send
+ goal
+ codes
+ as well
+ and
+ I
+ still
+ have
+ a
+ booklet
+ with
+ code
+ to
+ not
+ set
+ expect
+ to
+ enter
+ so
+ it
+ might
+ be
+ usable
+ to
+ send
+ those
+ codes
+ to
+ a
+ USB
+ printer
+ as well
+ I
+ think
+ yes
+ yes
+ no
+ of
+ course
+ the
+ idea
+ is
+ because
+ the
+ USB
+ stack
+ is
+ high
+ in
+ process
+ to
+ run
+ on
+ the
+ CAD
+ that's
+ why
+ you
+ need
+ a
+ coprocessor
+ to run
+ the
+ USB
+ interconnection
+ it's high
+ demand
+ and also
+ the timing
+ is very
+ precise
+ to
+ response
+ or whatever
+ that's
+ why
+ for
+ USB
+ application
+ is
+ necessary
+ another
+ microprocessor
+ in this
+ case
+ a Pico
+ okay
+ I assume
+ that if
+ you are
+ running
+ Epson
+ escape
+ P2
+ commands
+ over the
+ USB
+ you only
+ need to
+ send
+ the raw
+ data
+ as
+ a
+ normal
+ Lprint
+ process
+ when you
+ have a
+ centronic
+ port
+ I'm thinking
+ that the
+ Epson
+ not change
+ nothing
+ USB
+ is
+ just
+ only
+ a
+ connectivity
+ issue
+ it's
+ not
+ a
+ protocol
+ different
+ the
+ centronic
+ port
+ is
+ capable
+ of
+ printing
+ characters
+ drivers
+ but when
+ you
+ send
+ a
+ bit
+ image
+ you
+ have
+ to
+ send
+ all
+ codes
+ so
+ it
+ won't
+ react
+ as
+ a
+ control
+ as
+ a
+ code
+ but
+ as
+ a
+ bit
+ image
+ so
+ you
+ have
+ to
+ send
+ codes
+ to
+ it
+ as
+ well
+ exactly
+ yeah
+ yeah
+ but
+ the
+ magic
+ of
+ this
+ is
+ you
+ need
+ to
+ replace
+ nothing
+ in
+ the
+ ROM
+ because
+ the
+ operating
+ system
+ on
+ the
+ TSP
+ works
+ with
+ this
+ specific
+ capture
+ of the
+ data
+ in text
+ or
+ in
+ binary
+ or raw
+ image
+ of the
+ screen
+ okay
+ and
+ support
+ a
+ high
+ resolution
+ mode
+ because
+ I
+ send
+ both
+ screens
+ to
+ the
+ Pico
+ and
+ then
+ the
+ Pico
+ need
+ to
+ recreate
+ in
+ the
+ standard
+ printing
+ as
+ you
+ connect
+ to
+ this
+ device
+ if
+ you
+ like
+ some
+ HP
+ or
+ whatever
+ or
+ BMP
+ also
+ you
+ can
+ create
+ a
+ virtual
+ screen
+ creating
+ a
+ BMP
+ file
+ okay
+ this
+ is
+ another
+ option
+ and
+ the
+ Pico
+ can
+ do
+ the
+ magic
+ of
+ turning
+ that
+ into
+ the
+ escape
+ codes
+ that
+ the
+ printer
+ needs
+ for
+ the
+ bitmaps
+ yeah
+ yeah
+ it's
+ secondary
+ to
+ support
+ the
+ USB
+ connect
+ direct
+ online
+ to
+ the
+ printing
+ because
+ if you
+ have
+ the
+ files
+ you
+ get
+ the
+ BMP
+ or
+ get
+ the
+ text
+ file
+ and
+ then
+ you
+ print
+ in
+ your
+ PC
+ or
+ Mac
+ computer
+ in
+ any
+ printing
+ yeah
+ that's
+ true
+ it's
+ true
+ too
+ yeah
+ or
+ PDF
+ if
+ you
+ create
+ a
+ PDF
+ great
+ get
+ the
+ file
+ and
+ then
+ printing
+ whatever
+ printing
+ or
+ send
+ by
+ email
+ or
+ whatever
+ yeah
+ David
+ yes
+ sir
+ anyway
+ we can
+ see if
+ there's
+ any
+ other
+ well
+ I see
+ Ingo
+ showed up
+ to talk
+ about
+ in the
+ last 15
+ minutes
+ Ingo
+ guys
+ how you
+ doing
+ I'm
+ doing
+ well
+ just
+ been
+ crazy
+ busy
+ so
+ I
+ just
+ now
+ was
+ able
+ to
+ join
+ the
+ group
+ and
+ I
+ thought
+ I'd
+ be a
+ fly
+ on the
+ wall
+ for a
+ little
+ bit
+ while
+ you
+ guys
+ were
+ discussing
+ all
+ those
+ goodies
+ how's
+ everybody
+ else
+ good
+ Ingo
+ you're
+ not a
+ big
+ 2068
+ person
+ are you
+ not
+ yet
+ I
+ own
+ one
+ I
+ bought
+ one
+ online
+ and
+ then
+ I
+ got
+ another
+ one
+ from
+ my
+ brother
+ from
+ Stuart
+ and
+ we've
+ been
+ so
+ focused
+ on
+ the
+ Kilo
+ Zed
+ project
+ that
+ I
+ don't
+ want
+ to
+ throw
+ any
+ time
+ at
+ anything
+ until
+ we
+ get
+ Kilo
+ Zed
+ done
+ but
+ my
+ brother
+ and I
+ have
+ already
+ talked
+ about
+ a few
+ things
+ that
+ are
+ 2068
+ related
+ and
+ I
+ really
+ want
+ to
+ start
+ getting
+ to
+ where
+ I
+ get
+ a
+ little
+ bit
+ of
+ parody
+ with
+ you
+ guys
+ on
+ the
+ Pico
+ project
+ and
+ everything
+ right
+ now
+ I
+ okay
+ and
+ Christian
+ you came
+ in a
+ little bit
+ late
+ Christian
+ do you
+ know
+ what
+ a
+ 2060
+ is
+ 2060
+ it's
+ a
+ so
+ let me
+ see if
+ I can
+ find
+ this
+ picture
+ there's
+ a
+ when
+ timex
+ oh
+ I'm
+ sorry
+ I
+ misunderstood
+ David
+ I thought
+ you said
+ a 2068
+ well
+ yes
+ and
+ that
+ right
+ so I
+ was
+ leading
+ into
+ that
+ they're
+ connected
+ okay
+ it's
+ not
+ it's
+ not
+ it
+ wasn't
+ total
+ random
+ and
+ I'm
+ trying
+ to
+ remember
+ where
+ I
+ have
+ that
+ picture
+ oh
+ I
+ think
+ I
+ can
+ just
+ bring
+ it
+ up
+ off
+ my
+ computer
+ so
+ Christian
+ to
+ catch
+ you
+ up
+ Timex
+ proposed
+ a
+ device
+ can I
+ make
+ this
+ any
+ bigger
+ new
+ attachment
+ page
+ there we
+ go
+ oh
+ cool
+ there we
+ go
+ I
+ can
+ share
+ it
+ Timex
+ proposed
+ a
+ device
+ called
+ the
+ 2060
+ and
+ here's
+ okay
+ so here's
+ the complete
+ system
+ right
+ you've
+ got your
+ 2068
+ there
+ with a
+ with a
+ cartridge
+ just kind
+ of hanging
+ out
+ I don't
+ know how
+ it's
+ hanging
+ out
+ like
+ that
+ but
+ there
+ it
+ is
+ there's
+ this
+ unit
+ that
+ the
+ 2060
+ itself
+ is
+ kind
+ of
+ slotted
+ into
+ and
+ that's
+ called
+ the
+ 2060
+ and
+ it was
+ the
+ 2060
+ bus
+ expansion
+ unit
+ on the
+ top
+ right
+ is a
+ 2020
+ cassette
+ player
+ top
+ left
+ is a
+ 2050
+ modem
+ those
+ little
+ things
+ on top
+ are
+ called
+ micro
+ drives
+ and
+ they
+ would
+ have
+ taken
+ a
+ little
+ actually
+ you
+ have
+ one
+ of
+ those
+ cassettes
+ Christian
+ that
+ little
+ cassette
+ I have
+ an
+ example
+ here
+ oh
+ yeah
+ Ryan
+ let me
+ spotlight
+ you
+ for a
+ second
+ so
+ yeah
+ okay
+ so Ryan
+ that's a
+ that's a
+ micro
+ drive
+ tape
+ right
+ oh
+ I
+ unspot
+ remove
+ spotlight
+ okay
+ and
+ and then
+ off to
+ the left
+ is a
+ 2080
+ printer
+ timex
+ they got
+ off the
+ cassette
+ drive
+ the
+ cassette
+ thing
+ on the
+ right
+ hand
+ side
+ that
+ you
+ see
+ the
+ modem
+ was
+ finished
+ and
+ the
+ manufacturer
+ had
+ them
+ but
+ timex
+ went out
+ of business
+ before
+ then
+ before
+ they could
+ take
+ ownership
+ and start
+ shipping
+ them
+ I
+ don't
+ think
+ that
+ the
+ tape
+ drives
+ got to
+ be
+ anything
+ more
+ than
+ the
+ mock-ups
+ that
+ we're
+ looking
+ at
+ now
+ and
+ the
+ 2060
+ itself
+ was
+ the
+ would
+ have
+ hardware
+ inside
+ of it
+ to make
+ the
+ micro
+ drives
+ work
+ and
+ some
+ other
+ features
+ and
+ so
+ this
+ has
+ been
+ a
+ long
+ desired
+ thing
+ for
+ folks
+ who
+ have
+ a
+ 20
+ 68
+ computer
+ you
+ know
+ to
+ get
+ something
+ that
+ looked
+ like
+ it
+ called
+ folks
+ have
+ built
+ their
+ own
+ out
+ of
+ cardboard
+ or
+ whatever
+ Jack
+ boat
+ right
+ and
+ somebody
+ else
+ I
+ don't
+ know
+ if
+ Carl
+ built
+ his
+ own
+ David
+ yes
+ I'm
+ reading
+ the
+ document
+ you
+ present
+ in the
+ public
+ regarding
+ this
+ specific
+ expansion
+ yes
+ inside
+ this
+ box
+ you
+ you
+ have
+ interface
+ one
+ plus
+ the
+ buffers
+ for
+ connect
+ more
+ devices
+ on the
+ back
+ part
+ that's
+ correct
+ and also
+ the
+ expansion
+ back
+ units
+ because
+ you
+ drive
+ till
+ two
+ devices
+ in the
+ standard
+ machine
+ and you
+ can expand
+ to four
+ or five
+ peripherals
+ on the
+ back
+ specific
+ buffers
+ one of
+ the
+ important
+ issues
+ this
+ box
+ is
+ also
+ you
+ have
+ the
+ audio
+ and
+ video
+ buffers
+ you
+ can
+ connect
+ and
+ monitor
+ I don't
+ think
+ those are
+ buffers
+ I think
+ those are
+ just
+ extensions
+ of
+ the
+ built-in
+ signals
+ I don't
+ remember
+ that is
+ the
+ video
+ signals
+ this
+ handle
+ by
+ this
+ box
+ too
+ yeah
+ I think
+ I think
+ everything
+ just
+ plugged
+ in
+ so
+ anyway
+ and
+ by the
+ way
+ you
+ can
+ tell
+ that
+ all
+ of
+ this
+ is
+ prototypes
+ just
+ by
+ the
+ bubbling
+ of
+ the
+ little
+ keyboard
+ overlay
+ if you
+ look
+ closely
+ at
+ the
+ I wonder
+ if I
+ can
+ zoom
+ in
+ anymore
+ oh
+ that's
+ maximum
+ zoom
+ in
+ if you
+ look
+ closely
+ on the
+ right
+ hand
+ side
+ of
+ the
+ space
+ bar
+ the
+ little
+ sticker
+ is
+ clearly
+ peeling
+ up
+ and
+ the
+ right
+ hand
+ corner
+ and
+ left
+ hand
+ corner
+ lower
+ left
+ hand
+ corner
+ is
+ clearly
+ peeling
+ out
+ anyway
+ Jeff
+ and
+ some
+ other
+ folks
+ are
+ working
+ on
+ making
+ this
+ happen
+ yeah
+ that
+ would
+ be
+ nice
+ yes
+ and
+ Ingo
+ this
+ is
+ where
+ I
+ was
+ getting
+ to
+ with
+ you
+ know
+ asking
+ you
+ if
+ you
+ were
+ a
+ 2068
+ person
+ you
+ know
+ if
+ this
+ was
+ a
+ thing
+ that
+ you
+ know
+ that
+ you
+ would
+ be
+ interested
+ in
+ as
+ well
+ because
+ ultimately
+ my
+ question
+ is
+ what
+ do
+ you
+ consider
+ a
+ reasonable
+ price
+ point
+ for
+ this
+ finished
+ the
+ finished
+ products
+ so like
+ the
+ case
+ with
+ all
+ the
+ internals
+ and
+ everything
+ in it
+ that's
+ correct
+ in
+ today's
+ dollars
+ hmm
+ well
+ they're
+ 20
+ I
+ think
+ about
+ the
+ you
+ know
+ essentially
+ as
+ being
+ designed
+ and built
+ by a
+ bunch
+ of
+ hobbyists
+ that's
+ that's
+ the
+ big
+ caveat
+ here
+ right
+ right
+ I mean
+ I guess
+ I guess
+ the price
+ point
+ would
+ just
+ have
+ to
+ cover
+ the
+ the
+ raw
+ materials
+ and
+ some
+ time
+ you
+ know
+ a
+ lot
+ of it
+ could
+ be
+ open
+ source
+ though
+ oh
+ certainly
+ yes
+ but
+ you
+ know
+ and
+ that way
+ people
+ with the
+ means
+ yeah
+ could
+ just
+ kind
+ of
+ you
+ know
+ do
+ whatever
+ combination
+ of doing
+ everything
+ themselves
+ to
+ having
+ a
+ finished
+ one
+ shipped
+ to
+ them
+ yes
+ yeah
+ yes
+ I mean
+ yes
+ the
+ STLs
+ for the
+ shells
+ will be
+ yeah
+ yeah
+ I mean
+ because
+ Carl
+ and I
+ have
+ already
+ been
+ talking
+ to my
+ brother
+ about
+ modeling
+ the
+ original
+ 2068
+ case
+ to
+ be a
+ replacement
+ for ones
+ that are
+ old
+ worn
+ or broken
+ and
+ maybe
+ even
+ creating
+ a
+ model
+ we've
+ all
+ talked
+ about
+ creating
+ a
+ model
+ where
+ the
+ top
+ cover
+ has
+ the
+ cut
+ out
+ for
+ a
+ full
+ mechanical
+ keyboard
+ yes
+ right
+ in fact
+ I think
+ it was
+ our
+ last
+ meeting
+ where
+ Carl
+ brought
+ that
+ up
+ too
+ we
+ were
+ talking
+ about
+ that
+ so
+ but yeah
+ I mean
+ having the
+ 2060
+ that would
+ be super
+ cool
+ so assuming
+ you're not a
+ person that
+ wants to
+ DIY it
+ all
+ yourself
+ what's
+ what's
+ what's
+ a reasonable
+ price
+ point
+ that's
+ that's
+ that's
+ that's
+ a good
+ question
+ I
+ wouldn't
+ know
+ where to
+ start
+ really
+ because I
+ mean
+ value
+ is
+ is in
+ the eye
+ of
+ you know
+ what's
+ it worth
+ to you
+ anybody
+ that has
+ a 2068
+ and always
+ wanted one
+ of these
+ they probably
+ pay quite
+ a bit
+ more than
+ anybody
+ else
+ to get
+ their hands
+ on it
+ right
+ the way
+ of expressing
+ it
+ it's not
+ going to
+ look like
+ this
+ I think
+ that we're
+ going to
+ have a
+ little bit
+ more
+ vertical
+ space
+ on that
+ flat
+ portion
+ because we
+ intend to
+ have the
+ SD card
+ socket
+ there
+ and a
+ 128 by
+ 96
+ OLED
+ as an
+ option
+ for you
+ know
+ an information
+ display
+ yeah
+ so
+ it'll be
+ a little
+ I think
+ it'll be
+ a little
+ bit taller
+ than this
+ but we'll
+ see
+ it depends
+ upon
+ unfortunate
+ well fortunately
+ or unfortunately
+ you cannot
+ get into
+ fisticuffs
+ in zoom
+ so we
+ have to
+ find some
+ other way
+ to settle
+ well wait
+ a minute
+ so like
+ there's
+ shadow
+ boxing
+ so how
+ about
+ some
+ zoom
+ boxing
+ not
+ enough
+ people
+ are running
+ NT
+ so I
+ can't
+ just
+ kick
+ them
+ off
+ the
+ internet
+ anymore
+ remote
+ controlled
+ rock'em
+ sock'em
+ robots
+ oh yeah
+ there you
+ go
+ good one
+ Tim
+ rock'em
+ sock'em
+ robots
+ rock'em
+ yeah
+ hey David
+ I just
+ had a
+ thought
+ when you
+ said about
+ SD card
+ going in
+ the front
+ on the
+ front
+ yep
+ in my
+ noodlings
+ of
+ of a
+ notional
+ case
+ for
+ such
+ a
+ thing
+ I
+ toyed
+ with
+ the
+ idea
+ of
+ having
+ you know
+ Carl and
+ I talked
+ about
+ like okay
+ maybe
+ they're
+ on the
+ top
+ there
+ but also
+ had
+ thought
+ about
+ on
+ those
+ sides
+ around
+ the
+ that come
+ around
+ the side
+ of the
+ computer
+ make it
+ vertical
+ and having
+ a vertical
+ thing
+ there
+ yeah
+ but either
+ way
+ but that
+ made me
+ think
+ like okay
+ that might
+ be a little
+ easier
+ like
+ like I
+ know we're
+ going to
+ be taking
+ a ribbon
+ that extends
+ it from
+ the board
+ to that
+ the thought
+ was just
+ like oh
+ could you
+ just have
+ a thing
+ another one
+ that plugs
+ into that
+ and it
+ would go
+ into
+ a
+ microdrive
+ enclosure
+ that had
+ the
+ just
+ had the
+ other end
+ of the SD
+ card in it
+ that you
+ would just
+ could set
+ there
+ plug into
+ that in
+ the front
+ yeah
+ yeah
+ well and
+ so
+ you know
+ based on
+ that my
+ thinking is
+ that we'll
+ need to
+ we'll need
+ to have a
+ slot somewhere
+ in the back
+ right where
+ you can route
+ one of those
+ ribbon cables
+ through
+ I'm kind
+ of loathe to
+ put yet
+ another connector
+ because there
+ would have to
+ be a connector
+ from the
+ circuit board
+ to the
+ connector
+ on the
+ back
+ of the
+ case
+ yeah
+ you'd
+ really
+ want to
+ route it
+ around
+ the side
+ or the
+ back
+ you know
+ yeah
+ I don't
+ want to
+ in fact
+ that picture
+ I think
+ the connectors
+ on those
+ things are
+ actually on
+ the right
+ sides there
+ so
+ I'm not
+ really sure
+ where the
+ cable is
+ I don't
+ know where
+ the cables
+ I think
+ in the
+ drawing
+ it has
+ those
+ I think
+ it refers
+ to those
+ connectors
+ being on
+ the right
+ side
+ of the
+ unit
+ I think
+ or did I
+ get it
+ flipped
+ around
+ it must
+ come off
+ the left
+ then they
+ could come
+ out to
+ the side
+ I don't
+ really know
+ how they
+ planned on
+ you
+ connecting
+ them
+ physically
+ connecting
+ them up
+ because on
+ the interface
+ one they
+ come off
+ you know
+ they very
+ specifically
+ don't they
+ come off
+ the left
+ side
+ yeah
+ yeah
+ unlike
+ the TI
+ you would
+ stack your
+ micro drives
+ out to the
+ left
+ yeah
+ whereas with
+ the TI
+ it's stacked
+ out to
+ the right
+ yeah
+ so you
+ have your
+ TI
+ you can
+ have your
+ TI next
+ to your
+ that's
+ right
+ and it
+ would go
+ the other
+ way
+ it'd be
+ right in
+ the middle
+ of a
+ very long
+ desk
+ all right
+ all right
+ well on
+ that note
+ our next
+ meeting is
+ quite a
+ ways
+ relatively
+ speaking
+ away
+ because
+ today's
+ the
+ there's
+ the 13th
+ and
+ one
+ two
+ three
+ it's
+ actually
+ going to
+ be
+ three weeks
+ away
+ Monday
+ May 5th
+ Cinco
+ de Mayo
+ or if
+ you're an
+ arrested
+ development
+ fan
+ the day
+ that comes
+ after Cinco
+ de Cuatro
+ where is
+ the local
+ us
+ standard
+ time
+ what time
+ is it
+ you mean
+ now
+ Gustavo
+ yeah
+ it's four
+ o'clock
+ eastern
+ okay it's
+ one hour
+ different
+ oh yeah
+ yeah we're
+ in that weird
+ period where
+ it's one
+ hour of
+ difference
+ okay
+ you're
+ you're in
+ the future
+ yes
+ listen Gustavo
+ can you tell
+ me what
+ lotto numbers
+ get picked
+ for my
+ region
+ okay
+ send my
+ email
+ thank you
+ I'm sure
+ they'll get
+ here in
+ time
+ maybe I
+ should ask
+ Tim
+ oh I
+ I just
+ remembered
+ I wanted
+ to ask
+ Ingo if
+ he saw
+ that
+ was it
+ Adrian's
+ basement
+ video
+ I fell
+ out of my
+ chair
+ I was sitting
+ on the
+ couch
+ I kid you
+ not I
+ was sitting
+ on my
+ couch
+ watching his
+ video
+ right
+ my brother
+ had sent
+ me a text
+ like just
+ the day
+ before I
+ think it
+ was
+ saying that
+ saying that
+ he commented
+ on one of
+ my videos
+ and I
+ I put a
+ ha ha ha
+ on his
+ text like
+ yeah right
+ funny whatever
+ thought he was
+ just messing
+ with me
+ I'm sitting
+ I'm watching
+ that video
+ and all of a
+ sudden he
+ goes to my
+ blog post
+ and I was
+ just like
+ like my
+ five seconds
+ of favor
+ it was
+ awesome
+ yeah I
+ thought he
+ did pretty
+ well in
+ general
+ not too
+ much cringy
+ stuff where
+ you know
+ so many
+ of those
+ things where
+ I see
+ where they're
+ like wait
+ wait don't
+ show me a
+ manual I
+ must tap
+ on this
+ keyboard for
+ 15 minutes
+ to figure it
+ out rather
+ than look at
+ the manual
+ yes you're
+ getting a
+ thing though
+ infamous
+ right I
+ mean so if
+ if in the
+ past it
+ was 15
+ minutes of
+ fame you
+ know in
+ sort of the
+ regular media
+ world is
+ is does
+ that translate
+ to five
+ seconds in
+ YouTube or
+ do you have
+ another 10
+ seconds coming
+ you know
+ nowadays if
+ you can get
+ five seconds
+ of somebody's
+ attention before
+ they scroll
+ past you to
+ something else
+ right as
+ they're doing
+ that scroll
+ of death
+ yeah I mean
+ I'm happy that
+ on my my
+ last video that
+ I posted I'm
+ happy if people
+ are watching the
+ first 30
+ seconds you know
+ because that's
+ what the analytics
+ kind of show
+ people drop
+ off you can
+ tell who the
+ real hardcores
+ are right because
+ they're sticking
+ through to the
+ very end see
+ the screenshots
+ from the
+ Westby right
+ but yeah most
+ people are like
+ okay pass
+ that's all right
+ I'm doing it
+ for the fun
+ so and
+ and Ingo we
+ can all now
+ say that we
+ knew you when
+ we knew you
+ before you
+ were an
+ YouTube star
+ that's right
+ I promise I
+ won't forget
+ my roots
+ yeah in five
+ years we'll be
+ saying oh
+ yeah Ingo I
+ remember him
+ yeah he was
+ doing so well
+ then that
+ happened
+ right yeah
+ that's right
+ it was it
+ was it was
+ downhill from
+ there he was
+ doing so well
+ the tragic
+ story the
+ tragic life and
+ times of Ingo
+ Schmied
+ no doubt
+ well maybe I
+ can sell some
+ of this footage
+ to the
+ eventual you
+ know
+ documentarian
+ there you go
+ hey actually
+ I've I've
+ been I've
+ been showcasing
+ Ketel's Ed
+ stuff on here
+ several different
+ times and it
+ looks like on
+ on your
+ channel those
+ those videos
+ have gotten a
+ few views so
+ it looks like
+ there might be
+ some interest
+ in the
+ Kelo's Ed
+ oh absolutely
+ yeah and
+ and actually
+ with with
+ Carl's new
+ motherboard and
+ if I get the
+ low-profile
+ keyboards here
+ soon I'm
+ hoping that for
+ VCF we can
+ set one up
+ that'll be kind
+ of cool see
+ what kind of
+ interest there
+ is there along
+ with all our
+ other goodies
+ yeah yeah
+ yeah yeah
+ I'd hope to
+ get together
+ my list my
+ starting list
+ for what I'm
+ bringing and
+ the more I
+ think about it
+ the more I'm
+ like oh okay
+ yeah I can set
+ the computer up
+ but I should
+ also have like a
+ little takeaway
+ sheet you know
+ for folks and
+ then oh that's
+ a good idea
+ spirals out from
+ there
+ feature creep
+ that's exactly
+ right well the
+ thing is you
+ know to me
+ it's about
+ this is an
+ education opportunity
+ right this is an
+ opportunity to show
+ us off and I
+ don't want people
+ to walk away
+ and you know
+ two weeks later
+ like how do I
+ find those guys
+ again
+ yeah yeah
+ well I mean
+ you've got a
+ really good presence
+ though you've got
+ a really good
+ presence with your
+ site and with
+ all of these
+ meetings that
+ you've recorded
+ on the channel
+ right I think
+ anybody that's
+ looking up
+ anything Timex
+ Sinclair related
+ is going to find
+ something that you
+ put up and
+ going to find us
+ they may not
+ immediately get to
+ the group's IO
+ site or anything
+ like that or get
+ onto this list
+ for this video
+ call but they're
+ going to they're
+ going to find it
+ you've done a good
+ job of putting a
+ lot of stuff out
+ there yeah but
+ you know people
+ don't think and
+ they have terrible
+ memories I think
+ like if we just
+ have a display
+ setup it's just
+ it's kind of
+ like the site
+ and talks about
+ the list and
+ the zoom meetings
+ and then just
+ really just you
+ know some business
+ cards almost that
+ they could just
+ grab with the
+ web link you
+ know to take
+ yeah one of
+ those codes
+ one of those
+ codes right
+ QR code
+ they can just
+ snap it with
+ their phone and
+ already have the
+ link
+ that's a good
+ point yeah
+ yeah or
+ a printed link
+ because lots of
+ these people will
+ be older
+ that's right
+ that's right
+ that's right
+ how do I do
+ this QR code
+ this is cards
+ you're a good
+ idea
+ maybe I should
+ hand out cassette
+ tapes
+ there you go
+ yeah and the
+ web link is
+ encoded
+ okay David do
+ you need a new
+ game for it
+ there we go
+ well you know
+ actually actually
+ Johan I'm gonna
+ have I'm gonna
+ have a 1000
+ setup it's it's
+ in this crazy
+ cradle keyboard
+ and it's gonna
+ have a little
+ screen but I'm
+ gonna need
+ something to run
+ on it and I
+ can guarantee
+ you I'm not
+ gonna be the
+ person to write
+ that thing just
+ because I have
+ so many other
+ things that I
+ need to be
+ doing
+ if if you
+ want to write
+ a program
+ the demo
+ that we can
+ that we run
+ during the
+ the VCF I
+ would not turn
+ that down
+ okay and the
+ machine will have
+ 16k of RAM so
+ you don't have to
+ you know constrain
+ yourself
+ well I think
+ it's I think
+ it's much
+ nicer to show
+ something what
+ can be done
+ in 1k
+ yeah as well
+ and of course
+ 16k is nice
+ as well
+ I don't know
+ if you take
+ took a look
+ on Sinclair
+ Assetix World
+ this year but
+ I already
+ released seven
+ games six
+ seven games
+ this year
+ yeah
+ at the moment
+ I'm working
+ on a one
+ version of
+ Missile Dance
+ so that will
+ be released
+ in a few
+ weeks
+ days I think
+ so it's
+ quite far
+ fetched
+ already
+ that's
+ really cool
+ well think
+ about it
+ think about
+ you know
+ what
+ what we
+ can do
+ because I
+ would love
+ to showcase
+ one of your
+ you know
+ one of your
+ programs
+ absolutely
+ and then
+ have a little
+ plaque that
+ says and
+ you can go
+ get the rest
+ of your
+ programs
+ here
+ right
+ you already
+ did over
+ one of the
+ games so
+ you still
+ play them
+ all
+ yeah
+ yeah
+ exactly
+ no and
+ I'll have
+ I'll bring
+ your books
+ because I
+ have them
+ and I'll
+ put them
+ on a little
+ you know
+ stand next
+ to the
+ computer
+ so people
+ will know
+ that they
+ exist
+ and that
+ they can
+ go to
+ Amazon
+ and get
+ them
+ so
+ we should
+ we should
+ make
+ ZX
+ lesbys
+ that have
+ all his
+ games
+ already
+ loaded
+ on them
+ right
+ wouldn't
+ take
+ much
+ sorry
+ I have
+ to make
+ the
+ I still
+ have to
+ make
+ a few
+ games
+ because
+ they're
+ still
+ not
+ still
+ on
+ case
+ code
+ how many
+ games
+ can
+ they're
+ on
+ that
+ case
+ yeah
+ yeah
+ how many
+ memories
+ is on
+ an SD
+ card
+ oh
+ it's
+ yeah
+ 32 MB
+ well
+ no
+ actually
+ the
+ Wespi
+ uses
+ its
+ built-in
+ memory
+ and I
+ think
+ it's
+ what
+ 8 MB
+ left over
+ or something
+ is that
+ right
+ Ingo
+ I
+ there's
+ yeah
+ there's
+ different
+ different
+ discussions
+ on that
+ I haven't
+ pried into
+ it myself
+ yet
+ but that's
+ one of the
+ things on
+ my list
+ to do
+ is to
+ find out
+ how much
+ you can
+ actually
+ store
+ on one
+ and whether
+ I read
+ somewhere about
+ a 1 MB
+ barrier
+ but
+ or that
+ you can
+ only store
+ on 1 MB
+ of it
+ but that
+ that was
+ enough
+ for the
+ whole
+ catalog
+ but then
+ somebody else
+ said that
+ you can
+ extend that
+ and use
+ more of
+ that flash
+ memory
+ but I
+ got
+ I haven't
+ I can't
+ confirm or
+ deny any
+ of it
+ so
+ cool
+ all right
+ all right
+ well
+ on that
+ on that
+ note
+ I'll see
+ you in
+ three
+ weeks
+ weeks
+ yes
+ yes
+ yes
+ thank you
+ guys
+ let's
+ let's talk
+ at the
+ next
+ Sunday
+ meeting
+ in May
+ I'll make
+ sure it's
+ on the
+ agenda
+ if I
+ made
+ some
+ time
+ I
+ was
+ able
+ to
+ get
+ some
+ time
+ today
+ okay
+ and if
+ not
+ you
+ and I
+ can
+ meet
+ individually
+ yeah
+ okay
+ all right

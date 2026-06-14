@@ -1,0 +1,679 @@
+ All right, now everything you say will be preserved for perpetuity, or in perpetuity.
+ And anything you can, anything you say can or will be used against you.
+ Well, you know what, Reagan's dead, so we can badmouth him.
+ Hello, Ricardo. How are you?
+ Okay, no, it's not here, but it's only for the record.
+ Okay, let me get an update regarding the last work with Ricardo.
+ During the previous week, not this week, because he is on the bed,
+ Ricardo test my, not the last version, the previous version of the ROM,
+ and apparently works fine, save load, and other routines, like we see on the last meeting, remember,
+ with save load and verify.
+ He continues work with the minor changes, especially in the return code,
+ and also adapt the code to the TS flow, and works fine.
+ The next step is use the last version of the ROM.
+ In this last version, I have a handshaking, a special handshaking.
+ So, how works this handshaking?
+ This handshaking use the port 15, and the data, and the port 14.
+ Okay, the only difference is, for example, after send the header,
+ I wait for the right one on the port 15 and the bit 6.
+ Okay, it's very simple.
+ I continue to read the port 15 till receive one.
+ When I receive one, okay, I continue with the next block.
+ This is a handshaking special, because Ricardo need, after receive the header,
+ launch the proper flow, save load, or in another part of the code,
+ it's necessary, for example, to open a file, to mount a SD card, or whatever.
+ Okay, depending on the command, Ricardo sent to me back for the bit 6.
+ Okay, please continue with the command.
+ This process continued till the end.
+ At the end, the final return is the execution bit, not execution bit, execution byte return.
+ This byte is the code, the error code that, in this specific version, this return code
+ triggers the different errors.
+ For example, IO error, or air tape loading error, or invalid argument, or nonsense in basic.
+ Depends.
+ We have 10 different errors on the return for the commands.
+ Okay, that Ricardo decides what is the return code that I need to trigger.
+ Because if you send, for example, an incomplete line, or you send an invalid file for load, or for save,
+ or whatever, Ricardo returned to me the correct code, and also I put this code on the system.
+ It's very clear, end-to-end.
+ Okay, and I have another version of the ROM.
+ It's not the send yet, because I wait till Ricardo continues the test with this version.
+ The next release of the ROM is the same version with the return codes,
+ and add four special codes, three or four.
+ This code could be, for example, when the special return code, print a string on the screen, for example.
+ This is useful if you, for example, type a dir command, or directory command, or setup command.
+ Okay, the Pico has the possibility to print the text on the screen, on the 2068 screen, directly, as an ASCII type, or dump.
+ And also, this is one of the commands.
+ Another command is, print the string, and get a key return.
+ For example, Ricardo sent to me a configuration questions.
+ For example, you need to delete this file, you respond yes or no.
+ Okay, this is the action for this message.
+ Or, if you, for example, need to set up a serial communication port, you send, for example,
+ how many bits in the data, six, six, seven, eight, it depends.
+ Okay, you respond with the correct number of bits.
+ Then, handshaking, yes or no.
+ Or, how many stop bits?
+ One, two.
+ Okay.
+ Is to interact for a simple menu, to get an input with the user from the Pico.
+ Okay.
+ Similar to the Wi-Fi.
+ For example, if you need to configure or put an IP address, you need to type this from the 2068.
+ And the reason for send the input is this way.
+ Send a string.
+ I put the string on the screen and get the message for the computer and send to the Pico.
+ And that's it.
+ That is the full version with all the code supported.
+ I like your architecture, Gustavo, because you're doing something I hadn't thought of,
+ which is to offload a lot of this low-level handshaking and command responses and such to the Pico,
+ which actually makes a lot of sense because you have time and horsepower there to do it.
+ Oh yeah, correct, yes.
+ Oh, but I use my experience because I work in the last 25 years on the computer.
+ And I have a very, very good experience on the protocols and also 3G, 4G networks for the public networks.
+ Yeah, that's really much experience.
+ Even so, the architecture you've come up with is fairly unique, at least for spectrum and time-mix peripherals.
+ And I think it's something that people should use as a prototype or at least look at.
+ No, correct, yes, I totally agree.
+ And I lost many, many disks because for the time when I have the backup on tape,
+ I put all the information programs since, I don't know, '86, '87.
+ I have tons of programs in CPM writing for the Timex because I have a old C80 computer with a hard drive.
+ On this time it's a 40 meg hard drive, one Seagate ST251 model with the SCSI port.
+ And also that was my computer for developer.
+ I use debugger, CPM working on this computer.
+ I created the BIOS for this computer when I was 20 years old.
+ Wow.
+ Yeah, that was my previous experience.
+ But you can find my CV on LinkedIn.
+ Oh, okay.
+ Yeah.
+ You're a coding beast, Gustavo.
+ Yeah.
+ Yes, correct.
+ And also very impressive with you, Chef, with David and also the group because I never had
+ the contact with the people with this in Norway, like you, for example, in electronics and also
+ SPGA and David with the web page and also all the information, capture all the information for
+ Timex in the world and put them on the website.
+ That's incredible work, really.
+ Really, really.
+ It's impressive.
+ Okay.
+ Oh, David.
+ Yeah.
+ You know, this is my wife.
+ My wife, you know, teases me about this, about, you know, how I started doing this years ago.
+ And did I ever imagine an outcome like this?
+ And no, I did not.
+ I was like, you know, if two or three people found it useful, I was going to consider that a success.
+ No, yeah, we, we understand.
+ But, and also, David and I, I'm a Radio Matteo too, because I need to renew the license this year.
+ Renew.
+ Yeah.
+ And you were a ham radio.
+ Oh, no, I'm not a ham, although I have no, no, uh, I've, I've thought about it for a long time.
+ And I just, you know, and they keep lowering the, lowering the, you know, the test. It makes
+ it easier and easier.
+ It's like they want us to become hams.
+ I've looked into it, but I live in a homeowner's association and throwing up an antenna while it,
+ while they can't, they can't, uh, prohibit it, uh, being the president of the association,
+ I don't want to step on too many toes.
+ Oh, okay, great.
+ My grandfather was, he did, you know, he did stuff like, um, moon bounce, uh, back in the,
+ when was he doing that? I think he was doing that in the early eighties, maybe the, maybe the seventies.
+ And it was a hobby for him. He was an attorney.
+ He must've had a honk and antenna for that.
+ He, this was in, um, in Vicksburg, Mississippi. And yeah, he had a hell of a tower in his backyard.
+ Wow. Oh, really?
+ Yeah.
+ Thing about, thing about me and ham radios, I'd be more interested in building my own hardware than, uh,
+ than talking with anyone, which sort of flies in the face of what ham radio is about.
+ Okay. Great.
+ Oh, I have a few questions. I don't know if, uh, David, you think in, in a timeline for,
+ for this project, because, uh, I think that for priorities, I would like to define the, the hardware
+ first of, of the Pico, because it's interesting if we can use the RAM or we can move to the flash
+ and also the terminate war. I don't know. It's the RTC module for, for the board.
+ I would like to define that is possible during the May, the, the, the hardware.
+ Okay.
+ The final circuit.
+ And also after that, no, no more than July, maybe finish with the, with the beta of the, of the software.
+ That makes sense.
+ The command, the software command, because we need to present this in November.
+ We need to, I don't know, outwards, maybe.
+ You need some, you need some lead time. Yep. Absolutely. Yeah. Yeah. So, um,
+ I'll, I'll, uh, ping Tim over the weekend and see, um, you know, see where he's at.
+ And we should, we should, if, if, if, I mean, will circuit boards make it to you guys from,
+ from, you know, like, uh, a circuit board company in Hong Kong or, or will it take a year to get there?
+ Um, I don't know. Uh, for, for, for us, uh, we have a problem with the import and also with the export, uh, part, uh, that is a special condition now in Argentina, but maybe in six months, we solve the problem because the government changed.
+ Yeah. Yeah. Um, we have election election on August. Okay. Oh, okay.
+ Yeah. Gustavo, if, if I were to send you say an FPGA board, um, no cost, anything like that, uh, would there still be import problems for you?
+ No, no, no. Especially if you, for example, you send to me, for example, by $10, you need to put a cost. If you put a free, uh, you have a problem with, with the, with the customs because custom determinate the price.
+ Okay. Okay. Okay. Uh, especially for example, you send to me as a friend, for example, okay. Uh, with the letter inside the box, not, no more than the board, maybe, uh, and send a letter, for example, hi, Gustavo.
+ I sent to you this for, uh, uh, and the cost is $10. So if you have a, an invoice, it is, it will be great. And I pay $5 as a custom taxes. And that's it for me. It's not an issue.
+ Oh, okay. Okay. Yeah. That was the only thing I was concerned about. All right. So that sounds, that sounds fine.
+ Okay. Taking into account David's comment that getting stuff shipped to South America is
+ expensive, but it's expensive. I don't know. For example, six months ago, I buy a component for,
+ for the company, uh, sent to me by $10 for DHL. Oh, okay. I don't, I don't know. It's a special price for DHL or
+ I don't know. Depends because this is not a high weight, maybe small boxes. Yeah. I don't know.
+ Depends. I don't know. Okay. Well, um, I'll figure that out because the, the FPGA board itself is
+ almost weightless. So yeah. Yeah. Uh, while I have you here, Gustavo, can I ask you a couple of
+ questions about, uh, about the design of Tim's board? Yes, of course. Okay. So I noticed that you, uh,
+ Tim is battery backing the static Ram. Now, is that, is that because it needs to hold your
+ X-ROM image, uh, and, and keep it, uh, okay. Yeah. All right. So, um, I'm trying to figure out,
+ uh, uh, my FP or my video board is almost ready to go. What I've done is, is I found room on it to put a
+ 512 K S Ram on it. Um, and there's also a serial, uh, flash memory. And if, uh, you know, one megabyte
+ serial flash, they almost pay you to take them. So they're like 50 cents or something. But the thing is
+ that, um, uh, if, if all you're using that battery backup for is to hold the, uh, X-ROM image,
+ I can either read that into the FPGA or put it into the, uh, uh, or put it into the SRAM
+ on, on reset, because basically what I'll do is I'll hijack the reset vector, let the FPGA
+ or the 2068 read the X-ROM in and, and initialize that way. So what I'm thinking is that I can,
+ um, I can make, oh, no, no, no, I know how to be there. Sorry. That was my sorry.
+ That's okay. So if I, if, if I don't need to keep the entire 512 K battery backed,
+ then I would prefer just to, you know, to load up the X-ROM. I can actually put the X-ROM in the FPGA,
+ but then if you make changes to it, you have to reprogram the FPGA. Yeah. But Jeff, the way,
+ the reasoning behind this is that the PICO doesn't talk directly to that, that SRAM chip.
+ And so the solution that, um, we came up with was Ricardo came up with like a five line program that,
+ um, reads, uh, reads from the PICO, the two ROM images, and then writes them to the SRAM. Right. And, um,
+ um, so the original thought was, well, you know, so it'll just type this in. Right.
+ And so the reason for the battery backup is that you don't have to do that every time. Okay. Right.
+ It preserves it across, across, you know, powered out sessions. Um,
+ no, sorry, David. The only, uh, question I have regarding this method is we are sure that the
+ integrity of the content of the RAM is correct because, uh, sometimes in, in the, in the past,
+ I have a RAM with the problems with different locations, the, the RAM lost specific memory location.
+ Sometimes not the full content, only special bits or bytes are, are lost.
+ I don't know, especially if we cannot have a, a CRC check or, or parity check for the content of the,
+ of, of the image. Uh, I don't know how works this specific RAM with the battery.
+ Um, well, um, Tim did a fair amount of testing and,
+ you know, he was encountering at one point, um,
+ problems with a different model RAM chip. And those problems really had to do with
+ the difference between, you know, five volt and 3.3 and the one that he's using now is five volt
+ compliant. And so it's been stable in terms of preserving the, the memory contents.
+ Okay. No, uh, another thinking with, is for example, normally if you don't need the, a long-term
+ backup on RAM, if you have a, a permanent storage on the, on the system, for example, if you need to save
+ the, the image of the, I don't know, the cartridge bank, uh, in my protocol,
+ we have a byte that mentioned the bank number of the, of the block and you can, for example, put
+ number zero on, on this parameter when the information go to the, to the rough chip select bank.
+ It's not necessary to maintain the, the information all the time when the computer is, is turned off.
+ Mm-hmm. Uh, I don't know. That depends. I don't know. This is my opinion.
+ Well, I mean, we talked about, we talked about a flash device, but that requires, um,
+ but flash or, or, or, or permanent EEPROM. And the, the problem with, you know, with the EEPROM is that you
+ can't, that requires the person who, who, you know, has the device to own a programmer. If you change
+ something about the... No. If, for example, we put an EEPROM, like ADMEL 29C10 or CO10, this is, uh,
+ writeable for the C80. You don't need a special programmer to, to put this, the information of this memory. It's flash. It's permanent.
+ The only problem is you, you can lost, you know, you lost the, the RAM dock on, in the cartridge bank.
+ Uh, if you use a, a specific, uh, flash memory. Yeah. The RAM is, is better, but. Yeah. I don't know. But depend.
+ If we can put two chips, we can put the RAM bank with the, with the cartridge and, and run for a boot.
+ Depends, but. Yeah. I mean, if you wanted to use a double EEPROM, which would probably be
+ uh, well, either that or flash, um, you could just simply read that out of flash and put it into the,
+ into the SRAM. If that was on boot,
+ you could basically use that same five line program thing to, to initialize it, initialize the, uh, the flash. So.
+ And normally the flash is not necessarily changed. The operating system does not need any upgrade.
+ Right. Right. Right. Right. Um,
+ well, let's talk about it next Wednesday when hopefully Tim is back.
+ Um, you know, my only concern is,
+ is, you know, we need to solidify something in May in terms of hardware. Right. And that has to be
+ absolutely solid. Yes. Okay. Close the hardware on May.
+ Yes, exactly. Perfect. Yeah.
+ Just in terms of, you know,
+ delays getting stuff made and tested.
+ And then, uh, I have one more question, Gustavo, and maybe this is a Ricardo question.
+ How much do you know about the, uh, the PICO code?
+ The PICO code, uh, regarding the Ricardo explained to me is Ricardo now are working on the
+ CPIO modules, the ports module. And use a Python code or micro Python code as a simple,
+ very simple. Does not, uh, support yet the commands interpretation or, or something. That's only the,
+ the, the low part of the communication. He put focus on, uh, on, on that part of the PICO.
+ And after that, I think that Ricardo, uh, maybe think that get a, uh, consult with the,
+ with the team because apparently team has more experience or micro Python code as a, as a Ricardo
+ has. Okay. Well, the reason I was wondering is how difficult, uh, and I'll talk to Ricardo and,
+ and Tim about this, how difficult it would be to have the communication, the low level communication
+ module be swappable between a spy input versus a, uh, the parallel port input in the PICO code.
+ Because right now, um, uh, I can, I can set up a high speed spy interface between my FPGA and
+ the PICO. What I'm thinking is that at some point this, you know, there will be a daughter board that
+ will hold the PICO and the SD card, whatever for this video board. And so, and that, that is for the
+ future. I absolutely agree with both you and David that we get the video stuff taken care of first.
+ Uh, and I have the, I have the board ready to go out and I'm just waiting until tonight, uh, to see if
+ there was anything that came up that may inform a change to this board, but it doesn't sound like it
+ does. So just to let you know what I'm going to do for the video board, I'm going to add the SRAM.
+ I'm going to add the, uh, uh, this, the flash memory. That'll just kind of sit there for, for future
+ use, at least for these prototypes, get everything locked down for the video, and then reduce that to
+ practice and get it ready to go. So I can get it out to people to have them, uh, play around with it.
+ No, regarding the, the, your question, Ricardo mentioned only with me, but we not, uh, analyze
+ deeper, uh, is, um, the, the PICO has two chords. Uh, actually Ricardo are used a single chord
+ up to now. And the idea of Ricardo is to use a secondary chord for extra functionality. Maybe
+ if you have a communication now with the FPCA, it's a good, uh, use of this second chord because
+ it's not compromised with the communication for Timex because if the Timex works as a task in the
+ second chord, it will be great to communication with, with the FPCA. Oh, that's interesting. Yeah.
+ Yes. That's why it's interesting that you'll mention how we can interrupt with the FPCA card.
+ For me, the reason is to use a SPI, a high-speed SPI with a second chord on PICO. So, and, and Jeff,
+ to your point, you know, the code right now is written, um, you know, it, it talks directly to
+ the, um, the little piece of code, uh, GPIO, thank you to the GPIO, but that doesn't mean that it can't be,
+ you know, separated into layers, right? Where you have, um, uh, you know, a portion of code that
+ actually does the talking to the GPIO, but a higher level Python layer that, you know, it doesn't care
+ what it's talking to. It can be talking to the GPIO, or it could be talking to SPI, right? And on boot,
+ maybe it does a probe and see, you know, to see is anything on the SPI bus and does it get back a
+ certain response? And then that is, you know, that's the flag that, you know, it's connected to
+ your card versus being connected directly to the, to the 2068. Okay. Yeah. Yeah. It's a, you know,
+ it's just a layer. No, the, the, the CPIO, yes. The CPIO apparently works standalone. You set up the
+ functionality and power up the, the Pico and works. Uh, you have a minor interaction with the Python
+ layer only when receive the frames or the data need to the Python interpreter to, to the code, the message.
+ And also, for example, if you need, for any reason to communicate with the SPCA, for example,
+ if we think in the future to run CPM, this is one of the good functionality for, for AD columns.
+ That is great because it's high speed. It's the Pico send the, the character directly to the,
+ to the SPCA and send by using SPI communication. The, the, the communication,
+ the path communication for, for the Pico to the, to the terminal, terminal, hardware terminal is using
+ the SPI. That would be great because, uh, it's, it's very, very direct communication.
+ Yeah. It's, and then the really nice thing about the, the Pico is that,
+ you know, you literally just plug it into your computer and download the whole new code set.
+ Yep. Oh yeah. But when I say the Pico and not say the Timex, because, uh, uh, chef has all the ports,
+ all the decode bus, I can send directly the byte to the, to the chef. I don't need the Pico to communicate
+ the PCA with me. Right. But except the terminal emulation, that is very important point on CPM.
+ Because I send a letter or I get a letter, but I cannot put the terminal program on, on the C80
+ because I not have space. I cannot run space to, to put that. This is the special program to be running,
+ in, in, in, in the second core of the, of the Pico to terminal emulation and also send direct the
+ character to, to the chef FPCA in the correct address. For example, if you need to erase the
+ line, erase the line. If you need to erase the screen, erase the screen, but that's only inter exchange,
+ only the escape sequence. But the expand of this sequence is necessary to run on the Pico and also
+ communicate with the SPI bus, with the, with the chef board. That is maybe the architecture of the,
+ of the process to, to get a, a high quality terminal.
+ So I think we need to make sure, but I think isn't the, isn't the communication to the SD card
+ going to take place over SPI? Yeah. Yeah.
+ Only need to add a select. You need to, to add another chip select and also use the same SPI.
+ Yeah. Yeah. Yeah. So yeah. Only change the select. Well, there are two SPI buses in the Pico and right
+ now I'm, I'm using one SPI bus for the SD card and the second one for the, uh, uh, 2068 communication
+ channel. Okay. Oh, okay. Yeah. Right. Okay. Well, it's the beauty of, of software, Jeff, of course,
+ is, you know, you can fix it later and make it, make it better, better, better later.
+ I, I have a bunch of software engineers and a medical device company that would, uh, be breaking
+ out the pitchforks and the torches right now. I've seen those, I've seen those poor schlubs.
+ Be handed some really nasty requirements from marketing. Yeah. Oh, which is, which is why I
+ tend to think that marketers are, if not exactly slime mold, they're step below. So, well, I'll tell you,
+ Jeff, uh, uh, the company I work for has, you know, has sales folks who, you know, sell a client on a
+ solution and they are not, the sales folks are not, uh, you know, they're not software engineers.
+ They're not data. They're nothing right there. I mean, they're not nothing, but they're, they're,
+ they're largely sales folks. Right. And they go and look at a website and try to ascertain,
+ uh, you know, a level of effort, how much work is going to be needed to make a new thing from it.
+ And, um, um, the vast majority of contracts require change orders.
+ Oh, you know, that's like, okay. So, uh, the guy who sold you this,
+ did not really understand what he was looking at and there's a lot more work.
+ Yeah. I had a very good friend when I was just starting out in engineering, he told me,
+ take your estimate, double it round up to the next unit. Yeah. So if you think it'll take two days,
+ it'll probably take two weeks or four weeks. Yeah. Yeah. It just does. You know, it just takes that.
+ Well, and that's, that's one reason why I have a lot of sympathy for software developers developing
+ hardware. I can say, look, it's going to take this amount of money and you're going to have
+ hardware. You want to make a change to exit. Then you get with software. Someone says, ah,
+ it's just a little change and it detonates. Totally agree. Totally agree. That's correct.
+ I mean, I, I, I rag on, on software developers and frankly, they deserve it, but still their life is
+ a lot harder than hardware guys. Yes. Correct. Uh, David, I have a question. You receive any update,
+ uh, on the Pico static page. Oh, oh yeah. So what I was, what I would like to do is, um,
+ I need to figure out how this is done. And, and for me to say, this is, is kind of ironic because it's,
+ you know, my, this, I don't do this, but in theory, I should know how you'd make one of those
+ little animated things. That's like a video, but not a full video on a, on a webpage. Uh,
+ so what I want to do is, um,
+ do a little, uh, demo
+ that shows, um, it includes, you know, your protocol commands, the load TPI, um, you know,
+ so you're setting that, that it's going to load from the, the, the Pico. Right. And then the actual
+ load itself. And then, you know, maybe the same thing in terms of a save and then put that up as a
+ little video loop on the page. Uh, so people get, you know, more of an idea also, um,
+ start fleshing out, uh, you know, the specs for folks and, you know, we're, we're, we're sort of
+ in a, in a tease them and, uh, you know, build their interest phase. Right. So release a little bit
+ of information at a time. No, maybe it's important. Another part that we'd not mention on, on, on the
+ timeframe is, uh, the manual. Yeah. That is important time. We need to, to put on the manual. And what are
+ you thinking to get the manual in the same size? Maybe that the Timex 2068. Oh, like, uh,
+ like, um, half letter, half letter, roughly. I think it's, oh, somewhere I have, I have it,
+ but it's not, I can't put my hand on it. Um, well, you know, my guess is that we're going to come in
+ at depending upon, you know, like the number of illustrations, right? Yeah. Um, we could probably
+ make it in the range of, of, um, it's gotta be a multiple of four, 16 to 32 pages, you know,
+ depending upon how many like screen captures and stuff that you put in. Um, and at that size,
+ it makes sense to have it saddle stitched, you know, fold and it's in two staples. Right. Right. Yeah.
+ Versus, um, um, like FDD manual. Versus a coil binding. Right. Like the, no, no. FDD manual has the structure
+ that you, you mentioned. The saddle stitching. Yeah. Yeah. Okay. Um, so I think may is a good time
+ to solidify that content. Uh, and I can find multiple places online to have, have it produced,
+ you know, and yes, but, but actually we need to close the, the, the hardware, the hardware,
+ the software in order to modify any, any minor changes of the commands. Okay. For example,
+ uh, uh, uh, at the manual, the last version I, I share with, with the group is the English version.
+ And also, uh, on this version, for example, you have a save command for the directory. Like a put,
+ no, no load command. Sorry. Yeah. Yes. To get the information, each directory entry is in each,
+ is loaded in, in a matrix matrix. Yes. At the end.
+ If you see the description of the command, for example, in, in this way, you put load, blah, blah,
+ blah. Uh, and also there, and the directory is loaded in, in, in, in matrix. Okay. Why I put on the
+ matrix? Because if you has a program basic, you can use the information in variables as a name,
+ the length or specific parameters. Okay. Yeah. You can write a menu in program, for instance.
+ Yeah. And also this is the load of the directory. For example, if you put save, you know, can create
+ the directory on, on the SD, the same command, the same version of the command, but if using save,
+ put the information on the screen. Oh. That's why when you type save, save then directory,
+ after that, send the block. And also on the return, when the Pico responds to me,
+ okay. Respond, okay. Plus the done, done the screen, uh, command. That's why you can print the, the
+ directory on the, on the time access screen. Mm. Mm. Mm. It really integrated. Really. This is a
+ very good system. Better than the drive. Yeah. Yeah. I don't know how time makes,
+ expend three years with the tons of engineers to do that.
+ Yeah. Um, but yeah, I mean, the turnaround time in terms of getting
+ a print run, especially of something that's about 16 pages and, you know, half letter size
+ is usually pretty quick. Actually, actually I could probably have it done
+ at the office max near me. Yeah. Because that's the thing that they do.
+ Sorry. Yeah. And also we can bring the copy on, on, on the lesser printer for,
+ or home or to the, to see what, who is the manual. You know what I should, I should set up my 2040 and we
+ should, we should, we should print the 2040 version. Here's your, here's your mile long strip of
+ your entire roll of paper. That'd be great. A scroll and yeah. Mm. Mm. Mm. Oh, in a row.
+ Scrolling. We can send the, the manual in a row.
+ Like a wax cylinder. Yes. Okay. Uh, chef question. Yes. For you. Uh, when you put the, the, the machine,
+ not the machine, the, the, when do you start the machine, are you using the bank enabled signal for,
+ for any specific functionality of your car? Presently. No. No. Uh, because basically, uh,
+ the card is only a video. Um, uh, it's only a video board with, uh, IO port access. However,
+ if I then move it over to also allow the, uh, uh, uh, the Pico interface, then it will need to use the
+ bank enable. Yeah. And at that point, um, at that point I will probably, uh, that will preclude the use
+ of an expanded video board, one with the Pico and, uh, the, uh, Pico board that you guys are building.
+ So, uh, you'd either have my board with a Pico and you're done, or you'd have to have, uh, this board
+ and the Pico board that you guys are building. Yeah. Yeah. No, because I think this, for example,
+ what happens if, for example, in my machine, I decide, replace the internal ROMs,
+ change the ROM and also the home ROM for the, another ROMs with the patch for these versions
+ directly. Put in the two sockets that the Timex has on the board. Okay. And plug the, the Pico interface on
+ back and the, the, the, the FPCA for R2 or the FPCA with the Pico, right? It's the same. Physically
+ is the same. Uh, in this case, I don't need to use the bank enable because the ROM are inside the
+ machines. I don't need to replace nothing externally.
+ You mean if you replace the, the chips internally? Yeah. For example, in my case, for example,
+ yeah, I simplify the, the, the hardware. I don't need to, to move with the bank enable signal and works
+ fine because maybe it's another option for that. The Pico, the, the people decide, okay, maybe I put the
+ patches on the ROM and also get the, a patched ROM and also the Pico interface too. Maybe we can modify
+ maybe like a list you sent to me, the ROM patches. Remember? We can create the ROM with those patches
+ and also the Pico interface too. Okay. One question for you, Gustavo. Do you use the, uh,
+ do you use the interface one style method of switching where you intercept restart eight
+ and then switch in any ROMs or just, uh, does your code only reside in X-ROM and that's it?
+ Yes. Correct. I use only the, all the coding on the X-ROM and jump to my address directly from the home. That's why I have a many,
+ many bytes modified on the, on the home and also the rest on the, on the X-ROM.
+ Well, okay. So here's, um, and this is, this is one reason why we'll need to talk about this,
+ this expanded video board, uh, project.
+ What I've done in the past is that I have, I've done a couple of different things, but what I've done
+ is I've dedicated part of the SRAM to map in, uh, automatically to map in X-ROM or in this case,
+ main, main home ROM so that I can, you can, you can say, load a, uh, a spectrum, a ROM into the SRAM,
+ restart the machine by jumping to location zero. And now you have a spectrum. So I, what I'm saying is
+ that you, if you replace the, if you replace the X-ROM in the Timex with, uh, your X-ROM,
+ the FPGA board can be programmed to ignore that, uh, ignore, uh, uh, using the, its own X-ROM,
+ if you will. But that's something we'll have to look at.
+ No, in my case, for example, the only, only system that used the restart A to switch the ROM is my FDD system.
+ Because the FDD system use the, the error trapping method to switch the, the ROM,
+ like an interface one to the micro drive. And the FDD from Timex use the same method.
+ And Div MMC does.
+ So does the Oligar and Div MMC.
+ Larkin and the Div MMC, yep.
+ But I, honestly, I like your hack of doing it this way because it makes a whole lot more sense. Um,
+ it, I, I've examined the code in the interface one in the Div MMC and it works, but it's,
+ it relies on some interesting timing.
+ No, it's interesting to, as a hardware piece, but, uh, for the solution, in my case, uh, I changed the ROMs
+ with the Shams between home and, and X-ROM and that's it. It's very simple. Use the same port controller.
+ And if not interact with any external hardware, it's very simple and compatible with the rest of the
+ world. That is the reason because I decided to use this, this method.
+ Well, uh, what I will say, uh, in answer to your question, Gustavo, is that this can be done one of
+ two ways. Uh, the video card can just simply, uh, override all of the ROMs that are in the machine.
+ Even if you upgrade the X-ROM and the home ROM, I mean, the same stuff can be loaded into the video
+ cards, SRAM, and then it just does its thing and leaves all the, all the ROMs alone or the, or the, uh,
+ system or the FPGA can be programmed so that, uh, it does not map out the, uh, the Timex ROMs.
+ So I'll have to think about that.
+ SRAM: No, I, I would, I prefer if not switch the Timex ROM, but, or maybe put on a jumper or a
+ possibility to do or not to do this possibility.
+ SRAM: Yeah.
+ SRAM: Because, yeah, because I don't know, but maybe exists any hardware that interact or, or you can
+ have a conflict. And also, okay, with this specific hardware, you can disable the ROM replacement and
+ that's it. Move the jumper one for the E position to the B position and you not, not change nothing.
+ SRAM: Okay.
+ SRAM: Maybe I prefer to, to put a setup as a, for example, the Pico interface, for example,
+ in my case, for example, I decide, okay, I would like to use only input, input, output port mapping.
+ And that's it. Only exchange data. Use the SD card and nothing. Okay.
+ SRAM: Okay. Not bank enabled. Not any, any strange signal.
+ SRAM: Okay.
+ SRAM: Maybe it's the full compatibility mode. Maybe. Okay.
+ SRAM: Okay.
+ SRAM: Because if you put a, a single port, not a mirror addresses on, on, on the port mapping space,
+ and it works. For me, it's safe. Especially because we cannot handle or, or see all the devices,
+ as in the Timex or Spectrum world. I don't know.
+ SRAM: Well, we don't need to per se.
+ SRAM: Yeah. Well, here's a question for you guys then. There are two ways of dealing with this. One
+ is to put a set of jumpers on the board. The other way is to have an IO port dedicated in the FPGA to
+ configuring this. Now you'd have to run an out command, um, in order to configure the, uh,
+ yeah, the mode.
+ SRAM: Well, I'll tell you what, just scratch all of that.
+ SRAM: If you guys don't care. If, uh, if the FPGA, uh,
+ pirates, the system on boot, I can actually store configuration in the flash.
+ SRAM: Hmm.
+ SRAM: Basically, when you buy the board, it comes, it comes as a board that doesn't.
+ SRAM: That that's only, only a video board. It's pretty much transparent to everything else. And you
+ could run a program that would set up a, uh, um, that would allow you to set up a configuration in
+ the flash. Then when you reboot the system, the FPGA grabs it, it runs a little Z80 program, um,
+ that allows it to look at the configuration, set up the FPGA and go,
+ okay, nevermind. So I'm designing on the fly here, which is never a good idea.
+ SRAM: We did that today in a meeting, so it's a meeting with a client like, no, we shouldn't
+ be doing this. SRAM:
+ So at any rate, Gustavo, the short answer is there are a number of ways of dealing with your,
+ with your concern that, uh, would be fairly straightforward.
+ SRAM: Okay. Perfect.
+ SRAM: No, for me it's okay. It's a good decision. And, and also if you are agree, perfect, because it's not my own
+ decision only. SRAM: Well, I like your, your idea of trying to have a minimalist configuration that does,
+ that interferes as, as little as possible. The one advantage to the 2068, it's just not a lot of hardware
+ adapters out there for it. So at least not without a twister board. Yeah. And that's what we're
+ trying to get away from. SRAM: Yeah. No, for example, I would like, for example, to,
+ to have a specific expansion board for the back panel. For example, one of the, of the main errors
+ is, uh, the, the low cost peripheral, use the IORQ signal plus any address. Okay. And that's it. Use this
+ signal for a chip select. It's important to add these two lines, the M1 signal, because the interrupt request
+ is important because it's the intact signal for the CID to determine at the peripheral, any specific
+ peripheral that the interrupt occur. And also you can need to add for each IORQ peripheral, the M1 signal.
+ And for any reason, the low cost peripheral does not use this signal in the equation. Okay.
+ SRAM: Okay. One of my idea was, for example, add the M1 signal and also put on the expansion back
+ ports, the IORQ plus M1 signal. That's not just clear and IORQ, but the combination of those signals.
+ SRAM: Okay. Okay. In order to, to put in, in the wrong, in the correct way, the peripheral that you plug,
+ for example, the printer or modems or any another specific peripheral, existing peripheral. Okay.
+ SRAM: Okay.
+ SRAM: As for example, you have the A7R and A7 address on the backside. The A7R
+ is for the A7 address plus refresh. And also you have A7 line separately. You have this ping with two
+ functionality. In the same way, use an special IORQ and replace on the back part, the IORQ plus M1.
+ SRAM: And this is to support smarter peripherals?
+ SRAM: You know, to use any peripheral existing peripheral, but just only, for example, I last, last week, I ordered a C80
+ DMA. And I will create a board to put on the backside and work with the DMA.
+ SRAM: Okay.
+ SRAM: Yeah. And this specific chip use, for example, the bus come in, the DMA handle all the signals.
+ SRAM: Including MLQ, IORQ, read, write, and also put the CPU in three state and handle all the signals.
+ SRAM: Mm-hmm.
+ SRAM: In this way, I need to use, for example, the direction pin for the 245,
+ the LS245 on the Timex. You need to change the direction because normally the control signals
+ are out for the machine is not possible to in the machine. I buy this chip to put in a small board
+ and see what happens. How I can handle the, yes, the signal inside the machine externally.
+ SRAM: If it works, yeah. We have no more possibility to do that.
+ SRAM: Gustavo has, or actually, David, do you know, has anyone been able to successfully use DMA
+ on the 2068? Because what I don't know is how the DRAMs would be refreshed.
+ SRAM: The internal?
+ SRAM: Yeah, the internal.
+ SRAM: Normally, for example, let me explain to you. If you move a big block of the memory,
+ for example, for one direction to another, you will have a refresh, indirect refresh because
+ you have an access at the sequential address in the block.
+ SRAM: Mm-hmm. True, but my background always assumes absolute worst case. So,
+ I suppose if you move 256 bytes or more, you can guarantee a refresh.
+ SRAM: Yes, but if you move less 256 bytes, you warranty the refresh because the time that the DMA
+ moved this block is, for example, each read and write memory is in three clocks for the DMA.
+ SRAM: Mm-hmm. And the CPU, if you need to load the address, you expand around 7 or 11,
+ depending on the instruction that you're using.
+ SRAM: Yeah.
+ SRAM: If you use HL, it's the most faster and also the accumulator. If not, you use 10 clocks.
+ SRAM: Mm-hmm. And also, in the middle of these 10 blocks, you don't have a refresh.
+ SRAM: Mm-hmm. It's not important with the DMA, with the static, sorry, with the dynamic RAM.
+ SRAM: Hmm. Yeah, I don't...
+ SRAM: I don't know of anything that Interfit used the Z80's DMA chip with the 2068 or the Spectrum.
+ SRAM: Um...
+ SRAM: And...
+ SRAM: You know...
+ SRAM: I don't know how this part...
+ SRAM: I've told you guys this before about how I got all this stuff that belonged to this guy named Eric Johnson.
+ SRAM: And some of it came from Middlebury, you know, from engineering labs there.
+ SRAM: And some of the stuff was just drawers and drawers of chips.
+ SRAM: And one of the interesting chips that was in there was a TI...
+ SRAM: I think it was a DMA chip. I'm trying to remember the part number. It's like a 4500 or something, and it was a chip that went nowhere.
+ SRAM: And I don't know if, you know, if that was something that the folks, you know, at Timex had purchased in order to play with, or if it was something that Eric had something had to play with.
+ SRAM: Because if it was a Timex, then that leads to some interesting avenues about what they intended to do with it.
+ SRAM: No, the idea is I put the C80 DMA is only to see if the Timex support handled the bus externally. That is the idea of this test.
+ SRAM: Is this possible? I can replace the DMA for another microprocessor or another hardware.
+ SRAM: For example, that Chef has a PFPGA.
+ SRAM: Yeah.
+ SRAM: You can gain access for the machine outside, if you decide.
+ SRAM: But wasn't...
+ SRAM:
+ SRAM: You know, I don't know that much about the Zilog DMA chip, but
+ SRAM:
+ what little I did read was that, you know, one of its feature features, of course, was that, you know, you could set it off to do some memory related task, like moving a chunk of memory from, you know, point A to point B, right?
+ SRAM: And it would go take care of that and the Zilog DMA could, you know, go do its own thing in the, you know, while the DMA chip was doing that.
+ SRAM: I create the systems in the past with three or four DMA on the board using the C80 with the dynamic RAM, any special hardware for refresh, works without lose the refresh on the memory.
+ what did those four what were you doing with those what was on the other side of the dma was it like
+ how much memory did you have no half megabyte okay so was that part of it was that one of the
+ things that the dma could do for you was give you a bigger address space correct okay and also the dma
+ in this case for example for timex one of the use maybe could be if i set set up properly the dma
+ resistors i can for example get for an for an input output port the data and put in a pointer in the
+ memory and after read or write the block the dma interrupt the cpu and then go to the routine to
+ process the block okay that is the the reason with the dma exchange data between peripheral or
+ peripheral to memory memory to memory or io to io okay without the cpu intern in intervention
+ doing yeah okay okay that makes sense that is a good part and also do faster because use three
+ cycles per read or per write very fast it's a support chamber yeah okay okay well if one can believe
+ the schematic gustavo um if you use the bus request bus to acknowledge you should you should be able to
+ switch the switch most of the control lines around yes when for example i put the bus request signal down
+ go down at the end of the last cycle of the machine the cpu test this line if it's down it's zero
+ uh the next uh instruction does not the occur for the c80 the c80 stop the execution and the next m1 cycle
+ does not uh do for for the cpu yeah and on the schematic of the 2068 it shows that uh u15 direction
+ depends on bus acknowledge so uh right it it should switch it should switch your upper address and your
+ uh memory control lines as you memory and io as you want it correct the only need to add a resistors
+ pull up in the address line and data lines that not has internally
+ yes important because for example the mrq iorq read write you need to pull up yeah for the for the
+ outside the machine to avoid any write or any read in the memory that's not the side for the external
+ periphery oh come on you only live once uh gustavo leave them out see what happens yeah yes correct
+ yeah that is the idea sometimes during this year i do that i see what's happening it works or not works
+ okay it's simple i don't need to count any any clocks or register or something it's very very easy to see
+ if works or not works yeah what could go wrong right no no maybe it should be transparent to the machine
+ the first step maybe is a copy a screen i put the screen in the memory and then copy the memory to
+ the screen and it works great um yeah you have to be careful about copying to the screen because um
+ because you have to uh deal with contention uh no because the clock is stopped i don't know yeah
+ the dba when the clocks stop it what happened oh because normally the scld stops the it controls the
+ clock to the z80 and when it when the scld needs to do its thing it just stops yeah but but the scld monitors
+ several of the bus signals yeah so that it can gracefully stop the z80 because you you don't want
+ to stop it in the middle of writing writing to memory or something right no it passes stop the clock and
+ that's it you've frozen the state um what i don't know is whether or not that's an appropriate thing
+ to do with the dma chip probably well just to just to say well like i said the the uh scld looks at
+ things like memory request io request read and write and it doesn't just stop the z80 it has to wait
+ for it to gracefully reach a point for instance if it's if it's fetching an instruction um it needs to
+ be able to stop the fetch and it can do that by stopping the clock but it also needs to ensure that
+ when it picks up again that the right address has been put onto the the uh memory and and other things so
+ yeah no maybe it works i need to maybe i don't know if what happened if you use three cycles
+ to copy the memory because i need to use the same timing that the c80 has maybe to avoid conflict
+ because i don't know if the dma can move bytes in less two cycles maybe is the less or the highest speed
+ it's more faster than the cpu if you programming in this way yeah and then you have to be careful
+ that you don't you don't uh run faster than the memory can handle but yeah
+ no yeah correct and another issue ah you test the clocks outside the machine because the cpu clocks
+ is come out for the scld chips and the bus clock i don't know is the same exactly clock maybe i don't
+ know it's in negate negate this or invert the cpu clock or is a stop it too i don't remember that oh
+ good question is the the the expansion bus is free and and also if maybe not free and is negate or
+ invert the the cpu and that's it yeah as i remember yeah phase is it says not phase yeah but i don't
+ know oh and that comes directly from the scld yeah no the c80 the clock is come out from the scld and
+ the external clock is also use another pin for the scld
+ right and i yeah i don't know uh that's something i looked at back when i still had hair so i don't
+ remember no when i put the scope and maybe i go to my lab and see what happened i put the two scopes
+ channels on on both clock and see the same relationship yeah yeah it'd be interesting yeah it would be uh in my fpga i
+ i actually synchronize all of my all of the z80 signals with the with the z80 clock uh and my 100 megahertz
+ local clock so to keep the clock domain synchronized and prevent any metastability
+ oh okay no and and also my project for this year is try to to get how many clocks or specifically
+ specific clocks you have for example for video timing between the the interrupt signal start the
+ the pulse and stop the pulse maybe it's 32 clocks i assume because it's necessary it's necessary 32 clocks
+ to get the interrupt on time because if you have the last not the last the longest instruction for the c80
+ you have instruction until 17 or 18 clocks in time for example special i couldn't use the index
+ resistor or use any ed after ed ed ed instructions that the the m1 cycle is one every 19 or 18 clocks that's why if you put
+ the interrupt signal between the interrupt signal between the m1 you need to to be sure that the clock pulse is
+ longest than the the instruction length it's necessary to get maybe more than 20 or 24 clocks or cpu clocks and
+ that's why i don't know it's an idea and also i need to to test and also to get the how many cycles of the cpu has
+ the interrupt signal and also the timing for the rest of the of the video order upper scanning lines and
+ and down and down also too
+ on the low part of the of the screens
+ totally unrelated jeff i have a question for you what's that um
+ did the devices you uh you designed did they use those clear hospital plugs
+ um ac plugs generally speaking yes although well yeah actually they did because um that was that was all
+ our our shipping department that decided what which plugs to send where but yeah they did and and are you
+ are you familiar with the audiophile communities obsession with those plugs oh jeez
+ oh jeez audio you like the audio there's nothing special about
+ those lugs they just have a clear overmold so you can see whether or not they're broken
+ no see no i heard that they had a greater clarity of bass and more airiness in the treble
+ they really need to check the powder that's on their donuts
+ jeff there's there's a parody page um out there uh for a product called
+ to tube oh later or lacquer i can't remember i can't remember the exact name i'll find it for you but
+ anyway um it's it's a little um aliquant tube little tiny thing right and it has
+ a black lacquer in it and you're supposed to take your q-tip and dip it in okay and paint the little uh
+ you know ic's in your audio equipment with this right and it gives it tube sound
+ you know up to a point i can see the audio files i can see the auto files uh
+ points because psychoacoustics is very much different than what my engineer mind says
+ spectrum analyzers oscilloscopes and all the rest there's more going on between your ears
+ than just the sound that the air pressure going in right all right fine i can understand that but
+ when you start talking and i've seen stuff you know that may be a parody but i've seen some stuff
+ from audio files that i'm i'm convinced it's just bragging rights and a way to separate
+ people with far too much money and too little sense
+ you remember i don't know if you remember this but you know back in the 80s there was the
+ the green um green marker on your on your cd yeah
+ no i i i'm i i have a hi-fi system in my home that does it have clear plugs
+ uh no i have a marathon 11.2 channels ah very new 32 bits da converter plus dolby atmos also
+ nice yeah with the digital line
+ face uh matchers and and also crossover crossover in a digital domain with the da converter okay because
+ i have separate channels one for each uh three amplifier for bass medium and twitter see in your case
+ gustavo i can understand that because that's that's where psychoacoustics come in now for and and if you
+ can hear it great i spent too much time in my youth about that far from jet engines so my hearing is shot
+ no it's incredible it's incredible you can if you have a very good and also
+ a system for example you need all the all the all the the modules highs hi-fi for example i use an adcom
+ amplifier mosfet uh the bandwidth is near to 300 kilohertz of each for dc to 300 kilohertz you must get some
+ great uh uh transient response in there then yes yes of course and also works over two ohms for load wow
+ i have yes i have speakers uh for eight ohms standard um really sounds really good
+ uh it's interesting because for example if i put the open real system i have a
+ uh and an open real i don't know music for example as i know have all my collection on real but i have
+ for example three or four reels as also i have the super audio cd and dvd audio format and if you
+ really hear the the the tape sounds very good as digital versions except the noise except the noise
+ maybe you have a small kiss on the on the tapes but it's not exist on the on the digital but the digital
+ is not sound clear and many of the source of the high resolution copies not copy but in the market i
+ have all the original on that also was moved from the cd over sampled if you see on on on the sunforge
+ you see that the the curve does not has more than 13 kilohertz
+ in in the bandwidth that is impossible if you have a file 129 kilohertz sample and 24 bits
+ you need past 20 or 24 kilohertz in in the spectrum does not happen
+ a lot of it depends on um what kind of dda and post filtering they're they're using but where do you
+ find where do you find your reel the reel uh uh source material the tapes yeah yeah not only that but
+ recorded tapes i you must they're all 40 years old at least by now yeah yes i have for rca for example
+ uh the living stereo was one of my my collections i have a disc and also the same in in cd same material
+ in cd and also more in tapes
+ for four or five to 22 to have the test and really the the tapes sounds really good but i have a revox
+ machine of that it's a revox b 77 oh yeah okay now do you also save your programs to that i did i try
+ yes i mean yeah it'll work you know but really at 15 inches per second is it really worth it right
+ no at the in the beginning when i have a 18 years old i use my stereo sharp 90 90
+ the box i use this uh machine to to to save and load the the the timex program and never fail
+ yeah of course sometimes the metal no no metal the chrome tapes of course very fine yeah never fail
+ well and i imagine wow and flutter and tape bounce and all of that was never an issue for you so right no
+ okay okay for for my part and for this uh for this meeting i don't know if your chef or david has
+ another question no i'm good nothing for me i got all the answers i need some of them may not be the
+ ones i want but um okay david uh one question more if you found or find any another extra document
+ for timex will be great we can share with me i have not but you know what i did dig up was a um
+ a larkin um dos rom and i sent that to you larkin dos okay yeah in case you want to i just don't
+ in case you want to take a peek at how and there's no guarantee that that rom image i sent you is
+ is the last entirely correct because you know it's been sitting around for 40 almost 40 years now
+ uh
+ and you know it was like in a garage in florida for 30 some odd years at least
+ oh i have roms for this this data and it works depending oh yeah if you say this is an eprim
+ this is an eprim image yes of the of the programmer if the programmer is good and also put a good
+ pulse to to write the cell that's great yeah if the programmer is not really correct maybe some position
+ you can lose and also move to the ff condition anyway i i read this one out last
+ okay please see and send to me i did yeah check your email uh and also you have the manual of this
+ those disc of the larkin stuff yeah yeah it's on my website um okay please put in the same zip because
+ i don't have the commands that larkin yeah i'll send you the links to that because i already sent the
+ email with the with the rom so i'll send you another email with links to the documents that i have okay
+ do you know any people or users has a airco board yes yes who has an airco
+ uh uh keith watson ah okay yes because that is possible to to get an image of the
+ the the rpm discs send send uh an email to the list to him you know send an email or one-to-one or
+ to the list well i don't have his you you could probably get his direct email address from the
+ the list um it's okay or send me the send me the contact the name and also i will
+ will try to find it it's just keith watson keith watson yeah
+ if what okay perfect yeah search the search the um through the webpage search the list for emails from
+ him and you should be able to get his email address i remember in one of the call for the timex meeting
+ he mentioned that has a more newest version that i have yes yeah i remember that yeah yeah you guys
+ were talking is to to see what modify on that version exists or maybe yeah he you know he's likely to
+ have an eprom reader and some of that stuff just because you know he was one of those guys
+ oh yes for example the the arco uh board used the end the non-mask interrupt to exchange the data
+ oh did it okay the fdc and the machine and really work very faster because when the data has ready to
+ to move from the fd fdc controller to the memory put an interrupt and also the arco ram modify the
+ instruction the input output to output uh sorry the in here to out here and not really faster because
+ the arco works with ram in the lowest part it's not using the rom copy the rom in ram and modify some parts
+ okay that's the reason to work the article reach out to keith you know he's pretty friendly
+ kids okay yeah it's key ts or what is it i t h ke e okay okay
+ what's that okay perfect
+ okay thank you for your time yeah so chef congratulations again for the pca board
+ thank you working with you guys has been a lot of fun i'm isn't it always marveled and impressed by
+ what you can do gustavo no don't worry if you need any question or send to me directly
+ you have my email address and also okay no problem okay

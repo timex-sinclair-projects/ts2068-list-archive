@@ -1,0 +1,4370 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.400
+ well uh we're in the middle of winter right especially in buffalo it's snowing we're
+
+00:00:08.400 --> 00:00:13.780
+ supposed to be getting a lot of snow today um tim swenson who lives nowhere near snow
+
+00:00:13.780 --> 00:00:20.440
+ never experiences this um but i can hear my neighbor's snowblowers going at this moment
+
+00:00:20.440 --> 00:00:30.340
+ we got two inches oh in in in um ohio yeah in columbus yeah yeah we're supposed to get
+
+00:00:30.340 --> 00:00:38.060
+ a bit more than that this is on top of of it rained and now it's frozen and so it's you know
+
+00:00:38.060 --> 00:00:43.400
+ a real special kind of mess anyway uh it's the perfect day to stay indoors and play with your
+
+00:00:43.400 --> 00:00:46.780
+ PyMix computer, if you are so inclined.
+
+00:00:48.820 --> 00:00:54.640
+ I know I said, I know I said in the email that there were things that we could talk about,
+
+00:00:54.640 --> 00:01:04.540
+ one of which was doing some planning for the VCF Midwest meeting, attendance rather.
+
+00:01:06.700 --> 00:01:10.560
+ But I actually want to jump to Carl.
+
+00:01:10.740 --> 00:01:11.160
+ Carl?
+
+00:01:13.400 --> 00:01:23.420
+ yep i'm here you're there so carl you sent uh you sent a very tantalizing email to the groups.io
+
+00:01:23.420 --> 00:01:31.940
+ list about a thing that um you if you started working on it or are you going to work on it
+
+00:01:31.940 --> 00:01:40.740
+ this was like a massive expansion for the for the oh yeah so i guess i'm kind of coining it the
+
+00:01:40.740 --> 00:01:50.540
+ the 1560 uh in in you know relation to the 2060 that never happened but um hopefully this happens
+
+00:01:50.540 --> 00:02:00.340
+ um but yeah it's more a uh uh conglomeration i guess or a you know of a lot of different mods
+
+00:02:00.340 --> 00:02:04.680
+ for the 1000 that uh you know i think a lot of people would
+
+00:02:04.680 --> 00:02:10.520
+ you know appreciate having you know especially those that don't want to open their machine up
+
+00:02:10.520 --> 00:02:13.120
+ or do an internal composite mod.
+
+00:02:13.240 --> 00:02:15.980
+ I mean, that would be my first choice.
+
+00:02:16.100 --> 00:02:19.940
+ But, you know, a lot of people don't want to or don't have the capability to do that, right?
+
+00:02:19.940 --> 00:02:26.980
+ So this doesn't help on the video side, but it certainly helps with, you know, the RAM expansion.
+
+00:02:26.980 --> 00:02:29.080
+ So you don't have to worry about a RAM pack anymore.
+
+00:02:29.200 --> 00:02:30.200
+ Plus, it's 64K.
+
+00:02:30.420 --> 00:02:37.060
+ That's the intention, anyways, to have full 64K RAM capability.
+
+00:02:37.400 --> 00:02:48.220
+ So that way you could actually put in, you know, on the lower 8K, you could put in another ROM image, right, and switch that in if you wanted to.
+
+00:02:48.760 --> 00:03:01.180
+ Then from 2,000 to 4,000, you know, a lot of different high-res graphics use that area for RAM so they can store their UDGs, right?
+
+00:03:01.380 --> 00:03:06.400
+ And there's also other mods that use that area for one thing or another.
+
+00:03:06.640 --> 00:03:09.560
+ So, you know, I want to make that kind of switchable.
+
+00:03:09.560 --> 00:03:12.700
+ So I think I'm going to go down to 2K chunks on that.
+
+00:03:12.860 --> 00:03:19.980
+ So you can tell me four switches to select which chunk that you want down there as RAM or not.
+
+00:03:21.120 --> 00:03:29.940
+ And then, of course, from 4,000 to 8,000 is our wonderful 16K expansion area system RAM.
+
+00:03:30.360 --> 00:03:36.560
+ And then 8K to BFFF is the next 16K chunk, right?
+
+00:03:36.640 --> 00:03:43.020
+ where you can actually run machine code and i guess the basic programs can actually spill over
+
+00:03:43.020 --> 00:03:50.320
+ there's a few basic programs i guess that go over 16k i think there's super star trek or
+
+00:03:50.320 --> 00:03:54.720
+ there's a couple of them out there you can find them but they actually need 32k
+
+00:03:54.720 --> 00:04:01.420
+ of ram for these basic programs to work yeah which is kind of crazy to me how does that work
+
+00:04:01.420 --> 00:04:02.920
+ Do they have machine language portions?
+
+00:04:04.680 --> 00:04:10.740
+ So, you know, as Carl brings this up, and your question is perfectly apt,
+
+00:04:10.840 --> 00:04:13.640
+ I remember archiving a program.
+
+00:04:14.640 --> 00:04:17.960
+ I feel like it was an accounting program or something.
+
+00:04:18.060 --> 00:04:29.720
+ Actually, Joe did the archiving of it, and it required either 32K or, you know, like a full 64K.
+
+00:04:29.720 --> 00:04:34.600
+ and you had to do a couple pokes before you even loaded the program i mean you could load the
+
+00:04:34.600 --> 00:04:39.140
+ program and sort of immediately crash but if you did the if you did the you know the poke to set
+
+00:04:39.140 --> 00:04:45.540
+ ram top uh and then load it it would work out just fine right you're right that was for um
+
+00:04:45.540 --> 00:04:55.240
+ to allow basic to store variable data yeah up in that area not machine code though right so yeah
+
+00:04:55.240 --> 00:05:02.440
+ the actual program or the display file couldn't cross that 32k barrier right right at 32k um
+
+00:05:02.440 --> 00:05:08.840
+ so it kept that low but it used all that upper space for for data wasn't that an accounting
+
+00:05:08.840 --> 00:05:13.160
+ program or something something like that yeah yeah yeah but there's a like like carl said
+
+00:05:13.160 --> 00:05:18.040
+ super star trek anyway sorry carl yep that's all right so there's that there's some and and
+
+00:05:18.040 --> 00:05:23.540
+ so just like joe kind of mentioned you know spilling the display file over the 32k boundary
+
+00:05:23.540 --> 00:05:31.280
+ can cause problems but you know there's some workarounds to allow that to happen and not have
+
+00:05:31.280 --> 00:05:40.220
+ so you know I'm planning to include those mods in this obviously so you can you know
+
+00:05:40.220 --> 00:05:47.720
+ choose to use that or not because you know once you get into the upper 32k area you know then
+
+00:05:47.720 --> 00:05:54.040
+ things get interesting because that's when you know a15 is active and that goes to the ula
+
+00:05:54.040 --> 00:06:00.320
+ and that basically tells the ula along with the m1 line right that hey we're we want to do some
+
+00:06:00.320 --> 00:06:05.800
+ video generation and so you kind of have to intercept or not necessarily intercept but you
+
+00:06:05.800 --> 00:06:11.100
+ have to look at m1 to see if it's active or not right and so if it's not active then okay
+
+00:06:11.100 --> 00:06:13.900
+ will let you access the RAM, right?
+
+00:06:19.280 --> 00:06:20.400
+ Can you guys hear me?
+
+00:06:20.560 --> 00:06:20.840
+ Yeah, yeah.
+
+00:06:21.420 --> 00:06:21.660
+ Okay.
+
+00:06:22.460 --> 00:06:29.160
+ And then the upper 16K is kind of tricky
+
+00:06:29.160 --> 00:06:31.180
+ because that, I don't think you can really,
+
+00:06:31.320 --> 00:06:32.500
+ or at least the top 8K,
+
+00:06:32.500 --> 00:06:35.160
+ you can't really put anything there.
+
+00:06:36.060 --> 00:06:38.780
+ I think you can put data there, but that's about it.
+
+00:06:38.840 --> 00:06:40.500
+ You can't run any basic, obviously.
+
+00:06:40.660 --> 00:06:53.040
+ You can't run any machine code because that's where the mirror for the, you know, the character set has to be for the video generation routines to work properly.
+
+00:06:53.040 --> 00:07:03.000
+ So that's I mean, you can use it for storage, like I said, when the M1 line is not active, but you can't run any machine code and you can't run any basic up there.
+
+00:07:03.100 --> 00:07:05.040
+ It's just just basically for data storage.
+
+00:07:05.300 --> 00:07:09.600
+ So but anyway, integrate all that stuff in there.
+
+00:07:09.880 --> 00:07:11.800
+ We'll see how the M1 thing works.
+
+00:07:11.900 --> 00:07:16.400
+ I've just built or just got the boards in for my internal mod.
+
+00:07:16.720 --> 00:07:21.820
+ I know I was talking with Joe about this a little bit, but this internal mod, Derek's
+
+00:07:21.820 --> 00:07:28.740
+ 81 kind of came up with it, but it actually ties into the A14 and A15 line on the ULA
+
+00:07:28.740 --> 00:07:29.920
+ inside the 81.
+
+00:07:30.440 --> 00:07:33.140
+ So it actually controls them, right?
+
+00:07:33.140 --> 00:07:39.260
+ So instead of, you know, the Z80 having control of that, this logic that he put on this board
+
+00:07:39.260 --> 00:07:44.560
+ controls it so he can he basically controls uh i ran it through some logic simulator to see what's
+
+00:07:44.560 --> 00:07:50.760
+ going on there and uh he basically controls the uh the a15 line you know he can make it active or
+
+00:07:50.760 --> 00:07:58.800
+ not he can make a14 active or not too but um you know the main thing is for a15 um so that's
+
+00:07:58.800 --> 00:08:03.780
+ unfortunately an internal only mod right because you can't lift the pins on the ula without
+
+00:08:03.780 --> 00:08:12.520
+ opening the machine up so uh uh i can't do that on this 1560 thing so there's some extra logic there
+
+00:08:12.520 --> 00:08:19.260
+ to kind of help um uh you know hopefully fix that so we can actually do that on the ram
+
+00:08:19.260 --> 00:08:25.560
+ so ram's one thing obviously uh so another thing on there was you know we talked about the joystick
+
+00:08:25.560 --> 00:08:31.160
+ since we were doing all these games on the clone cartridge thing.
+
+00:08:32.440 --> 00:08:40.080
+ And so I found a project that somebody did that uses a couple of gal chips or pal chips.
+
+00:08:40.300 --> 00:08:43.320
+ I mean, they're kind of getting discontinued now, but you can still get them.
+
+00:08:43.320 --> 00:08:50.160
+ Anyway, that allow you to fully program, right, which keys you want the joystick to do.
+
+00:08:50.260 --> 00:08:53.620
+ It comes with a little program that he wrote, so you've got to run that.
+
+00:08:53.700 --> 00:08:55.780
+ You can tell it what keys that you want it to do.
+
+00:08:56.960 --> 00:09:01.180
+ And so basically, you know, that's kind of the big limitation with the joystick, right,
+
+00:09:01.240 --> 00:09:07.000
+ was how do we give it other keys, you know, because some programs you can't change the keys.
+
+00:09:12.240 --> 00:09:15.160
+ If, oh, Carl, your mic cut off.
+
+00:09:15.160 --> 00:09:19.800
+ If part of this, then, you know, I kind of, like you said, I threw that.
+
+00:09:19.820 --> 00:09:21.260
+ Carl, you cut out again.
+
+00:09:22.000 --> 00:09:33.420
+ Came back with some suggestions and, you know, one of them was kind of like I looked at maybe putting an RS-232 port on there.
+
+00:09:33.420 --> 00:09:39.680
+ That may or may not happen because that's a little bit more involved than, you know, one might think.
+
+00:09:40.900 --> 00:09:47.260
+ Because, yeah, you can put an I.O. port on there, make it a serial I.O. port, but what is that going to do for you, right?
+
+00:09:47.280 --> 00:09:48.920
+ I mean, what can you control with that?
+
+00:09:49.020 --> 00:09:51.780
+ Sure, you can control a few things, but you're probably going to want to.
+
+00:09:54.160 --> 00:09:57.520
+ Yeah, I kind of hear my headset cooking up, so I don't know what's going on with that.
+
+00:09:57.580 --> 00:10:01.140
+ But anyway, maybe I'll get closer to the receiver over here.
+
+00:10:01.940 --> 00:10:12.400
+ So anyway, I was thinking an RS-232 port, but then you've got to start talking about getting a USART or something like that in there, right, that can control that.
+
+00:10:12.400 --> 00:10:27.660
+ And I was thinking, well, I got a bunch of 2050 modem boards around, so I could probably mimic, you know, the IO logic that they have there to control the ports and, of course, the USAR chip that's on there.
+
+00:10:28.460 --> 00:10:38.120
+ And maybe I'm going to have to throw some kind of clock in there because it needs, you know, it runs on four megahertz and then it divides that down to one megahertz and then down to.
+
+00:10:39.080 --> 00:10:40.760
+ What it needs for 300 bond.
+
+00:10:40.760 --> 00:10:48.000
+ yeah i think 19 something kilohertz or something like that but um uh so i might have to put all
+
+00:10:48.000 --> 00:10:54.760
+ that stuff on this board right so allow you to at least have an rs232 port so that's why i don't
+
+00:10:54.760 --> 00:10:59.080
+ know if we're going to get there yet i mean how big is this thing going to really be with all this
+
+00:10:59.080 --> 00:11:04.320
+ logic i've kind of decided that i'm going to make a a double decker board you know there's going to
+
+00:11:04.320 --> 00:11:09.260
+ be a lower board that actually plugs into the system and has probably the ram on it and maybe
+
+00:11:09.260 --> 00:11:14.720
+ some maybe the joystick stuff and then there'll be an upper board that obviously kind of plugs
+
+00:11:14.720 --> 00:11:20.920
+ into that board and that'll have the joystick I mean the cartridge ports because it's also going
+
+00:11:20.920 --> 00:11:28.120
+ to have the cartridge you know the 1510 stuff will be part of this and the ROM replacement
+
+00:11:28.120 --> 00:11:34.860
+ cartridge will be part of this as well so you'll kind of have the smorgasbord as they say in this
+
+00:11:34.860 --> 00:11:37.100
+ one machine or with one
+
+00:11:37.100 --> 00:11:37.620
+ expansion.
+
+00:11:40.040 --> 00:11:41.080
+ And I know somebody
+
+00:11:41.080 --> 00:11:43.160
+ brought up the ZX-WESPY
+
+00:11:43.160 --> 00:11:45.340
+ and things like that, but...
+
+00:11:45.340 --> 00:11:49.060
+ Right. I mean, you could probably run
+
+00:11:49.060 --> 00:11:51.040
+ some ear and microns to this.
+
+00:11:51.440 --> 00:11:52.200
+ What did you say it requires?
+
+00:11:52.620 --> 00:11:54.120
+ You have to open up the
+
+00:11:54.120 --> 00:11:56.620
+ ZX-81
+
+00:11:56.620 --> 00:11:58.260
+ to hook up the WESPY.
+
+00:11:58.420 --> 00:12:01.180
+ It needs to attach to a specific
+
+00:12:01.180 --> 00:12:03.240
+ point on the
+
+00:12:03.240 --> 00:12:04.660
+ circuit board. I see.
+
+00:12:04.860 --> 00:12:10.460
+ yeah so that kind of throws that out of the picture and then i think there was uh you know
+
+00:12:10.460 --> 00:12:17.520
+ some other more networky kind of things um i don't think that's really going to work out the
+
+00:12:17.520 --> 00:12:23.260
+ only thing was uh the other thing was sound so that's kind of i think the final thing that
+
+00:12:23.260 --> 00:12:26.640
+ probably is going to get into this is actually we're going to use the same sound chip that the
+
+00:12:26.640 --> 00:12:36.400
+ 2068 has right the ay38912 yeah and that obviously has a gpi port on it because that's what the 268
+
+00:12:36.400 --> 00:12:42.200
+ uses for the joysticks and so this one guy that came up with that another you know i'm leveraging
+
+00:12:42.200 --> 00:12:48.160
+ all these designs from other people so it just kind of makes this thing faster to design um he
+
+00:12:48.160 --> 00:12:50.360
+ actually makes that so that you can
+
+00:12:50.360 --> 00:12:52.400
+ go to it goes to
+
+00:12:52.400 --> 00:12:53.400
+ a SD card reader
+
+00:12:53.400 --> 00:12:56.360
+ and some other guy
+
+00:12:56.360 --> 00:12:58.360
+ in Germany that you know
+
+00:12:58.360 --> 00:13:00.300
+ kind of teamed up with him or kind of got on board
+
+00:13:00.300 --> 00:13:02.340
+ with his project wrote some software to
+
+00:13:02.340 --> 00:13:04.240
+ read and write to the SD card
+
+00:13:04.240 --> 00:13:06.460
+ so it'll
+
+00:13:06.460 --> 00:13:08.420
+ be interesting to see you know
+
+00:13:08.420 --> 00:13:09.320
+ how that works
+
+00:13:09.320 --> 00:13:12.260
+ because then potentially you know
+
+00:13:12.260 --> 00:13:13.780
+ we'll have a we'll have
+
+00:13:13.780 --> 00:13:16.620
+ the capability to for sure read
+
+00:13:16.620 --> 00:13:22.580
+ you know p files from the from the sd card and i think he's gotten to the point where you can
+
+00:13:22.580 --> 00:13:30.420
+ actually write to it as well so um you know that'll kind of be you know that's kind of uncharted
+
+00:13:30.420 --> 00:13:35.920
+ territory we'll see how that pans out but um you know i'd like to include that as well i mean the
+
+00:13:35.920 --> 00:13:40.680
+ sound for sure but since that kind of comes with it uh we might as well throw it in there and see
+
+00:13:40.680 --> 00:13:47.540
+ what what sticks so carl this sounds like a lot of work um and we know that you're going to just
+
+00:13:47.540 --> 00:13:52.740
+ take time off from your job to do this right uh you're gonna take like two three week vacation
+
+00:13:52.740 --> 00:14:00.200
+ and focus entirely on this right it's probably gonna take you a while yeah it'll probably take
+
+00:14:00.200 --> 00:14:05.240
+ a few months but you know like i said i've you know usually now that i've gotten into this you
+
+00:14:05.240 --> 00:14:16.380
+ You know, this PCB, you know, the PCB program, it's just been, I've just been making boards left and right, you know, not just for time mixed up, but for other things as well.
+
+00:14:18.560 --> 00:14:31.840
+ And, you know, that kind of brings up the fact that, you know, I threw something up on the forums, too, with, you know, about a year ago, we were doing the 2050 modem to serial, you know, RS-232 conversion.
+
+00:14:31.840 --> 00:14:36.540
+ And when I started doing that, I couldn't build the boards, right?
+
+00:14:36.580 --> 00:14:43.760
+ I didn't really, wasn't familiar enough with EZEDA or any of that stuff to really make my own board.
+
+00:14:43.860 --> 00:14:47.140
+ So I was doing it on breadboarding or on a perf board.
+
+00:14:47.220 --> 00:14:49.500
+ And, oh, my God, I started wiring that thing up.
+
+00:14:49.580 --> 00:14:52.180
+ And, man, I was just starting to pull my hair out on it.
+
+00:14:53.200 --> 00:14:58.040
+ So it kind of fell off, you know, my priority list there.
+
+00:14:58.400 --> 00:15:00.100
+ So I've made a board for that.
+
+00:15:00.100 --> 00:15:05.940
+ that's already been finished it's actually going to be shipped so uh you know i'll have that here
+
+00:15:05.940 --> 00:15:11.580
+ in a few i didn't rush that one really but um you know so i can kind of continue on with that
+
+00:15:11.580 --> 00:15:17.940
+ project but and have a board which will make it much much easier to build although now looking at
+
+00:15:17.940 --> 00:15:23.440
+ it after it's built i think you know because i kind of piggyback on where the usart chip is right
+
+00:15:23.440 --> 00:15:28.620
+ that's where most of these things do and i think i might have the sockets offset you know the socket
+
+00:15:28.620 --> 00:15:35.440
+ that goes to the PCB, the 2050, may be too far over to the left
+
+00:15:35.440 --> 00:15:38.220
+ because I want to use some of the holes that are on the PCBs.
+
+00:15:38.240 --> 00:15:40.580
+ I think I have to drill one over here on the right side
+
+00:15:40.580 --> 00:15:45.060
+ to hold the board in place.
+
+00:15:45.060 --> 00:15:48.520
+ I mean, the socket, you know, that'll be sockets are soldered down,
+
+00:15:48.640 --> 00:15:52.120
+ so that'll be some mechanical, you know, support.
+
+00:15:52.600 --> 00:15:55.440
+ Let me interrupt you just for a second, Carl.
+
+00:15:56.000 --> 00:16:09.920
+ So you're, in order to do this, somebody would have to have a 2050, you know, modem board with a working connection, you know, the fire hose cable as it were to the, to the ZX80.
+
+00:16:10.800 --> 00:16:34.620
+ I just want to pose a potential idea to you with your, you know, 1560 thing, perhaps an expansion bus, and then just take the essence of the 2050 modem and make it a card that would fit in the expansion bus.
+
+00:16:35.580 --> 00:16:39.580
+ It's possible. That's kind of the other thing when I was talking about the RS-232 port.
+
+00:16:39.780 --> 00:16:46.500
+ yeah you know kind of just taking the selection logic or the io logic right so where it talks to
+
+00:16:46.500 --> 00:16:52.900
+ the chip on ports what 73 and 77 i think it is uh and then like i said i might have to bring over
+
+00:16:52.900 --> 00:16:58.380
+ some of the crystal you know the clock circuitry and uh you know basically you wouldn't have a
+
+00:16:58.380 --> 00:17:03.860
+ modem because i mean don't really need that these days right i mean that's kind of unless you're at
+
+00:17:03.860 --> 00:17:09.380
+ them and you have a voip line or somebody's still on i'm limited to 300 bod on that thing well yeah
+
+00:17:09.380 --> 00:17:15.820
+ but you know unless somebody still has a landline that's you know uh i guess even real true landlines
+
+00:17:15.820 --> 00:17:20.280
+ are limited now because they're digitally equipped somewhere down the line and but there
+
+00:17:20.280 --> 00:17:27.000
+ there are other devices like there's this um uh doodad that you know somebody designed that
+
+00:17:27.000 --> 00:17:33.860
+ has rs-232 on one side and talks wi-fi on the other right you know and and you know
+
+00:17:33.860 --> 00:17:40.760
+ it may be more accessible if if you don't have a dependency of a there's also the the fujinet too
+
+00:17:40.760 --> 00:17:45.540
+ which has been i think it's been brought up here yeah i don't know that anybody started working on
+
+00:17:45.540 --> 00:17:51.960
+ the fujinet for the the 1000 no not nothing but that doesn't mean it hasn't happened yeah it's
+
+00:17:51.960 --> 00:17:56.500
+ pretty active well i did look at that too because somebody brought that up as well right and i'm
+
+00:17:56.500 --> 00:18:02.220
+ like well fujinet is kind of its own thing right i mean if you look at the you know the ones that
+
+00:18:02.220 --> 00:18:08.400
+ are done which is basically i think the one i was looked at is the uh on the atari right the 800 and
+
+00:18:08.400 --> 00:18:13.940
+ the 600 you know that plugs into the the parallel bus that's on the back of those machines you know
+
+00:18:13.940 --> 00:18:20.880
+ it's kind of a self-contained unit right and so for me to incorporate that into the 1560 design
+
+00:18:20.880 --> 00:18:27.140
+ is just uh i don't think that's gonna you know i think eventually if that ever gets off the road
+
+00:18:27.140 --> 00:18:33.100
+ gets off you know the ground it'll be something you plug into the expansion bus anyway right so
+
+00:18:33.100 --> 00:18:37.440
+ at least the 1560 will have an expansion you know so you can connect something to it
+
+00:18:37.440 --> 00:18:44.920
+ go ahead so the fuji nets do have the advantage that they basically are are designed to work with
+
+00:18:44.920 --> 00:18:51.580
+ serial and plug in the devices that they've created essentially so far they pretty much
+
+00:18:51.580 --> 00:18:56.480
+ either work with serial or work with the floppy controller if there was one in the apple 2 it
+
+00:18:56.480 --> 00:19:00.700
+ You need a particular version of the floppy controller to use it.
+
+00:19:00.820 --> 00:19:07.620
+ And the Apple II one is, last I played with it last year, is sort of half-baked.
+
+00:19:07.720 --> 00:19:10.120
+ It's not a fully ready-to-go product.
+
+00:19:10.660 --> 00:19:14.620
+ The Atari one is done, and the Coleco Atom one, I think, was the first one that they did.
+
+00:19:15.120 --> 00:19:22.700
+ And both of those, I think, use the serial port in some form or another to do their stuff,
+
+00:19:22.700 --> 00:19:26.260
+ to talk to the computer and the FujiNet.
+
+00:19:26.480 --> 00:19:46.780
+ Right. That at least has the advantage that it's in the same direction that you're heading with the modem. But of course, as you say, the Fuji net is a different ballpark entirely. It's whatever that FSP 32 processor is, and it's kind of designed now they are.
+
+00:19:46.780 --> 00:20:00.200
+ So again, the Fujinet is cool because what they're trying to do and what they're heading in the direction of is true interoperability between the different platforms through the Fujinet method.
+
+00:20:00.860 --> 00:20:14.160
+ They're actually developing games that you would be able to play on an Atari and on a Coleco Atom, both with Fujinets, through the Fujinet protocol stack.
+
+00:20:15.540 --> 00:20:24.800
+ And you'd basically all be playing the same game as a multiplayer game through that kind of device.
+
+00:20:26.620 --> 00:20:37.120
+ And, I mean, the idea is that you'd be playing it with other people on the Internet who are also connected through their Fujinet to whatever the server is that you're on.
+
+00:20:38.440 --> 00:20:41.820
+ So that's kind of the cool part of the Fujinet.
+
+00:20:42.780 --> 00:20:50.520
+ You know, certainly for this kind of project, what you're trying to do is a little bit in a different direction than where Fujinet is going.
+
+00:20:51.880 --> 00:20:59.400
+ But it'd be cool to keep an eye on it because the capabilities and the ideas that the Fujinet has are still a really cool thing.
+
+00:21:01.320 --> 00:21:09.880
+ Well, you know, then kind of what I'm getting from all of this is, you know, the interest in an RS-232 port on this thing is probably fairly high, right?
+
+00:21:10.040 --> 00:21:29.400
+ So we probably should, or I should probably, you know, put some more effort into actually, like I said, basically pulling the guts of some of the stuff off the 2050 and putting it onto this expansion unit, you know, just at least source to get an RS-232 port, not just a serial port, but a true RS-232 port.
+
+00:21:30.340 --> 00:21:41.220
+ And, Carl, we do have, as absurd as it sounds, we do have an 80-column terminal program for the 1,000.
+
+00:21:41.680 --> 00:21:42.280
+ Okay.
+
+00:21:42.520 --> 00:21:45.540
+ You know, with your hardware, it will require your hardware.
+
+00:21:45.660 --> 00:21:52.260
+ It will require RAM in the second 8K chunk.
+
+00:21:53.260 --> 00:21:53.480
+ Okay.
+
+00:21:53.660 --> 00:21:54.660
+ It does 80 columns.
+
+00:21:54.820 --> 00:21:56.420
+ It's written by Fred Nachbauer.
+
+00:21:57.620 --> 00:22:05.460
+ so basically you know um yeah it looks like we're going to uh you know the reason i kind of want to
+
+00:22:05.460 --> 00:22:10.540
+ do the 2050s because we have a terminal software for that it's already written for that port and
+
+00:22:10.540 --> 00:22:14.800
+ it works so we'll have something that we can interface with right we won't have to develop
+
+00:22:14.800 --> 00:22:22.560
+ the software for this rs232 port it'll we'll have something already at least and uh you know it'll
+
+00:22:22.560 --> 00:22:28.220
+ be interoperable with uh you know the 2068 but you know because it has this terminal software too
+
+00:22:28.220 --> 00:22:35.440
+ that uses the same you know the 2050 works on either one um so uh okay so i guess basically i'll
+
+00:22:35.440 --> 00:22:41.080
+ you know kind of plan on putting the rs-232 port i know i had a big old list of things
+
+00:22:41.080 --> 00:22:47.580
+ in the forum post that i wanted this thing to kind of do and uh you know i kind of think i
+
+00:22:47.580 --> 00:22:52.380
+ the only thing i'm really going to add to that i guess is this rs-232 port we'll try and get
+
+00:22:52.380 --> 00:23:02.300
+ that on there so carl i i wish you luck i fully understand you know having a nice long dev list
+
+00:23:02.300 --> 00:23:11.960
+ like that uh versus you know uh the time in one's schedule yeah well a lot luckily a lot of this is
+
+00:23:11.960 --> 00:23:17.860
+ leveraged so it's not like i'm coming up with it from scratch so uh that's that's that's going to
+
+00:23:17.860 --> 00:23:22.800
+ be helpful it's just board layout right see what we can fit in there you know how big is this thing
+
+00:23:22.800 --> 00:23:26.700
+ going to be i'm trying to make it about five inches long and like i said a double stacker
+
+00:23:26.700 --> 00:23:31.360
+ cool right so uh it won't be any you know something you know horrendous off the back
+
+00:23:31.360 --> 00:23:36.080
+ and another project was you know i don't know that you know just so we can kind of cover this all
+
+00:23:36.080 --> 00:23:42.480
+ in one shot here is uh you know adam had his you know we were over there last time to his house
+
+00:23:42.480 --> 00:23:49.180
+ all three of us you know we had some joystick issues and uh so i started you know one thing
+
+00:23:49.180 --> 00:23:54.620
+ with that was port issues that we thought well right right i i you know i wrote up a little test
+
+00:23:54.620 --> 00:24:01.960
+ program and uh uh i tried both of those joysticks that we were using and it seems to work fine so i
+
+00:24:01.960 --> 00:24:07.880
+ don't know you know even measured with the bolt you know with the uh dmf you know to see if there
+
+00:24:07.880 --> 00:24:13.600
+ was a short yeah on on the up line or the it was left it was left line and you know everything
+
+00:24:13.600 --> 00:24:19.560
+ measured everything measured okay you know there was no short or anything so i mean i'm not surprised
+
+00:24:19.560 --> 00:24:25.060
+ it worked because of that but you know i don't know why it didn't work uh over at adam's place
+
+00:24:25.060 --> 00:24:34.380
+ maybe he's got some gremlins over there but uh you know so i think something up with capacitors
+
+00:24:34.380 --> 00:24:38.700
+ came up right so you know i yeah i was talking about but you can't see what i'm pointing at but
+
+00:24:38.700 --> 00:24:43.760
+ i have my other 2068 hooked up and i was wondering if maybe i'd have to check the oh that's right
+
+00:24:43.760 --> 00:24:48.620
+ yeah and so you you check the capacitors on that one and said that all of them were good and you
+
+00:24:48.620 --> 00:24:52.760
+ suspected mine should all be good too so i've been using it has like the worst picture quality
+
+00:24:52.760 --> 00:24:58.240
+ out of composite of all the 2068s i've had um and that's saying quite a bit actually right there's
+
+00:24:58.240 --> 00:25:04.380
+ probably something in there because there is a big cap inside the modulator area uh it's a you
+
+00:25:04.380 --> 00:25:10.420
+ know 1 000 micro thread that's right on the composite line uh so if that's kind of you know
+
+00:25:10.420 --> 00:25:15.560
+ failing or you know something like that then that could be causing some video issues but amongst
+
+00:25:15.560 --> 00:25:21.520
+ other things maybe your 12 volts is kind of messed up on that machine who knows you know it could be
+
+00:25:21.520 --> 00:25:26.680
+ any you know usually when those capacitors start to fail they they will get higher esr right
+
+00:25:26.680 --> 00:25:31.440
+ equivalent series resistance and that'll start to pull down the power supply right because now
+
+00:25:31.440 --> 00:25:38.220
+ you're you're just basically heating up the cap right because it's a resistor and then that kind
+
+00:25:38.220 --> 00:25:43.200
+ of that kind of snowballs into the effect of it getting worse and worse and worse because now that
+
+00:25:43.200 --> 00:25:47.300
+ it's heating up you know that's not good for an electrolytic cap you know you don't want those
+
+00:25:47.300 --> 00:25:51.900
+ things to heat because then they'll start to you know they're just going to keep going or getting
+
+00:25:51.900 --> 00:25:56.900
+ worse right so anyway like i said i've never really seen too many bad ones because that's way
+
+00:25:56.900 --> 00:26:02.820
+ you know we're talking early 80s here most of the caps back then were made pretty well you know i'm
+
+00:26:02.820 --> 00:26:07.420
+ not saying that they don't fail sure they do you know but it's as a general course i haven't really
+
+00:26:07.420 --> 00:26:12.600
+ seen a lot of bad caps uh at least on the 2068 now when you talk to zx spectrum
+
+00:26:12.600 --> 00:26:20.760
+ yeah yeah those those guys use the jellic caps and uh you know they certainly have problems uh
+
+00:26:20.760 --> 00:26:26.080
+ you know with those caps on the spectrum and maybe even in you know because the zx81 use the same
+
+00:26:26.080 --> 00:26:34.640
+ company right so but it all has far fewer caps in it than the irony carl the 81 and the spectrum
+
+00:26:34.640 --> 00:26:43.220
+ were both assembled by timex but designed designed uh by by sinclair right respect
+
+00:26:43.220 --> 00:26:48.560
+ you know let's clearly expect the parts that they wanted uh but when timex you know came to
+
+00:26:48.560 --> 00:26:55.000
+ came time to design and build their own they they spec to different uh capacitors yeah it was made
+
+00:26:55.000 --> 00:27:01.920
+ in korea right so these these caps that are in these that i've seen the black ones uh they they
+
+00:27:01.920 --> 00:27:06.560
+ say sam young on them right and i was kind of thinking to myself well that's probably a some
+
+00:27:06.560 --> 00:27:11.440
+ third-party cheap brand but come to look come to do a little research on it it looks like it's
+
+00:27:12.180 --> 00:27:20.880
+ uh a korean version of the united nippon chemicon uh which is a you know very highly
+
+00:27:20.880 --> 00:27:26.480
+ you know it's pretty highly regarded you know good capacitor the united or the nippon chemicon
+
+00:27:26.480 --> 00:27:32.220
+ united chemicon because it has the same chemicon symbol that sam young is inside so i was kind of
+
+00:27:32.220 --> 00:27:37.340
+ like that looks like a you know a nippon chemicon symbol and that's come to find out that they were
+
+00:27:37.340 --> 00:27:46.220
+ a korean subsidiary that made those capacitors for basically nippon chemicon in korea oh wow
+
+00:27:46.220 --> 00:27:53.320
+ right so it was a korean version of nippon chemicon that's why they used the same outside symbol but
+
+00:27:53.320 --> 00:27:57.180
+ they just put sam young inside so that those should be pretty good you know i've never really
+
+00:27:57.180 --> 00:28:04.880
+ seen those go bad and uh anyway so you can see all the esr readings the delta t's and
+
+00:28:04.880 --> 00:28:10.440
+ you know that's kind of what i do a lot of times when i'm recapping things because i need to see
+
+00:28:10.440 --> 00:28:18.060
+ well are they really bad you know and uh or are we good enough where we could uh oh he put them
+
+00:28:18.060 --> 00:28:27.200
+ in there i put yes suggestion this this is hung off of the um you have to remember that they were
+
+00:28:27.200 --> 00:28:35.300
+ built to different budgets what was that yeah the budgets the timex had make money making them for
+
+00:28:35.300 --> 00:28:45.200
+ spectrum so budget was different than timex for timex right exactly yeah yeah so basically you
+
+00:28:45.200 --> 00:28:50.040
+ know there's all the raw data which you know i'm kind of big guy on you know we need data right i
+
+00:28:50.040 --> 00:28:55.640
+ can't just say well these capacitors look good that's fine they can look fine on the outside but
+
+00:28:55.640 --> 00:29:00.460
+ they can be horrible on the inside just like a lot of people these days but anyway um
+
+00:29:00.460 --> 00:29:09.820
+ uh what so the capacitor thing kind of came out of that and uh then i went ahead and like i said
+
+00:29:09.820 --> 00:29:14.860
+ tested the joysticks and i can't see anything wrong with that and i'm going to uh you know
+
+00:29:14.860 --> 00:29:21.640
+ like i said put in a 12 volt and 5 volt you know outboard switching mode power spot kind of similar
+
+00:29:21.640 --> 00:29:25.560
+ thing you you know you wrote up an article on that david yeah yeah and you said you're going
+
+00:29:25.560 --> 00:29:35.400
+ to isolate the uh right amp in the 78s40 and see if it will still be staticky so i'm going to socket
+
+00:29:35.400 --> 00:29:42.760
+ both of those chips you're going to do you're going what are you going to do okay so here's
+
+00:29:42.760 --> 00:29:51.480
+ the interesting thing there's a um a ti texas instruments uh switching power supply controller
+
+00:29:51.480 --> 00:30:01.720
+ chip in the uh the 2068 it's the part number is 78s 40 if i recall correctly and uh you know 90
+
+00:30:01.720 --> 00:30:10.280
+ percent of the chip is supporting the switching power supply design but there's a little op amp
+
+00:30:10.280 --> 00:30:17.560
+ in there uh a little thing that you know will amplify a signal and the audio from the 8912
+
+00:30:18.200 --> 00:30:23.640
+ chip uh is fed through that and then goes into that little tiny speaker that's on the bottom of
+
+00:30:23.640 --> 00:30:38.360
+ the the 2068 um and many 2068s have an audible hiss when you are using them now uh i disconnected
+
+00:30:38.360 --> 00:30:44.180
+ to mine a long time ago but actually pulled actually pulled one off the shelf a couple weeks
+
+00:30:44.180 --> 00:30:52.280
+ ago uh that somebody else had sent me and it doesn't hiss so this is the weird thing is not
+
+00:30:52.280 --> 00:30:57.100
+ everybody has the hiss and i think i think i remember who somebody on the list said you know
+
+00:30:57.100 --> 00:31:03.300
+ well i don't i don't hear that maybe it's ryan um but the theory because you know the audio signal
+
+00:31:03.300 --> 00:31:10.120
+ goes from the 8912 through that op amp to the speaker so there's not a lot of opportunity the
+
+00:31:10.120 --> 00:31:16.240
+ 8912 itself is not hissy the speaker itself is not going to generate hiss so that leaves us with
+
+00:31:16.240 --> 00:31:24.520
+ the op amp for where that noise comes from and so carl wants to what he said he was going to do in
+
+00:31:24.520 --> 00:31:36.520
+ his email was um disconnect all the portions of the 78 uh the chip that does the power um
+
+00:31:36.520 --> 00:31:44.160
+ have the switching power supply but just leave the op-amp portion connected and powered and see
+
+00:31:44.160 --> 00:31:49.900
+ what happens yeah because it's really the design you know i think the op-amp is there for you know
+
+00:31:50.800 --> 00:31:56.880
+ feedback loop or something like that for the switching power spot it wasn't timex kind of
+
+00:31:56.880 --> 00:32:03.580
+ got creative there and said well hey we got this op amp in this chip let's use it i agree totally
+
+00:32:03.580 --> 00:32:09.300
+ with you on this carl like you know oh hey let's use this op yeah right and and it's kind of strange
+
+00:32:09.300 --> 00:32:16.220
+ because the op amp is totally isolated from the uh the switching regulator portion now granted you
+
+00:32:16.220 --> 00:32:20.680
+ know you have to realize they're on the same die that's exactly right that's what i was right yep
+
+00:32:20.680 --> 00:32:25.320
+ right they're on the same die so any kind of noise is going to be really really easy for it
+
+00:32:25.320 --> 00:32:31.120
+ to bleed over to the op amp because they're on it's on the same die um the other thing is like
+
+00:32:31.120 --> 00:32:36.120
+ i said the the op amp power supply and ground and everything is totally isolated from the from the
+
+00:32:36.120 --> 00:32:42.280
+ switching regulator portion so that's kind of how we can do this right because i can i'm going to
+
+00:32:42.280 --> 00:32:50.300
+ socket his regulator chip i'm going to socket the sound chip so that i can pull the abc lines so
+
+00:32:50.300 --> 00:32:56.540
+ that's kind of the other thing we're getting to is a stereo mod right uh and so once i socket the
+
+00:32:56.540 --> 00:33:02.040
+ power chip i can just basically splay the pins out from the socket for all of the regulator stuff
+
+00:33:02.040 --> 00:33:10.120
+ so none of the regulator stuff will actually touch the chip anymore right just leave the op amp stuff
+
+00:33:10.120 --> 00:33:20.140
+ in there. Carl? Yeah. Hi, this is Gustavo. One of the solution is if you use LM386 with a center
+
+00:33:20.140 --> 00:33:31.320
+ diode and big capacitor to avoid the noise over the VCC, you can clear audio and not use the
+
+00:33:31.320 --> 00:33:40.100
+ power amp you said on the regulator. The regulator, maybe Texas, think that this as a comparator or
+
+00:33:40.100 --> 00:33:48.080
+ whatever during the the power supply environment not for using a different uh part of the circuit
+
+00:33:48.080 --> 00:33:54.440
+ okay right yeah and i'm sure that's you know that's the design of that op amp was made for
+
+00:33:54.440 --> 00:33:59.000
+ something to do with the switching regulator not not not to be used as an audio amp
+
+00:33:59.000 --> 00:34:05.080
+ you know timex just decided they were going to do that but like i said it's kind of ironic
+
+00:34:05.080 --> 00:34:10.080
+ that like a you know that that op amp is totally separate you can power it's got its own power it's
+
+00:34:10.080 --> 00:34:16.440
+ It's got its own ground, and, of course, it's got the non-inverting input, the inverting input, and, of course, it's output.
+
+00:34:16.620 --> 00:34:17.800
+ That's basically it.
+
+00:34:18.780 --> 00:34:25.100
+ And so by totally disabling the switching regulator, you're not going to have the switching noise, right,
+
+00:34:25.100 --> 00:34:29.780
+ the frequency that the switcher's working at, which I think contributes to the hiss.
+
+00:34:30.560 --> 00:34:31.500
+ That's my thinking.
+
+00:34:32.400 --> 00:34:35.480
+ And so I'm going to hook it up to my capture device before I do anything.
+
+00:34:35.760 --> 00:34:40.180
+ This machine that I have from Ryan doesn't – I don't particularly hear the hiss very much.
+
+00:34:40.800 --> 00:34:43.640
+ So it's one of those machines that luckily doesn't have a lot of hiss.
+
+00:34:43.640 --> 00:34:44.580
+ Are you talking about my machine?
+
+00:34:45.060 --> 00:34:46.160
+ Right, the one I have here.
+
+00:34:46.880 --> 00:34:48.420
+ Now, I've heard machines that –
+
+00:34:48.420 --> 00:34:49.080
+ Don't say it's Ryan's.
+
+00:34:49.240 --> 00:34:50.020
+ Don't say it's Ryan's.
+
+00:34:50.020 --> 00:34:50.900
+ It's my machine.
+
+00:34:51.740 --> 00:34:53.460
+ It's Adam's machine, right, right.
+
+00:34:54.400 --> 00:34:58.780
+ But I have heard machines that, you know, you turn them on and it's just night and day different.
+
+00:34:58.780 --> 00:35:03.320
+ You can hear the, you know, it's a hiss in there.
+
+00:35:03.440 --> 00:35:11.600
+ And I, you know, some machines have it and some machines don't, but I think on a, you know, even the ones that don't audibly have it, they, it's still there.
+
+00:35:11.780 --> 00:35:12.220
+ Right.
+
+00:35:12.960 --> 00:35:28.200
+ And so if you start putting this signal into outboard equipment, uh, kind of way we're going to do with the stereo mod, uh, then that's just gonna, you know, you're going to amplify that, that noise on your outboard equipment.
+
+00:35:28.200 --> 00:35:35.100
+ So that's kind of why I wanted to try to knock two birds with one stone and see if this is going to actually help.
+
+00:35:35.800 --> 00:35:43.080
+ So Gustavo mentioning, you know, the LM386, you know, that's a little amplifier chip that they've used for years.
+
+00:35:43.340 --> 00:35:50.460
+ And, you know, I mean, I don't know if everybody remembers those little Radio Shack, you know, the little Radio Shack amplifiers that they used to make.
+
+00:35:50.560 --> 00:35:51.720
+ They're a little rectangular thing.
+
+00:35:51.800 --> 00:35:55.720
+ I think the later ones were kind of more square, but it was just a little amplifier, right?
+
+00:35:55.720 --> 00:36:03.200
+ 9-volt battery it had an input and you know a little volume control on a button on it as well
+
+00:36:03.200 --> 00:36:10.340
+ so I mean they use that LM386 and a lot of things so I mean if this doesn't really help that then
+
+00:36:10.340 --> 00:36:16.000
+ that's that could be an option but that would require you know another another PCB I don't
+
+00:36:16.000 --> 00:36:20.100
+ want to just kind of attach that in there with fly leads or something like that but you know so
+
+00:36:20.100 --> 00:36:25.480
+ we want to have a PCB to mount it on and and all that kind of thing but we're going to try this
+
+00:36:25.480 --> 00:36:31.240
+ first and see I I'm I'm fairly confident that it'll take the hiss away because you know it won't
+
+00:36:31.240 --> 00:36:37.140
+ be using the switching regulator uh part of it anymore so there's no switching frequency you
+
+00:36:37.140 --> 00:36:44.200
+ know turning the the pass transistor on and off um hey Carl I'm gonna cut you off uh okay because
+
+00:36:44.200 --> 00:36:54.380
+ um Joao from the Load CX Museum and Johnny Redd and Hugo are all here today oh okay I would love
+
+00:36:54.380 --> 00:36:56.360
+ for them to talk to us
+
+00:36:56.360 --> 00:36:57.940
+ about
+
+00:36:57.940 --> 00:36:59.920
+ the
+
+00:36:59.920 --> 00:37:02.660
+ documentary that
+
+00:37:02.660 --> 00:37:04.640
+ was made and recently shown
+
+00:37:04.640 --> 00:37:05.740
+ on
+
+00:37:05.740 --> 00:37:07.920
+ Portuguese TV
+
+00:37:07.920 --> 00:37:10.480
+ and also it is game
+
+00:37:10.480 --> 00:37:11.480
+ of the year time.
+
+00:37:12.300 --> 00:37:13.700
+ So, Joao?
+
+00:37:15.220 --> 00:37:15.780
+ Hi, David.
+
+00:37:16.300 --> 00:37:18.240
+ How are you doing? All good.
+
+00:37:18.240 --> 00:37:20.240
+ Awesome. I'm going to
+
+00:37:20.240 --> 00:37:20.800
+ spotlight you.
+
+00:37:21.720 --> 00:37:24.220
+ If Johnny or Hugo want to
+
+00:37:24.220 --> 00:37:31.540
+ jump in um i'll spotlight them i'll try to do my best to switch yeah yeah so i yeah i saw your
+
+00:37:31.540 --> 00:37:37.540
+ invitation as usual uh i noticed you had there the thing about the the timex documentary and so
+
+00:37:37.540 --> 00:37:43.240
+ i thought i should i should try to make myself available in case there were some questions or
+
+00:37:43.240 --> 00:37:49.900
+ curiosities things let's say behind the scenes or something like that uh but so perhaps before
+
+00:37:49.900 --> 00:37:55.440
+ that one we can address the GOTY because the GOTY, I think it's simpler. So some years ago,
+
+00:37:55.440 --> 00:38:03.100
+ we were challenged to pick up a project that started from a Portuguese blog called Planeta
+
+00:38:03.100 --> 00:38:09.800
+ Sinclair. It's a blog written in Portuguese, but with millions of views. So nowadays with
+
+00:38:09.800 --> 00:38:15.860
+ automated translation, things work more or less okay. And so my friend André Leão is the guy
+
+00:38:15.860 --> 00:38:22.340
+ behind the the project and they write all about spectrum games and and things related to that
+
+00:38:22.340 --> 00:38:29.160
+ and since 2016 that they came up with this idea of choosing the game of the year and then came up
+
+00:38:29.160 --> 00:38:36.000
+ with different categories and all that more or less in 2020 they approached us and asked if we
+
+00:38:36.000 --> 00:38:40.700
+ so we were already collaborating a lot andre is the guy that does software preservation in the
+
+00:38:40.700 --> 00:38:48.480
+ museum um like who is the guy behind the hardware preservation so they're part of the team and so
+
+00:38:48.480 --> 00:38:59.100
+ andre challenged us to try to pick this to a new level and being a fan of some glamorous galas and
+
+00:38:59.100 --> 00:39:06.160
+ stuff like that immediately i said this has to be the oscars of the of the zx spectrum um i have to
+
+00:39:06.160 --> 00:39:14.300
+ say i i don't play much i don't honestly i don't care that much about games but i do like to um to
+
+00:39:14.300 --> 00:39:21.740
+ set up a nice show so we started we had to do it in the first two years we had to do it online
+
+00:39:21.740 --> 00:39:28.440
+ because of the pandemic uh and my my first thing that i said from the very beginning was i won't
+
+00:39:28.440 --> 00:39:34.120
+ rest until i have in cantaneda which is the city where the museum is located until i have in
+
+00:39:34.120 --> 00:39:40.920
+ continue the red carpet that was my my first goal and the fact is that two years ago uh or three
+
+00:39:40.920 --> 00:39:46.860
+ years ago we had the red carpet there for the first time with some places to take some nice
+
+00:39:46.860 --> 00:39:56.420
+ pictures of course it's not yet an event where all the game creators are coming from around the world
+
+00:39:56.420 --> 00:40:04.240
+ but i think yesterday's edition is is changing that so uh two years ago we started doing this
+
+00:40:04.240 --> 00:40:10.780
+ live we broadcast it over the youtube so you can find it in our in the live section of our youtube
+
+00:40:10.780 --> 00:40:16.960
+ channel uh normally it's a it's a ceremony with around two hours and a half something like that
+
+00:40:16.960 --> 00:40:24.000
+ so it takes some time there are normally let's say 12 categories one being the main one game of the
+
+00:40:24.000 --> 00:40:28.700
+ year then we have three technical ones best graphics best loading screen and best sound
+
+00:40:28.700 --> 00:40:34.160
+ and then you have games according to the categories puzzles arcade adventure whatever
+
+00:40:34.160 --> 00:40:41.900
+ there's an international jury that's fundamental to us so it's not something that a bunch of two
+
+00:40:41.900 --> 00:40:47.640
+ or three friends got together over a weekend and decided no you have something like 12 people or
+
+00:40:47.640 --> 00:40:56.620
+ more in the jury. You have people from Russia, from Spain, from UK, from Portugal. I might be
+
+00:40:56.620 --> 00:41:06.420
+ forgetting some, but from all people from the community. And so after the year ends, they have
+
+00:41:06.420 --> 00:41:14.480
+ three weeks, more or less, to vote on the games. And they will identify the finalists, the nominees
+
+00:41:14.480 --> 00:41:20.900
+ of each category and then in the galleys when we find out who won and all of that so that's what we
+
+00:41:20.900 --> 00:41:28.820
+ did yesterday uh so i'm a bit tired i have to say um for the first time it was not something we
+
+00:41:28.820 --> 00:41:35.540
+ started thinking in january no we were already working on this uh by the end of the year um
+
+00:41:35.540 --> 00:41:40.220
+ because we wanted to take this to another level and there were a couple of things we did that i
+
+00:41:40.220 --> 00:41:48.800
+ believe um show that first thing now the ceremony is spoken in english that was the the thing we
+
+00:41:48.800 --> 00:41:55.780
+ changed this year uh and we saw the because you have i don't know 100 people or a little bit less
+
+00:41:55.780 --> 00:42:03.180
+ in in the in the museum on the day but you have some hundreds of people following and interacting
+
+00:42:03.180 --> 00:42:08.880
+ in the chat so i i haven't seen it now but yesterday when i went to bed there were already
+
+00:42:08.880 --> 00:42:16.120
+ not to i don't know 700 views on the on the video or something like that which is interesting uh
+
+00:42:16.120 --> 00:42:22.340
+ very interesting to this um so well i have a you you make it seem like you how many did you expect
+
+00:42:22.340 --> 00:42:28.500
+ far less far less views in previous years we have okay remember we're talking about so
+
+00:42:28.500 --> 00:42:34.780
+ we are all passionate about the timex or the spectrum computers but this is a niche we know
+
+00:42:34.780 --> 00:42:43.060
+ we're we're a niche um and so and when you're doing this from portugal uh when um some game
+
+00:42:43.060 --> 00:42:48.640
+ creators some time ago they didn't even knew that the games were were nominated and all sorts of
+
+00:42:48.640 --> 00:42:54.580
+ things but then they start getting excited then in the end they get a diploma saying the they were
+
+00:42:54.580 --> 00:43:01.720
+ finalists or whatever and they they start showing it so it's creating a wave of interest around this
+
+00:43:01.720 --> 00:43:08.040
+ And now that we switched it to English, it was very important.
+
+00:43:08.580 --> 00:43:14.700
+ The best thing we see is the interaction between the game creators and their supporters in the chat.
+
+00:43:15.300 --> 00:43:17.220
+ And yesterday went perfectly.
+
+00:43:17.680 --> 00:43:20.940
+ We didn't need to moderate anything special.
+
+00:43:21.540 --> 00:43:22.520
+ People were nice.
+
+00:43:22.680 --> 00:43:24.180
+ People incentivized each other.
+
+00:43:24.280 --> 00:43:25.420
+ So it's very nice.
+
+00:43:25.660 --> 00:43:26.740
+ We did other things.
+
+00:43:26.740 --> 00:43:42.200
+ We had a professional, so the hosts on the stage were myself and a friend of mine, she's a reporter working with video games in one of the national TV channels in Portugal.
+
+00:43:43.800 --> 00:43:52.800
+ All the categories are presented by digital creators, people related to the spectrum, to games that we invite.
+
+00:43:52.800 --> 00:43:58.000
+ So just like in the Oscars, you have one or two people coming to the stage and presenting the category.
+
+00:43:58.980 --> 00:44:03.240
+ We started doing one thing that I believe is also very, very important.
+
+00:44:03.240 --> 00:44:12.700
+ And I have to say, we copied it from the Game Awards, from the ceremony, the real, let's say, GOTY,
+
+00:44:13.260 --> 00:44:22.500
+ which was the fact that now we also announce some new things
+
+00:44:22.500 --> 00:44:25.780
+ that are going to happen in the year in the ceremony.
+
+00:44:25.780 --> 00:44:32.260
+ So we had four games from 2025.
+
+00:44:32.780 --> 00:44:36.460
+ Three of them, three out of four, haven't been launched yet.
+
+00:44:36.900 --> 00:44:42.320
+ Still, we had some teasers or some gameplay to show.
+
+00:44:43.120 --> 00:44:46.980
+ And you'd be surprised, if you see the transmission, you'll see it,
+
+00:44:47.100 --> 00:44:55.160
+ but you'd be surprised with the quality of teasers for trailers of ZX Spectrum games.
+
+00:44:55.420 --> 00:44:56.400
+ It's crazy.
+
+00:44:56.780 --> 00:45:01.780
+ Same way that in the 80s, we would have some amazing drawings or paintings,
+
+00:45:02.060 --> 00:45:08.120
+ illustrations that were, they exaggerated the quality of the game.
+
+00:45:08.280 --> 00:45:13.120
+ When you look at the game, well, probably you thought about Barbarian.
+
+00:45:13.120 --> 00:45:17.280
+ You imagine Maria or Whittaker or whoever it was.
+
+00:45:17.600 --> 00:45:20.100
+ And then you saw the game and things were a little bit different.
+
+00:45:20.760 --> 00:45:23.360
+ The same is happening with these trailers.
+
+00:45:23.540 --> 00:45:24.440
+ I got surprised.
+
+00:45:24.540 --> 00:45:25.800
+ I got excited with them.
+
+00:45:26.140 --> 00:45:28.840
+ They create all the context for the game.
+
+00:45:28.960 --> 00:45:30.120
+ So it's very, very nice.
+
+00:45:31.000 --> 00:45:36.860
+ And so that's a very good thing because then people will start looking at the Gotti ceremony
+
+00:45:36.860 --> 00:45:43.340
+ has what is happening this year what are the major things being launched and so i think we're
+
+00:45:43.340 --> 00:45:51.100
+ honestly i think it was a big step this year in terms of the further internationalization of the
+
+00:45:51.100 --> 00:45:58.540
+ event um i i'm just i just saw that david already shared the the video thank you david uh it's a
+
+00:45:58.540 --> 00:46:05.340
+ three-hour thing but um you're up to a thousand views two thousand already a thousand a thousand
+
+00:46:05.340 --> 00:46:10.620
+ Yeah, it will be 2,500, something like that, at least, I expect in a few days.
+
+00:46:11.260 --> 00:46:12.920
+ So I think that's more or less it.
+
+00:46:13.000 --> 00:46:16.820
+ So unless someone has questions, I didn't prepare anything more about it.
+
+00:46:17.360 --> 00:46:20.640
+ Okay, so, Joao, we'll let people ask questions in a second.
+
+00:46:20.760 --> 00:46:31.480
+ But when it comes to the documentary part, the vast majority of people who are going to see this, you know, the recording of this meeting are going to have no idea about that.
+
+00:46:31.480 --> 00:46:35.840
+ So, well, let's see if anybody has any questions first about the game of the year thing.
+
+00:46:36.880 --> 00:46:37.280
+ Okay.
+
+00:46:37.720 --> 00:46:39.740
+ Adam, you always have questions.
+
+00:46:40.340 --> 00:46:41.900
+ I guess I do always have questions.
+
+00:46:42.480 --> 00:46:45.760
+ So, how many people actually showed up that were local?
+
+00:46:45.880 --> 00:46:46.960
+ Did anyone come from out of the country?
+
+00:46:48.180 --> 00:46:55.500
+ So, out of the country, for the first time, we had a game creator coming from Spain to be in the session.
+
+00:46:55.600 --> 00:46:56.840
+ It was the first time it happened.
+
+00:46:56.940 --> 00:46:59.100
+ So, in the two previous sessions, it never happened.
+
+00:46:59.600 --> 00:47:06.960
+ Also, remember, we don't have that many games from Portugal, which means you don't have that many game developers in Portugal that could join us.
+
+00:47:07.980 --> 00:47:13.200
+ And so for the first time yesterday, you had one game developer locally there.
+
+00:47:13.380 --> 00:47:16.640
+ Did he have to win because of that? He showed up. So he's like, I made an award.
+
+00:47:17.380 --> 00:47:20.700
+ No, and we didn't even knew that he was going to be there.
+
+00:47:21.540 --> 00:47:24.960
+ Of course, I can make some jokes about that because I'm not part of the jury.
+
+00:47:25.080 --> 00:47:27.500
+ So if I say, oh, I could have persuaded the jury,
+
+00:47:27.500 --> 00:47:30.120
+ then you know I'm joking because I'm not part of the jury.
+
+00:47:30.660 --> 00:47:33.540
+ But yes, I think you should have won, but jokes apart.
+
+00:47:33.680 --> 00:47:36.800
+ I think he got third place on the puzzle category,
+
+00:47:36.980 --> 00:47:38.140
+ a game called Blonde.
+
+00:47:38.600 --> 00:47:42.700
+ And he came from Toledo in Spain with some other friends.
+
+00:47:43.000 --> 00:47:48.980
+ So it was nice to see some international visitors there for the event.
+
+00:47:49.560 --> 00:47:52.680
+ But remember, we're talking about games for the spectrum.
+
+00:47:52.940 --> 00:47:56.760
+ We're talking about the niche thing, a thing that people do on their free time.
+
+00:47:57.500 --> 00:48:03.200
+ So we're on the right track, but we need to grow much more for what we want to do at least.
+
+00:48:03.900 --> 00:48:04.420
+ Great.
+
+00:48:07.320 --> 00:48:08.280
+ Any other questions?
+
+00:48:09.700 --> 00:48:13.500
+ If not, we can move to the other thing.
+
+00:48:13.760 --> 00:48:15.740
+ Yeah, so talk to us about the documentary.
+
+00:48:15.860 --> 00:48:17.500
+ How did this come together?
+
+00:48:17.860 --> 00:48:22.160
+ I know it took quite a while to make it.
+
+00:48:22.940 --> 00:48:28.420
+ you know and then you know post-production and scheduling and etc you know so more time to get
+
+00:48:28.420 --> 00:48:36.860
+ on tv yeah uh more than the time it took to make it um it was the time it took for it to go live
+
+00:48:36.860 --> 00:48:43.380
+ because we don't control that part um so the documentary was i i i don't know if i can say
+
+00:48:43.380 --> 00:48:50.760
+ one year but uh many months uh waiting to be aired in the actually no one has said what the
+
+00:48:50.760 --> 00:48:56.460
+ documentary you're talking about really is sorry adam uh why don't you describe what the documentary
+
+00:48:56.460 --> 00:49:04.060
+ okay okay and then yeah absolutely yeah yeah uh you uh so the documentary is basically a thing
+
+00:49:04.060 --> 00:49:11.580
+ called uh timex portugal an untold revolution something along this line translating it literally
+
+00:49:11.580 --> 00:49:18.400
+ so it's the story of what happened in timex portugal not only about the computers also about
+
+00:49:18.400 --> 00:49:25.500
+ the watches, the work for IBM is referred slightly, Minolta, Ugin Swida, which was a
+
+00:49:25.500 --> 00:49:34.960
+ POS, a Swedish POS manufacturer to whom they worked also. And so we came up, and by we
+
+00:49:34.960 --> 00:49:40.500
+ I will clarify that, but we came up with a professional documentary made for the national
+
+00:49:40.500 --> 00:49:49.860
+ tv that hired us and i will clarify that us hired us to do this work um to show to tell the story
+
+00:49:49.860 --> 00:49:55.500
+ about some portuguese engineering that many people in this country don't know that it happened
+
+00:49:55.500 --> 00:50:03.300
+ back in the 70s and in the 80s the documentary is is spoken in by the former employees that worked
+
+00:50:03.300 --> 00:50:10.780
+ there so there was a selection of seven or eight nine um former employees that worked there in the
+
+00:50:10.780 --> 00:50:17.960
+ several phases of the the factory um and they were invited to go into the old premises and give
+
+00:50:17.960 --> 00:50:24.520
+ interviews about all of this there was a professional crew a company called galgo uh that
+
+00:50:24.520 --> 00:50:30.740
+ they were the ones challenging us to to do this and i'll explain that later but so they were the
+
+00:50:30.740 --> 00:50:38.400
+ responsible for uh coming up with the well putting the story together and basically and this this has
+
+00:50:38.400 --> 00:50:44.740
+ to be said here because if you go and see the documentary well probably some of you will come
+
+00:50:44.740 --> 00:50:50.140
+ after and say come afterwards and say oh i was expecting to know more details about this computer
+
+00:50:50.140 --> 00:50:56.420
+ so i would expect you to enter in detail on why what is the tenet uh they mentioned the tenet why
+
+00:50:56.420 --> 00:51:01.420
+ didn't you explain that more this is not a documentary made for people like us that are
+
+00:51:01.420 --> 00:51:08.260
+ here today on a sunday talking about timex computers um from so long ago assuming they
+
+00:51:08.260 --> 00:51:15.220
+ they stopped in the 80s which is not true as we know but so this is something done for mainstream
+
+00:51:15.220 --> 00:51:22.400
+ audience for people to know for people in portugal mostly to know okay something special happened in
+
+00:51:22.400 --> 00:51:29.620
+ a part of portugal in the 70s first with mechanical watches and then digital quartz watches uh
+
+00:51:29.620 --> 00:51:36.420
+ electronic watches also and then in there was a second life in that factory in the 80s where they
+
+00:51:36.420 --> 00:51:41.640
+ were doing stuff for this very important zx spectrum computer and they also developed their
+
+00:51:41.640 --> 00:51:49.020
+ own models called the timex computers 2068 2048 um blah blah blah not to mix up as we know with
+
+00:51:49.020 --> 00:51:58.700
+ timex sinclair 2068 that like car was saying was assembled in in korea um so um this is the
+
+00:51:58.700 --> 00:52:08.240
+ what to expect mainstream story of what happened in that unit um aired uh two weeks ago on national
+
+00:52:08.240 --> 00:52:18.460
+ tv how did we get involved in this so um a guy called me um i don't know two years ago he we had
+
+00:52:18.460 --> 00:52:25.600
+ some mutual friends and he told me and they he asked this mutual mutual mutual friend sorry if
+
+00:52:25.600 --> 00:52:30.580
+ they could share my phone number which of course I said yes no problem at all so we had some friends
+
+00:52:30.580 --> 00:52:36.020
+ in common we start talking and he says look my father-in-law told me that there's a museum about
+
+00:52:36.020 --> 00:52:42.200
+ the ZX Spectrum in Portugal that sounds like a very strange story how the hell can you tell me
+
+00:52:42.200 --> 00:52:47.140
+ more about that and so I start talking with him and he says oh there must be a good story there
+
+00:52:47.140 --> 00:52:54.080
+ look we're talking about companies that are always trying to chase a good story to tell and to create
+
+00:52:54.080 --> 00:53:00.920
+ content about it and to sell that content to tvs to netflix to amazon prime and those kind of things
+
+00:53:00.920 --> 00:53:06.220
+ and so i started talking with him and i told him uh yeah i think the story of the museum is nice
+
+00:53:06.220 --> 00:53:12.060
+ and there's this story and that story you could do a documentary about the zx spectrum for example
+
+00:53:12.060 --> 00:53:16.960
+ But I knew that there were things like that being done in the UK.
+
+00:53:17.160 --> 00:53:19.860
+ I think it was Carl that bought the Rubber Key Wonder.
+
+00:53:20.260 --> 00:53:21.660
+ I saw some of the messages.
+
+00:53:22.200 --> 00:53:24.300
+ We are part of the Rubber Key Wonder also.
+
+00:53:24.400 --> 00:53:26.260
+ So I knew that was being done in the UK.
+
+00:53:26.920 --> 00:53:31.980
+ You cannot expect to do a documentary on the ZX Spectrum from Portugal
+
+00:53:31.980 --> 00:53:37.160
+ if you are trying to reach Clive Sinclair, Chris Curry, Rick Diggs,
+
+00:53:37.280 --> 00:53:39.180
+ all the guys that were in the UK.
+
+00:53:39.180 --> 00:53:45.640
+ So if our British friends are doing it, they are better qualified or prepared to do it.
+
+00:53:45.720 --> 00:53:48.780
+ So let's leave that part to our British friends.
+
+00:53:49.160 --> 00:53:54.760
+ And then let's focus on what we have that is special in Portugal, which was the story of Timex Portugal.
+
+00:53:54.940 --> 00:54:01.300
+ Because technology went to Argentina, to Poland, to USA, to Portugal and many other places.
+
+00:54:01.740 --> 00:54:07.320
+ And so I asked him, have you heard about the story of Timex?
+
+00:54:07.320 --> 00:54:08.180
+ And he said, no.
+
+00:54:09.180 --> 00:54:13.920
+ And then the guy realized, and this is the funny part, he said this in an interview on the TV.
+
+00:54:14.540 --> 00:54:20.340
+ The guy realized he lives five minutes from the former facilities of Timex in Portugal.
+
+00:54:20.660 --> 00:54:26.580
+ And, you know, it's like when everything starts aligning, aligning together and you know,
+
+00:54:26.700 --> 00:54:27.860
+ OK, there's a good story.
+
+00:54:28.380 --> 00:54:31.680
+ I live just next door to where this happened some years ago.
+
+00:54:32.360 --> 00:54:34.720
+ Probably there's something here that I should explore.
+
+00:54:34.940 --> 00:54:43.000
+ And so, after trying several things, he was able to get a contract with the Portuguese public TV channel
+
+00:54:43.000 --> 00:54:46.820
+ to get some budget to do this documentary.
+
+00:54:47.620 --> 00:54:50.320
+ Obviously, this was only possible. Why?
+
+00:54:50.800 --> 00:54:57.400
+ Because I had done the work, when I mean I, the museum, so João Encarnado also,
+
+00:54:57.400 --> 00:55:02.720
+ even before me, João Encarnado started doing that work, just like David does there,
+
+00:55:03.020 --> 00:55:09.260
+ identifying the key individuals and start creating the network that then allows you to
+
+00:55:09.260 --> 00:55:14.920
+ pick up the phone and say, I need you guys to tell your story. We need to do something about this.
+
+00:55:15.420 --> 00:55:21.280
+ And so because of this network, because of this opportunity, we invited some key individuals that
+
+00:55:21.280 --> 00:55:28.760
+ were good storytellers, that had the marketing director, the former production director. So they
+
+00:55:28.760 --> 00:55:35.080
+ had roles that justify their presence there. One of the individuals that was interviewed,
+
+00:55:35.280 --> 00:55:40.240
+ the oldest one that is there, Luis Moisão, he passed away in the meantime. So he saw
+
+00:55:40.240 --> 00:55:53.260
+ the documentary because we had two premieres before going live, private events. So we went
+
+00:55:53.260 --> 00:56:00.700
+ to the former Timex facilities with 200 former employees or 150 former employees and all of them
+
+00:56:00.700 --> 00:56:07.220
+ had the opportunity to see it there. And then we went to a cinema in Lisbon for another private
+
+00:56:07.220 --> 00:56:15.840
+ event where we invited several people from the industry to tell them about this. So this is more
+
+00:56:15.840 --> 00:56:24.720
+ or less the story of how it it came true came a reality i have to say it's a dream come true
+
+00:56:24.720 --> 00:56:31.360
+ it's if someone told me in four years you're going to have this museum you are going to have
+
+00:56:31.360 --> 00:56:36.640
+ people like ugo joining you i i didn't knew ugo two years ago or i met him two years ago
+
+00:56:36.640 --> 00:56:44.640
+ and i only say ugo because it's one person that is here and that i didn't knew two years ago i
+
+00:56:44.640 --> 00:56:46.260
+ I knew João Encarnado, but not Hugo.
+
+00:56:46.400 --> 00:56:48.820
+ And so you get people coming together to the museum.
+
+00:56:49.120 --> 00:56:50.360
+ We start doing things.
+
+00:56:50.760 --> 00:56:53.860
+ We have the opportunity to tell this story to the entire country.
+
+00:56:54.560 --> 00:56:56.400
+ And it's a dream come true.
+
+00:56:56.560 --> 00:56:59.780
+ What I told to the guys was, it's on my bucket list,
+
+00:57:00.020 --> 00:57:08.680
+ but I know we need to get sponsors, we need to get funds to do this.
+
+00:57:09.060 --> 00:57:12.080
+ So if you can get it, I said this to the company,
+
+00:57:12.260 --> 00:57:14.420
+ then we are willing to do that.
+
+00:57:14.640 --> 00:57:15.660
+ And they could get it.
+
+00:57:15.760 --> 00:57:16.920
+ And so we did our part.
+
+00:57:17.040 --> 00:57:17.960
+ We walked the talk.
+
+00:57:18.700 --> 00:57:20.620
+ So having said this,
+
+00:57:20.980 --> 00:57:27.740
+ we immediately decided to subtitle the work in English.
+
+00:57:28.680 --> 00:57:31.020
+ The TV channel was not expecting that.
+
+00:57:31.460 --> 00:57:32.740
+ We did it in the museum.
+
+00:57:33.360 --> 00:57:34.800
+ It may not be perfect,
+
+00:57:34.800 --> 00:57:37.760
+ but I think it should be pretty acceptable.
+
+00:57:39.640 --> 00:57:43.040
+ We convinced the documentary.
+
+00:57:43.660 --> 00:57:49.140
+ It's on a player, an app, a web app that the TV channel has.
+
+00:57:49.960 --> 00:57:54.140
+ I've checked with David Anderson and others that you can access from anywhere.
+
+00:57:54.320 --> 00:57:58.920
+ So they didn't restrict it or else you would need a VPN, but it wouldn't be a problem.
+
+00:57:59.280 --> 00:58:01.440
+ Of course, we couldn't put it on YouTube.
+
+00:58:01.440 --> 00:58:04.380
+ I think it's there already, but we have nothing to do with that.
+
+00:58:05.380 --> 00:58:11.580
+ And what we did was to convince the TV channel to put the English subtitles there.
+
+00:58:12.200 --> 00:58:15.000
+ And this happened one week ago, I think.
+
+00:58:15.480 --> 00:58:18.120
+ And this is basically now a new baseline.
+
+00:58:18.460 --> 00:58:21.240
+ So everyone that wants can look at it.
+
+00:58:21.380 --> 00:58:23.040
+ David just put the link there.
+
+00:58:23.480 --> 00:58:25.540
+ So it's one hour.
+
+00:58:25.660 --> 00:58:28.080
+ It's less than one hour documentary.
+
+00:58:28.900 --> 00:58:30.380
+ I'm the, I didn't say.
+
+00:58:30.980 --> 00:58:35.640
+ I'm somehow, well, they used me as kind of the,
+
+00:58:35.960 --> 00:58:37.080
+ how do you say it in English?
+
+00:58:37.080 --> 00:58:37.920
+ The narrator.
+
+00:58:38.480 --> 00:58:38.920
+ The?
+
+00:58:38.920 --> 00:58:39.080
+ Yeah.
+
+00:58:39.880 --> 00:58:40.440
+ Okay.
+
+00:58:40.880 --> 00:58:42.920
+ So I think it was greater of the story.
+
+00:58:44.380 --> 00:58:47.520
+ Some people make jokes because I'm wearing shorts there
+
+00:58:47.520 --> 00:58:50.760
+ and I'm very informal on those things.
+
+00:58:51.720 --> 00:58:54.900
+ But there is one thing I would like to say
+
+00:58:54.900 --> 00:58:56.700
+ that I believe it's interesting
+
+00:58:56.700 --> 00:58:59.220
+ because when I saw it the first time,
+
+00:58:59.740 --> 00:59:02.740
+ I think there's a lot of emotions going up and down
+
+00:59:02.740 --> 00:59:03.520
+ when you see it.
+
+00:59:04.420 --> 00:59:06.960
+ There's hype, then you get frustrated
+
+00:59:06.960 --> 00:59:08.980
+ because things are torn apart.
+
+00:59:09.280 --> 00:59:16.000
+ then there's something exciting happening and blah blah blah uh and when i hear myself talking
+
+00:59:16.000 --> 00:59:25.460
+ there i my first feeling was i didn't knew that i i didn't use i didn't knew that i knew so much
+
+00:59:25.460 --> 00:59:31.880
+ about this what i mean is this there are things there that i say that if you ask me out of the
+
+00:59:31.880 --> 00:59:38.860
+ context probably i i wouldn't remember and in the merit of that it's not mine it's totally from the
+
+00:59:38.860 --> 00:59:44.320
+ company that did this so how did they do this and i think this is a nice touch to tell of the behind
+
+00:59:44.320 --> 00:59:51.780
+ the scenes so we were there for two days recording and they did one thing which was they recorded
+
+00:59:51.780 --> 01:00:00.680
+ all the interviews except mine i i was left for the end which means that when they made me the
+
+01:00:00.680 --> 01:00:07.740
+ interview i have been two days almost two days hearing stories hearing details people telling me
+
+01:00:07.740 --> 01:00:11.180
+ that I started working with 14 years old,
+
+01:00:11.260 --> 01:00:14.780
+ but I was working already for two years before, blah, blah, blah.
+
+01:00:15.220 --> 01:00:23.200
+ So all of that made that information to be very alive in my mind,
+
+01:00:23.300 --> 01:00:25.220
+ fresh, yes, precisely, in my mind.
+
+01:00:25.220 --> 01:00:28.860
+ And so it became much more easier to make the connections
+
+01:00:28.860 --> 01:00:30.360
+ between all the things they did.
+
+01:00:30.440 --> 01:00:35.640
+ And I think the merit of that is from the company, Galgo, that did this.
+
+01:00:36.740 --> 01:00:39.840
+ And yes, I think I can try to answer any questions.
+
+01:00:40.360 --> 01:00:41.800
+ João Encarnado was there also.
+
+01:00:42.240 --> 01:00:44.280
+ In parallel, we did some other interviews
+
+01:00:44.280 --> 01:00:46.000
+ that are not on the documentary,
+
+01:00:46.320 --> 01:00:47.400
+ but for the museum.
+
+01:00:47.880 --> 01:00:49.020
+ That's a different thing.
+
+01:00:49.540 --> 01:00:51.480
+ We will release them eventually.
+
+01:00:51.480 --> 01:00:54.420
+ We were waiting for this on the national TV
+
+01:00:54.420 --> 01:00:55.840
+ to go live before,
+
+01:00:56.020 --> 01:00:57.100
+ because it's more important.
+
+01:00:57.800 --> 01:00:59.300
+ But this is it.
+
+01:00:59.740 --> 01:01:01.680
+ So, questions, comments?
+
+01:01:02.300 --> 01:01:03.320
+ Can I add something, João?
+
+01:01:03.680 --> 01:01:04.280
+ Yes, please.
+
+01:01:05.300 --> 01:01:06.060
+ Hi, guys.
+
+01:01:06.620 --> 01:01:07.760
+ It's a pleasure to be here again.
+
+01:01:08.280 --> 01:01:13.320
+ Let me just add something that adds to the modesty of what Joao had said,
+
+01:01:13.400 --> 01:01:17.040
+ but also trying to enrich the experience of looking at the documentary
+
+01:01:17.040 --> 01:01:22.240
+ and trying to get you guys to look at it and to showcase it to your friends
+
+01:01:22.240 --> 01:01:23.800
+ without spoiling the contents.
+
+01:01:24.340 --> 01:01:29.420
+ So one of the things that does come easily when you look at it,
+
+01:01:29.420 --> 01:01:32.800
+ and while I do love hearing Joao talk about the museum
+
+01:01:32.800 --> 01:01:36.200
+ and talk about the whole Timex experience
+
+01:01:36.200 --> 01:01:39.740
+ and giving you a guideline throughout the whole story,
+
+01:01:39.840 --> 01:01:42.040
+ I don't think he would mind me saying
+
+01:01:42.040 --> 01:01:44.300
+ that the real stars are the ex-employees,
+
+01:01:44.520 --> 01:01:46.840
+ the former employees of the documentary.
+
+01:01:47.280 --> 01:01:48.300
+ And what makes it magical?
+
+01:01:48.740 --> 01:01:50.540
+ What makes it magical is that they're telling it
+
+01:01:50.540 --> 01:01:52.120
+ in the first person.
+
+01:01:52.300 --> 01:01:55.960
+ So they're actually guiding you through many years.
+
+01:01:56.160 --> 01:01:59.480
+ And these were very complicated years in Portuguese history
+
+01:01:59.480 --> 01:02:01.760
+ because the factory went through the Carnation Revolution
+
+01:02:01.760 --> 01:02:09.040
+ in 1974 and through a revolution that basically halted its production and uh they they they tell
+
+01:02:09.040 --> 01:02:13.760
+ these stories which are heartfelt stories on the first person and you were actually looking at the
+
+01:02:13.760 --> 01:02:22.240
+ at the few people that experienced it firsthand uh and so i believe the for me uh what really got me
+
+01:02:22.240 --> 01:02:28.160
+ and i wasn't there in the day of shooting i my kid uh it was my kid's birthday and uh i actually
+
+01:02:28.160 --> 01:02:34.940
+ went being a father on that day which well i still believe you regret i still believe it was
+
+01:02:34.940 --> 01:02:41.200
+ the the correct choice though i do regret not being there uh and uh so i wasn't there on the
+
+01:02:41.200 --> 01:02:45.000
+ day of shooting so i didn't i didn't go through the the process where i was going through and
+
+01:02:45.000 --> 01:02:50.900
+ when i looked at it i of it's very heartfelt i there were there were moments which well they're
+
+01:02:50.900 --> 01:02:57.260
+ not tearful in the sense that it's not your tears but you feel the the weight the gravitas of the
+
+01:02:57.260 --> 01:03:03.180
+ thing so it's really well told it's it goes through the two lives of the of the factory the
+
+01:03:03.180 --> 01:03:08.580
+ first life the room regarding the watches and the watch the watch spirit and then the computers and
+
+01:03:08.580 --> 01:03:13.780
+ the electronics and it's if you if you're if you're able to look at it and to watch it with
+
+01:03:13.780 --> 01:03:17.420
+ your family i would seriously advise you to do so because it's a family story mostly
+
+01:03:17.420 --> 01:03:26.060
+ my wife and i will watch it tonight ha ha ha nice let us know what you think afterwards
+
+01:03:26.060 --> 01:03:36.320
+ so joe we've talked a bunch and you know you um you know you mention a lot of people whenever we
+
+01:03:36.320 --> 01:03:43.600
+ whenever we talk you mention a lot of people who who worked at timex and for me that you know
+
+01:03:43.600 --> 01:03:47.620
+ watching watching the video the part that sort of gave me the chills were like oh my god there's
+
+01:03:47.620 --> 01:03:51.080
+ that person that joe told me about oh my god there's the other person that he told me about
+
+01:03:51.080 --> 01:03:58.560
+ yeah you know this is the engineer yeah the all the all the three names from engineering that are
+
+01:03:58.560 --> 01:04:04.780
+ there like Rui Morgado I mentioned but mostly I we spoke a lot about Pedro Esteves and Luis Bandeira
+
+01:04:04.780 --> 01:04:09.600
+ they were there yeah Luis Bandeira talks with a Brazilian accent because he moved to Brazil many
+
+01:04:09.600 --> 01:04:16.580
+ years ago but he's Portuguese um so yeah yeah it's what Hugo was saying it's it's on the first person
+
+01:04:16.580 --> 01:04:23.660
+ story um there were others that could be there um they are for example they are not there but
+
+01:04:23.660 --> 01:04:31.400
+ for those that well most of you saw the the tenet mini documentary amateur uh that we did so nothing
+
+01:04:31.400 --> 01:04:38.080
+ compared to this one but still an amazing story um and uh many others are there abilio is there
+
+01:04:38.080 --> 01:04:44.980
+ uh there's a few a few others there so yeah that that's that's what makes this so special i what
+
+01:04:44.980 --> 01:04:53.100
+ tugo said is totally correct they are the stars this is their story uh we weren't there we we were
+
+01:04:53.100 --> 01:04:58.940
+ kids back then most of us but you know and sometimes i tell this to people i i never went
+
+01:04:58.940 --> 01:05:06.120
+ to timex in in those days so first time i went to timex location timex factory in portugal former
+
+01:05:06.120 --> 01:05:12.660
+ timex factory was three years ago more or less when i met rosalina and pedro steves
+
+01:05:12.660 --> 01:05:15.280
+ and Rosalina is one of the
+
+01:05:15.280 --> 01:05:17.260
+ interviews and the person that has the name
+
+01:05:17.260 --> 01:05:19.260
+ in our museum because she helped us to
+
+01:05:19.260 --> 01:05:20.100
+ connect with everyone
+
+01:05:20.100 --> 01:05:23.360
+ and you know what? I don't like
+
+01:05:23.360 --> 01:05:24.280
+ to go there
+
+01:05:24.280 --> 01:05:27.460
+ I feel her pain when I go there
+
+01:05:27.460 --> 01:05:29.500
+ because she's the one that lived there
+
+01:05:29.500 --> 01:05:31.500
+ that the house is no longer there
+
+01:05:31.500 --> 01:05:33.360
+ and even though it's not
+
+01:05:33.360 --> 01:05:35.280
+ my story, it affects me
+
+01:05:35.280 --> 01:05:37.340
+ so I'm always, I have
+
+01:05:37.340 --> 01:05:39.240
+ mixed feelings when I go there, so it's very
+
+01:05:39.240 --> 01:05:40.840
+ strange, so the fact is
+
+01:05:40.840 --> 01:05:46.640
+ what I felt in the last years now Hugo is feeling because he's much much more involved
+
+01:05:46.640 --> 01:05:51.800
+ João Encarnado also but so Hugo has been talking a lot with Rosalina and all the others
+
+01:05:51.800 --> 01:06:04.600
+ so we we won hundreds 100 200 friends with the age of our parents and they treat us like we were
+
+01:06:04.600 --> 01:06:10.160
+ there working with them side by side back in those days and that's very strange for us it's like you
+
+01:06:10.160 --> 01:06:17.720
+ it's the same when we had the opportunity David to talk with Danny Ross or I had the opportunity
+
+01:06:17.720 --> 01:06:24.160
+ to interview and Gustavo is here so I can announce this we haven't said it yet but when I had the
+
+01:06:24.160 --> 01:06:30.080
+ interview to when I had the opportunity to interview Hugo Mazar who was the one of the
+
+01:06:30.080 --> 01:06:35.360
+ founders of the company in Argentina that sold the time as a Sarbeni computers he's coming to
+
+01:06:35.360 --> 01:06:43.740
+ the museum this 28th of March for the first time also. So the fact is what you're doing in U.S.,
+
+01:06:43.740 --> 01:06:49.360
+ what we are doing here in Portugal, other people in Spain, other people in Britain, Uruguay is also
+
+01:06:49.360 --> 01:06:55.820
+ very active on this. The fact that we are all, because of the internet, getting together is
+
+01:06:55.820 --> 01:07:02.060
+ bridging all these kind of things. And eventually, I'm lucky enough to say that they will all
+
+01:07:02.060 --> 01:07:08.820
+ appear in the museum that's that's a funny thing so it justifies everything that we're doing it
+
+01:07:08.820 --> 01:07:15.560
+ justifies to be here on top of having some friends here it justifies that we are bridging all these
+
+01:07:15.560 --> 01:07:21.420
+ communities around the world around these tiny micro computers that we love so much yeah yeah
+
+01:07:21.420 --> 01:07:28.840
+ and as you both you you and hugo said you know that first person the person telling their lived
+
+01:07:28.840 --> 01:07:35.400
+ experience is just absolutely powerful um you know you talked about the house and that's that's early
+
+01:07:35.400 --> 01:07:41.580
+ in the documentary about you know the land that was used to build the factory and that you know
+
+01:07:41.580 --> 01:07:47.540
+ the house that this you know that rosalie and the lived in it just it's very powerful to see
+
+01:07:47.540 --> 01:07:54.780
+ the the the other thing so who mentioned the the the impact and the fact that these were very
+
+01:07:54.780 --> 01:07:59.500
+ complicated periods in portugal due to the carnation revolution i don't know if you have
+
+01:07:59.500 --> 01:08:06.440
+ this idea not the revolution itself but the impact on timex was this first period of the mechanical
+
+01:08:06.440 --> 01:08:15.200
+ watches so the the the factory was formally um it opened formally on 10th of december 1970 but it
+
+01:08:15.200 --> 01:08:23.420
+ was operating since beginning of the year and um and it reached almost 3 000 employees in four years
+
+01:08:23.420 --> 01:08:30.080
+ So after four years, it was with more or less, more or less, 3,000 employees, 2,000 to 3,000 employees.
+
+01:08:31.380 --> 01:08:43.620
+ The revolution happens, and with several strikes and other things and requests for better wages, which, according to the people that work there, is a mis-idea.
+
+01:08:43.620 --> 01:08:52.180
+ so the conditions were above what you would expect um the fact is they ended up with less
+
+01:08:52.180 --> 01:08:59.980
+ than 100 people and then they survived for two years or three and then they start getting back
+
+01:08:59.980 --> 01:09:06.840
+ to life and there comes the second phase with the with the computers so all of this affected a lot
+
+01:09:06.840 --> 01:09:09.240
+ the people that work there.
+
+01:09:11.180 --> 01:09:13.600
+ And so, yeah, one thing I was told,
+
+01:09:13.800 --> 01:09:16.920
+ and I do, I remember they left this in the documentary.
+
+01:09:17.640 --> 01:09:21.760
+ I was told by them that during all the problems there were,
+
+01:09:21.880 --> 01:09:24.820
+ because there was a hijack.
+
+01:09:25.020 --> 01:09:26.620
+ Yeah, hijack is the word in English, I think.
+
+01:09:26.680 --> 01:09:28.360
+ There was an hijack of the administration
+
+01:09:28.360 --> 01:09:31.880
+ when they were claiming they needed better salaries
+
+01:09:31.880 --> 01:09:32.660
+ and things like that.
+
+01:09:32.680 --> 01:09:34.300
+ So it's a very complicated thing.
+
+01:09:34.720 --> 01:09:45.720
+ And the fact is that during those months, after all that mess, the Timex Corporation, so Timex USA, let's say it like this, kept paying everything.
+
+01:09:46.180 --> 01:09:49.720
+ So they never stopped paying to the employees or anything like that.
+
+01:09:49.980 --> 01:09:52.360
+ But imagine, put yourself in their shoes.
+
+01:09:52.620 --> 01:09:59.220
+ If you're an administrator, you have a factory in another country, you're having strikes, you're having problems everywhere.
+
+01:09:59.220 --> 01:10:05.380
+ People saying they want to, I don't know, nationalize the company or something like that.
+
+01:10:05.940 --> 01:10:08.560
+ Of course, eventually you'll have to do something.
+
+01:10:09.060 --> 01:10:14.260
+ And it's a miracle that they survived, let's say it like that.
+
+01:10:14.280 --> 01:10:23.380
+ And then they got a second life with electronics, which is not, let's say, unexpected, knowing what was happening in Timex in other parts.
+
+01:10:23.380 --> 01:10:28.900
+ So Timex was working on electronics, on the medical devices, and all of that makes sense.
+
+01:10:29.000 --> 01:10:32.320
+ And then they just thought, OK, we have this unit in Portugal.
+
+01:10:32.320 --> 01:10:45.800
+ It is said that the general manager, Antonio Gomes, was kind of, let's say, a proteger or someone that was pretty much liked by Fred Olsen and the team in the US.
+
+01:10:46.520 --> 01:10:54.100
+ And he was also very ambitious and very entrepreneur, which means he tried to get to Portugal everything he could.
+
+01:10:54.440 --> 01:11:06.860
+ And that's a little bit how the computers start coming to Portugal first to work, as you and I know, David, with the team in USA to assemble the TS1000 and more, the 1500.
+
+01:11:07.780 --> 01:11:14.340
+ And so things happen, as we know, in this documentary.
+
+01:11:14.980 --> 01:11:19.960
+ Formalize that story, probably we will all, I think, like it,
+
+01:11:20.140 --> 01:11:23.900
+ but more than to ourselves, is to our families, is to anyone,
+
+01:11:24.060 --> 01:11:26.340
+ even if they don't like computers as much as we do.
+
+01:11:27.860 --> 01:11:31.500
+ I do have one question, Yao.
+
+01:11:31.500 --> 01:11:36.560
+ So, you know, I had to look at this because this is pretty exciting.
+
+01:11:37.000 --> 01:11:40.560
+ I haven't seen this documentary, but so it's definitely going to be on my list.
+
+01:11:40.720 --> 01:11:48.320
+ But I did I did mention that, yes, I got this, you know, the rubber key wonder and I was kind of going through some of it.
+
+01:11:49.400 --> 01:11:53.080
+ And I noticed that I saw you on one of the featurettes. Right.
+
+01:11:53.160 --> 01:12:03.020
+ So it must be an interview or the museum. So I kind of wanted to see if you could just talk a little bit about what that featurette is so that because I didn't watch it.
+
+01:12:03.020 --> 01:12:08.680
+ You know, I was just kind of skipping through the DVD, but I just noticed that you were on there and I was like, hey.
+
+01:12:10.680 --> 01:12:11.540
+ Yes, of course.
+
+01:12:11.540 --> 01:12:25.540
+ So and that's one thing that puzzles me on the evolution of the of the project, of the museum project, which is there were many things that we did that I did not foresee.
+
+01:12:26.020 --> 01:12:27.980
+ And that's a good thing, in my opinion.
+
+01:12:27.980 --> 01:12:32.460
+ So it's not like we've been planning with a business plan to reach this, this and that.
+
+01:12:32.540 --> 01:12:34.460
+ No, we take all the opportunities we can.
+
+01:12:35.260 --> 01:12:37.920
+ Regarding that one, I remember when it started.
+
+01:12:38.120 --> 01:12:40.900
+ So there was a crowdfunding starting.
+
+01:12:41.280 --> 01:12:46.940
+ This guy is doing it, the Gracious Films company, which is basically Nicola Coffield.
+
+01:12:47.280 --> 01:12:49.140
+ Is this just a tour of the museum?
+
+01:12:49.400 --> 01:12:50.100
+ Is that what you're referring to?
+
+01:12:50.100 --> 01:12:51.380
+ No, no, no, no, no, no, no.
+
+01:12:51.380 --> 01:12:53.440
+ I'll explain what the role there.
+
+01:12:53.580 --> 01:12:54.020
+ Sorry, Adam.
+
+01:12:54.780 --> 01:13:01.760
+ So these guys from the UK, Gracious Films, Anthony and Nicola Coffield, they're a couple.
+
+01:13:02.040 --> 01:13:04.000
+ they created some other documentaries before.
+
+01:13:04.120 --> 01:13:05.960
+ They made one that was important
+
+01:13:05.960 --> 01:13:07.880
+ called From Bedrooms to Billions
+
+01:13:07.880 --> 01:13:10.520
+ about the bedroom coder phenomenon.
+
+01:13:11.740 --> 01:13:14.440
+ And so they thought about,
+
+01:13:14.720 --> 01:13:19.460
+ so we had the 40th anniversary of the ZX Spectrum
+
+01:13:19.460 --> 01:13:21.520
+ and they thought we should do something
+
+01:13:21.520 --> 01:13:24.120
+ to honor the story of it and tell the story of it.
+
+01:13:24.200 --> 01:13:25.240
+ And they did the crowdfunding.
+
+01:13:25.760 --> 01:13:27.240
+ And one thing that started happening,
+
+01:13:27.340 --> 01:13:29.000
+ I remember I sent them an email saying,
+
+01:13:29.140 --> 01:13:30.320
+ so who am I?
+
+01:13:30.360 --> 01:13:32.020
+ I have the museum and blah, blah, blah.
+
+01:13:32.040 --> 01:13:38.260
+ but i noticed that i was told that several friends of mine i don't think mark is here today
+
+01:13:38.260 --> 01:13:43.820
+ but mark kusterman i i haven't checked if he's here or not but mark is a good friend of mine
+
+01:13:43.820 --> 01:13:49.880
+ and i know sometimes he participates and mark was one of those doing what i'm about to say which is
+
+01:13:49.880 --> 01:13:57.160
+ people start sending messages to them saying guys the zx spectrum is a british computer but it's not
+
+01:13:57.160 --> 01:14:04.120
+ a computer that stayed in britain so you need if you want to know the story of the zx spectrum and
+
+01:14:04.120 --> 01:14:09.620
+ its impact in the world you need to look at what happened in in the timex factory in portugal
+
+01:14:09.620 --> 01:14:16.940
+ in usa with timex in brazil with all the clones in eastern europe in poland blah blah so
+
+01:14:16.940 --> 01:14:23.660
+ at least a couple of friends of mine without me asking start sending messages and they start
+
+01:14:23.660 --> 01:14:30.040
+ being told that they should pay attention to some other things and one easy way for them to get some
+
+01:14:30.040 --> 01:14:36.080
+ of this information was to visit us or to interview us try to get that information for example about
+
+01:14:36.080 --> 01:14:44.780
+ brazil there are only two individuals that speak about it me and erico olifier who is a brazilian
+
+01:14:44.780 --> 01:14:52.400
+ who is the guy behind the spectrum next team um so he was also interviewed um so in the end what
+
+01:14:52.400 --> 01:14:59.160
+ happened they sent um a recording team uh and this is a very funny story they sent a
+
+01:14:59.160 --> 01:15:06.980
+ filming crew to the museum to interview me the guys were with an ipad there and we had a skype
+
+01:15:06.980 --> 01:15:13.280
+ meeting going on so i was answering questions in a skype call and they were filming now the funny
+
+01:15:13.280 --> 01:15:20.220
+ thing is this and if someone told me this i wouldn't believe it the filming crew was basically
+
+01:15:20.220 --> 01:15:27.620
+ the son of pedro steves who is the former production director of timex portugal so the guy
+
+01:15:27.620 --> 01:15:32.880
+ was with me in a lunch this former employee of timex portugal and he tells me something like this
+
+01:15:32.880 --> 01:15:38.900
+ you're going to be interviewed for a thing in uk aren't you and i said yes how do you know that
+
+01:15:38.900 --> 01:15:46.660
+ my son was hired to film that interview he works on the field and i was like what okay come with
+
+01:15:46.660 --> 01:15:53.720
+ so he came and so i always remember that i was talking about all this stuff having a guy from
+
+01:15:53.720 --> 01:15:58.900
+ timex portugal listening to what i said and in the end he told me oh this is more like this or
+
+01:15:58.900 --> 01:16:04.840
+ more like that so so it was a funny experience lots of pressure but uh but he's a nice friend
+
+01:16:04.840 --> 01:16:10.280
+ now uh but it was one of the first times i was with him so that's the behind the scenes thing
+
+01:16:10.280 --> 01:16:32.300
+ Now, what is our role there? The hardest part for me to answer about that is this. There were several versions of the film because we received the digital one. They burned one in the Blu-ray and DVDs, which I haven't checked yet.
+
+01:16:32.380 --> 01:16:42.060
+ I went to the premiere in London to see it in the biggest cinema of the UK, which is in Waterloo in London, which is the BFI IMAX.
+
+01:16:42.400 --> 01:16:48.040
+ So when I heard this was about to happen, I said, I'm going to get a flight and go to the UK to see it for sure.
+
+01:16:48.500 --> 01:16:57.360
+ So I was there with the son of Clive Sinclair, with his cousin that I know, with Clive Towson from Saboteur, Sandy White from Ant Attack.
+
+01:17:00.040 --> 01:17:05.480
+ But Phil Candy, which was the colleague of Rick Dickinson, the designer of the computers that passed away.
+
+01:17:05.600 --> 01:17:08.660
+ I was with Steve Vickers, the guy that wrote the manual and the ROM.
+
+01:17:08.760 --> 01:17:12.320
+ I was with Richard Altwasser, the guy that created the hardware.
+
+01:17:12.820 --> 01:17:13.980
+ So I met all of them.
+
+01:17:14.180 --> 01:17:17.560
+ So if you follow the museum, you'll see the pictures from that moment.
+
+01:17:17.680 --> 01:17:18.560
+ It was an amazing moment.
+
+01:17:18.660 --> 01:17:20.540
+ I went with my wife there.
+
+01:17:20.860 --> 01:17:21.760
+ It was very, very good.
+
+01:17:22.120 --> 01:17:28.800
+ So in the end, I know that in the version in the cinema, we had less participation than in the first version that I saw.
+
+01:17:29.420 --> 01:17:33.300
+ I do know that there's an extra in the Blu-ray or whatever,
+
+01:17:33.440 --> 01:17:34.920
+ which is a visit to the museum.
+
+01:17:34.920 --> 01:17:38.440
+ And I have to say that Anthony Caulfield, the director,
+
+01:17:38.820 --> 01:17:42.440
+ is always very enthusiastic about the museum.
+
+01:17:42.780 --> 01:17:46.420
+ And I haven't, well, I was with him in an event in UK,
+
+01:17:46.700 --> 01:17:52.020
+ but it's really something that he does because he likes the museum.
+
+01:17:52.180 --> 01:17:53.900
+ So I have to thank him for that.
+
+01:17:54.460 --> 01:17:59.020
+ But in the end, our role there is pretty much the role of someone
+
+01:17:59.020 --> 01:18:06.340
+ that runs a museum and talks a little bit about so i think i'm referred yes i'm i'm quoted let's
+
+01:18:06.340 --> 01:18:13.880
+ say it like that or filmed talking about the fact that the zx 80 flickers when you press a key that's
+
+01:18:13.880 --> 01:18:22.600
+ one thing that they use my my footage um i i speak about the clones in in brazil so i make they use
+
+01:18:22.600 --> 01:18:27.980
+ me to make that connection with clones in other parts of the world i don't think they give much
+
+01:18:27.980 --> 01:18:34.320
+ detail to timex um i don't of course they filmed about it but i don't think in the end they gave
+
+01:18:34.320 --> 01:18:42.360
+ that much detail about it from what i remember um i don't know if hugo or joan incarnato saw the
+
+01:18:42.360 --> 01:18:48.340
+ movie and can comment but i don't think there was much so in the end i don't know i i appear in
+
+01:18:48.340 --> 01:18:55.460
+ five minutes in the in the 90 minutes or or something uh documentary but again
+
+01:18:55.460 --> 01:19:02.620
+ it could be one minute could be none it whatever it is but it's a very positive because remember
+
+01:19:02.620 --> 01:19:08.860
+ we are a museum in portugal we are not a museum in britain and this is a british documentary the
+
+01:19:08.860 --> 01:19:15.180
+ fact that they gave us some attention and they used us to tell the story is very very very positive
+
+01:19:15.180 --> 01:19:20.680
+ very positive yeah because i know the the featurette that's in there i think it's about
+
+01:19:20.680 --> 01:19:21.800
+ It's almost 20 minutes long.
+
+01:19:22.180 --> 01:19:23.900
+ That's about the visit to the museum.
+
+01:19:24.220 --> 01:19:26.820
+ Yeah, the tour of the museum is kind of what it looked like to me.
+
+01:19:26.980 --> 01:19:27.120
+ Yeah.
+
+01:19:27.280 --> 01:19:29.940
+ So I'm looking forward to watching these things when I get some time.
+
+01:19:30.020 --> 01:19:31.680
+ You know, I got a lot of other things going on.
+
+01:19:31.980 --> 01:19:38.400
+ But, you know, obviously I'll appreciate, you know, everything, you know, you're doing down there.
+
+01:19:38.400 --> 01:19:43.060
+ I kind of wish we had something here in the U.S. that was similar to that.
+
+01:19:43.240 --> 01:19:46.520
+ But unfortunately, we don't.
+
+01:19:48.300 --> 01:19:55.060
+ look it's i spoke this with david sometimes and it's something um we are here and of course we
+
+01:19:55.060 --> 01:20:00.320
+ will always be here but we just need to find the right partners to try to do something international
+
+01:20:00.320 --> 01:20:06.840
+ i have the ambition of doing an exhibition in uk or could be in us the problem is of course
+
+01:20:06.840 --> 01:20:13.180
+ the logistics is a nightmare um so how can we do such a thing we wouldn't need to get i don't know
+
+01:20:13.180 --> 01:20:19.380
+ the foundation of one of these big companies to it companies to to have some interest on this
+
+01:20:19.380 --> 01:20:27.920
+ one thing i've been thinking to explore in the museum now more and more is to try to do something
+
+01:20:27.920 --> 01:20:34.500
+ with the companies that are still producing games nowadays companies that started back in those days
+
+01:20:34.500 --> 01:20:38.980
+ and uh still exist like i know there's been a lot of layoffs and things like that but
+
+01:20:38.980 --> 01:20:47.240
+ activision rare rare belongs to microsoft now rare was ultimate back in those days in uk so
+
+01:20:47.240 --> 01:20:51.680
+ there's a couple of them that still exist so perhaps we can explore the fact is it's not easy
+
+01:20:51.680 --> 01:20:57.140
+ it's not easy to go to a microsoft or apple and say oh sponsor something about the spectrum yeah
+
+01:20:57.140 --> 01:21:04.720
+ strange i know but if we find the context look we we don't want to stay only within our premises
+
+01:21:04.720 --> 01:21:11.720
+ um yesterday let me bring another subject to the table but i think it helps so in the gotti i didn't
+
+01:21:11.720 --> 01:21:17.060
+ give highlight to that before because i don't think that was the most relevant but we had a
+
+01:21:17.060 --> 01:21:22.140
+ very important visit yesterday here and i'm going to have lunch with him tomorrow again so we have
+
+01:21:22.140 --> 01:21:29.240
+ the one of the sons of clive sinclair visiting the museum and visiting portugal so and the fact is
+
+01:21:29.240 --> 01:21:36.060
+ Of course, he has the personal family tie with his family.
+
+01:21:36.840 --> 01:21:42.560
+ But when you have people like this flying from the UK, visiting the museum,
+
+01:21:43.620 --> 01:21:49.280
+ telling that it's an amazing opportunity for their kids to know more about their family,
+
+01:21:49.500 --> 01:21:51.800
+ seeing objects they never saw before.
+
+01:21:51.800 --> 01:21:59.180
+ The guy said again, so his cousin Grant Sinclair already said that two years,
+
+01:21:59.240 --> 01:22:04.540
+ ago, they never saw such a collection. And look, I'm not saying this because I want to brag and say
+
+01:22:04.540 --> 01:22:09.160
+ we have the biggest collection in the world. I don't care about that. But we have a collection
+
+01:22:09.160 --> 01:22:15.780
+ that is doing something that I believe makes a lot of sense, which is to tell the story to others
+
+01:22:15.780 --> 01:22:22.680
+ and, and influence others and incentivize others to go into IT and electronics and all of that.
+
+01:22:23.020 --> 01:22:29.200
+ So it shows that people look at us as something special, something different.
+
+01:22:29.200 --> 01:22:36.180
+ And when they visit, normally they recognize it is even better than what they probably thought.
+
+01:22:36.720 --> 01:22:41.880
+ So I think the question is, when is David organizing a travel to Portugal from some of you?
+
+01:22:44.180 --> 01:22:48.220
+ And yeah, I do appreciate, like you said, the software side of the thing, right?
+
+01:22:48.260 --> 01:22:49.600
+ A lot of this is all hardware.
+
+01:22:50.620 --> 01:23:03.440
+ And, you know, we don't really, you know, I appreciate the fact that you're thinking about the software people, because I know when I think of my childhood, you know, in the games that I played, you know, companies like Scion, right?
+
+01:23:03.440 --> 01:23:08.820
+ Companies like Ocean, companies like Quicksilva, you know, what happened to these guys?
+
+01:23:09.060 --> 01:23:19.340
+ You know, I mean, there should be some, you know, homage paid to these people because, you know, they made some really, really awesome products for this computer that we talk about.
+
+01:23:19.520 --> 01:23:26.200
+ And, you know, I don't think, you know, like you said, I don't think we really spotlight, you know, that side of the industry that much.
+
+01:23:26.260 --> 01:23:27.720
+ And, you know, what happened to those people?
+
+01:23:27.980 --> 01:23:34.880
+ And if some of them are still active, then we have a window of opportunity to try to involve them.
+
+01:23:35.840 --> 01:23:37.660
+ We're just closing the right area soon, right?
+
+01:23:38.540 --> 01:23:38.760
+ Yeah.
+
+01:23:38.920 --> 01:23:41.900
+ Or, you know, kind of what happened to them, you know, where did they go from there?
+
+01:23:42.000 --> 01:23:45.560
+ You know, because I'm sure Quicksilva and, you know, a lot of these weren't kids.
+
+01:23:45.640 --> 01:23:48.240
+ I'm sure some of them probably were fairly young at the time.
+
+01:23:48.240 --> 01:23:55.320
+ But, you know, these are, you know, middle-aged adults, so they'd be, you know, our parents' age at this time, right?
+
+01:23:55.420 --> 01:23:57.080
+ You know, where did they end up going?
+
+01:23:57.200 --> 01:23:58.980
+ You know, what did this do for their career?
+
+01:23:59.200 --> 01:24:04.420
+ You know, how did this, what's the stepping stone for them for, you know, some of these companies?
+
+01:24:07.260 --> 01:24:18.220
+ One of the questions for these companies is how they can develop the games because the Sinclair is a proprietary video.
+
+01:24:18.240 --> 01:24:19.960
+ structure is not
+
+01:24:19.960 --> 01:24:22.220
+ an open format, and maybe
+
+01:24:22.220 --> 01:24:24.520
+ they need a special hardware
+
+01:24:24.520 --> 01:24:26.120
+ debugger or hardware
+
+01:24:26.120 --> 01:24:27.960
+ tool
+
+01:24:27.960 --> 01:24:30.160
+ to implement the games, because
+
+01:24:30.160 --> 01:24:32.160
+ some games use full
+
+01:24:32.160 --> 01:24:34.140
+ memory. You don't have space to
+
+01:24:34.140 --> 01:24:35.440
+ put a compiler there.
+
+01:24:36.680 --> 01:24:37.780
+ This is an open
+
+01:24:37.780 --> 01:24:40.140
+ question for me, for these guys.
+
+01:24:40.800 --> 01:24:42.100
+ I will leave that one to
+
+01:24:42.100 --> 01:24:44.300
+ if he wants to comment, because I can't
+
+01:24:44.300 --> 01:24:44.920
+ comment much.
+
+01:24:46.060 --> 01:24:48.040
+ Well, I know how many people did
+
+01:24:48.040 --> 01:24:52.560
+ develop games for these platforms but i was actually picking on gustavo's question and i
+
+01:24:52.560 --> 01:24:59.360
+ was raising the bar a bit which was how did the software guys at timex and in the timex portugal
+
+01:24:59.360 --> 01:25:04.300
+ team for example on the engineering team how were they developing stuff like the shadow rom or the
+
+01:25:04.300 --> 01:25:11.100
+ poppy system and so on and i was looking into that story because i like gustavo i i'm i'm originally
+
+01:25:11.100 --> 01:25:17.360
+ a software guy and these are the things that uh caught my heart and one of the things that i that
+
+01:25:17.360 --> 01:25:22.640
+ i found amazing is that well i'll take the i'll take the the question twofold one regarding the
+
+01:25:22.640 --> 01:25:28.220
+ games most of these guys were doing cross development so most of these guys were well
+
+01:25:28.220 --> 01:25:33.440
+ you would start in your bedroom and you would go doing the pokes and doing a small basic program
+
+01:25:33.440 --> 01:25:39.520
+ that would create the first the the first set of machine code onto the ram then you'd build from
+
+01:25:39.520 --> 01:25:45.460
+ that and create from there a program that would allow you to do a larger section of an editor or
+
+01:25:45.460 --> 01:25:50.820
+ some of some routines that you then save onto tape and then you'd get those from tape and you'd
+
+01:25:50.820 --> 01:25:56.840
+ build this like like tapestry right like uh like a rug patch in which you just join things one
+
+01:25:56.840 --> 01:26:03.340
+ onto the other and this was well the the original amateurish like bedroom coder style of doing this
+
+01:26:03.340 --> 01:26:08.920
+ but once you you went to a company or doing some more serious work most people you already had the
+
+01:26:08.920 --> 01:26:13.840
+ money from a previous launch most probably and then you'd probably get some either some low
+
+01:26:13.840 --> 01:26:21.380
+ a low-level entry, IBM clone or an Amstrad or something in which most of these guys,
+
+01:26:21.720 --> 01:26:26.460
+ they would patch up a serial interface towards the edge connector
+
+01:26:26.460 --> 01:26:31.300
+ and they would put out some circuitry in which they would be able to download
+
+01:26:31.300 --> 01:26:38.060
+ from the other machine where you already have a compiler and assembler
+
+01:26:38.060 --> 01:26:40.960
+ in which you'd be able to make the binaries there
+
+01:26:40.960 --> 01:26:44.440
+ and then dump them onto the Spectrum memory for debugging,
+
+01:26:44.580 --> 01:26:45.440
+ which was amazing.
+
+01:26:45.620 --> 01:26:48.160
+ There are amazing pictures of all these cross-development systems.
+
+01:26:48.700 --> 01:26:51.840
+ Now for the Timex folks, they graduated as well.
+
+01:26:52.320 --> 01:26:55.040
+ And they were using these, at least in Portugal,
+
+01:26:55.560 --> 01:27:01.740
+ they were using this Tektronix 8500 series network developer stations.
+
+01:27:02.100 --> 01:27:03.300
+ This is really cool.
+
+01:27:03.300 --> 01:27:07.500
+ And I cannot for the life of me get a hold of one of these on eBay
+
+01:27:07.500 --> 01:27:08.880
+ or anything around.
+
+01:27:09.200 --> 01:27:09.840
+ They vanished.
+
+01:27:10.960 --> 01:27:21.240
+ Which are, well, network stations, you'd have a central machine plus up to four or five stations, plus some kind of in-circuit emulator, like one of these chips in which you'd replace...
+
+01:27:21.240 --> 01:27:23.620
+ Are these CPM systems then? Is that what they were called?
+
+01:27:23.920 --> 01:27:31.740
+ I believe they are derived. They're not CPM. This was running some kind of self-made operating system, probably based off CPM.
+
+01:27:31.740 --> 01:27:35.760
+ I'm not sure. I never saw one running, but it looks like from the few screenshots I've seen.
+
+01:27:36.540 --> 01:27:42.300
+ and you could get that you you you'd be able to run on your station and then append to your station
+
+01:27:42.300 --> 01:27:48.140
+ a an in-circuit emulator a nice system in which you'd replace the processor on and and you'd be
+
+01:27:48.140 --> 01:27:55.260
+ able to run rom from it artificially you'd not have to burn uh a problem to do that and you'd be able
+
+01:27:55.260 --> 01:28:01.980
+ to run and iterate rather fast and this was the rolls rolls rolls they say because sorry yeah is
+
+01:28:01.980 --> 01:28:06.620
+ that the thing we have in the museum right not at all you have you have a downgraded version of
+
+01:28:06.620 --> 01:28:13.180
+ this we have a nice we have a nice series yeah which which is we have one of these that rui
+
+01:28:13.180 --> 01:28:19.900
+ margado used uh they used it at timex but it's a smaller station it's not the networked version
+
+01:28:19.900 --> 01:28:24.940
+ they use the techtronics uh techtronics went on and that the techtronics was coming from oscilloscopes
+
+01:28:24.940 --> 01:28:30.780
+ right and went on doing uh more developed oscilloscopes but they had this this this thing
+
+01:28:30.780 --> 01:28:35.180
+ into development stations and i was trying to get hold of one of these because this should
+
+01:28:35.180 --> 01:28:40.780
+ have been amazing and also the source code would be stored on a central server i would die to give
+
+01:28:40.780 --> 01:28:46.540
+ my hands on one of those servers for the the original timex code uh that they built in these
+
+01:28:46.540 --> 01:28:53.340
+ years but there you go these are the development practices back then as far as i know okay thank
+
+01:28:53.340 --> 01:29:01.420
+ you go for the clarification thanks um i'm just looking up so i think let me see if i can share
+
+01:29:01.420 --> 01:29:09.420
+ a picture here uh you've got one of those tectronic stations it's it's in my it's in my garage
+
+01:29:14.540 --> 01:29:16.940
+ where where do you live what's your dress
+
+01:29:20.060 --> 01:29:27.980
+ yeah i have your address for sure well i have a lot of something yeah i have a lot of tektronic
+
+01:29:27.980 --> 01:29:35.980
+ stuff but i i that's kind of a new one to me google textronics 8000 series or 8800 8500 there's
+
+01:29:35.980 --> 01:29:40.060
+ there's a couple of versions they had uh the central thing and then they had different it
+
+01:29:40.060 --> 01:29:45.500
+ was modular the fun thing is that it was modular and it was um they had versions for the z80 they
+
+01:29:45.500 --> 01:29:47.720
+ The Z80, I'm talking to Americans here.
+
+01:29:47.800 --> 01:29:49.120
+ So they had versions for the Z80.
+
+01:29:49.640 --> 01:29:50.500
+ They had versions.
+
+01:29:51.340 --> 01:29:52.100
+ We can translate.
+
+01:29:53.320 --> 01:29:55.280
+ They had versions for the 8080.
+
+01:29:55.440 --> 01:29:57.260
+ They had versions for the 6502.
+
+01:29:57.540 --> 01:30:00.680
+ They had a series of modules that then you could plug in the ICE circuit
+
+01:30:00.680 --> 01:30:03.940
+ and replace the processor and then do all of the fancy stuff.
+
+01:30:04.140 --> 01:30:05.220
+ It's really, really cool.
+
+01:30:05.340 --> 01:30:06.460
+ And you don't get it anywhere.
+
+01:30:06.460 --> 01:30:09.560
+ The manuals themselves on eBay are 80 bucks a piece.
+
+01:30:09.700 --> 01:30:10.120
+ It's crazy.
+
+01:30:10.580 --> 01:30:10.960
+ Wow.
+
+01:30:11.620 --> 01:30:11.840
+ Yeah.
+
+01:30:12.800 --> 01:30:21.400
+ Yeah, because I know I've got several of their logic analyzers, you know, that they made logic analyzers back in, and some of them had modules where you could put a processor in, right?
+
+01:30:21.440 --> 01:30:27.360
+ And, yeah, I think you could actually, like, run code, and you could see, you know, how the logic was going out on them, yeah.
+
+01:30:27.540 --> 01:30:30.560
+ So it probably is a derivative of that.
+
+01:30:31.120 --> 01:30:31.840
+ Absolutely, yeah.
+
+01:30:31.840 --> 01:30:33.380
+ With these, what do you call them, a network?
+
+01:30:34.580 --> 01:30:37.600
+ Well, they called it the development station, something along these lines.
+
+01:30:37.920 --> 01:30:41.660
+ I'll send you guys to the mailing list, the information I have on those, if you'll add.
+
+01:30:42.460 --> 01:30:46.320
+ Yeah, the tech wiki appears to be down right now,
+
+01:30:46.420 --> 01:30:47.980
+ but looking at the picture, there's...
+
+01:30:47.980 --> 01:30:48.900
+ I'll just shoot it at the moment.
+
+01:30:49.440 --> 01:30:54.220
+ It's two 8-inch floppies for one of the example units.
+
+01:30:54.220 --> 01:30:57.040
+ It's two 8-inch floppies, and then this, like Google was saying,
+
+01:30:57.200 --> 01:31:01.320
+ this giant box that sits on top with all the CPUs and stuff.
+
+01:31:02.860 --> 01:31:05.200
+ I think probably kind of similar to,
+
+01:31:05.680 --> 01:31:08.620
+ except Tektronix made amazing equipment,
+
+01:31:09.200 --> 01:31:11.420
+ but somewhat similar to the Zilog.
+
+01:31:12.460 --> 01:31:21.460
+ mds uh development systems that they used at timix in um middlebury another brand in this year
+
+01:31:21.460 --> 01:31:30.860
+ was the hp hp has yeah they made some amazing development systems yeah yeah yeah yeah the hp
+
+01:31:30.860 --> 01:31:38.280
+ ones i think probably were uh were unix based the tech may have been their own custom os i don't
+
+01:31:38.280 --> 01:31:40.700
+ Yeah. And the Zilog was its own custom OS.
+
+01:31:41.900 --> 01:31:49.840
+ Yeah, I know back in, you know, when they were kind of doing their own OSs, yeah, I don't know what OS they put on the tech stuff, but eventually they kind of went to Windows.
+
+01:31:50.040 --> 01:31:55.620
+ You know, they were, you know, they put hard drives in those things and they booted up Windows and ran on top of Windows.
+
+01:31:56.840 --> 01:32:13.000
+ Yeah, yeah. If there's a place that archives electronic design news from the late 70s and early 80s, that'll have ads from Tektronix for this stuff.
+
+01:32:14.460 --> 01:32:15.020
+ I found some.
+
+01:32:15.560 --> 01:32:21.100
+ Okay, yeah. Yeah, that stuff was, it was amazing to look at back then.
+
+01:32:23.980 --> 01:32:49.320
+ Yeah, it was the only dream. I mean, even their scopes and stuff, you know, I mean, scopes back in the 80s weren't cheap, right? I mean, you know, a cheap scope back then would be $500, $600, $700, you know, and it wouldn't really be that good. You know, maybe be a single channel 20 megahertz deal for 600 bucks, you know, now, gosh, you know, crazy what you can get now for, you know, 150, 200 bucks.
+
+01:32:49.600 --> 01:32:51.140
+ I got mine for 200 bucks.
+
+01:32:51.320 --> 01:32:55.060
+ It's a 200 megahertz two-channel thing.
+
+01:32:55.180 --> 01:32:55.640
+ It's crazy.
+
+01:32:56.200 --> 01:32:57.740
+ We always saw all these custom chips,
+
+01:32:57.840 --> 01:32:58.800
+ the Chinese chips, absolutely.
+
+01:32:59.040 --> 01:33:00.720
+ Yep, the Chinese came in,
+
+01:33:00.800 --> 01:33:02.780
+ you got Rigol, and you got Signlint.
+
+01:33:02.920 --> 01:33:04.200
+ You know, all those guys came in
+
+01:33:04.200 --> 01:33:06.580
+ and just kind of turned the industry on its head.
+
+01:33:10.180 --> 01:33:13.500
+ Joao, Hugo, thank you so much for showing up,
+
+01:33:13.920 --> 01:33:15.340
+ taking time out of your schedule.
+
+01:33:15.760 --> 01:33:17.740
+ Well, I had a whole bunch of questions,
+
+01:33:17.900 --> 01:33:18.760
+ but most of them got answered.
+
+01:33:19.100 --> 01:33:25.100
+ I'm curious, since the documentary has aired, have people come into the museum and said,
+
+01:33:25.180 --> 01:33:29.420
+ hey, I'm here because I saw this documentary, and something like that happened?
+
+01:33:31.260 --> 01:33:31.700
+ Anybody?
+
+01:33:33.300 --> 01:33:34.340
+ It's a good question.
+
+01:33:34.340 --> 01:33:42.740
+ I'm not there every day, so if it happened, I probably don't know, but not in a quantity
+
+01:33:42.740 --> 01:33:52.600
+ that that allows me to say that there's a cause reaction from that we do get lots of comments
+
+01:33:52.600 --> 01:34:01.300
+ online and things like that well now that you say that i did see a bunch of people saying now i will
+
+01:34:01.300 --> 01:34:07.360
+ go to the museum i saw people saying that if they really did already or not i can't i can't confirm
+
+01:34:07.360 --> 01:34:16.000
+ remember another thing um portugal is not a big country but we are located in a small city we are
+
+01:34:16.000 --> 01:34:21.580
+ not in lisbon or port which are the biggest city so it's like it's like opening a museum i don't
+
+01:34:21.580 --> 01:34:26.360
+ know in new york and being in the east coast so you don't go the next day immediately um
+
+01:34:26.360 --> 01:34:34.560
+ in the west coast i mean you don't go immediately um um to take that out from your bucket list so
+
+01:34:34.560 --> 01:34:39.320
+ sometimes it's something they say okay now i want to go more and more but let's see when i can do it
+
+01:34:39.320 --> 01:34:49.360
+ but it's it's it's it's um it's like even what we did yesterday with the gothi it's there's
+
+01:34:49.360 --> 01:34:55.180
+ there's always two worlds there's the physical world the physical visitors and there's the online
+
+01:34:55.180 --> 01:35:02.040
+ and both of them are very very important to the to the visibility of the museum uh for example
+
+01:35:02.040 --> 01:35:04.280
+ if we look at the museum only
+
+01:35:04.280 --> 01:35:05.940
+ in terms of number of visitors
+
+01:35:05.940 --> 01:35:07.860
+ because of where we are located
+
+01:35:07.860 --> 01:35:09.420
+ of course we are not
+
+01:35:09.420 --> 01:35:11.680
+ a big museum
+
+01:35:11.680 --> 01:35:13.760
+ if we look at the projection
+
+01:35:13.760 --> 01:35:16.520
+ international projection it gives to the city
+
+01:35:16.520 --> 01:35:18.140
+ then we are probably
+
+01:35:18.140 --> 01:35:20.080
+ the only project that could do such a thing
+
+01:35:20.080 --> 01:35:22.140
+ so there are
+
+01:35:22.140 --> 01:35:23.720
+ several factors to consider
+
+01:35:23.720 --> 01:35:26.480
+ thank you
+
+01:35:26.480 --> 01:35:31.560
+ how far are you from
+
+01:35:31.560 --> 01:35:39.760
+ you know a big city well we have coimbra which is 20 minutes from here but we don't have airport
+
+01:35:39.760 --> 01:35:46.180
+ in coimbra so really big cities in portugal you have two port and lisbon port with the
+
+01:35:46.180 --> 01:35:54.340
+ 3 million inhabitants and lisbon with 4 millions in the in the greater lisbon area we are located
+
+01:35:54.340 --> 01:36:02.780
+ from port one hour and 15 we are located from lisbon two hours on os okay okay so it's not
+
+01:36:02.780 --> 01:36:11.240
+ complicated to to come here uh but again it's not like being in i'll give the example of the uk or
+
+01:36:11.240 --> 01:36:16.760
+ france or what any other country in europe pick a plane you arrive you take a taxi and you're there
+
+01:36:16.760 --> 01:36:19.600
+ No, there's some more logistics in between.
+
+01:36:23.520 --> 01:36:26.980
+ If I may suggest one thing, which is a different team,
+
+01:36:27.460 --> 01:36:29.320
+ and I will have to go soon.
+
+01:36:29.560 --> 01:36:31.440
+ My wife, I think, is already having dinner.
+
+01:36:31.940 --> 01:36:33.280
+ But it's more to Hugo.
+
+01:36:33.360 --> 01:36:37.040
+ So, Hugo, perhaps you could proactively give some feedback
+
+01:36:37.040 --> 01:36:42.220
+ on how things are going with the board version of the Tenet.
+
+01:36:42.660 --> 01:36:45.980
+ Gustavo is asking and other people.
+
+01:36:46.940 --> 01:36:51.060
+ Well, unashamedly, I had been exchanging private messages
+
+01:36:51.060 --> 01:36:54.000
+ with Gustavo all of this time while we were talking.
+
+01:36:55.500 --> 01:36:56.420
+ Guilty as charged.
+
+01:36:57.360 --> 01:36:59.780
+ No, but perhaps you can share what's the status
+
+01:36:59.780 --> 01:37:02.600
+ because things take time and I think it's clear.
+
+01:37:03.280 --> 01:37:03.620
+ Absolutely.
+
+01:37:04.000 --> 01:37:06.900
+ So this is what are we doing right now?
+
+01:37:06.900 --> 01:37:10.940
+ So we took the design, the first design that we discussed
+
+01:37:10.940 --> 01:37:12.240
+ when we did the documentary.
+
+01:37:12.660 --> 01:37:17.500
+ And we basically took a smaller footprint board.
+
+01:37:17.620 --> 01:37:22.860
+ I had shown the board without any components when we had the first discussion.
+
+01:37:23.540 --> 01:37:31.020
+ And we basically shrunk it down to SMD, to SMD level components, except for two things,
+
+01:37:31.200 --> 01:37:36.860
+ the ROMs, in such a way that our idea is that people can order the thing
+
+01:37:36.860 --> 01:37:41.960
+ and people can take a very functionally equivalent
+
+01:37:41.960 --> 01:37:46.220
+ wire-by-wire version of the Tenet board
+
+01:37:46.220 --> 01:37:49.700
+ as it was designed by the original Timex engineers
+
+01:37:49.700 --> 01:37:56.560
+ and still maintaining the dual-in-line sockets for the APROMs.
+
+01:37:56.780 --> 01:37:59.300
+ Our idea is that you are able to take them out,
+
+01:37:59.520 --> 01:38:01.680
+ to program it in an APROM programmer
+
+01:38:01.680 --> 01:38:03.200
+ and tweak the software yourself.
+
+01:38:03.560 --> 01:38:05.020
+ So you're still running Tenet,
+
+01:38:05.020 --> 01:38:09.640
+ but you're able to evolve the system and you're able to improve on it and we actually have a list
+
+01:38:09.640 --> 01:38:13.920
+ of wishfuls that the original timex engineers wanted to put in so after we release the stuff
+
+01:38:13.920 --> 01:38:19.420
+ you guys are more than welcome to take your assembly skills for your z80 code and improve
+
+01:38:19.420 --> 01:38:26.100
+ on it because uh we will be releasing it in some kind of lgpl license so you're able to use it
+
+01:38:26.100 --> 01:38:32.720
+ improve on it we only ask that you contribute back whatever you do uh so uh the the idea here
+
+01:38:32.720 --> 01:38:39.200
+ is that the current status thing is well hardware and software wise it's pretty much done what we're
+
+01:38:39.200 --> 01:38:44.360
+ basically doing is in sourcing materials and fine tuning one we went one component which is the
+
+01:38:44.360 --> 01:38:49.200
+ tricky one we took the pals i don't like to remember we had two pal components which had
+
+01:38:49.200 --> 01:38:54.520
+ custom logic uh that we had the reverse engineer by force route by brute force sorry uh by brute
+
+01:38:54.520 --> 01:39:01.180
+ force and we took it and we put it on a single scld chip uh which combined the logic for all of
+
+01:39:01.180 --> 01:39:05.540
+ in such a way that we use rather modern components.
+
+01:39:06.140 --> 01:39:09.180
+ It really is becoming hard to source those PAL components.
+
+01:39:09.300 --> 01:39:13.060
+ We originally had a design in which we maintain the PALs bit by bit.
+
+01:39:13.240 --> 01:39:16.500
+ We don't maintain the physical form of the PALs, we maintain the logic.
+
+01:39:16.500 --> 01:39:20.800
+ So we have a programmable chip in which the same formulas are there.
+
+01:39:21.180 --> 01:39:25.320
+ They are just connected onto a different piece of silicon instead of the other two
+
+01:39:25.320 --> 01:39:29.900
+ because you wouldn't be able to source it in quantity nor use it in a modern environment.
+
+01:39:30.080 --> 01:39:31.880
+ Even for programming, it's hard these days.
+
+01:39:31.880 --> 01:39:34.940
+ So what we are expecting now
+
+01:39:34.940 --> 01:39:38.180
+ is to have a few boards completed over the next weeks.
+
+01:39:38.180 --> 01:39:42.580
+ We should have functional validation of the prototypes.
+
+01:39:42.580 --> 01:39:44.220
+ If these go well,
+
+01:39:44.220 --> 01:39:48.520
+ we will be basically putting them onto a nice case
+
+01:39:48.520 --> 01:39:51.160
+ and then showcasing them onto the museum's website
+
+01:39:51.160 --> 01:39:54.520
+ and announcing it as something that early adopters can pick.
+
+01:39:54.520 --> 01:39:58.940
+ On this moment, we will be also, on this first release,
+
+01:39:58.940 --> 01:40:01.020
+ we will be releasing the artifacts themselves
+
+01:40:01.020 --> 01:40:03.340
+ and our lessons learned, basically.
+
+01:40:03.780 --> 01:40:05.900
+ So the ROMs,
+
+01:40:06.840 --> 01:40:09.400
+ basically the stuff that we found
+
+01:40:09.400 --> 01:40:11.460
+ regarding software related to it.
+
+01:40:12.020 --> 01:40:13.560
+ And inclusively, I guess,
+
+01:40:13.620 --> 01:40:16.340
+ I don't have this specifically arranged with Joel,
+
+01:40:16.640 --> 01:40:17.880
+ but I don't see anything against
+
+01:40:17.880 --> 01:40:20.000
+ releasing the Gerber files for the boards themselves.
+
+01:40:20.200 --> 01:40:22.660
+ We are not aiming to make money out of this.
+
+01:40:22.860 --> 01:40:24.340
+ We're aiming to give two things.
+
+01:40:24.520 --> 01:40:26.720
+ One, enthusiasts like you guys and us,
+
+01:40:26.840 --> 01:40:28.540
+ easy access to pre-built components
+
+01:40:28.540 --> 01:40:31.040
+ so that you don't have to tinker and solder with an iron board,
+
+01:40:31.660 --> 01:40:33.480
+ with an iron, with soldering iron.
+
+01:40:33.920 --> 01:40:36.920
+ But if that's what triggers your buttons, man,
+
+01:40:37.080 --> 01:40:38.540
+ you can take the Gerber files,
+
+01:40:39.400 --> 01:40:43.560
+ make the whole thing on a PCB way or whatever,
+
+01:40:44.080 --> 01:40:47.520
+ and, well, iron away, solder away.
+
+01:40:47.700 --> 01:40:50.620
+ So both options are valid.
+
+01:40:50.740 --> 01:40:54.180
+ I don't see anything valid happening over the next four weeks,
+
+01:40:54.180 --> 01:40:58.480
+ but after that, I believe you're starting to see something more popping up more often.
+
+01:40:58.540 --> 01:41:06.740
+ From my experience and because of all the different things happening at the same time in the museum,
+
+01:41:06.740 --> 01:41:13.760
+ because remember, this is basically a volunteer-based project, so time is very limited, family gets in the way,
+
+01:41:14.260 --> 01:41:21.940
+ other competitive objectives get in the way, and we do have some very big ones for this year, as Hugo knows,
+
+01:41:22.320 --> 01:41:29.360
+ related to timex stuff also um so the fact is we we don't want to we don't like to move to new
+
+01:41:29.360 --> 01:41:35.360
+ projects before closing the others the fact is that this is taking more time than we wanted or
+
+01:41:35.360 --> 01:41:44.800
+ planned uh but okay it will take a few more weeks or a couple of months eventually what will be done
+
+01:41:44.800 --> 01:41:47.600
+ is what Hugo said, and I agree with you.
+
+01:41:48.200 --> 01:41:51.960
+ We don't do anything with the aim of making money.
+
+01:41:52.680 --> 01:41:54.200
+ That's not the main purpose.
+
+01:41:54.840 --> 01:41:57.500
+ We want to document it, share it,
+
+01:41:57.620 --> 01:41:59.860
+ and then see where the community takes it
+
+01:41:59.860 --> 01:42:04.040
+ and allow us to focus in some other nice projects
+
+01:42:04.040 --> 01:42:05.780
+ we still have to address.
+
+01:42:06.760 --> 01:42:07.600
+ Let me add something.
+
+01:42:07.760 --> 01:42:09.400
+ We also want to do it right.
+
+01:42:09.700 --> 01:42:11.880
+ Let me give you a very clear example.
+
+01:42:11.880 --> 01:42:13.560
+ We were all pumped up saying,
+
+01:42:13.740 --> 01:42:19.580
+ we have the whole 10 thing on the first documentary you you saw the the one in which we showcase the
+
+01:42:19.580 --> 01:42:25.900
+ the timex employees uh reacting to it uh we we were convinced that we had the whole thing uh
+
+01:42:25.900 --> 01:42:32.300
+ a few weeks after uh a new unit pops up uh one guy on who goes on a facebook and puts out the
+
+01:42:32.300 --> 01:42:39.500
+ picture stating hey do you know yeah yeah yeah there was one guy with one and another guy absolutely
+
+01:42:39.500 --> 01:42:45.180
+ yeah and and and they they put a picture saying do you know what this time x extension thing is
+
+01:42:45.180 --> 01:42:50.220
+ these are ticker computers i don't know what and i'm looking at the picture crap that's a tenant
+
+01:42:50.220 --> 01:42:56.540
+ thing uh so we were we immediately called the called the guy he actually donated this to the
+
+01:42:56.540 --> 01:43:03.820
+ museum really nice guy uh paul quay uh and uh we we were taking the the roms out for dumping the
+
+01:43:03.820 --> 01:43:10.000
+ the content, of course, and we ended up finding a newer version of the Z8 ROM with some stuff
+
+01:43:10.000 --> 01:43:18.060
+ corrected. So all of our confidence stating, yeah, we got the whole thing and then it crumbles
+
+01:43:18.060 --> 01:43:22.420
+ in the state that it was not the latest. And we also think that that one is not even the
+
+01:43:22.420 --> 01:43:26.860
+ latest. There's another one which is trapped on a ship that we have at the museum. So we
+
+01:43:26.860 --> 01:43:33.120
+ want to do the release right and not state any lies in place of the former employees to
+
+01:43:33.120 --> 01:43:39.520
+ honor their work basically yeah that's fantastic that's the bizarre thing about the internet you
+
+01:43:39.520 --> 01:43:42.760
+ know you put something up and then somebody comes along says oh hey look at this thing i've had for
+
+01:43:42.760 --> 01:43:51.020
+ 25 years absolutely this guy the other guy he was running um the drone had mentioned that there was
+
+01:43:51.020 --> 01:43:58.020
+ one guy with one and the other guy not not with three with four uh and he he was running uh 30
+
+01:43:58.020 --> 01:44:05.720
+ years ago a supermarket a mini market uh back in the 80s that were for on his in-laws and he's
+
+01:44:05.720 --> 01:44:13.600
+ he actually uh he knew a guy that knew louis bandana uh and louis bandana had heard about
+
+01:44:13.600 --> 01:44:19.800
+ his experiments with spectrum and he gave him the four or five units that he had and he actually
+
+01:44:19.800 --> 01:44:26.200
+ developed a supermarket managing system that would do the point of sale over the tenant system over
+
+01:44:26.200 --> 01:44:32.040
+ the tenant network we are uh we are trying to absolutely crazy stuff with networked printers
+
+01:44:32.040 --> 01:44:39.640
+ and i will the guy promised us to give us the discs for duplication uh he's a very handy guy
+
+01:44:39.640 --> 01:44:44.600
+ so he wants to do the extraction himself i'm kind of worried about it but you know it's his discs
+
+01:44:44.600 --> 01:44:52.440
+ uh so uh he was running a supermarket on tenant in the 80s which is crazy i mean where was this
+
+01:44:53.400 --> 01:44:56.760
+ In Portugal, absolutely. Very close, very close, very close to the factory, actually.
+
+01:44:57.920 --> 01:44:58.480
+ How bizarre.
+
+01:44:59.660 --> 01:45:00.100
+ Absolutely.
+
+01:45:01.000 --> 01:45:01.680
+ There's the music.
+
+01:45:03.120 --> 01:45:03.520
+ Wow.
+
+01:45:04.720 --> 01:45:07.220
+ Well, you know, it just boils down to the community there, right?
+
+01:45:07.280 --> 01:45:09.600
+ People know people and things like that.
+
+01:45:09.600 --> 01:45:11.980
+ So, you know, TimeMix is doing a lot of development there.
+
+01:45:12.060 --> 01:45:15.620
+ So, hey, you know, this is the perfect use case for this thing we're making.
+
+01:45:16.160 --> 01:45:18.000
+ You know, hey, here, have a few of them.
+
+01:45:18.380 --> 01:45:19.720
+ See what you can do with it, you know.
+
+01:45:19.820 --> 01:45:23.080
+ But it only happens in that kind of environment, right?
+
+01:45:23.180 --> 01:45:27.680
+ where, you know, Portugal's like, like Gael says is a small, I mean,
+
+01:45:27.680 --> 01:45:31.520
+ it's not small, but worldwide wise, it's pretty small, right?
+
+01:45:31.700 --> 01:45:33.800
+ It's the size of a county. I mean, come on. Right.
+
+01:45:33.920 --> 01:45:36.720
+ Absolutely. So it's like, you know, you're going to,
+
+01:45:36.720 --> 01:45:40.100
+ you're going to have a lot of people that know a lot of people, you know,
+
+01:45:40.100 --> 01:45:43.320
+ in that kind of environment. So that's, that's cool.
+
+01:45:43.740 --> 01:45:45.340
+ I don't know if Hugo knows this,
+
+01:45:45.440 --> 01:45:49.560
+ but there are similar stories not so advanced in terms of using something like
+
+01:45:49.560 --> 01:45:55.140
+ the tenant for that but we have another friend uh and he was yesterday with us in the gotti
+
+01:45:55.140 --> 01:46:02.280
+ paul zagal from seo seo was a big distributor in the north so they acted more or less like
+
+01:46:02.280 --> 01:46:09.260
+ timex in the north uh in terms of distribution and even their conventions were held together
+
+01:46:09.260 --> 01:46:13.520
+ with the people from timex so they were the biggest distributor in this country of timex
+
+01:46:13.520 --> 01:46:20.600
+ stuff in the north of portugal and that guy got his job because he developed the software for a
+
+01:46:20.600 --> 01:46:26.520
+ supermarket where he used to go and they were trying to put something in the not in the balcony
+
+01:46:26.520 --> 01:46:32.080
+ in the in the window to announce something and he saw something he saw an opportunity and he liked
+
+01:46:32.080 --> 01:46:37.720
+ computers and so he made the software to make some kind of announcements there and he offered it to
+
+01:46:37.720 --> 01:46:43.440
+ the to the guys um he offered it to the to the supermarket it was a supermarket also
+
+01:46:43.440 --> 01:46:50.360
+ and eventually the guy from the the computer company goes sees that and asks who did this
+
+01:46:50.360 --> 01:46:57.980
+ and they call him he was a kid he worked as a um security guard in a in a bank or something like
+
+01:46:57.980 --> 01:47:04.540
+ that and they hired him and he got a job working with computers because of that so funny stories
+
+01:47:04.540 --> 01:47:06.680
+ that happen when you show initiative
+
+01:47:06.680 --> 01:47:08.800
+ and you have some skills for technology
+
+01:47:08.800 --> 01:47:09.440
+ of course
+
+01:47:09.440 --> 01:47:12.580
+ wow that's amazing
+
+01:47:12.580 --> 01:47:16.680
+ the stuff that comes out
+
+01:47:16.680 --> 01:47:18.820
+ you know just by virtue of the fact that we're able to
+
+01:47:18.820 --> 01:47:20.560
+ you know have these kinds of talks
+
+01:47:20.560 --> 01:47:21.860
+ you know this is a step
+
+01:47:21.860 --> 01:47:23.100
+ yeah
+
+01:47:23.100 --> 01:47:26.460
+ email is one thing and social media is one thing
+
+01:47:26.460 --> 01:47:28.560
+ but you know being able to sit and chat
+
+01:47:28.560 --> 01:47:30.580
+ with each other just informally
+
+01:47:30.580 --> 01:47:32.000
+ is really fantastic
+
+01:47:32.000 --> 01:47:41.560
+ For your reference, Joao, in Argentina, I see two cell systems over the Timex computer
+
+01:47:41.560 --> 01:47:52.060
+ using the FDD. One is for parking control. Yes, exactly, because it's a limited quantity
+
+01:47:52.060 --> 01:48:01.820
+ of cars. You have less than 100. It's perfect for the disk storage in Timex. And also because
+
+01:48:01.820 --> 01:48:09.100
+ you have a rtc or the frame counting very precise because you're parking for one hour two hours
+
+01:48:09.100 --> 01:48:17.060
+ that is the shift of the real time clock is not a problem for this specific situation and
+
+01:48:17.060 --> 01:48:24.260
+ they are working very fine very good nice nice i didn't know that gustavo you're not you're not
+
+01:48:24.260 --> 01:48:36.180
+ mentioning, you know, a little shop that had a 2068 running its, you know, inventory and sales
+
+01:48:36.180 --> 01:48:42.720
+ system that you're familiar with. Yes. No, I create a familiar for pharmas, for
+
+01:48:42.720 --> 01:48:51.760
+ medicine, the medicine store. They use the FDD3 system with two drives.
+
+01:48:52.280 --> 01:48:57.620
+ In one drive, they have customers, and in another drive, they have the products.
+
+01:48:58.480 --> 01:49:03.580
+ Okay, because it's necessary to remove and post the correct disk.
+
+01:49:04.220 --> 01:49:11.080
+ And at the end of the day, they close the sales and then get the list for the repository of the medicine
+
+01:49:11.080 --> 01:49:17.460
+ to ask a laboratory to buy again for the next day.
+
+01:49:18.040 --> 01:49:24.560
+ This is a real, the real case of use and they are using during two years.
+
+01:49:25.560 --> 01:49:32.960
+ And the reason of using the Timex was the big characters because the operator on the
+
+01:49:32.960 --> 01:49:35.840
+ sale is really love this character.
+
+01:49:36.300 --> 01:49:41.840
+ They don't love the PC or the IBM because the character is very, very slow.
+
+01:49:42.020 --> 01:49:42.920
+ It's difficult to read.
+
+01:49:43.600 --> 01:49:46.220
+ That is the reason that use Timex on this.
+
+01:49:46.660 --> 01:49:47.180
+ Wow.
+
+01:49:47.840 --> 01:49:49.820
+ A scholar, of course.
+
+01:49:52.580 --> 01:49:53.760
+ Guys, let me just
+
+01:49:53.760 --> 01:49:55.860
+ interrupt to say that I'll need to go and have
+
+01:49:55.860 --> 01:49:57.760
+ some dinner. My family is right
+
+01:49:57.760 --> 01:49:58.740
+ by my side.
+
+01:50:01.420 --> 01:50:01.860
+ Terini
+
+01:50:01.860 --> 01:50:03.260
+ is complaining already.
+
+01:50:04.720 --> 01:50:05.780
+ Thank you for
+
+01:50:05.780 --> 01:50:06.100
+ sharing.
+
+01:50:06.580 --> 01:50:09.380
+ Thank you for sharing. Thank you for showing out.
+
+01:50:09.520 --> 01:50:10.120
+ It's fantastic.
+
+01:50:10.840 --> 01:50:12.040
+ Thank you so much, guys.
+
+01:50:12.580 --> 01:50:13.640
+ Always a pleasure.
+
+01:50:14.680 --> 01:50:16.080
+ We stay in touch.
+
+01:50:16.980 --> 01:50:23.640
+ We didn't get upset and stop the Timex connection because of anything,
+
+01:50:23.760 --> 01:50:26.720
+ just because we didn't have time to go on.
+
+01:50:26.720 --> 01:50:30.920
+ So what I mean is we keep open, both David, both myself,
+
+01:50:31.220 --> 01:50:32.780
+ to do stuff together.
+
+01:50:33.220 --> 01:50:36.780
+ So whenever the opportunity comes and it's the right time,
+
+01:50:36.880 --> 01:50:37.900
+ we make it happen.
+
+01:50:38.200 --> 01:50:41.660
+ So we may not be in all the calls, at least me,
+
+01:50:42.180 --> 01:50:46.680
+ but we are paying attention in close and everything relevant.
+
+01:50:46.980 --> 01:50:54.260
+ give us a shout and we'll try to be yeah cool thank you guys bye-bye okay bye-bye
+
+01:50:55.780 --> 01:50:58.100
+ well in theory we have five minutes left
+
+01:51:00.820 --> 01:51:06.580
+ um so i guess we'll talk about you know coordinating the vcf stuff well before we is
+
+01:51:06.580 --> 01:51:10.580
+ there anyone who's new here who hasn't spoken or who hasn't spoken about themselves or told
+
+01:51:10.580 --> 01:51:16.500
+ about themselves let's see i don't think so but uh i always like to ask i all the names all the
+
+01:51:16.500 --> 01:51:25.300
+ names are the usual suspects okay some of these suspects are newer but it's but it's our it's you
+
+01:51:25.300 --> 01:51:31.860
+ know it's the the those of us who are really into it you know um but yeah so so to your point adam
+
+01:51:31.860 --> 01:51:37.860
+ what i was going to say was is there anything that anybody here wanted to talk about i mean we can
+
+01:51:37.860 --> 01:51:45.860
+ we can certainly keep going um and i wasn't expecting you know the the joelle and and you
+
+01:51:45.860 --> 01:51:51.740
+ going to go so long well i didn't feel like it was long i felt it went very fast oh yeah i know
+
+01:51:51.740 --> 01:51:58.060
+ so much information yeah huge huge info dump and i did want to mention that you know we're we're
+
+01:51:58.060 --> 01:52:04.640
+ we're getting ready to put this thing into adams 2068 too right the the stereo sound right and this
+
+01:52:04.640 --> 01:52:10.140
+ so this applies to you know just more than the timex 2068 right that i mean it also would work
+
+01:52:10.140 --> 01:52:16.360
+ on the timex computer because that uses the same uh a white chip and you know the design for this
+
+01:52:16.360 --> 01:52:21.740
+ really kind of came from the spectrum uh you know the the 128 and the plus two and you know when
+
+01:52:21.740 --> 01:52:26.740
+ they started to put the sound chip in there uh because i guess in europe they have two different
+
+01:52:26.740 --> 01:52:32.120
+ standards right for how the output goes so that's why i have jumpers on this you know because they
+
+01:52:32.120 --> 01:52:38.660
+ have like a what they call it a abc so channel a goes to left channel b goes to center channel c
+
+01:52:38.660 --> 01:52:44.520
+ goes to right or you can put the jumpers in what they call acb right which is a still goes to left
+
+01:52:44.520 --> 01:52:51.440
+ c channel c goes to the center and channel b goes to the right so different software was written
+
+01:52:51.440 --> 01:52:56.580
+ for different methods for for these jumpers so you know so the left and right and center
+
+01:52:56.580 --> 01:53:01.860
+ well i guess the left doesn't matter but the right and the center can be different uh where
+
+01:53:01.860 --> 01:53:06.440
+ they coded the sound the music yeah you're talking about the outputs of the the ay chip
+
+01:53:06.440 --> 01:53:14.480
+ Right, because, you know, they would code the music to, you know, say, have the C channel be, you know, the right.
+
+01:53:15.000 --> 01:53:18.560
+ And then other European software would have the C channel be the center.
+
+01:53:19.000 --> 01:53:23.140
+ So it would kind of sound a little weird, but they made it so that you could change the jumpers.
+
+01:53:23.180 --> 01:53:27.100
+ And I kind of just kind of, you know, put that on this design so it's available.
+
+01:53:27.780 --> 01:53:31.440
+ But, you know, I don't really think, you know, I don't know how Timex software is written.
+
+01:53:31.560 --> 01:53:34.520
+ We'll have to see, you know, how the Timex sound.
+
+01:53:34.520 --> 01:53:39.160
+ But, I mean, I don't think they really made stereo Timex software, right?
+
+01:53:39.220 --> 01:53:40.980
+ Because that just wasn't a possibility.
+
+01:53:41.660 --> 01:53:47.940
+ So this would kind of be more for, like, people that, you know, I mean, there is software out there that obviously does do stereo.
+
+01:53:49.060 --> 01:53:51.520
+ Yeah, you can run some Spectrum demos.
+
+01:53:51.680 --> 01:53:52.860
+ Right, exactly.
+
+01:53:53.200 --> 01:53:57.160
+ So, you know, it really kind of depends on, you know, how that works.
+
+01:53:57.420 --> 01:54:04.120
+ It also just, even if it's not designed for stereo, it just gives you kind of a spatial effect.
+
+01:54:04.720 --> 01:54:04.860
+ Right.
+
+01:54:05.480 --> 01:54:08.320
+ And the other thing, too, is I didn't want to kind of drill another hole.
+
+01:54:08.560 --> 01:54:10.480
+ That's kind of another part of this.
+
+01:54:10.960 --> 01:54:12.520
+ So it still has the composite.
+
+01:54:12.580 --> 01:54:15.720
+ It goes where the composite video out will be.
+
+01:54:16.800 --> 01:54:17.280
+ Right?
+
+01:54:17.360 --> 01:54:18.980
+ That's where this is intended to go.
+
+01:54:19.180 --> 01:54:21.180
+ So there's no new hole that needs to be drilled.
+
+01:54:21.180 --> 01:54:27.020
+ you're taking the composite rca jack out and i kind of bought some extra ones so i could cut
+
+01:54:27.020 --> 01:54:33.260
+ them up but there's you know there's there's on the side here there's a solder place so i can cut
+
+01:54:33.260 --> 01:54:38.340
+ it up use the metal that's still there solder this to it and you can solder this to the board
+
+01:54:38.340 --> 01:54:44.580
+ right and you got to line it up so that the whole because this is a big uh you know this is a ring
+
+01:54:44.580 --> 01:54:50.760
+ tip tip sleeve right so it's got three three things on it well it's eight cents still though
+
+01:54:50.760 --> 01:54:56.440
+ right it's not right it's 3.5 millimeter but you know it's got a it's got a big thing here and it
+
+01:54:56.440 --> 01:55:01.760
+ does fit into the hole that it's already on there so you just got to center it enough where it'll
+
+01:55:01.760 --> 01:55:05.360
+ fit in there because you don't want it to hit you know if it's too high or too low or to the left or
+
+01:55:05.360 --> 01:55:10.660
+ to the right you know uh but anyway that's kind of where it's not snug it's not it doesn't fit
+
+01:55:10.660 --> 01:55:15.020
+ very snugly is that what you mean yeah yeah it does but it's just like if if it's too low then
+
+01:55:15.020 --> 01:55:21.580
+ this this this round part here will hit the case and it won't fully seat in see so you have to get
+
+01:55:21.580 --> 01:55:27.040
+ it right so that this thing will actually clear the hole and go all the way and seat into this
+
+01:55:27.040 --> 01:55:38.320
+ because yeah um you have to run jumper wires from the ay to that thing correct right right okay so
+
+01:55:38.320 --> 01:55:44.660
+ to answer paul's question oh he had a question oh i if i recall correctly the ay is socketed
+
+01:55:45.480 --> 01:55:51.040
+ on the z expand oh the expand jumper wires as well
+
+01:55:51.040 --> 01:55:57.220
+ yeah yeah so yeah it would work with that it would it would work with any anything that uses
+
+01:55:57.220 --> 01:56:08.300
+ an ay 8912 or 8910 right or 13 any of those all the the ones that have the abc outputs even
+
+01:56:08.300 --> 01:56:15.560
+ the yamaha uh variants have right the three outputs so it'll work with that yeah so it's
+
+01:56:15.560 --> 01:56:20.460
+ not something that we ever really talked about here for the u.s ones i know they obviously they
+
+01:56:20.460 --> 01:56:28.540
+ make this thing in in the uk right because some people do modify their uh you know their 128s or
+
+01:56:28.540 --> 01:56:34.700
+ their plus twos and plus threes to have stereo output but um it's just kind of you know this
+
+01:56:34.700 --> 01:56:40.160
+ adam will have the first one and i don't know what to find a use for it what am i going to do
+
+01:56:40.160 --> 01:56:45.680
+ with it anyone want to open a market with me i don't know what he would hook it up to he doesn't
+
+01:56:45.680 --> 01:56:51.100
+ have like a like a stereo receiver in his room there so i don't know he's got stereo headphones
+
+01:56:51.100 --> 01:56:56.000
+ well that's true theoretically drive the headphones well i mean my television is stereo i mean what
+
+01:56:56.000 --> 01:57:00.100
+ are you talking about well that's true that's true too but the whole point was i didn't want
+
+01:57:00.100 --> 01:57:04.600
+ to you know i kind of thought well i'll just drill another hole right and then i'll have this audio
+
+01:57:04.600 --> 01:57:09.540
+ jack but i'm like thinking well what could i do to make it so i didn't have to mod the case
+
+01:57:09.540 --> 01:57:14.800
+ and so that's why i said well let me design the composite video as part of one of the signals
+
+01:57:14.800 --> 01:57:21.860
+ that comes out of this jack so we don't lose that right but we gain the stereo audio output in
+
+01:57:21.860 --> 01:57:26.800
+ addition to the composite video out so that's kind of where this this design is different than
+
+01:57:26.800 --> 01:57:31.280
+ anything else out there right because it's just all the other designs out there just for the audio
+
+01:57:31.280 --> 01:57:33.960
+ and you drill a hole and all that
+
+01:57:33.960 --> 01:57:35.840
+ kind of thing. This one kind of
+
+01:57:35.840 --> 01:57:37.940
+ combines it into one thing so we don't have
+
+01:57:37.940 --> 01:57:40.000
+ to mod, we don't have to drill a hole
+
+01:57:40.000 --> 01:57:41.860
+ into the case. Hey, Johnny,
+
+01:57:42.000 --> 01:57:44.000
+ can you send a link to
+
+01:57:44.000 --> 01:57:45.800
+ that AY player that you mentioned?
+
+01:57:45.900 --> 01:57:48.300
+ Can you send that to the groups.io
+
+01:57:48.300 --> 01:57:48.720
+ list?
+
+01:57:52.620 --> 01:57:53.980
+ One of the problems,
+
+01:57:54.160 --> 01:57:56.060
+ I think it's on a
+
+01:57:56.060 --> 01:57:57.600
+ disk for the FDD.
+
+01:57:58.800 --> 01:58:00.020
+ Oh, so it's
+
+01:58:00.020 --> 01:58:08.140
+ not okay so you can you can you can put it on a tape but you also have to put the music on the
+
+01:58:08.140 --> 01:58:15.260
+ tape sure we can make that we could put yeah we can we can do that uh one of the problems i was
+
+01:58:15.260 --> 01:58:23.740
+ writing but since i'm now talking um the the spectrum have a different frequency on the ie
+
+01:58:23.740 --> 01:58:31.580
+ ship i think the 2068 plays the music a bit slowly that's correct then the spectrum yeah
+
+01:58:32.380 --> 01:58:39.180
+ but it plays is that due to the refresh rate of the like the no no no the the ie ship have a
+
+01:58:39.180 --> 01:58:44.300
+ frequency you have to feed it the frequency and it's different on the two machines
+
+01:58:46.060 --> 01:58:53.340
+ so it plays a bit slowly yeah because uh well you only notice if you if you have
+
+01:58:53.340 --> 01:58:55.620
+ The two machines playing side by side.
+
+01:58:56.120 --> 01:58:56.360
+ I see.
+
+01:58:56.580 --> 01:58:57.240
+ You'd hear it.
+
+01:58:57.560 --> 01:59:03.960
+ Because the Spectrum main clock is slower than the 2068s,
+
+01:59:03.960 --> 01:59:06.480
+ but they may have divided the frequency higher.
+
+01:59:07.220 --> 01:59:10.820
+ So if the frequency going into the sound chip is higher slightly
+
+01:59:10.820 --> 01:59:14.060
+ than the one that's in the USA one.
+
+01:59:14.620 --> 01:59:15.840
+ Are they both in tune?
+
+01:59:16.280 --> 01:59:17.580
+ Was that to keep it in tune?
+
+01:59:17.660 --> 01:59:20.060
+ I don't think it's enough to really...
+
+01:59:20.060 --> 01:59:23.300
+ Like Johnny Red said, if you had them two together,
+
+01:59:23.340 --> 01:59:27.660
+ and you played them to get you probably tell the difference but if you if you're just playing it
+
+01:59:27.660 --> 01:59:36.540
+ from the one you you wouldn't notice uh christian asked if it's possible to put recorded audio on a
+
+01:59:36.540 --> 01:59:49.300
+ cartridge and i mean the short answer is yes you could um you can record audio and you could
+
+01:59:49.300 --> 01:59:56.340
+ And there's this method for manipulating the AY chip
+
+01:59:56.340 --> 02:00:04.680
+ and using its volume control register to do audio output.
+
+02:00:04.840 --> 02:00:06.460
+ It's pretty esoteric.
+
+02:00:08.740 --> 02:00:11.240
+ I don't know if you could do something.
+
+02:00:11.540 --> 02:00:15.500
+ You could like bit bang the ear output port, maybe.
+
+02:00:17.800 --> 02:00:23.600
+ i think that i think that that would be except it would be really really low bandwidth um actually
+
+02:00:23.600 --> 02:00:31.280
+ adam that that um that uh speech synthesis software i was going to talk about that but
+
+02:00:31.280 --> 02:00:39.960
+ you brought it up first so yeah yeah that that used the ear output yeah so oh and one other
+
+02:00:39.960 --> 02:00:46.360
+ thing too before i forget on this on this ay thing it also cuts the speaker out right because
+
+02:00:46.360 --> 02:00:51.900
+ we talked about that there's no way to turn the internal speaker on the 2068 off well if you plug
+
+02:00:51.900 --> 02:00:57.660
+ something into this it shuts the internal speaker off oh so that's kind of another feature right
+
+02:00:57.660 --> 02:01:03.240
+ so that say like you didn't even want to use the audio out you just wanted to shut the speaker off
+
+02:01:03.240 --> 02:01:08.560
+ where you could just plug uh your cable into it right and not hook anything to the audio outs but
+
+02:01:08.560 --> 02:01:13.600
+ so it would shut the internal speaker off entirely so you're using a switched uh right it's a switch
+
+02:01:13.600 --> 02:01:20.260
+ jack right interesting and it also combines the stereo signals back into a mono signal
+
+02:01:20.260 --> 02:01:27.440
+ uh to send it to the op amp right so i'm kind of making it stereo and then when you unplug the
+
+02:01:27.440 --> 02:01:33.100
+ jacket combined combines it all into mono again and sends it back to the op amp sends it back yeah
+
+02:01:33.100 --> 02:01:44.300
+ there's a three eighths inch output on the pico like the on the pico video
+
+02:01:44.300 --> 02:01:55.820
+ paul there's a uh eighth inch out audio jack yes um okay our next meeting is i can't tell you how
+
+02:01:55.820 --> 02:02:01.240
+ many weeks it is for now but it is monday the third seems like this one came up quick for some
+
+02:02:01.240 --> 02:02:08.180
+ reason it did it didn't it yeah yeah it was like you know two weeks yeah it was two weeks um
+
+02:02:08.180 --> 02:02:11.540
+ yeah i don't know how far under the third is it's in the future
+
+02:02:11.540 --> 02:02:22.240
+ well i mean pulling up the calendar here real quick that's uh that's basically two weeks from
+
+02:02:22.240 --> 02:02:30.140
+ tomorrow two weeks okay yeah okay cool cool all right thank you and we before we uh it's no agenda
+
+02:02:30.140 --> 02:02:34.720
+ it for it right it's just to perform again that's correct unless you know unless you guys come up
+
+02:02:34.720 --> 02:02:40.600
+ with something that you want to talk about in which case send a message to the to the list and
+
+02:02:40.600 --> 02:02:46.820
+ we'll pick up on that hopefully adam will have some experience with this new ay sound thing so
+
+02:02:46.820 --> 02:02:52.640
+ i'm kind of curious to see how it works maybe yeah yeah i don't know we'll see you know because
+
+02:02:52.640 --> 02:02:56.540
+ like i said there's a lot more going because the power supply has got to go in you know the
+
+02:02:56.540 --> 02:03:02.360
+ the uh the switching regulator's got to get to say you know there's a lot more than that just
+
+02:03:02.360 --> 02:03:08.400
+ going on with this audio jack thing it's kind of all in conjunction together with it i was like i
+
+02:03:08.400 --> 02:03:15.600
+ made this for you use it now that's right now that's right i only made i only got five boards
+
+02:03:15.600 --> 02:03:20.900
+ you know but you know hey if it turns out to work pretty good you know and other people might want
+
+02:03:20.900 --> 02:03:26.480
+ to do it because again this is an internal modification thing so you know i think it's
+
+02:03:26.480 --> 02:03:33.220
+ going to be limited not a lot of people are going to want to unsolder their 28 pin ay chip in there
+
+02:03:33.220 --> 02:03:40.300
+ and there and you know stuff like that so you'll you'll have uh probably one of the few that thank
+
+02:03:40.300 --> 02:03:44.760
+ you probably ever get made so i'm kind of curious because you know i know you like to do sound
+
+02:03:44.760 --> 02:03:50.200
+ things so i'd be kind of curious to see how you know you find some software probably even in the
+
+02:03:50.200 --> 02:03:56.640
+ spectrum realm uh that uses the ay chip but then i think the ports are different so that probably
+
+02:03:56.640 --> 02:04:00.600
+ well you and i can collaborate that on that yeah yeah i just i'm just trying to you know
+
+02:04:00.600 --> 02:04:05.400
+ think of things that you could try with because i know you like to do that so there's a program
+
+02:04:05.400 --> 02:04:12.740
+ called musicola which i believe uses called what music musical m-u-s oh i've heard of that yeah
+
+02:04:12.740 --> 02:04:18.240
+ yeah i've even used it you can download it off the yeah off the website um i'm pretty sure that
+
+02:04:18.240 --> 02:04:22.960
+ uses the ui chip and i'm i think that's the only one i can think of off the top of my head
+
+02:04:22.960 --> 02:04:27.900
+ it was yeah i remember that software from back in the day musicola right yeah it was a cola at the
+
+02:04:27.900 --> 02:04:37.620
+ end yeah yep yep yeah yeah okay on that note gentlemen it's nice everybody see you thank you
+
+02:04:37.620 --> 02:04:44.020
+ gentlemen have fun with your snow david oh yeah yeah i gotta go snowball in a minute no for real
+
+02:04:44.020 --> 02:04:50.280
+ for real yeah they're getting hammered up there man storm after storm after storm
+
+02:04:50.280 --> 02:04:57.680
+ yeah cleveland's getting hit too yeah yeah all right gentlemen hi all right have a
+

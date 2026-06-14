@@ -1,0 +1,2039 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.120
+ All right, now everything you say will be preserved for perpetuity, or in perpetuity.
+
+00:00:09.080 --> 00:00:14.200
+ And anything you can, anything you say can or will be used against you.
+
+00:00:16.440 --> 00:00:19.400
+ Well, you know what, Reagan's dead, so we can badmouth him.
+
+00:00:20.200 --> 00:00:22.400
+ Hello, Ricardo. How are you?
+
+00:00:25.240 --> 00:00:28.760
+ Okay, no, it's not here, but it's only for the record.
+
+00:00:30.000 --> 00:00:35.000
+ Okay, let me get an update regarding the last work with Ricardo.
+
+00:00:38.960 --> 00:00:43.960
+ During the previous week, not this week, because he is on the bed,
+
+00:00:45.240 --> 00:00:50.240
+ Ricardo test my, not the last version, the previous version of the ROM,
+
+00:00:53.240 --> 00:01:05.840
+ and apparently works fine, save load, and other routines, like we see on the last meeting, remember,
+
+00:01:06.560 --> 00:01:08.080
+ with save load and verify.
+
+00:01:09.120 --> 00:01:15.120
+ He continues work with the minor changes, especially in the return code,
+
+00:01:15.200 --> 00:01:23.240
+ and also adapt the code to the TS flow, and works fine.
+
+00:01:23.960 --> 00:01:28.120
+ The next step is use the last version of the ROM.
+
+00:01:30.200 --> 00:01:35.400
+ In this last version, I have a handshaking, a special handshaking.
+
+00:01:37.480 --> 00:01:39.120
+ So, how works this handshaking?
+
+00:01:39.760 --> 00:01:45.880
+ This handshaking use the port 15, and the data, and the port 14.
+
+00:01:46.440 --> 00:01:52.680
+ Okay, the only difference is, for example, after send the header,
+
+00:01:53.800 --> 00:02:00.680
+ I wait for the right one on the port 15 and the bit 6.
+
+00:02:01.440 --> 00:02:03.240
+ Okay, it's very simple.
+
+00:02:04.360 --> 00:02:09.400
+ I continue to read the port 15 till receive one.
+
+00:02:09.880 --> 00:02:12.760
+ When I receive one, okay, I continue with the next block.
+
+00:02:13.960 --> 00:02:19.880
+ This is a handshaking special, because Ricardo need, after receive the header,
+
+00:02:20.520 --> 00:02:28.920
+ launch the proper flow, save load, or in another part of the code,
+
+00:02:29.560 --> 00:02:35.240
+ it's necessary, for example, to open a file, to mount a SD card, or whatever.
+
+00:02:35.800 --> 00:02:42.760
+ Okay, depending on the command, Ricardo sent to me back for the bit 6.
+
+00:02:43.480 --> 00:02:45.880
+ Okay, please continue with the command.
+
+00:02:48.040 --> 00:02:50.360
+ This process continued till the end.
+
+00:02:50.360 --> 00:03:01.400
+ At the end, the final return is the execution bit, not execution bit, execution byte return.
+
+00:03:01.400 --> 00:03:12.840
+ This byte is the code, the error code that, in this specific version, this return code
+
+00:03:14.200 --> 00:03:17.160
+ triggers the different errors.
+
+00:03:17.160 --> 00:03:25.000
+ For example, IO error, or air tape loading error, or invalid argument, or nonsense in basic.
+
+00:03:25.000 --> 00:03:25.960
+ Depends.
+
+00:03:25.960 --> 00:03:31.880
+ We have 10 different errors on the return for the commands.
+
+00:03:33.320 --> 00:03:40.920
+ Okay, that Ricardo decides what is the return code that I need to trigger.
+
+00:03:41.800 --> 00:03:49.480
+ Because if you send, for example, an incomplete line, or you send an invalid file for load, or for save,
+
+00:03:49.480 --> 00:03:59.480
+ or whatever, Ricardo returned to me the correct code, and also I put this code on the system.
+
+00:03:59.480 --> 00:04:01.880
+ It's very clear, end-to-end.
+
+00:04:03.480 --> 00:04:10.520
+ Okay, and I have another version of the ROM.
+
+00:04:11.160 --> 00:04:18.840
+ It's not the send yet, because I wait till Ricardo continues the test with this version.
+
+00:04:18.840 --> 00:04:25.960
+ The next release of the ROM is the same version with the return codes,
+
+00:04:26.920 --> 00:04:30.600
+ and add four special codes, three or four.
+
+00:04:32.040 --> 00:04:40.840
+ This code could be, for example, when the special return code, print a string on the screen, for example.
+
+00:04:41.800 --> 00:04:49.960
+ This is useful if you, for example, type a dir command, or directory command, or setup command.
+
+00:04:49.960 --> 00:05:05.640
+ Okay, the Pico has the possibility to print the text on the screen, on the 2068 screen, directly, as an ASCII type, or dump.
+
+00:05:05.640 --> 00:05:11.240
+ And also, this is one of the commands.
+
+00:05:11.240 --> 00:05:15.640
+ Another command is, print the string, and get a key return.
+
+00:05:15.640 --> 00:05:20.520
+ For example, Ricardo sent to me a configuration questions.
+
+00:05:20.520 --> 00:05:24.760
+ For example, you need to delete this file, you respond yes or no.
+
+00:05:25.400 --> 00:05:35.080
+ Okay, this is the action for this message.
+
+00:05:35.720 --> 00:05:43.160
+ Or, if you, for example, need to set up a serial communication port, you send, for example,
+
+00:05:43.160 --> 00:05:49.800
+ how many bits in the data, six, six, seven, eight, it depends.
+
+00:05:49.800 --> 00:05:53.160
+ Okay, you respond with the correct number of bits.
+
+00:05:53.160 --> 00:05:55.560
+ Then, handshaking, yes or no.
+
+00:05:55.560 --> 00:05:57.400
+ Or, how many stop bits?
+
+00:05:57.400 --> 00:05:58.040
+ One, two.
+
+00:05:58.600 --> 00:05:59.320
+ Okay.
+
+00:05:59.320 --> 00:06:06.600
+ Is to interact for a simple menu, to get an input with the user from the Pico.
+
+00:06:07.480 --> 00:06:08.360
+ Okay.
+
+00:06:08.360 --> 00:06:09.640
+ Similar to the Wi-Fi.
+
+00:06:09.640 --> 00:06:18.360
+ For example, if you need to configure or put an IP address, you need to type this from the 2068.
+
+00:06:19.560 --> 00:06:25.240
+ And the reason for send the input is this way.
+
+00:06:25.240 --> 00:06:26.200
+ Send a string.
+
+00:06:26.200 --> 00:06:34.200
+ I put the string on the screen and get the message for the computer and send to the Pico.
+
+00:06:36.120 --> 00:06:36.760
+ And that's it.
+
+00:06:37.320 --> 00:06:43.160
+ That is the full version with all the code supported.
+
+00:06:43.160 --> 00:06:59.000
+ I like your architecture, Gustavo, because you're doing something I hadn't thought of,
+
+00:06:59.000 --> 00:07:07.400
+ which is to offload a lot of this low-level handshaking and command responses and such to the Pico,
+
+00:07:07.400 --> 00:07:13.720
+ which actually makes a lot of sense because you have time and horsepower there to do it.
+
+00:07:13.720 --> 00:07:16.280
+ Oh yeah, correct, yes.
+
+00:07:17.320 --> 00:07:23.720
+ Oh, but I use my experience because I work in the last 25 years on the computer.
+
+00:07:24.680 --> 00:07:34.520
+ And I have a very, very good experience on the protocols and also 3G, 4G networks for the public networks.
+
+00:07:35.400 --> 00:07:38.760
+ Yeah, that's really much experience.
+
+00:07:41.080 --> 00:07:51.080
+ Even so, the architecture you've come up with is fairly unique, at least for spectrum and time-mix peripherals.
+
+00:07:51.080 --> 00:07:56.840
+ And I think it's something that people should use as a prototype or at least look at.
+
+00:07:57.080 --> 00:08:00.760
+ No, correct, yes, I totally agree.
+
+00:08:01.320 --> 00:08:11.880
+ And I lost many, many disks because for the time when I have the backup on tape,
+
+00:08:11.880 --> 00:08:20.280
+ I put all the information programs since, I don't know, '86, '87.
+
+00:08:21.560 --> 00:08:31.080
+ I have tons of programs in CPM writing for the Timex because I have a old C80 computer with a hard drive.
+
+00:08:31.960 --> 00:08:43.960
+ On this time it's a 40 meg hard drive, one Seagate ST251 model with the SCSI port.
+
+00:08:44.600 --> 00:08:47.320
+ And also that was my computer for developer.
+
+00:08:47.320 --> 00:08:51.880
+ I use debugger, CPM working on this computer.
+
+00:08:51.880 --> 00:08:58.600
+ I created the BIOS for this computer when I was 20 years old.
+
+00:08:59.480 --> 00:08:59.720
+ Wow.
+
+00:09:00.440 --> 00:09:03.160
+ Yeah, that was my previous experience.
+
+00:09:03.160 --> 00:09:07.240
+ But you can find my CV on LinkedIn.
+
+00:09:07.880 --> 00:09:08.360
+ Oh, okay.
+
+00:09:09.080 --> 00:09:09.320
+ Yeah.
+
+00:09:09.960 --> 00:09:12.200
+ You're a coding beast, Gustavo.
+
+00:09:13.000 --> 00:09:13.320
+ Yeah.
+
+00:09:15.960 --> 00:09:16.680
+ Yes, correct.
+
+00:09:18.040 --> 00:09:25.800
+ And also very impressive with you, Chef, with David and also the group because I never had
+
+00:09:25.800 --> 00:09:32.600
+ the contact with the people with this in Norway, like you, for example, in electronics and also
+
+00:09:32.600 --> 00:09:41.240
+ SPGA and David with the web page and also all the information, capture all the information for
+
+00:09:41.240 --> 00:09:43.720
+ Timex in the world and put them on the website.
+
+00:09:43.720 --> 00:09:45.560
+ That's incredible work, really.
+
+00:09:45.560 --> 00:09:46.440
+ Really, really.
+
+00:09:46.440 --> 00:09:47.560
+ It's impressive.
+
+00:09:48.520 --> 00:09:48.920
+ Okay.
+
+00:09:49.480 --> 00:09:50.120
+ Oh, David.
+
+00:09:50.680 --> 00:09:51.080
+ Yeah.
+
+00:09:51.080 --> 00:09:54.360
+ You know, this is my wife.
+
+00:09:54.440 --> 00:09:59.000
+ My wife, you know, teases me about this, about, you know, how I started doing this years ago.
+
+00:09:59.000 --> 00:10:01.560
+ And did I ever imagine an outcome like this?
+
+00:10:01.560 --> 00:10:02.920
+ And no, I did not.
+
+00:10:02.920 --> 00:10:07.480
+ I was like, you know, if two or three people found it useful, I was going to consider that a success.
+
+00:10:10.440 --> 00:10:12.040
+ No, yeah, we, we understand.
+
+00:10:12.040 --> 00:10:21.320
+ But, and also, David and I, I'm a Radio Matteo too, because I need to renew the license this year.
+
+00:10:22.200 --> 00:10:22.680
+ Renew.
+
+00:10:23.080 --> 00:10:23.320
+ Yeah.
+
+00:10:25.080 --> 00:10:26.680
+ And you were a ham radio.
+
+00:10:27.720 --> 00:10:34.520
+ Oh, no, I'm not a ham, although I have no, no, uh, I've, I've thought about it for a long time.
+
+00:10:35.000 --> 00:10:39.480
+ And I just, you know, and they keep lowering the, lowering the, you know, the test. It makes
+
+00:10:39.480 --> 00:10:40.360
+ it easier and easier.
+
+00:10:41.160 --> 00:10:43.000
+ It's like they want us to become hams.
+
+00:10:45.240 --> 00:10:51.800
+ I've looked into it, but I live in a homeowner's association and throwing up an antenna while it,
+
+00:10:52.760 --> 00:11:00.840
+ while they can't, they can't, uh, prohibit it, uh, being the president of the association,
+
+00:11:00.840 --> 00:11:02.520
+ I don't want to step on too many toes.
+
+00:11:05.400 --> 00:11:07.080
+ Oh, okay, great.
+
+00:11:07.720 --> 00:11:14.360
+ My grandfather was, he did, you know, he did stuff like, um, moon bounce, uh, back in the,
+
+00:11:14.920 --> 00:11:19.320
+ when was he doing that? I think he was doing that in the early eighties, maybe the, maybe the seventies.
+
+00:11:20.040 --> 00:11:22.440
+ And it was a hobby for him. He was an attorney.
+
+00:11:23.000 --> 00:11:25.000
+ He must've had a honk and antenna for that.
+
+00:11:25.640 --> 00:11:34.120
+ He, this was in, um, in Vicksburg, Mississippi. And yeah, he had a hell of a tower in his backyard.
+
+00:11:35.160 --> 00:11:38.120
+ Wow. Oh, really?
+
+00:11:38.840 --> 00:11:39.080
+ Yeah.
+
+00:11:39.080 --> 00:11:44.840
+ Thing about, thing about me and ham radios, I'd be more interested in building my own hardware than, uh,
+
+00:11:45.720 --> 00:11:51.400
+ than talking with anyone, which sort of flies in the face of what ham radio is about.
+
+00:11:56.440 --> 00:11:57.400
+ Okay. Great.
+
+00:11:58.280 --> 00:12:07.080
+ Oh, I have a few questions. I don't know if, uh, David, you think in, in a timeline for,
+
+00:12:07.800 --> 00:12:17.000
+ for this project, because, uh, I think that for priorities, I would like to define the, the hardware
+
+00:12:17.560 --> 00:12:26.440
+ first of, of the Pico, because it's interesting if we can use the RAM or we can move to the flash
+
+00:12:27.400 --> 00:12:34.920
+ and also the terminate war. I don't know. It's the RTC module for, for the board.
+
+00:12:37.480 --> 00:12:43.800
+ I would like to define that is possible during the May, the, the, the hardware.
+
+00:12:44.280 --> 00:12:44.680
+ Okay.
+
+00:12:44.680 --> 00:12:45.800
+ The final circuit.
+
+00:12:46.520 --> 00:12:55.000
+ And also after that, no, no more than July, maybe finish with the, with the beta of the, of the software.
+
+00:12:56.200 --> 00:12:56.840
+ That makes sense.
+
+00:12:56.840 --> 00:13:01.240
+ The command, the software command, because we need to present this in November.
+
+00:13:02.040 --> 00:13:05.240
+ We need to, I don't know, outwards, maybe.
+
+00:13:06.200 --> 00:13:10.760
+ You need some, you need some lead time. Yep. Absolutely. Yeah. Yeah. So, um,
+
+00:13:12.680 --> 00:13:22.600
+ I'll, I'll, uh, ping Tim over the weekend and see, um, you know, see where he's at.
+
+00:13:23.880 --> 00:13:38.440
+ And we should, we should, if, if, if, I mean, will circuit boards make it to you guys from,
+
+00:13:39.560 --> 00:13:47.560
+ from, you know, like, uh, a circuit board company in Hong Kong or, or will it take a year to get there?
+
+00:13:49.560 --> 00:14:06.600
+ Um, I don't know. Uh, for, for, for us, uh, we have a problem with the import and also with the export, uh, part, uh, that is a special condition now in Argentina, but maybe in six months, we solve the problem because the government changed.
+
+00:14:08.280 --> 00:14:12.840
+ Yeah. Yeah. Um, we have election election on August. Okay. Oh, okay.
+
+00:14:12.840 --> 00:14:28.280
+ Yeah. Gustavo, if, if I were to send you say an FPGA board, um, no cost, anything like that, uh, would there still be import problems for you?
+
+00:14:28.840 --> 00:14:46.360
+ No, no, no. Especially if you, for example, you send to me, for example, by $10, you need to put a cost. If you put a free, uh, you have a problem with, with the, with the customs because custom determinate the price.
+
+00:14:46.360 --> 00:15:02.360
+ Okay. Okay. Okay. Uh, especially for example, you send to me as a friend, for example, okay. Uh, with the letter inside the box, not, no more than the board, maybe, uh, and send a letter, for example, hi, Gustavo.
+
+00:15:02.360 --> 00:15:16.680
+ I sent to you this for, uh, uh, and the cost is $10. So if you have a, an invoice, it is, it will be great. And I pay $5 as a custom taxes. And that's it for me. It's not an issue.
+
+00:15:17.320 --> 00:15:24.280
+ Oh, okay. Okay. Yeah. That was the only thing I was concerned about. All right. So that sounds, that sounds fine.
+
+00:15:26.280 --> 00:15:32.040
+ Okay. Taking into account David's comment that getting stuff shipped to South America is
+
+00:15:32.840 --> 00:15:40.920
+ expensive, but it's expensive. I don't know. For example, six months ago, I buy a component for,
+
+00:15:43.880 --> 00:15:56.360
+ for the company, uh, sent to me by $10 for DHL. Oh, okay. I don't, I don't know. It's a special price for DHL or
+
+00:15:57.000 --> 00:16:05.560
+ I don't know. Depends because this is not a high weight, maybe small boxes. Yeah. I don't know.
+
+00:16:05.560 --> 00:16:13.000
+ Depends. I don't know. Okay. Well, um, I'll figure that out because the, the FPGA board itself is
+
+00:16:13.800 --> 00:16:21.240
+ almost weightless. So yeah. Yeah. Uh, while I have you here, Gustavo, can I ask you a couple of
+
+00:16:21.240 --> 00:16:30.600
+ questions about, uh, about the design of Tim's board? Yes, of course. Okay. So I noticed that you, uh,
+
+00:16:30.600 --> 00:16:38.680
+ Tim is battery backing the static Ram. Now, is that, is that because it needs to hold your
+
+00:16:39.160 --> 00:16:50.120
+ X-ROM image, uh, and, and keep it, uh, okay. Yeah. All right. So, um, I'm trying to figure out,
+
+00:16:50.120 --> 00:16:58.120
+ uh, uh, my FP or my video board is almost ready to go. What I've done is, is I found room on it to put a
+
+00:16:58.120 --> 00:17:08.040
+ 512 K S Ram on it. Um, and there's also a serial, uh, flash memory. And if, uh, you know, one megabyte
+
+00:17:08.040 --> 00:17:14.600
+ serial flash, they almost pay you to take them. So they're like 50 cents or something. But the thing is
+
+00:17:14.600 --> 00:17:24.040
+ that, um, uh, if, if all you're using that battery backup for is to hold the, uh, X-ROM image,
+
+00:17:24.040 --> 00:17:31.720
+ I can either read that into the FPGA or put it into the, uh, uh, or put it into the SRAM
+
+00:17:31.720 --> 00:17:38.040
+ on, on reset, because basically what I'll do is I'll hijack the reset vector, let the FPGA
+
+00:17:39.000 --> 00:17:46.920
+ or the 2068 read the X-ROM in and, and initialize that way. So what I'm thinking is that I can,
+
+00:17:47.960 --> 00:17:53.800
+ um, I can make, oh, no, no, no, I know how to be there. Sorry. That was my sorry.
+
+00:17:53.800 --> 00:17:59.960
+ That's okay. So if I, if, if I don't need to keep the entire 512 K battery backed,
+
+00:18:00.520 --> 00:18:06.840
+ then I would prefer just to, you know, to load up the X-ROM. I can actually put the X-ROM in the FPGA,
+
+00:18:06.840 --> 00:18:13.240
+ but then if you make changes to it, you have to reprogram the FPGA. Yeah. But Jeff, the way,
+
+00:18:14.040 --> 00:18:21.720
+ the reasoning behind this is that the PICO doesn't talk directly to that, that SRAM chip.
+
+00:18:22.680 --> 00:18:34.200
+ And so the solution that, um, we came up with was Ricardo came up with like a five line program that,
+
+00:18:35.160 --> 00:18:51.240
+ um, reads, uh, reads from the PICO, the two ROM images, and then writes them to the SRAM. Right. And, um,
+
+00:18:52.200 --> 00:18:56.760
+ um, so the original thought was, well, you know, so it'll just type this in. Right.
+
+00:18:58.040 --> 00:19:04.120
+ And so the reason for the battery backup is that you don't have to do that every time. Okay. Right.
+
+00:19:04.120 --> 00:19:08.280
+ It preserves it across, across, you know, powered out sessions. Um,
+
+00:19:10.120 --> 00:19:19.320
+ no, sorry, David. The only, uh, question I have regarding this method is we are sure that the
+
+00:19:20.120 --> 00:19:28.520
+ integrity of the content of the RAM is correct because, uh, sometimes in, in the, in the past,
+
+00:19:29.240 --> 00:19:38.600
+ I have a RAM with the problems with different locations, the, the RAM lost specific memory location.
+
+00:19:38.600 --> 00:19:46.200
+ Sometimes not the full content, only special bits or bytes are, are lost.
+
+00:19:47.640 --> 00:19:55.800
+ I don't know, especially if we cannot have a, a CRC check or, or parity check for the content of the,
+
+00:19:56.600 --> 00:20:05.400
+ of, of the image. Uh, I don't know how works this specific RAM with the battery.
+
+00:20:05.400 --> 00:20:10.440
+ Um, well, um, Tim did a fair amount of testing and,
+
+00:20:12.600 --> 00:20:15.800
+ you know, he was encountering at one point, um,
+
+00:20:16.760 --> 00:20:24.440
+ problems with a different model RAM chip. And those problems really had to do with
+
+00:20:26.200 --> 00:20:36.760
+ the difference between, you know, five volt and 3.3 and the one that he's using now is five volt
+
+00:20:36.760 --> 00:20:44.040
+ compliant. And so it's been stable in terms of preserving the, the memory contents.
+
+00:20:44.840 --> 00:20:56.040
+ Okay. No, uh, another thinking with, is for example, normally if you don't need the, a long-term
+
+00:20:56.920 --> 00:21:06.440
+ backup on RAM, if you have a, a permanent storage on the, on the system, for example, if you need to save
+
+00:21:07.080 --> 00:21:14.040
+ the, the image of the, I don't know, the cartridge bank, uh, in my protocol,
+
+00:21:14.040 --> 00:21:22.440
+ we have a byte that mentioned the bank number of the, of the block and you can, for example, put
+
+00:21:22.440 --> 00:21:29.160
+ number zero on, on this parameter when the information go to the, to the rough chip select bank.
+
+00:21:31.080 --> 00:21:38.040
+ It's not necessary to maintain the, the information all the time when the computer is, is turned off.
+
+00:21:38.040 --> 00:21:48.280
+ Mm-hmm. Uh, I don't know. That depends. I don't know. This is my opinion.
+
+00:21:51.320 --> 00:21:58.440
+ Well, I mean, we talked about, we talked about a flash device, but that requires, um,
+
+00:22:03.960 --> 00:22:13.960
+ but flash or, or, or, or permanent EEPROM. And the, the problem with, you know, with the EEPROM is that you
+
+00:22:13.960 --> 00:22:22.600
+ can't, that requires the person who, who, you know, has the device to own a programmer. If you change
+
+00:22:22.600 --> 00:22:35.800
+ something about the... No. If, for example, we put an EEPROM, like ADMEL 29C10 or CO10, this is, uh,
+
+00:22:35.800 --> 00:22:44.600
+ writeable for the C80. You don't need a special programmer to, to put this, the information of this memory. It's flash. It's permanent.
+
+00:22:44.600 --> 00:22:59.080
+ The only problem is you, you can lost, you know, you lost the, the RAM dock on, in the cartridge bank.
+
+00:23:01.240 --> 00:23:13.000
+ Uh, if you use a, a specific, uh, flash memory. Yeah. The RAM is, is better, but. Yeah. I don't know. But depend.
+
+00:23:14.120 --> 00:23:22.200
+ If we can put two chips, we can put the RAM bank with the, with the cartridge and, and run for a boot.
+
+00:23:24.040 --> 00:23:29.880
+ Depends, but. Yeah. I mean, if you wanted to use a double EEPROM, which would probably be
+
+00:23:31.240 --> 00:23:38.040
+ uh, well, either that or flash, um, you could just simply read that out of flash and put it into the,
+
+00:23:38.040 --> 00:23:40.360
+ into the SRAM. If that was on boot,
+
+00:23:42.680 --> 00:23:50.040
+ you could basically use that same five line program thing to, to initialize it, initialize the, uh, the flash. So.
+
+00:23:52.040 --> 00:23:57.480
+ And normally the flash is not necessarily changed. The operating system does not need any upgrade.
+
+00:23:58.360 --> 00:24:02.520
+ Right. Right. Right. Right. Um,
+
+00:24:04.600 --> 00:24:09.640
+ well, let's talk about it next Wednesday when hopefully Tim is back.
+
+00:24:10.920 --> 00:24:14.600
+ Um, you know, my only concern is,
+
+00:24:16.840 --> 00:24:25.560
+ is, you know, we need to solidify something in May in terms of hardware. Right. And that has to be
+
+00:24:26.520 --> 00:24:30.360
+ absolutely solid. Yes. Okay. Close the hardware on May.
+
+00:24:31.080 --> 00:24:34.280
+ Yes, exactly. Perfect. Yeah.
+
+00:24:34.280 --> 00:24:35.640
+ Just in terms of, you know,
+
+00:24:37.320 --> 00:24:41.000
+ delays getting stuff made and tested.
+
+00:24:42.520 --> 00:24:47.480
+ And then, uh, I have one more question, Gustavo, and maybe this is a Ricardo question.
+
+00:24:47.480 --> 00:24:50.680
+ How much do you know about the, uh, the PICO code?
+
+00:24:52.680 --> 00:25:00.760
+ The PICO code, uh, regarding the Ricardo explained to me is Ricardo now are working on the
+
+00:25:01.800 --> 00:25:11.240
+ CPIO modules, the ports module. And use a Python code or micro Python code as a simple,
+
+00:25:11.240 --> 00:25:18.360
+ very simple. Does not, uh, support yet the commands interpretation or, or something. That's only the,
+
+00:25:19.160 --> 00:25:26.760
+ the, the low part of the communication. He put focus on, uh, on, on that part of the PICO.
+
+00:25:27.640 --> 00:25:37.320
+ And after that, I think that Ricardo, uh, maybe think that get a, uh, consult with the,
+
+00:25:39.720 --> 00:25:47.720
+ with the team because apparently team has more experience or micro Python code as a, as a Ricardo
+
+00:25:48.440 --> 00:25:56.280
+ has. Okay. Well, the reason I was wondering is how difficult, uh, and I'll talk to Ricardo and,
+
+00:25:56.280 --> 00:26:02.600
+ and Tim about this, how difficult it would be to have the communication, the low level communication
+
+00:26:02.600 --> 00:26:12.200
+ module be swappable between a spy input versus a, uh, the parallel port input in the PICO code.
+
+00:26:12.200 --> 00:26:20.840
+ Because right now, um, uh, I can, I can set up a high speed spy interface between my FPGA and
+
+00:26:21.480 --> 00:26:27.720
+ the PICO. What I'm thinking is that at some point this, you know, there will be a daughter board that
+
+00:26:27.720 --> 00:26:35.480
+ will hold the PICO and the SD card, whatever for this video board. And so, and that, that is for the
+
+00:26:35.480 --> 00:26:42.600
+ future. I absolutely agree with both you and David that we get the video stuff taken care of first.
+
+00:26:42.600 --> 00:26:49.080
+ Uh, and I have the, I have the board ready to go out and I'm just waiting until tonight, uh, to see if
+
+00:26:49.080 --> 00:26:55.640
+ there was anything that came up that may inform a change to this board, but it doesn't sound like it
+
+00:26:55.640 --> 00:27:01.320
+ does. So just to let you know what I'm going to do for the video board, I'm going to add the SRAM.
+
+00:27:01.320 --> 00:27:09.000
+ I'm going to add the, uh, uh, this, the flash memory. That'll just kind of sit there for, for future
+
+00:27:09.000 --> 00:27:14.760
+ use, at least for these prototypes, get everything locked down for the video, and then reduce that to
+
+00:27:14.760 --> 00:27:20.600
+ practice and get it ready to go. So I can get it out to people to have them, uh, play around with it.
+
+00:27:21.800 --> 00:27:28.600
+ No, regarding the, the, your question, Ricardo mentioned only with me, but we not, uh, analyze
+
+00:27:28.600 --> 00:27:38.840
+ deeper, uh, is, um, the, the PICO has two chords. Uh, actually Ricardo are used a single chord
+
+00:27:39.880 --> 00:27:48.360
+ up to now. And the idea of Ricardo is to use a secondary chord for extra functionality. Maybe
+
+00:27:49.640 --> 00:27:56.760
+ if you have a communication now with the FPCA, it's a good, uh, use of this second chord because
+
+00:27:57.480 --> 00:28:04.200
+ it's not compromised with the communication for Timex because if the Timex works as a task in the
+
+00:28:04.200 --> 00:28:10.920
+ second chord, it will be great to communication with, with the FPCA. Oh, that's interesting. Yeah.
+
+00:28:12.280 --> 00:28:19.320
+ Yes. That's why it's interesting that you'll mention how we can interrupt with the FPCA card.
+
+00:28:20.280 --> 00:28:30.520
+ For me, the reason is to use a SPI, a high-speed SPI with a second chord on PICO. So, and, and Jeff,
+
+00:28:30.520 --> 00:28:38.600
+ to your point, you know, the code right now is written, um, you know, it, it talks directly to
+
+00:28:39.800 --> 00:28:50.520
+ the, um, the little piece of code, uh, GPIO, thank you to the GPIO, but that doesn't mean that it can't be,
+
+00:28:51.400 --> 00:29:00.520
+ you know, separated into layers, right? Where you have, um, uh, you know, a portion of code that
+
+00:29:00.520 --> 00:29:07.720
+ actually does the talking to the GPIO, but a higher level Python layer that, you know, it doesn't care
+
+00:29:07.720 --> 00:29:13.240
+ what it's talking to. It can be talking to the GPIO, or it could be talking to SPI, right? And on boot,
+
+00:29:13.800 --> 00:29:19.640
+ maybe it does a probe and see, you know, to see is anything on the SPI bus and does it get back a
+
+00:29:19.640 --> 00:29:26.360
+ certain response? And then that is, you know, that's the flag that, you know, it's connected to
+
+00:29:26.360 --> 00:29:33.400
+ your card versus being connected directly to the, to the 2068. Okay. Yeah. Yeah. It's a, you know,
+
+00:29:33.400 --> 00:29:44.040
+ it's just a layer. No, the, the, the CPIO, yes. The CPIO apparently works standalone. You set up the
+
+00:29:44.040 --> 00:29:52.040
+ functionality and power up the, the Pico and works. Uh, you have a minor interaction with the Python
+
+00:29:52.040 --> 00:30:00.600
+ layer only when receive the frames or the data need to the Python interpreter to, to the code, the message.
+
+00:30:00.600 --> 00:30:07.960
+ And also, for example, if you need, for any reason to communicate with the SPCA, for example,
+
+00:30:07.960 --> 00:30:14.840
+ if we think in the future to run CPM, this is one of the good functionality for, for AD columns.
+
+00:30:15.800 --> 00:30:22.840
+ That is great because it's high speed. It's the Pico send the, the character directly to the,
+
+00:30:23.400 --> 00:30:29.480
+ to the SPCA and send by using SPI communication. The, the, the communication,
+
+00:30:29.480 --> 00:30:36.840
+ the path communication for, for the Pico to the, to the terminal, terminal, hardware terminal is using
+
+00:30:36.840 --> 00:30:45.960
+ the SPI. That would be great because, uh, it's, it's very, very direct communication.
+
+00:30:48.280 --> 00:30:51.880
+ Yeah. It's, and then the really nice thing about the, the Pico is that,
+
+00:30:52.760 --> 00:30:57.880
+ you know, you literally just plug it into your computer and download the whole new code set.
+
+00:30:57.880 --> 00:31:10.520
+ Yep. Oh yeah. But when I say the Pico and not say the Timex, because, uh, uh, chef has all the ports,
+
+00:31:10.520 --> 00:31:16.520
+ all the decode bus, I can send directly the byte to the, to the chef. I don't need the Pico to communicate
+
+00:31:16.520 --> 00:31:23.960
+ the PCA with me. Right. But except the terminal emulation, that is very important point on CPM.
+
+00:31:25.160 --> 00:31:32.840
+ Because I send a letter or I get a letter, but I cannot put the terminal program on, on the C80
+
+00:31:33.480 --> 00:31:41.720
+ because I not have space. I cannot run space to, to put that. This is the special program to be running,
+
+00:31:41.720 --> 00:31:48.600
+ in, in, in, in the second core of the, of the Pico to terminal emulation and also send direct the
+
+00:31:48.600 --> 00:31:54.360
+ character to, to the chef FPCA in the correct address. For example, if you need to erase the
+
+00:31:54.360 --> 00:32:00.440
+ line, erase the line. If you need to erase the screen, erase the screen, but that's only inter exchange,
+
+00:32:00.440 --> 00:32:07.400
+ only the escape sequence. But the expand of this sequence is necessary to run on the Pico and also
+
+00:32:07.400 --> 00:32:15.080
+ communicate with the SPI bus, with the, with the chef board. That is maybe the architecture of the,
+
+00:32:16.280 --> 00:32:20.280
+ of the process to, to get a, a high quality terminal.
+
+00:32:20.280 --> 00:32:33.560
+ So I think we need to make sure, but I think isn't the, isn't the communication to the SD card
+
+00:32:33.560 --> 00:32:37.240
+ going to take place over SPI? Yeah. Yeah.
+
+00:32:37.240 --> 00:32:43.400
+ Only need to add a select. You need to, to add another chip select and also use the same SPI.
+
+00:32:43.400 --> 00:32:53.560
+ Yeah. Yeah. Yeah. So yeah. Only change the select. Well, there are two SPI buses in the Pico and right
+
+00:32:53.560 --> 00:33:01.960
+ now I'm, I'm using one SPI bus for the SD card and the second one for the, uh, uh, 2068 communication
+
+00:33:01.960 --> 00:33:11.880
+ channel. Okay. Oh, okay. Yeah. Right. Okay. Well, it's the beauty of, of software, Jeff, of course,
+
+00:33:11.880 --> 00:33:15.960
+ is, you know, you can fix it later and make it, make it better, better, better later.
+
+00:33:17.880 --> 00:33:24.120
+ I, I have a bunch of software engineers and a medical device company that would, uh, be breaking
+
+00:33:24.120 --> 00:33:31.720
+ out the pitchforks and the torches right now. I've seen those, I've seen those poor schlubs.
+
+00:33:32.440 --> 00:33:38.680
+ Be handed some really nasty requirements from marketing. Yeah. Oh, which is, which is why I
+
+00:33:38.680 --> 00:33:47.480
+ tend to think that marketers are, if not exactly slime mold, they're step below. So, well, I'll tell you,
+
+00:33:47.480 --> 00:33:57.960
+ Jeff, uh, uh, the company I work for has, you know, has sales folks who, you know, sell a client on a
+
+00:33:57.960 --> 00:34:06.200
+ solution and they are not, the sales folks are not, uh, you know, they're not software engineers.
+
+00:34:06.200 --> 00:34:10.040
+ They're not data. They're nothing right there. I mean, they're not nothing, but they're, they're,
+
+00:34:10.040 --> 00:34:18.200
+ they're largely sales folks. Right. And they go and look at a website and try to ascertain,
+
+00:34:19.240 --> 00:34:26.280
+ uh, you know, a level of effort, how much work is going to be needed to make a new thing from it.
+
+00:34:27.720 --> 00:34:36.120
+ And, um, um, the vast majority of contracts require change orders.
+
+00:34:37.240 --> 00:34:43.560
+ Oh, you know, that's like, okay. So, uh, the guy who sold you this,
+
+00:34:44.200 --> 00:34:48.440
+ did not really understand what he was looking at and there's a lot more work.
+
+00:34:51.480 --> 00:34:55.640
+ Yeah. I had a very good friend when I was just starting out in engineering, he told me,
+
+00:34:56.520 --> 00:35:02.120
+ take your estimate, double it round up to the next unit. Yeah. So if you think it'll take two days,
+
+00:35:02.120 --> 00:35:08.760
+ it'll probably take two weeks or four weeks. Yeah. Yeah. It just does. You know, it just takes that.
+
+00:35:08.760 --> 00:35:18.840
+ Well, and that's, that's one reason why I have a lot of sympathy for software developers developing
+
+00:35:18.840 --> 00:35:23.640
+ hardware. I can say, look, it's going to take this amount of money and you're going to have
+
+00:35:23.640 --> 00:35:30.200
+ hardware. You want to make a change to exit. Then you get with software. Someone says, ah,
+
+00:35:30.200 --> 00:35:43.160
+ it's just a little change and it detonates. Totally agree. Totally agree. That's correct.
+
+00:35:43.800 --> 00:35:50.120
+ I mean, I, I, I rag on, on software developers and frankly, they deserve it, but still their life is
+
+00:35:50.120 --> 00:35:58.920
+ a lot harder than hardware guys. Yes. Correct. Uh, David, I have a question. You receive any update,
+
+00:35:58.920 --> 00:36:08.680
+ uh, on the Pico static page. Oh, oh yeah. So what I was, what I would like to do is, um,
+
+00:36:09.320 --> 00:36:15.320
+ I need to figure out how this is done. And, and for me to say, this is, is kind of ironic because it's,
+
+00:36:15.320 --> 00:36:22.360
+ you know, my, this, I don't do this, but in theory, I should know how you'd make one of those
+
+00:36:23.160 --> 00:36:28.760
+ little animated things. That's like a video, but not a full video on a, on a webpage. Uh,
+
+00:36:28.760 --> 00:36:31.560
+ so what I want to do is, um,
+
+00:36:35.480 --> 00:36:36.920
+ do a little, uh, demo
+
+00:36:39.320 --> 00:36:49.640
+ that shows, um, it includes, you know, your protocol commands, the load TPI, um, you know,
+
+00:36:49.640 --> 00:36:54.200
+ so you're setting that, that it's going to load from the, the, the Pico. Right. And then the actual
+
+00:36:54.200 --> 00:37:00.760
+ load itself. And then, you know, maybe the same thing in terms of a save and then put that up as a
+
+00:37:00.760 --> 00:37:08.440
+ little video loop on the page. Uh, so people get, you know, more of an idea also, um,
+
+00:37:09.880 --> 00:37:18.200
+ start fleshing out, uh, you know, the specs for folks and, you know, we're, we're, we're sort of
+
+00:37:18.200 --> 00:37:27.000
+ in a, in a tease them and, uh, you know, build their interest phase. Right. So release a little bit
+
+00:37:27.000 --> 00:37:37.560
+ of information at a time. No, maybe it's important. Another part that we'd not mention on, on, on the
+
+00:37:37.560 --> 00:37:46.360
+ timeframe is, uh, the manual. Yeah. That is important time. We need to, to put on the manual. And what are
+
+00:37:46.360 --> 00:37:56.840
+ you thinking to get the manual in the same size? Maybe that the Timex 2068. Oh, like, uh,
+
+00:37:56.840 --> 00:38:04.600
+ like, um, half letter, half letter, roughly. I think it's, oh, somewhere I have, I have it,
+
+00:38:04.600 --> 00:38:12.360
+ but it's not, I can't put my hand on it. Um, well, you know, my guess is that we're going to come in
+
+00:38:12.360 --> 00:38:19.560
+ at depending upon, you know, like the number of illustrations, right? Yeah. Um, we could probably
+
+00:38:19.560 --> 00:38:32.200
+ make it in the range of, of, um, it's gotta be a multiple of four, 16 to 32 pages, you know,
+
+00:38:32.200 --> 00:38:41.640
+ depending upon how many like screen captures and stuff that you put in. Um, and at that size,
+
+00:38:42.200 --> 00:38:49.960
+ it makes sense to have it saddle stitched, you know, fold and it's in two staples. Right. Right. Yeah.
+
+00:38:49.960 --> 00:39:02.040
+ Versus, um, um, like FDD manual. Versus a coil binding. Right. Like the, no, no. FDD manual has the structure
+
+00:39:02.040 --> 00:39:13.480
+ that you, you mentioned. The saddle stitching. Yeah. Yeah. Okay. Um, so I think may is a good time
+
+00:39:14.440 --> 00:39:28.840
+ to solidify that content. Uh, and I can find multiple places online to have, have it produced,
+
+00:39:29.720 --> 00:39:34.120
+ you know, and yes, but, but actually we need to close the, the, the hardware, the hardware,
+
+00:39:34.120 --> 00:39:40.680
+ the software in order to modify any, any minor changes of the commands. Okay. For example,
+
+00:39:41.320 --> 00:39:48.280
+ uh, uh, uh, at the manual, the last version I, I share with, with the group is the English version.
+
+00:39:48.280 --> 00:39:55.560
+ And also, uh, on this version, for example, you have a save command for the directory. Like a put,
+
+00:39:55.560 --> 00:40:04.040
+ no, no load command. Sorry. Yeah. Yes. To get the information, each directory entry is in each,
+
+00:40:05.480 --> 00:40:10.520
+ is loaded in, in a matrix matrix. Yes. At the end.
+
+00:40:11.160 --> 00:40:17.000
+ If you see the description of the command, for example, in, in this way, you put load, blah, blah,
+
+00:40:17.000 --> 00:40:26.760
+ blah. Uh, and also there, and the directory is loaded in, in, in, in matrix. Okay. Why I put on the
+
+00:40:26.760 --> 00:40:35.080
+ matrix? Because if you has a program basic, you can use the information in variables as a name,
+
+00:40:35.800 --> 00:40:40.840
+ the length or specific parameters. Okay. Yeah. You can write a menu in program, for instance.
+
+00:40:41.800 --> 00:40:49.720
+ Yeah. And also this is the load of the directory. For example, if you put save, you know, can create
+
+00:40:49.720 --> 00:40:56.280
+ the directory on, on the SD, the same command, the same version of the command, but if using save,
+
+00:40:57.320 --> 00:41:06.600
+ put the information on the screen. Oh. That's why when you type save, save then directory,
+
+00:41:07.800 --> 00:41:14.360
+ after that, send the block. And also on the return, when the Pico responds to me,
+
+00:41:14.920 --> 00:41:25.320
+ okay. Respond, okay. Plus the done, done the screen, uh, command. That's why you can print the, the
+
+00:41:25.320 --> 00:41:33.480
+ directory on the, on the time access screen. Mm. Mm. Mm. It really integrated. Really. This is a
+
+00:41:34.520 --> 00:41:39.880
+ very good system. Better than the drive. Yeah. Yeah. I don't know how time makes,
+
+00:41:39.880 --> 00:41:43.640
+ expend three years with the tons of engineers to do that.
+
+00:41:46.920 --> 00:41:53.400
+ Yeah. Um, but yeah, I mean, the turnaround time in terms of getting
+
+00:41:55.320 --> 00:42:01.720
+ a print run, especially of something that's about 16 pages and, you know, half letter size
+
+00:42:03.800 --> 00:42:11.560
+ is usually pretty quick. Actually, actually I could probably have it done
+
+00:42:12.280 --> 00:42:16.840
+ at the office max near me. Yeah. Because that's the thing that they do.
+
+00:42:18.120 --> 00:42:23.480
+ Sorry. Yeah. And also we can bring the copy on, on, on the lesser printer for,
+
+00:42:24.600 --> 00:42:32.680
+ or home or to the, to see what, who is the manual. You know what I should, I should set up my 2040 and we
+
+00:42:32.680 --> 00:42:38.520
+ should, we should, we should print the 2040 version. Here's your, here's your mile long strip of
+
+00:42:39.160 --> 00:42:46.280
+ your entire roll of paper. That'd be great. A scroll and yeah. Mm. Mm. Mm. Oh, in a row.
+
+00:42:46.280 --> 00:42:49.160
+ Scrolling. We can send the, the manual in a row.
+
+00:42:53.240 --> 00:43:09.160
+ Like a wax cylinder. Yes. Okay. Uh, chef question. Yes. For you. Uh, when you put the, the, the machine,
+
+00:43:09.800 --> 00:43:15.960
+ not the machine, the, the, when do you start the machine, are you using the bank enabled signal for,
+
+00:43:16.520 --> 00:43:26.680
+ for any specific functionality of your car? Presently. No. No. Uh, because basically, uh,
+
+00:43:26.680 --> 00:43:36.760
+ the card is only a video. Um, uh, it's only a video board with, uh, IO port access. However,
+
+00:43:37.000 --> 00:43:47.160
+ if I then move it over to also allow the, uh, uh, uh, the Pico interface, then it will need to use the
+
+00:43:47.160 --> 00:43:55.880
+ bank enable. Yeah. And at that point, um, at that point I will probably, uh, that will preclude the use
+
+00:43:55.880 --> 00:44:05.560
+ of an expanded video board, one with the Pico and, uh, the, uh, Pico board that you guys are building.
+
+00:44:06.520 --> 00:44:13.560
+ So, uh, you'd either have my board with a Pico and you're done, or you'd have to have, uh, this board
+
+00:44:13.560 --> 00:44:21.320
+ and the Pico board that you guys are building. Yeah. Yeah. No, because I think this, for example,
+
+00:44:22.200 --> 00:44:28.920
+ what happens if, for example, in my machine, I decide, replace the internal ROMs,
+
+00:44:29.800 --> 00:44:37.000
+ change the ROM and also the home ROM for the, another ROMs with the patch for these versions
+
+00:44:37.000 --> 00:44:48.520
+ directly. Put in the two sockets that the Timex has on the board. Okay. And plug the, the Pico interface on
+
+00:44:48.520 --> 00:44:58.440
+ back and the, the, the, the FPCA for R2 or the FPCA with the Pico, right? It's the same. Physically
+
+00:44:59.720 --> 00:45:07.720
+ is the same. Uh, in this case, I don't need to use the bank enable because the ROM are inside the
+
+00:45:07.720 --> 00:45:12.920
+ machines. I don't need to replace nothing externally.
+
+00:45:12.920 --> 00:45:22.440
+ You mean if you replace the, the chips internally? Yeah. For example, in my case, for example,
+
+00:45:22.440 --> 00:45:29.800
+ yeah, I simplify the, the, the hardware. I don't need to, to move with the bank enable signal and works
+
+00:45:29.800 --> 00:45:39.480
+ fine because maybe it's another option for that. The Pico, the, the people decide, okay, maybe I put the
+
+00:45:39.480 --> 00:45:47.240
+ patches on the ROM and also get the, a patched ROM and also the Pico interface too. Maybe we can modify
+
+00:45:47.240 --> 00:45:56.360
+ maybe like a list you sent to me, the ROM patches. Remember? We can create the ROM with those patches
+
+00:45:57.480 --> 00:46:04.040
+ and also the Pico interface too. Okay. One question for you, Gustavo. Do you use the, uh,
+
+00:46:04.760 --> 00:46:10.200
+ do you use the interface one style method of switching where you intercept restart eight
+
+00:46:10.760 --> 00:46:18.440
+ and then switch in any ROMs or just, uh, does your code only reside in X-ROM and that's it?
+
+00:46:19.160 --> 00:46:29.480
+ Yes. Correct. I use only the, all the coding on the X-ROM and jump to my address directly from the home. That's why I have a many,
+
+00:46:30.040 --> 00:46:36.200
+ many bytes modified on the, on the home and also the rest on the, on the X-ROM.
+
+00:46:37.720 --> 00:46:43.720
+ Well, okay. So here's, um, and this is, this is one reason why we'll need to talk about this,
+
+00:46:44.200 --> 00:46:47.880
+ this expanded video board, uh, project.
+
+00:46:49.320 --> 00:46:55.160
+ What I've done in the past is that I have, I've done a couple of different things, but what I've done
+
+00:46:55.720 --> 00:47:04.840
+ is I've dedicated part of the SRAM to map in, uh, automatically to map in X-ROM or in this case,
+
+00:47:04.840 --> 00:47:13.400
+ main, main home ROM so that I can, you can, you can say, load a, uh, a spectrum, a ROM into the SRAM,
+
+00:47:13.400 --> 00:47:20.840
+ restart the machine by jumping to location zero. And now you have a spectrum. So I, what I'm saying is
+
+00:47:20.840 --> 00:47:31.080
+ that you, if you replace the, if you replace the X-ROM in the Timex with, uh, your X-ROM,
+
+00:47:32.120 --> 00:47:41.080
+ the FPGA board can be programmed to ignore that, uh, ignore, uh, uh, using the, its own X-ROM,
+
+00:47:41.080 --> 00:47:44.280
+ if you will. But that's something we'll have to look at.
+
+00:47:46.120 --> 00:47:56.120
+ No, in my case, for example, the only, only system that used the restart A to switch the ROM is my FDD system.
+
+00:47:57.080 --> 00:48:04.360
+ Because the FDD system use the, the error trapping method to switch the, the ROM,
+
+00:48:04.360 --> 00:48:10.600
+ like an interface one to the micro drive. And the FDD from Timex use the same method.
+
+00:48:10.600 --> 00:48:12.040
+ And Div MMC does.
+
+00:48:12.040 --> 00:48:16.680
+ So does the Oligar and Div MMC.
+
+00:48:17.240 --> 00:48:18.920
+ Larkin and the Div MMC, yep.
+
+00:48:20.200 --> 00:48:28.520
+ But I, honestly, I like your hack of doing it this way because it makes a whole lot more sense. Um,
+
+00:48:29.960 --> 00:48:37.160
+ it, I, I've examined the code in the interface one in the Div MMC and it works, but it's,
+
+00:48:37.800 --> 00:48:41.720
+ it relies on some interesting timing.
+
+00:48:43.480 --> 00:48:53.240
+ No, it's interesting to, as a hardware piece, but, uh, for the solution, in my case, uh, I changed the ROMs
+
+00:48:53.240 --> 00:49:01.000
+ with the Shams between home and, and X-ROM and that's it. It's very simple. Use the same port controller.
+
+00:49:01.640 --> 00:49:09.000
+ And if not interact with any external hardware, it's very simple and compatible with the rest of the
+
+00:49:09.000 --> 00:49:14.600
+ world. That is the reason because I decided to use this, this method.
+
+00:49:15.160 --> 00:49:21.080
+ Well, uh, what I will say, uh, in answer to your question, Gustavo, is that this can be done one of
+
+00:49:21.080 --> 00:49:27.640
+ two ways. Uh, the video card can just simply, uh, override all of the ROMs that are in the machine.
+
+00:49:27.640 --> 00:49:34.520
+ Even if you upgrade the X-ROM and the home ROM, I mean, the same stuff can be loaded into the video
+
+00:49:34.520 --> 00:49:44.280
+ cards, SRAM, and then it just does its thing and leaves all the, all the ROMs alone or the, or the, uh,
+
+00:49:44.280 --> 00:49:53.880
+ system or the FPGA can be programmed so that, uh, it does not map out the, uh, the Timex ROMs.
+
+00:49:53.880 --> 00:49:55.240
+ So I'll have to think about that.
+
+00:49:55.240 --> 00:50:02.520
+ SRAM: No, I, I would, I prefer if not switch the Timex ROM, but, or maybe put on a jumper or a
+
+00:50:02.520 --> 00:50:06.280
+ possibility to do or not to do this possibility.
+
+00:50:06.280 --> 00:50:06.920
+ SRAM: Yeah.
+
+00:50:06.920 --> 00:50:15.240
+ SRAM: Because, yeah, because I don't know, but maybe exists any hardware that interact or, or you can
+
+00:50:15.240 --> 00:50:21.640
+ have a conflict. And also, okay, with this specific hardware, you can disable the ROM replacement and
+
+00:50:21.640 --> 00:50:28.280
+ that's it. Move the jumper one for the E position to the B position and you not, not change nothing.
+
+00:50:28.280 --> 00:50:29.080
+ SRAM: Okay.
+
+00:50:29.080 --> 00:50:35.560
+ SRAM: Maybe I prefer to, to put a setup as a, for example, the Pico interface, for example,
+
+00:50:35.560 --> 00:50:42.360
+ in my case, for example, I decide, okay, I would like to use only input, input, output port mapping.
+
+00:50:42.360 --> 00:50:47.640
+ And that's it. Only exchange data. Use the SD card and nothing. Okay.
+
+00:50:47.640 --> 00:50:52.920
+ SRAM: Okay. Not bank enabled. Not any, any strange signal.
+
+00:50:52.920 --> 00:50:54.280
+ SRAM: Okay.
+
+00:50:54.280 --> 00:50:58.280
+ SRAM: Maybe it's the full compatibility mode. Maybe. Okay.
+
+00:50:58.280 --> 00:50:59.160
+ SRAM: Okay.
+
+00:50:59.160 --> 00:51:07.960
+ SRAM: Because if you put a, a single port, not a mirror addresses on, on, on the port mapping space,
+
+00:51:07.960 --> 00:51:17.400
+ and it works. For me, it's safe. Especially because we cannot handle or, or see all the devices,
+
+00:51:18.200 --> 00:51:24.360
+ as in the Timex or Spectrum world. I don't know.
+
+00:51:24.360 --> 00:51:27.080
+ SRAM: Well, we don't need to per se.
+
+00:51:27.080 --> 00:51:33.960
+ SRAM: Yeah. Well, here's a question for you guys then. There are two ways of dealing with this. One
+
+00:51:33.960 --> 00:51:43.480
+ is to put a set of jumpers on the board. The other way is to have an IO port dedicated in the FPGA to
+
+00:51:44.200 --> 00:51:50.920
+ configuring this. Now you'd have to run an out command, um, in order to configure the, uh,
+
+00:51:57.720 --> 00:51:58.760
+ yeah, the mode.
+
+00:51:58.760 --> 00:52:02.040
+ SRAM: Well, I'll tell you what, just scratch all of that.
+
+00:52:04.760 --> 00:52:10.040
+ SRAM: If you guys don't care. If, uh, if the FPGA, uh,
+
+00:52:12.040 --> 00:52:17.240
+ pirates, the system on boot, I can actually store configuration in the flash.
+
+00:52:19.320 --> 00:52:19.320
+ SRAM: Hmm.
+
+00:52:19.320 --> 00:52:24.920
+ SRAM: Basically, when you buy the board, it comes, it comes as a board that doesn't.
+
+00:52:26.200 --> 00:52:32.280
+ SRAM: That that's only, only a video board. It's pretty much transparent to everything else. And you
+
+00:52:32.280 --> 00:52:39.000
+ could run a program that would set up a, uh, um, that would allow you to set up a configuration in
+
+00:52:39.000 --> 00:52:47.480
+ the flash. Then when you reboot the system, the FPGA grabs it, it runs a little Z80 program, um,
+
+00:52:48.360 --> 00:52:52.040
+ that allows it to look at the configuration, set up the FPGA and go,
+
+00:52:53.560 --> 00:52:58.600
+ okay, nevermind. So I'm designing on the fly here, which is never a good idea.
+
+00:52:58.600 --> 00:53:05.240
+ SRAM: We did that today in a meeting, so it's a meeting with a client like, no, we shouldn't
+
+00:53:05.240 --> 00:53:07.400
+ be doing this. SRAM:
+
+00:53:07.400 --> 00:53:13.000
+ So at any rate, Gustavo, the short answer is there are a number of ways of dealing with your,
+
+00:53:13.000 --> 00:53:17.080
+ with your concern that, uh, would be fairly straightforward.
+
+00:53:17.080 --> 00:53:21.240
+ SRAM: Okay. Perfect.
+
+00:53:22.600 --> 00:53:29.320
+ SRAM: No, for me it's okay. It's a good decision. And, and also if you are agree, perfect, because it's not my own
+
+00:53:29.320 --> 00:53:40.440
+ decision only. SRAM: Well, I like your, your idea of trying to have a minimalist configuration that does,
+
+00:53:41.000 --> 00:53:47.240
+ that interferes as, as little as possible. The one advantage to the 2068, it's just not a lot of hardware
+
+00:53:47.880 --> 00:53:54.520
+ adapters out there for it. So at least not without a twister board. Yeah. And that's what we're
+
+00:53:54.520 --> 00:53:58.600
+ trying to get away from. SRAM: Yeah. No, for example, I would like, for example, to,
+
+00:53:59.640 --> 00:54:08.680
+ to have a specific expansion board for the back panel. For example, one of the, of the main errors
+
+00:54:09.320 --> 00:54:20.760
+ is, uh, the, the low cost peripheral, use the IORQ signal plus any address. Okay. And that's it. Use this
+
+00:54:20.760 --> 00:54:32.920
+ signal for a chip select. It's important to add these two lines, the M1 signal, because the interrupt request
+
+00:54:33.720 --> 00:54:41.480
+ is important because it's the intact signal for the CID to determine at the peripheral, any specific
+
+00:54:41.480 --> 00:54:50.680
+ peripheral that the interrupt occur. And also you can need to add for each IORQ peripheral, the M1 signal.
+
+00:54:51.320 --> 00:54:58.200
+ And for any reason, the low cost peripheral does not use this signal in the equation. Okay.
+
+00:54:59.160 --> 00:55:07.320
+ SRAM: Okay. One of my idea was, for example, add the M1 signal and also put on the expansion back
+
+00:55:08.520 --> 00:55:21.000
+ ports, the IORQ plus M1 signal. That's not just clear and IORQ, but the combination of those signals.
+
+00:55:21.000 --> 00:55:29.880
+ SRAM: Okay. Okay. In order to, to put in, in the wrong, in the correct way, the peripheral that you plug,
+
+00:55:29.880 --> 00:55:39.160
+ for example, the printer or modems or any another specific peripheral, existing peripheral. Okay.
+
+00:55:39.160 --> 00:55:40.360
+ SRAM: Okay.
+
+00:55:40.360 --> 00:55:49.080
+ SRAM: As for example, you have the A7R and A7 address on the backside. The A7R
+
+00:55:49.960 --> 00:56:01.240
+ is for the A7 address plus refresh. And also you have A7 line separately. You have this ping with two
+
+00:56:01.240 --> 00:56:11.640
+ functionality. In the same way, use an special IORQ and replace on the back part, the IORQ plus M1.
+
+00:56:11.640 --> 00:56:18.040
+ SRAM: And this is to support smarter peripherals?
+
+00:56:18.040 --> 00:56:29.000
+ SRAM: You know, to use any peripheral existing peripheral, but just only, for example, I last, last week, I ordered a C80
+
+00:56:29.720 --> 00:56:37.480
+ DMA. And I will create a board to put on the backside and work with the DMA.
+
+00:56:37.480 --> 00:56:38.680
+ SRAM: Okay.
+
+00:56:38.680 --> 00:56:47.320
+ SRAM: Yeah. And this specific chip use, for example, the bus come in, the DMA handle all the signals.
+
+00:56:48.040 --> 00:56:55.320
+ SRAM: Including MLQ, IORQ, read, write, and also put the CPU in three state and handle all the signals.
+
+00:56:55.320 --> 00:56:55.880
+ SRAM: Mm-hmm.
+
+00:56:55.880 --> 00:57:04.120
+ SRAM: In this way, I need to use, for example, the direction pin for the 245,
+
+00:57:06.040 --> 00:57:12.520
+ the LS245 on the Timex. You need to change the direction because normally the control signals
+
+00:57:13.160 --> 00:57:23.400
+ are out for the machine is not possible to in the machine. I buy this chip to put in a small board
+
+00:57:24.120 --> 00:57:32.360
+ and see what happens. How I can handle the, yes, the signal inside the machine externally.
+
+00:57:36.840 --> 00:57:42.200
+ SRAM: If it works, yeah. We have no more possibility to do that.
+
+00:57:42.200 --> 00:57:49.240
+ SRAM: Gustavo has, or actually, David, do you know, has anyone been able to successfully use DMA
+
+00:57:49.240 --> 00:57:54.760
+ on the 2068? Because what I don't know is how the DRAMs would be refreshed.
+
+00:57:54.760 --> 00:57:56.840
+ SRAM: The internal?
+
+00:57:56.840 --> 00:57:56.840
+ SRAM: Yeah, the internal.
+
+00:57:56.840 --> 00:57:59.560
+ SRAM: Normally, for example, let me explain to you. If you move a big block of the memory,
+
+00:57:59.560 --> 00:58:12.120
+ for example, for one direction to another, you will have a refresh, indirect refresh because
+
+00:58:12.120 --> 00:58:16.280
+ you have an access at the sequential address in the block.
+
+00:58:16.280 --> 00:58:23.720
+ SRAM: Mm-hmm. True, but my background always assumes absolute worst case. So,
+
+00:58:23.720 --> 00:58:31.880
+ I suppose if you move 256 bytes or more, you can guarantee a refresh.
+
+00:58:31.880 --> 00:58:43.160
+ SRAM: Yes, but if you move less 256 bytes, you warranty the refresh because the time that the DMA
+
+00:58:43.160 --> 00:58:52.680
+ moved this block is, for example, each read and write memory is in three clocks for the DMA.
+
+00:58:52.680 --> 00:59:04.680
+ SRAM: Mm-hmm. And the CPU, if you need to load the address, you expand around 7 or 11,
+
+00:59:04.680 --> 00:59:06.520
+ depending on the instruction that you're using.
+
+00:59:06.520 --> 00:59:06.840
+ SRAM: Yeah.
+
+00:59:06.840 --> 00:59:14.680
+ SRAM: If you use HL, it's the most faster and also the accumulator. If not, you use 10 clocks.
+
+00:59:15.240 --> 00:59:19.000
+ SRAM: Mm-hmm. And also, in the middle of these 10 blocks, you don't have a refresh.
+
+00:59:20.040 --> 00:59:39.880
+ SRAM: Mm-hmm. It's not important with the DMA, with the static, sorry, with the dynamic RAM.
+
+00:59:39.880 --> 00:59:46.760
+ SRAM: Hmm. Yeah, I don't...
+
+00:59:46.760 --> 00:59:58.760
+ SRAM: I don't know of anything that Interfit used the Z80's DMA chip with the 2068 or the Spectrum.
+
+00:59:58.760 --> 01:00:00.760
+ SRAM: Um...
+
+01:00:00.760 --> 01:00:02.760
+ SRAM: And...
+
+01:00:02.760 --> 01:00:04.760
+ SRAM: You know...
+
+01:00:04.760 --> 01:00:06.760
+ SRAM: I don't know how this part...
+
+01:00:06.760 --> 01:00:12.760
+ SRAM: I've told you guys this before about how I got all this stuff that belonged to this guy named Eric Johnson.
+
+01:00:12.760 --> 01:00:22.760
+ SRAM: And some of it came from Middlebury, you know, from engineering labs there.
+
+01:00:22.760 --> 01:00:28.760
+ SRAM: And some of the stuff was just drawers and drawers of chips.
+
+01:00:28.760 --> 01:00:34.760
+ SRAM: And one of the interesting chips that was in there was a TI...
+
+01:00:34.760 --> 01:00:44.760
+ SRAM: I think it was a DMA chip. I'm trying to remember the part number. It's like a 4500 or something, and it was a chip that went nowhere.
+
+01:00:44.760 --> 01:00:56.760
+ SRAM: And I don't know if, you know, if that was something that the folks, you know, at Timex had purchased in order to play with, or if it was something that Eric had something had to play with.
+
+01:00:56.760 --> 01:01:08.760
+ SRAM: Because if it was a Timex, then that leads to some interesting avenues about what they intended to do with it.
+
+01:01:08.760 --> 01:01:20.760
+ SRAM: No, the idea is I put the C80 DMA is only to see if the Timex support handled the bus externally. That is the idea of this test.
+
+01:01:20.760 --> 01:01:30.760
+ SRAM: Is this possible? I can replace the DMA for another microprocessor or another hardware.
+
+01:01:30.760 --> 01:01:35.760
+ SRAM: For example, that Chef has a PFPGA.
+
+01:01:35.760 --> 01:01:36.760
+ SRAM: Yeah.
+
+01:01:36.760 --> 01:01:42.760
+ SRAM: You can gain access for the machine outside, if you decide.
+
+01:01:42.760 --> 01:01:45.760
+ SRAM: But wasn't...
+
+01:01:45.760 --> 01:01:50.760
+ SRAM:
+
+01:01:50.760 --> 01:01:57.760
+ SRAM: You know, I don't know that much about the Zilog DMA chip, but
+
+01:01:57.760 --> 01:01:58.760
+ SRAM:
+
+01:01:58.760 --> 01:02:14.760
+ what little I did read was that, you know, one of its feature features, of course, was that, you know, you could set it off to do some memory related task, like moving a chunk of memory from, you know, point A to point B, right?
+
+01:02:14.760 --> 01:02:24.760
+ SRAM: And it would go take care of that and the Zilog DMA could, you know, go do its own thing in the, you know, while the DMA chip was doing that.
+
+01:02:24.760 --> 01:02:43.760
+ SRAM: I create the systems in the past with three or four DMA on the board using the C80 with the dynamic RAM, any special hardware for refresh, works without lose the refresh on the memory.
+
+01:02:43.760 --> 01:02:49.540
+ what did those four what were you doing with those what was on the other side of the dma was it like
+
+01:02:49.540 --> 01:02:57.860
+ how much memory did you have no half megabyte okay so was that part of it was that one of the
+
+01:02:57.860 --> 01:03:06.080
+ things that the dma could do for you was give you a bigger address space correct okay and also the dma
+
+01:03:06.080 --> 01:03:14.280
+ in this case for example for timex one of the use maybe could be if i set set up properly the dma
+
+01:03:14.280 --> 01:03:23.760
+ resistors i can for example get for an for an input output port the data and put in a pointer in the
+
+01:03:23.760 --> 01:03:32.580
+ memory and after read or write the block the dma interrupt the cpu and then go to the routine to
+
+01:03:32.580 --> 01:03:40.660
+ process the block okay that is the the reason with the dma exchange data between peripheral or
+
+01:03:40.660 --> 01:03:47.200
+ peripheral to memory memory to memory or io to io okay without the cpu intern in intervention
+
+01:03:47.200 --> 01:03:54.460
+ doing yeah okay okay that makes sense that is a good part and also do faster because use three
+
+01:03:54.460 --> 01:04:07.400
+ cycles per read or per write very fast it's a support chamber yeah okay okay well if one can believe
+
+01:04:07.400 --> 01:04:13.740
+ the schematic gustavo um if you use the bus request bus to acknowledge you should you should be able to
+
+01:04:13.740 --> 01:04:24.760
+ switch the switch most of the control lines around yes when for example i put the bus request signal down
+
+01:04:24.760 --> 01:04:36.780
+ go down at the end of the last cycle of the machine the cpu test this line if it's down it's zero
+
+01:04:36.780 --> 01:04:50.020
+ uh the next uh instruction does not the occur for the c80 the c80 stop the execution and the next m1 cycle
+
+01:04:50.020 --> 01:04:59.940
+ does not uh do for for the cpu yeah and on the schematic of the 2068 it shows that uh u15 direction
+
+01:04:59.940 --> 01:05:07.900
+ depends on bus acknowledge so uh right it it should switch it should switch your upper address and your
+
+01:05:07.900 --> 01:05:16.980
+ uh memory control lines as you memory and io as you want it correct the only need to add a resistors
+
+01:05:16.980 --> 01:05:23.040
+ pull up in the address line and data lines that not has internally
+
+01:05:23.040 --> 01:05:33.880
+ yes important because for example the mrq iorq read write you need to pull up yeah for the for the
+
+01:05:33.880 --> 01:05:42.280
+ outside the machine to avoid any write or any read in the memory that's not the side for the external
+
+01:05:42.280 --> 01:05:50.520
+ periphery oh come on you only live once uh gustavo leave them out see what happens yeah yes correct
+
+01:05:50.520 --> 01:05:59.080
+ yeah that is the idea sometimes during this year i do that i see what's happening it works or not works
+
+01:05:59.640 --> 01:06:08.680
+ okay it's simple i don't need to count any any clocks or register or something it's very very easy to see
+
+01:06:08.680 --> 01:06:19.960
+ if works or not works yeah what could go wrong right no no maybe it should be transparent to the machine
+
+01:06:21.480 --> 01:06:26.520
+ the first step maybe is a copy a screen i put the screen in the memory and then copy the memory to
+
+01:06:26.520 --> 01:06:35.720
+ the screen and it works great um yeah you have to be careful about copying to the screen because um
+
+01:06:38.680 --> 01:06:46.120
+ because you have to uh deal with contention uh no because the clock is stopped i don't know yeah
+
+01:06:46.120 --> 01:06:57.080
+ the dba when the clocks stop it what happened oh because normally the scld stops the it controls the
+
+01:06:57.080 --> 01:07:06.760
+ clock to the z80 and when it when the scld needs to do its thing it just stops yeah but but the scld monitors
+
+01:07:06.760 --> 01:07:12.840
+ several of the bus signals yeah so that it can gracefully stop the z80 because you you don't want
+
+01:07:12.840 --> 01:07:20.680
+ to stop it in the middle of writing writing to memory or something right no it passes stop the clock and
+
+01:07:20.680 --> 01:07:27.800
+ that's it you've frozen the state um what i don't know is whether or not that's an appropriate thing
+
+01:07:27.800 --> 01:07:39.080
+ to do with the dma chip probably well just to just to say well like i said the the uh scld looks at
+
+01:07:39.080 --> 01:07:46.600
+ things like memory request io request read and write and it doesn't just stop the z80 it has to wait
+
+01:07:46.600 --> 01:07:54.120
+ for it to gracefully reach a point for instance if it's if it's fetching an instruction um it needs to
+
+01:07:54.920 --> 01:08:01.320
+ be able to stop the fetch and it can do that by stopping the clock but it also needs to ensure that
+
+01:08:01.320 --> 01:08:08.680
+ when it picks up again that the right address has been put onto the the uh memory and and other things so
+
+01:08:08.680 --> 01:08:17.560
+ yeah no maybe it works i need to maybe i don't know if what happened if you use three cycles
+
+01:08:18.600 --> 01:08:26.360
+ to copy the memory because i need to use the same timing that the c80 has maybe to avoid conflict
+
+01:08:26.920 --> 01:08:36.840
+ because i don't know if the dma can move bytes in less two cycles maybe is the less or the highest speed
+
+01:08:36.840 --> 01:08:44.440
+ it's more faster than the cpu if you programming in this way yeah and then you have to be careful
+
+01:08:45.240 --> 01:08:49.800
+ that you don't you don't uh run faster than the memory can handle but yeah
+
+01:08:51.800 --> 01:09:05.000
+ no yeah correct and another issue ah you test the clocks outside the machine because the cpu clocks
+
+01:09:07.880 --> 01:09:16.760
+ is come out for the scld chips and the bus clock i don't know is the same exactly clock maybe i don't
+
+01:09:16.760 --> 01:09:26.920
+ know it's in negate negate this or invert the cpu clock or is a stop it too i don't remember that oh
+
+01:09:26.920 --> 01:09:39.320
+ good question is the the the expansion bus is free and and also if maybe not free and is negate or
+
+01:09:39.320 --> 01:09:51.800
+ invert the the cpu and that's it yeah as i remember yeah phase is it says not phase yeah but i don't
+
+01:09:51.800 --> 01:10:01.960
+ know oh and that comes directly from the scld yeah no the c80 the clock is come out from the scld and
+
+01:10:01.960 --> 01:10:06.840
+ the external clock is also use another pin for the scld
+
+01:10:09.160 --> 01:10:17.240
+ right and i yeah i don't know uh that's something i looked at back when i still had hair so i don't
+
+01:10:17.240 --> 01:10:27.560
+ remember no when i put the scope and maybe i go to my lab and see what happened i put the two scopes
+
+01:10:27.560 --> 01:10:38.440
+ channels on on both clock and see the same relationship yeah yeah it'd be interesting yeah it would be uh in my fpga i
+
+01:10:38.440 --> 01:10:48.520
+ i actually synchronize all of my all of the z80 signals with the with the z80 clock uh and my 100 megahertz
+
+01:10:48.520 --> 01:10:55.800
+ local clock so to keep the clock domain synchronized and prevent any metastability
+
+01:10:56.520 --> 01:11:08.280
+ oh okay no and and also my project for this year is try to to get how many clocks or specifically
+
+01:11:08.280 --> 01:11:16.360
+ specific clocks you have for example for video timing between the the interrupt signal start the
+
+01:11:16.360 --> 01:11:26.360
+ the pulse and stop the pulse maybe it's 32 clocks i assume because it's necessary it's necessary 32 clocks
+
+01:11:26.360 --> 01:11:38.120
+ to get the interrupt on time because if you have the last not the last the longest instruction for the c80
+
+01:11:38.120 --> 01:11:48.200
+ you have instruction until 17 or 18 clocks in time for example special i couldn't use the index
+
+01:11:48.200 --> 01:12:07.720
+ resistor or use any ed after ed ed ed instructions that the the m1 cycle is one every 19 or 18 clocks that's why if you put
+
+01:12:08.280 --> 01:12:16.120
+ the interrupt signal between the interrupt signal between the m1 you need to to be sure that the clock pulse is
+
+01:12:16.120 --> 01:12:30.920
+ longest than the the instruction length it's necessary to get maybe more than 20 or 24 clocks or cpu clocks and
+
+01:12:30.920 --> 01:12:49.080
+ that's why i don't know it's an idea and also i need to to test and also to get the how many cycles of the cpu has
+
+01:12:49.080 --> 01:12:59.880
+ the interrupt signal and also the timing for the rest of the of the video order upper scanning lines and
+
+01:12:59.880 --> 01:13:02.920
+ and down and down also too
+
+01:13:05.720 --> 01:13:08.040
+ on the low part of the of the screens
+
+01:13:12.840 --> 01:13:17.400
+ totally unrelated jeff i have a question for you what's that um
+
+01:13:19.240 --> 01:13:27.400
+ did the devices you uh you designed did they use those clear hospital plugs
+
+01:13:27.400 --> 01:13:39.000
+ um ac plugs generally speaking yes although well yeah actually they did because um that was that was all
+
+01:13:39.000 --> 01:13:45.240
+ our our shipping department that decided what which plugs to send where but yeah they did and and are you
+
+01:13:45.240 --> 01:13:49.640
+ are you familiar with the audiophile communities obsession with those plugs oh jeez
+
+01:13:49.640 --> 01:13:57.640
+ oh jeez audio you like the audio there's nothing special about
+
+01:13:58.200 --> 01:14:06.680
+ those lugs they just have a clear overmold so you can see whether or not they're broken
+
+01:14:06.680 --> 01:14:13.960
+ no see no i heard that they had a greater clarity of bass and more airiness in the treble
+
+01:14:17.640 --> 01:14:20.440
+ they really need to check the powder that's on their donuts
+
+01:14:23.880 --> 01:14:29.000
+ jeff there's there's a parody page um out there uh for a product called
+
+01:14:30.120 --> 01:14:37.480
+ to tube oh later or lacquer i can't remember i can't remember the exact name i'll find it for you but
+
+01:14:37.480 --> 01:14:47.480
+ anyway um it's it's a little um aliquant tube little tiny thing right and it has
+
+01:14:48.440 --> 01:14:55.240
+ a black lacquer in it and you're supposed to take your q-tip and dip it in okay and paint the little uh
+
+01:14:55.240 --> 01:15:02.360
+ you know ic's in your audio equipment with this right and it gives it tube sound
+
+01:15:04.040 --> 01:15:14.200
+ you know up to a point i can see the audio files i can see the auto files uh
+
+01:15:16.120 --> 01:15:24.360
+ points because psychoacoustics is very much different than what my engineer mind says
+
+01:15:24.360 --> 01:15:29.880
+ spectrum analyzers oscilloscopes and all the rest there's more going on between your ears
+
+01:15:29.880 --> 01:15:35.720
+ than just the sound that the air pressure going in right all right fine i can understand that but
+
+01:15:35.720 --> 01:15:42.280
+ when you start talking and i've seen stuff you know that may be a parody but i've seen some stuff
+
+01:15:42.280 --> 01:15:50.760
+ from audio files that i'm i'm convinced it's just bragging rights and a way to separate
+
+01:15:50.760 --> 01:15:53.480
+ people with far too much money and too little sense
+
+01:15:55.400 --> 01:15:58.520
+ you remember i don't know if you remember this but you know back in the 80s there was the
+
+01:15:59.080 --> 01:16:04.440
+ the green um green marker on your on your cd yeah
+
+01:16:09.880 --> 01:16:16.840
+ no i i i'm i i have a hi-fi system in my home that does it have clear plugs
+
+01:16:18.440 --> 01:16:31.560
+ uh no i have a marathon 11.2 channels ah very new 32 bits da converter plus dolby atmos also
+
+01:16:33.320 --> 01:16:38.280
+ nice yeah with the digital line
+
+01:16:40.360 --> 01:16:51.960
+ face uh matchers and and also crossover crossover in a digital domain with the da converter okay because
+
+01:16:51.960 --> 01:17:02.440
+ i have separate channels one for each uh three amplifier for bass medium and twitter see in your case
+
+01:17:02.440 --> 01:17:09.560
+ gustavo i can understand that because that's that's where psychoacoustics come in now for and and if you
+
+01:17:09.560 --> 01:17:16.840
+ can hear it great i spent too much time in my youth about that far from jet engines so my hearing is shot
+
+01:17:17.640 --> 01:17:23.000
+ no it's incredible it's incredible you can if you have a very good and also
+
+01:17:24.120 --> 01:17:34.840
+ a system for example you need all the all the all the the modules highs hi-fi for example i use an adcom
+
+01:17:36.440 --> 01:17:52.040
+ amplifier mosfet uh the bandwidth is near to 300 kilohertz of each for dc to 300 kilohertz you must get some
+
+01:17:52.040 --> 01:18:01.640
+ great uh uh transient response in there then yes yes of course and also works over two ohms for load wow
+
+01:18:01.640 --> 01:18:11.800
+ i have yes i have speakers uh for eight ohms standard um really sounds really good
+
+01:18:12.760 --> 01:18:18.520
+ uh it's interesting because for example if i put the open real system i have a
+
+01:18:18.520 --> 01:18:32.680
+ uh and an open real i don't know music for example as i know have all my collection on real but i have
+
+01:18:32.680 --> 01:18:43.960
+ for example three or four reels as also i have the super audio cd and dvd audio format and if you
+
+01:18:43.960 --> 01:18:56.600
+ really hear the the the tape sounds very good as digital versions except the noise except the noise
+
+01:18:57.320 --> 01:19:05.880
+ maybe you have a small kiss on the on the tapes but it's not exist on the on the digital but the digital
+
+01:19:06.920 --> 01:19:17.560
+ is not sound clear and many of the source of the high resolution copies not copy but in the market i
+
+01:19:17.560 --> 01:19:28.120
+ have all the original on that also was moved from the cd over sampled if you see on on on the sunforge
+
+01:19:28.760 --> 01:19:34.600
+ you see that the the curve does not has more than 13 kilohertz
+
+01:19:37.160 --> 01:19:45.800
+ in in the bandwidth that is impossible if you have a file 129 kilohertz sample and 24 bits
+
+01:19:46.520 --> 01:19:52.600
+ you need past 20 or 24 kilohertz in in the spectrum does not happen
+
+01:19:52.600 --> 01:20:01.960
+ a lot of it depends on um what kind of dda and post filtering they're they're using but where do you
+
+01:20:01.960 --> 01:20:10.040
+ find where do you find your reel the reel uh uh source material the tapes yeah yeah not only that but
+
+01:20:10.040 --> 01:20:17.320
+ recorded tapes i you must they're all 40 years old at least by now yeah yes i have for rca for example
+
+01:20:18.040 --> 01:20:27.640
+ uh the living stereo was one of my my collections i have a disc and also the same in in cd same material
+
+01:20:27.640 --> 01:20:29.880
+ in cd and also more in tapes
+
+01:20:34.280 --> 01:20:44.040
+ for four or five to 22 to have the test and really the the tapes sounds really good but i have a revox
+
+01:20:44.040 --> 01:20:53.240
+ machine of that it's a revox b 77 oh yeah okay now do you also save your programs to that i did i try
+
+01:20:55.640 --> 01:21:01.640
+ yes i mean yeah it'll work you know but really at 15 inches per second is it really worth it right
+
+01:21:04.200 --> 01:21:13.320
+ no at the in the beginning when i have a 18 years old i use my stereo sharp 90 90
+
+01:21:14.040 --> 01:21:23.640
+ the box i use this uh machine to to to save and load the the the timex program and never fail
+
+01:21:26.040 --> 01:21:33.960
+ yeah of course sometimes the metal no no metal the chrome tapes of course very fine yeah never fail
+
+01:21:35.720 --> 01:21:42.040
+ well and i imagine wow and flutter and tape bounce and all of that was never an issue for you so right no
+
+01:21:42.040 --> 01:21:54.200
+ okay okay for for my part and for this uh for this meeting i don't know if your chef or david has
+
+01:21:54.200 --> 01:22:01.000
+ another question no i'm good nothing for me i got all the answers i need some of them may not be the
+
+01:22:01.000 --> 01:22:09.400
+ ones i want but um okay david uh one question more if you found or find any another extra document
+
+01:22:10.280 --> 01:22:16.440
+ for timex will be great we can share with me i have not but you know what i did dig up was a um
+
+01:22:17.400 --> 01:22:29.640
+ a larkin um dos rom and i sent that to you larkin dos okay yeah in case you want to i just don't
+
+01:22:29.640 --> 01:22:37.240
+ in case you want to take a peek at how and there's no guarantee that that rom image i sent you is
+
+01:22:38.200 --> 01:22:48.280
+ is the last entirely correct because you know it's been sitting around for 40 almost 40 years now
+
+01:22:48.840 --> 01:22:49.240
+ uh
+
+01:22:50.680 --> 01:22:55.480
+ and you know it was like in a garage in florida for 30 some odd years at least
+
+01:22:56.920 --> 01:23:04.040
+ oh i have roms for this this data and it works depending oh yeah if you say this is an eprim
+
+01:23:04.040 --> 01:23:10.280
+ this is an eprim image yes of the of the programmer if the programmer is good and also put a good
+
+01:23:10.920 --> 01:23:19.320
+ pulse to to write the cell that's great yeah if the programmer is not really correct maybe some position
+
+01:23:19.960 --> 01:23:25.560
+ you can lose and also move to the ff condition anyway i i read this one out last
+
+01:23:27.000 --> 01:23:34.520
+ okay please see and send to me i did yeah check your email uh and also you have the manual of this
+
+01:23:34.520 --> 01:23:43.880
+ those disc of the larkin stuff yeah yeah it's on my website um okay please put in the same zip because
+
+01:23:43.880 --> 01:23:51.320
+ i don't have the commands that larkin yeah i'll send you the links to that because i already sent the
+
+01:23:51.320 --> 01:23:58.440
+ email with the with the rom so i'll send you another email with links to the documents that i have okay
+
+01:23:58.440 --> 01:24:09.240
+ do you know any people or users has a airco board yes yes who has an airco
+
+01:24:11.560 --> 01:24:19.720
+ uh uh keith watson ah okay yes because that is possible to to get an image of the
+
+01:24:21.320 --> 01:24:33.720
+ the the rpm discs send send uh an email to the list to him you know send an email or one-to-one or
+
+01:24:33.720 --> 01:24:40.360
+ to the list well i don't have his you you could probably get his direct email address from the
+
+01:24:41.160 --> 01:24:46.440
+ the list um it's okay or send me the send me the contact the name and also i will
+
+01:24:46.440 --> 01:24:51.480
+ will try to find it it's just keith watson keith watson yeah
+
+01:24:55.080 --> 01:25:05.560
+ if what okay perfect yeah search the search the um through the webpage search the list for emails from
+
+01:25:05.560 --> 01:25:11.880
+ him and you should be able to get his email address i remember in one of the call for the timex meeting
+
+01:25:12.680 --> 01:25:21.240
+ he mentioned that has a more newest version that i have yes yeah i remember that yeah yeah you guys
+
+01:25:21.240 --> 01:25:31.320
+ were talking is to to see what modify on that version exists or maybe yeah he you know he's likely to
+
+01:25:31.320 --> 01:25:37.560
+ have an eprom reader and some of that stuff just because you know he was one of those guys
+
+01:25:39.000 --> 01:25:47.160
+ oh yes for example the the arco uh board used the end the non-mask interrupt to exchange the data
+
+01:25:47.160 --> 01:25:57.000
+ oh did it okay the fdc and the machine and really work very faster because when the data has ready to
+
+01:25:57.800 --> 01:26:06.760
+ to move from the fd fdc controller to the memory put an interrupt and also the arco ram modify the
+
+01:26:06.760 --> 01:26:17.480
+ instruction the input output to output uh sorry the in here to out here and not really faster because
+
+01:26:17.480 --> 01:26:26.200
+ the arco works with ram in the lowest part it's not using the rom copy the rom in ram and modify some parts
+
+01:26:27.640 --> 01:26:36.280
+ okay that's the reason to work the article reach out to keith you know he's pretty friendly
+
+01:26:37.480 --> 01:26:47.720
+ kids okay yeah it's key ts or what is it i t h ke e okay okay
+
+01:26:49.320 --> 01:26:50.600
+ what's that okay perfect
+
+01:26:52.360 --> 01:26:57.000
+ okay thank you for your time yeah so chef congratulations again for the pca board
+
+01:26:59.080 --> 01:27:05.720
+ thank you working with you guys has been a lot of fun i'm isn't it always marveled and impressed by
+
+01:27:05.720 --> 01:27:12.040
+ what you can do gustavo no don't worry if you need any question or send to me directly
+
+01:27:13.400 --> 01:27:18.440
+ you have my email address and also okay no problem okay
+

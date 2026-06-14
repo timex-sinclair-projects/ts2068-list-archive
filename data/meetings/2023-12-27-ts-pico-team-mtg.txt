@@ -1,0 +1,853 @@
+ uh you know oh okay we lost the good part okay well i can repeat that if you want no go ahead
+ okay sure hello recording person um so i got this uh card a couple days ago from david and um ryan's
+ here you can see him with me and we're um he's in the shadows it looks like you need a light yeah i
+ guess i do i got one i'll go get one and um uh anyway i did some testing the first thing i did
+ crashed it uh which was typing uh tpi dot rather than colon which i know that's not well to do i'm
+ not entirely certain that that was what it was well that crashes it for sure absolutely
+ um so there's that plus ryan has a a list a list
+ so oh my god look at that yeah yeah no he's been testing i'm like how do you know how to test all
+ these things it's like that's what i do i'm like okay david you made a mistake sending that to adam
+ oh yeah perfectly well before i got it yeah so t tpi.dir crashes it yeah and just only for the
+ history sure tpi colon is is my event 40 years ago yes i understand that yeah
+ but i i'm never thinking that uh was exchanged by a dot really yeah yeah well i'm never thinking of that
+ yeah but could be possible well one of the one of the issues though is it seems like for uh
+ when you're in sd card mode typing a colon anywhere is is not good
+ oh but when you're in tape if you're in if you say put it in tape mode yeah totally save a file with a
+ colon and it won't crash anything sure but if you have a colon it does not care whether there's not a
+ tpi on front of it it'll just crash are you sure that the bug exists in my rom we don't know i don't know
+ where it is yeah we don't know where the bug is the tape save back so if i say if i switch to tape mode
+ with save tpi colon tape yeah and then i say save uh you can go over there right foo colon bar it's fine
+ yeah that's because it's using the uh and then it'll only re and i can say save t colon whatever it's
+ fine and it only comes back when i say save tpi colon sd card and you're back to sd card no crashes so
+ far but when i'm in sd card mode and i put a colon anywhere it doesn't matter if i didn't say tpi
+ it doesn't matter if i said just colon something or abc colon it will crash so it seems like there
+ it's parsing differently or something like that i don't know crash or return relative loading well it
+ gives you it gives you the invalid io device and then the pico crashes with a solid light yeah okay
+ okay the the internal firmware the what the internal firmware of the pico the firmware yes okay yeah this
+ sounds like it's it seems like it's a pico thing because the the the the rom comes back with the air
+ code and then the pico blinks a bit and then goes solid and crashes okay yes we have two big parts on
+ this in this board one is the rom and attached to the c80 that's around the operating system and then the pico
+ with the with the micropyton that run own code okay it's separate not only exchange data between those
+ machines uh the the theory of the operation is master slave every command is start from the timex side
+ okay the timex start the command never we can receive events or any command from the pico okay all the
+ commands are beginning for for the timex side that is the the scenario and in case that you type a wrong
+ or an error command maybe we need or ricardo needs to check if all the exits on the program
+ conduced at the normal release all the buffers and all the internal logic
+ that is a good point if you detect this condition because maybe other special condition but in the
+ normal scenario maybe it's not not tested yet okay so good point thank you can you see my can you see
+ my screen yeah we can see that oh can you tell me okay is this what you're talking about or something
+ else uh no uh if you back up to after the tp well in this case is this no just if you just type tp well first
+ thing if you type t we're in sd card mode yes so if you type tpi i haven't tried any other characters
+ actually so i almost went to type a period on mine but that will not show up on your screen go ahead
+ i think if you type kind of any other character i think the tpi at the front trips it up yeah so you
+ could try a dot or pound sign whatever i think it will crack yeah
+ so what do you got does it cover for you is that what you experienced ryan yeah that's what we
+ experienced but then it then it crashes the pico pico crashes the machine still works yeah we type
+ after that light on still um it's waiting for something to happen yeah yeah yeah so i think if
+ you type i so i think there the problem is tpi at the beginning is always gets enough through the
+ parser and then it finds out there's no colon and then it doesn't have to do um and i think also if
+ there's a colon anywhere and there's not tpi in front of it it doesn't know what to do either
+ so i think if you you know type foo colon something it's gonna it's gonna crash it too okay
+ as far as i remember and by the way i want to make sure that we're not coming across as rude or
+ anything because we i really like this and i'm not trying to i just uh these are things we've encountered
+ and i i for the rest of you uh i don't think david mentioned this but just so happened like 45 minutes
+ ago i sent him a text message that said hey can i give you a a call and he's like well actually we're
+ starting a meeting in like a little bit would you like to join so we are yeah don't don't let
+ us take it take up all the time right you had a topic so yeah well actually this is this is important
+ and one of the reasons that these meetings are here anyway so i'm glad that we have uh incompetent
+ users to guide us through what the problems are especially well i mean this is all sir sir that
+ that is professional incompetent user yes i mean this is all a piece i think that was brought up earlier
+ on one of our uh zoom meetings and that the error recovery in the pico right now is in a pretty raw
+ state i mean this kind of stuff shouldn't cause it to crash to the point where it can't recover
+ and so so the good news there is because the rom always works
+ that you can issue the command tpi tape
+ and since that after that it does not try to consult the pico which is in a crash state
+ and you can save out to tape at least yeah we tried that and then and and you can also switch back
+ but of course the pico will be and and and a lot of the trouble the troubleshooting steps have not really
+ worked short of oh the troubleshooting tests on the manual you mean i have had some time success
+ hitting pico reset yeah the computer goes weird and then you hit ts reset and then it'll be okay
+ that didn't always work yeah that was that was the original attempt uh or the original idea behind
+ putting the pico reset button on the uh on the board but so i the computer goes strange and it tries to
+ reset but you get the crazy screen but i found if hitting ts reset can cause the computer to come
+ come back but not all the time yeah back to power cycle yeah
+ and we also tried um to save uh tpi close and apparently that can sometimes try to write back
+ that's yeah yeah that hasn't worked for us at all you know what i'm referring to yes okay
+ you guys are are um
+ going further edge case than than i did in testing but that's cool because that's what we need as jeff
+ said oh and and i'm i'm typing these uh issues up into so i have a question i i have number 50 so uh you've
+ 50 other people have gotten them or that's just a number that i got i i picked 50 for you okay yes so
+ like you haven't only a few people have gotten to use this then i don't even know i have i was just
+ going through uh today um because a couple orders came in and i think uh there are
+ approaching 40. okay well so sure so there's other users out there
+ sorry adam you you type save tpi dot or load tpi dot uh you mean to do the uh the close
+ i type whatever no no no the first command you type with the error
+ what the you type save or load i'm not sure what your question is like
+ the command you show us at the beginning yeah with the error you type save tpi colon or load load okay
+ actually yeah i'm not sure about i don't know if i tried save with the dot
+ okay let's see try it minion go do it
+ we've been having a good time playing around with this by the way it's a it's really fun to try this
+ hardware and uh like like this uh gustavo do you want me to try that yes of course yes oops no because
+ i i i run in my my code to see what happened when you type this so he just typed that um and it seems to
+ crash it it said i haven't
+ is that right you type same thing as he had on the screen yeah i did pico reset can you hear him when he's
+ oh yeah yeah i just did pico reset and ts reset a second later and that that did work um but yeah so
+ let's see me i'm locked in a loop
+ okay what do you have a screen capture device going on over there dude i do yeah that's cool right
+ now it's just capturing you know garbage yeah i can't get my uh one or one thousand my 2068 to
+ uh work with my capture card for some reason you're 20 i don't have what's that what are you feeding it
+ composite the composite out of there it never locks onto the signal
+ it's a good idea to create a sniffer with the pico version one board in order to detect the write
+ or read on the io ports and then capture the the communication on the bus because the chef expansion
+ is in parallel we can plug another board just only to sniff or to read but not right and
+ also detect the read and write condition and we can capture or see in a in a easy way the the exchange
+ of the protocol between the the rom and the the speaker firmware oh yes so that's oh that's what you
+ we did try to save tpi dot close earlier and that's how we got tpi.close.tap oh yeah that's right
+ as a file on the sd card okay whoops which which is fine because that's what i would have expected to
+ do um but it didn't and it didn't crash it's the load that then crashes okay because save tpi.close
+ is a valid demand um come back so i was just going to do the one that didn't test okay i don't know do
+ you want us to be doing live testing while we're on the meeting i don't might well i was going to
+ ask ryan since it looks like he has a page full of notes if he does yes i want to go through some of
+ that's because he's got to leave uh i guess not for 45 minutes tell us yeah let's go through what you
+ have written down uh ryan oh it does appear that not closing a tap file and just loading another one
+ does work can you repeat please the command just only use tpi colon and not more than this just only
+ finish on what you mean you use a load tpi colon and no more than data no no i don't know if we've
+ tested just that oh i haven't done that one yeah we what we did was we typed in load open quote tpi
+ period and then whatever we typed after that it just crashes okay so if you type a character other
+ than colon because you mistyped yeah yeah then it'll crash yeah okay we also had a crash when he
+ typed uh by accident he typed tp not an i and i think it crashed as well but i don't think we we did
+ that the notes are kind of scrambled here so let me just get through the yeah we weren't expected to
+ talk to you like this so i was gonna type these type these i was like oh my god oh okay okay so but we
+ can just go through so let's see what do we got here load tpi.dir causes yeah okay the crash um
+ oh i'm not gonna that's not yeah it's not applicable uh
+ probably i figured there's an intention behind the fast forward rewind only moving by a block
+ a tap block and not a uh whatever you want to call it a program segment because if you go to a
+ if you go to a data block and try to load it'll crash it seems like it just should just not load but
+ it crashes there are um apparently programs especially in the uh spectrum world where um
+ there's no header yeah he just wants to ask and make sure i figured the functionality was intentional
+ i'm just noting that it will crash when you try to load to load something that's not a header yeah
+ yep doesn't just throw an error yep um
+ okay did that okay
+ what about the one you got when you saved something and it did it unexpected results
+ um oh the uh directory path in the oh yeah that's what it's labeled with is like one cd behind
+ we have that um i figured you knew that one yeah the path command always gives you the right answer
+ it's you know what it's a sequence um in the code the uh
+ the thing that gets the the path is after the thing that gets the directory and ricardo fix that
+ okay oh that's a question um so is there a way to type in version or something to figure out what
+ version the ram is from the timex i think we talked about that but did we actually record it as a ticket
+ let me um well it's not a bug because i don't think i don't know it's a feature
+ uh what is this
+ oh that's the micropi version um what'd you do now i'll add it as a feature
+ yeah i mean it does i mean if if you only can find out from the pc side that
+ it doesn't really matter it's just i was wondering yeah no no
+ yeah i just i tried to guess if it was in there and it crashed you tried to do what i try to type
+ give it the command verb and it crashed anyway um
+ oh guessed as in like to log on try to hack it okay peak it's hack proof
+ by virtue of crashing oh so when you do a tap deer
+ um it gives you the the tap block type which is zero or ff but it doesn't give you the program
+ block type like zero for program three for code those kind of things right
+ seems like if you you could like display that instead of na in the block part i don't know mike
+ yeah that's easy
+ um and let's see
+ i've got to decipher what was going on here yeah yes
+ these are super fast written notes so
+ oh loading a program name from a tap once you've mounted a tap font you'll try to load a program by
+ name that isn't there it'll cause a crash okay and it'll crash if there's no you try to load and
+ there's no tap mounted
+ yes yes yes right okay oh really it tries to crashes like if i forgot i didn't mount a tap
+ and i try to load and it's crashed and now i now i could potentially now i've bought myself a lot of
+ bother to try because i goofed right yeah it'd be nice to if you goof like i mistyped
+ i didn't type the colon i typed a pound sign it'd be nice if it didn't crash that i could just
+ correct command so if i forget to mount a tap file and i hit load and it crashes then again it's it's a
+ it's a bothersome right thing of like oh i just forgot i didn't have a tap mounted but now it's
+ crashed ryan was that with a file name um or was that load quote quote let's see uh
+ well let's see i had one i had a name and i tried loading a different name
+ and crashed and then my note was loading any program name that doesn't exist
+ and the tap file caused a crash but if i did load quote quote
+ you loaded the first program yeah but after let me try it real quick after i've loaded the first
+ program there's only one oh yeah i think you have to turn it off didn't you crash it no here we go
+ so hey david have i shown you uh my warsaw t-shirt no hold on i want to go get it it's right here
+ dim do you have a new order t-shirt oh well this isn't the shirt but i'll show you that one
+ so i'm not sure if you're familiar with this this uh is this backwards probably oh yeah
+ well anyway so um i made this when i was 20 so 30 years ago i went to the mall and had this made and
+ one day i was wearing it outside my apartment complex and the most horrible thing happened
+ this lady saw it from the second story she was an old old lady and she was like oh my god and then
+ she started yelling at me and i didn't understand what she was saying and it finally turned out that
+ she was out of she she was in world war ii and so to her this was a trigger for um the camps which is
+ anyway it was i guess kind of the same trigger that happened in the 70s to the joint division
+ so i don't think anyone else knows what the hell i'm talking about but maybe you do i don't know
+ okay so obscure trivia so if you try to load by name a file that isn't in the tap it crashes but if
+ you load quote quote even if you've loaded the one file that's in there yeah that just says
+ you know not found or no what was it anyway it gives a normal error and doesn't crash
+ but if i say load food and that's not in the tap file it'll crash okay every time right
+ okay i need to lend you this thing or give it to you because you're you
+ yeah i only crashed one thing and you just yeah adam let ryan take it off and yeah
+ go make all sorts of uh well after this i might not have a lot of time until the weekend so
+ but that sounds like quitter talking right
+ is that everything yeah basically we already covered i mean yeah i guess everything else yeah so okay
+ all right cool so yeah basically i would just sort of a general feedback would be like yeah if i just
+ miss type it shouldn't crash um i mean i suppose there's probably probably exceptions to that because
+ because if i give something valid of course if i guess something valid shouldn't crash either if i give
+ it something valid that misleads it i suppose purposely that might be one thing but yeah just it seems like
+ once the sd card mode is is on it seems like strings that begin with tpi or a string with a colon in it
+ anywhere it can trip it up okay shouldn't okay i can't i realize that the tpi colon prefix means you can't save
+ files with files with that name which is fine because that's usually the kind of thing you have to do here
+ even though that is a valid file name normally and indeed if you go into take mode you can use that
+ oh use colon in a file yeah yeah so you still can't use tpi colon because it'll think that you're giving it
+ okay but sequences with just a colon and apparently starting with tpi it appears trip it up when it's
+ doesn't actually start with tpi colon all of them so that that could be tightened up um and then even
+ still even if it'd be nice of course given enough resources that if you type tpi colon and a bad command
+ it just comes back with bad command in all cases rather than crashing as well but that may be a harder
+ deal well it doesn't crash it when it comes back with it i thought it sometimes it did but i'm losing
+ track because we did too many things at once yeah can you sort of write it all down right from that time
+ so uh yeah i think that's covers everything we found yeah so anyway i figured at least some of those
+ those yeah you'd already were aware of um yeah so and i'm assuming i have the latest version of the rom i mean i don't even
+ know correct i do okay there's the only one version thus far of the firmware okay which is in the
+ pico which is in that little green chip versus the rom which is the the chip left side
+ code changes that gustavo has made to the right timex os gotcha and you know um when we were chatting
+ about this um gustavo um was this made for a disk system originally back 40 years ago is that what it was
+ yes yeah i created this system for my own use before that timex released the fdd3
+ okay because i have a arco also and using rpm and before that i created this system of this variable of the rom
+ because on those years i worked as a developer for the cpm and also npm bios in a local
+ factory here in argentina we sell computers be before that ibm pc okay
+ and we have a machines multi-user and also single user or multi-user environment for for stores for big
+ stores for pharmacy for auto parts and big systems connected a small system running for c80 machines
+ we have a in a big line connected those systems till 16 systems or chassis interconnecting in a parallel bus
+ and we create this scenario to to support multiple vendors okay and also in real time and i use this
+ development system or this development platform to modify the the rom of the timex because in my home
+ i have timex in my work i have a big big big computer with the hard drive
+ memory and all the resources probably 640k yeah no i have a half meg of ram okay plus three or four
+ terminal running in in parallel i can run a debugger and create the rom in less five minutes no i'm in this
+ now then when you're changing the rom you were actually changing the rom and re-burning it exactly
+ yeah okay exactly in in my my original system i use a different port now we use the port 14 and 15
+ because ricardo mapped the the peak on on this port the modification the main modification was change the
+ port number and also modify slightly the protocol because the protocol is really is more huge than
+ this is the pico the pico is the smallest version okay the original tpi command support network support
+ printing support redirection to different devices is really a big big system
+ uh now we have a small version but not small is is the first step for storage application
+ right because the pico is a storage system but in in the theory you can put a real machine
+ outside outside the tpi commands the tpi commands really are analyzed and also decoded in the remote
+ side that is the the key point and also for example if you type a dear command the the surprise is how
+ you can print on the screen with the same that is a very very intelligent method to connect the remote
+ computer with the c80 computer locally see i just um thought of something wasn't there something you
+ want to talk about with the carriage return with the sorry with the no i i figured that was just uh
+ i figured that's why i would i would reason why i'd want that just that when you do the path there's
+ no i think there's not a character turn after it but it was intentional okay but that would let me
+ issue the path command and then print something on the same line if i wanted to so i didn't consider
+ bug in the basic scenario the the timex only see with the string the string you can also support
+ a variable not just only quote then point the string and that's it you can put a save a pesos or a dollar
+ dollar sign that is supported to any character in any character info after save or load yeah ryan there's
+ there's some stuff that hasn't been implemented yet that's in gustavo's
+ a large list of commands and um among those are things like being able to load a directory into an
+ array yes exactly one of the more advanced metal is for example you can send a command or send the
+ the directive the the the the the no directive it said the pre command to the pico in order to load
+ the directory information inside a alphanumeric array that could be possible you send a command a specific
+ command to the pico and then the next load command is not the real file on the sdcar is a virtual tape
+ a virtual structure contains the directory information and that is a powerful because if you for example has
+ in in the sd i don't know 10 or 20 image of the of the program you can load all the the information of the
+ of the of the files inside the the character array and then with the for next you can print all the the names
+ on the screen and also use or create and and like a norton commander for example okay it's very simple
+ to connect to connect the tspico with the basic that is the the main key point with this architecture
+ it's not just only a storage you can program this this device right you encourage it in the last couple
+ pages yeah exactly no now but maybe one year ahead we can maybe explain in in on the web the advanced
+ theory and advanced use of the tspico because inside the rom you have for example a small bios
+ you can send all the commands directly for the assembly language that's in the 512k rom
+ is that what you mean yes yes it exists in the in the current run yes it exists
+ but this is very very advanced method it's not it is supported but i know delete these routines all is
+ included in the in the pico uh the what is the language uh the python language that many python
+ whatever microphone thank you yes micro python for the pico site and assembly for my site
+ and i have only two bytes free in the room two yes and the last response on the on the io group i received for
+ for french fries is why the alpha com does not work no really works if you switch to the tpi dot colon tape
+ you enable the original routine for the alpha com and also you can print also you you use before that connect the pico
+ after switch to the sd card the module that ricardo need to finish and debugging is to capture all the information
+ for the printer and put for example is a copy command put on the bmp
+ and create the image bmp with exactly contain of the screen and also if you run at least that way is that
+ you mean yes the the time is wrong do that yeah yeah the the problem now is need to finish the the python
+ side of the logic so uh i guess i have a question that we don't i don't have any bugs or so is there
+ anything i should be testing i mean i wasn't given a list of things to test but if there's
+ i can no i can go before the pico no test what do you think david you are done quite enough
+ what's that the the the original rom i sent to the group before the pico exist remember the release one
+ yeah yeah no actually i don't but okay i trust it um it's interesting story history well adam my only
+ request is try to use it as design well that's what i'm trying to do yeah you know right use you know
+ you have to use the colon in the right space right period yeah um and then you know uh once you have
+ mastered those uh you know go ahead and you know see what you can cause it to do you know with other
+ stuff um and you you should be able to take the little sd card and stick it into your computer and
+ load tap files sure yeah yeah i haven't tried that but yeah okay and the only uh you know recommendation i
+ have there is don't put more than say 20 in a directory if you can avoid it yeah you know something
+ you might uh in the next version of the manual um is uh you might want to add that someone on the pc
+ side of things can use like a fat sorter so like everything can be in alphabetical order sure sure
+ because that's really helpful i mean i haven't done it with this one but well actually they should
+ be could you implement that in micropython at all sure yeah yeah it's just an array but when the data
+ comes off the uh sd card it's just an array or a dictionary or something i don't remember exactly
+ what it is but yeah sorting it's trivial oh yeah they could have you could have a command that would
+ say give it to actually i think ricardo already implemented sorting okay with a switch okay i know he
+ implemented something like that okay well there's other um systems like i have something similar
+ my atari that it there is no switch i mean if you want things in alphabetical order you have to use
+ a fat sorter okay yeah yes i mean that's that's how it's stored in the car so you're talking about
+ like the the sd um sd to sio sio to sd yes thank you yeah and and this is there a processor in that
+ well there was something works on us okay yeah okay we were we uh he was over here on friday for
+ a few hours and um we were had the atari hooked up because i was supposed to have a um voice over
+ ip line so we could test the modem of course it's a week now and i still don't have the voice over
+ ip line that's so why are you surprised that's neither here nor there yeah um yeah but uh something
+ we have tried on this that um i'm sure others have tried too but i right now i'm running um the uh the
+ rgb out as well so we have my composite rgb out and the pico running all at the same time so yeah i've
+ had like um three orders for that rgb board from people who also ordered a pico yeah it's nice you know
+ they wanted that and uh i have not redesigned the rgb board with the slot you know and i just yeah oh
+ i see what the divider and stick it in anyway what's the hold up right what's we're doing
+ i told you oh my god all right oh david not all is missing see this
+ oh oh those are easy to come by i've got six or seven of those
+ yes i only won but i lost
+ but i found this on my parents house oh yeah yeah because i stolen
+ five computers plus uh many peripheral of of that uh previous month yeah but i think that the this
+ joystick was missing but i i have a total of three i'm missing two and i have one of them oh you know
+ uh that brings up speaking since you're talking about joysticks on the back bit um it has the joystick
+ adapter yes um chemston yeah um and i'm guessing there's no way you're gonna support that or anything
+ like i'm not asking for that support i'm just since i can't use the back bit with it um i'm guessing uh
+ i'm just asking well i would think a chemston in somewhere would be an easy thing is just a chemston
+ slot board you know that would go in slot i'm just wondering like if uh i i think in this in case that
+ in the future we have a board with the fpca inside the expansion we can maybe emulate with a single
+ socket different ports like for example campstone or or different uh short stick for for the spectrum
+ because inside the fpca you can run up the five inputs for the single connector to different ports
+ or different uh uh different inputs okay that could be possible to support i do understand at
+ the same time that this is a device for the 2068 and not for the to run spectrum software i mean
+ well it can but the problem is like many the problem is many
+ ts 2068 programs was migrate or was patched from the spectrum um only modify the the wrong calls and
+ not modify the the joystick part sure because it's impossible because the the short stick in timex use
+ the the sound chips you cannot have access to the four or five instructions because in the question use a
+ single input 31 and that's it and and also if you need to to ask for the joystick you cannot put there a
+ call because you need three bytes and also the input instruction on the cad use two bytes okay that's impossible to
+ to support that that's why the the reason for some games not for all the games you need to emulate by
+ by hardware yeah like the rom like you mean by spectrum rom is that what you mean so you're saying
+ maybe not running the spectrum rom with the timex rom using a capstone joystick
+ the band the band the band of the game in the states we don't have that problem almost none of our program
+ programs um use campston joysticks exactly exactly exactly i agree with david so are you saying that
+ you could if you put a you could potentially have the railer joystick port and through com commands tell it
+ which joystick to emulate yeah gustavo's imagining a future where we have a fpga solution instead of
+ discrete logic oh i see okay some other stuff i'm not trying to i was just mentioning yeah yeah no no
+ we it was it was on ricardo's original list okay and it got you know booted for uh minimal minimal
+ no viable product i gotcha well and it wouldn't be that difficult as i think you mentioned this adam to
+ spin a board that would plug into that four slot back plane that would have a kempston interface on it
+ right that'd be okay that'd be trivial yeah this is two chips yeah um so the one that i have has the two
+ so uh the two slots i mean for the expansion report so if you have something this i guess i i don't
+ want to get you guys off track but like talking about the jumpers what kind of devices are we talking
+ about that you can add at the same time that require you to change the jumpers because it does the
+ manual does say some devices need the jumpers changed so we imagined because by virtue of lack of knowledge
+ that the jlo um disk system required use of bank enable and it doesn't we also thought maybe larkin
+ required use of bank enable it doesn't okay gustavo does airco use bank enable
+ no use a rocket select right okay so we imagined that other systems would use bank enable in the same
+ the way that the pico does which is when a when a memory access is made with to you know a certain
+ location it uses bank enable to disable the internal rom and enable the rom that's on the pico
+ and the idea behind this was if something else used bank enable you put the jumper in the right spot and
+ it'll feed the bank enable to an unused pin on the on the back side of that uh of that slot which
+ the pico then will pick up and see as you know that somebody else is a certain bank enable and not
+ try to jump in and use the same thing i see if you're going out it works just fine with the jlo
+ um we have not have not connected with a larkin user yet to walk through testing it but it probably
+ works just fine with a larkin as well okay in the in the current in the current expansion board
+ for example if you put another interface using bank enable you need to put the jumper in the correct
+ location and also the final the final operation is you disable the pico because the bank enable the external
+ bank enable has a priority regarding the the pico and the pico does not exist okay is to avoid the
+ conflict between if you have for example a rom replacement with two roms at the same time
+ and also you have a bus contention to avoid this situation is why if you put the correct champer
+ setting the low priority is the ts pico that was was designed because to avoid this condition
+ that makes sense that makes sense no you have any questions um
+ and then i think i remember you saying of course i guess because the
+ of the rom that it's not compatible with um i guess primarily cartridges that uh i guess replace the x-rom is
+ it so the issue with cartridges is that we can't detect if a cartridge is uh inserted
+ in the rome is that the rome is compatible with cartridge the problem is you don't need to map nothing on the cartridge
+ because the pico has the ability to put memory inside the cartridge yeah
+ you need to set the the ts pico interface in order to do not map nothing on the cartridge you can
+ map nothing and you want plug in your own cartridge without problem oh so it
+ so you could in theory then it would only switch back to the pico rom when it needed to is that
+ something like that that's correct oh the pico the pico rom is not run on the cartridge run
+ in the x-rom and also if i used os64 it's compatible with pico
+ oh i could test that i mean you're welcome to test it in 99 in 99 percent
+ i'm okay try and see what happens it's smoke testing here let me explain why not
+ one of the internal variables of the pico
+ are stored in the middle of the screen because now we've got three devices plugged in yeah
+ no but the system variables for the pico are all behind the drivers you you you are
+ one second so it doesn't see the cartridge at all or is there a jumper no there's no jumper it just works
+ oh okay but unplug the pico for a sec and just make sure the cart works but i just use it like last week
+ so okay
+ yeah the car yeah so the cart works by itself without the pico so okay
+ let's try it one more who knows who knows maybe it's maybe it's the user user
+ i don't know how to throw a switch
+ yeah yeah with the cartridge the os64 plugged in and the pico it just comes up in the it still works
+ seems to work but it comes up with the pico and regular mode like yeah yes the problem is the
+ interface because try to run a deer the directory
+ well i mean it's good now it's in the regular mode so it's
+ don't worry don't worry let's just see so pico is still there it's responding with the directory
+ yeah okay now it changed to 64. you can't you can't it's supposed to come up in 64 mode
+ no problem mode when the cartridge won't work those that cart doesn't work with the out command doesn't
+ no why but i try to to type new new enter with new enter you need to to see with the initialization
+ routine so it exists right they'll get the the pico copyright too yeah yeah because the cartridge
+ didn't initialize there's something else going on well i mean it's not it's not like i bought the
+ pico i didn't even buy the pico it's not like it came from heaven to uh no because i not modify
+ nothing on the arrows routine well the other routine is the the original routine
+ oh you've got the you've got the spectrum wrong selected
+ what do you mean i have the spectrum selected okay doesn't this do both
+ i mean it works i don't know what it's a dual 64 spectrum here let me show david what i have got
+ going on here i mean can i have the cart please i mean this will do this is the i don't know if you
+ can see what i'm holding i can you see it is it clear yeah yeah oh yeah you're saying what out 244
+ comma three and got the spectrum wrong yes well so it's a special version it's a special rom in 64
+ column i'm sorry is the version for the spectrum rom in 64 columns no no no
+ i don't know how did you get it to be in you typed out 244 comma three and it went i didn't invoke a
+ spectrum rom on the pico did i not that way no oh okay i don't think this has i think this is one that
+ has both i didn't oh that's i think that's what it is i think you i think it boots to 64 but you do an
+ out and you'll get spectrum room is it obviously because that's what it just did i just watched it happen
+ yeah all right so i can invoke the spectrum rom but it won't boot into the 64 straight away you
+ invoked the spectrum rom on the pico brian what you invoked the spectrum rom on the pico oh i did okay
+ yeah oh i just did it and it worked it did that for me as well oh i didn't know it could do that right
+ away well does it don't mention does it say that in the manual no oh it's a secret everybody okay yes
+ okay um well anyway so now we know that a little bit we've learned something today
+ um okay well thank you guys for inviting us to the meeting why don't y'all thank you the secret stuff
+ that you do in your society we're gonna go do our secret society meeting now okay and i'll see you guys
+ on monday right yeah you you are welcome and also if you have any questions i don't love to to send
+ director us and copy david because maybe it's a great man oh that's a good question um so i don't
+ want to take up a meeting with like because sometimes the meetings get distracted and go off rails um so
+ i don't want to like do something like this during the meeting so if i come up with more questions i'll just
+ i'll contact send them to the group if they want to do it and adam i can put you on the i can put
+ there's a there's a special pico list okay all right well yeah do that and i'll i'll agree and i'll
+ also pay more attention to the things that are posted about the pico because since i didn't have one i was
+ like skimming it you know and just like okay yeah so but um good stuff i enjoy it and thanks for sending
+ you one and thanks for all your work guys yeah well thanks for bringing this stuff up yeah yeah i'm
+ sorry uh more reports welcome to the crazy work yeah it's awesome it's awesome all right thanks
+ guys i'll talk to you guys uh monday all right bye guys bye
+ so jeff have you been taking time off yes good
+ i decided to take off between well between uh just before christmas and whenever my boards
+ and parts arrive from digikey so oh okay oh let me show y'all let's see do i have a screen oh yeah
+ yeah yeah because i created a i created a github for this uh give me a sec so you
+ you know there's that i think you mentioned it at one point jeff the smaller picos like the yeah
+ i don't know what this thing's called mini pico whatever yeah yeah
+ anything there's a few of them there's like a jow thing which is x a i o u the the um cutie pie is
+ what at a fruit call this and then the rp 2040 zero that's in it yeah that's the one that i um
+ i used here so uh this takes well so i started my starting point was a um i don't think i have one
+ handy a um design that wilf did using the sp0256 and it's a very simple design it's only i mean
+ it his design has just the 138 on it and some you know it had an op amp in a like a what's an ln 386 or
+ something like that um and i removed the op amp and just have left it with a line out audio and i added
+ a level shifter and that hole you see is the 2040 zero i think um and i got boards coming
+ and yeah and the code is um is from some other dude it's uh
+ this library it's basically just a wave player or it's a text of speech yeah yeah but it's just
+ all the allophones have been recorded to wave you know whatever wave files i don't know uh and all
+ this does is just sit around and wait for it to you know get a command to play one and
+ lifts the right lines and whatnot so i suppose you can put other waves in it this just occurs to me just
+ now
+ a sample normally if we use a dsp you can run a text-to-speech library and also you send a string
+ text string and and the board speak your text so the um the program that will and somebody else wrote
+ has a bit of machine um code that actually does the communication you know instead of the basic
+ waiting around and you put your phrase into a variable you pass the variable to the machine
+ uh machine code program so it knows where it is and then it just works its way through until it gets
+ to a an 80 or something like that you know a 128 and then it stops and so it's going to implement
+ essentially the same thing yes because we for example we have the the printer capture where you send
+ a string and also if you get the info from text-to-speech you can speak the phrase
+ in the same way yes i'm going after you know old school cool here
+ in addition maybe to any future version two or three of the of the pico because if if the the main pico
+ get the string then pass to the speech module and the speech module save the phrase run on the other
+ core yeah that's true that's true that's almost too easy i like having to you know pulse a line to say
+ that the data is there and then wait for another line to come back and say that the processor is free
+ correct yes exactly i'm doing on specific you know in and out ports and have to be really difficult
+ about it i mean yeah you know it is almost 2024 i suppose there are easier methods gustavo
+ but they're not as much fun and then and then uh uh on a personal note for you gustavo um i've started
+ right now it's a private um github repository and i'm starting to put the stuff up there for the fpga
+ board that we had talked about earlier so um as soon as i get ready to have everything set up i'll go ahead
+ and and uh make that public so that you guys can start using it i also got a call from ingo and uh
+ he uh he wants to work on fpgas as well so what i'm thinking is that maybe we can set up a couple
+ of zoom meetings to get you guys started because the tools for the ephenix uh fpgas are a little
+ they're not exactly user hostile but they're not the the most fun tools to use so uh chef few minutes
+ before the meeting i found on the museum or one of the people for the museum a put a scld for timex
+ source code in vhdl oh that must be oh that guy that guy's work um
+ is documented maybe in a preliminary and it's not full because i only read the manual or the info and
+ also type ports not the timing or the change of the logic between the divider or the creation of the
+ video that part maybe is not it's not documented yet or is missing i don't know but this that is not the
+ cryptic release because you have the video creation since the bytes okay any secret for you and also the
+ rest of the part is two or three latches in three ports that you have the latches too in order to see
+ what mode and also if not or enable the the doc or xrom for you logic is very simple to add
+ or to maybe see what happened i will send to you the link yeah i would appreciate that this is a christmas gift for you
+ you know just what to buy me yeah yes of course no i copy all the group not only you but okay
+ god to heck with the group oh okay and it's full of solder for your approval parts you are my friend chef
+ okay no don't worry okay thank you that's appreciated um and then my uh the latest version of my pico video
+ board should be coming in i hope this week and uh it's pretty much the same as uh the prototype i've
+ been working with i had to swap some some of the color lines around because um the pinout wasn't exactly
+ right i also added a usb port and an audio jack so that if someone wants to use a vga to uh hdmi device
+ you can also put audio over hdmi with that as well and david i did look at the uh at the dvi code for
+ the pico and one of the problems is that it's pretty heavy it heavily uses the processor uh in order to
+ encode the 8b 10b dvi signals unfortunately i'm right now with my pico uh my pico video board it's using
+ both uh cores the the second core is being used to essentially uh take the video data out of the
+ onboard uh ram buffers and reformat it for bitmaps and then the other core is really busy uh just
+ managing the uh z80 bus so i there's just i need another core you know what jeff this is like such
+ a non-problem because vga hdmi converters are like five bucks and you know the people who you know want
+ a native hdmi connector on board can go pound sand i'll i'll send them a piece of double-sided sticky
+ tape so they can mount the converter on the board you know what yes maybe we'll just leave a little
+ space on the circuit board for you can paste it on no but maybe some of the logic can you replace
+ directly for the uh you know use fpca okay now the dvi this is all this is on pico running it it's you
+ know what it can accomplish yeah if this was if this is fpga uh gustavo i'd be putting an hdmi core in
+ there yeah or dvi or hdmi well dvi actually so it's it's it's the the one common core between the
+ two so yes because if you not use the the sound stream you don't need the hdmi that's why the dvi is
+ it's okay it's okay yeah okay so let's see those converters are oh tim i have a discussion for you
+ and also maybe shepard uh i think in maybe in the future release we can connect the weight signal for
+ the cad in order to wait the input type of cycle till the pico maybe is ready because to avoid the timing
+ issue when for example ricardo need to gain extra time or whatever for example during the sd access
+ if you put the weight signal in an input input output cycle the cad wait till this signal go go out and
+ then continue with the input or output that will be very useful in case that the tsp code is not available
+ or not get the data in time
+ yeah one question um i'm trying to look at the weight timing uh does that would that interrupt
+ would that interrupt refresh cycles or is that does that even matter since the scld takes care of
+ refresh yeah no during the input output it just only stop to continue with the data in case that you
+ not have ready yet but for some microseconds you cannot wait one second right on this state but if you need more
+ time we need more time we need to use halt okay that's actually uh that's a good idea gustavo and
+ it costs one buffer oh yes of course well i'm saying it costs one buffer which is almost nothing yes that
+ why i pull a bit number six i sold this when the ricardo is not can continue with the process i pull
+ the the bit six in the port 15 and then when receive the continuous signal okay i continue but
+ it's a software method of the of the c80 method wait okay do you know how long right now uh
+ it takes ricardo to turn all of that around i mean how long does he actually have to or do uh do you
+ have to pull bit six i mean is it like tens of milliseconds hundreds of milliseconds or whatever
+ in the total time i increase on their last release till 10 seconds
+ okay but do we well that could be a problem if you pull the weight line for that long
+ exactly but i don't know how the exact time that ricardo is ready to continue i don't know
+ because we need to tell ricardo to get a wiggle on yeah yes exactly that is the the the reason
+ of the last release to increase this time
+ but you bring up you bring up a good point ricardo and just in uh for general yeah or i'm sorry
+ gustavo for general purposes you should have the we should connect the weight line
+ yes if you introduce not yours but if you use okay great yeah so so ricardo's original design had a
+ weight in it and then he hijacked that for some other purpose uh and and yeah and the one that i had
+ has has has a weight line on it too but i was thinking of killing it as well for
+ because it wasn't being used so um yeah it's it's evolved out it was there
+ well as i remember the design there actually is a spare pin on the pico right now that we could
+ connect uh and that 09 that's on the board that open collector 09 would be a good place to to tie that to the weight
+ um actually we could we could do that as a uh a hot wire on the board right now for testing
+ oh really yeah okay because there's spare gates and there's that spare pin
+ yeah okay
+ hmm and i have another interesting point to discuss
+ no you've you've you've you've hit your quarter for the day
+ no it's regarding what do you think in to use a buffer a front end buffers converter from five
+ volts for the timex to 3.3 volts in the back of the buffers and then continuing 3.3 volts all ram
+ flash cpu or fpga of course if it's necessary what do you think
+ the only the only issue i see with that ricardo is that um the expansion board as it exists now
+ has the rearmost connector that will allow you to connect up five volt peripherals to those lines so
+ if we were to put all the buffering on the expansion board um you'd you could still have five volts coming
+ in from the the nmost connector that yeah no the idea i don't know what you think in the future maybe
+ if you start with the development of the 2068e or the new maybe we don't need five volts more that's
+ only 3.3 because that we know all the the microprocessors in in the in the actual market all are 3.3
+ yeah then it it definitely makes it definitely makes sense to put buffers out there especially
+ if they're uh well we'd have to decide
+ we'd have to decide whether or not the e would accept five volt uh inputs because the problem is
+ if if you have an expansion bus outside of the computer let's say the 2068e
+ that could have mixed voltages on it that gets a little a little uh twitchy
+ all right the idea for the 2068e is use the keyword for the for the real
+ timex machine or what is your idea well for a 2068e what i would rather do is to
+ is to put a pico on there uh one of those you know the pico w or pico zeros
+ and use a usb keyboard i mean and you know operate that in a uh usb on the go mode because
+ the the problem is if if we want to use a real 2068 keyboard or something like it um
+ that's a yeah that could be a fair expense for someone usb keyboards are you know five six dollars
+ yeah no because i i think in in in this way what happened if you connect the timex 2068 the real
+ machine as a keyboard peripheral to your 2068e okay plug in on the back part and just only use the
+ keyboard no more resources only keyboard and yeah you have all the the keys with the real names
+ with the old shift all in the same state that you have and also put a usb connector to put the pc
+ keyboard okay but what happened in this case you can use the operating system in the real keyboard but
+ running at more speed because you can run more faster in a new c80 if you like but actually i rather like that ricardo
+ yeah but using the normal keyboard that could be another possibility yeah um let me think about that i
+ mean there oh tim my my thought on that would be to just have a little board that would plug in the back
+ back that would uh that would transform essentially what you could do is have a little rom that runs
+ in the dock that would make the 2068 a terminal and then and then oh what i mean just no keyboard
+ gustavo no physical the physical keyboard interface no sniffing the bus because you have the address
+ blast it's a lot of pins ricardo yeah yeah that's a lot of sniffing and and it also slows down the
+ problem is the keyboard scanning on the 2068 is not a is not a fast process what i was thinking is that
+ you could just basically have a a little rom based program that would run and it would and then you
+ could have something that would emulate a ps2 keyboard or something yeah or even usb if you wanted
+ i think in this possibility when you plug your interface in the first interrupt you receive at the 3a
+ address if you have the method to replace the rom like the interface one do if you catch the 3a
+ address on the bus you replace all the rom and this is the special routine that communicate this machine
+ with keyboard yeah um what i would like to do is to right now since we have other things on our plate
+ let's go ahead and make as a requirement for the 2068 e the ability to talk with a 2068 keyboard
+ okay if you like i can create this document yeah and and let's just leave it kind of nebulous right
+ now so that so we can fill in the blanks later because uh before we start development on 2068 e i want
+ a requirement specification okay no problem create talk let me type because in the 20
+ 24 24 i have free time and also i would like to help you to create a great peripheral for for this machine
+ and also if you have a space on the board include the pickle don't worry yeah okay
+ okay document is specification specs so jeff um for interfacing let's see what the range is here
+ okay thank you ricardo or uh gustavo got ricardo brain tonight when you talk with ricardo say gustavo
+ oh david thank you for the email you sent to me oh yeah and the the zx um the interface one rom is
+ is up on um i'll send you the link to that as well perfect uh i i have a real real great discover
+ on the on the spectrum listing yeah the discover is if you see the variables the system variables
+ the last variable is the the drivers
+ and what means this drivers apparently is in in definition as an address space
+ is not as a storage variable like for example char or or or prox or or or whatever that's only as a
+ definition for a memory a real memory pointer in this scenario and this variable according to the
+ to the interface one expansion to the interface one expansion for for spectrum use this uh definition
+ to create the start of the micro drive variables oh okay because start a driver's pointer okay
+ but till now i thinking that the pointer is the chance pointer because for any reason the the channel
+ pointer the channel area start a driver's area but you have two different variables pointing to the same
+ memory location and when this source i detect that this was a specific to create the expansion
+ of the of the of the disk system okay okay okay yeah very very nice founding on this this thing um
+ and i don't know you know as i'm doing this i was so for tim and jeff um yeah i've been working my way
+ through uh uh blondes box of treasures and i scanned um the home rom assembly and the expansion rom assembly
+ and they were also given a assembly source for the spectrum uh which was not based on ian logan's book
+ so yeah that was interesting and then also the um interface one um assembly code and um
+ literally this much paper about five inches worth of of papers documents are awesome
+ let me explain another very very very important issue i discovered with this uh remember the discussion
+ with us what method of the beu use that the chef masseur's documentation or the real rom
+ logic implementation right on this listing exists that the real logic implementation not the io ports
+ logic okay okay and i don't know why the document you sent for the vo chip is using the io method there's
+ in one of the memo things that i have scanned in the past two or three days uh there's a mention of
+ abandoning the chip for some reason and i can't remember what it is but i'll see if i can find that
+ uh okay but yeah it was there was a bug it was bug related so it was in one of the bugs that was okay
+ and another thinking with this is if you see the original spectrum
+ uh listing maybe is the start-off point to the timex developer their own operating system
+ well certainly uh well which one are you talking about the the spectrum rom or the spectrum rom if you see
+ in in the beginning you can read a lower dash tcc or listing slash tcc this means that timex computer
+ corporation maybe is the source file direction to the timex okay i don't know if another i think you missed
+ the even more obvious clue gustavo no i'm just looking forward hang on a second
+ i'll show you what i think is
+ more of a giveaway timex there's so much stuff in here all right um
+ and i'm looking for the here we go all right i like this full screen one page view all right um
+ so there's this really cool link uh table go down i know i'm just explaining something to
+ tim and jeff that there's this really cool link table this one's kind of up
+ it tells you the order in which um the modules need to get linked
+ uh yes yes here yes on top yes 11 on the top left yeah no problem this is table for
+ prototype blah blah blah and then if you see what do you think they're referring to
+ exactly one nine eight two dash tcc yes this is the the the original source listing may be sent by i
+ i don't know it's nice technology or or sinclair or whatever sent to timex to start the deployment
+ yes that is the initial point of the of the modification
+ for the the the the rom correct i don't think that this this i don't know that this is exactly
+ the spectrum wrong yes yes exactly i checked that it's exactly the spectrum okay so there's nothing
+ changed in here no nothing the the the good point of this is because if you see the labels on the source
+ code match with the timex labels on the technical manual and that's why the listing is the original
+ listing for the sinclair and sinclair that's lost this source code i don't know what i was wondering is uh
+ that's that's kind of what i was going to ask is is the only source code for the spectrum that ian logan
+ book no the logan book is a disassembly of the rom yes this is the real source code for this is there
+ any source code for the spectrum aside from the logan book uh this is an interpretation but i don't know if
+ the real was compiled using the the log on okay the log on source this is maybe the original source
+ because i think that timex not type the this code maybe it was copied for for a disc or for a table
+ or whatever i don't think that this is from the vax i think that this is from no this is for silo
+ work compiler using the cds system for silo yeah yes that's what i was thinking exactly okay exactly
+ yes i did see a reference in another memo about okay doing work on this dialogue versus the versus
+ the facts for the structure is a silo development system it's not the box okay thank you that answers
+ the question i had about it earlier i was wondering yeah cool but i can read or i can see this because i
+ have a lot of experience with the c80 development if you not use these tools and in the the past
+ it's impossible to detect what tool used to to compile this okay and it's a tool apparently created by
+ silo in around the 80s 80 80 81 just not the starter the starter version is different if you see the
+ compiler version that says in the beginning is four or four dot x this is the five version five or nine
+ maybe it's one of the last test version that's i don't create yeah gustavo what was the host what
+ was the host machine for this dialogue development system is that a z80 system or a z8000 no we say
+ it's a proprietary yeah it's a blue it's a big blue yeah like a computer double side
+ tal and have inside two cpus uh one for running another for the bug for running the monitor you have
+ many many boards inside the this this box and you can have a dual run port memory and also you can put
+ the the code compiler inside the the c80 exactly this is the machine yeah thank you dude that thing
+ that thing must have been expensive uh-huh you have one of that david i wish
+ i want one in in like um but you have the power to create this and the pca this is true this is true
+ that will be possible yeah i can't help you if you need a help with this but yeah it's very simple the
+ logic yeah the board yeah it's all right the the boards themselves and stuff that the manuals are
+ great this is pure porn yeah look at that oh wow if you map all the lines what is that six
+ i think that's is that six no come on maybe is this this is the the the uh pio oh okay yeah
+ yes and also what is the communication because you need to compile the system
+ yeah with it and there's a there's a bunch of cool options for this thing
+ they're all ceramic chips weren't they those great ones yeah yeah even the rams are ceramic
+ chef if you if you map all the lines for the c80 to the fpca we can create this system
+ no no no no hold on i've got it i have to make i have to prioritize my time there are things that i
+ would like and things that i need to do yeah okay when you have time call me
+ yeah but yeah that development system was really really sweet i remember seeing ads for it in um
+ i want to say like edn or something
+ no if you run for example in the box machine the problem is the debugger you can debug the the code
+ in the box but it's running under emulator mode it really really slowly if you run an emulator maybe
+ lost all the people cannot do nothing except typing because it's impossible to run any process
+ on the machine if you try to emulate or to use i found the the big screen yeah oh okay oh how did i
+ get to it shoot oh there it is right there let me go back oh yeah all right so okay
+ yeah look at all those little is that ams yeah looks like it's good lord in the in the actually i
+ have a one of the silo development kit in my house is used in an internet car to connect with
+ the debugger and also for example the ec80 chip the new but the last chip you have a small box you
+ connect to the chip using an internet interface wow 76. oh wow yes exactly this is the visual release
+ yeah good lord um also david on a side note yeah uh the listing you have for the 2068 rom is that the
+ production listing or is that some uh interim listing or do you know no one on the x rom i don't know i don't
+ see the home rom but the x rom that david has is the production listing okay you think you have
+ some basic yes some you have some pencils modification that modification does not exist on the real rom okay
+ maybe is is modify till create the newest i don't know the release there's a memo about trying to make
+ some fixes in exactly but never was released in september for us okay yeah november 1st was the release
+ to manufacturing date for the wrong okay which is insane and another found is if you see the listing for
+ the technical manual is more news than this because one of the part of the include part of the definition
+ does not exist except uh yes it does not exist on this listing in for example if you can share i can show
+ you the part oh uh okay let me go back oops here we go
+ all right where am i going uh go down
+ this this down or this down yes yes this is exactly no no no the page the page this is the spectrum thing
+ yes uh spectrum no okay the x rom you want the x rom yeah uh that's technically called the home rom
+ extension let me just go to the very top yeah yes okay please go down
+ down down down this okay no no oh where do i think
+ well we're in the right place because it has the cassette routines
+ no this is the home no no cassette routines are in the no this is home yes no it's not the ground oh i'm
+ sorry uh well i didn't mean to yank this discussion no there's no with ricardo not here i mean you know
+ the professor's not around so we can just uh
+ system software
+ i can't i can't even wrap top my head now what this thing's called
+ maybe say extension or whatever well this does say home rom extension let's look at
+ oh yeah yeah this is it because it's x basic right there
+ x basic yeah that's the first module on the home rom oh the extent expansion rom
+ sorry okay if you see the definition here if we drivers the fields
+ i don't think driver
+ no but it's not here no when i say i see this did you see it oh drives yeah there
+ six thousand six thousand this is put as a definition
+ equal
+ but in the technical manual is different this this part okay
+ this is when i detect this it's very simple but i wish there were dates on this
+ which i don't know okay if we can gain access to this or
+ is there a key the door yeah sorry what it's public this that you put on yeah this is an archive
+ okay yeah any person can access it's right there i just pulled the paper just to follow along at home
+ you know this is good enough i think you could actually do an ocr on it
+ uh these are good scans david yes probably that did happen well the fact that i'm able to uh highlight text
+ uh tells me that it has been that the thing picked up the ocr let's just take a quick look though
+ i am i ocr that um that video sample code and only had to make a couple of tweaks it was um
+ but there's only a couple hundred bytes but still
+ what's this called
+ oh rom extension
+ yes it's okay it's not terrible wow i mean you know it's a little hard with assembly with the
+ columns and crap for for ocr software but the best part to do this is to use the the book from david
+ as a route as and just type in the changes as instructions no because you are have the information
+ without ocr right right this is you you are agreed that you cannot identify a shadow by the o letter
+ please right yeah i mean this part here this boot destination is interesting to me the part gustavo
+ that i am hoping to get resolved is that there is a bit in an a ross variable that is undefined
+ and and whoever did the original disassembly didn't quite pick up on it um but that bit i
+ forget what it's used for it's used for something um the arrows what yeah i don't have my book handy
+ but uh yeah there's there's one bit in one of the eros variables that uh whoever did the original
+ disassembly didn't notice didn't pick up on what it was doing um but it's used pretty frequently through
+ that body of code and so i'm hoping i haven't read it yet but i'm hoping that it is discussed in the um
+ you know in the wrong code here we go system home software bank also i like the name for the bank
+ bank switching module it's just bs i i will i will i will send to you to the group
+ in this time the link of the scld oh cool
+ because i cannot wait one week till what do you think
+ so just while gustavo's hunting that david you've got this speech synthesis board yeah is there
+ anything else because i know i did that single output port for willie we could just bang that on the
+ on the site as well that he did a little relay driver board like i mean that that boards i can get
+ the easy well i think you might even be sharing i might have shared it with you but we can just grab
+ the jason for that and put it there and and maybe do the gerbers there and that could be another
+ you know if you've got your that sound output one the the synthesizer board and then the output and
+ any any other ones we front up with can can also sit over there as a place to live the video capture
+ one yeah the video capture one too yeah yeah yeah yeah yeah because willie's i sent my email
+ please check the email got it and your chef you are the person to see this
+ oh look at that they got their nice they got their little uh little organization too both yeah
+ love it
+ i'll be spending a few hours on this tomorrow inside the damn
+ that's why i show out don't like i send emails
+ that's it's real hdl there um jeff yeah yeah
+ and and the rtl is for folks who want to do resistor transistor logic well that's that well actually
+ yeah yeah kind of register register transfer logic but oh
+ it's just it's just people trying to distribute firmware software and other things so rtl's there
+ oh no no i was making a joke because uh rtl was a thing back in the 60s
+ oh yeah for dtl yeah really resistor logic yeah uh actually that was the technology that they used in
+ the uh apollo guidance computer was it rtl nor gates there you go uh david a question
+ what happened because apparently that the cx museum create the scld for the timex computer yes
+ it's pal version not for the timex sinclair correct what do you think if we create for the timex
+ sinclair scld do you think many many machines need the chip or or the adapter board or whatever
+ well i mean have you seen um carl's very long email i mean not not very long in a bad way but you
+ know nice long emails about trying to fix uh uh ryan's 2068s on the on the groups list
+ um and it turns out that in no case yet was it a dead scld
+ um but that doesn't roll out other you know computers with faults the problem and and you know
+ as i'm reading ryan's uh not ryan uh carl's emails um you know somebody uh had asked well
+ doesn't somebody do repair service like no no nobody does repair service because it takes
+ hours upon hours upon hours i mean you know carl has just basically desoldered everything
+ and you know done the ibm method of just swap it out until it works
+ no but the scld is not complicated logic inside understood but but the point my point being is that
+ you you can't know uh you know just by turning a machine on whether it's got a bad scld or if it's
+ a bad c80 or you know some other issue you have to you have to do the troubleshoot you have to
+ desolder everything swap in parts known good parts you know until you eliminate everything
+ to the except to the scld or you know you can desolder the scld and put a socket in and put
+ a replacement in and then it doesn't fix the problem yeah yeah i mean i just don't
+ i've read you know in newsletters that people thought that their computers died from
+ you know that the scld died but i don't know that we had data about that you know
+ with the plural of anecdote is not data and exists the possibility to get a one scld or or not outside
+ the machine not with if you have a running timex but not uh so logic back in 80 90 80 something uh
+ the folks in um and in the uh user group near washington dc ordered 100 sclds from timex portugal
+ and the first set that they got were portuguese sclds so they had to turn them back but then they did
+ eventually get 100 real ntsc us sclds and you know people bought them and did god knows what with them and
+ so yeah there's there's 100
+ free unaccounted for sclds starting in the late 90s and who knows what happened to them
+ no i assume or i think in that the the portuguese version is the ntsc version plus the pal video
+ i don't know i don't know i mean they changed the pins they changed the pinout uh it's got yeah
+ the pinout maybe it's a market condition it's not an issue for i don't know why in the same way that
+ the the the output of the expansion bus is different why but what a decision is different right it's
+ right okay any reason yeah any i've not seen any spare 2000 sclds and portugal also not the the portuguese
+ version of the cld you know right i mean i've got a handful of um you know various development
+ versions especially for the 1500 but um but a couple uh development versions for the 2000
+ who knows what the issue is with them for example yes in new zealand you can buy a cld for spectrum
+ there you have a company a person the vla yeah yeah yeah create for print and page one for different
+ spectrum machines kim did you see that he's doing uh he's doing a
+ shoot
+ i saw a post from from charlie that he's working on a new
+ thing and i can't remember what it was it wasn't i don't think it was an interface one
+ replacement
+ yes they had one of that the interface one he went down a rabbit hole doing all the micro drive stuff
+ but he's seemingly finished now so it was new according to my work you don't need the interface one scld
+ or ula in order to run the micro drive
+ logic because i capture the input output routines and send in a regular port i not use the serial mode
+ to transmit the data from the machine to the to the peripheral i use the same method that the pico
+ i get the data and go out not serialize nothing it's more faster and also more compact code and i don't need the scld
+ the inter 31 scld
+ oh he's doing a um 8912 oh no it was the uh 1770 that was it
+ right the western digital floppy disk controller oh i didn't recognize the number right yeah
+ um
+ yeah so there's two new products is the sound one
+ the the way oh so that's just that i'm just looking at his new product section from july
+ yeah
+ oh and some amstrad cpc stuff oh yeah sorry yeah he's really gotten into those uh oh he did a psg
+ oh i didn't know that could you guys post a link in the chat it's all on facebook my friend
+ good point i i don't do facebook i consider that to be the uh the moss eisley of the internet there
+ you go exactly here i'll i'll share i'll show you what uh there's some pretty pictures though
+ thank you james so so here's a pretty picture of a lattice chip
+ implemented as a 28 pin uh western digital floppy disk controller
+ here's another 28 pin i don't know what he's using here but uh
+ uh oh evr okay oh nice yeah to do the 8912 i think ben ben verstique here is building these
+ but i'm not positive i'm i made the um the russian um 80 y avr y um version of that um just out of a
+ little avr 328 chip yeah and um yeah and and put in his software and
+ there's a little little filter on the front end it works quite well very cool
+ except for it's on a russian site which is a bit dodgy yeah that's
+ and and look here's a picture of new zealand someplace called south island
+ i know we we we got um we were going to do some work with american airlines and they sort of flew us
+ to um they says we'll see you tomorrow we'll put you on an airplane and fly you over to
+ texas there and um where their head office is anyway so we turn up there and they're chatting away to us
+ trying to do something here and um and the guy goes this is new zealand he draws a big circle
+ and the boss had to point out you know you dragged us all the way over here there's two two of them and
+ they're long and skinny not not like volcanoes you know the but but you know obviously didn't look
+ look at the map before he tried to sign up a deal and fly us over and do all the stuff surely you'd look
+ on on the on the atlas
+ i would have thought that the location of new zealand would sort of be tribal knowledge for
+ anyone with a fourth grade education yeah i mean i don't know you ever seen the the comedians that
+ they they call themselves the chase no anyway they're aussie comedians and they were all checking the
+ knowledge of the people on the street a bit like jimmy kimmel does for for his sort of like silly questions things
+ and he had this map and what he did is renamed everything so on australia you put iran and um
+ and he did this over and he goes where's where's iran on the map and everyone goes well that that box
+ there that's marked iran and it was a you know it was australian continent um but yeah they were doing
+ quite a lot of those um checking out people and seeing how much of geography they knew i see the the the
+ one of the part is the spectrum ula with the rgb output apparently exchange the internal logic to support rgb
+ on the spectrum
+ is the lab 82s plus
+ yes
+ we can send the pico to create the single chip or pico sure but then they add 50 bucks to the cost
+ yeah i mean how much is this thing
+ 17 dollars for that ay replacement how much in dollars oh well it's 17 according to this 17 us dollars
+ and i are uh are uh 89 12s getting dear david um i got about 20 in a drawer oh okay not for me yet
+ well i'm thinking that you know 17 is not that bad no they are they're pretty hard to come by
+ oh and then they have a turbo sound
+ a turbo i've got it i'm sorry guys i'm starting to
+ walk through the store
+ so in the chat this is the avr a y which is the um the russian guys um it's just just a normal what's
+ inside a an arduino the 18 mega 32a and okay and um and yeah you just get the software from i i did it
+ on my little zx81 replacement um i use this instead um and and i take it that's what charlie or or
+ maybe a flavor of that is using i'm kind of surprised that uh that arduino atmel can handle the it has
+ the horsepower to handle an a y yeah it's just basically pwm sort of stuff and and some tricks
+ around to do the the um explosion the sort of the noise generator yeah he's done really well and the
+ source is all open source and yeah and cool it will pwm it's easy to support three channels if i build this
+ will the russians be able to spy on my use of my 2068
+ take all your timex secrets away that's right my honor on air go to's
+ on air go to siberia there we go
+ all right gentlemen um hopefully uh hopefully ricardo will join us i don't know if you saw he's
+ you know his sister and going away parties and something like that i don't know families whatever
+ well actually i uh i think that the i don't know if it's is it south american or argentinian custom of of
+ having a year-end um
+ i don't know party or a year-end period i think that's a a pretty civilized attitude
+ there are great things that other folks do better
+ yeah yeah instead jeff we get office parties
+ normally the the christmas is with the family and the new year is with the friends that is
+ one of the first custom customers here in in argentina cool well i'm glad that that you have the
+ intelligence to separate family from friends yeah typically the vent overlap is a little hairy
+ friends and friends or family family that is the problem right
+ yeah
+ okay all right guys thank you for your time and have a good new year happy new year if we don't see
+ each other before don't over indulge oh monday we'll be oh monday is new year's day that's right
+ monday is the next meeting yes yeah okay next week for the for the white the wider yeah yeah
+ yeah exactly yeah okay i will be there okay thank you good night all right thank you ricardo see
+ you ricardo bye bye happy new year

@@ -1,0 +1,1322 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.400
+ Okay.
+
+00:00:04.200 --> 00:00:19.600
+ Okay, so as I said before, the reason I'm doing all of this in Quartus is primarily due to the fact that I know the tools, I trust them, and the tools for the Affinity chips are kind of crude.
+
+00:00:19.600 --> 00:00:29.200
+ So, this is kind of the workflow that I go through. So, first things first, we want to make a project in Quartus.
+
+00:00:30.000 --> 00:00:44.000
+ So, we'll just go up to file, new project wizard, and we'll do next, and just need to navigate to wherever the project is.
+
+00:00:44.200 --> 00:00:47.200
+ Jeff, I think all we're seeing is your PowerPoint.
+
+00:00:49.000 --> 00:00:51.000
+ Do you want to share your full screen?
+
+00:00:55.200 --> 00:00:58.200
+ Jeff, are you seeing, are you still seeing just the PowerPoint?
+
+00:00:58.200 --> 00:00:59.200
+ Yes.
+
+00:00:59.200 --> 00:01:00.200
+ Oh.
+
+00:01:01.200 --> 00:01:03.200
+ Practical VHDL.
+
+00:01:03.200 --> 00:01:04.200
+ Yes.
+
+00:01:04.200 --> 00:01:05.200
+ Okay.
+
+00:01:06.200 --> 00:01:07.200
+ Hold on.
+
+00:01:09.200 --> 00:01:10.200
+ Yeah, come on.
+
+00:01:19.200 --> 00:01:20.200
+ Okay.
+
+00:01:20.200 --> 00:01:24.200
+ Now we see a Windows Explorer folder of some sort.
+
+00:01:24.200 --> 00:01:25.200
+ Yeah.
+
+00:01:25.200 --> 00:01:27.200
+ Are you seeing my mouse moving around?
+
+00:01:28.200 --> 00:01:29.200
+ No.
+
+00:01:29.200 --> 00:01:30.200
+ No.
+
+00:01:30.200 --> 00:01:32.200
+ But double click on something and we'll see what happens.
+
+00:01:35.200 --> 00:01:36.200
+ Nothing?
+
+00:01:36.200 --> 00:01:37.200
+ No.
+
+00:01:37.200 --> 00:01:41.200
+ I think you shared your file explorer this time.
+
+00:01:41.200 --> 00:01:42.200
+ Oh, I see what's going on.
+
+00:01:42.200 --> 00:01:46.200
+ I've got, I have three, I have three monitors here, so.
+
+00:01:52.200 --> 00:01:53.200
+ Okay.
+
+00:01:53.200 --> 00:01:54.200
+ There we go.
+
+00:01:54.200 --> 00:01:55.200
+ How's that?
+
+00:01:56.200 --> 00:01:57.200
+ Now I see now.
+
+00:01:58.200 --> 00:01:59.200
+ Okay.
+
+00:01:59.200 --> 00:02:03.200
+ So, this is, this is the, the Quartus, this is the Quartus 13 tool.
+
+00:02:04.200 --> 00:02:33.200
+ So, we'll do file, new project wizard, bounce over to, and this is going to be a VHDL version of a 74.138.
+
+00:02:34.200 --> 00:02:35.200
+ Okay.
+
+00:02:54.200 --> 00:02:55.200
+ Okay.
+
+00:02:55.200 --> 00:02:57.200
+ So, we just, we told it where we want the project.
+
+00:02:57.200 --> 00:03:01.200
+ We told it what the, what the file is.
+
+00:03:02.200 --> 00:03:08.200
+ And then, we get into this page, which has this, add the, all the source files that we'll need.
+
+00:03:08.200 --> 00:03:11.200
+ In this case, it's only the single source file.
+
+00:03:16.200 --> 00:03:22.200
+ And, we don't care, we don't care what device we're using, since we're just using this to compile.
+
+00:03:23.200 --> 00:03:24.200
+ Okay.
+
+00:03:24.200 --> 00:03:28.200
+ So, here's the, here's the VHDL source file for the 138.
+
+00:03:28.200 --> 00:03:35.200
+ Now, there's some, there's a lot of stuff in here that is, that's superfluous to the actual file.
+
+00:03:35.200 --> 00:03:40.200
+ It's just to show you some basic stuff that's going on in a VHDL file.
+
+00:03:40.200 --> 00:03:45.200
+ Up at the top, we define all of the different libraries that we're going to use.
+
+00:03:45.200 --> 00:03:57.200
+ VHDL itself is pretty stupid, and you have to import, it's an awful lot like C, you have to import a lot of library and header files in order for it to do stuff.
+
+00:03:57.200 --> 00:04:03.200
+ So, that's what all of this, all of these lines up here are doing.
+
+00:04:03.200 --> 00:04:11.200
+ Next, we define the, the entity, which is basically the chip.
+
+00:04:11.200 --> 00:04:14.200
+ So, this defines all of the IO pins.
+
+00:04:14.200 --> 00:04:18.200
+ And in this case, we have input pins, we have output pins.
+
+00:04:18.200 --> 00:04:22.200
+ You can also have things that are called in-out, which are bi-directional pins.
+
+00:04:22.200 --> 00:04:25.200
+ So, here we define the chip.
+
+00:04:25.200 --> 00:04:28.200
+ Now, next we define an architecture.
+
+00:04:28.200 --> 00:04:36.200
+ And an architecture simply is the, how we describe the behavior of the entity.
+
+00:04:36.200 --> 00:04:38.200
+ In this case, a 74138.
+
+00:04:38.200 --> 00:04:45.200
+ Now, this particular file has a number of different architectures in it, which is allowed in VHDL.
+
+00:04:45.200 --> 00:04:58.200
+ So, here we have something I call width, architecture width, because I'm using a particular construct in VHDL called a width statement to describe the logic.
+
+00:04:58.200 --> 00:05:04.200
+ And then down later on, I have something called when, because I'm using a when statement.
+
+00:05:04.200 --> 00:05:12.200
+ But this just illustrates that the same chip can have, can have its behavior defined in more than one way in a particular file.
+
+00:05:12.200 --> 00:05:23.200
+ And so, once you've defined the architecture, the next thing you'll do are define any signals that you may want to use in the file.
+
+00:05:23.200 --> 00:05:34.200
+ Signals and variables are different in VHDL in that signals, signals in simulation, wait until what's called a delta time to be updated.
+
+00:05:34.200 --> 00:05:35.200
+ So, they don't update instantaneously.
+
+00:05:35.200 --> 00:05:36.200
+ So, they don't update instantaneously.
+
+00:05:36.200 --> 00:05:38.200
+ Variables update instantaneously.
+
+00:05:38.200 --> 00:05:43.200
+ If you're talking about synthesizing into logic, there's really no difference.
+
+00:05:43.200 --> 00:05:52.200
+ But if you're simulating, there are some things that you have to be aware of between signals and variables.
+
+00:05:52.200 --> 00:05:57.200
+ But at any rate, in VHDL, you can define constants.
+
+00:05:57.200 --> 00:06:03.200
+ I'm defining, and this is not used anywhere in this file.
+
+00:06:03.200 --> 00:06:05.200
+ So, you can define a constant.
+
+00:06:05.200 --> 00:06:09.200
+ You can define, give it a name.
+
+00:06:09.200 --> 00:06:14.200
+ Standard logic vectors are just, they're special kinds of bit vectors.
+
+00:06:14.200 --> 00:06:23.200
+ So, in this case, I've defined this as an 8-bit value, and I've assigned a value to it.
+
+00:06:23.200 --> 00:06:33.200
+ In this case, the X tells you that it's hex, and hexadecimal values are always in units of nibbles.
+
+00:06:33.200 --> 00:06:36.200
+ So, you can't have like a 7-bit hexadecimal value.
+
+00:06:36.200 --> 00:06:40.200
+ It's always 4 or 8 or whatever.
+
+00:06:40.200 --> 00:06:43.200
+ So, that's important to understand.
+
+00:06:43.200 --> 00:06:45.200
+ I can also define types.
+
+00:06:45.200 --> 00:06:49.200
+ In this particular case, I'm defining something that you might use as a register file.
+
+00:06:49.200 --> 00:06:52.200
+ I'm telling it I want an array of 15.
+
+00:06:52.200 --> 00:07:00.200
+ And in this case, I'm telling it I want 0 to 15 of standard logic vector 7 down to 0.
+
+00:07:00.200 --> 00:07:02.200
+ So, that's an array of 15 bytes.
+
+00:07:02.200 --> 00:07:08.200
+ And I can define signals in terms of types.
+
+00:07:08.200 --> 00:07:17.200
+ So, in this particular case, my regs is actually an array of 15 bytes.
+
+00:07:17.200 --> 00:07:25.200
+ I can make them constants, and I can also initialize an array as well.
+
+00:07:25.200 --> 00:07:40.200
+ And if you define an array in VHDL, if it's in this case defined as 16 elements, all 16 have to be there, but you can define them.
+
+00:07:40.200 --> 00:07:51.200
+ You can also have types and signals that are, I don't want to put this, that are abstract.
+
+00:07:51.200 --> 00:07:55.200
+ In this case, this might be defining states for a state machine.
+
+00:07:55.200 --> 00:08:03.200
+ And internally, when this thing is synthesized, there are some things that you can do to define how it's synthesized.
+
+00:08:03.200 --> 00:08:07.200
+ But essentially, you can think of this as an enum in C.
+
+00:08:07.200 --> 00:08:12.200
+ I'm not sure what that would be called in Python.
+
+00:08:12.200 --> 00:08:19.200
+ So, at any rate, you can define arrays of arbitrary signals.
+
+00:08:19.200 --> 00:08:30.200
+ And you're going to be jumping back and forth between the actual area where you define the logic and where you define your signals as you develop.
+
+00:08:30.200 --> 00:08:41.200
+ So, in this particular case now, we're going to show how to implement a 74138.
+
+00:08:41.200 --> 00:08:58.200
+ So, up here, I've defined a three-bit input called A, which would be one of the three bits that a 74138 has to define
+
+00:08:58.200 --> 00:09:01.200
+ or determine which of its outputs is going to go low.
+
+00:09:01.200 --> 00:09:04.200
+ I have an active high enable.
+
+00:09:04.200 --> 00:09:09.200
+ And I have two bits for an active high enable.
+
+00:09:09.200 --> 00:09:16.200
+ And then the outputs are going to be one of the eight possible outputs of a 74138.
+
+00:09:16.200 --> 00:09:20.200
+ And this corresponds directly to what you'd see on the data sheet.
+
+00:09:21.200 --> 00:09:38.200
+ So, what I've done down here just for my purposes is I've defined a six-bit vector that I'm going to use to combine the enable signals and the selection signal.
+
+00:09:38.200 --> 00:09:44.200
+ So, this would be three bits, four bits, five bits, six bits.
+
+00:09:44.200 --> 00:09:47.200
+ This ampersand is a concatenation operator.
+
+00:09:47.200 --> 00:09:55.200
+ So, it says take this bit, concatenate it with these two bits, and concatenate it with those two bits.
+
+00:09:55.200 --> 00:10:05.200
+ So, what you'll actually see is, in this order, you'll have the not enabled bit, the two enabled bits, and the three selection bits.
+
+00:10:07.200 --> 00:10:19.200
+ Now, to implement the logic of a 74138, we say, in this case, this particular construct, we say with select vector, select,
+
+00:10:20.200 --> 00:10:26.200
+ and then you start listing, then you start listing all of the items that you want to deal with.
+
+00:10:26.200 --> 00:10:41.200
+ So, what we're saying is, using this vector, assign y, and the assignment statement for signals is this weird open bracket equals.
+
+00:10:41.200 --> 00:10:51.200
+ So, we're going to assign this value to y if the selection vector is this value.
+
+00:10:51.200 --> 00:10:56.200
+ And, in VHDL, you can define your values.
+
+00:10:56.200 --> 00:10:58.200
+ You see up here, hexadecimal.
+
+00:10:58.200 --> 00:11:00.200
+ You can define them as binary.
+
+00:11:01.200 --> 00:11:04.200
+ You can define them as standard logic vector.
+
+00:11:05.200 --> 00:11:09.200
+ You can define them as octal, in this case, here and here.
+
+00:11:10.200 --> 00:11:13.200
+ Although, so, in VHDL, you can use octal.
+
+00:11:13.200 --> 00:11:17.200
+ If you do, I recommend that you seek psychiatric help as soon as you can.
+
+00:11:20.200 --> 00:11:28.200
+ So, essentially, what this does is, in this particular case, whatever your select vector is,
+
+00:11:29.200 --> 00:11:41.200
+ it simply assigns the output of your 138 with the proper bit or with the proper values to select one of the bits on the output.
+
+00:11:41.200 --> 00:11:52.200
+ And this when others clause says, if it isn't any one of the ones that occurred before, then just assign it the default value of all ones.
+
+00:11:57.200 --> 00:11:59.200
+ Now, is this fairly clear?
+
+00:12:00.200 --> 00:12:01.200
+ Yes, absolutely.
+
+00:12:01.200 --> 00:12:02.200
+ Yes, absolutely.
+
+00:12:02.200 --> 00:12:03.200
+ Okay.
+
+00:12:03.200 --> 00:12:05.200
+ Jeff, one question.
+
+00:12:05.200 --> 00:12:06.200
+ Yeah.
+
+00:12:06.200 --> 00:12:15.200
+ The notation of line 45 with the underscores on the numbers is just for separation of the digits, right?
+
+00:12:15.200 --> 00:12:16.200
+ Excellent question.
+
+00:12:16.200 --> 00:12:18.200
+ Yes, that's the case.
+
+00:12:19.200 --> 00:12:27.200
+ You can put underscores, and that's to highlight the fact that we have the not enable, the enable, and the A.
+
+00:12:27.200 --> 00:12:43.200
+ Now, you can only have underscores in things that are defined as binary, octal, or you can't do that in, when you're defining them as standard logic vectors, which is really too bad.
+
+00:12:44.200 --> 00:12:46.200
+ And just another question.
+
+00:12:46.200 --> 00:12:49.200
+ This is absolutely interchangeable.
+
+00:12:49.200 --> 00:13:00.200
+ Anything you can put binary or standard logic or octal, it just doesn't matter at all, or is there any differences?
+
+00:13:00.200 --> 00:13:06.200
+ It doesn't matter at all that you can use whatever radix you want, and that's clear to you.
+
+00:13:07.200 --> 00:13:15.200
+ For instance, up here, I could have, I could have defined this, instead of hexadecimal, I could have done it in binary or octal or whatever.
+
+00:13:16.200 --> 00:13:17.200
+ However...
+
+00:13:17.200 --> 00:13:20.200
+ It all gets synthesized and simulated the same way.
+
+00:13:20.200 --> 00:13:21.200
+ Yes.
+
+00:13:21.200 --> 00:13:22.200
+ Okay.
+
+00:13:22.200 --> 00:13:23.200
+ Exactly.
+
+00:13:23.200 --> 00:13:24.200
+ So...
+
+00:13:25.200 --> 00:13:26.200
+ Go ahead.
+
+00:13:26.200 --> 00:13:30.200
+ I was going to say, just FYI, Ricardo, I think Python supports the underscores.
+
+00:13:30.200 --> 00:13:31.200
+ Yes.
+
+00:13:31.200 --> 00:13:33.200
+ Yeah, just a little side thing.
+
+00:13:33.200 --> 00:13:34.200
+ Yes, absolutely.
+
+00:13:34.200 --> 00:13:45.200
+ Okay, so this is an example of the logic for a 74138.
+
+00:13:45.200 --> 00:13:49.200
+ Now, to compile this, then...
+
+00:13:49.200 --> 00:13:52.200
+ Actually, I have a PowerPoint that I'll send you.
+
+00:13:52.200 --> 00:14:01.200
+ To compile it, you can just go up to the top bar, and you'll see this little purple triangle.
+
+00:14:01.200 --> 00:14:08.200
+ And just go ahead and click that, and it'll crank through the code.
+
+00:14:10.200 --> 00:14:14.200
+ And down at the bottom of the screen, if it runs into any errors...
+
+00:14:19.200 --> 00:14:24.200
+ You need to select a specific platform device for the compiling, of course.
+
+00:14:24.200 --> 00:14:26.200
+ For compiling, no.
+
+00:14:26.200 --> 00:14:29.200
+ And technically, Ricardo, yes.
+
+00:14:29.200 --> 00:14:37.200
+ But in this case, we're only using these tools to verify the VHDL code and allow us to set up for simulation.
+
+00:14:38.200 --> 00:14:39.200
+ Mm-hmm.
+
+00:14:39.200 --> 00:14:40.200
+ Because actually...
+
+00:14:40.200 --> 00:14:41.200
+ And this...
+
+00:14:41.200 --> 00:14:42.200
+ Go ahead.
+
+00:14:42.200 --> 00:14:51.200
+ And these two things, the compilation and simulation, are kind of the same, no matter what platform you choose, right?
+
+00:14:51.200 --> 00:14:52.200
+ That's correct.
+
+00:14:52.200 --> 00:14:54.200
+ For the things we are using, right?
+
+00:14:54.200 --> 00:14:55.200
+ That's correct.
+
+00:14:55.200 --> 00:14:57.200
+ There's two types of simulation.
+
+00:14:57.200 --> 00:15:03.200
+ One is functional simulation, and the other is timing simulation.
+
+00:15:03.200 --> 00:15:06.200
+ Functional simulation just verifies that the logic is correct.
+
+00:15:06.200 --> 00:15:15.200
+ But timing simulation also uses timing information that the tool provides about the particular device that you're using.
+
+00:15:15.200 --> 00:15:15.200
+ Mm-hmm.
+
+00:15:15.200 --> 00:15:25.200
+ Because something may work fine in the logic domain, but if the timing is not correct, you'll get race conditions or other things that will blow up your design.
+
+00:15:25.200 --> 00:15:26.200
+ I understand.
+
+00:15:26.200 --> 00:15:37.200
+ So, right now, we'll assume that everything is okay and that we've properly compiled.
+
+00:15:37.200 --> 00:15:39.200
+ Now, I'm going to...
+
+00:15:39.200 --> 00:15:42.200
+ Now, we'll move on to simulating the design.
+
+00:15:42.200 --> 00:15:47.200
+ So, to simulate the design, you need to write what's called a test bench.
+
+00:15:47.200 --> 00:15:50.200
+ And I've already written a test bench for this.
+
+00:15:50.200 --> 00:15:55.200
+ So, what I'm going to do is I'm going to start a new project just for the test bench.
+
+00:15:55.200 --> 00:16:09.200
+ Should the test bench integrate a tool for...
+
+00:16:09.200 --> 00:16:15.200
+ No, the test bench, you write a test bench file for...
+
+00:16:15.200 --> 00:16:19.200
+ Yes, for the signals, for input and to see what's happening, yes.
+
+00:16:19.200 --> 00:16:20.200
+ Yes.
+
+00:16:20.200 --> 00:16:22.200
+ Just like in Ada.
+
+00:16:30.200 --> 00:16:31.200
+ Oops.
+
+00:16:33.200 --> 00:16:34.200
+ Okay, so I'm going to...
+
+00:16:34.200 --> 00:16:36.200
+ It's very Ada-like on VHDL.
+
+00:16:36.200 --> 00:16:37.200
+ It's...
+
+00:16:37.200 --> 00:16:47.200
+ The guy that did the VHDL synthesis for that open source project actually wrote his VHDL synthesizer in Ada as well, just to be annoying.
+
+00:16:47.200 --> 00:16:52.200
+ Well, you know, VHDL comes out of the Ada tree, so...
+
+00:16:52.200 --> 00:16:53.200
+ Mm-hmm.
+
+00:16:53.200 --> 00:16:58.200
+ Okay, so what I've done here is I've started a project and I've loaded...
+
+00:16:58.200 --> 00:17:04.200
+ I've loaded the test bench and I've also loaded the file that we were just playing with.
+
+00:17:04.200 --> 00:17:19.200
+ Okay, so here's the test bench, and it looks a lot like the original file for the 74138.
+
+00:17:19.200 --> 00:17:22.200
+ So again, we define the...
+
+00:17:22.200 --> 00:17:26.200
+ We define whatever include files we need, library files include files.
+
+00:17:26.200 --> 00:17:28.200
+ And now we have an...
+
+00:17:28.200 --> 00:17:34.200
+ We still have to have an entity, but in this case there are no ports in it because we have no inputs or outputs.
+
+00:17:34.200 --> 00:17:37.200
+ It's a test bench.
+
+00:17:37.200 --> 00:17:51.200
+ So one of the things we do is in VHDL you need to declare all the components that you're importing, and we're importing the 74138 as a component.
+
+00:17:51.200 --> 00:17:59.200
+ So essentially when you do this, just go back to the file, grab the entity, and then just rename it component and end component.
+
+00:17:59.200 --> 00:18:01.200
+ That's essentially what you do.
+
+00:18:01.200 --> 00:18:04.200
+ Then you can define all of...
+
+00:18:04.200 --> 00:18:08.200
+ In this case, I've defined simulation signals that are used in the simulator.
+
+00:18:08.200 --> 00:18:10.200
+ So I've defined a clock.
+
+00:18:10.200 --> 00:18:22.200
+ And in simulators, you really should define the initial levels of all of the signals that are not derived from something else.
+
+00:18:22.200 --> 00:18:29.200
+ So for instance, down below when I define the clock, I'm going to do it in such a way that I need to define its initial state.
+
+00:18:29.200 --> 00:18:37.200
+ So in this case, since it's a single bit, that's a single bit signal, I define it as a zero.
+
+00:18:37.200 --> 00:18:46.200
+ And for single bits, you use an apostrophe, zero or one, and a close apostrophe rather than the double quotes.
+
+00:18:46.200 --> 00:18:49.200
+ So I define the clock that I'm going to use.
+
+00:18:49.200 --> 00:18:51.200
+ I define the reset signal I'm going to use.
+
+00:18:51.200 --> 00:19:01.200
+ And I've implemented a six-bit counter to generate the test vectors for the 138.
+
+00:19:01.200 --> 00:19:05.200
+ And down here, I've defined all of the signals.
+
+00:19:05.200 --> 00:19:13.200
+ I've essentially just copied the names and the definitions of the signals from the 138.
+
+00:19:13.200 --> 00:19:21.200
+ Now, in this case, you don't really need to, but it makes it clearer what's going on.
+
+00:19:21.200 --> 00:19:27.200
+ So in your test bench, in this particular case, I've defined my reset as zero.
+
+00:19:27.200 --> 00:19:33.200
+ But then I tell the test bench to make it a one after one microsecond.
+
+00:19:33.200 --> 00:19:38.200
+ And the nice part about this is it's pretty self-documenting.
+
+00:19:38.200 --> 00:19:40.200
+ The clock started out at zero.
+
+00:19:40.200 --> 00:19:46.200
+ So what I'm telling the simulator is invert the clock after 500 nanoseconds.
+
+00:19:46.200 --> 00:19:49.200
+ So after 500 nanoseconds, the clock will switch states.
+
+00:19:49.200 --> 00:19:54.200
+ So you'll get, in this case, a one megahertz clock signal.
+
+00:19:54.200 --> 00:20:05.200
+ Then what I do is I start assigning the signals from my counter, which is defined down here, to,
+
+00:20:05.200 --> 00:20:07.200
+ and I'll get to that in a minute.
+
+00:20:07.200 --> 00:20:13.200
+ I define the signals from my counter to the various inputs of my 138.
+
+00:20:13.200 --> 00:20:22.200
+ So I say, take bits two, I take two through zero, assign that to the select bits for the 138.
+
+00:20:22.200 --> 00:20:26.200
+ Take bit three of the counter and define it to the enable pin.
+
+00:20:26.200 --> 00:20:32.200
+ And then take bits four and three and assign it to the not enable pin.
+
+00:20:32.200 --> 00:20:47.200
+ So what you should see, if this is all working correctly, until bit five of the counter is high and the two enable signals are low, the 138 should output all ones.
+
+00:20:47.200 --> 00:20:57.200
+ However, if the counter, if bit five is high and bit four and three are low, then you should see that zero shifting through in simulation.
+
+00:20:57.200 --> 00:21:12.200
+ So, uh, then what I've done, uh, uh, this, this shows how to pick a particular entity, uh, or I'm sorry, particular architecture out of an entity.
+
+00:21:12.200 --> 00:21:26.200
+ So in this particular case, um, I have, uh, I'm telling the simulator in, in entity 74, 138, use the architecture that I've called architecture case two.
+
+00:21:26.200 --> 00:21:42.200
+ Uh, we didn't go through that, but, uh, uh, I could have, I simply said, use arc, uh, architect when, and then I just hook up my signals to my, um, uh, to the 138.
+
+00:21:42.200 --> 00:21:50.200
+ Uh, down here, I've defined the, um, I've defined the counter that I'm going to use.
+
+00:21:50.200 --> 00:21:56.200
+ And, uh, I simply, I've called it counter process or counter proc for counter process.
+
+00:21:56.200 --> 00:22:02.200
+ Uh, I've given it, uh, it's a process, which is a VHDL construct.
+
+00:22:02.200 --> 00:22:07.200
+ I've told it that I want it to look at the signals clock and reset.
+
+00:22:09.200 --> 00:22:12.200
+ And I've already defined the counter up here as a signal.
+
+00:22:13.200 --> 00:22:18.200
+ So I say, if reset, if the reset's low, then the counter gets all zeros.
+
+00:22:18.200 --> 00:22:20.200
+ That's what this clause does.
+
+00:22:20.200 --> 00:22:25.200
+ It's, it's convenient for doing, setting things to all zeros or all ones.
+
+00:22:26.200 --> 00:22:26.200
+ Yeah.
+
+00:22:26.200 --> 00:22:29.200
+ If you want all ones, you just change the zero to a one.
+
+00:22:30.200 --> 00:22:31.200
+ Next.
+
+00:22:31.200 --> 00:22:35.200
+ I say, if there's a rising edge on the clock, I want it to do something.
+
+00:22:36.200 --> 00:22:41.200
+ Uh, and model SIM does not like counters that just roll over.
+
+00:22:41.200 --> 00:22:49.200
+ Uh, if, uh, if it does, if your counter does roll over into the, in this case, uh, from the, from bit five to bit.
+
+00:22:50.200 --> 00:22:53.200
+ Six, it'll barf on you and stop the simulation.
+
+00:22:53.200 --> 00:22:59.200
+ So, uh, I have to say, if the counter is maxed out, then set the counter to zero.
+
+00:22:59.200 --> 00:23:02.200
+ If it's not maxed out, then just increment it.
+
+00:23:03.200 --> 00:23:06.200
+ And as I said, VHDL is a very strongly typed language.
+
+00:23:06.200 --> 00:23:09.200
+ So you can't just increment a standard logic vector.
+
+00:23:10.200 --> 00:23:16.200
+ You have to tell it, make my standard logic vector and unsigned number, increment it.
+
+00:23:17.200 --> 00:23:20.200
+ And then turn that unsigned back into a standard logic vector.
+
+00:23:21.200 --> 00:23:26.200
+ And while you're at it, go out and get lunch, get a cup of coffee, do something else.
+
+00:23:28.200 --> 00:23:39.200
+ So, uh, I, I know this is, this is a lot, but basically this is what it takes to, uh, uh, to drive, um, a particular device.
+
+00:23:39.200 --> 00:23:42.200
+ So now I'm going to compile this.
+
+00:23:42.200 --> 00:23:49.200
+ And this is to verify that the tension, that the test bench, uh, compiles correctly.
+
+00:23:49.200 --> 00:23:57.200
+ Now you'll always get top partition does not contain any logic because, um, you've defined no input and output pins.
+
+00:23:58.200 --> 00:23:59.200
+ And that's okay.
+
+00:23:59.200 --> 00:24:11.200
+ If you get, uh, if you get any other errors down in here, that means you either have to go back and, uh, uh, correct your test bench or debug your VHDL code, one or the other.
+
+00:24:14.200 --> 00:24:17.200
+ So we've gotten to the point where we have a test bench.
+
+00:24:22.200 --> 00:24:25.200
+ Is anybody overwhelmed so far?
+
+00:24:25.200 --> 00:24:26.200
+ No, no.
+
+00:24:26.200 --> 00:24:27.200
+ Okay.
+
+00:24:27.200 --> 00:24:29.200
+ So this is the model SIM simulator.
+
+00:24:30.200 --> 00:24:36.200
+ So now what we're going to do is we're going to, we're going to take all of that previous work that we've done.
+
+00:24:36.200 --> 00:24:43.200
+ And we're going to make a simulation, uh, uh, project and actually simulate the design.
+
+00:24:43.200 --> 00:24:52.200
+ So we want to want a new project.
+
+00:24:53.200 --> 00:24:54.200
+ Okay.
+
+00:24:54.200 --> 00:24:56.200
+ I'm going to call this, uh,
+
+00:25:04.200 --> 00:25:05.200
+ Okay.
+
+00:25:05.200 --> 00:25:07.200
+ And we will move.
+
+00:25:13.200 --> 00:25:18.200
+ And we'll have to Mike or we'll have to, uh, browse over to where this is located.
+
+00:25:26.200 --> 00:25:26.200
+ Okay.
+
+00:25:26.200 --> 00:25:33.200
+ So I'm going to go into the simulation directory and model SIM project.
+
+00:25:37.200 --> 00:25:38.200
+ All right.
+
+00:25:38.200 --> 00:25:41.200
+ So here, now we're going to add, add the files.
+
+00:25:43.200 --> 00:25:48.200
+ So we add the simulator or I'm sorry, the test bench.
+
+00:25:48.200 --> 00:25:49.200
+ And we add.
+
+00:25:49.200 --> 00:25:50.200
+ Okay.
+
+00:25:50.200 --> 00:25:53.200
+ So we've added the test bench and we've added the logic files.
+
+00:25:54.200 --> 00:25:56.200
+ So the first thing we'll do is, is compile them.
+
+00:25:56.200 --> 00:25:59.200
+ The easiest thing to do is just right click in this window, compile.
+
+00:26:00.200 --> 00:26:01.200
+ All.
+
+00:26:02.200 --> 00:26:03.200
+ Okay.
+
+00:26:03.200 --> 00:26:06.200
+ So we've added the test bench and we've added the logic files.
+
+00:26:07.200 --> 00:26:09.200
+ So the first thing we'll do is, is compile them.
+
+00:26:09.200 --> 00:26:13.200
+ The easiest thing to do is just right click in this window, compile.
+
+00:26:13.200 --> 00:26:14.200
+ All.
+
+00:26:23.200 --> 00:26:28.200
+ Now you'll notice down in the window, it, it failed compilation.
+
+00:26:28.200 --> 00:26:31.200
+ Sometimes that happens because of dependencies.
+
+00:26:31.200 --> 00:26:35.200
+ When it compiles through, it may not find something that it needs the first time through.
+
+00:26:36.200 --> 00:26:41.200
+ So if it, uh, if it does do this, go ahead and compile, try compiling again.
+
+00:26:42.200 --> 00:26:48.200
+ And now you'll see that, that it has, uh, resolved all those dependencies.
+
+00:26:48.200 --> 00:26:51.200
+ You may need to do this two or three times if you have a complex project.
+
+00:26:52.200 --> 00:26:59.200
+ Um, generally there's something in VHDL called packages and they're, they're like include files.
+
+00:27:00.200 --> 00:27:09.200
+ Um, and, uh, what I do is I put enough information on my packages usually to allow all these dependencies to be worked out, uh, early on.
+
+00:27:10.200 --> 00:27:12.200
+ But sometimes there's not much you can do.
+
+00:27:13.200 --> 00:27:16.200
+ So, uh, right now we have green checks.
+
+00:27:16.200 --> 00:27:18.200
+ It said it was able to compile everything.
+
+00:27:18.200 --> 00:27:34.200
+ Uh, this little yellow, um, shield behind the green check means that I'm doing something that is strictly legal, but probably not particularly a good idea in my VHDL, but we don't care.
+
+00:27:37.200 --> 00:27:38.200
+ Okay.
+
+00:27:38.200 --> 00:27:45.200
+ So now, now that everything is compiled, we can, we can, uh, go back to, okay.
+
+00:27:45.200 --> 00:27:46.200
+ So we're in project.
+
+00:27:46.200 --> 00:27:48.200
+ We'll, uh, go back to library.
+
+00:27:49.200 --> 00:28:00.200
+ We're going to work and I'm going to, I'm going to, um, select the, the, uh, test bench to be what I'm simulating.
+
+00:28:03.200 --> 00:28:13.200
+ And now it's going to open up a, now it's going to open up a window so that I can start seeing what's going on in the simulation.
+
+00:28:14.200 --> 00:28:30.200
+ So you, one is the actual, um, uh, is the actual, um, 138 file that I'm, that, uh, uh, has the architecture in it.
+
+00:28:30.200 --> 00:28:33.200
+ And the simulation is, is my test bench.
+
+00:28:33.200 --> 00:28:37.200
+ So now I'm going to tell it that, okay, I'm going to get rid of this now.
+
+00:28:42.200 --> 00:28:43.200
+ Oops.
+
+00:28:43.200 --> 00:28:44.200
+ I shouldn't do that yet.
+
+00:28:44.200 --> 00:28:49.200
+ I'm going to tell it that I want to view waveforms.
+
+00:28:53.200 --> 00:28:54.200
+ Okay.
+
+00:28:54.200 --> 00:29:08.200
+ Now what I want to do is I'm just going to go ahead and click on all these signals and drag them into the waveform window.
+
+00:29:10.200 --> 00:29:12.200
+ Then I'm going to get rid of the other one.
+
+00:29:17.200 --> 00:29:18.200
+ Okay.
+
+00:29:18.200 --> 00:29:18.200
+ Okay.
+
+00:29:18.200 --> 00:29:20.200
+ So now I can go ahead and run the simulation.
+
+00:29:20.200 --> 00:29:23.200
+ Oh, um, I need to set this to something reasonable.
+
+00:29:23.200 --> 00:29:39.200
+ Uh, up here is your simulation time and we'll simulate this for 200 microseconds.
+
+00:29:39.200 --> 00:29:40.200
+ Okay.
+
+00:29:49.200 --> 00:29:50.200
+ Okay.
+
+00:29:50.200 --> 00:29:52.200
+ Right now I'm just, uh, oops.
+
+00:29:52.200 --> 00:29:53.200
+ Wrong one.
+
+00:30:00.200 --> 00:30:01.200
+ Okay.
+
+00:30:06.200 --> 00:30:07.200
+ Okay.
+
+00:30:07.200 --> 00:30:11.200
+ So, so these are the waveforms.
+
+00:30:12.200 --> 00:30:18.200
+ Now you can see that, uh, you know, we reset is low and then it, it, uh, goes high.
+
+00:30:18.200 --> 00:30:20.200
+ The clock has been clocking away.
+
+00:30:21.200 --> 00:30:27.200
+ And you can see that, uh, actually I'm going to put these in order.
+
+00:30:27.200 --> 00:30:28.200
+ So we'll just click and drag.
+
+00:30:36.200 --> 00:30:37.200
+ Okay.
+
+00:30:37.200 --> 00:30:40.200
+ So we can see that, um, enable is low.
+
+00:30:40.200 --> 00:30:43.200
+ So we can, you can just go ahead and scroll through here.
+
+00:30:43.200 --> 00:30:44.200
+ Oops.
+
+00:30:55.200 --> 00:30:56.200
+ Okay.
+
+00:30:56.200 --> 00:31:04.200
+ So we see here enable is high and we have here, the two active low enables are now low.
+
+00:31:04.200 --> 00:31:06.200
+ So we can zoom in on that.
+
+00:31:16.200 --> 00:31:25.200
+ And you can see that, that before that, this is the period when, uh, when it ought to be active, when enables high and the two not enables are low.
+
+00:31:28.200 --> 00:31:31.200
+ And I'm sorry, uh, Gustavo, this is probably all.
+
+00:31:34.200 --> 00:31:35.200
+ Okay.
+
+00:31:35.200 --> 00:31:54.200
+ So now you can see as you, as you're clocking through here, that the one, or I'm sorry, the, the active low is migrating its way through the output bit pattern until you get, uh, to seven.
+
+00:31:54.200 --> 00:32:06.200
+ And then when you go back to zero, um, we, uh, we are now disabled again because the two not, the two active low enables are no longer both low.
+
+00:32:07.200 --> 00:32:09.200
+ So you can actually view the wave form here.
+
+00:32:10.200 --> 00:32:11.200
+ Okay.
+
+00:32:11.200 --> 00:32:16.200
+ Jeff, if you, if you click on the plus sign, uh, right.
+
+00:32:16.200 --> 00:32:17.200
+ Uh, here.
+
+00:32:18.200 --> 00:32:19.200
+ Yeah.
+
+00:32:19.200 --> 00:32:20.200
+ No, no, no.
+
+00:32:20.200 --> 00:32:21.200
+ Down, down, down.
+
+00:32:21.200 --> 00:32:25.200
+ On the plus on the signals there, you can see H bits, right?
+
+00:32:25.200 --> 00:32:26.200
+ Yes.
+
+00:32:27.200 --> 00:32:27.200
+ Okay.
+
+00:32:27.200 --> 00:32:28.200
+ I see.
+
+00:32:29.200 --> 00:32:30.200
+ Okay.
+
+00:32:30.200 --> 00:32:36.200
+ So it's, it shows in a bus instead of the signals when you collapse the list.
+
+00:32:37.200 --> 00:32:39.200
+ Yes, because I defined it as a bus.
+
+00:32:40.200 --> 00:32:41.200
+ Hmm.
+
+00:32:41.200 --> 00:32:42.200
+ I see what you mean.
+
+00:32:43.200 --> 00:32:47.200
+ Um, and also I can, I can go up here and I can, I can redefine the radix.
+
+00:32:47.200 --> 00:32:49.200
+ In this case, hexadecimal.
+
+00:32:51.200 --> 00:32:52.200
+ Oh, okay.
+
+00:32:52.200 --> 00:32:56.200
+ But, you know, for this particular signal, it doesn't make a lot of sense to do that.
+
+00:32:56.200 --> 00:32:57.200
+ Absolutely.
+
+00:32:59.200 --> 00:33:04.200
+ So I, this is, this is just a very basic introduction.
+
+00:33:05.200 --> 00:33:10.200
+ Um, writing test benches is as much of an art as doing the code is.
+
+00:33:11.200 --> 00:33:16.200
+ Uh, you got, you software guys know that you, you probably, uh, spend as much time writing test benches.
+
+00:33:16.200 --> 00:33:19.200
+ As you do, uh, anything else.
+
+00:33:19.200 --> 00:33:29.200
+ And I have a, I have a textbook that goes into writing test benches and how to write, um, self-verifying test benches.
+
+00:33:29.200 --> 00:33:31.200
+ This is, this is extremely basic.
+
+00:33:32.200 --> 00:33:36.200
+ Um, you can actually write a test bench that will look at these values.
+
+00:33:36.200 --> 00:33:46.200
+ And if you have a test vector, um, series of test vector inputs, you can actually have the test bench tell you whether or not all the test vectors are proper.
+
+00:33:47.200 --> 00:34:01.200
+ And, uh, rather than looking at the waveforms, it will dump out, uh, a report saying that all the test vectors passed or there was a failure somewhere and where it was.
+
+00:34:01.200 --> 00:34:02.200
+ It's a complex.
+
+00:34:02.200 --> 00:34:02.200
+ That's amazing.
+
+00:34:02.200 --> 00:34:07.200
+ Back, back when I was doing this, there's a guy called NAND land, N-A-N-D land.
+
+00:34:08.200 --> 00:34:10.200
+ And, um, he has some great tutorials.
+
+00:34:11.200 --> 00:34:13.200
+ And, um, I mean, yeah, Jeff knows where I'm coming from here.
+
+00:34:13.200 --> 00:34:14.200
+ He's got video tutorials.
+
+00:34:14.200 --> 00:34:16.200
+ He does it with Verilog and VHDL.
+
+00:34:16.200 --> 00:34:17.200
+ He's really good.
+
+00:34:18.200 --> 00:34:25.200
+ And, um, and I think Jeff, my, my most frustrating thing is I could write code that's simulated fine, but when you're synthesized, don't go.
+
+00:34:26.200 --> 00:34:28.200
+ Or at least it would complain when it's synthesized.
+
+00:34:28.200 --> 00:34:34.200
+ And that's really frustrating because, you know, when you normally write the code and it compiles and it steps through, it works.
+
+00:34:34.200 --> 00:34:37.200
+ But when it tried to turn it into hardware, it it's invalid.
+
+00:34:37.200 --> 00:34:39.200
+ And that was really frustrating.
+
+00:34:39.200 --> 00:34:40.200
+ Yeah.
+
+00:34:40.200 --> 00:34:46.200
+ One of the, one of the problems that you have, Tim, is that VHDL was originally designed as a simulation language.
+
+00:34:46.200 --> 00:35:01.200
+ And, uh, and there are some constructs that are perfectly acceptable in VHDL and are, and, uh, for simulation, but will not, uh, will not synthesize into, into, uh, code, uh, into hardware.
+
+00:35:01.200 --> 00:35:08.200
+ So you have to really constrain the, what you, uh, what you use in VHDL.
+
+00:35:08.200 --> 00:35:14.200
+ And Jeff, do you get any, any, uh, any warnings about that?
+
+00:35:14.200 --> 00:35:19.200
+ Or just, you know, notice that when the, the project just doesn't work?
+
+00:35:20.200 --> 00:35:28.200
+ Uh, yeah, it's, it's, it's basically, you find out when it doesn't synthesize properly.
+
+00:35:29.200 --> 00:35:30.200
+ Yeah.
+
+00:35:30.200 --> 00:35:38.200
+ There's a few things like if you're trying to drive a signal from two places, it's not, you know, it'll, it'll, the synthesis will blow up, but the simulation will be fair enough.
+
+00:35:38.200 --> 00:35:41.200
+ You know, one's driving it and the other's driving it.
+
+00:35:41.200 --> 00:35:42.200
+ It doesn't care.
+
+00:35:42.200 --> 00:35:48.200
+ The minute it tries to make that in hardware, it can't because, you know, now you've got a, a short circuit essentially.
+
+00:35:48.200 --> 00:35:51.200
+ And so, yeah, there's, there's a few, yeah.
+
+00:35:51.200 --> 00:35:55.200
+ Something synthesizing and just don't work, even though they work everywhere else.
+
+00:35:55.200 --> 00:35:58.200
+ I was, it drove me crazy for the first bit of doing this.
+
+00:35:59.200 --> 00:36:02.200
+ Cause you know, you write the code and it runs.
+
+00:36:02.200 --> 00:36:03.200
+ That's right.
+
+00:36:03.200 --> 00:36:04.200
+ Yes.
+
+00:36:05.200 --> 00:36:06.200
+ I, I understand.
+
+00:36:06.200 --> 00:36:07.200
+ I see.
+
+00:36:09.200 --> 00:36:14.200
+ Cause underneath the covers, it's, it's gates simulated with these lookup tables.
+
+00:36:14.200 --> 00:36:16.200
+ And there's a sort of a latch on the gate.
+
+00:36:16.200 --> 00:36:20.200
+ Um, and then pretty much there's a bit of routing and other stuff.
+
+00:36:20.200 --> 00:36:24.200
+ And so it's got to be able to, to sort of make, make gates out of this thing.
+
+00:36:24.200 --> 00:36:30.200
+ And, and know where the trigger is the, if you, if you're latching, if you're clocking it like, like Jeff was in his simulant.
+
+00:36:31.200 --> 00:36:37.200
+ And so, um, yeah, it's actually ends up on something physical and that doesn't necessarily match the flexibility.
+
+00:36:37.200 --> 00:36:40.200
+ Verilog has a similar sorts of failures, the other language.
+
+00:36:41.200 --> 00:36:42.200
+ Yeah.
+
+00:36:43.200 --> 00:36:51.200
+ And the, the thing to be aware of is in both Verilog and VHDL, there are two, there are two different kinds of, of, of circuit descriptions.
+
+00:36:51.200 --> 00:36:55.200
+ One is concurrent where everything happens all at once.
+
+00:36:55.200 --> 00:37:00.200
+ And then there are sequential circuits where things happen in a particular order.
+
+00:37:00.200 --> 00:37:05.200
+ For instance, my counter is in a process, which is by definition sequential.
+
+00:37:06.200 --> 00:37:18.200
+ Um, and the whilst or the when statement, uh, is, uh, concurrent, which means that, uh, it, it generates what we would normally consider, uh, you know, random logic.
+
+00:37:18.200 --> 00:37:22.200
+ So those are two, two other things that you have to be careful of.
+
+00:37:25.200 --> 00:37:36.200
+ So as I said, this is a very, this is a very brief overview of what's going on in, in VHDL.
+
+00:37:37.200 --> 00:37:41.200
+ Very good.
+
+00:37:42.200 --> 00:37:43.200
+ I think he froze him.
+
+00:37:44.200 --> 00:37:45.200
+ Oh, okay.
+
+00:37:45.200 --> 00:37:48.200
+ I was like, did something happen to Gustavo?
+
+00:37:49.200 --> 00:37:50.200
+ He's, he's not dead.
+
+00:37:50.200 --> 00:37:51.200
+ He's not dead.
+
+00:37:51.200 --> 00:37:52.200
+ He's not dead.
+
+00:37:55.200 --> 00:37:56.200
+ Hopefully.
+
+00:37:56.200 --> 00:37:57.200
+ Hopefully he's not.
+
+00:37:58.200 --> 00:37:59.200
+ Oh, dear Lord.
+
+00:38:00.200 --> 00:38:01.200
+ He's back.
+
+00:38:01.200 --> 00:38:01.200
+ He's back.
+
+00:38:01.200 --> 00:38:02.200
+ He's alive.
+
+00:38:02.200 --> 00:38:03.200
+ Yes.
+
+00:38:03.200 --> 00:38:04.200
+ You're alive, Gustavo.
+
+00:38:05.200 --> 00:38:06.200
+ Yeah, no, I, I hear.
+
+00:38:07.200 --> 00:38:08.200
+ I hear your discussion.
+
+00:38:09.200 --> 00:38:14.200
+ So, um, oh, let me stop.
+
+00:38:14.200 --> 00:38:15.200
+ Let me stop.
+
+00:38:15.200 --> 00:38:17.200
+ Let me stop recording.
+

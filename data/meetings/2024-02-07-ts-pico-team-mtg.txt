@@ -1,0 +1,440 @@
+ Okay.
+ Okay, so as I said before, the reason I'm doing all of this in Quartus is primarily due to the fact that I know the tools, I trust them, and the tools for the Affinity chips are kind of crude.
+ So, this is kind of the workflow that I go through. So, first things first, we want to make a project in Quartus.
+ So, we'll just go up to file, new project wizard, and we'll do next, and just need to navigate to wherever the project is.
+ Jeff, I think all we're seeing is your PowerPoint.
+ Do you want to share your full screen?
+ Jeff, are you seeing, are you still seeing just the PowerPoint?
+ Yes.
+ Oh.
+ Practical VHDL.
+ Yes.
+ Okay.
+ Hold on.
+ Yeah, come on.
+ Okay.
+ Now we see a Windows Explorer folder of some sort.
+ Yeah.
+ Are you seeing my mouse moving around?
+ No.
+ No.
+ But double click on something and we'll see what happens.
+ Nothing?
+ No.
+ I think you shared your file explorer this time.
+ Oh, I see what's going on.
+ I've got, I have three, I have three monitors here, so.
+ Okay.
+ There we go.
+ How's that?
+ Now I see now.
+ Okay.
+ So, this is, this is the, the Quartus, this is the Quartus 13 tool.
+ So, we'll do file, new project wizard, bounce over to, and this is going to be a VHDL version of a 74.138.
+ Okay.
+ Okay.
+ So, we just, we told it where we want the project.
+ We told it what the, what the file is.
+ And then, we get into this page, which has this, add the, all the source files that we'll need.
+ In this case, it's only the single source file.
+ And, we don't care, we don't care what device we're using, since we're just using this to compile.
+ Okay.
+ So, here's the, here's the VHDL source file for the 138.
+ Now, there's some, there's a lot of stuff in here that is, that's superfluous to the actual file.
+ It's just to show you some basic stuff that's going on in a VHDL file.
+ Up at the top, we define all of the different libraries that we're going to use.
+ VHDL itself is pretty stupid, and you have to import, it's an awful lot like C, you have to import a lot of library and header files in order for it to do stuff.
+ So, that's what all of this, all of these lines up here are doing.
+ Next, we define the, the entity, which is basically the chip.
+ So, this defines all of the IO pins.
+ And in this case, we have input pins, we have output pins.
+ You can also have things that are called in-out, which are bi-directional pins.
+ So, here we define the chip.
+ Now, next we define an architecture.
+ And an architecture simply is the, how we describe the behavior of the entity.
+ In this case, a 74138.
+ Now, this particular file has a number of different architectures in it, which is allowed in VHDL.
+ So, here we have something I call width, architecture width, because I'm using a particular construct in VHDL called a width statement to describe the logic.
+ And then down later on, I have something called when, because I'm using a when statement.
+ But this just illustrates that the same chip can have, can have its behavior defined in more than one way in a particular file.
+ And so, once you've defined the architecture, the next thing you'll do are define any signals that you may want to use in the file.
+ Signals and variables are different in VHDL in that signals, signals in simulation, wait until what's called a delta time to be updated.
+ So, they don't update instantaneously.
+ So, they don't update instantaneously.
+ Variables update instantaneously.
+ If you're talking about synthesizing into logic, there's really no difference.
+ But if you're simulating, there are some things that you have to be aware of between signals and variables.
+ But at any rate, in VHDL, you can define constants.
+ I'm defining, and this is not used anywhere in this file.
+ So, you can define a constant.
+ You can define, give it a name.
+ Standard logic vectors are just, they're special kinds of bit vectors.
+ So, in this case, I've defined this as an 8-bit value, and I've assigned a value to it.
+ In this case, the X tells you that it's hex, and hexadecimal values are always in units of nibbles.
+ So, you can't have like a 7-bit hexadecimal value.
+ It's always 4 or 8 or whatever.
+ So, that's important to understand.
+ I can also define types.
+ In this particular case, I'm defining something that you might use as a register file.
+ I'm telling it I want an array of 15.
+ And in this case, I'm telling it I want 0 to 15 of standard logic vector 7 down to 0.
+ So, that's an array of 15 bytes.
+ And I can define signals in terms of types.
+ So, in this particular case, my regs is actually an array of 15 bytes.
+ I can make them constants, and I can also initialize an array as well.
+ And if you define an array in VHDL, if it's in this case defined as 16 elements, all 16 have to be there, but you can define them.
+ You can also have types and signals that are, I don't want to put this, that are abstract.
+ In this case, this might be defining states for a state machine.
+ And internally, when this thing is synthesized, there are some things that you can do to define how it's synthesized.
+ But essentially, you can think of this as an enum in C.
+ I'm not sure what that would be called in Python.
+ So, at any rate, you can define arrays of arbitrary signals.
+ And you're going to be jumping back and forth between the actual area where you define the logic and where you define your signals as you develop.
+ So, in this particular case now, we're going to show how to implement a 74138.
+ So, up here, I've defined a three-bit input called A, which would be one of the three bits that a 74138 has to define
+ or determine which of its outputs is going to go low.
+ I have an active high enable.
+ And I have two bits for an active high enable.
+ And then the outputs are going to be one of the eight possible outputs of a 74138.
+ And this corresponds directly to what you'd see on the data sheet.
+ So, what I've done down here just for my purposes is I've defined a six-bit vector that I'm going to use to combine the enable signals and the selection signal.
+ So, this would be three bits, four bits, five bits, six bits.
+ This ampersand is a concatenation operator.
+ So, it says take this bit, concatenate it with these two bits, and concatenate it with those two bits.
+ So, what you'll actually see is, in this order, you'll have the not enabled bit, the two enabled bits, and the three selection bits.
+ Now, to implement the logic of a 74138, we say, in this case, this particular construct, we say with select vector, select,
+ and then you start listing, then you start listing all of the items that you want to deal with.
+ So, what we're saying is, using this vector, assign y, and the assignment statement for signals is this weird open bracket equals.
+ So, we're going to assign this value to y if the selection vector is this value.
+ And, in VHDL, you can define your values.
+ You see up here, hexadecimal.
+ You can define them as binary.
+ You can define them as standard logic vector.
+ You can define them as octal, in this case, here and here.
+ Although, so, in VHDL, you can use octal.
+ If you do, I recommend that you seek psychiatric help as soon as you can.
+ So, essentially, what this does is, in this particular case, whatever your select vector is,
+ it simply assigns the output of your 138 with the proper bit or with the proper values to select one of the bits on the output.
+ And this when others clause says, if it isn't any one of the ones that occurred before, then just assign it the default value of all ones.
+ Now, is this fairly clear?
+ Yes, absolutely.
+ Yes, absolutely.
+ Okay.
+ Jeff, one question.
+ Yeah.
+ The notation of line 45 with the underscores on the numbers is just for separation of the digits, right?
+ Excellent question.
+ Yes, that's the case.
+ You can put underscores, and that's to highlight the fact that we have the not enable, the enable, and the A.
+ Now, you can only have underscores in things that are defined as binary, octal, or you can't do that in, when you're defining them as standard logic vectors, which is really too bad.
+ And just another question.
+ This is absolutely interchangeable.
+ Anything you can put binary or standard logic or octal, it just doesn't matter at all, or is there any differences?
+ It doesn't matter at all that you can use whatever radix you want, and that's clear to you.
+ For instance, up here, I could have, I could have defined this, instead of hexadecimal, I could have done it in binary or octal or whatever.
+ However...
+ It all gets synthesized and simulated the same way.
+ Yes.
+ Okay.
+ Exactly.
+ So...
+ Go ahead.
+ I was going to say, just FYI, Ricardo, I think Python supports the underscores.
+ Yes.
+ Yeah, just a little side thing.
+ Yes, absolutely.
+ Okay, so this is an example of the logic for a 74138.
+ Now, to compile this, then...
+ Actually, I have a PowerPoint that I'll send you.
+ To compile it, you can just go up to the top bar, and you'll see this little purple triangle.
+ And just go ahead and click that, and it'll crank through the code.
+ And down at the bottom of the screen, if it runs into any errors...
+ You need to select a specific platform device for the compiling, of course.
+ For compiling, no.
+ And technically, Ricardo, yes.
+ But in this case, we're only using these tools to verify the VHDL code and allow us to set up for simulation.
+ Mm-hmm.
+ Because actually...
+ And this...
+ Go ahead.
+ And these two things, the compilation and simulation, are kind of the same, no matter what platform you choose, right?
+ That's correct.
+ For the things we are using, right?
+ That's correct.
+ There's two types of simulation.
+ One is functional simulation, and the other is timing simulation.
+ Functional simulation just verifies that the logic is correct.
+ But timing simulation also uses timing information that the tool provides about the particular device that you're using.
+ Mm-hmm.
+ Because something may work fine in the logic domain, but if the timing is not correct, you'll get race conditions or other things that will blow up your design.
+ I understand.
+ So, right now, we'll assume that everything is okay and that we've properly compiled.
+ Now, I'm going to...
+ Now, we'll move on to simulating the design.
+ So, to simulate the design, you need to write what's called a test bench.
+ And I've already written a test bench for this.
+ So, what I'm going to do is I'm going to start a new project just for the test bench.
+ Should the test bench integrate a tool for...
+ No, the test bench, you write a test bench file for...
+ Yes, for the signals, for input and to see what's happening, yes.
+ Yes.
+ Just like in Ada.
+ Oops.
+ Okay, so I'm going to...
+ It's very Ada-like on VHDL.
+ It's...
+ The guy that did the VHDL synthesis for that open source project actually wrote his VHDL synthesizer in Ada as well, just to be annoying.
+ Well, you know, VHDL comes out of the Ada tree, so...
+ Mm-hmm.
+ Okay, so what I've done here is I've started a project and I've loaded...
+ I've loaded the test bench and I've also loaded the file that we were just playing with.
+ Okay, so here's the test bench, and it looks a lot like the original file for the 74138.
+ So again, we define the...
+ We define whatever include files we need, library files include files.
+ And now we have an...
+ We still have to have an entity, but in this case there are no ports in it because we have no inputs or outputs.
+ It's a test bench.
+ So one of the things we do is in VHDL you need to declare all the components that you're importing, and we're importing the 74138 as a component.
+ So essentially when you do this, just go back to the file, grab the entity, and then just rename it component and end component.
+ That's essentially what you do.
+ Then you can define all of...
+ In this case, I've defined simulation signals that are used in the simulator.
+ So I've defined a clock.
+ And in simulators, you really should define the initial levels of all of the signals that are not derived from something else.
+ So for instance, down below when I define the clock, I'm going to do it in such a way that I need to define its initial state.
+ So in this case, since it's a single bit, that's a single bit signal, I define it as a zero.
+ And for single bits, you use an apostrophe, zero or one, and a close apostrophe rather than the double quotes.
+ So I define the clock that I'm going to use.
+ I define the reset signal I'm going to use.
+ And I've implemented a six-bit counter to generate the test vectors for the 138.
+ And down here, I've defined all of the signals.
+ I've essentially just copied the names and the definitions of the signals from the 138.
+ Now, in this case, you don't really need to, but it makes it clearer what's going on.
+ So in your test bench, in this particular case, I've defined my reset as zero.
+ But then I tell the test bench to make it a one after one microsecond.
+ And the nice part about this is it's pretty self-documenting.
+ The clock started out at zero.
+ So what I'm telling the simulator is invert the clock after 500 nanoseconds.
+ So after 500 nanoseconds, the clock will switch states.
+ So you'll get, in this case, a one megahertz clock signal.
+ Then what I do is I start assigning the signals from my counter, which is defined down here, to,
+ and I'll get to that in a minute.
+ I define the signals from my counter to the various inputs of my 138.
+ So I say, take bits two, I take two through zero, assign that to the select bits for the 138.
+ Take bit three of the counter and define it to the enable pin.
+ And then take bits four and three and assign it to the not enable pin.
+ So what you should see, if this is all working correctly, until bit five of the counter is high and the two enable signals are low, the 138 should output all ones.
+ However, if the counter, if bit five is high and bit four and three are low, then you should see that zero shifting through in simulation.
+ So, uh, then what I've done, uh, uh, this, this shows how to pick a particular entity, uh, or I'm sorry, particular architecture out of an entity.
+ So in this particular case, um, I have, uh, I'm telling the simulator in, in entity 74, 138, use the architecture that I've called architecture case two.
+ Uh, we didn't go through that, but, uh, uh, I could have, I simply said, use arc, uh, architect when, and then I just hook up my signals to my, um, uh, to the 138.
+ Uh, down here, I've defined the, um, I've defined the counter that I'm going to use.
+ And, uh, I simply, I've called it counter process or counter proc for counter process.
+ Uh, I've given it, uh, it's a process, which is a VHDL construct.
+ I've told it that I want it to look at the signals clock and reset.
+ And I've already defined the counter up here as a signal.
+ So I say, if reset, if the reset's low, then the counter gets all zeros.
+ That's what this clause does.
+ It's, it's convenient for doing, setting things to all zeros or all ones.
+ Yeah.
+ If you want all ones, you just change the zero to a one.
+ Next.
+ I say, if there's a rising edge on the clock, I want it to do something.
+ Uh, and model SIM does not like counters that just roll over.
+ Uh, if, uh, if it does, if your counter does roll over into the, in this case, uh, from the, from bit five to bit.
+ Six, it'll barf on you and stop the simulation.
+ So, uh, I have to say, if the counter is maxed out, then set the counter to zero.
+ If it's not maxed out, then just increment it.
+ And as I said, VHDL is a very strongly typed language.
+ So you can't just increment a standard logic vector.
+ You have to tell it, make my standard logic vector and unsigned number, increment it.
+ And then turn that unsigned back into a standard logic vector.
+ And while you're at it, go out and get lunch, get a cup of coffee, do something else.
+ So, uh, I, I know this is, this is a lot, but basically this is what it takes to, uh, uh, to drive, um, a particular device.
+ So now I'm going to compile this.
+ And this is to verify that the tension, that the test bench, uh, compiles correctly.
+ Now you'll always get top partition does not contain any logic because, um, you've defined no input and output pins.
+ And that's okay.
+ If you get, uh, if you get any other errors down in here, that means you either have to go back and, uh, uh, correct your test bench or debug your VHDL code, one or the other.
+ So we've gotten to the point where we have a test bench.
+ Is anybody overwhelmed so far?
+ No, no.
+ Okay.
+ So this is the model SIM simulator.
+ So now what we're going to do is we're going to, we're going to take all of that previous work that we've done.
+ And we're going to make a simulation, uh, uh, project and actually simulate the design.
+ So we want to want a new project.
+ Okay.
+ I'm going to call this, uh,
+ Okay.
+ And we will move.
+ And we'll have to Mike or we'll have to, uh, browse over to where this is located.
+ Okay.
+ So I'm going to go into the simulation directory and model SIM project.
+ All right.
+ So here, now we're going to add, add the files.
+ So we add the simulator or I'm sorry, the test bench.
+ And we add.
+ Okay.
+ So we've added the test bench and we've added the logic files.
+ So the first thing we'll do is, is compile them.
+ The easiest thing to do is just right click in this window, compile.
+ All.
+ Okay.
+ So we've added the test bench and we've added the logic files.
+ So the first thing we'll do is, is compile them.
+ The easiest thing to do is just right click in this window, compile.
+ All.
+ Now you'll notice down in the window, it, it failed compilation.
+ Sometimes that happens because of dependencies.
+ When it compiles through, it may not find something that it needs the first time through.
+ So if it, uh, if it does do this, go ahead and compile, try compiling again.
+ And now you'll see that, that it has, uh, resolved all those dependencies.
+ You may need to do this two or three times if you have a complex project.
+ Um, generally there's something in VHDL called packages and they're, they're like include files.
+ Um, and, uh, what I do is I put enough information on my packages usually to allow all these dependencies to be worked out, uh, early on.
+ But sometimes there's not much you can do.
+ So, uh, right now we have green checks.
+ It said it was able to compile everything.
+ Uh, this little yellow, um, shield behind the green check means that I'm doing something that is strictly legal, but probably not particularly a good idea in my VHDL, but we don't care.
+ Okay.
+ So now, now that everything is compiled, we can, we can, uh, go back to, okay.
+ So we're in project.
+ We'll, uh, go back to library.
+ We're going to work and I'm going to, I'm going to, um, select the, the, uh, test bench to be what I'm simulating.
+ And now it's going to open up a, now it's going to open up a window so that I can start seeing what's going on in the simulation.
+ So you, one is the actual, um, uh, is the actual, um, 138 file that I'm, that, uh, uh, has the architecture in it.
+ And the simulation is, is my test bench.
+ So now I'm going to tell it that, okay, I'm going to get rid of this now.
+ Oops.
+ I shouldn't do that yet.
+ I'm going to tell it that I want to view waveforms.
+ Okay.
+ Now what I want to do is I'm just going to go ahead and click on all these signals and drag them into the waveform window.
+ Then I'm going to get rid of the other one.
+ Okay.
+ Okay.
+ So now I can go ahead and run the simulation.
+ Oh, um, I need to set this to something reasonable.
+ Uh, up here is your simulation time and we'll simulate this for 200 microseconds.
+ Okay.
+ Okay.
+ Right now I'm just, uh, oops.
+ Wrong one.
+ Okay.
+ Okay.
+ So, so these are the waveforms.
+ Now you can see that, uh, you know, we reset is low and then it, it, uh, goes high.
+ The clock has been clocking away.
+ And you can see that, uh, actually I'm going to put these in order.
+ So we'll just click and drag.
+ Okay.
+ So we can see that, um, enable is low.
+ So we can, you can just go ahead and scroll through here.
+ Oops.
+ Okay.
+ So we see here enable is high and we have here, the two active low enables are now low.
+ So we can zoom in on that.
+ And you can see that, that before that, this is the period when, uh, when it ought to be active, when enables high and the two not enables are low.
+ And I'm sorry, uh, Gustavo, this is probably all.
+ Okay.
+ So now you can see as you, as you're clocking through here, that the one, or I'm sorry, the, the active low is migrating its way through the output bit pattern until you get, uh, to seven.
+ And then when you go back to zero, um, we, uh, we are now disabled again because the two not, the two active low enables are no longer both low.
+ So you can actually view the wave form here.
+ Okay.
+ Jeff, if you, if you click on the plus sign, uh, right.
+ Uh, here.
+ Yeah.
+ No, no, no.
+ Down, down, down.
+ On the plus on the signals there, you can see H bits, right?
+ Yes.
+ Okay.
+ I see.
+ Okay.
+ So it's, it shows in a bus instead of the signals when you collapse the list.
+ Yes, because I defined it as a bus.
+ Hmm.
+ I see what you mean.
+ Um, and also I can, I can go up here and I can, I can redefine the radix.
+ In this case, hexadecimal.
+ Oh, okay.
+ But, you know, for this particular signal, it doesn't make a lot of sense to do that.
+ Absolutely.
+ So I, this is, this is just a very basic introduction.
+ Um, writing test benches is as much of an art as doing the code is.
+ Uh, you got, you software guys know that you, you probably, uh, spend as much time writing test benches.
+ As you do, uh, anything else.
+ And I have a, I have a textbook that goes into writing test benches and how to write, um, self-verifying test benches.
+ This is, this is extremely basic.
+ Um, you can actually write a test bench that will look at these values.
+ And if you have a test vector, um, series of test vector inputs, you can actually have the test bench tell you whether or not all the test vectors are proper.
+ And, uh, rather than looking at the waveforms, it will dump out, uh, a report saying that all the test vectors passed or there was a failure somewhere and where it was.
+ It's a complex.
+ That's amazing.
+ Back, back when I was doing this, there's a guy called NAND land, N-A-N-D land.
+ And, um, he has some great tutorials.
+ And, um, I mean, yeah, Jeff knows where I'm coming from here.
+ He's got video tutorials.
+ He does it with Verilog and VHDL.
+ He's really good.
+ And, um, and I think Jeff, my, my most frustrating thing is I could write code that's simulated fine, but when you're synthesized, don't go.
+ Or at least it would complain when it's synthesized.
+ And that's really frustrating because, you know, when you normally write the code and it compiles and it steps through, it works.
+ But when it tried to turn it into hardware, it it's invalid.
+ And that was really frustrating.
+ Yeah.
+ One of the, one of the problems that you have, Tim, is that VHDL was originally designed as a simulation language.
+ And, uh, and there are some constructs that are perfectly acceptable in VHDL and are, and, uh, for simulation, but will not, uh, will not synthesize into, into, uh, code, uh, into hardware.
+ So you have to really constrain the, what you, uh, what you use in VHDL.
+ And Jeff, do you get any, any, uh, any warnings about that?
+ Or just, you know, notice that when the, the project just doesn't work?
+ Uh, yeah, it's, it's, it's basically, you find out when it doesn't synthesize properly.
+ Yeah.
+ There's a few things like if you're trying to drive a signal from two places, it's not, you know, it'll, it'll, the synthesis will blow up, but the simulation will be fair enough.
+ You know, one's driving it and the other's driving it.
+ It doesn't care.
+ The minute it tries to make that in hardware, it can't because, you know, now you've got a, a short circuit essentially.
+ And so, yeah, there's, there's a few, yeah.
+ Something synthesizing and just don't work, even though they work everywhere else.
+ I was, it drove me crazy for the first bit of doing this.
+ Cause you know, you write the code and it runs.
+ That's right.
+ Yes.
+ I, I understand.
+ I see.
+ Cause underneath the covers, it's, it's gates simulated with these lookup tables.
+ And there's a sort of a latch on the gate.
+ Um, and then pretty much there's a bit of routing and other stuff.
+ And so it's got to be able to, to sort of make, make gates out of this thing.
+ And, and know where the trigger is the, if you, if you're latching, if you're clocking it like, like Jeff was in his simulant.
+ And so, um, yeah, it's actually ends up on something physical and that doesn't necessarily match the flexibility.
+ Verilog has a similar sorts of failures, the other language.
+ Yeah.
+ And the, the thing to be aware of is in both Verilog and VHDL, there are two, there are two different kinds of, of, of circuit descriptions.
+ One is concurrent where everything happens all at once.
+ And then there are sequential circuits where things happen in a particular order.
+ For instance, my counter is in a process, which is by definition sequential.
+ Um, and the whilst or the when statement, uh, is, uh, concurrent, which means that, uh, it, it generates what we would normally consider, uh, you know, random logic.
+ So those are two, two other things that you have to be careful of.
+ So as I said, this is a very, this is a very brief overview of what's going on in, in VHDL.
+ Very good.
+ I think he froze him.
+ Oh, okay.
+ I was like, did something happen to Gustavo?
+ He's, he's not dead.
+ He's not dead.
+ He's not dead.
+ Hopefully.
+ Hopefully he's not.
+ Oh, dear Lord.
+ He's back.
+ He's back.
+ He's alive.
+ Yes.
+ You're alive, Gustavo.
+ Yeah, no, I, I hear.
+ I hear your discussion.
+ So, um, oh, let me stop.
+ Let me stop.
+ Let me stop recording.

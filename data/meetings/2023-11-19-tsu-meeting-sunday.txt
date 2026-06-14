@@ -1,0 +1,1865 @@
+ All right. It is Sunday, November 19th. And 40 years ago, this month, in theory, you could go into a store and buy a Timex Sinclair 2068. I don't know that they actually landed in stores in November, given some of the documentation we've seen about, about, you know,
+ the manufacturing process. But certainly, in theory, November 1983 was the month. And so we've got a couple things we can talk about. One of the things that we have been talking about a bunch is what a next, next, air quotes, 2068 might look like. And basically, you know,
+ you know, our goal here is to give Jeff a design spec. And then he'll come back a week later with a system.
+ The other thing that they want to talk about, I want to give folks the floor for is Ricardo,
+ Ricardo Calcagno, no, that's not him, is joining us today. He doesn't usually join us because he's got better things to do on the weekend than most of us.
+ But Ricardo,
+ more than a year ago,
+ Ricardo Calcagno, no, that's a great pie. And some other chips and inspired by a design that somebody had done for the ZX Spectrum. He decided that he was going to make it happen for the 2068.
+ And I think I think that's a good intro, Ricardo. Yeah, I'm going to spotlight you. And since we've talked about you, a bunch, your ears were probably burning on the weekends.
+ And we've talked about your project a bunch, but most folks have not heard it directly from you, you know, from the horse's mouth, as it were.
+ So tell us, tell us, tell us how you got started. What was your inspiration?
+ Okay, thank you, David, but you summarize it pretty, pretty much in a nutshell. This and the August meeting, I saw it recorded, says pretty much the story. But yeah,
+ as a small of us, the pandemics brought us a lot of time to develop our interests. And as we were confined, I dusted off my OTS 2068. I bought it online like 10, 15 years ago at that time.
+ And well, I tried to do some, some games and loading and I got so mad to see that there are no, no native storage solutions for for our load machine.
+ Alas, the ZX Spectrum with the Divide E or DivMNC or those kind of things.
+ Actually, I had a spectrum at the time and I had a Divide, which works amazingly. And so I say, why nobody ever developed something like that for our reload machine?
+ So I started digging around. I was, I had zero knowledge of electronics at that time with more than what is an IC and that kind of stuff, but absolutely no, no experience in, in circuits or whatever that is.
+ I came across the, the, the work of a guy named Joel Coleman or something like that in the Netherlands, which in the 2000s, he developed a, an interface for the spectrum directly connected to a PC.
+ And I said, and I said, if this work or worked for a spectrum, should work for a, for a modern environment as well.
+ I started digging with this. I started playing with this. I had to even install a, a virtual machine or with a PC XT and I emulated the, the, the, the serial, the interface to, in order to, or the parallel interface in order to get some things going.
+ And eventually I contacted, and eventually I contacted, I reached Johan and he was kind enough to point me to some directions.
+ I had, I started modifying his, his, uh, circuit and got to communicate eventually to the PC, but I saw the PC was, the PC was not a perfect solution.
+ At that time I, I was researching about the, the TSP, the, the Raspberry Pi Pico, which was kind of new in the market and had a very,
+ very appealing feature, which was, uh, the PIOs programmer input outputs, which eventually had, was started being used by many, many, uh, 8-bit enthusiasts to do some amazing things.
+ So I thought about replacing the, the, the, the, this, the parallel port in the PC with a PIO, program input output on the, on the, on the, on the Raspberry Pico.
+ So, and that worked, that worked, that worked very well.
+ So the next was to hijack the, the save and load routines, which, uh, Dr. Bip, which is the nickname of Johan, had done.
+ I translated those to the TS and it worked, it worked kind of good.
+ Uh, so I published my work on, uh, at that time on GitHub, I think.
+ Uh, and I had a post here about just exactly an hour and a year ago in November, I posted my interface, uh, and David reached me and then Gustavo also reached me.
+ Uh, and at that time also the team, Tim Horner, I was in, in touch with Jeff, like a couple of years before, and then he eventually rolled it onto the group too.
+ Uh, Gustavo told me about this wonderful, uh, TOS extensions or that he has done like 30 or 40 years ago.
+ Uh, and he thought they would come up really nicely with the Pico and that was pretty much it.
+ We started, uh, as suggestion, uh, uh, David, we started meeting on, on February, is that, or March this year.
+ And he was leading us all the way in the, in the timelines for developing the hardware and, and, and the software that the operating system with the features we needed.
+ And then our, our work started to grow.
+ Tim, who is not present today, but gave us a really good hand in, in polishing some of the rough edges of my design, which was very, very primitive.
+ Uh, Tim gave me some, some more features.
+ Then Jeff came along and stepping because Tim was kind of overwhelmed at work at those days.
+ And Jeff took it on him and develop either, even further modification and, and new features.
+ And then we came with a preliminary design, uh, which was, had a 512 K of SRAM, the same amount of flash memory, which holds, uh, well, different images.
+ But that was in a nutshell, the process, right?
+ So what started as an idea, like three years ago, um, I came with a somewhat mature design by November last year.
+ I published and then, well, the rest is a history that brings us to, to now.
+ I don't know how that sounds.
+ Yeah.
+ Yeah.
+ Um, well, and Ricardo, you, you know, you would email me, uh, about, I felt like about once every six months or say, to say, to say, you know, has anybody come up with a solution for this kind of problem?
+ And then I'm like, well, no, but here's some ideas.
+ Yeah.
+ Absolutely.
+ That was the first of my journey.
+ I said, I cannot believe, uh, actually I have to confess.
+ I was in the groups even before, I don't know, before you, while he was on group Yahoo, I was there.
+ I just, I kept reading the emails and stuff, but you know, this was one of those things you say you never have time to do.
+ And then when the pandemic, I had time, I started digging and I say, Hey, there's, there's gotta be some way of loading a damn game into this computer other than the Arduino or something like that.
+ So I reach you as the responsible for the group and say, you know, this, there's something, there's gotta be something.
+ And you say, well, there's gotta be kind of Arduino.
+ And you point me to, to that direction.
+ And, but yeah, that was exactly that I was actually, when I saw your introduction on August, I started digging and actually find the real image I sent you is like two years ago.
+ And yeah.
+ And when you say, no, all right, there's this and that.
+ And I start digging and digging and nothing comes up.
+ I go back to David again and David, are you sure I'm positive?
+ And you say, well, there's that.
+ And, and, and, and that was exactly, exactly the way it was.
+ Yeah.
+ Yeah.
+ But this all will, will be possible without the spare time.
+ You know, I had like 10 or eight, eight hours a day to work on this.
+ So plenty of things to learn.
+ I didn't know how to, to draw electronic circuits.
+ So I, I took a chance on ECEDA and I got my first design from there.
+ And I could manage to print the PCBs and have them, I, I hand mounted them and try, try and this design doesn't work.
+ Send back to, for manufacturing and all that during pandemic.
+ So it was a, a very good year for me.
+ The pandemic was awkward, but, but was very productive.
+ I learned things I never thought I could have.
+ And also I met, I met with this bunch of extraordinary people like Jeff and Gustavo and Tim and, and yourself.
+ I, I knew you, but not as close.
+ And they, it was, it was really a very fortunate accident, this pandemic, at least for me in that regard.
+ Well, and, and Ricardo, you and Gustavo are both in Argentina, Tim's in New Zealand and, you know, Jeff and I are in the upper Midwest.
+ I'm on the edge of, I'm on the edge of the Midwest, Jeff's in the real Midwest.
+ Yeah.
+ Go talk about globalization, right?
+ Right.
+ Right.
+ It's really, it's, it's, it's, it, I can avoid to get sentimental on this because I see myself, as you once told me, that, that teenager in, I, I, even, I live in a part of Argentina, which is somewhat rural, right?
+ It's not Buenos Aires.
+ It's not the big cities.
+ I live up north, and while mine is a rather large city, we are very far from, from all the bus in, in Argentina.
+ Mostly Buenos Aires had much bigger of a scene at that, at those times, the 80s.
+ Remember, of course, no, no communication media.
+ There were no magazines reaching Argentina, my, my city, no, no, only software in cassettes.
+ And, but, even then, I struggled, and I remember asking myself, how does this program in the cassette goes to the computer, right?
+ It's, it's kind of not insane to me, insane to me.
+ And, and all these years later, kind of, I closed my circle, my learning circle, and now, now I get it most of the time, and what's going on under the Google, or below it, yes.
+ And it's a pleasure to, to be working with enthusiasts and, and, and guys who really appreciate and really, this, this, all these kind of things takes us back to our years where we first interact with computers.
+ And for most of us, it even led to a, a work career and, and, and so much, and all started with this small little gray intrigue and mystery to me in those years.
+ And I don't want to say, you know, it's, it's ironic, but, you know, we, I, you know, we, we sort of heard rumors that, you know, Timex dumped a bunch of 2068.
+ In, you know, in Argentina, I mean, literally, that's what we heard dumped, you know, dumped a bunch of 2068s in Argentina.
+ And, you know, and so we had, that was, that was the sum total of, of our knowledge about, you know, the folks in Argentina in 2068s.
+ And, you know, even when I started doing, you know, my documentation and, and reading up and stuff, I just did not have any clue about, you know, how, you know, how you guys were using the computers, how robust the 2068 usage might've been then.
+ And, you know, we did, we developed our own, you know, we developed disk drives and stuff.
+ And if Willie would hear, were here, he would talk about the, you know, the John Oligar disk drive system, you know, and a small, hardcore group of folks in the U.S., you know, which are sort of kept going and going and going through,
+ like you said, like Yahoo groups, and then groups, excuse me, the groups.io list.
+ But, you know.
+ Well, well, David, I want to add something there.
+ Yeah.
+ I've been looking through some of the newsletters, as has Ryan, and they go for a long time.
+ I don't know if they go all the way up to, like, the internet time period, but, like, we were looking at some, I think that were from the 93, 94.
+ Like, they go for a long time, like, longer than I would have suspected.
+ So, I'm actually, I know we're not trying to concentrate on Ricardo's, like, what was going on down there, but what was going on down there?
+ Like, how long did you use your Timex 2068, and how many other people in your area were using it?
+ Yeah, well, thank you, Adam.
+ That's a very good question, but not so much for me, but as to Gustavo, he's a real expert in TS, in experience in Argentina, mainly twofold.
+ First, as I just mentioned, I live really, really far away from all the fuss and fuss about the TS with folks in Resistencia, where I live, my city.
+ We just had a bunch of guys that were on the, on technical schools and gave me a hand, and what we did was mostly folks and trying to figure out, for the very scarce information we had, how this machine worked and how to, mainly what we did was hacking some games and trying to move from spectrum.
+ And, hey, you know, I did this, and I placed top on the recorder when I say this, and I hit break, and that sort of things.
+ Pretty much, not much of that, because, again, this was a machine that was kind of dumped here with no main documentation.
+ But in, in, in, in, in Buenos Aires, there were guys much, much, much, much informed and with much resources in here.
+ And actually, Gustavo can tell you about the TS being marketed here in, in Buenos Aires.
+ Actually, I'm in Buenos Aires right now.
+ And, and there were guys much, much into that, guys that did even the, developed some circuits here for, for some stuff.
+ I cannot record right now what, but they did a whole bunch of, uh, games transforming.
+ And, and there were, there were many, many things going on at this time, uh, at that time for this machine.
+ But here in Buenos Aires, this might seem crazy, but again, in those days, a thousand kilometers, like 600 miles from everything, it was really, really hard.
+ Again, there were no, no magazines, no, there was very, very small, small base of, of people who you could ask in those days.
+ Even less people that would pay care, pay attention to a 16 year old that comes bussing and, and bothering the guys that are working and, oh, go away.
+ I don't know, whatever.
+ And that, that was my reality at 16 or 15 or whatever, but, but just to, to, just to, to summarize, I had the best memories of this machine.
+ This was my first machine.
+ I really loved.
+ I did amazing things with this and with a very little, uh, things I had at hand, but was a guy of my, a friend of mine.
+ Even designed, uh, like switching thing, or we were all trying to be DJs at those days.
+ And this guy managed to not burn the TS and also did a light sequencing something without, uh, whatever.
+ And, uh, and that guy was my Oracle.
+ And whenever I could, I asked some things to, to this guy.
+ Actually, I see him today in Resistencia and, and that was my main source of knowledge.
+ Right.
+ But Gustavo can tell you pretty much a whole lot of things that were going on.
+ This machine was in the scene at least until 88 or 89, Gustavo, is that correct?
+ Uh, yes.
+ Approximately, let me respond the, the, the, how many 2068 arrived to Argentina.
+ The, the count I wrote and I read on, on a newspaper, around 5,000 is the total.
+ But, uh, remember many, many computers arrive as a passenger when the people travel to U.S.
+ and buy directly on the store.
+ I don't have the idea how many of that, but there is a big, big, uh, market of the software
+ in cassettes and, and that's what really great in, in the, in the main cities in the Argentina.
+ Uh, remember after the, the first entry of the, of the Timex, then the second source for
+ the computer was, uh, Cerveni.
+ Cerveni, uh, resell the, the Timex Portugal machines here in Argentina.
+ And that was the second phase of the, of the computer, the, the Sinclair Basic in this country.
+ Uh, I don't know how many machines sell Cerveni in this case was the Spectrum compatible machines.
+ The, uh, 15,000 and, and Spectrum both model sells Cerveni here in those years.
+ So only, only like 5,000 2068s were sold or brought to Argentina officially?
+ Apparently, yes.
+ But I don't know how many for people that travel or, I don't know, another source.
+ Uh, actually I do have a, well, one thing to take into account is many, many computers were smuggled into the country, right?
+ That was what Gustavo was trying to say.
+ Yeah.
+ There were, because in those days in Argentina, it was, uh, very much, much more expensive to go to the regular channels than to go like smuggling things.
+ For instance, I, my own machine was smuggled from a nearby country because it was like one third of the coast.
+ And so, I don't know, I don't know, maybe we could have easily like 50% more of that.
+ But I, I think this should be like seven or 8,000 machines at that time because it, there were many, many, many machines.
+ In my, in my, in my city, um, the, there were, there were two machines at those days, the TI 994A, which was like three times the coast of the TS in Argentina.
+ And all, and then the TS and then a smuggled TS was a one third of the regular price, so to see.
+ See, uh, and so in, in my, in my city, it was the guys that were into this, uh, computer thing.
+ We were split like in halves, half of the guys had a TI and the other half was us who had a, a, a, a timex.
+ That was, there were no Commodores.
+ There were no, there were some micro digital as, as Gustavo said, which is a Brazilian, uh, firm that, that manufactured Spectrum clones and also Atari, um, sorry, Apple 2 clones.
+ But it was kind of later, like two years later.
+ Also at that time in 88 or 89, Commodores started manufacturing the computers here in Argentina too.
+ There were Commodore Dream, Dream, which was a brand here in Argentina.
+ Uh, but that's another story.
+ At that point, uh, the, the 8-bit, uh, world was almost kind of dead because, you know, they were busy and that, that stuff.
+ So, Ricardo, um, give us a, give us a brief rundown and also make sure you don't leave out the part about how I had to reprint the manual because of the new features.
+ Yeah, okay, okay.
+ So, uh, well, um, as, so far as it is now, the, the TS-Pico can, uh, load and save, uh, programs.
+ We call it S-L-VM, which is all save, load, verify, and merge operations are supported.
+ Uh, there is also support for some, uh, files and directory operations, which are there, basically, when you can see the, the, uh, listing.
+ Uh, you can also change the directory, of course, you can create a new directory, you can move to a different directory.
+ Um, also, you, we have commands to, um, change the mappings of the ROM.
+ So, um, the, the, the TS-Pico comes with 500k, both SRAM and dock and flash memory, which can be used to hold either ROM images or whole dock images.
+ So, in 512k, you can store eight 64k docks or 16 ROM memories or a combination of those two, right?
+ So, you can change from one, uh, one ROM set to another on the fly, right?
+ Most of, most of the time, uh, the, the change doesn't affect the TS, but in either case, you can just reset it and get the new setting.
+ You can also mount those cartridges, uh, on the fly, too.
+ You can start with no, no cartridge and mount it later.
+ Uh, but the main goal of the, of the TS-Pico was always, uh, to have an open architecture.
+ We have so much more in mind, we are expecting, so, actually, we are starting the, the work on the, uh, uh, uploading, sorry, updating the flash memory directly from the CD80.
+ So, you will have a pro, supposedly, if this works, you will have a program that will, uh, store a new ROM image in a test, in a predefined slot in the flash.
+ So, you can actually, uh, modify what's in the flash.
+ You can also load dynamically, uh, uh, ROM image and run it from the S-RAM, from the static RAM also.
+ There is support for user commands, right?
+ We can, actually, you will write your own commands on Python this time.
+ And you can call those commands from the TS and get the results back.
+ So, for instance, actually, there is a, an example I've worked, we are working with Gustavo, which is, uh, we still have to, to polish the back and forth from and to the TS.
+ But the idea, for instance, you send to the Pico, uh, unsorted variable, for instance, an array of unsorted values, and have it sorted by the Pico and back to the TS, sort of a coprocessor, for instance.
+ And these commands will be completely user-accessible.
+ So, the user will have, will be able to, to create these commands.
+ So, for instance, we will just provide the means to talk back to the, to the Pico and get the results.
+ Uh, also, we are planning to, uh, have some of the very good features of the Pico available to the TS.
+ Yes, for instance, the ADCs, you could read a, a value from the ADC, from the, from the, from the, from the Pico, Raspberry Pico, uh, ADC, uh, analog to digital converter and, and read it back and have all sorts of, of, of, of things to be done by the user.
+ So, uh, an example of this, for instance, is, uh, one question they asked me in, in, in Argentina is whether the Pico is going to have a Wi-Fi interface, for instance.
+ Uh, the, the answer is, it doesn't come with that at this point because we didn't want to delay the, the launch too much, but it's going to be kind of simple to add Wi-Fi for the user itself.
+ For instance, all he has to do is have the SD card available to the, to a different, for instance, you can use a Tinsy or whatever you want and have the Tinsy right on the, on the SD card.
+ And that's it.
+ The, the Pico will read it from there.
+ This is a small example of, of kind of an open architecture.
+ This is our goal for the people to, with, for interest to modify the hardware in, in any way they wish to add more components or what, whatever they will, they seem, they deem to be, uh, useful.
+ And also this is the, like, uh, starting from, uh, uh, uh, new features.
+ We were of course discussing some, some verse, some enhancement for this once it's settled and the people are comfortable using it.
+ And it's, again, as it's based in, in, in, in Python and, and it's an open architecture.
+ Our hope is that people will tell us what features can be added or even better to what the features themselves.
+ Again, we're, we're, we're planning to, to have the, the API open as much as possible for, for people to, to, to, again, uh, try to, to modify, to add comments, to add features for themselves.
+ And that, that's the main goal.
+ Um, Jeff, do you want to speak for, for yourself and Tim with, uh, about, I mean, we've, we've heard from you.
+ You, a fair bit, you know, along the way, in terms of demonstrating the hardware, you've been our, our hardware demo guy.
+ Um, but you, you also have, uh, suffered mightily, uh, at the, um, at the end of a soldering iron.
+ Well, um, I don't have much to say about, uh, the hardware design since essentially it's kind of a riff off of what Ricardo did.
+ Um, however, um, it, uh, it was designed to be expandable and to, um, allow people to build kits if they wish.
+ Uh, so I'm just basically going to turn it back over to you, David, since I guess people are going to be a lot more interested perhaps in getting a demo of what this thing can actually do.
+ Oh yeah, yeah.
+ That's a good point.
+ Uh, all right.
+ Sorry, if I can interrupt you, David, I do, I do have a question for, for Jeff, who, because I had a private question from, I'm sorry.
+ I don't know how to, should say who asked is, I don't know much of the protocol here, but again, yeah.
+ Uh, somebody asked me, uh, whether, um, let me see, I, I'm reading literally, I am hoping to transfer some program from my Larkin disk to your system.
+ And I say, um, that this is a better, a better question for Jeff, but I, as I understand Jeff has some prevention because this is also designed for people who has additional hardware and have it interact with it.
+ Yeah, the, the short answer, Ricardo is yes, it should work, but they have to ensure that the jumpers for, um, for the not B E are, are properly set, but there should not be anything that the Larkin card can do that would damage the TSP code.
+ Uh huh.
+ Or the computer.
+ Or the computer.
+ Either one.
+ Okay.
+ Okay.
+ Jeff, could you clear up what you said there?
+ I didn't quite say, you said the jumpers had to be not set to, or what was that?
+ There's, uh, the Larkin disk drive, uh, card uses a signal that's called not B E on the, on the Timex backplane.
+ And what it does, what that does is eventually it, it, uh, um, it, uh, in, or it, uh, makes all the, it turns off the memory in the 2068 ROM and RAM.
+ And so if you have two cards that are trying to do that, for instance, in the, the TSP code, uh, if you have two cards that are trying to pull that low at the same time, it, it'll cause the computer to crash.
+ We've implemented a method in our hardware so that, uh, if anyone else, if you will, upstream of us attempts to pull the B E line low, the TSP code will get off the bus.
+ And, uh, we're, um, it's implemented in such a way that, uh, that collision shouldn't happen.
+ And also it will not cause any damage to either the Timex or to any of the other cards.
+ If it does happen.
+ And pardon my.
+ Yes, the, the, the, the idea to avoid this conflict is, uh, all if that the peripherals support the bank switching system created by Timex, but, uh, I not see many, many peripherals that support that.
+ That is the problem.
+ All, all the peripherals normally use the B E signal in a more simplest, uh, version.
+ Okay.
+ Shots only put the signal and that's it.
+ And the real, you need a, a big, big logic to, to handle the signal in the real life.
+ Okay.
+ Similar case.
+ If you put two Larkin system in the same machine.
+ Okay.
+ In theory, you can plug, uh, any bank system in the Timex.
+ You can put one, two, three, or four runs banks, one and piggyback another.
+ And you add memory, but with the 2060 schema, not with the normal schema made by the, the manufacturer of the, of the peripheral in the 80s.
+ Um, so is that to say that the Larkin disk system leverages the B E signal?
+ Yeah.
+ Larkin does use B E.
+ Okay.
+ Yeah.
+ Yeah.
+ And so does, uh, Oligar.
+ With any logic, you need a more, more complex logic to handle the B E.
+ B E is not simple to handle.
+ Right.
+ And the, and the, the mechanism, as Jeff was saying that we've implemented is if something else asserts B E on the expansion bus, that these things are all plugged into, um, the PICO will, will get out of the way.
+ Another, um, thing that just occurred to me, Jeff, is if you pulled the jumper off of the card and put a switch on that jumper, uh, you could physically control B E.
+ So you could just like turn off the PICO while you're doing Larkin things and then turn on the PICO in order to save to the SD card.
+ For example, if you use the ARCO, uh, DIC system, the ARCO use the ROS chip select to, to map the operating system and works perfectly because when you disable the internal memory with the B E, the PICO disable also the, the DIC system.
+ But it's a problem with the Larkin.
+ It's not the, the problem with the, any, the system.
+ And to address your point, David, yeah, we could put a switch on there.
+ I decided to put jumpers on it because the use case with either an ARCO or a Larkin is, is not very common.
+ And the, you know, switch would cost a bit more.
+ I was thinking like a switch with, you know, those, all electronics used to sell this kind of thing.
+ A switch on a set of wires with a, the header that would plug in, of course, all electronics doesn't exist anymore.
+ So maybe, maybe James Cole will sell such a thing.
+ You're talking like a toggle switch.
+ I mean, yeah, just a little slide switch.
+ Yeah.
+ I thought, I thought, I thought the, maybe you had built in logic to handle that.
+ So it would look at the BE line upstream and say, oh, if I'm, somebody's trying to.
+ Oh, it does.
+ Yes.
+ Oh, it does.
+ Okay.
+ If you wanted to force it off, Carl.
+ Okay.
+ Okay.
+ And just like, you know, physically control it yourself.
+ There is, there's a jumper on there that is, you know, it's currently jumper, which looks at that and, you know, will determine, you know, whether to assert or not.
+ That's very interesting with the BE because, you know, like I said, that shuts off all the memory in the 2060s.
+ So whatever asserts that line has to basically take over, right?
+ So that maybe some people don't understand that.
+ So bank enable, which is what we're talking about here.
+ Yeah.
+ That totally shuts the ROM, the RAM, you know, that's, I, you know, obviously it was intended for Timex to use that at some point in time, you know, for their, you know, bank switching.
+ But that never, right, never happened.
+ Right.
+ So here we have people that are taking advantage of that in their own ways, which is kind of neat.
+ Yeah.
+ Yeah.
+ It's nice that Timex is forward looking like that.
+ Mm-hmm.
+ For example, in my case, I use the FDD3 system created in Portugal.
+ And the FDD3 also used the BE to disable the internal memory.
+ And I put there the ARCO controller plus the FDD3 and works perfectly.
+ Because when the FDD3 gained the machine to put the operating system, disable the ARCO.
+ Because when assert the BE signal, the ARCO disappeared because it's put in the dock.
+ It's very simple.
+ The problem is the LARCN does not arm up it into the dock.
+ Well, you know, and a question that comes to my mind is, you know, if you assert BE, you're taking the video memory away.
+ No, it actually does not.
+ Oh, it doesn't disable the video memory.
+ No.
+ So the SCLD continues to talk to the video memory.
+ Right.
+ It's on its own.
+ Right.
+ That's on the other side of the SCLD.
+ Yeah.
+ Right.
+ Carl, your point is a little more subtle.
+ If you assert BE, the processor can't access the video memory, but the SCLD happily outputs a video.
+ Okay.
+ Yeah.
+ Yeah.
+ Because I know it's connected directly to the video memory, obviously, because it needs to read it.
+ Okay.
+ I see.
+ You have a local bus in the video memory and the SCLD.
+ Right.
+ Yeah.
+ When you disable the memory, disable for the CAD and also the peripheral.
+ But the SCLD has a priority to gain access to the video memory.
+ You never lost the video.
+ In the same way, when you access to the cartridge on the same address that the screen, you can gain access to the cartridge in the same area.
+ And you not write the data into the screen.
+ You not have a barcode.
+ Right.
+ Right.
+ Well, I guess that never really occurred to me.
+ But, yeah, that's – I do know the SCLD, obviously, is connected directly because it has all the refresh circuitry.
+ And because, you know, we kind of mentioned that on the list here, talking about the 1500 SCLD, right?
+ Because they went to dynamic RAM in that one as well.
+ So, I'm sure they leveraged what they were doing with the 2068 in the 1500 design.
+ I mean, why not?
+ It's basically the same thing.
+ And it's connected directly as well.
+ So, that's kind of how the RAM RM line – I don't know what RM means in that case, but – or maybe it's relocate memory.
+ I don't know.
+ It moves the built-in RAM up to the 8000 to, you know, BFFF range.
+ So, when you plug in a RAM pack, you know, the RAM pack 16K actually moves back, you know,
+ it takes over the normal place that the built-in memory on the 1500 would reside.
+ So, that's just, you know, that kind of design – hardware design there is interesting
+ because in the 1000 architecture, you can't really run machine code up that high
+ because the way, you know, on the 1000, it uses the CPU to generate the video.
+ It needs a certain memory space that it's looking at, right, for that.
+ So, anyway.
+ Interesting.
+ Cool.
+ Yeah.
+ So, here's the extra – shoot, how do I spot like?
+ There we go.
+ Here's what you see when you turn the thing on.
+ Actually, what you see when you turn the thing on is there's a delay of, what is it,
+ two-ish seconds because it takes – the 2068 boots faster than the Pico.
+ So, what happens is the Pico holds reset down until it finishes booting,
+ and then you get this display, the copyright messages with the new message.
+ And I will just – I'll make a typo first.
+ So, what Gustavo did in terms of, you know, how this thing talks to the Pico chip
+ is he leveraged the existing save and load commands and built a little command set within there.
+ So, everything is – everything that is a Pico command is prefixed by this TPI colon.
+ And so, what this is going to do is tell us what files are on the SD card.
+ And you can see that there's four TAP files.
+ And, you know, as with all things computers, array counting starts at zero.
+ There's two subdirectories.
+ I've not actually – oh, yeah, I did put things in these subdirectories,
+ but we'll worry about that later.
+ So, this – you have to imagine this as a very sophisticated cassette player, okay?
+ So, the very first thing that you have to do is mount the TAP file that you want to actually run.
+ So, in this case, I'm going to tell it that I want – I hope I can spell this right –
+ OK, cool.
+ And it's, you know, this zero OK tells you that it has mounted the file.
+ And if I press return, you'll see that there's nothing in memory yet.
+ And at this point, you can use the regular load, save, verify, merge commands to actually load whatever's in that TAP file.
+ But what I'm going to do first –
+ Before you do that, David, is there a way to, from right here, know what's in the mounted?
+ You know, is there a command to type here that tells you, hey, this is mounted, so you know.
+ Say you walked away and you're like, you know, we're all getting older.
+ But, you know, sometimes I'll walk into the other room and I can't even remember why I walked in there.
+ I'll come back and I'll be like, well, shit, what did I mount?
+ What state am I in?
+ That's a very – see, Carl, see, that's awesome, OK?
+ Because, no, I don't know that we thought of that.
+ Did we think of that, Ricardo?
+ Is that a thing that – we don't have a way of reporting that right now.
+ Actually, David, if you will turn verbose on, verbose true, this is not – sorry, this is a sideline, but in the configuration file, if you put verbose true, it will show the message.
+ It doesn't show the – it just shows OK, but in the verbose message, it shows whether the file was mounted correctly or not.
+ On the 2016?
+ On the – no, it's on the config file, config.ini.
+ Right, but I'm not connected with a USB.
+ No, no, no, you cannot change it in there.
+ Right.
+ But anyway, you can create, for example, an output when you enter the mounting command that the command response message, OK, mounting, blah, blah, blah.
+ That could be possible.
+ The system can support that.
+ You can get a feedback for each command.
+ And you know what, Carl?
+ You could probably use the command that I just used, the tap der command, to do this, because it'll tell you if you don't have – if you don't have a file mounted.
+ The other thing, kind of just because I'm looking at your directory, I don't know that you have Evie's byteback or whatever the heck she calls it.
+ I can't even remember now.
+ Backbit.
+ No, the Backbit.
+ Backbit.
+ Yeah, because her menu system, I think you can cursor around in, right?
+ Isn't that right, Adam?
+ Because you can move to the –
+ Yeah, you can do that.
+ Yeah, you can cursor around in the – but anyway, I mean, that's just maybe for the future, but it's just that way you can pick a file to load, perhaps.
+ Maybe I'm not really getting this, but anyway, go ahead.
+ No, no, you're absolutely correct, Carl, because that's the beauty of this is that, you know, of it being an open source, you know, system is that if you're a person that wants that, you know, you can write that.
+ And have it do the, you know, do all the things like that.
+ For me, I prefer, you know, the cryptic command line and not knowing what I'm looking at and, you know, is there anything actually there, right?
+ Yeah, this gives it a classic DOS feel, you think.
+ There you go, the classic DOS feel.
+ And I'm not surprised by this because this file is – so that first row there, that first block should be a header file, and a header file should only be 19 bytes.
+ But you can see that this one's 54, and I've not even tried to test this.
+ So I will – I will, off the top of my head, try to remember that it is a save.
+ Correct.
+ That's correct.
+ Thank you.
+ Now, it's – now, you probably had to reboot it because it's now pointing – the because send, what it thinks is the header, and it's waiting for sending you the rest.
+ It's waiting for the computer to –
+ Sorry, you have to –
+ So I think exactly the right file to bollocks up the demo.
+ That's cool.
+ Is there a reset switch on the Pico?
+ Yeah.
+ Yes.
+ And there's also one of these.
+ And –
+ Biggate did exactly the same thing, so –
+ No, the Pico's still taking a dirt nap.
+ Yes.
+ The reset switch, in this case, is going to be –
+ Yeah, you have to reboot the whole system.
+ It's interesting that you guys chose colors for the –
+ Oh, no, that's my converter.
+ Oh, okay.
+ Yeah.
+ So Jeff designed a board that uses FPGA to output VGA, which I'm feeding to a VGA to HDMI converter,
+ which then feeds to an HDMI to USB converter, and onto my screen.
+ Sounds simple.
+ So simple.
+ Pico – the Pico doesn't have the HDMI output, right?
+ That's only on the – on like the bigger –
+ Right.
+ Yes, you're correct.
+ It does not have by its own.
+ I'm pretty sure that this one will work because this is a basic file.
+ So maybe at some time – at some point, maybe this could be ported over to maybe the Pi Zero, right, which does have HDMI out.
+ And I know that's what they use in the Spectrum Next, right, to get an HDMI output.
+ That way they don't have to deal with all the licensing issues, right?
+ So what they do is – oh, the Pi Zero.
+ Yeah.
+ I guess it has a –
+ It's got an HDMI – a mini.
+ It's a – you know, or a micro, whatever.
+ It's a mini HDMI output.
+ Because I know in my Spectrum Next, I put that in there, and you get an – that's how you get an HDMI video out of it.
+ Because it has all the HDMI stuff in it.
+ So you don't have to worry about paying somebody, you know, the HDMI consortium to get a license and all that crap.
+ But anyway, that's – that's just –
+ Actually, the – sorry.
+ Jeff is working on a – on a video solution, I guess, that is – is addressing exactly those – those features, if I'm correct.
+ Yeah, Jeff.
+ Yeah.
+ And Jeff will have that ready next week.
+ It's going to have an –
+ Well, you know, I'm just – I'm just kind of thinking ahead a little bit of, you know, how we can get an HDMI out directly so we don't have to start using all these converters.
+ Well, I'd like to see it load a tape.
+ Let's get that far.
+ Did you calculate the power load yet?
+ The converters?
+ There we go.
+ Oh, I wonder what I did wrong with the QED file then.
+ I'll have to look at that.
+ Okay.
+ Well, you're not sharing your screen.
+ No, I'm just going to check it.
+ Okay.
+ Hang on, I've got to stop my – I've got to stop my background.
+ It's nonsense.
+ Okay.
+ Let me close this first.
+ You may want to highlight yourself again.
+ Oh, thank you.
+ There we go.
+ Okay.
+ All right.
+ So, this is the SD card that I've been using for all of my tests.
+ And actually, this is a good example because if there are more than 20-ish files in the directory, you'll get this little prompt here.
+ And if you press N, it will stop.
+ It will not go on.
+ But if you press something else, it'll just keep scrolling.
+ And then at the very end of the list, you do have to say that you want to end that.
+ Okay.
+ So, I am going to load this program, SpaceWar, that Mark Fisher wrote.
+ And Mark Fisher was active in the Capital Area Timex Sinclair user group.
+ All right.
+ So, the 0 OK tells me that it loaded OK.
+ And then if I do this, and if I just press Enter, there's that listing.
+ And I don't have joysticks plugged in.
+ It's going to try to do something that involves joysticks and shooting and whatever.
+ At this point, this is where my demo stops because of no joysticks.
+ But we have Star Trek as well, which doesn't involve joysticks.
+ Shift.
+ There we go.
+ And list the list.
+ I don't have my keys labeled.
+ Nope.
+ Stop.
+ I think.
+ Yeah.
+ Okay.
+ That's, you know, as the Timex does, it uses the last color that you had.
+ Musician.
+ I think Musician is...
+ Can I ask you a question about that Tomahawk program that you tried to load?
+ Yeah.
+ So, I understand why it didn't load.
+ But let's say you'd known the name of the program that was...
+ Like, let's say the program was called Tomahawk.
+ I don't know if it is.
+ But if you called it Tomahawk, like, would it have loaded it properly?
+ Or it just, you can't load that program for some reason because of the header?
+ I think it, well, it's a converted from Spectrum program.
+ So, I think that it has something magic going on.
+ I believe that non-standard header tells us it's...
+ We should look at it, what kind of program it is.
+ Maybe it has a special loader or something like that.
+ Because, again, we just focus on the standard TAP files, which are files that, you know, are like the standard 19 bytes of headers and then the rest.
+ And this, as David pointed out, has 53 bytes.
+ So, it's clearly a non-standard header and a non-standard TAP.
+ So...
+ Is there a way to choose the second?
+ Like the 01?
+ Yeah, of course.
+ Okay.
+ But, again, maybe you won't have the header for that, right?
+ You saw on David's listing on the TAP tier that had kind of a header, which was...
+ Yeah, it had the 00 and it had the 01.
+ But, yes, the DS loading routine won't know how to deal with the block, right?
+ So, it doesn't know what it is.
+ It still looks for 19 byte header and it's not going to find it in that TAP file.
+ Yeah.
+ Of course.
+ Remember that the image, if you have the image of the game or the program inside the TAP, you can load it.
+ The problem is when the image is not on the TAP file and then you need a special routine to load.
+ If you use the standard routines inside the ROM, it works.
+ But if you have a proprietary routine, you need to rewrite the routine and adapt to the Pico.
+ Of course.
+ If you use the standard system, it works.
+ If you use any out of the standard, maybe it does not work.
+ That is the answer.
+ Yeah, and to Ricardo and Gustavo's point, you know, we've tested this with standard TAP files and not...
+ We haven't...
+ And also, David, you can show if you use the TPI column tape and see that it's in parallel, the tape system plus the...
+ I could if I had a TAP player hooked up to my 2068, but I don't.
+ But Gustavo's point is valid.
+ So when you turn this on, by default, it will take over the load, save, verify, merge commands.
+ But you can issue a command that says, in essence, I want to use the cassette drive, right?
+ And so you then do a load and it will wait until you actually give it an audio signal, you know, through the cassette ports.
+ So you can, in theory, if you have some, you know, extremely valuable data hidden away on a cassette somewhere, you know, you can finally preserve this through this means.
+ Yes, you can load the program into the memory and then save to the Pico.
+ It's very simple.
+ You switch the input output to the tape, load the program, and then switch to the SD card and the Pico and save it.
+ And conversely, you could save to tape.
+ Yes, exactly.
+ So we have a bunch of these built.
+ Like I said, Jeff and I have been holding the proper end of the soldering iron for a bunch of days.
+ And Jeff, I don't think you ever want to solder an expansion board again in your life.
+ And I'm starting a couple of new projects.
+ So let's just not talk about it.
+ So an expansion board is this.
+ I don't have one handy.
+ They're all, they're all downstairs right now, but, oh, Jeff.
+ Yeah.
+ It has, it has an edge, you know, it has a little, a card edge connector for plugging into the back of the 2068.
+ I like him.
+ Yeah.
+ Thank you.
+ Okay.
+ Go ahead, Jeff.
+ Put it in front of your shirt.
+ There you go.
+ Plus it has four, you know, card slots in it.
+ Each of which is 62 pins.
+ Is that right?
+ Is it 62 or 64?
+ 64.
+ 64.
+ So four times 64 is a lot of pins to solder.
+ Now.
+ Yeah.
+ That's when you might want to look into, like, I used it on a board I had made for, I got a newest O-scope.
+ Rygo just came out with their 10-bit scopes anyway, and it has a logic analyzer, right, that's built into the scope.
+ Yeah.
+ And some guy came up with a, you know, Rygo wants 400 bucks for their probe.
+ Oh.
+ And it's a little, that's a little, I mean, the O-scope costs more than that.
+ I mean, just barely more than that, you know.
+ So it's like, here's a little probe for 200, you know, for 400 bucks, and the O-scope costs 400 bucks.
+ It kind of doesn't make sense.
+ Anyway, they made a bomb for JLCPCB, and, you know, they can make it for you.
+ They assemble it for you, and it was freaking cheap.
+ I mean, you know, the board's like two or four bucks for five of them, and I think to assemble them was like nine bucks or something like that.
+ It was crazy, and that was with all the parts.
+ Wow.
+ I mean, there wasn't any active part.
+ It was all, you know, resistors and capacitors, but, you know, surface mount, surface mount stuff.
+ Now, there was an IDC connector, right, a 50-pin IDC connector.
+ They soldered that on there, too.
+ So that may be something you might want to look at, because they could do that, I'm sure.
+ Okay.
+ Okay, cool.
+ Yeah, I'll check that out.
+ So, anyway, Jeff, I cannot thank you enough for burning your fingertips 64 times.
+ Hey, I know I pre-ordered the kit, so I saved you guys from that.
+ Yeah, okay, and so then, you know, the other piece of news is we want this thing to be, you know, reasonably affordable, right?
+ And because what's the point of making something like this if you can't buy it?
+ And so the price point that we're thinking about right now is $79 for the Pico and the expansion board.
+ So it's, you know, the two pieces you need if you want to go that way.
+ The reason that you want to consider the expansion board is because, you know, Jeff is looking at building a solution that will output video, for instance.
+ And I have a little circuit board that I'm working on that would let you plug that old general instruments, the SPO256 speech synthesizer chip into one of those slots, right?
+ Is that the one from the Speak and Spell?
+ No, that's TI.
+ Oh, okay.
+ The version of it was used in the Intellivision voice thing.
+ I know what you're talking about.
+ Yeah.
+ And, you know, and other things, because it's basically an expansion slot bus for the 2068.
+ It's very similar to the John Oligar system, which also was a four-slot design.
+ But what Jeff did with this is he put a power connector on it so that whatever you plug in here doesn't necessarily have to be powered by your 2068.
+ You can plug a little five-volt power thing into the barrel connector.
+ And on a per-slot basis, you can decide where that card gets its voltage from, gets its power from, which is really, really cool.
+ And there's some other things it can do, like whether or not it's going to pass that BE signal forward to the slot in front of it if you need that feature.
+ So $79 for the PICO board and the expansion board.
+ If you want to just plug the PICO directly into the back of your computer, you can do that, and it would be horizontal instead of vertical.
+ So it would project out from the back of your computer.
+ And that'll be less, obviously, because you're not getting the expansion slot.
+ And you'll be able to get the expansion board separately as well.
+ And if you purchase the PICO that plugs directly into the 2068, and later you decide you want an expansion board, we're already thinking about how to handle that.
+ Whether it's just a swap or whether we make a little circuit board that plugs into the expansion board and the PICO plugs into the, you know, it's just a set of fingers.
+ It's kind of like a riser.
+ One of those two solutions will be available.
+ So I think that's all the stuff that we wanted to cover about this.
+ And David, I'm sorry.
+ Go ahead.
+ Please go ahead.
+ Please go ahead.
+ Please go ahead.
+ Oh, well, I was just, maybe a question was about upgrading the firmware or whatever you want to call it.
+ Okay.
+ So, yeah, good.
+ Yeah, awesome.
+ So, um, it's a PICO, uh, it has a USB-C connector on it.
+ And, um, Ricardo has figured out how to combine both the MicroPython and the software that, that, uh, you know, does all this magic into one image.
+ And so when an upgrade is available, it'll be up on a, there's a GitHub website that we've set up for this.
+ Um, it'll be available on the GitHub website.
+ And, um, if you're on the, the PICO mailing list, um, we'll send out a message through there.
+ We'll send out a message through, you know, multiple channels.
+ But basically what you'll do is, uh, take a USB connector, plug it into the PICO chip itself.
+ Okay.
+ Um, press, oh, sorry.
+ You have to press the, there's a button on the PICO chip that says, it's called boot select.
+ You press that button, you plug in the USB connector, and this thing shows up as if it's a thumb drive on your computer.
+ And you just drag that new file onto that thumb drive and it automagically fixes itself and unmounts itself.
+ My Mac complains every time it does this because it says, you know, it, uh, mounted without, you know, doing it properly or whatever.
+ Um, yeah.
+ So it's, it's just, uh, it's just really, um, an easy thing to do.
+ And as Ricardo mentioned, um, one of the things that he's working on and has successfully tested is being able to write to the flash chip.
+ And so if, uh, if there's like a future upgrade to the, the 2068 operating system, the stuff that Gustavo has done, um, that's the thing that potentially could go on the SD card.
+ You can load it and ha and program it directly from your 2068 or, you know, um, I'll just have a swap service where, you know, you, you send me, you, you send me a $2 and I send you a new, uh, flash chip.
+ That's correct.
+ David, just one point.
+ Uh, the connector on the Pico is a micro USB.
+ It's very minimal.
+ Oh, is it micro?
+ I'm sorry.
+ That's right.
+ It's not C.
+ We were, we were, we were discussing the other Pico that has a USB-C and remember, but this, this particular edition is, has a micro USB.
+ And the other thing I wanted to, to tell you is right.
+ We were, while we were, we were talking, I tried both, um, QED and also I tried Tomahawk in the emulator, in the Cesarus, and it doesn't load.
+ So these are.
+ Oh, there must be something wrong with that QED image.
+ Yeah.
+ No, no, no, no, no.
+ It, I think they are, they are non-standard loaders that even Cesar UX doesn't recognize.
+ So yeah.
+ Yeah.
+ That's what I'm saying.
+ There must be something wrong with that image.
+ Okay.
+ Okay.
+ Okay.
+ See, no matter the files are okay, but they don't know.
+ And also, uh, again, uh, this won't work with any kind of non-standard loader and neither does any emulator.
+ As far as I know, there are very few emulators that do customize load and save routine because as you might recall, many were anti-piracy and had special saving and loading stuff going on there.
+ So basically, I have a, I have a question kind of related to that.
+ And that's, I know some systems, not to, you know, this, this thing, this is kind of maybe another feature at some point.
+ Once you load something into its memory, you know, the Timex memory, you can just capture that.
+ And that way you can create a file from that.
+ And then you don't have to load, you don't have to load it like a tape anymore.
+ You can just, you already have the program in memory, right?
+ There it is.
+ You just have to capture all the variables and whatever else it's using, but then you could just load that, right?
+ And then that way you don't have to deal with these special loaders.
+ That's, that's, that's the other, that's the other, the other way to do it.
+ I didn't want to break it because that is still very green.
+ We are still.
+ Right.
+ A lot of things to go, but if you look, the, the Pico itself has an NMI button that will do just that.
+ The NMI, as you may recall, is called non-maskable interruption.
+ Sorry, my English, you probably guessed I'm not native in English, but this, what this button does is programmable into the ROM.
+ And in a stock TS, it doesn't do anything, but we, we are, we are in the pursuit of one way of, as you say, capture the image of the TS at that particular moment, even including the registers and all that stuff, and saving it to a snapshot, to be precise.
+ And that snapshot to be loaded again.
+ We didn't want to mention that, but in, in the, in the team, we have been having these discussions.
+ Actually, I do have a couple of Spectrum ROMs that do precisely this from, from, from Spectrum that capture the, the status and save it to, to tap, to tape in those days.
+ And my, my plan is to start digging a little more there and, and try to come up with some function.
+ Actually, David, I think we, we inter, interchanged sometime, a, a saving NMI routine in, in one of the conversations of the group.
+ Do you recall?
+ Bigly, yes.
+ So, that, that's something that we still have to work on, but it's on, on, on a to-do list.
+ Yes.
+ Okay.
+ Well, at least you guys have talked about it, because I know, I know some of these gaming systems, they kind of, you can do that to save a game.
+ Yeah.
+ And then, you know, you can go and play it and you, you die too early, and then you can just go back to where you were and try it, you know, that way you don't have to start all over from scratch.
+ That's exactly.
+ Right.
+ You kind of have the game saves.
+ Yeah.
+ Yes.
+ And in the spectrum world, there's a format, there's a snapshot format.
+ Yes, absolutely.
+ For that.
+ Yes.
+ Oh, okay.
+ Yeah.
+ We are trying to, to do that too, but not, not this, not, not in this release, but it's on our to-do list.
+ Yeah.
+ And, and Carl, Gustavo has a long list of really cool commands that he wants us to implement.
+ Right, right.
+ And, and, and so I should say, you know, one of the ones, one of the ones that I'm kind of interested in is capturing printer output, right?
+ Gustavo has told us, has talked to us about this and has some really, really cool ideas about not just, you know, emulating a, say a 2040, right?
+ But, but, you know, getting a full, full color screen saved as a, as a bitmap file or, or something like that.
+ Yes, absolutely.
+ Yeah.
+ So.
+ The other thing too, just kind of, you know, you're going to, guy's going to hate me, but let's say,
+ say like you put a cartridge into the 2068 is, you know, that would be kind of cool to be able to capture that image straight from the cartridge and put it into, you know, into the flash.
+ That way you have, you know, I know, I know you can get a doc file, but this would be just, you know, Hey, I have this cartridge.
+ I just want to copy it onto the TSP go and be done with it.
+ Right.
+ I don't have to go find the, you know, they're not that hard to find, but I'm just saying that might be a kind of an interesting feature since, you know, you guys are kind of already.
+ Right.
+ Otherwise you'd have to dig out your Stasen Capitals cartridge every single time.
+ I know.
+ I know.
+ And you know how hard that is?
+ I have to follow into the basement to get that cartridge.
+ Is that, as far as doc files, was there any support for that or?
+ Well, regarding to car, this question is better answered to Gustavo.
+ No, I guess I'm not qualified to answer that.
+ And the doc files in this, in this particular release are not supported as per se.
+ The TS Pico comes with two, four cartridge images for you just to try the functionality of that.
+ That's it.
+ But as, as David mentioned, there is every plan to, in order to support DCK, we have to support writing to the flash.
+ Right.
+ And that part is, we have some advances, but so far it's not mature yet as to release it on this version.
+ Okay.
+ As, as far as we can, we can nail that down.
+ We will be able to support DCKs and save them right into the Pico.
+ So I was working on this, like Friday, I guess, and I managed to successfully erase all the, the, the, the, the flash and go back safely to the TS, which was a very fair, necessary first step.
+ And since this involved timings.
+ For instance, I had to wait 18 mili seconds, 18 mili seconds between each, each sector to be erased.
+ I managed to do that successfully and it worked.
+ So right now what we can do is erase the flash.
+ And then we have to start putting the bytes on it.
+ But it's encouraging because we already done this bytes recording onto the flash.
+ It works last time.
+ So I think we're not so far.
+ I don't want to scold the devil and this, but I don't want to jinx it, but we've been some, we've been having some progress in that area.
+ So what's the SRAM for on the, is it just to simulate the Timex memory since you're using bank and able to.
+ Very, very good question.
+ The SRAM is there for two reasons, once to support like temporary ROM files, suppose you are, you're developing something on, on the ROM and you want to try it.
+ Just don't want to save it to the flash yet.
+ The idea is you can write it on the SRAM and boot it from the SRAM.
+ You can boot from the SRAM.
+ And the other, of course, you could mount there a dock, dock cartridge too.
+ And your idea of, of mapping a real dock into the SRAM will, will be something we had to, to look into.
+ Uh, but the, and the other, the other idea is to have that as a full RAM, RAM in the dock that could allow you to in potentially, for instance, you could run around, for instance, CPM there.
+ If you, if you, if we can develop the routines, Gustavo had made some progress there.
+ But basically you can map that SRAM both as a ROM or X ROM, and also you can map it as a dock.
+ Actually, you could map both things at the same time.
+ You can move, map one block of the SRAM to be a ROM and the other block arbitrary to be a dock.
+ And you can go from there to whatever you, to whatever you want to do.
+ Uh, one idea was to use that ROM, that dock SRAM mapping feature for, again, storing data or, or even trying to, to run, uh, CPM from there.
+ Yeah.
+ But again, this is all, uh, work in progress is, is too green.
+ Carl, the, um, Larkin, uh, RAM disk used, um, it mapped its RAM into the dock space.
+ And so a lot of, a lot of the reason that there's SRAM on there is because I want a RAM disk.
+ Okay.
+ That's, that's a short answer.
+ Yes.
+ The other thing too, is you could build a cartridge that used flash or whatever, and you could program your own crap into it and, you know, not even use the Pico.
+ You could just boot it straight from the, yeah, from the cartridge port.
+ Right.
+ Very true.
+ Yeah.
+ Mm-hmm.
+ Yeah.
+ Yeah.
+ Really flexible.
+ Like you, you're not, and you're not even, you're not even required to use, um, you know, to put, uh, uh, a Timex operating system into the flash, right?
+ You can talk directly to the Pico using out, uh, and in commands.
+ So, and you know, you can use that.
+ I mean, it's, it's sort of what's happening under the hood is, uh, you know, the, the, um, the load and save and et cetera, that all uses the out and in to talk to the, talk to the Pico and back.
+ So does the horizontal, what do they call it?
+ The horizontal register for, you know, which chunks are on, is that still in effect when you pull bank enable, when you activate bank enable?
+ Yeah.
+ Yeah.
+ Okay.
+ The thing is, for instance, assume, assume you want an address, I don't know, suppose you use the, sorry if I'm, I'm, I'm, I'm, may I explain, explain it, David?
+ Yeah.
+ Go ahead.
+ Yeah.
+ Assume you want to use the full SRAM 512K for, for doc, a RAM doc, for instance.
+ So you say, I want to map chunk five of the fifth, uh, doc ROM, doc SRAM, and I want to map a chunk six from the third block.
+ You can do that, just that, and you can map whatever you want from, from whatever doc you, you want to do.
+ All you have to do is tell the pickle to map which, which one of the eight SRAM, uh, docs you want to be active at, at, at, at the point.
+ And then you use the horizontal seller register to use the chunk you want to use.
+ You, I, I actually, Jeff and I were trying this and you can move from, from block to block and in different chunks.
+ And you have this, a different value store in there and the TS shows the same information each time.
+ But for, for a test, when we were trying with Jeff, I think Jeff, we, we, we spoke, I don't know, 32, 33,000 with a hundred, a value of a hundred in, in one doc.
+ And then we moved to the other doc and we put 200, uh, and we could read the hundred and do 200, uh, coming back and forth between those two doc, doc SRAM.
+ Am I making any sense to you guys?
+ Yeah.
+ Yeah.
+ And as a bonus, they were in the docs that you intended them to be.
+ So the Pico basically handles the, the, the IO ports there to handle the, not only the horizontal shift register, but probably bit seven, right.
+ And, and, and FE or whatever it is for the doc for the, no, for the XROM.
+ No, no, no, actually what, no, no, the Pico what does, the Pico, the Pico doesn't, doesn't mess with the horizontal shift register.
+ All the Pico does is you tell the Pico what bank in which memory you want to map when there is a home or XROM access or either when there is a doc access.
+ And the Pico is constantly moving and mapping and monitoring the bus and the Pico doesn't know anything about ports or anything.
+ When he sees, when he sees a low, a low address access for 16 K, it goes and see what bank is, is it is mapped to that, uh, access and goes and, and presents that block from the SRAM or the, or from the flash to the bus.
+ And in the next access, the Pico sees a doc access.
+ It presents the whole 64 K for the block use set on the flash or the SRAM and presents that to the bus, right.
+ So basically that's all the people know you have to tell from the TS, uh, what to use.
+ Actually, there is a, there is a command that says TPI memdoc or memboot.
+ And you say, use this block from this memory, either SRAM or flash.
+ And the Pico keeps doing that until you change it.
+ Right.
+ Yeah.
+ And Carl, just to let you know, the, the Pico does monitor XROM and, uh, ROS chip select.
+ So it knows, uh, it knows if you're trying to look at doc or at the XROM.
+ Okay.
+ So it does use HSR.
+ Uh, well, actually it does use HSR and bit seven at FF, um, by monitoring the, the two bus signals.
+ Gotcha.
+ Okay.
+ The idea is you plug in the Pico into the 2068 and you need more peripheral or more or extra
+ hardware with the Pico you have doc, you have XROM, you have all the resources in a single board.
+ And also with the old command building into the memory, that is the most important part.
+ You will not need to load any drivers or any program or nothing.
+ You just only use a keyboard and that's it.
+ Right.
+ Well, hopefully you guys make a, uh, a technical manual for this thing, obviously.
+ Yeah, absolutely.
+ Absolutely.
+ Because, uh, but again, uh, what we wanted to do as Gustavo say is to keep it
+ at the lowest possible level.
+ You don't have to use a special program.
+ You can develop those programs later in basic, in, in, in machine language.
+ Actually, Gustavo, what I'm sorry, Gustavo, I'm going to spoil your, your story.
+ But what Gustavo is working so far, again, may aim at what you, you, you mentioned car,
+ which is a technical advanced user.
+ Gustavo is working in an API API, uh, application programming interface, which basically you will,
+ you can, you can type the commands on the TS.
+ You can say save TPI or whatever, or you can call Gustavo's API, right?
+ In order to do the block switching or even calling the, the, the low level routines, right?
+ Gustavo is working interfacing those routines to machine language or, or basic.
+ So basically what you will have is the plain hardware, a couple of function calls and API to,
+ to access the more advanced function.
+ But it's up to you there, whatever you, you can actually, uh, replace as, as, as David was
+ uh, telling you can actually replace all of the load and say routines.
+ You can do whatever you wish with the, with the, with the, with the system.
+ That's our, that's our goal.
+ We don't want to tie people to, to our solutions.
+ We want these to be exploring and, and, and, and adding new functions as, as you wish.
+ Let me introduce you, uh, on, on 85, when I, a very new user of the machine,
+ I create those extension, the TPI extension for the basic.
+ I rewrote the ROM operating system and create my own version of, of those commands.
+ And I use this interface for many, many years.
+ And according to this event for the 40 anniversary of, of the, of the launch of the Timex,
+ I decided to, to introduce my TPI commands to the firmware at the Pico.
+ That's why you have a ton of, of expansions commands.
+ Actually, the most important command is save, load, verify, and merge.
+ But you can, for example, run the directory, the change directory, or many, many commands
+ that at the moment is supported, but it's not right on the, on the Pico, inside the Pico.
+ But it's supported by the ROM, but it's not supported inside the firmware of the Pico.
+ Right. Hey, Gustavo.
+ Gustavo.
+ Yeah.
+ Um, we only have about half an hour left.
+ And I want to.
+ Oh, okay.
+ Jump to other topics.
+ I, I, I, I didn't expect it to take this, you know, to be this in-depth.
+ Well, it's been a little enjoyable, so.
+ Um, hey, Tim, are you there?
+ Tim?
+ Tim, let's see if Tim is still there.
+ I mean, it's Tim.
+ Yes, Tim.
+ Tim Swenson?
+ Tim Swenson.
+ Yeah, I'm, I'm here.
+ Okay.
+ Um.
+ Yeah.
+ Tim, you, you managed to unload most of that stuff, and it's not taking up room in your
+ house anymore from the bill.
+ It's.
+ Yep.
+ Millimary collection.
+ Yeah.
+ Most of it is now gone.
+ Okay.
+ Uh, especially computer systems.
+ So, I mean, there's a few things left.
+ I'd send out an email last night with an update.
+ Um, but the main thing you may want to know is what the current balance is for the fund
+ for, uh, the group.
+ You guys ready?
+ Lay it on us.
+ Or drum.
+ Okay.
+ Dumb rule.
+ $2,321.
+ Jesus Christ.
+ So, that can be used, I think, however the group wants to use it.
+ Uh, it's either to help with the archiving or to pay for any of these new, you know, if
+ someone, say, proposes a new project and needed some, uh, initial funding to buy parts for
+ testing or whatever, that's, but it could be used for that.
+ However, the group wants to use it.
+ That's money for everyone to use.
+ So.
+ So, you're officially the, uh, treasurer then, right?
+ Actually, I'm going to send the money to you, probably.
+ Bail out as fast as you can.
+ But I've got the funds.
+ Uh, I think there's a few more people pinging me, but it's nothing big dollar items.
+ But, uh, I got my initial $300 back is easily.
+ Yeah.
+ Good.
+ So, again, I said everything else, uh, goes to the group and however the group wants to
+ spend it.
+ But that's a good fair chunk of change to fund something.
+ So.
+ Yeah.
+ In curiosity, how many trips did you have to take to the post office or ETS or whatever?
+ Uh, I think so far about three.
+ That's it.
+ Very good.
+ Well, I was so, they had a couple of big days where I was dropping off like maybe 15 boxes
+ or units to, you know, going out.
+ Um, so maybe a little bit more, but no, there was, I think the, I'll try to do UPS.
+ Uh, so I found pirate ship, which gave you just looks like it gave you discounted shipping.
+ They did a lot of UPS stuff.
+ So a lot of stuff went there, a few boxes to the post office.
+ Um, I thinking so far, maybe total of 30 boxes shipped out boxes, packages.
+ I mean, if someone wants a 2040 printer, that's one box because the box, you know, you want
+ a QL, that's a box QL.
+ That's another box.
+ So I didn't combine those things into big boxes.
+ So.
+ Okay.
+ I think somebody had a, like, I just go through a couple of printers and some, you know, that
+ sort of stuff.
+ Well, Tim, thanks.
+ Thanks for doing all of that.
+ I mean, first of all, going and picking the stuff up and then spending all the time to
+ get it shipped out.
+ Yeah.
+ Luckily, uh, I had the free time.
+ I think I just heard, but, uh, the day before the two days before I picked the stuff up.
+ So I, I, we were, I thought I'm going to be picking up on a Thursday.
+ We actually picked up on a Friday the day before on a Wednesday I got laid off.
+ Oh, so, uh, I had lots of ample time to do this stuff.
+ Wow.
+ I'm sorry to hear that.
+ Well, I got, I got some severance package.
+ I'm doing okay.
+ I got some resumes out.
+ So we'll see what happens.
+ But, uh, it's, I've been, and I think I spent, uh, the first day I shipped, I probably spent
+ about six hours even, you know, going through and packing everything, getting addresses, you
+ know, boxing things up.
+ Uh, I didn't want to just put labels on a, on a, I'll say you bought 2400 printer in a
+ box.
+ I don't put a label on that box.
+ So I actually wrapped it in, um, brown paper, you know, shipping stuff.
+ Uh, and then, yeah, pirate ship was nice.
+ I print out the label, slap it on.
+ Um, but first I actually addressed everything then, then did the show.
+ Oh, look, I didn't need to do that.
+ Cause this comes up with our own shipping label.
+ So made it a little easier and then dropped them things off to the, uh, the, uh, UPS store.
+ So, um, I think the first batch I sent out last week, everyone should have second batch.
+ Which I think was Thursday or Friday.
+ I think a few more things went out yesterday.
+ So.
+ Oh, yeah.
+ And I kind of, I kind of note, you know, I got a 2050 from you and I, I've never seen, or
+ that I can recall, um, you know, uh, the 2050 modem has actually labeled Timex Sinclair
+ 2050, which this one is, it's like serial number 22, which is kind of, and I didn't even think
+ Timex sold any of those because, you know, they, they pulled out of the market.
+ Are you sure it doesn't say Westridge 2050?
+ It says Timex Sinclair 2050.
+ Oh, Carl, we're going to need it.
+ You're going to have to take some pictures.
+ Seriously.
+ Yeah, because all, exactly.
+ All the ones I've ever seen were, you know, they pulled the labels off and put Westridge
+ 2050 on there.
+ And this one actually set, you know, the label on it is on the front, Timex Sinclair
+ 2050.
+ Whoa.
+ I still have some more of those that are uncased.
+ They're just empty.
+ Yeah, right.
+ I think like one or two that don't even have the connectors.
+ So there's bare boards.
+ Uh, no idea where, uh, Bill got these.
+ I think he got the Exetron drives because Exetron was local.
+ And I think I saw him do some work for them.
+ Where was the rest Westridge modems made?
+ Were they there?
+ Anchor Automation was the ultimate maker.
+ Where were they located?
+ Oh, gosh.
+ I don't know.
+ That's a good question.
+ Uh, okay.
+ Cause he might've gotten it through some others, you know, right, right.
+ Some of the material came from another collector that he got the, uh, their, their, their cast
+ off basically.
+ Right.
+ Somebody.
+ Um, cause I think you had two 2050s that were in cases, right.
+ In the case.
+ Yes.
+ Obviously I got one of them and I don't know who got the other one, but, um, it'd be interesting
+ to see if there's says time X and clear 2050 on it.
+ No, I'm pretty sure it just said Westridge.
+ Cause I remember looking at that one.
+ Um, so interesting.
+ Cause I was like, cause I was like, I've never, I don't think time X ever sold them.
+ No.
+ You know what I mean?
+ I don't know.
+ I've never seen a box, you know, like a, like a, like a, you know, box that would be
+ on, on the shelf of the 2050 modem.
+ I can't even remember.
+ Um, press releases.
+ They were promising the modem.
+ Oh, it'll be out next month.
+ Right.
+ Right.
+ Never actually got it finished to ship.
+ And then they'd be like, you know, February, they're like, Oh, sorry, we're done.
+ Yeah.
+ That's what I remember.
+ The Westridge folks or whoever was anchor, whoever was actually had a couple pre-labeled ready
+ to ship out the door and go, you're quitting.
+ What, and then got rid of them.
+ Yeah.
+ Like I said, this serial number is 22.
+ So it's definitely an early, an early run.
+ Some of the bare boards were sold as a basis for an RS-232 interface.
+ Yeah.
+ My, my, my modem also say Westridge 2050.
+ But if you read the documentation for Timex, the Westridge use two ports to two IO ports.
+ And if you see the documentation, the internal technical document for Timex, Timex allocate
+ four ports for the modem.
+ I assume that the modem created or thinking by Timex is different than the Westridge cell.
+ Maybe the Westridge is the thousand model adapted to the 2060-A.
+ It's not the original thinking for the 2060-A.
+ Yeah.
+ I don't know.
+ Cause I know you can use the modem on both, right?
+ Cause it has a TS-1000 connector on it.
+ Yep.
+ Even, even my, even this 2050.
+ It's, it's got a TS-1000 connector on it.
+ So, but yeah, I've just never seen one that just kind of popped up my head.
+ It's like, I remember I was looking at it.
+ It's like, damn, it says Timex Sinclair 2050 on it.
+ I'll be damned.
+ Get some pictures.
+ I did scan the covers and back covers of some of the books that David didn't have pictures of.
+ Yep.
+ So that he, I sent those to him because I'm like, oh, I've got this.
+ I might as well, well, you know, you know, scan it, took a pictures of a few pieces of hardware, I think.
+ Yeah.
+ Yeah.
+ There was a, there was a, a real time clock module that was made for the 1000 that you took some pictures of for me.
+ Okay.
+ And there was that Damco spectrum ROM.
+ Yep.
+ That fits on the back extension that actually got shipped out.
+ Yep.
+ That's the twister that goes with the, uh, Damco sold the, um.
+ Waffle drive.
+ Thank you.
+ Yes.
+ The, the BSR version.
+ Um, and, and with that twister board.
+ Yeah.
+ Cool.
+ Um.
+ Twister board or was just, uh, oh, okay.
+ It's, it's a ROM and a twister.
+ Yeah.
+ Oh, okay.
+ Yeah.
+ Well, it went to someone who bought a waffle drive.
+ Which is perfect.
+ Um, I think that went out just recently.
+ So I went to Carl.
+ So he's got, also sent him a bunch of the, uh, Exitron spare drives.
+ Yeah.
+ Thanks.
+ He's got the real marking on this.
+ Well, I know too, this, I also noticed that, you know, there was supposed to be an A and
+ J for the 2068 and there is one that's in like a case, uh, and I can't remember what
+ it says on it, but you know, the, the one I have for the 2068, you know, it uses a later
+ mechanism.
+ Like I was talking to you before in the other meeting that uses a different tape, right?
+ It uses a newer tape.
+ Um, doesn't use the real thin, you know, the skinny tapes that the original, you know,
+ right.
+ It uses, I guess you were saying the waffle drive uses the same thicker, it's a thicker
+ tape, uh, cassette.
+ Um, but none of those drives that I got were, were, uh, of that, you know, didn't have that
+ mechanism in it.
+ I mean, the casing, um, was similar to the one I have.
+ It was the same.
+ It looks like to me.
+ Uh, but the cassette, you know, the mechanism is obviously for the, the, uh, Exitron, you
+ know, the original Exitrons.
+ Carl, didn't you get a waffle drive?
+ I did not.
+ No, I didn't get the, that one.
+ I thought you did cause I shipped you the, uh, the Spectrum, the Damco thing.
+ All right.
+ Uh, I still have a waffle drive.
+ So let me pick my, write, write a note.
+ Do you have a, well, what does it look like?
+ I don't, I don't know if I know what the waffle drive looks like.
+ It's the one that's black with the Spectrum, uh, coloring on it.
+ Yeah.
+ It's, it's, it's an all black housing.
+ Well, go ahead.
+ I have a question regarding the, the, the, the twisted board with the Spectrum ROM.
+ If you have this, uh, adapter, when you need to disable the internal, uh, ROM memory, you
+ disable also the, the card, the, the adapter memory when you receive the ROG chip select signal?
+ Well, looking at the Damco, um, interface, there was a physical switch on it.
+ So I'm assuming this would turn on or off the, uh, the Spectrum ROM.
+ Other than that, I don't know much about it.
+ Okay.
+ But maybe replace the internal ROM or change the, the Timex ROM by the external EPROM.
+ But I don't know if receive the bus, the signal, okay.
+ Disable the ROM.
+ Like for example, you need to connect an interface one on those twister and this works or not.
+ Because you need disabled votes.
+ You need disabled the EPROM plus the internal ROM.
+ When the interface one say, okay.
+ But this, this twister is not for the interface one.
+ It's only for the, uh, uh, roadtronics wafer drive.
+ Ah, okay.
+ And it has no, the, the, the wafer drive has not, I think it's just has a, it has a small ROM chip in it, but it doesn't have very much smarts.
+ All your stuff just shipped out recently.
+ So the chip is like me.
+ Take a look at it.
+ Yeah.
+ If nobody got the waffle drive, you know, maybe, maybe I should get that, but I think somebody got it.
+ There were three of them.
+ Three waffle drives.
+ Three of them.
+ I still have one left.
+ And yeah, there were three waffle drives.
+ Okay.
+ I've never, maybe I just haven't.
+ I got one spare waffle drive.
+ I also have another waffle drive in pieces.
+ Um, which, so we'll talk offline, Carl.
+ Okay.
+ Cause I also noticed the 1000, you said the AJ 1000 drive?
+ Yeah.
+ And then.
+ Yeah.
+ It was in the box.
+ That one's actually really, really late.
+ Yeah.
+ That's a late model.
+ That's like 1985.
+ I'm like, wow, that's pretty late for a AJ 1000 drive.
+ I mean, it's actually in a 2000 case.
+ You know what the 2000 drive is in and it talks about it.
+ And then they got a sheet that says, you know, I guess they were using the, the memo tech cases,
+ uh, for, for the interface and they quit making those.
+ So it's just a bare interface card and they tell you, you know, Hey, don't, don't spill water
+ on it or touch metal on it, you know, and stuff like that.
+ And that, uh, and it does have a ROM on it.
+ Yeah.
+ Even the 2000 has a ROM.
+ Um, but I don't, I don't know exactly what the ROM, you know, interfaces to, um, obviously it probably takes over the, the, you know, the load and save commands and kind of intercepts those.
+ Well, that's, that's that, that's that code that, that ROM is what, um, um, Clark Hawkins, uh, I don't know if you were here for his, uh, when he was on, but that's the, that's what he worked on.
+ And, and the guy who, uh, did, um, tiny basic, uh, whose name escapes me right now.
+ Um, anyway, um, wait, can I ask you if you brought a, so there's a tiny basic.
+ That's already been ported to the 2068.
+ No, no, no.
+ The, the guy, there's a guy who's partially responsible for a tiny basic and his name, excuse me, I think maybe, uh, hang on.
+ I'm getting, it's okay.
+ I don't want to, I don't want to take this off topic.
+ We can come to that later.
+ Not Dennis Allison, but somebody else.
+ Anyway, um, he worked with, um,
+ Exatron to develop that, uh, operating system for the, for the, okay.
+ Exatron floppies.
+ And I just want to throw it out there too.
+ I don't know if anybody, uh, like for the 2000 version of the A&J micro drive, you could actually have a parallel printer port.
+ There was a parallel printer port also built into that, but you needed to have the ROM, um, plugged into the interface board.
+ And I don't think mine has the parallel stuff.
+ So I don't know if there's a, you know, probably not a copy of the ROM that they use for the parallel port stuff.
+ Cause it's got a separate socket in there.
+ If I recall, right.
+ Right.
+ For the parallel port.
+ 2000 version had was, uh, had two interface connectors.
+ So you can have two drives.
+ I found the parallel cable.
+ So that's also on your way to you, Carl.
+ Okay.
+ So I, a lot, a lot of loose stuff I had running around my guy cause a hardware guy that's throwing his box.
+ And I know I haven't, I haven't opened up the, the one that I got from you because that is a TS or that AJ 2000 interface.
+ I just don't have the drives, uh, the 2000 drive unless, you know, I don't know if the, the old ones will work with it.
+ I don't know.
+ Um, but the same pin out, I think.
+ Yeah.
+ Yeah.
+ So you can just plug the box into the interface.
+ Carl, can you see this, uh, picture here?
+ I see that.
+ Yeah.
+ Li Chen Wang, who wrote, who did that tiny basic and worked with Exitron.
+ This is a picture of his ROM.
+ This is, I believe for the, uh, for the model one, but you know, the code would have, um,
+ Yeah.
+ Cause I know, I know, uh, Tim sent me two bare boards.
+ I think that's the, what I'm looking at.
+ I have two bare boards.
+ There's nothing on them.
+ They're just bare.
+ But, um, yeah, I sent a lot of things to a lot of folks, so I can't, but I still have,
+ uh, one waffle drive and at least one Exitron drive.
+ And then some, which I thought might've been for the, for the, uh, Tandy.
+ And then some cable with like a ribbon cable with an Exitron, something in the middle.
+ So, uh, I can go get it.
+ If you want me to show it to you, but I, you know, all fails, I may just start shipping
+ stuff to Carl.
+ Here we go.
+ I'm going to get a letter of complaint from his wife.
+ He's going to be like, where is this Tim fellow?
+ Where does he live?
+ Yeah.
+ I don't know if he gets to Tim's house.
+ Far enough away.
+ Well, I, I, you know, I've used the A and J.
+ I think, uh, art must've got some from them because I know I, I used them, you know, when
+ I was developing that diagnostics ROM, right.
+ Or diagnostics cartridge.
+ Um, cause I certainly didn't use tape.
+ Okay.
+ It was all, that's why I don't have the tapes for that.
+ Cause I don't think they were ever on tape.
+ It was all on the, it was all on the A and J 2000 version.
+ Okay.
+ That's the drive I was using.
+ So, um, you know, and I, I had to give all that back, um, when I was done.
+ So, but I know I saw the 1000 version too, that he had.
+ So that's why when I got that box from Tim, it's like, wow, this is really similar, but
+ it's the drive is newer.
+ You know, that physical drive is in, is in the 2000 versions box.
+ Yeah.
+ Right.
+ And, um, you know, the interface is there and, you know, you put, I guess maybe those
+ tapes came with it because it was like, you know, Bill had some stuff in there where
+ he was, you know, prices for it and stuff like that.
+ And I guess they got it through a, uh, a user group by, um, so it was cheaper.
+ I mean, I think he bought like five of them or something like that.
+ And he got a cheaper price, but anyway, yeah, the A and J stuff, I kind of, I just, it's
+ a little nostalgic for me because I used them.
+ And so, um, yeah, I mean, if you want to send that stuff, that's fine.
+ You know, I, I certainly don't mind it.
+ Hey, uh, real quick, Tim, you're going to work on a, you're going to try to work on
+ a timeline for the, for Timex.
+ Uh, more than that.
+ So I don't like to announce things before I get them mostly done, but we'll talk about
+ it.
+ Okay.
+ So basically you mentioned, you mentioned, you mentioned time and I'm recently in the
+ spark interest in me.
+ I like doing research.
+ I like doing history.
+ I like computers.
+ So I want to work on a document that covers the entire timeline of Timex computer corporation.
+ Cool.
+ Um, not too, too detailed where it's like, Oh, this is kind of boring, but detailed enough.
+ And, and, and, you know, uh, I work with David cause he's got all of the material, uh, he
+ knows what's available.
+ I just spent yesterday going through, uh, sync magazine timelines, Timex user, uh, you know,
+ much as they in there, uh, there's a lot of documents in online that have that was, they
+ were stuff that we're planning to do.
+ So I can be part of it, um, George, I read, uh, the two Sinclair books, uh, Sinclair story
+ and Sinclair and the sunrise technology to talk about how, uh, so I think it's really document
+ well is that, uh, Timex actually was the second source for the ZX 80, not just the ZX 81.
+ There's the ZX 80.
+ So, uh, so eventually it'll be a, I'm thinking it's probably like 20, 30 pages or about Smith
+ more if there's pictures.
+ And so, uh, it'll take a bit of time to work on, but I think it'll be interesting to do
+ it.
+ And again, I'll ping David on it, uh, to help me on this.
+ Cause he's got all the, knows where things are as a couple of questions.
+ Maybe I'll generally put questions out, try and find sources of our, uh, information and
+ try and get, you know, original, uh, some, Oh yeah, this happened.
+ Well, okay.
+ Where's that documented?
+ So, and this would eventually go on to David's site or this would be our actual paper doc or
+ not a paper.
+ It'll be a published document.
+ Uh, yeah.
+ Go on David's site.
+ It'll go on my site.
+ It'll be, you know, creative commas license.
+ If anybody's been on my website and looked at the ogre document, it's something like that.
+ That was a, Hey, wouldn't it be, wouldn't it be nice to have this nice history document
+ on this?
+ So I went and did it and that turned out to about 90 pages and took about a year to do.
+ Yeah.
+ So this might take about less time, but it'll take, you know, I'll take my time.
+ I can just rush it out and get it done.
+ I know Ryan, I know Ryan's kind of into the, you know, when did the 2072 to 2068 name change
+ happen and, you know, when did they cancel the 2048?
+ Right.
+ Because that was obviously in the, in the works.
+ And of course, all the TS 2000 stuff, right?
+ Because I think the name change came so late that, you know, most of those books and things
+ were already kind of written and done.
+ And so they just called it.
+ What, uh, what I was fine.
+ I find and remember too, was just, I think sure.
+ Lots of those things got started early, probably before they were had nailed down the exact product
+ numbers, but also there was lots of talk.
+ And I was seeing in some of the newsletters of mention of the 2000 series, like it was
+ known that there was planned for multiple things.
+ And so it always just felt like, okay, well, that's just a generic term for all the computers.
+ And as obviously later at some point they dropped 2048.
+ What I noted in things I read was that they were talking about the 2048 and the 2068 together.
+ So the 72 had already been renamed at that point, but the 48 not dropped, obviously.
+ And so obviously that came later.
+ So up until probably late when the 48 was dropped, it was known there was going to be a multi-machine
+ group.
+ Um, and certainly before the proper 2000 reworking into the 2068, 2048, um, those references are
+ probably to the actual 2000 machine itself.
+ But that was, you know, very early and just prototype, uh, thing.
+ So I was just noticing these, these things and, uh, I've been trying to keep a, uh, a timeline
+ document that I need to put some more references in.
+ That's what I was working on actually.
+ And I was going to send to, uh, Tim.
+ I didn't know he was going to go off into a, uh, quite an ambitious effort is that.
+ So I can certainly send that on if it's of any help.
+ Sure.
+ Sure.
+ Yeah.
+ This would be a group project.
+ I'll document about, you know, to health help.
+ Uh, and then the end there'll be creative commas licensed and just, uh, something I think
+ it'd be fun to do for me.
+ I probably spent way too much time yesterday on it, but it was raining.
+ So I had the time, uh, I want to say maybe six or eight hours doing research, going through
+ and what I decided to do, uh, previously what I would do is I would get an article from some
+ magazine printed out.
+ Well, now what I'm doing is actually annotating it into a word document so that will, the end
+ result can be the research document with all the information, the original information
+ and the actual document to read.
+ And I think a lot of that, that finite information, you know, not finite, uh, the granular information
+ you're probably going to have to find in the, in some of the newsletters, right?
+ Especially the big, the bigger user groups, the ones closer to Timex, you know, probably
+ up there in the Northeast.
+ Uh, and then maybe obviously some of the ones.
+ Oh, the Boston computer society, yeah.
+ Yeah.
+ I noticed I, so I did find David point me to some, uh, press releases.
+ I know some, I'm reading like, those are awfully familiar.
+ I think a lot of the, uh, newsletters, news groups, uh, newsletters just basically echoed
+ from the press release.
+ Well, you saw that the one that I, that I think I mentioned was that clearly they were having,
+ uh, being fed something either from Timex reps or just rumor that for example, the 1500 having
+ bank switching, um, that obviously never happened.
+ So I don't know where all that was coming from.
+ Hey, real quick.
+ Um, since we only have in theory, five minutes left, um, and some people will want to ditch
+ in the next five minutes.
+ Our next meeting is Monday, December 4th at 9 PM.
+ Um, and perhaps we can actually talk about that 2068 next ideas, uh, going forward.
+ Um, one of the other things that we talked about in the, um, groups is, um, using the 1000
+ largely for robotics.
+ Um, and, um, um, you know, I would love to, I would love to hear if anybody ever explored
+ that, you know, within our group.
+ Um, and then one of the other things that really, uh, uh, interests me because, and, and, and
+ Adam as well is, um, role-playing games on the 2068, you know, in terms of what was
+ available and, um, Adam's question, uh, uh, was kind of fortuitous because I have this
+ thing, uh, back to Kickstarter a while back for a game called Notorious, which is a solo,
+ um, sci-fi tabletop role-playing game for one player.
+ Um, and the way it's designed is it uses all of these, uh, these tables and it's, I think
+ it's all B6 based.
+ Um, so it, my, my belief is that they would lend itself well to a conversion to, you know,
+ program written in basic.
+ And so I had started sort of sketching that out in, um, um, you know, in a text editor
+ a while back.
+ And that was before I brought up the RPG.
+ It was, it was several months ago, actually.
+ Yeah.
+ Yeah.
+ Yeah.
+ I'll, uh, I'll, let's see if I can show that.
+ Uh, let's see this camera.
+ I'm going to turn off my background, don't I?
+ Uh, so here's that, here's that book.
+ Um, and as you can see, you know, sci-fi-ish, you know, guys that look like bounty hunters.
+ And that's basically what you're doing is, is for my, for my recollection of, of reading
+ this is that you're, you're given this sort of, you know, bounty hunter ask assignment
+ and, um, you go through and, you know, uh, somehow, somehow capture, uh, somebody or do
+ whatever.
+ Uh, so there's that.
+ That's the paper RPG solo.
+ Yes.
+ Yeah.
+ It's a solo game.
+ Yeah.
+ And there's actually a number of solo ones, the couple of our solo ones for the fantasy
+ trip back in the eighties.
+ And I know that, um, God, who's a flying buff.
+ There was a, uh, flying Buffalo, another role playing game that was aimed a lot of solo work.
+ I've been from tunnels and trolls.
+ Oh, was it, was it solo?
+ Okay.
+ Okay.
+ Yeah.
+ Tunnels and trolls had problems.
+ Their spells were like the control spell is called.
+ That's a massive, you know, you read this ago.
+ Okay.
+ I'm done.
+ Okay.
+ All right.
+ You had, you had me for a second there, Tim.
+ So I actually had a copy of tunnels and trolls and handed it up.
+ Nope.
+ Not for me.
+ So I was, I was kind of collecting a lot of RPGs for a while cheap, you know, cause I'd
+ get them discounted or, oh, you know, the, uh, the go to the conventions and go to the
+ flea market section and buy things there.
+ Yeah.
+ Yeah.
+ So the, you know, I've got, I've got a couple of these sort of solo RPG things, but this
+ notorious one looked like it would lend itself well.
+ And that maybe the artwork work could be somehow converted a little bit, um, similar to what Adam
+ has done in the, um, Valley Alley world.
+ Oh, so you, yeah, no one will know what you're talking about.
+ Exactly.
+ Yeah.
+ If you get the storage device going, you can basically store the artwork as a JPEGs or whatever
+ gifts.
+ Yeah.
+ And, uh, and just, just load them from storage.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ Because it's not tape.
+ It'll be so much faster.
+ Yes.
+ And so you just, it doesn't matter how much it just loaded directly to the screen.
+ You got infinite amount of storage space.
+ Well, not infinite, but a lot, a lot to load up images.
+ Yep.
+ Yeah.
+ Yeah, exactly.
+ Um, so Adam, I don't know, are you interested in programming in basic on the 2068?
+ Oh, I don't know.
+ Um, Ryan and I have actually talked about, um, the use cases that are going to be used
+ for this device that we were talking about with the Pico earlier in the, um, meeting and
+ how many people will actually be saving to the device rather than loading from it.
+ Um, and we were wondering what's the percentage of people who actually will use it for that?
+ I mean, we, we don't know, but I mean, not very many, I suspect, you know?
+ Well, yeah, right.
+ I think that the use case for people saving is also the same size as the use case for people
+ who want a Ram disc.
+ A hundred percent.
+ A hundred percent.
+ It's a very small group of us.
+ For those who don't have practice, I used my A&J 2000 alongside the Oligar, both the same,
+ almost the same time.
+ But back and forth, I could transfer files.
+ What did you use to switch back and forth, uh, Paul?
+ Uh, the A&J micro drive, the A&J 2000.
+ Yeah, how did you switch?
+ Just used them in parallel.
+ Yeah.
+ Oh, okay.
+ Different commands.
+ Oh, okay.
+ Okay.
+ And so they would kick in their own, um, kick in their own ROM based on their own schemas.
+ Yeah, on the flags that were sent to it or triggered.
+ Okay, cool.
+ Cool.
+ So, uh, Carl, you'll be ready to do show and tell, right?
+ Uh, next meeting or the one after?
+ Thanksgiving's coming up, so there might be some time off there.
+ I don't, yeah, I got some projects.
+ Like I said, I wanted to do that 1500 that's silver, right?
+ And, uh, I wanted to mail, I actually want to make a 2000, uh, in a 1500 case, right?
+ With the black, cause I had to get a spectrum keyboard and all that kind of thing.
+ But anyway, just, you know, they're, they're, they're irrelevant as far as reality is concerned,
+ but it'd be nice to have a physical.
+ You know, Carl, I find it awfully suspicious, uh, that you have a Timex Sinclair 2050 modem
+ and you're the person who wants to make all of this hardware that never existed before.
+ Yeah.
+ Yeah.
+ Well, you know, I was surprised when I saw that, uh, that label on there.
+ I was like, I don't know that they ever made any, you know, that said Timex Sinclair on them.
+ You know, I'm sure they did, you know, they probably were in the warehouse getting ready
+ to be shipped out, but, um, yeah, that's, I was actually kind of surprised there, that
+ there weren't, as you, as you just said, is that surely they must've had some labeled that
+ way already.
+ Right.
+ And all, like I said, all the ones I've seen, even back then, back, you know, in 84, they,
+ they said Westridge, cause I mean, there was the story on it, right.
+ That Timex was ready to come out with them and they folded and, uh, anchor automation decided
+ to sell them anyway.
+ Oh yeah.
+ That's another thing, but let me just spotlight this real quick here.
+ So to your point, um, um, Carl, they made, you know, Timex made a lot of labels, it seems,
+ you know, for things.
+ And it's kind of hard to tell, but this one is, um, it's a real thin, um, um, label and
+ you can, you can, it's got a, a, a sort of puckering to it the way that it's, um, a dome
+ to it.
+ Well, no, it's, it's, it has, it's, it's got a convex curve, um, like I said, it's real hard,
+ but it's because I think, um, you know, whatever the plastic, uh, on top of it has a different,
+ has shrunk at a different rate than the, maybe the paper underneath.
+ Right.
+ So it's curling, right.
+ Are those actually, but this one,
+ or for the, the, the 1000 kind of cutout, but the, those were meant for the, the 1000
+ shaped prototype, right?
+ That's what, that's what my suspicion is, is that these were, you know, these are clearly,
+ you know, iterations of labels that they were thinking about using for the, um, um,
+ and as I mentioned, you know, to you, David, that I would like to get one of the black ones
+ or maybe two of them.
+ I don't know if you want to give, you know, take that away.
+ So many, you only have four of them, but, uh, cause I do want to make at least two of
+ the 1500s in the 1000 case.
+ And I think the black on silver instead of the silver on black would be kind of cool, but
+ anyway, that's why they were, maybe that's why they were black, you know, cause they, but
+ it's, it's hard to say.
+ I mean, there's, I don't have any documentation about, about this, you know, at all.
+ And like I said, I can, you know, I, I had a sheet I made decades ago where I scanned in
+ a 2068 one or one of the, one of the real labels and I just, I just copied them, you
+ know, I made them the right size and I copied, you know, there's probably like, I don't know,
+ 50 labels on that sheet that I have, but I went in there and edited it so that I made
+ like a 2000, a 2010, 2020, 2030, 2040, 2050.
+ So, I mean, they're already pre-made.
+ I just, you know, need to print them out on, on a, you know, adhesive paper.
+ And then I can, I've got, um, clear, uh, spray that you can spray on the paper, right?
+ So it's sealed, you know, they won't.
+ And so I've used that years ago to put labels on different things, but I haven't done that
+ in recent memory, but that's kind of what I had planned to do with the 1500.
+ Right.
+ And, uh, the 2000, right.
+ When I make, when I make that, um, so I have that, but you know, those aren't original
+ stickers, you know, like those are, uh, those are, you know, real physical stickers.
+ Right.
+ Um, and the other thing too, is kind of since we're on the 1500 thing is the ROM.
+ I sent some pictures in the list.
+ Yes.
+ I don't know if you saw those.
+ Yep.
+ Yep.
+ Yeah.
+ Cause, uh, yeah.
+ Cause what's his name had an earlier one, an early 1500 and has a Tachi.
+ Yeah.
+ It has a Tachi ROM on it, but the later one part that is the, what is what.
+ Yeah.
+ And the, the, the, the six digit after it is the same on both the, the later one, because
+ it says Timex Sinclair or copyright Sinclair, copyright Timex.
+ Kind of like they, you like in most of the 2068s.
+ Yep.
+ Yeah.
+ They have, I don't know who made those particular chips, but they don't have the 338.
+ Right.
+ The date codes right before it, but the 810, whatever the other digits are that they're
+ the same.
+ Okay.
+ So it's obviously the same ROM, but, um, anyway.
+ Yeah.
+ If you can find some, that would be, uh, then I'll have to modify the socket.
+ Cause I think an EEPROM doesn't have the same pin out as those.
+ Yeah.
+ I'm going to have to hack it in there.
+ But, um, that's a Ryan's point, you know, well, we talked about it on the list that there's
+ no, there's no real difference between the ROMs, uh, other than the cartridge, you know,
+ where the Ram check was, they kind of fudged that up and put the cartridge check in there.
+ Um, and there's no ports or anything on the, on the SCLD that I know of.
+ I don't think that it's possible.
+ There might be some ports there that you could talk to it, but I don't really think it changes
+ anything other than what we already kind of mentioned with the Ram, uh, RM signal line,
+ right.
+ Where it would actually move the memory.
+ Yeah.
+ It would relocate the built-in Ram higher in memory.
+ Yeah.
+ So you could have 32 K cause they, they definitely talk about that in the manual and, and, uh,
+ in the 15, 10 manual talks about using the, you can use the Ram pack on a 1500.
+ You have to use it really on a 1000 cause you have to have the 16 K for the cartridges.
+ You can't just plug the 15, 10 into a 1000 and start loading cartridges.
+ You don't have enough Ram.
+ I was just, don't forget the, uh, don't forget the extra bugs, the 1500 ramen ads.
+ Yes.
+ Yeah.
+ And then there's other people that talk about that.
+ It made its own new bugs because of that.
+ So, well, we've, uh, wasted another two hours, not wasted.
+ Adam, are you, do you have your book club?
+ Oh no.
+ I've stopped going to that.
+ Uh, uh, uh, ever since I went to the hospital, I, uh, it's hard for me.
+ I'm not driving now.
+ So, okay.
+ Um, so no.
+ All right.
+ Yeah.
+ Um, well, well, in case, uh, Carl, in case anybody missed it or Carl missed it, I was just
+ going to say again, my, I was going to hang out in the discord chat.
+ If anyone's interested.
+ Yeah.
+ Yeah.
+ Um, Lewis set up this awesome discord chat and we'll have to figure out a way to make that
+ well-known.
+ Yeah.
+ And you don't have to install really anything either.
+ It can run right through the browser.
+ So that's kind of nice.
+ Yeah.
+ Yeah.
+ Yeah.
+ So hang out with, hang out with Ryan and, and Adam, are you going to be there?
+ Uh, I'm, I'm not sure Valerie and my wife and I might do something after this.
+ I'm not sure.
+ What?
+ Oh my God.
+ It sounds like Jeff will be there though.
+ You know, I did have a, one, one final question.
+ Cause we ended up, uh, about half an hour ago, um, kind of skipping to other subjects, but
+ in the end, when, what, in the next two weeks is the Pico device going to be available
+ or, um, so, um, we are just building up a, a body of, of, um, Picos and expansion boards.
+ Um, Jeff, I think you said you were going to send or did send more already.
+ I can't remember on, on the way, 15 more Pico boards and five more expansion.
+ Okay.
+ And I've got, I've got a pile of them, you know, on, on my desk that, uh, are 90% ready.
+ So, um, there's an email list for this and for folks on the email list who, um, you know,
+ who helped us out by telling us that they were really interested.
+ Um, those folks are going to get some emails a little bit later this evening saying, you
+ know, you can go pick what you want.
+ Um, and then it'll be, uh, available to, uh, everybody, um, probably this week is my guess.
+ Yeah.
+ I'm curious how many pre-orders you got.
+ I mean, probably not that many, obviously, but, or maybe more than I'm thinking.
+ I capped it at, um, um, um, 20 board commitments, but, uh, there was at least two people who said,
+ you know, I want one of this kind and one of that kind.
+ Um, so the actual number is 18.
+ So 18 people, but 20 commitments across those 18 folks.
+ Wow.
+ That's pretty good then.
+ Yeah.
+ Yeah.
+ Well, it might be all you ever sell.
+ Yeah.
+ That might be all you ever sell, but no, no, I think that there's, I think that there's,
+ you know, enough folks who want, you know, who want something besides tape that, uh, you know,
+ and it'll be available, uh, Jeff's, Jeff's, uh, spotted some things that he wants to improve
+ for a next iteration.
+ Um, so there'll be another re-spin and, uh, depending upon what Ricardo and Gustavo come
+ up with, um, there could be a further re-spin of the board.
+ I could definitely see something like that, or, you know, that setup going into the 2060
+ expansion unit.
+ Yeah.
+ Being part of that, because that's basically what that was.
+ We haven't talked about that yet, this meeting.
+ There you go.
+ Yeah, hit me up, Carl.
+ No, this is a good point, because we support a single board with the old resource there.
+ We avoid conflicts between different devices.
+ That would be great with the memory management unit, also storage or communication.
+ If we can solve the issue in a single board plus an expansion in the back part, will be great.
+ Like a similar BU, but with, with a, with a new, with a new points, you know, Ethernet connectivity
+ and another, and other resources.
+ The problem is the cost, personally, not the imagination.
+ I don't know what you're talking about, Gustavo.
+ I can make it as expensive as you want.
+ But, you know, and I know me and Ryan have talked about it and, you know, the internal, how the internals
+ would kind of lay out.
+ And so we've got a bunch of ideas, you know, how the boards would be, you know, we were, you know,
+ originally I was thinking just one big board would be in there and you would have sockets for, you know,
+ we had talked about putting another sound chip in there.
+ But I'm thinking maybe breaking the main board into three sections.
+ So if you only want a few things, then you only need to buy the first board.
+ And the second board would plug into that one.
+ And then the third board would plug into that one.
+ So if you wanted, like, the full width of the BEU unit to be all PC boards.
+ And then, you know, but it's, it really, we'll have to iron that out.
+ The problem with this architecture is the noise.
+ If you put a board, a board, a board, the last board, receive many noise and maybe have a problem.
+ It's better if you put all the resources in a single board and connect this board to the computer.
+ Another interesting question is we can add more sound chips on there, but what software handled that?
+ Well, it'll be, it'll be in parallel with the one that's already in the 2068.
+ So we could get, I think the discussion was around stereo sound.
+ So basically you're not even using the one that's in the 2068, but they're connected together.
+ So, I mean, you're talking to both of them at the same time, right?
+ So you're sending the same information to both of them.
+ But the only problem you're going to have there is the speaker that's in the 2068.
+ You'd have to be able to disconnect that because then you would hear, well, I don't know.
+ I mean, you're going to hear the same thing, but you would ultimately be able to do stereo sound on the output of the back of the BEU, right?
+ Instead of mono.
+ I think it was, I think it was an alternative to try to do a stereo mod inside the computer.
+ You just tack on one that was already modded, basically.
+ But I don't know how difficult, like, it would be to just to go in and at least put a switch or to kill the internal speaker.
+ That's probably a lot easier to do.
+ Yeah, but, you know, all the outputs are tied together.
+ There's three outputs of the chip, and they're all tied together inside on the 2068 board.
+ Yeah, so the idea was you put one on an expansion that wasn't tied up, and you could configure it to a couple of stereo options.
+ Right.
+ And it would talk to the same I.O. ports, right?
+ So you'd be using them in parallel.
+ It's kind of a waste of resources, but.
+ And then that would go feed right into, say, like the display RGB out.
+ You could run that stereo sound into that connector, too, right?
+ Yeah, and I hate to keep riding the FPGA hobby horse, but, I mean, you could build a reasonably cost-effective expansion that would have, you know, full video and a sound chip emulator in the FPGA along with, you know, some other goodies.
+ And that's, you know, essentially twice the size of your thumb.
+ Right, yeah.
+ So, yeah, they could all be emulated, and that chip's kind of getting harder to get physically, you know, the real chips nowadays.
+ So, you know, that may be an option.
+ That's why we kind of wanted to split the boards inside.
+ I don't know if the RF noise is going to be a big issue there, because they're all going to be in one chassis.
+ But it was just kind of a cost-savings thing, because, like I said, maybe you don't need all that, or you want to wait for that later.
+ So, you know, there would be maybe just two boards, but I was just thinking three for stuff like that.
+ You could have extra ROMs in there, whatever.
+ You know, it's kind of up to what we wanted to do.
+ And there's also, we talked about riser boards, right?
+ Because, yeah, you have a limited height.
+ So, there would be riser boards on each end of the BEU that would have at least one slot, so you could put a, you know, a fairly big-sized board on that, right?
+ But how do you support it?
+ Then we also talked about maybe making a tall BEU, so that you could, you know, plug the cards in straight into expansion slots.
+ You know, all you would need to change is the top case.
+ The top of the case, not the bottom.
+ You know, the bottom would be the same.
+ The top case would just be taller.
+ You'd have a taller version.
+ And then you would, you know, be able to put cards in standing up.
+ But, you know, there's no standard for cards for this thing.
+ So, you know, everybody makes their own cards.
+ And that's one of the things I thought we should talk about in this is, like, you know, we could kind of call the shots on this, really.
+ Absolutely, absolutely, yeah.
+ Well, that would be for new stuff.
+ You know, we would, I kind of like the riser cards because they would allow, basically, I think any card out there that exists right now would fit inside the BEU.
+ You know, at least two of them.
+ So, or maybe we, the tall one uses the same risers.
+ You just have more slots, right?
+ You can have four slots on each one instead of just one or two, right?
+ That way you...
+ But, for example, one of the new question is, if necessary to support in the, actually, the Centronic port, what do you think?
+ I don't, we talked about that, but I don't really think that is in today's day and age.
+ Yeah, because you'd have to have a Centronics printer and most people don't.
+ I mean, how am I going to hook up my Okimate 20 if I don't have a Centronics?
+ Well, I mean, in one case, that would be an expansion card.
+ You know, maybe we could make a Centronics expansion card.
+ My parallel port chip drive, too.
+ Right, that's what I figured.
+ Well, that's part of the decision-making is that, you know, that's not common enough, I think, to build in as one of the intended original features of the BEU.
+ But, certainly, it could be done with a card.
+ Somebody made one that ran out of the dock port.
+ That's true.
+ There was several.
+ The footprint and somebody else.
+ Ryan and Carl, will you be able to make the next meeting on the 4th at 9?
+ I should be able to, yeah.
+ I don't foresee any issues for me.
+ Okay.
+ All right.
+ Let's throw down.
+ Well, it is.
+ Yeah, and if I can make a request, come up with a feature set first, and then we can talk about form factor.
+ Because one drives the other.
+ Well, I kind of had that a little bit in that post I did a while back.
+ It was an attachment.
+ It's mostly features.
+ And I kind of think, you know, the form factor is already kind of given to us.
+ So, we kind of, you know, we're not designing something from scratch, per se, where I would think that would be more, you know, yeah, that would be more prudent.
+ But now I think we've got kind of what we need, because, I mean, in that 2060 document that David had, it's got the dimensions of the 2060 in it.
+ So, we've got time and quality defined, and now it's just money.
+ No, another idea, maybe it could be possible to expand the VEU, or the new VEU, in 3.3 volts, because all the new microprocessors or devices are 3.3 and never use 5 volts now.
+ Yeah.
+ Right.
+ But you still have to have, you know, some level translation there, because, of course, the 2060 is 5 volts, and that's never going to change.
+ Yes, but we use a single voltage translation between the Timex and the SCLD, or the FPGA, actually.
+ And then, back to the FPGA, we continue with the 3.3.
+ Oh, yeah.
+ I agree, and I like Carl's idea of bringing out the Timex expansion bus on the back of the VEU.
+ And, honestly, at my age, and with my neck and back, I'd like to have something tall enough to raise the monitor up, so.
+ Okay.
+ Listen, gentlemen, it's been good.
+ December 4th.
+ And, Ryan, I'm going to dig up your document and send it out as part of the invite for the meeting on Monday, so that we all have some, you know, some feature set to at least start arguing from.
+ Everyone's going to play politely.
+ You know, right.
+ Exactly.
+ All right.
+ Go do something else.
+ All right, guys.
+ Thank you all, guys.
+ See you all.
+ Bye-bye.

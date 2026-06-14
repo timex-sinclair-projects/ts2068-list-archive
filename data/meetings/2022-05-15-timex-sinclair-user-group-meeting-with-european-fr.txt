@@ -1,0 +1,1744 @@
+ on this computer. Here we go. So, um, Adam, you wanted to talk about, you wanted to talk about that ROM disassembly that I've been working on?
+ Oh, well, I wanted you to talk about it. I haven't had a chance to look at it. I, uh, I know that behind the scenes, you were saying you were talking with some people who are going to be looking at it or have looked at it.
+ Well, Jeff looked at it, uh, and, and spent some, some quality time with it. So I'll, I'll tell you, you know, how that sort of came about. Um, there's a ROM disassembly that Ian Logan and somebody else, whose name escapes me, did for the spectrum. And, uh, that was probably done in, um,
+ 83-ish or so. And at some point between the publication of that and the present, a whole bunch of folks, um, retyped it and, and you can go, you know, get a much prettier version, uh, you know, on, on the internet in places. Uh, and I think I'm, I'm almost positive that it's also available as,
+ uh, you know, straight text file. So, uh, coincidentally with that, um, uh, I want to say Alvin Albright, um,
+ did a revised version of the technical manual and took out a bunch of stuff and put in, uh, a disassembly of the 2068 ROMs in the end of it. And he did this in word and that's available on, on archive. Um, I'll put a link in the, in the, um, in the comments. Um, but it's not a very,
+ is that, uh, is that, is that based on the one that I first pointed out?
+ I think so.
+ Is it? Okay.
+ Yeah. Um, it used to be available in the Yahoo groups as text files. And so I took those two things and brought them into pages on the Mac and started to do some cleanup and trying to get the format, um, you know, reasonable. Right. Um, and then one of the things, and you, you made a comment about how, uh,
+ it would not be easy to reassemble the ROMs from this. And yeah, I realized that because one of the things that I, I wanted was all of the jumps and the calls, you know, all of the things that usually point to a machine address.
+ I wanted it to point to the label. So I didn't have to constantly go back and forth trying to figure out what, you know, what is this? I wanted it to say, you know, jump to this routine. Right. Um, and you could,
+ you know, do some magic and reassemble from, from that. Um, but there are just whole, uh, you know, as, as they say in, in the Holy grail, huge tracts of land that are undocumented in the X-ROM. Right. Uh, and the, it's, it's all that bank switching stuff. And,
+ uh, and, you know, all of this sort of mystery code and some, some folks did some work on it a little bit. Uh, and there was a guy named Wes
+ Brzezowski, I believe, um, who wrote a five part article, uh, series for a, I think it was for time designs, um, where he sort of tried to reverse engineer what the bank expansion unit, uh, would look like in terms of hardware, uh, by reverse engineering,
+ the software in the expansion Rob. And so he did this really nice detailed walkthrough of sections of the expansion on his flow charts that he did that are really, really tiny, um, and, and kind of hard to see. Uh,
+ um, and, um, it's, it's, it's, it's a re did a really great job. I mean, there's all sorts of interesting things in there, like the communication to whatever chip would have lived in the B EU was done a nibble at a time, four bits at a time, instead of a whole word at a time. And, you know, why that was, was a mystery. Right. Um,
+ Um, so I took Wes's work and extracted as much as I could and use that to document the, the expansion ROM. Um, I took other, there was some other folks. Oh, uh, Bob Orfelt,
+ who you had found and Lloyd Drager from the, um, Michigan smug. It was the, uh, maybe Southern Michigan user group. Oh no, Sinclair, Michigan user group. Anyway, uh, Lloyd Drager did a disassembly,
+ but his is all in decimal, which is a pain. Um, and Bob Orfelt did a, did a disassembly and it's just, um, it's just a straight uncommented disassembly where he just marked out sections. Um, but I use the two of those as a kind of check and balance against what I already had. Right. Uh, because there's a couple errors, uh, that have crept into various places. Um,
+ Um, so I think I have corrected, I would say 99% of the errors. Uh, and as I did more work on documenting it, I understood better what was happening. I was able to contribute new knowledge to this thing.
+ And then Jeff major sent me this time X, uh, programmers, super secret document.
+ That thing is amazing. I, what I don't understand is how it's been hidden quote, you know, for all these years and how no one else has come forward with it. It seems like, where is it? Where is it?
+ It's I'll, I'll, I'll, I'll include a link. It's, um, it's on archive now. Um, and I do believe that I, oops, I'm using the wrong mouse. I got two computers going.
+ Um, um, um, um, I do believe it's listed on the websites. Let me go to the T's in the documents. Um,
+ I'll have to double check, but I'll include the link in the, in the, um, in the comments. Um, so this was, uh, this was a document that was written for, you know, programmers that wanted to convert, um,
+ um, stuff written for the spectrum for the 2068 or to know how to write something for 2068 using some of its magic features.
+ Right. Like it talks about, um, like using the cartridge port, I think.
+ Right. Right. Oh. And so one of the interesting things that I loved about that, about that was there's a, there's a, a bite in the, um,
+ in the, in the, uh, the beginning of every cartridge, there's, there's like, you know, eight bites that does that define what kind of cartridge it is.
+ And, and, you know, the starting memory location and stuff like that. And there's one bite that tells you, or tells the computer rather,
+ whether this is, um, an A-ROS or an L-ROS and whether it's a basic or machine language thing.
+ And then two of the options are, one of them is Pascal. And what was the other option? I can't remember, but, but that was, that's totally new knowledge.
+ I've never seen that piece of information before about how these, um, you know, the, these, the,
+ one of the intended language options was, was Pascal. I don't know how that.
+ What would that have meant? Like it wouldn't have been compiled Pascal. What is, what is that?
+ Right. Exactly. So that's the thing. So that's the problem is that, you know, if you wanted to implement another language,
+ you have to do it yourself, you have to, you know, do the ROM, you know, yourself. And I, you can make calls back to, you know, the basic ROM.
+ It's going to be a little tricky and you're going to have to do a lot of switching.
+ And actually a lot of that kind of switching takes place in the X-ROM. There's, there's, there's a,
+ there's a piece of code in the X-ROM that is used all the time. Uh, literally at least a dozen times
+ that sets up a switch to the home ROM to do something and then come back and complete, you know, steps.
+ We, David, we definitely need to link to that, that document.
+ Oh God, it's wonderful. You'll, and it's only 90 pages, but it's just, it's just fascinating reading.
+ And I think Wes alluded to this in like his, the fifth, um, article in his series, because he said,
+ you know, that somebody leaked a document and he called that, you know, I remember, I don't remember
+ exactly what he called that person, but he, someone leaked a document that sounded very similar to what
+ this was and described, um, you know, how, how the bank switching would work and stuff.
+ Well, it doesn't seem like it even needed to be leaked. I mean, it seems like at the time,
+ if you wanted to be a third party developer, they would have just sent it to you. Like that's,
+ I mean, from my overview of the document, it looked like it just.
+ Yeah, I agree. I agree. I think it would have been a little harder to, um, you know, sort of get a
+ hold of though. You know what I'm saying?
+ I do. I do. At the end of it too, there's besides just talking about how to, um, program the system.
+ And they talk about how to like their rules on how to, for third party software.
+ Yeah. Yeah. Like how, like what they accept and what they won't accept and things like that.
+ And I was like, wow, they, they really wanted to press you almost like Nintendo did later on,
+ but that was pre Nintendo.
+ Yeah. Yeah. Yeah. It's fascinating. Um, when, when somebody else is talking,
+ I will go dig that thing up and put it in our, our chat for, you know, for immediacy.
+ So, um, and I don't know, I don't know who prompted me to put this thing up on,
+ on Google docs, but you know, somebody asked, maybe, maybe it was Jeff, uh,
+ asked a question or something. And I, um, I stuck it up there and, uh, Jeff,
+ you said you found it immediately helpful.
+ Yeah. I don't know if Jeff.
+ Your mic might be off, Jeff.
+ Am I on?
+ You're on now.
+ Yeah, I, I did find, I did find it very helpful. Uh, it's nice to see something more like the Ian Logan,
+ um, ZX81 documentation where you can get some detailed information on what's going on because I've
+ gone through some of the X-ROM routines, specifically the tape routines and that bank switching code is
+ such a convoluted mess.
+ Isn't it bizarre that, you know, stacking things and, and, you know, to just to call into home ROM,
+ but it's slick.
+ Yeah. Yeah. Yeah. It's really amazing. Um, but yeah, like you said, it's a, it's a mess.
+ Do you mean it's a mess, like as disassembling it or, um, after you look at the code, is it like, oh, no,
+ no wonder they did it that way. I mean, cause I haven't looked at it like that.
+ Well, uh, like I said, there's, there's, there's a, uh, a standard piece of, of code that gets used again and
+ again and again and again. And really the only thing that changes in it is, um, there's some setup in
+ terms of what, um, what routine you're going to call in the, the home ROM. Um, but you know,
+ you need to go to the home ROM and do some kind of manipulation and then come back. So you have to
+ push all kinds of stuff up onto the stack and then you have to push stuff onto the stack for whatever
+ the routine is. And then when you come back, you know, you've got to roll all those things back.
+ And so there are all of these things that could be, uh, you know, 20 bytes worth of machine code
+ that are a hundred or, you know, 110 because it's wrapped with this, you know, this call back to
+ the home ROM. And, and then there's just the whole messed up bank switching thing, uh, because
+ Timex defined, you know, a couple of registers that would exist somewhere. Um, and the registers
+ actually exist. Exactly. The registers exist at, at four, uh, locations in memory, um, um, at,
+ at 4,000, this is an in hexadecimal, 4,000, 8,000, a triple zero and C triple zero, but they're
+ only referred to as 40, 80, a zero and C zero. Uh, and in order to talk to whatever this potential
+ external hardware was, you sort of had to suspend operations for a bit. So whatever was there,
+ right? Because some of those addresses are, uh, uh, in the middle of program memory. So whatever's
+ there, you have to save it and put your values in and then shift them out to this, you know,
+ fantasy hardware and then restore it all back into place. It's very complicated, but, you know,
+ it would have worked had, had they had, you know, time and money.
+ So, so obviously I get, maybe not obviously. So nothing was able to take advantage of that kind
+ of stuff.
+ No, no, no, unfortunately. And then there are, um, nothing ever actually calls it. And the,
+ and the, the, some of the, uh, pieces of code are actually incomplete. Um, there's, there's some,
+ some obvious sections where, you know, it goes two, three bytes, and then there's a jump right out of
+ the routine. And there's more stuff after that, that meant to work, but you know, it just jumps right
+ out. And there's only one ROM for the 2068, right? I mean, there was never an update.
+ There was never an update to that. Right. Although the technical manual alluded to that and, uh,
+ that you could, you know, something would be forthcoming and there was a byte in the, um,
+ I think it's in the home ROM. There's a byte that is meant to be a, uh, uh, a version counter
+ and it starts out 255 and that would have, you know, been changed as, as new ROMs could have been
+ added. Um, and that little, um, a little bit of, of X, uh, right in the middle of the 2068
+ motherboard. I'll show you. Um, so there's a, there's a little, a little thing right here.
+ And this, you mean a literal X, I literally literal X. Yes. I'm not kidding. Uh, depending
+ upon how you jumper this, you are selecting for a mask ROM or an EEPROM. Hmm. Yeah. You
+ have to do a little rework for an EEPROM, but, but basically, yeah, they, they, they at least
+ had some planning for that. So timing just needs to get back on the horn and make us a new ROM.
+ Uh, before we get too far into that, if we continue with that, I know that there was, uh,
+ Tim H over here. Um, you joined us because you wanted to talk about your keyboard. And I know we
+ also have Ingo who probably has more update on his keyboard. I don't know if he's done more in the
+ last couple of weeks, but so we have two people working on keyboards here. So, um, I don't know if
+ there's other agenda going on David. Uh, no, I actually, I wanted to, I wanted to jump,
+ I wanted to hand it off to, to both Tim and, and Ingo because Ingo and I talked yesterday
+ about his, uh, his keyboard adventures as it were. Um, and I mentioned that Tim, you know,
+ wanted to join us as well. Maybe we can have Tim introduce himself because I don't think
+ he's joined us. Right. Or maybe he has, I haven't been on all the meetings, but, uh, Tim,
+ yeah, you want to, you want to give us a shout out and tell us a little bit about
+ yourself. Yeah. Hey, um, I've been working on YouTube for quite a while. So, um, um, my
+ partner told me to stop bothering her and join the group. So here I am. Um, um, yeah,
+ Hey, I'm down in New Zealand, um, other side of the world. Awesome. And, um, yeah, yeah.
+ So, um, yeah, you know, we all got locked down a couple of years ago and, um, I mean,
+ my backstory is the same as a lot of everyone. We sort of saved up a bit of pocket money back
+ as a teenager and bought that state. And then 40 years later, rediscovered it when we got
+ locked down and it was sitting in the garage. So, um, to, um, revive it and upgrade it. And
+ now I've just got, um, overly obsessed. So, um, yeah, well, we'll talk more about myself. I'll
+ let Ingo chat about, um, his update before I, um, I sort of steal the, steal the shirt.
+ So Ingo, it's all you. Yeah. I, I don't mind, uh, having Tim tell us about his, cause you guys
+ have been listening to me for several meetings. Now you might, you guys might be sick of looking
+ at my face. Get out of here. You're out of here. Either way. Um, I, I, uh, I really love this
+ t-shirt. Thank you. Um, yeah. Uh, so I guess,
+ uh, I, I really, I've been working on something a bit different. Uh, I just, uh, posted, uh,
+ a new, uh, blog article about, uh, a breakout board that I built and, uh, that kind of leads
+ into what I've been working on. And that's, uh, a, a way to interface the keyboard through
+ the expansion port instead of modifying the, uh, Ingo, uh, do you mind if I just ask a quick
+ question? Could you give some background for the people who are here who don't know what
+ you're working on? And cause you're working on a system, not for the 2068 or something.
+ It's for why don't you go ahead and just maybe give it one. Sure. Um, all right. So, uh, I, I
+ have, uh, I have a TS 1000 and my brother has a ZX 81 and, uh, I took on, took on a project
+ to build a prototype, uh, mechanical keyboard using mechanical key switches. Um, and, uh,
+ that keyboard is right here. And, uh, I used, uh, water slide decals that I designed and made
+ in, uh, inkscape and, uh, put them onto plain black key caps using, uh, uh, Gator on blue, uh,
+ mechanical key switches, uh, laser cut a panel, uh, mounting plate from a three millimeter acrylic,
+ uh, using a laser cutter at my, uh, maker space here in Troy, New York and wired it all up, hand
+ wired all the, uh, uh, all the key switches using rainbow ribbon cable. One of my favorite things
+ in the world. Um, and, uh, put, uh, put some, uh, Dupont connectors on the end of the ribbon cable
+ so I can plug it straight into the, uh, ZX 81 or the TS 1000, uh, main board. But I thought there's
+ probably a lot of people that don't want to desolder those original headers off of their, uh,
+ their boards like I did and leave them original. And, uh, a few meetings ago, David shared, uh, a schematic
+ that he redrew in, uh, easy EDA. And, um, it was from an article in the sum magazine from September
+ of what was it? 85, I think. Um, that's on archive.org. I'll put the link. And, uh, and, and, uh, by the
+ way, uh, David, since we spoke, I, uh, I put all that information plus a link to that in, in my blog
+ post. So once, once I published that, that'll also be there too. Um, but a really cool article,
+ uh, and it basically shows how easy it is to interface an external keyboard. Uh, the only thing
+ was I didn't have one of the 74 series chips, uh, 74, 365, uh, in my inventory. So, uh, I've been
+ playing with programming, uh, gals and, uh, actually I have the test circuit here, um, on a breadboard.
+ So, uh, rather than trying to dig up that specific, uh, 74 series chip, I just went ahead and figured
+ out. What is the 365? Uh, so it's a, uh, it's a hex bus driver. Uh, so it's basically six buffers
+ that, uh, you can, you can, that are tri-state. So you can decide, disable them all so that they go
+ high impedance on their outputs, uh, or you can enable them. And then of course, whatever's on the
+ inputs, if you've got a low or a high signal on the input of each buffer, it will put the same on its
+ output. And so, you know, that way you can, uh, the way I understand it is you can prevent having bus
+ contention on the data bus by only enabling the, uh, the key switch signals onto the data bus when,
+ first of all, uh, the zero bit on the address bus has to be low. Uh, the read signal from the, uh,
+ Z80 processor has to be low and your IO request has to be low. So with all three of those signals low,
+ it's safe for the keyboard to deposit its, uh, switch information onto the, uh, data bus.
+ And, uh, and that's what that 365 does. But since I didn't have one, I just had to program the gal to
+ duplicate that. And you're really only using five bits for the keyboard anyway. So you, you don't need
+ all six. Um, so I just wrote five, uh, tri-state outputs and I use those three input pins. So your A0,
+ read and IO request and, uh, and it worked, I, uh, I, uh, I hooked it up to this little interface board
+ or breakout board that I made. Um, I can show you guys more about this if you're interested.
+ Um, cause I actually did post this, my most, my most recent, uh, post that I published was on that
+ breakout board. Um, and, uh, and so, yeah, I, I, I hooked up my keyboard to the expansion port and it
+ worked right out of the gate. I was tickled.
+ So one of the other advantages of that buffer is that you can, um, um, use this almost as long, uh, uh,
+ ribbon cable to connect the keyboard as you want without loading down the Z80 bus.
+ So Tim, we're, we're curious about how you got your keycaps done.
+ Yeah. Um, yeah, we'll start, we'll go backwards because this is sort of like a side project
+ of a side project. So, um, um, um, yeah, it, it, um, there's been a few people that done keyboards.
+ Um, and I think David, you've got, uh, David Stevenson one from the ZXP. Um, and, uh, there's a,
+ there's a massive group in, uh, Germany called the ZX team that, um, that built their own custom
+ keyboard as well. Um, and so, um, when I went to do it, the, um, I had a look around and it turns
+ out there's like a keyboard subculture that's created over about the last 10 years, especially
+ in the last few years. And it's a, um, it's a whole thing. So the making a board and putting
+ keys on it and then trying to manufacture a case, it's all sort of a, it's actually an industry
+ now. You can buy the cases, you can buy, um, um, pre-made boards, you can, you can get
+ all this stuff. So, and it's a, and, and indeed Amazon. So, um, it was a sort of smaller form
+ back to the 60%. So, um, I got a 60% keyboard, which sort of has 63 keys, which fits the ZXP
+ 40 key, um, um, layout quite well. Um, and then I managed to move all the, um, all the punctuation
+ characters onto their own keys. So they're not tied up with a, um, they're not tied up with
+ a, um, with a, with a sort of a, a function key in a letter or a thing. So, um, yeah, where do I get
+ the keys? Uh, there's a company called WASD keyboards, W-A-S-D keyboards, and, um, they let you
+ do custom keycaps. In fact, um, quite a week to the particular one I did, um, was...
+ And Tim, I assume they do like custom cherry and other keycaps? Yeah, they're all, um, the
+ cherry and the cater on and all various other keys, um, all have the same stem. Yeah. And
+ so they do, it's like a little plus stem. And so, um, I'll just drop it in the chair.
+ That's awesome. So, um, so that's the particular one I, um, um, that I, um, that I got a copy.
+ So this is an 84, there's a thing called a Keychron. There's a whole pile of people and, and custom keyboards
+ and you can get it on group buys for them. And they do sort of, um, specific, um, sort of
+ small runs of them. And then the Keychron's one of them and it's 84 keys. And I just ended
+ up only using 63 of them. And so you design the keyboard with, um, you download a, uh, uh,
+ a SVG, a file, a template, um, edit it with Inkscape. Interesting. As, um, as I said, um, draw
+ it the way you want and then, um, and then send them the file and now, um, and they, they,
+ um, they print it with like a UV mechanism. So it's sort of, um, I'll drop it. Can I drop
+ into the chat? Or you can share your screen if you want. Yeah. Well, uh, yeah, let's do
+ that. Let's do that. Um, um, um, screens of the screen. Because then the, then the folks
+ who watch the recording will get to see it. Yeah. Good call. Good call. David, you're
+ so smart. Yeah. So, um, this is the, um, the keyboard sort of just close up because the
+ video sort of doesn't give it justice. And my intention here wasn't to sort of replicate
+ all the input. Uh, I mean, Ingo's done a wonderful job of replicating the ZX keyboard. My intention
+ was to do a wonderful take on it. And, um, can you see my screen? Oh yeah. Yeah. That's
+ beautiful. It looks really good. Yeah. And so they, it's a really nice job. The, there's,
+ the keyboard community is a bit anti-UV, um, and, of course, if you're using it as a
+ daily driver, you're sort of really involved. Um, but you know, the idea of decals or, um,
+ um, uh, the, the David Stevenson keyboard, the ZXP user stickers, but I mean, they're in
+ a worse situation when you go ahead to sort of put some coat of paint on it. Um, David Stevenson
+ stickers, they sort of slowly come off and give a look at some old memo text that's got stickers
+ on them. They, there's sort of like often a massive one or two stickers. So, I mean, if you're not using this as a daily driver,
+ um, I mean, the keyboard enthusiast double shot, um, keys, where, um, they injection mold the lettering and then they
+ injection mold the, uh, the case of granite. So it's actually, uh, the colored plastic, but the writing is actually
+ plastic. You have to wear it through the top coating of plastic to wear them out. So they last a lot longer, but this
+ sort of thing. Well, I do want to say, uh, Tim, that you're, you mentioned the memo tech, uh, stickers wearing off, well, those are like 40 years old now. So if they're, if they've only lost one or two keys,
+ I think they're okay. Yeah. Good point. Yeah. Yeah. So yeah, this isn't a must, but it's quite a nice effect. I mean, it looks like a regular keyboard and, um, quite high res.
+ Yeah. So yeah. So where's this fit into the bigger thing? Um, I, um, when I got my res record, which was like a process, um, interesting enough, the ULA that was broken on it is actually made by another guy in New Zealand. There's a replacement for the VLA 81. It's made by a guy like a couple of hours away from here. Um, so when I, when I fixed all that, I thought, what does it need? And I thought it needs a
+ what does it need? And I thought it needs a USB keyboard and it needs a HDMI, um, screen on it. So I've done a little separate project for that, um, which put an internal, um, USB port on the, on the ZX and an internal HDMI port. Um,
+ And then I thought, um, the worst thing about that is that you're still using a regular USB keyboard. So I'm supporting the key map to figure out what to do. So I'll build my own keycaps. Um, and, uh, and then I, I, I sold a, um, a, um, an entire keyboard, a 60% keyboard with aluminium mills, um, and an advertised aluminium case and, and all the flash keys. And I quite liked it so much that I, I couldn't bear to switch the keycaps on it for the, for just this purpose. So I put a cheap Amazon keyboard to, to keep my USB keyboard. Um,
+ Um, and so that's this one. Um, the, um, the, um, the interesting thing is that some of these characters here, I put the, this, they don't need to feel the greater than equal on some of the, um, some of the keys.
+ Um, and so then, then you need some way of making the, the emulator aware of that because you hit, um, you know, the shift on, on the, this here, it's a, the brace character and the emulators. And so, um, I bought a, a little device that, um, you put the keyboard on one side of the computer on the other.
+ So, um, it then presses the keystrokes emulators expecting for, for those, for those bits of keys.
+ And I can do it.
+ Tim, Tim, I'm having a little bit of difficulty hearing you, but you're talking, you're talking about using an, uh, an emulator as well. So what do you, what are you referring to there? So you're using emulator and hardware?
+ Yeah. Yeah. So, uh, the, um, the USB keyboard can plug straight into the ZX81, um, via my little interface. Um, and it can also just work on the PC. It's just, uh, plugged into the PC as a, on the emulation. So, um, I could put headset on if you want a better audio.
+ So, Tim, um, what interface, what are you using to do the USB to, you know, ZX81, uh, mapping?
+ Yeah. Yeah. So, um, um, maybe I'll flip screens. Um, um, um,
+ Could you, um, would you swap this thing?
+ Maybe I'd like to stop sharing.
+ Struggling to drive the software.
+ Did you want to stop sharing?
+ Yeah.
+ Okay.
+ I will see if I can figure out how, there we go.
+ Right. There you go.
+ Okay.
+ So if I flip over to another webcam, so, um, um, um, there's the, the keyboard itself, shaky cam.
+ Um, and, um, it plugs into that, which is a device that I got, I built.
+ It's, um, it's off a, um, I bought a custom circuit board and there's a couple of off the shelf, uh, USB, um, microprocessors.
+ Um, so on the white keyboard on the left.
+ I noticed it says it's called the Babble key as in Babble fish.
+ Yeah.
+ Right. Yeah.
+ That's awesome.
+ It's a, it's an ode to a hitchhiker's guide.
+ Yeah.
+ Cause it converts from one USB to another.
+ Um, you're, you're, you're sort of cutting out Tim.
+ Oh, sorry.
+ I'll put on a headset.
+ There we go.
+ Um, so, so Ingo, you guys need to talk.
+ Yeah.
+ I, I already, uh, I already sent Tim a message in the chat, uh, with my email address so that
+ he and I can hook up and share some ideas.
+ Cause, uh, I, I love what he's got going on there.
+ And I just want to say for a second, Don had to leave us.
+ One of the reasons, um, I asked Don to join us is cause he's working on a, uh, PCB replacement
+ for the membrane keyboard on the, um, ZX spectrum, right.
+ Which is the exact same thing as the 1500.
+ And, and so I asked him on, on Facebook, I said, you know, do you plan on making this available
+ to folks, especially because, you know, there's people with 1500s here that, that are going
+ to need that.
+ Um, and his little circuit board, it looks like it's going to support little, um, mini
+ push buttons.
+ And I think it might go underneath the membrane, which would be really awesome, but I don't
+ know that it's going to fit underneath the little metal plaque or whatever you call it.
+ So Tim, are you, are you back with us?
+ I bet he's working out.
+ Yeah.
+ It looks like he's getting his, uh, headphones set up.
+ Okay.
+ Uh, yeah.
+ I love the babble fish thing.
+ That's really cool.
+ Yeah.
+ I like it too.
+ Yeah.
+ Yeah.
+ I'm really curious to see, I'm really curious to see how he maps that to the, to the eight
+ and five, uh, uh, you know, can you hear me now?
+ Yeah.
+ Yeah.
+ Yeah.
+ Sorry.
+ I'll be back on the PC speaker.
+ Sorry if it's choppy.
+ Um, so it's in the PC so I can run emulation with it.
+ Um, I mean, I can, I'll do it again.
+ I bet.
+ Um, I've got a couple of things.
+ So the control thing that's on the, uh, 81 emulation.
+ Um, you can see the screen share, the screen share.
+ Um, right.
+ Are we sharing?
+ There you go.
+ Cool.
+ Um, so, um, um, so yeah.
+ Um, so yeah, so, um, um, now I, um, um, um, so that's pretty quick.
+ Yeah.
+ So, um, um, um, because the, um, the, um, the emulation emulates real hardware and it'll
+ only read a character every hundred milliseconds.
+ So if you've ever played the actual mechanical keyboard into either hardware or the real thing,
+ it's quite frustrating.
+ So I did the keyboard buffer.
+ Um, and so you can sort of type ahead of it and you can disable the keyboard button buff
+ with a few buttons because you don't want a keyboard buffer in our games.
+ Um, you want to, because the games quite often directly read from the keys.
+ And, um, so you can hit a few keys to flip off the buffer.
+ And, um, and so what it does is it keyboard buffers and then it feeds it through at a hundred
+ milliseconds keystroke down and a hundred milliseconds keystroke up.
+ Interesting.
+ Um, yeah.
+ So, um, um, that's that, you know, question David is the next one.
+ So this is emulation.
+ And I know the team here really just, they're not emulating the people.
+ Maybe one or two people are people who are into real hardware.
+ Um, and so this week, I thought, what the, Hey, I'll maybe give her a quick circuit.
+ So I can plug this into the expansion circuit.
+ And if we follow the wire, there's a big mess of wires there, which is a, um, which is a little, um, interface circuit.
+ Um, uh, the Canadian guy will writer, writer, um, did wonderful.
+ He managed to do it in two chips.
+ Wonderful design.
+ Um, and what.
+ He's reading from my stable key over here, um, through a wire, um, into a little microcontroller.
+ And then it's, um, it's, um, uh, talk with the keyboard interface and to, to make the, the keyboard is made up of rows of, um, and columns.
+ And so what there is between that is a, uh, is a, a matrix.
+ It's a matrix.
+ It's a matrix.
+ It's a matrix.
+ There's a matrix.
+ They, they called the cross case.
+ Okay.
+ Can I, can I request that you show us the mess of wires and, uh, take off the screen sharing?
+ There we go.
+ Excellent.
+ I can see it.
+ Thank you.
+ Yeah.
+ Yeah.
+ Sorry.
+ Um, so yeah, that's the big.
+ Um, I mean, I should have made it onto a board, but it just did this week.
+ Um, and so there's a cross connect switch in there that the microcontroller tested and it's basically pressing rows and columns.
+ And then there's a little interface that goes backwards through the expansion and onto the actual medics.
+ And then that is up there.
+ Okay.
+ So I'm going to put it back.
+ I'm going to put it back.
+ And I'll print it up the top of the screen.
+ Um, and, uh, yeah, there's the, um, and so that's the, um, the keyboard.
+ So it's talking through the Babel key and it can either send the keystrokes to the PC
+ or wire that little wire to the little interface circuit.
+ And that then checks, um, not to some of the ingo's thing.
+ It, uh, listens to the appropriate address and then, uh, and then drops the, um, drops the keystroke onto the ZX.
+ And all of this, like I said, I, this is just a real killer fish.
+ That box there at the moment, the red button is, um, is a, is a project from an English guy.
+ Um, that originally, um, um, want to play HDMI onto his BBC micro.
+ Um, and so, uh, but that's ballooned out to basically support HDMI on all sorts of, um, of computers, um, all sorts of retro.
+ And what it does is it samples the video signal.
+ In this case, the yellow wire coming in the tops, the, uh, composite or composite.
+ Um, it samples it on a pixel basis.
+ Um, sort of re digitizes it.
+ And then, um, and then puts it out as HDMI, an HDMI monitor.
+ And it's pixel perfect when the screen does.
+ It's a bit blurry because of the thing, but it's actual perfectly formed pixels.
+ Cause it's something at exactly the right point.
+ Um, and if it was a color computer, it supports all the various color computers.
+ It also repalletizes it and then puts it out as the, um, um, the appropriate colored panel.
+ I've got it working with my old Amstrad CPC, and, and it works for the whole pilot.
+ About a dozen or so different machines.
+ And so that gives me my HDMI out.
+ Um, the USB converter stuff gives me my USB in.
+ All of this, I've got it as an internal board, but because the team is sort of more into
+ plugging things in and then solving things on the board.
+ I, um, I just banged together the extra interface to sort of show, um, show what it looks like.
+ Tim, what's the name of that, uh, that circuit?
+ It's, I, I know it, but I just can't, I can't pull it off.
+ Which one?
+ The, the video circuit.
+ Uh, it's called annoyingly not properly named RGB to HDMI.
+ Um, I can find the link for it.
+ Yeah.
+ And there's a, there's a funny name, um, for the GitHub repository for that.
+ I'll see if I can find that.
+ I know where it is.
+ Well, I'll say the, the box with the red button looks like if you press it,
+ you're going to destroy something.
+ No, no, Adam.
+ That's where the, that's the internet in that box.
+ Oh, is that right?
+ Yes.
+ The, um, yeah, just, um, hunted it down.
+ We're just looking for this.
+ Right.
+ I'll just drop the link into the channel.
+ Um, uh, uh, chat.
+ Um, yeah, what it is, is it's a, um, it's, it's, it's a guy who goes by the name of Hoblet.
+ It's done a chunk of the, uh, a separate guy that's done a chunk of it.
+ It's a, um, it's a little, um, CPOD, um, the, the Delta sampling.
+ And there's a, a Raspberry Pi that does the, um, HDMI.
+ So, um, oh, wrong one.
+ Sorry, get back to me.
+ Um, yeah.
+ So, um, so that gives me actually my, um, um, USB in the, the USB, I did two ways.
+ Um, the USB I've got, so you can plug a keyboard in, but it also USBs into the PC.
+ And that allows you to, uh, sort of remote control the ZX from the PC.
+ And it also lets you download code because, you know, downloading over a tape interface is crazy.
+ And so, um, it downloads a little, um, that then does the, then chats to do the high-speed download.
+ Um, and so that's, uh, the sort of USB to the PC side.
+ And then there's all sort of Python code.
+ You can run it the same.
+ We can just sort of send the file, just give it a P file and it'll, um, it'll transfer it down
+ in the sort of USB serial port to the ZX and, uh, and then run it.
+ Wow.
+ That's pretty fantastic.
+ I have a general question for you, Tim, if you don't mind going back in time, like 40 years.
+ Um, so I don't know anything about the ZX spectrum or, or the 81 over in New Zealand.
+ Uh, can you tell us like what it was like over there?
+ Like, you know, 40 years ago.
+ Yeah.
+ Yeah.
+ I mean, they, we, we were very, we were very English based, so we got all the English computers
+ large.
+ Yeah.
+ I mean, we did, we did get the Atari 400s and 800s at the time.
+ And I had a friend that, um, um, rather than, um, you know, get his dad to buy him a car,
+ got him to buy him an Atari at the time because they're quite expensive over here.
+ And so, um, um, I, I saved up money working sort of after I was at a, at a, at a shop, um, to, um, to,
+ to save up enough for the little ZX81.
+ So that, you know, the, the bigger machines were in a thousand dollars.
+ In fact, then you could buy a car for hundreds of dollars.
+ So, um, it, um, you know, the, we saw a BBC micro, uh, at a, um, at a, at a show and it was
+ like, that was two and a half thousand, which was just like, you know, that was what mom
+ and dad's car was, you know, it was, um, it was, um, it was a very expensive.
+ And so, um, yeah, the smaller machines, um, were really the anything optional for, for people
+ like myself.
+ Were you part of a user group or anything like that?
+ No, no, this is the first contribution I've done to any group anywhere, anytime.
+ So, um, it was never too late.
+ It's never too late.
+ Yeah.
+ Yeah.
+ Yeah.
+ It's not talking about this contact these people.
+ So, um, so yeah, I don't normally share either any, any, any form, whether that's just chatting
+ to people or, or blog posts or reply things or, um, yeah, I just do my own little thing
+ in my own little world.
+ And Tim, I'm fun to branch out.
+ I'm glad you found us.
+ Yeah.
+ That was awesome.
+ That was really cool.
+ Yeah.
+ There's, there's actually quite a bit more rabbit hole.
+ Um, but, but I mean, I just don't want to, there's, there's an entire, like, my, um,
+ my opinion is to fill the hole and ZX81 from scratch.
+ So, um, this online, um, um, articles to the 3D printed case, which is the top and the
+ bottom.
+ Oh my gosh.
+ So, um, and that lets me print a case and then I'm just a little, you know, show, but
+ don't tell thing.
+ Um, I'm building a ZX from scratch with, uh, like surface ground components.
+ No UI.
+ And then, and there's a whole sort of sub project around that as well.
+ Well, there's, there's a way to, I get obsessed.
+ Yeah, I guess so.
+ But that's in a good way, in a good way.
+ Now you're, so you're rebuilding the ZX81 or not the 80.
+ Cause the 80, I know that they can do from component parts, right?
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ There's the schematic.
+ You can just do that from off the shelf.
+ Um, sort of so-called jelly bean logic, uh, and chips, you know?
+ Yeah.
+ So this is the, the proper ZX81 with, um, it's another of, uh, Wolf's designs.
+ Um, you know, it's got a bank switching and, um, and, and a pile of extra memory in it.
+ Um, and it's, it's quite a good design.
+ Uh, it does the high-res graphics and, um, well, high-res 256 by 192, but you know,
+ high-res for the ZX.
+ Is that his ZX97 design?
+ That's the 97.
+ Yes.
+ I've got that as the SMB on a, on a board just behind me.
+ Nice.
+ Which works fine.
+ I just, there's a bit of a bug with the high-res graphics on it.
+ So I'll just fix that.
+ Very cool.
+ And it sort of fits on a 10 by 10 board.
+ And the original ZX97 was spread across three, um, PCBs.
+ Um, and as you saw from, um, that, the little board that I made that you can have a PCB
+ made in China, but these are $2.
+ Um, and if you want them this week, um, they'll DHL to them for 20 bucks.
+ So $22 for five of these.
+ So you can have a, um, a PCB made for quite cheap.
+ And the PCB on the ZX97 is like a four-layer one, but then they're not that much more expensive.
+ It's like $8 for five.
+ Um, so yeah, that's, that's the, I'm guessing you're using JLC PCB.
+ That is them.
+ Yeah.
+ But, um, the other option, um, they're the two big, big players in there.
+ Yeah.
+ PCB weighs like $5 or $4 for five boards and JLC is $2 for the first.
+ Yeah.
+ David, David, which one do you use?
+ I use JLC.
+ And then I, and then I anxiously watch the shipment, you know, leave, uh, China or take forever
+ to leave China.
+ Right.
+ And then finally it hits DHL.
+ And finally, you know, once, once it hits DHL, it moves a little quicker, but there's,
+ there's a long delay.
+ I feel for you.
+ I use PCB way.
+ Same thing.
+ Yeah.
+ You got to find something else to do for two weeks.
+ Hey, so I want to ask Ryan gray.
+ Um, to, to give us a shout out.
+ Tell us, tell us about yourself, Ryan.
+ You might have to unmute.
+ Am I unmuted there?
+ You are.
+ Okay.
+ Well, yeah, I just recently found you guys and, uh, I've been more recently, uh, during
+ pandemic times, set up more binge and started dragging stuff out of the garage, fixing it
+ up.
+ Um, with the idea eventually I get to my, uh, the old computers and, uh, I'd squirreled away
+ quite a bit of stuff.
+ It turns out.
+ And, uh, yeah, I was just trying to plug up some of the, the, uh, the TS-1000
+ and I got, uh, most of them had a problem with the keyboard.
+ So, but I bought, found some at state sales, you know, and, uh,
+ You found those recently and locally.
+ Yeah.
+ Just, just nearby.
+ Um, I was just trying out this, they need some like, uh, yeah, like this one, you know,
+ one row, one half rows broken on the table.
+ That sort of thing.
+ One for parts, a couple of old, you know, books and things.
+ Oh, cool.
+ And, uh, David has that one archived?
+ Come on, David.
+ Come on.
+ That's not my head.
+ Come on.
+ Come on.
+ Let us know.
+ Handbook.
+ Handbook.
+ I don't know.
+ I've got my, I've got, I bought some of those replacement.
+ Uh, probably just one of those replacement.
+ Uh, remanufactured, uh, keyboards to hopefully put in, I have my original, original box from the, uh, of my 81.
+ Um, also have lots of these old, you may remember all these things.
+ Oh, yes.
+ Um, actually, I don't know what that is.
+ What was that?
+ Oh yeah.
+ Yeah.
+ Bring that back on just for a minute, Ryan.
+ Gladstone.
+ Yeah.
+ The Gladstone.
+ Callouts.
+ I would send off for.
+ Yeah.
+ So Ryan, can you hold it up so that people can see the, the address, the, the street address?
+ Oh, um, I think it's on the back.
+ It should be on the back.
+ Yeah.
+ There we are.
+ It should be 1580.
+ Yeah.
+ 1585 Kenmore Avenue.
+ So Ryan.
+ Yeah.
+ If, if I went out, if I went out in my front yard and threw a rock really hard, I would hit that building.
+ Yeah.
+ Wow.
+ That's pretty cool.
+ Yeah.
+ Original, uh, invoice there.
+ Oh dear.
+ Did you pay 49 bucks?
+ Is that what that was?
+ $49?
+ That's the RAM pack.
+ Oh, the RAM pack.
+ When the price dropped from 150 to a hundred, we could splurge and get the RAM pack.
+ And, uh, yeah.
+ Yeah.
+ So it's all the, it was all worn off.
+ I did a composite mod back in the day that I had to redo when I dug it out.
+ And then that's when I found that the keyboard cable had, had all broken off.
+ Um, but yeah, I found out online there, there was like a lot of discussion, uh, about that.
+ Uh, you know, they didn't realize Sinclair sold these and you got us spec one.
+ Okay.
+ Back in the day.
+ I don't know if that's focused.
+ Um, yeah.
+ Yeah.
+ You know, an NTSC, you know, this came out of, what was it?
+ Nashville, New Hampshire office.
+ Yeah.
+ And, uh, not long before Timex started, uh, selling them the one thousands.
+ Um, what I tore off of the keyboard was this, this old, uh, accessory.
+ Uh, that, uh, I think at some point after, uh, they, my, uh, my brother was using it.
+ And my, I think my mom bought this cause he didn't like those little keys.
+ So it has like a little rubber dome.
+ So that's a rubbery one.
+ You just stuck this down on the keyboard.
+ So it kind of mangled it a bit, trying to take it off.
+ But cause it'd been on there forever.
+ Does it actually function better or worse?
+ It seems.
+ I, you know, that's debatable.
+ So Ryan, that one is, but the one you have is rubbery.
+ And is there a little hard frame that sort of goes around the outside of it?
+ No, no.
+ It's just that.
+ Just that.
+ And it had adhesive and you stuck it right on it.
+ It did have this.
+ Just overly, I guess you, I guess you could write, uh, some game stuff on it.
+ And, uh,
+ So that one looks like, I think that that's the second base.
+ Um, you can stick that over there.
+ And I guess you could probably manage to put little, make stickers for some games on there, I suppose, or, uh, some, maybe like a word processor or something.
+ So Ryan, there were two, there were two kinds of varieties of that.
+ There was one made by a company called file 60 and it was all hard plastic and the little buttons were hard plastic.
+ And then there was another company called second base, which I think is the one that you have.
+ I've never actually seen one of those before.
+ So I, I had thought that it was just a black version of the file 61, but that's really cool to see that there was a rubbery, uh, keyboard instead of, uh, the, the hard plastic keyword version.
+ Well, I guess, I guess actually this, this, this labeled, this lighter gray label there is actually a little thing that obviously they, they stuck over it.
+ It's labeled.
+ I do have to say that seeing, seeing that makes me understand why Ingo and Tim are making their keyboards because that is pretty horrible looking.
+ I have to admit.
+ Yes.
+ Somewhere down here.
+ I, I did see.
+ I can get it out.
+ I sort of made my own back in the day.
+ Apparently.
+ Oh, wow.
+ I just cut it out of some, a little piece of paper.
+ And, uh, so you had like a little, it gave you something of a little tactile thing.
+ And then I just stuck that over the, over there.
+ So that, that was a funny, I'd forgotten about that.
+ So did you and your brother each have a different, uh, ZX81?
+ No.
+ No.
+ Um, no, he just wanted to, something to play with.
+ Right.
+ And so I, I had a 2068 after that.
+ Um, and like all the rest of us, uh, and eagerly anticipated what was coming in that promised famous photo of all the accessories that were coming.
+ Um, and I followed the British market quite a bit.
+ I actually had a friend, uh, who was from England and his dad would back and forth all the time.
+ Um, and so he would bring us stuff.
+ We we'd say, okay, we want some, he'd pick up some of the magazines.
+ So I got a few of the British mags, a few issues.
+ And, uh, in fact, probably had that here of, uh, I know I've got one.
+ Yeah.
+ Here we go.
+ Oh, here's a couple.
+ So the old scene player user.
+ I think this is later.
+ You know, it was all about the games.
+ That was the things that, that must be a much later one.
+ Cause I said, I see on the front cover, it's talking about the Sam coupe or Sam coop or whatever.
+ Yeah.
+ Yeah.
+ That's a weird machine.
+ Um, this is, uh, yeah.
+ Oh yeah.
+ This is January, 1990.
+ Um, which I think I picked up much later.
+ Um, yeah.
+ And then I have a few issues of sink and that.
+ And then, so I dug out my old box of cassette tapes.
+ This is maybe one of my questions I was trying to answer.
+ So there you go.
+ I had this big box of cassette tapes.
+ I'd picked up surplus.
+ Oh my.
+ Look at all those cassettes, Adam.
+ That's what I would put my programs on.
+ So they're kind of crap quality.
+ Um, I do have a few, uh, commercial ones.
+ It was a silver soft compiler for the 81.
+ Oh, that would have been something from England that your friend's dad brought back with them.
+ Or, uh, yes.
+ Yeah.
+ That was one of them.
+ That's, that's a good friend, you know?
+ So, uh, yeah, it was kind of funny.
+ Cause then he wound up having a TS 1000 as the British guy.
+ Of course.
+ Funny.
+ When he lived here.
+ But, um, yeah, there's, there's the, I didn't, I forgot.
+ Maybe I picked these up probably at, uh, various sales later, or I'd go some of the thrift shops.
+ So I've got, uh, flight simulator program and a few couple others.
+ Um, one that he did bring back that he really anticipated was, uh, uh, Michael Orwin.
+ This is cassette or a bunch of these games you'd find in that Gladstone catalog.
+ It's sold for 10 bucks each year.
+ It was on a cassette for like maybe 15 pounds or something.
+ Oh, wow.
+ So there's a bunch on heroes.
+ You know, I have a question about that software that you're talking about.
+ And, uh, maybe I sort of brought it up in a group this week after David posted the software
+ catalog of the, um, early Timex 1000 software.
+ And there was some weird stuff in there, like how to build your own solar panels and not,
+ not how to build them, but like how to design your own solar panels.
+ And it was, this was stuff that was supposed to come out from Timex or at least supposedly
+ from the catalog.
+ Like did that kind of stuff come out?
+ Like how extensive was the catalog?
+ So there was, there was some vaporware.
+ Okay.
+ Um, and especially on the 2068 side, there were things that were announced that did not
+ get, um, that did not come out.
+ Uh, and, and, and a couple of those things.
+ Um, there was a woman, um, Marty Warner Dubay who worked at Timex.
+ And, uh, when, when, when Timex sort of shut down, um, the, uh, she and her husband and her
+ dad had a company called games to live by, learn by games to learn by, and they were able to release
+ some, um, um, some of that software that did not get released, uh, by Timex.
+ Uh, so Ryan, I want to give Stuart a plug here for a second.
+ If you want to put a, uh, moderately better keyboard on your, um, your 1000s, I think that
+ Stuart has, um, his little circuit board.
+ That's got these little micro switch, uh, uh, buttons on it that might fit, uh, might work well
+ underneath that rubber, uh, keyboard thing you have.
+ Um, because it's designed for the, uh, the spectrum.
+ Is that right, Stuart?
+ Or is it designed for the 1000?
+ Um, well, what I'm selling on eBay, uh, all these products come from Ginger Electronics
+ in Germany.
+ And basically he's put, um, tactile switches on a printed circuit board.
+ And, uh, this is a direct replacement for the ZX81 or the TS1000.
+ Okay.
+ And it has, it's, it's, it's very, you don't need the rubber because what happens is you have
+ the keyboard with the tactile switches and, um, you get a great, they're very easy to push.
+ You get a lot of tactical tile feedback from them.
+ I guess it's probably got a disc that inverts, you know, a little metal thing or something.
+ So they're very clicky.
+ And then he just lays a, um, a membrane on top of that, which gets you the, um, the key labels.
+ It's very similar to, um, the top layer of the original ZX81 TS1000, uh, keyboards.
+ The only thing is, I guess the enter key is the ZX81 as opposed to the TS1000.
+ So other than the key being labeled differently, but functionally the same, I'd say they're not marginally better.
+ I'd say the keyboards are excellent.
+ It doesn't change the form factor of the, uh, of, of your computer.
+ And they're, they're great.
+ Um, uh, if anybody here, uh, what I forget, I think I, I asked something like $35 for them on eBay.
+ But if anybody in the group wants one closer to my cost, which is probably about half that, uh, you can let me know.
+ And I'd be happy to get some out at cost.
+ Um, uh, just so people within the group get some other pin, some additional opinions other than mine, but I think they're great.
+ I mean, you can type very comfortably, very quickly and, and you don't have to push hard because, you know, you, you, you know, immediately you've pushed hard enough.
+ So I think they're a great solution.
+ Um, yeah.
+ And they go right into the same connectors.
+ Um, yeah.
+ So, uh, uh, now I also, I mean, people mentioned repairing 1500s.
+ He has made those keyboards and actually actually had that keyboard.
+ I mean, I don't know anybody with a Z 80 with a bad keyboard, but he actually has the same underlying.
+ Um, printed circuit board and a, and he has a different cover.
+ If you have a Z 80 instead of as a, uh, as the X 81 or one, but I don't bother to sell it because for the, I haven't put it up, but I have them, you know, I have them here.
+ Likewise, he's used the same technology to build keyboards for this spectrum, the original spectrum.
+ And that layout fits to TS 1000, uh, 1500.
+ I'm sorry.
+ So, um, if anybody has spectrums, I mean, uh, TS 1000s in need of, um, replacement keyboards.
+ I actually have that keyboard.
+ You have to put that under your, he doesn't, he makes an overlay for the spectrum, but he doesn't make an overlay printed for the.
+ Um, but if you keep your, um, if you keep your rubber key caps and sit that on the 1500, this board will fit under it and repair your 1500.
+ And I haven't installed, mostly I haven't put that up on eBay because, um, I don't like to actually sell anything that I haven't installed myself.
+ I put his keyboards on several DX 81 and they're great.
+ Um, I do have some 1500s that have bad keyboards, but that's a project for the summer.
+ Um, my tiny one bedroom Brooklyn apartment has, I've hit the limits, um, uh, uh, of how much stuff I can do here and, and keep my marriage together.
+ Um, between her line collection, her knitting and my computer stuff, right.
+ You know, we're kind of balanced, but actually we opened the summer cottage a week ago and we'll start going up regularly.
+ You know, by the end of the month.
+ And then I have a lot of, um, this summer I expect to, um, play with stuff that I haven't played with in, you know, like 35 years.
+ I have a large, uh, dozens of ZX 81s that I'm probably going to wholesale just change the keyboards and put 16 K Rams and, and sell them as working, you know, especially because there's ZX 81, their channel 33 UH, UHF.
+ I'm just going to convert all, uh, you know, them all to composite video.
+ I was very interested in that project that was shown with the, um, the, the, the DMI output that actually samples the, the video and, um, you know, reconstructs a perfect signal.
+ That's a great idea.
+ Yeah, it's, it's a pretty amazing thing.
+ Um, but like, like Tim says, it needs a raspberry pie.
+ It needs there's a, there's a separate, um, sort of interface board for different computers.
+ There's like a six bit and a 12 bit and a whatever, but yeah.
+ Yeah.
+ But there are, um, there are really tiny form factor processors these days, um, that have a high enough clock, you know, to, to do what the raspberry pie is doing.
+ Um, um, where I imagine, um, you know, where it may not happen right away, but somebody else is going to end up doing the same thing.
+ I'm sure where they'll actually sample and reconstruct it.
+ And, um, who knows, they may have a Bluetooth in there and you'll just take your Bluetooth keyboard and regular keyboard and it'll remap everything.
+ Yeah.
+ Well, I think that segues into Jeff's project.
+ Huh?
+ Yeah.
+ I think that segues into Jeff's project.
+ Yeah.
+ Yeah.
+ Just, Stuart, I, I'm actually got a side project doing exactly that.
+ The, um, the raspberry pie runs at like 50 degrees.
+ It's not the sort of thing you want to put inside as edX.
+ So I've got a separate project to do that with one of the modern high-speed microprocessors to do exactly what you're saying without a CPLD and without a raspberry pie operating system sort of thing.
+ Yeah.
+ Right.
+ Yeah.
+ The processes are getting so tiny and fast that they can sample at a sufficient speed to do that.
+ So, yeah, I'm sure we're going to see some wonderful stuff.
+ Um, uh, basically I have, if somebody likes to, I don't really support the 2068 very much.
+ I have a few books left, but I don't have much for it.
+ Uh, but I still have quantities of things for the ZX81.
+ And so I picked up these, um, uh, German, uh, products, which I think are really high quality that resolved, uh, at least getting you the composite Visio mod.
+ And now a decent keyboard.
+ I think the big thing missing, uh, and I, I'm repeating myself for the people who have been on the previous meetings, but the thing that, uh, I think is really missing is a, um, uh, somebody writing a program for your phone.
+ Uh, your iPhone or your, uh, uh, uh, Android phone, uh, to replace the tape recorder basically, you know, and load software into ZX81.
+ And so I'd love to see somebody come up with that.
+ I mean, there are some, there are some things with, um, Arduinos and little LED displays for, you know, loading, uh, things.
+ But logically to me, the solutions, almost everybody, everybody who's a techie, I think is like me and has a drawer full of previous version phones.
+ Their previous iPhone or their previous galaxy or whatever.
+ And, um, I think, uh, I think it's just a matter of time.
+ Somebody should, and I have a, I mean, I have a, uh, signal generator.
+ If I just want square sign and, and, you know, for testing purposes, I have a signal generator program on my iPhone.
+ So why, you know, should be able to put out if somebody can get low enough, you know, understands, you know, the phone well enough.
+ There should be a way to, uh, I don't know about D to A coming back in, but certainly, uh, putting programs out.
+ I think that's, you know, should be, uh, it should be a project somewhere of people working on you.
+ Have you approached the tape load issue in different ways, or do you have your favorite device for loading software?
+ And does I have personally, if I'm, if I can answer that question, I just use an old laptop and I just save straight to the laptop.
+ And, um, it, I don't even usually, you know, really, I don't have to have any issues with it.
+ I can take old, uh, tapes or not tapes, but stuff that has been, um, already digitized and, um, put it into a wave file and then just play it back from my laptop and it works fine.
+ And also recording to, I record, uh, programs, not that I've written a long program, but just like to test it.
+ And, um, it just, I can just save it as a wave file and just bring it right back in without any issues whatsoever.
+ And I don't know if that would work on the phone, but it might on some phones anyway.
+ And, and that USB thing that I did, um, it presents a serial port, um, to the, to the PC and you, um, and the little Python code, you can run on the PC.
+ And it, it just X modems it.
+ It presents an expert import and you can just send a file with that.
+ Um, so you can use a term emulator, but I've got a little Python script.
+ You can just give it a file name and it opens the connection next button down.
+ And, um, so that's at least much faster.
+ That's the problem with doing a wave file.
+ It's like real time.
+ Well, even, even if it was digital, it wouldn't be the same rate.
+ It's just that it downloads a little stub program.
+ And then that stub program listens at a higher rate than the standard tape, um, routines.
+ Um, so yeah.
+ And there's a project called a WSPI and the guy who puts a ESP 32, another processor out there inside the thing.
+ And it does the same sort of process, but it also has a, um, wifi interface.
+ Um, and, um, and so it drops a program onto the ZX that, um, then presents a menu that you can then go select stuff online to download.
+ Um, and it's a, and the little ESP 32 boards are like $6 or something.
+ Um, so yeah, that's another option.
+ Yeah.
+ I'd like to check that out.
+ That sounds great.
+ I'll find a link to it.
+ Yeah.
+ Yeah.
+ Yeah.
+ There's a lot of chatter about that said X Westby on, uh, the, the Sinclair, ZX world, uh, forums and, uh, quite a few people are using those.
+ Uh, it's one of the things I was thinking about checking out too.
+ I just dropped a link in the, into the chat for that, uh, for the GitHub page for that project.
+ Um, doing a time check here.
+ I just want to say we've got about 45 minutes left.
+ And I think Jeff was going to give us an update, right?
+ Yeah.
+ I was going to ask Jeff if he could update us on, on anything that he's done.
+ Um, basically I had to take a few days off because other things came up life, life came, uh, came in, but, um, right now I'm working on the PCB design for, uh, the interface that I'm planning.
+ Um, I've been going back up to digi key and even some of these parts that are obsolete are starting to become unavailable.
+ So I figure I, I'd better get a design down and reduce the practice so I can actually build something.
+ But essentially I've been, I've been able to communicate with the, uh, uh, using my 2068, I've been able to communicate with the Pico and, and, uh, get files, at least get files, um, opened and things on, on, uh, the SD card.
+ So, um, it's a really clunky and primitive interface, but at least it's proof of concept.
+ That's really cool, Jeff.
+ That's awesome.
+ Um, I wanted to, uh, so Stuart, Tim and I, uh, Adam and I had a, a separate conversation, um, about, um, this video that, that Adam made with, with another friend of his, and it was about, uh, about some electronic musicians.
+ And Adam accidentally accidentally sent me the link to the, the wrong podcast.
+ Um, but as it turns out, it was kind of the right, uh, uh, serendipitously.
+ What's that serendipitous.
+ Serendipitous.
+ Yeah, exactly.
+ Um, so Stuart, you have talked about these, um, uh, circuit boards that you built prior to zebra.
+ Right.
+ Right.
+ That did some, you know, did some music and stuff.
+ Right.
+ Um, and, uh, crap.
+ They were very, very basic.
+ Yeah.
+ Uh, my first company, I, I was a play on my last name.
+ New felt.
+ Yeah.
+ New, new tech, new tech computer systems.
+ So here we go.
+ Okay.
+ Okay.
+ It took me a second to find it.
+ So, all right.
+ Yeah, I did.
+ I did a couple.
+ I did, um, I did an S 100 bus board.
+ Yep.
+ With a little speaker on it and a D to a.
+ Yep.
+ Yeah.
+ Um, and, um, I did a music box.
+ I probably have one somewhere in the apartment.
+ Uh, uh, which, um, I was.
+ I was.
+ I don't even remember.
+ I think that was for a cocoa or something.
+ Yeah.
+ Okay.
+ So, so let me, let me tell you.
+ Yeah.
+ Let me, let me tell you what, what, what, um, what Adam serendipitously sent me.
+ He sent me a link to, um, this, uh, Atari podcast where, um, the person who does the
+ podcast interviews Dorothy Siegel.
+ Oh, you're kidding.
+ I kid you not.
+ And I start reading this thing and she's, you know, talking about you.
+ And I'm like, oh my God, that's Stuart.
+ Yeah.
+ Dorothy is a very good friend.
+ Um, uh, I worked briefly with her husband, Michael Abram, he, who, um, I was working for ADT security systems, designing fire alarm systems for high rise buildings.
+ Uh, uh, um, Dorothy's husband, Michael loved music and electronic music, but he couldn't get a job in that.
+ So he briefly got a job for ADT and then somebody offered him another job for, to work for, um, but get the name of the company, but he made all these wah-wahs and fuzz boxes and.
+ Oh, electro harmonics.
+ Yeah.
+ Electro harmonics.
+ So he went to work for a head electro harmonics, you know, but I'm actually the apartment I'm sitting in, um, uh, was actually because Michael and Dorothy lived a floor below in this apartment.
+ I was looking for an apartment.
+ So Dorothy, they bought a brownstone.
+ So Dorothy lives about eight blocks from here.
+ That's awesome.
+ At least she's at my summer house, at least once every summer.
+ And then I see her on the street when we park our cars for alternate side of street parking.
+ And anyway, Dorothy was a music major.
+ She majored in clarinet at, uh, Yale, I believe.
+ And, um, so Michael and I were fooling with electronics.
+ And, um, and Dorothy, um, was, uh, not working cause she had a young child and, um, but she had enough energy and she helped me get this, uh, these products done.
+ And we actually, and we had a friend who was a really good arranger who arranged, you know, this, um, this music board was, you know, it was like maybe an eight bit D to a, it wasn't very sophisticated at all.
+ But he arranged duets for clarinet and these boards and they sounded great.
+ I mean, when, you know, because the clarinet had a complex waveform and, and wasn't, you know, like metronomic.
+ And I remember we once did a, um, we did, uh, uh, uh, a show in Philadelphia, a computer show and it ended up, um, yeah, they interviewed us for, for TV.
+ I had to explain to the TV audience in about whatever, 1978, how a computer made music.
+ And everything I said was too complicated.
+ So they dumb it down.
+ And it made me understand to this day, anytime you see.
+ Somebody on TV, whether it's a hurricane or it's in Ukraine or anything, you have to understand, they may have talked to five people.
+ And, and they may have had them repeat what they said.
+ They said, you're seeing the fourth take or the eighth take half the time, because they want it to be very simple for TV or whatever, you know, like, so it was very interesting.
+ But yeah, we had, we, you know, I, I sold a few boards.
+ Um, and, um, it was interesting.
+ Yeah.
+ Yeah.
+ So, so Stuart, I'm going to share my screen and, uh, everybody's going to get to see.
+ Oh yeah.
+ Yeah.
+ More.
+ Yeah.
+ More.
+ Yeah.
+ Probably have a couple of those under my house in the country.
+ Yeah.
+ It was very, very basic.
+ It just, you know.
+ Yeah.
+ It's like a little eight bit.
+ Um, like you said, D to a, Oh no, six bit, six bit.
+ Oh my God.
+ Yeah.
+ Even worse.
+ Well, I, I, I think it was literally, I think on the right hand side, I think it literally was an art to our ladder.
+ Yeah.
+ Yeah.
+ Yeah.
+ So there's a.
+ Weren't even very high precision resistors.
+ So I did a six bit or something, but music came out of it.
+ And, uh, yes.
+ Six bit latching.
+ Wow.
+ Where did you find this?
+ Well, so, so Dorothy.
+ It's not, it's not just me.
+ Right.
+ It's, um, it's, this came from, um, uh, the, um, podcast page, which I shared in the, uh, in the chat.
+ So you can go there and you can hear, uh, Dorothy, uh, that you can hear Dorothy's playing along with, this is like a four and a half minute recording of your, your boards and her playing.
+ And then, uh, you know, he talks to, um, he talks to her about all of this stuff that, you know, you were talking about as well.
+ It's absolutely fascinating.
+ So if, if, you know, if you're, if you have the remotest interest in, you know, electronic music, music, uh, you know, or computer based music, computer system music, this is a great, uh, podcast.
+ This is how Al Hartman actually connected to me.
+ Um, I was selling these kinds of products at, um, Atlantic city, uh, Trenton computer festival, which they used to, it used to be so exciting because they would take a whole parking lot.
+ And there'd be people selling, you know, their used equipment and the trunks of their cars and everything.
+ Yep.
+ That's I drew that.
+ Yep.
+ It was pretty basic.
+ Uh, just, you know, computer latched out something into this little.
+ Yeah.
+ Yeah.
+ Into the amp, the, the op amp there.
+ And there's the power supply.
+ Isn't that crazy?
+ Yeah.
+ And then Hal Chamberlain wrote an article about this.
+ Hal Chamberlain wrote it.
+ Oh, okay.
+ So if you're not.
+ How, how was, uh, I, I mean, I, you could say, I mean, he inspired me to do this.
+ He had, he, he was, um, I don't remember which computer he did it for, or, or whether it was standalone, but I saw him do it.
+ And I said, Oh, I could do that for an S 100 bus.
+ Then that'd be fun.
+ Yeah.
+ Well, and he, um, he wrote this thick inch and a half thick book on, you know, how to make, uh, music with computers back in the, back in the day, I have it done on my bookshelf.
+ It's a great book, um, because it's full of, it's full of schematics, just like the one that, you know, that you did there.
+ Yeah.
+ There was, um, uh, well, actually Dorothy and Michael knew Moog personally, Bob Moog.
+ Yeah.
+ Yeah.
+ The synthesizer.
+ And there was a very active, um, electronics hobbyist, uh, music synthesizer group.
+ We used to go and people have these unbelievable rats nest of parts and they were doing FM synthesis and it was pretty amazing.
+ Yeah.
+ It was pretty exciting in that thing.
+ So it's, it's funny.
+ You should mention, uh, um, there's a guy, um, who used to live in Buffalo.
+ I don't think he lives here anymore.
+ His name was Gene Zoom check and he worked.
+ He was one of his very first jobs was working for Moog when they were in Trumansburg.
+ Uh, which is outside of, uh, Ithaca.
+ And, um, he worked on, you know, some of that early modular stuff.
+ And then he left, he ended up designing this synthesizer and working for another guy who ended up buying Moog, uh, and then move, who moved Moog to a suburban Buffalo.
+ And then that synthesizer was issued as the, uh, Moog Sonic 6.
+ I think it's this weird sort of built into a plastic case thing that not a lot of folks have.
+ Uh, but Gene was also very much into microprocessors.
+ Uh, Al mentions that, that how was using the Kim one and, uh, Gene had a Kim one as well.
+ And had another business selling add on boards, uh, for, for the, um, um, the Kim one, the 6502 processors, basically.
+ Uh, so it's a really small world.
+ And I see Joao joined us.
+ How you doing Joao?
+ Okay.
+ Just arrived from a travel and, um, and we'll be online in a, in a video in 20 minutes or so.
+ And I got the damn COVID.
+ So trying to rearrange everything, but all good.
+ All good for now.
+ Excellent.
+ So that was, uh, that was my, my moment I had to share with you.
+ Uh, thank you.
+ Thank you.
+ I loved it.
+ Well, I see, you know, when you, you know, if you think, uh, Oh, if you think David sounds excited now, like you should have seen the email I got from him.
+ Like it was like, it wasn't all in caps, but it might as well have then I was like, what, what is he talking about?
+ Oh, okay.
+ Okay.
+ I get it.
+ It was a couple of exclamation marks.
+ Well, I should bring up, uh, we started talking about electronic music.
+ And so it was just the day before yesterday, I went to my friend Brian's house and we went through his record collection a bit.
+ And we had like a Atari user group meeting with three people.
+ And we messed around with an ST and an Atari 800 and you know, yeah, it was fun.
+ Good time.
+ Good time.
+ Very cool.
+ All right.
+ So I, I think we've run out of our agenda.
+ Uh, Adam.
+ I don't have an agenda.
+ This is all you, man.
+ Don't look at me.
+ So, so now we're at the free form moments.
+ Uh, well, I, I wouldn't mind asking that if that's the case.
+ I didn't even get a chance to listen to that video.
+ I posted of the voice synthesizer, uh, for the 2068.
+ Oh yeah.
+ A video about it.
+ Yeah.
+ It was, it's very, very basic, but, uh, it was, if anyone wants to hear what it sounds like, it's a, that's the way to do it.
+ And, um, cause you don't want to load it up.
+ Can you post that link again in the chat?
+ Yeah.
+ I'm sorry.
+ I didn't mean to step on you.
+ Okay.
+ Yeah.
+ Adam, can you post that link to your video?
+ Yeah, I can do that.
+ Okay, cool.
+ I guess.
+ Let's see.
+ Well, and I did link to it from, I embedded the video in the page about the program.
+ Uh, so let's see.
+ That should be in there.
+ Yeah.
+ Hopefully it's linked to the right one.
+ So, but, um, so, you know, Adam, you asked a question about a piece of hardware that, that Tad sold.
+ Um, and.
+ Well, let's back up and say who Tad is.
+ Tad Painter is a person who wrote the software that, uh, speech synthesizer 2068.
+ Is that right?
+ Yes.
+ That was called.
+ Yeah.
+ And he wrote one for the 1000 before that.
+ Uh, and the, there's, there's a sort of real, uh, kind of, uh, harsh overtone quality to the, to the sound.
+ And that's a function of both the, um, bit depth that it's an eight bit sample and the sample rate.
+ Both of those things contribute to, to make that, that weird, you know, sort of awful noise.
+ What's hilarious to me about those videos is when you said that it sounded like I had a Texas accent.
+ And then later on, when my wife was looking at the video I made and I was showing, she's like, why does he have a Texas accent?
+ And I was like, what?
+ There's no Texas accent.
+ There is a Texas accent.
+ It's a North Texas.
+ I recognize it.
+ I lived in Dallas.
+ Yeah.
+ She's like, my family's from Texas.
+ Of course I hear it.
+ I was like, okay.
+ Okay.
+ It's real subtle.
+ I mean, if you're not listening for it, it's, you can't catch it, but, um, it's, it's there.
+ But it was a fun little video to make.
+ I got a little frustrated when I was trying to, um, make my own sentence out of the speech.
+ Um, because it's set up to be used with, um, a tape recorder.
+ And I mean, while I could change the method that the author used to, um, capture, not capture, to set up the sentences from the, what is it?
+ 273 different words.
+ Um, it's pretty clunky.
+ And I was like, oh, I'll rewrite this to like, make it so I can make a sentence.
+ Sounds like, do I really want to do that?
+ I've recorded the speech.
+ I think I'll leave it at that.
+ You know?
+ So, so I did have a question about that, Adam.
+ So how is it that he tells you, how is it that you assemble words from the different library?
+ Because the words aren't all in one.
+ Right.
+ There's five different libraries.
+ Okay.
+ So if you want a word from library one and a word from library three and a word from library five, how do you assemble that?
+ Uh, well, there's a separate program included on the tape.
+ Um, and by the way, uh, that tape, I've tried everything on it.
+ It all works.
+ So, okay.
+ I don't know if you still have that little message that says on your page that said it might have bugs or whatever.
+ No, I don't think you were a miracle worker and you got it to work.
+ Oh, did you?
+ Oh, well, that's not true.
+ But it's, but it does work.
+ Uh, but there's a program on there called composer.
+ And what you do is you load that in and then ask you some simple questions.
+ Like, um, you have to have the list in front of you of all the, um, the words.
+ And there's a list on, on one page, all the words that are in all of the libraries.
+ And so let's say you wanted word six from library one and word, you know, 70 from library two or something like that to make your sentence, you know, you have to rearrange it.
+ And unfortunately, as you said, you can't spell joy division or new order out of there, but, uh, you, you can arrange a sentence.
+ And I, I tried doing, I made a simple sentence and then you would make it speak after you've arranged your own library and make load up your own library.
+ Then you can have it load up your custom library that you've created.
+ The problem is, is the way you, the composer works is it's assuming you can quickly, um, load up a library, switch your tape real quick, like within a second, and then save out to tape.
+ And while that might work sort of like haphazardly with real hardware, it's not easy to do, uh, under emulation for sure.
+ And it's, I haven't even been able to do it quick enough, uh, using my, uh, PC, uh, to save to a wave file.
+ So I could put a pause in there, but then I was like, I don't want to change the original software.
+ And my sentence is just going to be pretty simple.
+ It'll say something, but it doesn't matter anyway.
+ I was like, I'm glad that I was able to put out the word list and have it speak.
+ And then I was ever interested in listening to it.
+ Um, uh, it's out there and I would also be, uh, intrigued if anyone looked at how it, um, is actually saved.
+ And if someone could make it so you could save your own speech too, cause I guess there was a separate program that was sold that you could somehow save your own speech.
+ I guess maybe you could hook up a spike or a microphone to the microphone port or something.
+ I don't know how it would have worked, but I don't think that's our style.
+ Actually, I think that, um, I think that there may be a program somewhere in one of the, you know, newsletters or magazines about doing exactly that.
+ You know, plugging a microphone into your, I'll have to do some digging around.
+ Um, Alan, you, you said that he, that he, you thought he was trying to use allophones.
+ He just recorded a tad.
+ He is the, he can recorded a whole words and he recorded 273 to 272 words.
+ Depends on how you look at it.
+ And, and so there's missing, there's missing words, critical words like new and order and joy and division.
+ So we can't make it say important things like joy division is the best band ever.
+ Right.
+ Um, but we could make it say things, you know, with a slight North Texas accent that are less impressive.
+ If you can jiggle and make your own library juggle, not jiggle, make your own library.
+ Um, which, you know, now that I'm saying it, it sounds like I should do that.
+ I should invest some more time into that.
+ But I'm like, eh, I've kind of had my fun with that program.
+ I'm going to move on to something else.
+ So I'm going to share the page real quick so that you can, everybody can see your, your work
+ here.
+ So this is the work is that this is the, Oh, that's right.
+ You actually added all that to the, uh, your site, which is kind of neat.
+ So, right.
+ So this page started out with, uh, with a little bit of information and, um, right.
+ I mean, there's, so this particular sentence, for instance, uh, suggests that you could record up to, uh, it's actually one number higher than the number that's possible.
+ Anyway, suggest that you could record 65 K words and phrases.
+ You didn't have enough.
+ It was, it would be impossible given the amount of, um, memory, but, um, but you know, Adam posted demos of all this stuff as, as MP3 files, which I uploaded.
+ To archive.
+ And then here's Adam's video on the page.
+ Uh, where you can, you know, it looks kind of ridiculous looking at it in this video now, but it's just a cheesy little thing that whatever.
+ Well, I mean, the program is, you know, it's kind of corny.
+ So, um, and then, um, yeah, all these little documents that, that, yeah, it's neat that you were able to put all that together on one page.
+ You know, I love it.
+ I love that you did the work and now we have this, you know, this, this bit of amusement.
+ This bit of amusement in our lives.
+ Yeah.
+ David, I want to add that when I worked on the zebra talker.
+ Yeah.
+ A phone, uh, for the ZX 81, it used a phone name generating chip.
+ And I was totally, um, it wasn't an original thought.
+ Um, uh, it had been done on the radio shack color computer.
+ Um, so I just had to write the code.
+ Um, and, um, so it was kind of a knockoff, I guess, but I was amazed the algorithm for converting text to speech was created by the national bureau of standards.
+ It was public information and it was so amazingly short and efficient that, uh, you know, some words didn't, you know, because English is not, uh, uh, um, doesn't follow rules for pronunciation.
+ The way Spanish does, you know, consistently, um, so some words don't work out, but it was, I didn't have the right very, I was amazed how little code it took to, to transform the rules.
+ It's a simple set of rules from the national bureau standards for, to convert English words to phonemes.
+ It's astonishingly short.
+ I, I don't remember how many lines of code.
+ It was very short.
+ You know, did you use the, the Votrax chip, the SC01?
+ Yes.
+ Yeah.
+ So that chip actually, um, it's, it was one of the very first ones.
+ Uh, and prior to that, it was, um, uh, you know, it was, it was sort of developed as discrete hardware by this company, by this company called Federal Screwworks.
+ And that, you know, they worked on that, that NIST standard that you're, you're talking about.
+ Um, so that's why it worked so well, uh, you know, is because that chip was built for that standard.
+ Very smart linguists and, you know, people working on it and it was amazingly efficient.
+ Yeah.
+ But when was that made?
+ You know, like, like not the chip, but like, when was this back in the seventies or the sixties or like the, the, the SC01?
+ Well, no, the actual standard.
+ When did that come out?
+ Oh, I don't know.
+ That's good.
+ Like before it was done for personal computers.
+ I imagine.
+ It's probably not that hard to find, you know, I don't know if they did it having computers, you know, not personal computers in mind, but that's a good question.
+ I probably could find that document quickly.
+ And there's a, there's a similar, um, similar formula, uh, called sound X, which you can use to reduce, um, most English words to a single letter and three digits.
+ Um, and it doesn't, it doesn't turn the, um, um, it doesn't turn the word into anything that, you know, can be pronounced, but what it lets you do is, uh, take a passage of text and convert it into these, these little tokens as it were.
+ Or, and then it makes it easy to search the, um, the text for those things, like put stuff into a database basically.
+ Um, and I don't know if that is related to the NIST standard, but it's, it's kind of similar.
+ Back in the, um, in the eighties, we were selling a little device that plugged in through a serial port that would do the, exactly that the phonums and the, and the whole, um, that, and, um, slightly side tangent, but we meant to sell it to this guy.
+ He was a blind acupuncturist, um, and he had a, uh, an audio board in his Apple that was done with, uh, WAV files.
+ And so it was really clear.
+ And we put the phonum things on and, um, and we played it to him and he goes, close your eyes and see if you can understand what's being said.
+ Um, cause it was a screen reader on his Apple.
+ He could actually drive the, drive the whole software from the, um, with this voice thing.
+ He could select the text and read off the screen.
+ He did all his accounts and other stuff on it.
+ Um, but yeah, the phone thing was all right.
+ He knew what it was saying.
+ It wasn't great.
+ If you didn't, if you're just sleeping things.
+ Yeah.
+ It was the, the, the, the, it was brutal.
+ Yeah.
+ In fact, when I was making that, uh, speech synthesizer 2068 video, I, I came like that close to, to like putting a speech word that was being said underneath it.
+ Then I was like, wait, that's 200 words.
+ I have to, you know, put there.
+ And, uh, if you can understand it, good for you.
+ Yeah.
+ Yeah.
+ Yeah.
+ So Tim, um, Tim Swenson sent me that speech synthesizer do jigger that he demonstrated for us.
+ And I cracked it open and it is in terms of its hardware.
+ It's kind of actually similar to the, um, uh, what's it called?
+ The speech.
+ Uh, there was a speech slash.
+ You know, David, there's probably people here who don't know what you're talking about.
+ Who were on that.
+ All right.
+ So, so, so, so Tim, Tim Swenson demonstrated.
+ Oh, I mean, okay.
+ So Tim, Tim demonstrated this, uh, speech synthesizer unit and I've opened it up and you can see the speaker.
+ It's got some credit in it and what you can't see very easily, uh, because it's a little obscured.
+ And this is the speech synthesizer chip itself.
+ Um, I think that this is a, this may be a ROM or RAM.
+ I haven't had a chance to look at it.
+ It's glued.
+ The speaker is glued to a microprocessor chip.
+ It's a general instruments, uh, microprocessor chip.
+ And in terms of this design, it's very similar to a radio shack product for the color computer that had, um, uh, the same, the same chip, same microprocessor, but also had the same audio chip.
+ That's in the 20 68, the A Y three 89 10.
+ Um, and so my guess is this may have been a standard design that, uh, general instruments put out, uh, because the cocoa is a standard design that, uh, Motorola put out.
+ Right.
+ That's kind of like how the dragon is like similar.
+ Yes.
+ It's exactly the same.
+ Yes.
+ Right.
+ Plus this has a little serial port on it, but that's, that's just some, um, excellent, you know, excellent addition to make it easy to use with all sorts of our sorts of other devices.
+ I don't know that I'm going to be able to hook it up to my 2068 until I build a serial port.
+ For the 2068.
+ Yes.
+ It makes sense.
+ I was just going to say, just an FYI, the, uh, a Y, um, um, 89 10, the, um, there's a, uh, an emulator for that.
+ It runs on a microcontroller.
+ Um, and I've built that up.
+ It actually works quite well.
+ It runs on a little AVR processor so that you don't have to use the old chips.
+ Oh, that's right.
+ The sound gin.
+ Yeah.
+ Yeah.
+ Yeah.
+ It's, it's, it's, it's, it's, it's done by a Russian.
+ That's called a AVR or a Y.
+ Oh, oh, oh.
+ Drop onto a, um, drop onto an AVR chip and it'll emulate the, uh, the 8910, the 8912.
+ Um, it just saves you having to have all the hardware.
+ Yeah.
+ We were talking about that.
+ Uh, we were talking about a different version, uh, a similar product.
+ Um, I dunno, uh, uh, when one of the prior meetings, there's a thing called the sound gin.
+ And it's also available.
+ Uh, I can't remember the name of the other version.
+ That is a pick emulation of the SPO 256, which is in the, the thing that I was just showing.
+ Um, and, and Alan, I don't know if you guys caught that.
+ Alan was showing the color computer.
+ Um, uh, do your candy speech sound pack.
+ Thank you.
+ That I was, I was talking about.
+ I used to have one of those.
+ Yeah.
+ I remember, uh, hearing, I don't know, last year or year before on the Coco show, a podcast for the Coco, obviously, I guess, um, they were talking about that device.
+ And they were saying mostly it's all just software that does it.
+ And the, the hardware in there, you can almost make it basically without that device.
+ I remember something like that.
+ And it, cause I used to have one too, like back in the nineties when I had a little bit of everything from Goodwill.
+ And, um, you know, that's how it was.
+ Everything was practically free back then.
+ And, um, but I never used it because, you know, I had so much stuff.
+ So the, the, the nice thing about the, uh, the two 56 is that it did not, um, require any real hardware experience to hook it up.
+ There was an article in, I want to say in analog magazine back in the eighties that, uh, you know, described how to hook it up to an Atari 800 through the joystick ports.
+ And I built it and it worked fantastic.
+ It was wonderful.
+ Um, and, and there was no, there was no, you know, need for a pick sitting in between the, you know, the Atari and the, uh, speech synthesis chip.
+ And you could do that because the Atari supported paddles, right?
+ I guess.
+ You could do that.
+ Well, so you had analog.
+ No, no, the, the reason that it worked is because you use the, the joystick ports as a, as a byte wide, uh, data port.
+ Oh, okay.
+ So the, the joysticks were, were hooked up to the, to the pokey maybe.
+ Yep.
+ Yeah.
+ The IO chip.
+ Okay.
+ And then you would, you would just write to, um, write to a memory address in order to set them as outputs.
+ And then you would, um, you know, you'd send out your, your, allophones and wait for the SPO 256 to say, okay, I've spoken that thing.
+ You know, send me another, uh, another allophone.
+ Oh, so it was bi-directional.
+ Like they would communicate back and forth.
+ Yeah.
+ You had to monitor, you have to monitor the SPO 256.
+ You have to wait for it to tell it.
+ Yeah.
+ That's cool.
+ Alan is saying you have to pull the ready bit.
+ It's a pain.
+ I can't believe I'm pulling this stuff out of the, out of my head from.
+ It is so slow.
+ It is so slow.
+ Yes.
+ Yes.
+ You're absolutely correct.
+ But we liked it that way.
+ We liked it that way.
+ I'm getting for video games.
+ Um, it's terrible because you can't wait for like a frame or a field interrupt or anything like that.
+ You just have to kind of fire the sound event off into space and you have no idea when you're going to be able to get back to it because the pick takes forever to finish what it's doing and bring that ready bit back.
+ And so if you're trying to play like background music or generate other sound effect events, you really need a whole separate setup because that pick is just going to sit there waiting on that speech chip forever.
+ And, uh, on the Tandy design, this cart, that's one of the things people hate about it so much is that they put the a Y three behind the pick as well.
+ It's not memory mapped.
+ So you have to wait for everything and you can't use it for like any kind of effective sound effects or anything like that.
+ Yeah.
+ If you're doing speech.
+ Yeah.
+ Yeah.
+ The orchestra 90, uh, cartridge, which was just DDA converters was much nicer.
+ That's the one I'm thinking about.
+ I had the orchestra 91.
+ They look exactly the same in the picture.
+ Geez.
+ But the orchestra 90 played the William tell overture.
+ I never used it.
+ I'd have to hear that.
+ That'd be cool.
+ Yeah.
+ Yeah.
+ That was the demo built into it was the, the William tell overture.
+ And you could, you know, sit there and that's right.
+ You said you've got a, you had a cocoa back in the eighties, the commoner 64, apparently an Atari as well.
+ I didn't know that.
+ And the time X 1000, the 20, 2068, man, you couldn't make a decision.
+ Here are still like that because I know I've, I see your cocoa.
+ I've got cocoa MC 10 time X, Atari 1040 couple of Amigas.
+ Yeah.
+ Who wants to pick?
+ It's too much fun to be had.
+ I dig your 2001, uh, space odyssey poster in the background, by the way.
+ Very cool.
+ Very cool.
+ Very nice.
+ All right.
+ Was there anything else?
+ Anybody wanted to chat about?
+ Um, something that we never get a chance to.
+ Now we have a few minutes to talk about it is that maybe we can actually, uh,
+ say how like, um, the tape archiving can work.
+ Cause like, you know, there are a couple of people.
+ Well, at least one person who said they had some tapes.
+ Although it seemed like maybe those tapes were, um, his own here in the chat.
+ Um, how, how, how can we start putting that together?
+ That's, that's a very good question.
+ And then actually, um, you guys remember, uh, uh, Jacob Bullock who wrote the, uh, CX 81 paint program.
+ He, he is now one of us.
+ He bought a 20 68 and it came with a whole bunch of tapes.
+ And I said to him, uh, you know, he posted the picture on, on Facebook.
+ I was like, Oh, I recognize things that are not archived Jacob.
+ So you need to get busy.
+ Yeah.
+ You know, you say you can't think, think of things off the top of your head that aren't archived, but I think you can.
+ Well, I mean, I do recognize one, one title that, you know, did not look familiar.
+ Uh, but actually he has, um, both the Zeus, uh, assembler and the other tape, the disassembler, whatever.
+ Oh, the, um, and I can't remember who was asking about that, but, but he, he has those.
+ So hopefully, uh, we can get them to, to record those.
+ So, right.
+ Uh, I think the easiest thing for folks to do is to what record it just directly into the computer from a tape player.
+ Adam, I mean, you guys.
+ Uh, well, how many people leave, like they get these tapes for instance, does he have?
+ Well, he does because he, he demoed his program and he's been selling his program on tape.
+ So I know he has the tape player, but, uh, most people who get these tapes don't anymore.
+ Like they, they have, they get this collection of tapes and they're either using software from a wave file or they're using emulation.
+ So the question is if they want to, um, archive it themselves, I guess they'd have to pick up, um, a player and hopefully.
+ Crap.
+ Sorry.
+ Whoopsie.
+ You don't want me to talk anymore.
+ I get it.
+ I don't know.
+ I hit the wrong button.
+ I was trying to hit the stupid participants button and it was in the wrong place.
+ Uh, but I guess the question comes down to the easiest method for someone who has a bunch of tapes.
+ Should they send them off to someone?
+ Do they trust the mail system?
+ Do they, you know, like, what is that?
+ That's, that's the decision that has to be made.
+ And if they do, if they do have a tape themselves, for me, the best way to do it is to try recording it to wave file.
+ And then there's a whole bunch of software out there that lets you try to make a TZX files out of it or tap files.
+ And I mean, depending on your experience using command line interfaces, um, you can get it to work pretty good.
+ Uh, but not everyone is willing to put the time into it and you can also preprocess it and hopefully get it to work that way.
+ But so David, uh, uh, Sully has sent me some wave files.
+ Um, but right, the base, the core problem that you, you get to is tape player.
+ Right.
+ And, um, and the fact that the tapes themselves kind of disintegrate and you lose what you, what seems to happen most often is you, that little pad, uh, that goes, you know, behind the playhead gets, gets old or falls out or whatever.
+ Um, so maybe we can talk about this, uh, you know, at the Monday meeting, we'll like, we can start off, uh, talking about this on the, on the Monday meeting.
+ Oh, we should also talk about that Monday meeting is put off by a week.
+ Right.
+ Is that correct?
+ That's correct.
+ Well, it's, it's not put off by the week.
+ It's the first Monday of the month, which it's always the first Monday of the month.
+ Let's see.
+ All right.
+ Checking real calendar.
+ Check your calendars.
+ Uh huh.
+ Take your calendars.
+ Okay.
+ So it's the sixth.
+ So it's the sixth.
+ There you go.
+ Okay.
+ Okay.
+ Right.
+ Because you know, the, this month has, uh, like five weeks in it or something.
+ I see.
+ Okay.
+ Yeah.
+ I mean, I'll learn that one one year.
+ I'm going to be 50 this year.
+ By, by the time I'm 50, I'll know.
+ There you go.
+ We're, we're on the, we're on the third week of, of May and it's only the 15th, which struck
+ me as.
+ Okay.
+ Yeah.
+ Started on a, on a Sunday.
+ On a first.
+ Right.
+ Exactly.
+ So, right.
+ So we'll be, we'll be, uh, um, we'll have a break of what?
+ Like three ish weeks as opposed to usually two weeks.
+ Um, okay.
+ So Alan says that in the cocoa community, people with super high end studio tape decks, disassemble
+ the shells, bake the tape to reconstitute the binder.
+ Yeah.
+ I've heard about the baking, uh, the tape when it comes to, you know, um, master tapes of
+ audio, you know, multi-track.
+ We're talking the big tapes though.
+ We're yeah.
+ We didn't do that with a regular cassette, right?
+ Well, I mean, it's the same, it's the same thing.
+ I mean, it's, it is the same physical medium actually, you know, they, they cut it from the
+ same plastic.
+ It's all built the same.
+ So it's.
+ Well, I have the recipe.
+ I have the recipe.
+ It's the oven for five 50 for two hours.
+ And, uh, you're, you're good.
+ Oh, I don't see it at five 50.
+ That's the.
+ I'm kidding.
+ Of course.
+ That's toaster oven at one 60 for several hours or something.
+ But hours.
+ But that, that, that know, uh, that, that know that process really well though.
+ When you get those kinds of tapes, it's worth sending them to an expert who's baked their
+ own tapes and burnt them far too often.
+ And so that they have figured out how to do it.
+ A lot of tapes that you've stored, as long as they've been stored in a cool, dry place.
+ If you, uh, if you take a pencil and stick it in the capstan and just turn it for a while
+ and see if the tape drags or seems sticky.
+ Yeah.
+ If it doesn't, then the binder may not have, um, unset and stuck the whole tape together.
+ You know, then it might be worth just trying to play it in your own own recorder.
+ And then that you just have to clean the, uh, record playback head every single pass because
+ the binder is shedding generally when, when you do a 30, 35 year old tape.
+ Okay.
+ Okay.
+ Good point.
+ All right.
+ So.
+ But just roll it slow with a pencil.
+ You know, don't like put it in the tape deck and do a fast forward rewind.
+ That's going to put way too much stress on, on the medium when you're trying to test it.
+ But if you can turn it freely with a pencil, then you might be able to get away.
+ Um, I know I haven't done it since the nineties, but we used to also just fast forward the whole
+ tape all the way through, then rewind it all the way back to retention the tape before
+ trying to, um, before trying to get a good record pass off of it.
+ Okay.
+ That's good.
+ I actually have, uh, a couple old cassettes, old cassette tapes.
+ Um, and one is an accounting program, which probably would not be, you know, a huge loss
+ if I was not able to record it.
+ Um, so, um, and I have a little, you know, cassette deck that I bought from Walmart.
+ Walmart was selling cassette decks at one point, uh, in the past few years.
+ It's quality.
+ We know it's quality.
+ We know it's high quality.
+ Yes.
+ Um, I mean, you know, I'd go to the goodwill and get myself a nice, nice deck from there.
+ Um, maybe I should, maybe I should go looking at the, the local, um, you know, hardware repositories.
+ Uh, the trouble with the old tapes, the tape players, I mean, is you got to rebuild them.
+ We have to replace the bands and all that stuff in them.
+ And that's true.
+ That's true.
+ All right.
+ So I'll try my, I'll try my, my Walmart special, uh, with, with this tape and I'm going to do
+ what, what, um, what Alan just said, which is, you know, gently, uh, uh, you know, wind
+ it forward and backward and, and see how it does.
+ I know that the, um, the pad needs to be replaced.
+ So I got to figure out how to replace it because of this particular tape is not screwed.
+ It's, it's sonically, um, bound, whatever the, you know, the.
+ I think normally the easiest way to do that, David is just to get a new case.
+ The donor body case.
+ Yeah.
+ And just throw it in there if you can.
+ I got some of those.
+ Also Walmart specials.
+ I want to bring up, we have about five minutes left.
+ I don't know what, if there's any, uh, an old business, new business.
+ I don't know.
+ I don't need to talk about it.
+ I can't think of any old business.
+ Um, um, anybody else have any thing they want to tell?
+ David, you're saying about the sonic, um, welded cases.
+ Yeah.
+ Um, I've had a few things with that.
+ And if you get a, a heavy, heavy handle screwdriver and hold it by the screwdriver, the metal end
+ and wrap it around, it'll actually, um, it'll break the, the sonic weld and I've opened
+ and I've opened the transformers.
+ It's been some of the world and all sorts of things.
+ It's a great way of, you then don't have to dremel around or whatever technique you want
+ to use that damages it.
+ You can then glue it back together when you finish.
+ Oh, perfect.
+ Perfect.
+ Okay.
+ Great.
+ Great.
+ 2068 to just hit it with a screwdriver real hard and the composite looks great.
+ That's how you fix that.
+ That's how you fix that picture signal.
+ Yes, exactly.
+ Thanks for that tip.
+ That'll cure everything.
+ All right.
+ I'd like to throw one little new business and that's to say, howdy, hello to everybody.
+ And, uh, to say a quick, thank you to everyone here for, uh, everything y'all are doing to
+ preserve the 2068.
+ Yeah.
+ And Alan, come back, come back and join us next time.
+ Okay.
+ Oh, I will.
+ Okay.
+ All right.
+ I've been trying to do, and my work projects have been just utterly horrible the past seven
+ months.
+ And, uh, that hopefully is ending tomorrow.
+ Awesome.
+ Awesome.
+ Yeah.
+ Hopefully around more.
+ And, and Ryan, you're going to, you're going to join us, uh, going forward.
+ You're going to make time in your life for us.
+ Looks like you might have your local microphone turned off.
+ Ryan, you've got to come back.
+ He's begging.
+ Yeah.
+ Yeah.
+ We're begging.
+ We're begging you, Ryan.
+ Just give us a thumbs up.
+ Yeah.
+ Yeah.
+ Okay.
+ Sorry.
+ The, the earbud, uh, mic wasn't working.
+ Yeah, I would.
+ Yeah.
+ I'm going to try to make as many as I can.
+ Uh, and it would be cool.
+ I, it's kind of funny here that, uh, uh, we got a couple of several in the Mexico representatives.
+ Yeah.
+ There's a density of you guys.
+ Yeah.
+ And, uh, yeah, I was just trying to, uh, find a way to get, uh, see if I, how many of these old programs I could load.
+ Off of these tapes.
+ And it sounds like that might be quite a, quite a job, uh, to trying to get that to happen.
+ So yeah, that'd be really interested in that topic.
+ Uh, going forward.
+ Something that wasn't mentioned that we'll just take a second is usually get one, one chance or two chances.
+ Or two chances.
+ And then you, you can, uh, ruin the tape this year.
+ Yeah.
+ Not this year.
+ That's after that.
+ And that's, they're so old after all these years.
+ Right.
+ Right.
+ And, and Tim, um, how does this time work for you?
+ Cause you're, you're a bunch of hours different from us, right?
+ Yeah.
+ Yeah.
+ We start at 6:00 AM.
+ So, um.
+ Okay.
+ Yeah.
+ Okay.
+ Wow.
+ Okay.
+ So, uh, we, um, on Mondays we meet at 9:00 PM.
+ Um, Pacific time or Eastern time.
+ Eastern time.
+ Eastern time.
+ What would that be for you, Tim?
+ Do you have any idea?
+ Um, about two in the afternoon.
+ Two in the afternoon.
+ Okay.
+ Tim, you're actually a day ahead of us, right?
+ You're on the other side of the date line, aren't you?
+ Okay.
+ Okay.
+ All right.
+ It's Monday.
+ It's Monday there.
+ Oh, all right.
+ So, so living in the future.
+ All right.
+ Cool.
+ It's time.
+ It's time.
+ I'm traveling on zoom.
+ You don't have to, uh, of course do this around me, but this time for me, because from here,
+ I, uh, I have a quick lunch and I go to the library and I have a sci-fi book club meeting
+ right after this.
+ So, um, awesome.
+ Yeah.
+ We're going to be talking, uh, Philip K. Dick's Valis today.
+ So.
+ Oh, I love that book.
+ Yeah.
+ It's great.
+ Yeah.
+ I just finished it this morning.
+ I'm like, gotta finish the book.
+ Awesome.
+ All right.
+ I'm going to work on, on, um, uh, Alan's suggestions, uh, with the tape and see if I
+ can't get that accounting program so that everybody can, you know, do their accounting,
+ um, on the 2068.
+ I think it was a, I think it was a tax return program.
+ Uh, you know, I went through that trouble with the speed synthesizer.
+ Maybe I'll use an accounting program, you know, just, just, you know, I'll be like, yeah,
+ this is, this is how it was in the eighties.
+ Yeah, baby.
+ Yeah.
+ This is how you do it.
+ Uh huh.
+ Yes.
+ Um, so I'll, I'll, I'll work on that and, and hopefully be able to report back on
+ that, uh, on the, on the sixth.
+ Is that right?
+ Adam.
+ Look at your, look at your calendar.
+ Yeah.
+ Sixth.
+ Yeah.
+ Sixth.
+ Thank you.
+ Yeah.
+ Okay.
+ All right.
+ Thank you guys.
+ All right.
+ Bye-bye.

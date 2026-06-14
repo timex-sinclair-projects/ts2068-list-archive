@@ -1,0 +1,5297 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:16.320
+ I'll pin myself real quick here, Spotlight for everyone. Hi there, it's Sunday, April crap. I'll start over. What day is today? The 19th?
+
+00:00:17.640 --> 00:00:23.240
+ March, yeah. March, March, shit. We really are from the future.
+
+00:00:26.120 --> 00:00:53.600
+ Oh, okay. Hey there, it's April 19th, Sunday, our, uh, March, Sunday, March, March, shit, the future where we can't, the great future, we can no longer remember the date. March. Don't put us further into 23 than we really need to be. Yeah. Don't make you older than you are. Well, we don't know how this year is going to go. So let's not.
+
+00:00:54.880 --> 00:00:59.240
+ You're not kidding. You're not kidding. Okay. March, March 19th, Sunday. Got it.
+
+00:01:00.840 --> 00:01:23.520
+ Okay. Hi, this is the, uh, Timex Sinclair online user group. It is Sunday, March 19th, 2023. We have, uh, Claudius with us who is going to talk about a project that he did to recreate, um, the Timex, uh, computer 2048, maybe 2068.
+
+00:01:23.640 --> 00:01:40.160
+ Claudius will correct me on that in a second, I'm sure. Uh, which also involved recreating, uh, at the SCLD, which is sort of the magic chip inside the 2048 and 68, uh, in a, in a, in a, in a FPGA.
+
+00:01:40.920 --> 00:02:01.400
+ Okay. So, um, we'll talk to Claudius for a bit and, um, then we'll have some open time to chat amongst ourselves, I suspect. Um, and we'll have plenty of time, I think, to ask Claudius questions. So with that, I am going to pass it over to Claudius.
+
+00:02:01.400 --> 00:02:18.200
+ Okay. Thank you, David, for the invitation. Uh, as you mentioned, yes, I will be flipping a bit between some screens and as well, different camera. Uh, let's start from the beginning and show you the beast in the flesh.
+
+00:02:24.200 --> 00:02:29.880
+ Oh, yes. That looks 80s. Oh no, that's high res there.
+
+00:02:32.200 --> 00:02:43.760
+ So, yes, that one is a Timex computer 2048. What was manufactured by Timex Portugal. Uh, to be honest, it was my, the first machine, what I ever had.
+
+00:02:43.760 --> 00:03:07.760
+ So I had it in around 1986, till the beginning of, uh, 1991 or 1992, when I moved to the secondary school and why those projects generally started as everything started with this machine, because I broke it when I was younger, uh, because there was idea about upgrading to 80.
+
+00:03:07.760 --> 00:03:17.760
+ Kilobytes. Kilobytes of RAM. What was published one of the Polish, uh, magazine at the time. Of course I was young, not experienced. So I broke it. Definitely.
+
+00:03:17.760 --> 00:03:22.760
+ This is a different machine. Uh, what I purchase generally for this project.
+
+00:03:22.760 --> 00:03:34.760
+ So after the years I dig out in my parents' house in the loft, my original Timex, uh, Timex computer 2048 and I repair it and now it's perfectly working.
+
+00:03:34.760 --> 00:03:41.760
+ However, always I wanted to have a time as well to have 80 K of RAM instead of having 48 K of RAM.
+
+00:03:41.760 --> 00:03:56.760
+ Uh, generally the information, what you have for your Timex in class, I quite good quality, like a schematic diagrams, manuals, and as well, the technical manual, what is brilliant.
+
+00:03:56.760 --> 00:04:09.760
+ Most of the information what we have in Europe has been lost over the years. Nothing is really easy available or when you have a horrible scans, what you can't read anything from those.
+
+00:04:09.760 --> 00:04:25.760
+ Uh, a couple of years ago, one of the, uh, Polish, uh, group, uh, specky pearl, uh, red road from the scratches, the, the, the schematic is now currently available in quite good quality.
+
+00:04:25.760 --> 00:04:35.760
+ It was checked, uh, even by me when I did a clone creation and now it's really readable and it can be used for the service and so on.
+
+00:04:35.760 --> 00:04:37.760
+ So that one was a starting point.
+
+00:04:37.760 --> 00:04:43.760
+ However, for you, as you can see, the computer looks like any Timex.
+
+00:04:43.760 --> 00:04:48.760
+ So it was very familiar, very similar to Timex Sinclair, Sinclair 2068.
+
+00:04:48.760 --> 00:04:53.760
+ Timex Sinclair 2068 in Europe was Timex computer 2068.
+
+00:04:53.760 --> 00:04:58.760
+ However, I've got a slightly different redesign because your machines, they are NTSC.
+
+00:04:58.760 --> 00:05:06.760
+ We have PAL, uh, and as well, the extension port, what we go to TS 2068.
+
+00:05:06.760 --> 00:05:14.760
+ We go, it's more similar to ZX 81 or Timex Sinclair 1000 and Timex Sinclair 1500.
+
+00:05:14.760 --> 00:05:19.760
+ Those, what was done in Europe was more compatible with the ZX spectrum.
+
+00:05:19.760 --> 00:05:26.760
+ So especially this machine, the Timex computer 2048, the extension port is exactly the same.
+
+00:05:26.760 --> 00:05:27.760
+ It's nearly exactly the same.
+
+00:05:27.760 --> 00:05:34.760
+ What is, uh, uh, seen on the spectrum and can share the, all the peripherals.
+
+00:05:34.760 --> 00:05:38.760
+ What was available, how it's look internally.
+
+00:05:40.760 --> 00:05:45.760
+ Don't be surprised because this machine has been, uh, abused for years.
+
+00:05:45.760 --> 00:05:47.760
+ So that one is not complete one.
+
+00:05:48.760 --> 00:05:52.760
+ Uh, general setup for who is not fully familiar with.
+
+00:05:52.760 --> 00:05:57.760
+ Of course we have the power supply section, quite large, what generates 5 volts and 12 volts.
+
+00:05:57.760 --> 00:06:00.760
+ Uh, those four chips, they are upper RAM.
+
+00:06:00.760 --> 00:06:03.760
+ Those two chips are making the video RAM.
+
+00:06:03.760 --> 00:06:07.760
+ Here it should, should be just a buffer for the data line.
+
+00:06:07.760 --> 00:06:10.760
+ Uh, and now we are coming to the joystick port.
+
+00:06:10.760 --> 00:06:20.760
+ What is a campstone type because on larger machines, even Timex computer 2048, uh, joysticks available there.
+
+00:06:20.760 --> 00:06:23.760
+ They are not compatible with anything except Timex.
+
+00:06:23.760 --> 00:06:27.760
+ So there are not many games what can be played with.
+
+00:06:27.760 --> 00:06:33.760
+ So on this machine, everything was done to be 99.9 compatible with ZX Spectrum.
+
+00:06:33.760 --> 00:06:45.760
+ Of course we have RAM, what was, uh, ZX, ZX Spectrum ROM, uh, which was modified to, uh, reset the additional ports.
+
+00:06:45.760 --> 00:06:49.760
+ What are embedded in, uh, SCLDs.
+
+00:06:49.760 --> 00:06:57.760
+ That AT processor, some multiplexes, uh, those resistors are on the address bus.
+
+00:06:57.760 --> 00:07:01.760
+ What is missing here is SCLD chip, what I have somewhere.
+
+00:07:03.760 --> 00:07:05.760
+ That one is a broken one.
+
+00:07:05.760 --> 00:07:15.760
+ Uh, and we have as well, the section about the video circularity, all the analogs and as well, ear, uh, port and as well, mic port and, uh, joystick port.
+
+00:07:15.760 --> 00:07:18.760
+ However, I said that there is a joystick port.
+
+00:07:18.760 --> 00:07:23.760
+ However, this joystick port has got a different polarity what Atari joystick got.
+
+00:07:23.760 --> 00:07:26.760
+ So you are not shorting to the ground, you are shorting to the positive.
+
+00:07:26.760 --> 00:07:33.760
+ So any, uh, joystick with auto fire, they, uh, didn't work properly on those machines.
+
+00:07:33.760 --> 00:07:49.760
+ Uh, and of course, having the, um, buffers on the, uh, data line and the address line possibly make a lot of havoc with the compatibility with some software and some hardware.
+
+00:07:49.760 --> 00:07:57.760
+ Uh, because you couldn't, uh, directly inject anything on the CPU side of the data line.
+
+00:07:57.760 --> 00:08:03.760
+ When the data line was held by SCLD or ULA other terms, uh, in the different state.
+
+00:08:03.760 --> 00:08:10.760
+ Uh, of course we had as well, the composite video output and we have the modulator there.
+
+00:08:10.760 --> 00:08:12.760
+ So that one was a starting point.
+
+00:08:12.760 --> 00:08:17.760
+ Uh, and I haven't created a CLD replacement.
+
+00:08:17.760 --> 00:08:24.760
+ It was created by Mark Smith is the same person who did the ULA design from, uh, ZX Spectrum.
+
+00:08:24.760 --> 00:08:28.760
+ It says hollow range, what they're called slums.
+
+00:08:28.760 --> 00:08:42.760
+ So it's slam 48 slam one 28 K and end of the 2020 mark contacted me because he started working on the SCLD replacement for his broken timex computer.
+
+00:08:42.760 --> 00:08:54.760
+ 2068 because he was looking for the information, how the management, uh, memory unit works in the timex Sinclair 2068.
+
+00:08:54.760 --> 00:08:59.760
+ And as well, how the older ports have been embedded.
+
+00:08:59.760 --> 00:09:02.760
+ So we went through all the manuals, what were available.
+
+00:09:02.760 --> 00:09:07.760
+ We had the numbers of the email exchanges discussions, how they possibly could be done.
+
+00:09:08.760 --> 00:09:12.760
+ And of course the pin out of this chip is completely different.
+
+00:09:12.760 --> 00:09:16.760
+ What you can find on the DS 2000, uh, a CLD.
+
+00:09:20.760 --> 00:09:26.760
+ Uh, the main differences as well, because from what you can find in the American timex.
+
+00:09:26.760 --> 00:09:29.760
+ You have as well, a RGB output.
+
+00:09:29.760 --> 00:09:32.760
+ And as well, you have a differential output for the video on that one.
+
+00:09:32.760 --> 00:09:34.760
+ It's only, uh, RGB pure, nothing else.
+
+00:09:36.760 --> 00:09:41.760
+ Uh, of course this SCLD can generate as well NTSC because it's universal.
+
+00:09:41.760 --> 00:09:42.760
+ There are a few jumpers.
+
+00:09:42.760 --> 00:09:43.760
+ One is on this side.
+
+00:09:43.760 --> 00:09:44.760
+ Other is there.
+
+00:09:45.760 --> 00:09:46.760
+ It's here.
+
+00:09:46.760 --> 00:09:47.760
+ And the older is down there.
+
+00:09:48.760 --> 00:09:53.760
+ What can be soldered and switch the chip to generate 60 Hertz image.
+
+00:09:54.760 --> 00:10:00.760
+ Of course the, as well, the buffer of the, uh, crystal oscillatory to be replaced to match whatever you wish.
+
+00:10:01.760 --> 00:10:06.760
+ Because the idea was from timex to make it universal and as well selling in the South America.
+
+00:10:06.760 --> 00:10:07.760
+ What never happens.
+
+00:10:07.760 --> 00:10:08.760
+ I think, I believe.
+
+00:10:09.760 --> 00:10:12.760
+ Uh, so that one was a basis.
+
+00:10:13.760 --> 00:10:17.760
+ And as well, one of my friends sent me another interesting piece of thing.
+
+00:10:17.760 --> 00:10:21.760
+ What was completely stripped down the board for the same computer.
+
+00:10:22.760 --> 00:10:28.760
+ So when Mark decided to build the SCLD for himself.
+
+00:10:29.760 --> 00:10:35.760
+ Uh, so, uh, hit the bullet and decided, yeah, let's go and make the clone of this board.
+
+00:10:36.760 --> 00:10:46.760
+ What will be fitting inside of the timex 24 timex computer 2048 case using the same, uh, connectors in the same, uh, places.
+
+00:10:46.760 --> 00:10:46.760
+ Exactly.
+
+00:10:46.760 --> 00:10:51.760
+ So I was having the power switch, the power supply, uh, composite video.
+
+00:10:51.760 --> 00:10:54.760
+ Of course, I remove completely the modulator because it's no point.
+
+00:10:54.760 --> 00:10:58.760
+ These days have it having a joystick ports there and having as well.
+
+00:10:58.760 --> 00:11:02.760
+ The, uh, tape recorder input and output.
+
+00:11:04.760 --> 00:11:07.760
+ So what I told really I did.
+
+00:11:08.760 --> 00:11:09.760
+ Uh, so I take it out.
+
+00:11:16.760 --> 00:11:17.760
+ So this board.
+
+00:11:18.760 --> 00:11:20.760
+ Was designed with a few additional features.
+
+00:11:21.760 --> 00:11:22.760
+ Layout.
+
+00:11:22.760 --> 00:11:24.760
+ You can see it's nearly the same.
+
+00:11:24.760 --> 00:11:26.760
+ Uh, of course, it's a major change.
+
+00:11:26.760 --> 00:11:28.760
+ It's a middle section.
+
+00:11:28.760 --> 00:11:29.760
+ What we'll be talking in a second.
+
+00:11:29.760 --> 00:11:33.760
+ But generally what we have in this board, we have still power supply.
+
+00:11:33.760 --> 00:11:37.760
+ What is much smaller because I use a different, uh, pal encoder.
+
+00:11:37.760 --> 00:11:39.760
+ There is no need of 12 volts anymore.
+
+00:11:40.760 --> 00:11:42.760
+ Is that 80 processor?
+
+00:11:42.760 --> 00:11:50.760
+ Uh, I reduce the numbers of the upper RAM chips to two because I use four bits, uh, 64 K memory chips.
+
+00:11:51.760 --> 00:11:53.760
+ Uh, video RAM as it was the same.
+
+00:11:53.760 --> 00:11:55.760
+ What was previously, uh, still.
+
+00:11:55.760 --> 00:12:03.760
+ Uh, still we, I have, uh, buffers for the data line, the data bus and as well, the address bus.
+
+00:12:04.760 --> 00:12:07.760
+ Standard, the connector for a keyboard.
+
+00:12:08.760 --> 00:12:12.760
+ Still, there is a output for the composite video.
+
+00:12:12.760 --> 00:12:16.760
+ This one is energy RGB output and as well, audio output.
+
+00:12:17.760 --> 00:12:22.760
+ Uh, the encoder, what I use, it's a standard AD724JR.
+
+00:12:22.760 --> 00:12:27.760
+ What is quite popular is only one SMD components in this board.
+
+00:12:29.760 --> 00:12:30.760
+ Uh, there are a few changes on this side.
+
+00:12:30.760 --> 00:12:34.760
+ So still is a campstone port, uh, joystick port.
+
+00:12:34.760 --> 00:12:36.760
+ However, they changed the polarity.
+
+00:12:36.760 --> 00:12:38.760
+ What is expected from Atari.
+
+00:12:38.760 --> 00:12:42.760
+ So any joystick, what is used with Atari Commodores can be used with this.
+
+00:12:42.760 --> 00:12:43.760
+ One additional feature is what I added.
+
+00:12:43.760 --> 00:12:44.760
+ One additional feature is what I added.
+
+00:12:44.760 --> 00:12:47.760
+ I added already the PS, uh, PSG chip.
+
+00:12:47.760 --> 00:12:52.760
+ What is a, uh, equivalent to a Y three eight nine 10.
+
+00:12:52.760 --> 00:12:54.760
+ It's one of the clones which are available.
+
+00:12:54.760 --> 00:12:55.760
+ Still.
+
+00:12:55.760 --> 00:13:00.760
+ Uh, I will talk about the remaining two things in a minute.
+
+00:13:00.760 --> 00:13:06.760
+ Uh, and of course there is still the transistor to mixing as well.
+
+00:13:06.760 --> 00:13:11.760
+ The beeper, what is included and as well, a white, uh, sound to the speaker,
+
+00:13:11.760 --> 00:13:14.760
+ but I never installed the speaker there.
+
+00:13:16.760 --> 00:13:21.760
+ So, and that one is the replacement of CL, uh, CLD.
+
+00:13:22.760 --> 00:13:26.760
+ I will speak in a second because I start from the beginning.
+
+00:13:26.760 --> 00:13:32.760
+ One Hawaii is so large because that one is quite easily detachable, uh,
+
+00:13:32.760 --> 00:13:34.760
+ can be soldered to the board.
+
+00:13:34.760 --> 00:13:37.760
+ However, that one I can remove any time.
+
+00:13:37.760 --> 00:13:39.760
+ So it's as well on the radio on the pin headers.
+
+00:13:39.760 --> 00:13:44.760
+ However, the whole issue was, was to fit it inside the case.
+
+00:13:44.760 --> 00:13:47.760
+ If you use the standard pin headers, they were too high.
+
+00:13:47.760 --> 00:13:53.760
+ Uh, there are a few additional changes to this board because it's my working machine.
+
+00:13:53.760 --> 00:13:55.760
+ I'm trying a numbers of the things with those.
+
+00:13:55.760 --> 00:14:00.760
+ The first thing, as I said, the, I wanted the computer would always have as well.
+
+00:14:00.760 --> 00:14:04.760
+ The 80, uh, kilobytes of RAM.
+
+00:14:04.760 --> 00:14:08.760
+ So if this section is making the logic, what can be switched on or switch off?
+
+00:14:08.760 --> 00:14:13.760
+ And as well as using port 255 when it's enabled.
+
+00:14:14.760 --> 00:14:22.760
+ Those LEDs are showing which a bank of 32 K upper RAM is used because effectively it's a switching of the whole upper memory.
+
+00:14:22.760 --> 00:14:25.760
+ Just in the chunks of 32 Ks.
+
+00:14:25.760 --> 00:14:30.760
+ Uh, so that one as well, when that one worked.
+
+00:14:30.760 --> 00:14:39.760
+ So let's, let's go any farther because I'm tired with the finding and the additional, uh, piece of the equipment.
+
+00:14:39.760 --> 00:14:43.760
+ If when I want to load the game or when I load to even the short demo.
+
+00:14:43.760 --> 00:14:44.760
+ Yes.
+
+00:14:44.760 --> 00:14:45.760
+ We have these MMCs.
+
+00:14:45.760 --> 00:14:46.760
+ What are brilliant.
+
+00:14:46.760 --> 00:14:48.760
+ However, you need as well, the PC on the side.
+
+00:14:48.760 --> 00:14:55.760
+ Uh, I know the loading from the, uh, current mobile phones.
+
+00:14:55.760 --> 00:15:05.760
+ This as well, not reliable because the current, uh, the, these days mobile, mobile phones got a very low, uh, sound output.
+
+00:15:05.760 --> 00:15:07.760
+ It's effectively to protect our ears.
+
+00:15:08.760 --> 00:15:13.760
+ So the next thing was why not to use just a Bluetooth device.
+
+00:15:13.760 --> 00:15:18.760
+ That one is a two dollars Bluetooth module.
+
+00:15:18.760 --> 00:15:21.760
+ What you can buy in China, for example.
+
+00:15:22.760 --> 00:15:27.760
+ Uh, so I can load directly from my mobile, uh, using, uh, up.
+
+00:15:27.760 --> 00:15:28.760
+ What is play.
+
+00:15:29.760 --> 00:15:31.760
+ The ZX probably the name.
+
+00:15:32.760 --> 00:15:43.760
+ When you have the whole library of the ZX spectrum, different, uh, things, you can effectively tap a couple of the things and you can load up as using the, uh, a tape recorder.
+
+00:15:44.760 --> 00:15:47.760
+ And of course you can use your own files.
+
+00:15:48.760 --> 00:15:50.760
+ Uh, in this days, everybody's got a smartphone.
+
+00:15:50.760 --> 00:15:51.760
+ So there is no, no issues.
+
+00:15:52.760 --> 00:15:54.760
+ This additional small thing.
+
+00:15:55.760 --> 00:15:56.760
+ Okay.
+
+00:15:57.760 --> 00:15:59.760
+ Ay chips, they've got as well, the additional ports.
+
+00:15:59.760 --> 00:16:02.760
+ So that one, uh, it's still in the prototyping.
+
+00:16:02.760 --> 00:16:06.760
+ I would like to make kind of the USB connector directly to the PC.
+
+00:16:07.760 --> 00:16:12.760
+ So that one will be acting as a serial, a universal adapter.
+
+00:16:13.760 --> 00:16:30.760
+ That one will be converted to the USB connect directly to the PC because there is a few, uh, pieces of the software which can be, uh, used to load the, or exchange the information between the Timex or the Sinclair, uh, on the spectrums to, with the PC.
+
+00:16:31.760 --> 00:16:35.760
+ Uh, okay, fine.
+
+00:16:36.760 --> 00:16:39.760
+ So, so that one is the clone.
+
+00:16:39.760 --> 00:16:42.760
+ So you can see SCLD is already there.
+
+00:16:43.760 --> 00:16:45.760
+ I have another board.
+
+00:16:45.760 --> 00:16:47.760
+ What is another experimental board?
+
+00:16:47.760 --> 00:16:49.760
+ So it's, there's plenty of the wires.
+
+00:16:49.760 --> 00:16:53.760
+ As you can see, it's, that one is a fully working Timex.
+
+00:16:53.760 --> 00:16:58.760
+ Used to be fully working Timex 40, 2048 with a faulty SCLD.
+
+00:16:58.760 --> 00:17:04.760
+ So this SCLD replacement is effective working as well in the real Timex machine.
+
+00:17:04.760 --> 00:17:11.760
+ It's not just made for, uh, my clone as was made effectively for the Timex.
+
+00:17:11.760 --> 00:17:26.760
+ Uh, the whole difficulties with the designing of SCLD, I show on the one strip board is the size of the chip.
+
+00:17:26.760 --> 00:17:29.760
+ The case is, um, enclosed in PLCC 68.
+
+00:17:29.760 --> 00:17:33.760
+ In the Timex board, there is no socket typically.
+
+00:17:33.760 --> 00:17:36.760
+ Everything is soldered directly to, to the board.
+
+00:17:36.760 --> 00:17:42.760
+ Of course, if you take out the, um, faulty chip, you can fit the socket there quite nicely.
+
+00:17:42.760 --> 00:17:47.760
+ So brilliant.
+
+00:17:47.760 --> 00:17:49.760
+ However, it's not the best case.
+
+00:17:49.760 --> 00:17:54.760
+ And, uh, enclosure for any logic to be replicated these days.
+
+00:17:54.760 --> 00:17:59.760
+ It's not like we're using the, uh, through whole components.
+
+00:17:59.760 --> 00:18:02.760
+ It's quite easy to put the pin headers and do something with that one.
+
+00:18:02.760 --> 00:18:04.760
+ Really, there is nothing what we can attach to.
+
+00:18:04.760 --> 00:18:09.760
+ And the soldering to any Timex board is a nightmare.
+
+00:18:09.760 --> 00:18:16.760
+ If you're not careful with the heat gun or the soldering guy on, you are rolling all the tracks quite easily.
+
+00:18:16.760 --> 00:18:23.760
+ So on this board is already, as you can see, numbers of the tracks are broken already.
+
+00:18:23.760 --> 00:18:36.760
+ So what Mark did, Mark sent me, he did the whole implementation is in CPLT in the Xilinx type, uh, using 144 macro cells.
+
+00:18:36.760 --> 00:18:40.760
+ However, he struggled with the space there.
+
+00:18:40.760 --> 00:18:48.760
+ And he designed something what is effectively the size, what can fit quite nicely there.
+
+00:18:48.760 --> 00:18:55.760
+ That one is already, uh, redesigned using the Intel, the CPLDs.
+
+00:18:55.760 --> 00:19:02.760
+ However, we need to remember the SCLD or ULAs.
+
+00:19:02.760 --> 00:19:04.760
+ They are not purely digital one.
+
+00:19:04.760 --> 00:19:15.760
+ There is as well, the section, which is, uh, analog one, like a tape inputs, like the video outputs, like the, um, uh,
+
+00:19:15.760 --> 00:19:20.760
+ uh, tape output as well, because it's generating as well, the sound.
+
+00:19:20.760 --> 00:19:24.760
+ And SCLD can't do this.
+
+00:19:24.760 --> 00:19:31.760
+ So, and these days as well, very difficult to buy SCLDs, which can handle the five volts logic,
+
+00:19:31.760 --> 00:19:37.760
+ because everybody going down, uh, with them trying to make the chip smaller, more efficient.
+
+00:19:37.760 --> 00:19:44.760
+ So even these days, 1.2 volts is maximum with tolerance up to three, two point, 3.3 volts.
+
+00:19:44.760 --> 00:19:47.760
+ So the selection is not easy.
+
+00:19:47.760 --> 00:19:50.760
+ And as well, the chips are not available so easily.
+
+00:19:50.760 --> 00:19:56.760
+ And these days, uh, two years later, buying any of these chips is like, uh, six months lead time.
+
+00:19:56.760 --> 00:20:06.760
+ And the cost is over, uh, uh, recently I've checked in one of the decent reseller about $60 per chip.
+
+00:20:06.760 --> 00:20:09.760
+ So it's just for CPLD.
+
+00:20:09.760 --> 00:20:10.760
+ What is the rest?
+
+00:20:10.760 --> 00:20:14.760
+ So it's a, this board was, I can show you.
+
+00:20:14.760 --> 00:20:16.760
+ So everything was hidden underneath.
+
+00:20:18.760 --> 00:20:21.760
+ So all the additional bits and bobs, they are underneath.
+
+00:20:25.760 --> 00:20:34.760
+ And if we compare, they're exactly the same size.
+
+00:20:34.760 --> 00:20:44.760
+ If you possibly, if you use a brutal brute force properly, you can fit inside, but it's not the whole purpose of using it.
+
+00:20:44.760 --> 00:20:49.760
+ They should be replaceable in the future because we don't know what happens in a couple of years.
+
+00:20:49.760 --> 00:20:50.760
+ We don't know.
+
+00:20:50.760 --> 00:20:51.760
+ We want to just a replacement.
+
+00:20:51.760 --> 00:20:58.760
+ So what I started of doing, I started doing a slightly larger board.
+
+00:20:58.760 --> 00:20:59.760
+ So I have another.
+
+00:20:59.760 --> 00:21:06.760
+ So that one is, uh, as you can see, it's development board.
+
+00:21:06.760 --> 00:21:18.760
+ Still, it's a space for if someone who got the original one, because the boat was designed as a direct replacement.
+
+00:21:18.760 --> 00:21:36.760
+ So if someone got the boat, what is in very poor condition due to, for example, unlucky, likely replacement of the video RAM on the upper RAM, or there was a massive fault in the supply section, or there was something wrong with the video section.
+
+00:21:36.760 --> 00:21:45.760
+ To make even, I left the number reference of the components, the same as in original Timex computer 2048.
+
+00:21:45.760 --> 00:21:55.760
+ So someone can salvage as much, much as practically possible from the original board and put exactly for the same places when they can find it there.
+
+00:21:55.760 --> 00:22:04.760
+ I built, uh, two of those using original chips, and I know they are working as about five in the world currently working.
+
+00:22:04.760 --> 00:22:06.760
+ However, how to make it replaceable.
+
+00:22:06.760 --> 00:22:10.760
+ So I made that whole connections on the side.
+
+00:22:10.760 --> 00:22:12.760
+ What can be pin headers?
+
+00:22:12.760 --> 00:22:20.760
+ That one is one of the early prototypes and they can fit quite easily.
+
+00:22:20.760 --> 00:22:31.760
+ And you can take it out because numbers of the times when I, uh, did something with them, it was taking or even living here, reprogramming, doing again, uh, fault checking.
+
+00:22:31.760 --> 00:22:35.760
+ Probably there were about three or four different designs of the boards.
+
+00:22:35.760 --> 00:22:37.760
+ That one is as well.
+
+00:22:37.760 --> 00:22:40.760
+ You can see it's a number still of the mistake that was there.
+
+00:22:40.760 --> 00:22:50.760
+ So finally we, I end up with something like this.
+
+00:22:50.760 --> 00:23:02.760
+ And of course, always you can cut off the wings using the very dense, uh, pin headers.
+
+00:23:02.760 --> 00:23:04.760
+ What they are the holes on the round.
+
+00:23:04.760 --> 00:23:08.760
+ They are still can be soldered to the original board if it needed.
+
+00:23:08.760 --> 00:23:11.760
+ But to be honest, it's a pain in the back to do so.
+
+00:23:11.760 --> 00:23:12.760
+ I did this twice.
+
+00:23:12.760 --> 00:23:14.760
+ And I said, no, I'm not doing this anymore.
+
+00:23:14.760 --> 00:23:17.760
+ Of course, if someone wants, yes, can do such.
+
+00:23:17.760 --> 00:23:22.760
+ And of course I changed the sum of the components layout underneath.
+
+00:23:22.760 --> 00:23:25.760
+ So it's much smaller than the more dense.
+
+00:23:25.760 --> 00:23:33.760
+ So the latest board, what I have, even I went slightly farther.
+
+00:23:33.760 --> 00:23:39.760
+ So, because there can be standard pin headers with 0.1, 100 mil spacing.
+
+00:23:39.760 --> 00:23:43.760
+ There is as well the space for the pin headers for the 50 mils.
+
+00:23:43.760 --> 00:23:51.760
+ And as well if someone wants to steal the PLC, uh, socket.
+
+00:23:51.760 --> 00:23:56.760
+ The whole board was done as a project generally.
+
+00:23:56.760 --> 00:23:57.760
+ I don't like this word.
+
+00:23:57.760 --> 00:23:58.760
+ That's my hobby.
+
+00:23:58.760 --> 00:24:01.760
+ And as well around 2021.
+
+00:24:01.760 --> 00:24:10.760
+ The same year the Polish community of the Spectrum users celebrate 10 years of the, uh, of the existence.
+
+00:24:10.760 --> 00:24:12.760
+ And as well the forum.
+
+00:24:12.760 --> 00:24:16.760
+ Name was taken as well from one of the demos.
+
+00:24:16.760 --> 00:24:23.760
+ What was made by the Polish group around the 30th anniversary of the Timex 2048.
+
+00:24:23.760 --> 00:24:25.760
+ I spoke with the graphic designer.
+
+00:24:25.760 --> 00:24:29.760
+ So as well, I can use it on the board as the, the logo.
+
+00:24:29.760 --> 00:24:32.760
+ So it's as well, the name is Timmy.
+
+00:24:38.760 --> 00:24:45.760
+ And I've been thinking even to modify this board to having the full 128K run.
+
+00:24:45.760 --> 00:24:52.760
+ However, to leave the compatibility with the older chip is not the easiest one.
+
+00:24:52.760 --> 00:24:54.760
+ Uh, there is a space.
+
+00:24:54.760 --> 00:24:56.760
+ I have a few ideas how to do.
+
+00:24:56.760 --> 00:25:00.760
+ So, uh, I spoke with the guy who did in the past, you know, in the nineties.
+
+00:25:00.760 --> 00:25:06.760
+ What he redesigned some logic around the original SCLD.
+
+00:25:06.760 --> 00:25:11.760
+ I've got the full compatibility with, uh, Spectrum 128K Toastrack.
+
+00:25:11.760 --> 00:25:19.760
+ However, that one is not going as expected because some information probably is lost.
+
+00:25:19.760 --> 00:25:23.760
+ Still, uh, this pin header, it's, sorry.
+
+00:25:23.760 --> 00:25:24.760
+ It's quite universal.
+
+00:25:24.760 --> 00:25:25.760
+ It's as well described.
+
+00:25:25.760 --> 00:25:31.760
+ So there are four, uh, digital line from the PSG chip.
+
+00:25:31.760 --> 00:25:32.760
+ I taken away there.
+
+00:25:32.760 --> 00:25:33.760
+ There is a power supply.
+
+00:25:33.760 --> 00:25:36.760
+ So there could be connection of anything.
+
+00:25:36.760 --> 00:25:52.760
+ I've been thinking now about wifi because as well, there are a few, uh, projects associated with Spectrum using ESP12, uh, to make a small board and try to use it with the, as well.
+
+00:25:52.760 --> 00:25:57.760
+ There's some of the wifi features.
+
+00:25:57.760 --> 00:26:02.760
+ As I said, that one is only the pal encoder is only one SMD components on the board.
+
+00:26:02.760 --> 00:26:13.760
+ The rest I've been trying, even those sub boards got the space for the pin headers for the easy attaching and taking this away.
+
+00:26:13.760 --> 00:26:25.760
+ So I think that one is very short.
+
+00:26:25.760 --> 00:26:26.760
+ That is really, really cool.
+
+00:26:26.760 --> 00:26:27.760
+ That is.
+
+00:26:27.760 --> 00:26:32.760
+ I mean, that's just amazing what you've done there.
+
+00:26:32.760 --> 00:26:42.760
+ Uh, I have a, a question.
+
+00:26:42.760 --> 00:26:43.760
+ Yes.
+
+00:26:43.760 --> 00:26:44.760
+ Hi.
+
+00:26:44.760 --> 00:26:47.760
+ Uh, you add more extra RAM size.
+
+00:26:47.760 --> 00:26:50.760
+ Really, really appreciate your work.
+
+00:26:50.760 --> 00:26:51.760
+ It's really amazing.
+
+00:26:51.760 --> 00:26:56.760
+ Uh, it's difficult because I, in my case, I live in Argentina.
+
+00:26:56.760 --> 00:27:01.760
+ We maybe have the same problems like you with the respective documentation.
+
+00:27:01.760 --> 00:27:03.760
+ It's not easy to found.
+
+00:27:03.760 --> 00:27:06.760
+ And I understand you perfectly to, to do this.
+
+00:27:06.760 --> 00:27:07.760
+ Okay.
+
+00:27:07.760 --> 00:27:08.760
+ To do this job.
+
+00:27:08.760 --> 00:27:14.760
+ Um, my question is the port FF on the 2048.
+
+00:27:14.760 --> 00:27:16.760
+ I, I have one of that machine.
+
+00:27:16.760 --> 00:27:25.760
+ Uh, is used by the logic because the extent, the, the external, uh, extended resolution mode.
+
+00:27:25.760 --> 00:27:30.760
+ Uh, is using for the lower bits of the port FF.
+
+00:27:30.760 --> 00:27:42.760
+ I don't know how you use, uh, the empty bits to address the, the, the two bits upper direction in the memory using this port.
+
+00:27:42.760 --> 00:27:43.760
+ Uh, yes.
+
+00:27:43.760 --> 00:27:49.760
+ There was the whole article article in one of the Polish magazines in the end of the eighties.
+
+00:27:49.760 --> 00:27:54.760
+ Uh, to be honest, I don't remember the details.
+
+00:27:54.760 --> 00:28:03.760
+ Uh, when I did the design, but there is, uh, one comment, uh, first of all, to switch the, the whole chunk of the fair 32 kilobytes in the upper run.
+
+00:28:03.760 --> 00:28:09.760
+ You need to lower the ramp top, uh, to be on the edge, uh, of this, uh, video run.
+
+00:28:09.760 --> 00:28:18.760
+ Uh, and later on, uh, sending the commands, uh, out to five, five, uh, semi colon 64.
+
+00:28:18.760 --> 00:28:20.760
+ If I'm correct.
+
+00:28:20.760 --> 00:28:23.760
+ It's already switching to the second chunk.
+
+00:28:23.760 --> 00:28:26.760
+ And later on, you can lift up the ramp top back.
+
+00:28:26.760 --> 00:28:32.760
+ So you have still, it's always the 48 K machines with switchable 32 case on the top.
+
+00:28:32.760 --> 00:28:33.760
+ And that's it.
+
+00:28:33.760 --> 00:28:39.760
+ Uh, yes, it's using the port FF and as well as CLD, you've got all the features.
+
+00:28:39.760 --> 00:28:42.760
+ It's not only because Timex computer 2048.
+
+00:28:42.760 --> 00:28:44.760
+ It's a ZX spectrum.
+
+00:28:44.760 --> 00:28:51.760
+ So with this additional, uh, graphic, uh, modes, nothing else is used.
+
+00:28:51.760 --> 00:28:56.760
+ So there is no, uh, requirements about the switching the port to a 244.
+
+00:28:56.760 --> 00:29:02.760
+ There is nothing related to the, uh, a Y chip.
+
+00:29:02.760 --> 00:29:06.760
+ However, still this as CLD, we've got this feature.
+
+00:29:06.760 --> 00:29:11.760
+ However, as a standard feature, this as CLD is working with PSG chip
+
+00:29:11.760 --> 00:29:16.760
+ on ZX, ZX spectrum one 20 AK ports.
+
+00:29:16.760 --> 00:29:25.760
+ So if you load up any game or any demo, which use just a standards, uh, spectrum ports,
+
+00:29:25.760 --> 00:29:30.760
+ for the generation of the sound, yes, it will be half on the outputs.
+
+00:29:30.760 --> 00:29:35.760
+ So it would be, uh, behave as a ZX spectrum with attach already the,
+
+00:29:35.760 --> 00:29:37.760
+ a Y chip on the edge connector.
+
+00:29:38.760 --> 00:29:44.760
+ This is the, the, the spectrum 120A made by Timex.
+
+00:29:45.760 --> 00:29:46.760
+ Because.
+
+00:29:46.760 --> 00:29:50.760
+ Yes, but there is, uh, there is as well the, those two, uh, features.
+
+00:29:50.760 --> 00:29:51.760
+ What are there?
+
+00:29:51.760 --> 00:29:53.760
+ I can switch it back to the full Timex compatibility.
+
+00:29:53.760 --> 00:29:54.760
+ There is one thing.
+
+00:29:54.760 --> 00:29:55.760
+ What.
+
+00:29:55.760 --> 00:29:56.760
+ Uh, Mark.
+
+00:29:56.760 --> 00:30:02.760
+ And as well, later in me slightly playing with the, even the HDL code.
+
+00:30:02.760 --> 00:30:06.760
+ Uh, due to the size of the SCLD.
+
+00:30:06.760 --> 00:30:09.760
+ Because the limitations as well, effectively the space.
+
+00:30:09.760 --> 00:30:12.760
+ Uh, that one shows better.
+
+00:30:12.760 --> 00:30:18.760
+ We can't fit anything larger than 100 pin QFP.
+
+00:30:18.760 --> 00:30:26.760
+ They are largest with 144, but however, they eating much more space and there is really no way to fit it.
+
+00:30:27.760 --> 00:30:34.760
+ So, uh, I, we couldn't generate the interrupts exactly how the Timex did.
+
+00:30:34.760 --> 00:30:40.760
+ Because the Timex timing, even the European one as slightly different to ZX spectrum.
+
+00:30:40.760 --> 00:30:45.760
+ Especially with the timing of generating, uh, interrupt interrupts.
+
+00:30:46.760 --> 00:30:50.760
+ Uh, there is about 16, uh, TACs, uh, CPU TACs difference.
+
+00:30:51.760 --> 00:30:53.760
+ But that one is not implemented in this chip.
+
+00:30:53.760 --> 00:30:57.760
+ Due to the limitation of the macro cells, what you, which are available.
+
+00:30:57.760 --> 00:30:59.760
+ Because it's not only the, uh, those.
+
+00:31:00.760 --> 00:31:05.760
+ And as well, how to assign the, all the pins externally and wire the outs.
+
+00:31:05.760 --> 00:31:10.760
+ So there was, there was, uh, we couldn't, we could fit them in.
+
+00:31:10.760 --> 00:31:14.760
+ However, whatever we need on this side, we're already on the chip on the dead side.
+
+00:31:15.760 --> 00:31:19.760
+ With the size of the board, this small board, bear in mind, is only two layer board.
+
+00:31:20.760 --> 00:31:21.760
+ It's not a fourth layer.
+
+00:31:24.760 --> 00:31:24.760
+ Yes.
+
+00:31:24.760 --> 00:31:25.760
+ No, great.
+
+00:31:25.760 --> 00:31:27.760
+ Really great work.
+
+00:31:27.760 --> 00:31:31.760
+ Uh, I have a really hardware-ish, uh, question.
+
+00:31:32.760 --> 00:31:41.760
+ If you, uh, gain access to the port FF or the port FE or any port that, uh, addressing inside the SCLD.
+
+00:31:41.760 --> 00:31:43.760
+ Or in your case, this, this chip.
+
+00:31:44.760 --> 00:31:49.760
+ Um, the three-step buffer, uh, is enabled or, or not?
+
+00:31:50.760 --> 00:31:56.760
+ Because when you try to, to access at the, at the video memory,
+
+00:31:56.760 --> 00:32:06.760
+ the SCLD put in three state or separate the C80 bus respect to the memory, the lower part of the memory.
+
+00:32:07.760 --> 00:32:10.760
+ And in the case that you gain access to the IO port at the same time,
+
+00:32:11.760 --> 00:32:14.760
+ you stop the clock like SCLD do.
+
+00:32:15.760 --> 00:32:21.760
+ Uh, the question is in the port that is not defined, you stop the clock or not?
+
+00:32:22.760 --> 00:32:23.760
+ In this, uh, address.
+
+00:32:25.760 --> 00:32:25.760
+ It's the same.
+
+00:32:25.760 --> 00:32:31.760
+ How the Sinclair, to be honest, this is a good question to Mark, not to me, because he's the whole architect.
+
+00:32:32.760 --> 00:32:38.760
+ But what I can tell you, yes, I know because, uh, using those buffers, it's a pain in the back.
+
+00:32:38.760 --> 00:32:42.760
+ When you want to do a few tricks, what you can do with ZX Spectrum.
+
+00:32:42.760 --> 00:32:44.760
+ You can't do this on the Timex.
+
+00:32:44.760 --> 00:32:55.760
+ So already it's, especially when the SCLD is talking to port FE, like, uh, reading something from the keyboard or trying to load the game.
+
+00:32:56.760 --> 00:33:07.760
+ To make the, for example, uh, making the external, uh, Bluetooth device.
+
+00:33:08.760 --> 00:33:16.760
+ I did this and I spent even a couple nights, uh, back trying to figure out why I can't load via the edge connector.
+
+00:33:17.760 --> 00:33:20.760
+ And the issue is generally because it's a buffer.
+
+00:33:20.760 --> 00:33:35.760
+ So when port FE is called by, uh, ROM and as well by the CPU, SCLD is taking the presence and as well the switching off the direction, how the, uh, data can flow.
+
+00:33:36.760 --> 00:33:37.760
+ And that's, uh, on the data bus.
+
+00:33:38.760 --> 00:33:41.760
+ The only way is generally take out the buffer.
+
+00:33:44.760 --> 00:33:45.760
+ I put the resistors there.
+
+00:33:48.760 --> 00:33:51.760
+ Yes, no, I know because, uh, it's, it's a hardware issue.
+
+00:33:52.760 --> 00:33:53.760
+ All the Timex has this.
+
+00:33:53.760 --> 00:33:54.760
+ It's not a problem.
+
+00:33:54.760 --> 00:33:55.760
+ It's a design.
+
+00:33:56.760 --> 00:33:58.760
+ It's how the design, the design is brilliant.
+
+00:33:58.760 --> 00:34:05.760
+ However, that one is making some of the hardware hard to work on the not modified Timex.
+
+00:34:06.760 --> 00:34:07.760
+ Right.
+
+00:34:08.760 --> 00:34:09.760
+ Correct.
+
+00:34:10.760 --> 00:34:11.760
+ Really, really good job.
+
+00:34:12.760 --> 00:34:13.760
+ Again, it's, it's amazing.
+
+00:34:15.760 --> 00:34:16.760
+ Thank you.
+
+00:34:17.760 --> 00:34:28.760
+ So, this, the, the, the 2048 is, is really sort of a, very much a mishmash of the spectrum and the, the Timex design.
+
+00:34:28.760 --> 00:34:37.760
+ I mean, because the, the, the, you know, the layout on the backside is, is very Spectrum-y with the power connector on the right-hand side, for instance.
+
+00:34:38.760 --> 00:34:40.760
+ Um, what?
+
+00:34:41.760 --> 00:34:41.760
+ Yeah.
+
+00:34:41.760 --> 00:34:42.760
+ Yeah.
+
+00:34:42.760 --> 00:34:49.760
+ I mean, it's, this is, what's the level of compatibility with the Spectrum with like the original 2048?
+
+00:34:50.760 --> 00:34:56.760
+ There are few, few things which can't work correctly.
+
+00:34:57.760 --> 00:35:01.760
+ Uh, however, it's, it was around 99%.
+
+00:35:02.760 --> 00:35:03.760
+ Okay.
+
+00:35:03.760 --> 00:35:04.760
+ Wow.
+
+00:35:04.760 --> 00:35:05.760
+ Yeah.
+
+00:35:05.760 --> 00:35:10.760
+ Because as I said, uh, generally those buffers, when, especially on the address bus, it's not an issue.
+
+00:35:10.760 --> 00:35:12.760
+ Generally on the data bus, there was a main issue.
+
+00:35:12.760 --> 00:35:13.760
+ Yeah.
+
+00:35:13.760 --> 00:35:20.760
+ If you remove them and they put just the resistors across, what is, there is a, typically there was a easy way to do so.
+
+00:35:21.760 --> 00:35:25.760
+ The rest, if they remove them, there will be 99.9.
+
+00:35:26.760 --> 00:35:35.760
+ Because ROM is exactly the same like Sinclair ROM, plus additional six bytes to reset at the beginning, the port to FE.
+
+00:35:36.760 --> 00:35:40.760
+ The reason why, because the original ULA from Sinclair got as well the input for the reset.
+
+00:35:41.760 --> 00:35:49.760
+ On that one, on SCLD, especially the Portuguese one, there is no input for reset because all the pins are used anywhere.
+
+00:35:49.760 --> 00:36:00.760
+ Anyway, so when you called install just a normal Spectrum ROM, you don't know in which graphic mode the machine can be, uh, boot up.
+
+00:36:01.760 --> 00:36:02.760
+ Oh, right.
+
+00:36:02.760 --> 00:36:11.760
+ So the first thing what the ROM is doing is, as far as I remember, disabling interrupts, going down to the memory checks.
+
+00:36:11.760 --> 00:36:22.760
+ When this memory check is done, it's automatically as well descending out to 550 and effectively resetting the, uh, FF port here.
+
+00:36:22.760 --> 00:36:23.760
+ Hmm.
+
+00:36:24.760 --> 00:36:32.760
+ And the, I'm curious about your, um, AY, uh, compatible chip there.
+
+00:36:32.760 --> 00:36:34.760
+ Can you talk a little bit about that?
+
+00:36:34.760 --> 00:36:37.760
+ That one is a file company.
+
+00:36:37.760 --> 00:36:46.760
+ You can buy them, uh, as well from the wind bond and you can find them from KCF.
+
+00:36:46.760 --> 00:36:49.760
+ I have, and I've read as well, Yamaha.
+
+00:36:49.760 --> 00:36:50.760
+ Okay.
+
+00:36:50.760 --> 00:36:51.760
+ All of them.
+
+00:36:51.760 --> 00:36:59.760
+ Yamaha is slightly different, but the oldest, they used to be in the flippers and, uh, um, arcade machines.
+
+00:36:59.760 --> 00:37:00.760
+ Yes.
+
+00:37:00.760 --> 00:37:04.760
+ Even they were made recently, about five years ago.
+
+00:37:04.760 --> 00:37:07.760
+ So you can buy the brand new ones from the fraction.
+
+00:37:07.760 --> 00:37:10.760
+ And effectively they are not fake ones.
+
+00:37:10.760 --> 00:37:13.760
+ What typically you can buy these days from China.
+
+00:37:14.760 --> 00:37:15.760
+ Wow.
+
+00:37:15.760 --> 00:37:16.760
+ Yes.
+
+00:37:16.760 --> 00:37:18.760
+ It's 80, it's a version 10.
+
+00:37:18.760 --> 00:37:19.760
+ It's a full port.
+
+00:37:19.760 --> 00:37:20.760
+ It's two port.
+
+00:37:20.760 --> 00:37:21.760
+ They're different.
+
+00:37:21.760 --> 00:37:24.760
+ We use in the 2068 single port.
+
+00:37:24.760 --> 00:37:27.760
+ Uh, use some signals.
+
+00:37:27.760 --> 00:37:35.760
+ For example, in the Timex use the IO address seven and IO address low for, for the joystick.
+
+00:37:35.760 --> 00:37:37.760
+ In this case, you have two ports.
+
+00:37:37.760 --> 00:37:42.760
+ You can add a printer or another peripheral for communication.
+
+00:37:42.760 --> 00:37:43.760
+ Yeah.
+
+00:37:43.760 --> 00:37:46.760
+ Just, it's, it's, it's a nice standard.
+
+00:37:46.760 --> 00:37:50.760
+ Like a general instrument, uh, do in the eighties.
+
+00:37:50.760 --> 00:37:51.760
+ And this machine.
+
+00:37:51.760 --> 00:37:54.760
+ So effectively those what I did.
+
+00:37:54.760 --> 00:37:58.760
+ This is like you have in the large time access.
+
+00:37:58.760 --> 00:38:01.760
+ What you can find is the same using the same iOS on this chip.
+
+00:38:01.760 --> 00:38:05.760
+ So even the software, what is written for, for Sinclair.
+
+00:38:06.760 --> 00:38:08.760
+ It works about it.
+
+00:38:08.760 --> 00:38:09.760
+ I haven't fully tested.
+
+00:38:09.760 --> 00:38:10.760
+ Yes.
+
+00:38:10.760 --> 00:38:11.760
+ This extension yet.
+
+00:38:11.760 --> 00:38:15.760
+ Hey, if you guys have questions, you want to raise your hand.
+
+00:38:15.760 --> 00:38:20.760
+ Just so I can see, because I can only see five folks at once.
+
+00:38:21.760 --> 00:38:24.760
+ I have no idea if anybody's just itching to ask Claudia.
+
+00:38:24.760 --> 00:38:28.760
+ And I'll show you one thing, especially another.
+
+00:38:28.760 --> 00:38:36.760
+ What I did, because as I said, the replacement of this SCLD is a pain in the back.
+
+00:38:36.760 --> 00:38:47.760
+ As well, I did the, the template, how to fit the kind of the pin headers SMD type.
+
+00:38:47.760 --> 00:38:49.760
+ I have them as well.
+
+00:38:49.760 --> 00:38:58.760
+ So first of all, if you want to fit this chip, what is on the, uh, pin headers.
+
+00:38:58.760 --> 00:38:59.760
+ Yes.
+
+00:38:59.760 --> 00:39:07.760
+ However, how to, uh, solder everything on the SMDs.
+
+00:39:07.760 --> 00:39:10.760
+ So it's really, really hard.
+
+00:39:10.760 --> 00:39:19.760
+ So I bought the numbers of the types of the, uh, 50 mules, the pin headers, uh, female and male.
+
+00:39:19.760 --> 00:39:21.760
+ And as well, try the different designs.
+
+00:39:21.760 --> 00:39:28.760
+ Even I redesigned the boards, the size of the board, moving something like the 50 mules to effectively fit the soldering guy on inside.
+
+00:39:28.760 --> 00:39:30.760
+ And that's what I made the special frame.
+
+00:39:30.760 --> 00:39:38.760
+ What you can use to effectively put the pin headers around and position, wherever you wish.
+
+00:39:38.760 --> 00:39:40.760
+ And that will solder from the inside.
+
+00:39:40.760 --> 00:39:41.760
+ Hmm.
+
+00:39:41.760 --> 00:39:42.760
+ Hey, Jeff.
+
+00:39:42.760 --> 00:39:44.760
+ I use it once.
+
+00:39:44.760 --> 00:39:46.760
+ We used it once.
+
+00:39:46.760 --> 00:39:53.760
+ I use it once and I said, well, someone asked how many of those were built.
+
+00:39:53.760 --> 00:39:54.760
+ Not many.
+
+00:39:54.760 --> 00:39:55.760
+ Yes.
+
+00:39:55.760 --> 00:40:00.760
+ The board itself, the design is available on the GitHub.
+
+00:40:00.760 --> 00:40:05.760
+ However, the issue is mainly with SCLD, because it's a license by Mark.
+
+00:40:05.760 --> 00:40:10.760
+ To be honest, I don't, I don't run any business to make those replacements.
+
+00:40:10.760 --> 00:40:11.760
+ I have some discussion.
+
+00:40:11.760 --> 00:40:15.760
+ I had some discussions with Mark, much appreciated his work.
+
+00:40:15.760 --> 00:40:24.760
+ I have some, I can do something, but generally as a replacement, someone asked me, I have a faulty one, what you can do for me.
+
+00:40:24.760 --> 00:40:29.760
+ It's not like I'm not doing this in the large scale to sell it.
+
+00:40:29.760 --> 00:40:30.760
+ Hmm.
+
+00:40:30.760 --> 00:40:33.760
+ Because it's not my work.
+
+00:40:33.760 --> 00:40:34.760
+ It's Mark work.
+
+00:40:34.760 --> 00:40:36.760
+ He is a license holder.
+
+00:40:36.760 --> 00:40:38.760
+ And I want to keep in that way.
+
+00:40:38.760 --> 00:40:39.760
+ Okay.
+
+00:40:39.760 --> 00:40:43.760
+ If someone wants to make those chips, yes, please speak with Mark.
+
+00:40:43.760 --> 00:40:51.760
+ I can be able to help with the PCB design, for example, if someone wants.
+
+00:40:51.760 --> 00:40:52.760
+ Okay.
+
+00:40:52.760 --> 00:40:52.760
+ Okay.
+
+00:40:52.760 --> 00:40:53.760
+ Okay.
+
+00:40:53.760 --> 00:40:54.760
+ Yeah.
+
+00:40:54.760 --> 00:40:55.760
+ Okay.
+
+00:40:55.760 --> 00:40:55.760
+ Okay.
+
+00:40:55.760 --> 00:40:56.760
+ Okay.
+
+00:40:56.760 --> 00:40:57.760
+ Okay.
+
+00:40:57.760 --> 00:40:58.760
+ Okay.
+
+00:40:58.760 --> 00:40:59.760
+ Okay.
+
+00:40:59.760 --> 00:41:00.760
+ Okay.
+
+00:41:00.760 --> 00:41:01.760
+ Okay.
+
+00:41:01.760 --> 00:41:02.760
+ Okay.
+
+00:41:02.760 --> 00:41:03.760
+ Okay.
+
+00:41:03.760 --> 00:41:08.200
+ between the five volts world with the low voltage DTO.
+
+00:41:10.400 --> 00:41:14.100
+ - Yes, maybe in the next, I don't know, next step,
+
+00:41:14.100 --> 00:41:19.100
+ to create a new board with 3.3 voltage in the older board,
+
+00:41:19.860 --> 00:41:23.660
+ use no translation and use a PCA with 3.3
+
+00:41:23.660 --> 00:41:26.920
+ and only put a converter on the bus
+
+00:41:26.920 --> 00:41:29.720
+ to externally, peripherally, that's it.
+
+00:41:29.720 --> 00:41:34.720
+ It's easy to simplify the board design.
+
+00:41:35.120 --> 00:41:36.620
+ - Yes, but to be honest,
+
+00:41:36.620 --> 00:41:40.660
+ I was even thinking about fitting the buffers around,
+
+00:41:40.660 --> 00:41:42.880
+ but this board need to be changed
+
+00:41:42.880 --> 00:41:45.960
+ from two layers board to four layers board,
+
+00:41:45.960 --> 00:41:47.820
+ what already increasing the costs.
+
+00:41:51.720 --> 00:41:53.640
+ Well, there are a few ways to do so,
+
+00:41:53.640 --> 00:41:58.640
+ or forget about those and make one of the specs,
+
+00:41:59.720 --> 00:42:04.720
+ and super fold it and make it in the discrete chips,
+
+00:42:04.720 --> 00:42:08.580
+ like Harlequin, it's the design, it's design in the world.
+
+00:42:09.780 --> 00:42:14.620
+ I can show you, I can show you, one second, please.
+
+00:42:21.320 --> 00:42:23.320
+ - Yeah, don't forget guys, I mean, we need to,
+
+00:42:24.320 --> 00:42:26.320
+ the hierarchy that was, you know,
+
+00:42:26.320 --> 00:42:30.320
+ the Timex computer 2068 came out first, right?
+
+00:42:30.320 --> 00:42:34.320
+ And that was, you know, Portugal's re-imagining of the,
+
+00:42:34.320 --> 00:42:36.320
+ you know, the Timex Sinclair 2068.
+
+00:42:37.320 --> 00:42:42.320
+ So they did redo the SCLD, you know, it's unique to the 2068,
+
+00:42:42.320 --> 00:42:47.320
+ but the 2048 uses the same SCLD, right?
+
+00:42:47.320 --> 00:42:51.320
+ So it has the video modes, but it can't do bank switching.
+
+00:42:51.320 --> 00:42:56.320
+ You're not like the, you know, the Timex Sinclair 2068
+
+00:42:56.320 --> 00:42:57.320
+ envisioned it, right?
+
+00:42:57.320 --> 00:43:02.320
+ And of course it doesn't have, well, the original 2048 computer
+
+00:43:02.320 --> 00:43:03.320
+ didn't have the sound chip, right?
+
+00:43:03.320 --> 00:43:06.320
+ It was really meant to be a spectrum, you know,
+
+00:43:06.320 --> 00:43:12.320
+ a revisioning of the spectrum is what the 2048 was supposed to be.
+
+00:43:13.320 --> 00:43:14.320
+ Right?
+
+00:43:14.320 --> 00:43:17.320
+ But it still used the 2068 SCLD.
+
+00:43:18.320 --> 00:43:21.320
+ So, you know, what Claudius is doing here, you know,
+
+00:43:21.320 --> 00:43:25.320
+ obviously he's added the sound chip back in, right?
+
+00:43:26.320 --> 00:43:30.320
+ And, and added some extra functionality there with, you know,
+
+00:43:30.320 --> 00:43:33.320
+ the, you know, the Bluetooth and the, you know,
+
+00:43:33.320 --> 00:43:38.320
+ using that IO port that's on the sound chip to do something else.
+
+00:43:38.320 --> 00:43:39.320
+ Right?
+
+00:43:39.320 --> 00:43:42.320
+ Whereas on the Timex Sinclair 2068, you know,
+
+00:43:42.320 --> 00:43:45.320
+ that IO port is used for the two joystick ports, right?
+
+00:43:45.320 --> 00:43:49.320
+ That's how we get to read the joystick ports on the,
+
+00:43:49.320 --> 00:43:51.320
+ you know, the TS 2068.
+
+00:43:51.320 --> 00:43:55.320
+ So, and yeah, showing here is the Harlequin,
+
+00:43:55.320 --> 00:43:58.320
+ which is obviously everything done in discrete logic, right?
+
+00:43:58.320 --> 00:44:01.320
+ There's no ULA at all on the Harlequin.
+
+00:44:01.320 --> 00:44:02.320
+ Yes.
+
+00:44:02.320 --> 00:44:06.320
+ But you can compare now the size because it was done as well
+
+00:44:06.320 --> 00:44:11.320
+ to fit the Timex computer 2048.
+
+00:44:15.320 --> 00:44:16.320
+ The case, as you can see,
+
+00:44:16.320 --> 00:44:20.320
+ I was not able to fit it in the same size of the board.
+
+00:44:20.320 --> 00:44:22.320
+ Another inch, yeah.
+
+00:44:22.320 --> 00:44:28.320
+ And that one is makes already the issues with the fitting inside the original case.
+
+00:44:28.320 --> 00:44:33.320
+ Because those chips probably need to be soldered directly to the board.
+
+00:44:35.320 --> 00:44:36.320
+ Yes.
+
+00:44:36.320 --> 00:44:37.320
+ Yes.
+
+00:44:37.320 --> 00:44:40.320
+ And also the routing, the route is incredible to,
+
+00:44:40.320 --> 00:44:43.320
+ to connect all the pins in this, in this board is crazy.
+
+00:44:44.320 --> 00:44:49.320
+ And the solution for the FPCA is, is better, it's clear.
+
+00:44:49.320 --> 00:44:51.320
+ It's, it's a new design.
+
+00:44:53.320 --> 00:44:54.320
+ Yeah.
+
+00:44:54.320 --> 00:45:00.320
+ The only problem is if you think to work in 3.3 voltage, that's great.
+
+00:45:02.320 --> 00:45:09.320
+ Because the Harlequin is all, all the sign of the Timex or the, the spectrum, the original spectrum.
+
+00:45:11.320 --> 00:45:12.320
+ What else?
+
+00:45:12.320 --> 00:45:13.320
+ Hey guys.
+
+00:45:13.320 --> 00:45:14.320
+ Jeff?
+
+00:45:15.320 --> 00:45:16.320
+ Jeff, you had a question earlier?
+
+00:45:16.320 --> 00:45:17.320
+ Yeah.
+
+00:45:17.320 --> 00:45:24.320
+ Claudius, I just wanted to know who fabricates your blank main board and how much does it cost?
+
+00:45:27.320 --> 00:45:29.320
+ So the boards are made in China these days.
+
+00:45:29.320 --> 00:45:31.320
+ Everybody's making in China.
+
+00:45:31.320 --> 00:45:35.320
+ So you can find a few fabrication facilities.
+
+00:45:35.320 --> 00:45:44.320
+ So the cost of this empty board, I don't remember now because this board I just made about one and a half year ago, the last batch.
+
+00:45:44.320 --> 00:45:48.320
+ But let's say the board itself is about $20.
+
+00:45:49.320 --> 00:45:58.320
+ Plus of course the, that one includes the shipment, but on top of it is as well the import duties, all the custom duties, what I need to pay in the UK.
+
+00:46:00.320 --> 00:46:03.320
+ Of course you can make it much cheaper.
+
+00:46:03.320 --> 00:46:09.320
+ You can make it as well, the shipment much cheaper, but I don't want to wait another six or eight weeks.
+
+00:46:09.320 --> 00:46:12.320
+ I prefer to have something, let's say in two weeks time.
+
+00:46:12.320 --> 00:46:14.320
+ So I'm paying a premium for the HR delivery.
+
+00:46:15.320 --> 00:46:18.320
+ And that's a two layer board you're looking at right there, right?
+
+00:46:18.320 --> 00:46:19.320
+ Yes.
+
+00:46:19.320 --> 00:46:20.320
+ Okay.
+
+00:46:20.320 --> 00:46:21.320
+ So there is American one.
+
+00:46:21.320 --> 00:46:24.320
+ The American PCB make, you know, OSH Park, right?
+
+00:46:24.320 --> 00:46:25.320
+ OSH Park.
+
+00:46:25.320 --> 00:46:27.320
+ They, they, they're here in the US.
+
+00:46:27.320 --> 00:46:31.320
+ So, you know, if you could get the Gerbers and all that kind of stuff, they may be able to make it.
+
+00:46:31.320 --> 00:46:37.320
+ Uh, I mean, it's no big deal that jail see PCB or, or even PCB way makes it.
+
+00:46:37.320 --> 00:46:43.320
+ But, um, you know, if you wanted to get something here in America, uh, you know, they certainly.
+
+00:46:43.320 --> 00:46:44.320
+ Yeah.
+
+00:46:44.320 --> 00:46:53.320
+ My experience both professionally and with hobby is that us PCB makers are almost an order of magnitude more expensive than China.
+
+00:46:53.320 --> 00:46:54.320
+ Yeah.
+
+00:46:54.320 --> 00:46:55.320
+ OSH Park's not too bad.
+
+00:46:55.320 --> 00:46:56.320
+ You know, check them out.
+
+00:46:56.320 --> 00:47:04.320
+ I mean, I, I haven't, I've used them for a couple of things, but, uh, yeah, my default is generally like, um, actually JLC PCB.
+
+00:47:04.320 --> 00:47:07.320
+ So, uh, Adam, you have a question?
+
+00:47:07.320 --> 00:47:08.320
+ Uh, yeah.
+
+00:47:08.320 --> 00:47:09.320
+ Uh, can you hear me?
+
+00:47:09.320 --> 00:47:10.320
+ Yes.
+
+00:47:10.320 --> 00:47:11.320
+ Yeah.
+
+00:47:11.320 --> 00:47:12.320
+ Claudius.
+
+00:47:12.320 --> 00:47:14.320
+ So I was, um, looking at your, uh, Harlequin.
+
+00:47:14.320 --> 00:47:17.320
+ Uh, now that's a different Harlequin.
+
+00:47:17.320 --> 00:47:21.320
+ So it's, it's like a combination between your Timmy board and the Harlequin board.
+
+00:47:21.320 --> 00:47:22.320
+ Is that kind of what that is?
+
+00:47:22.320 --> 00:47:25.320
+ Uh, that one is a design of the Harlequin.
+
+00:47:25.320 --> 00:47:37.320
+ What, uh, Don super for did, uh, effectively he designed as well, the timex in the Harlequin in this size of the board.
+
+00:47:37.320 --> 00:47:41.320
+ What can fit it is, uh, that expect room case.
+
+00:47:41.320 --> 00:47:46.320
+ I have a board from Don and I look, I spoke with him.
+
+00:47:46.320 --> 00:47:52.320
+ So I recreated this as well, which cannot be fitted in the original timex case.
+
+00:47:52.320 --> 00:48:03.320
+ Of course, probably the timex computer 2048 would be the better, uh, uh, place because the board is much larger,
+
+00:48:03.320 --> 00:48:05.320
+ but as well, the cost would be much more larger.
+
+00:48:05.320 --> 00:48:07.320
+ That one is just a prototype.
+
+00:48:07.320 --> 00:48:08.320
+ It was tested.
+
+00:48:08.320 --> 00:48:14.320
+ I found a few issues with the, I did the layout wrongly and as well, a few connections wrongly.
+
+00:48:14.320 --> 00:48:17.320
+ So that one is still in under development.
+
+00:48:17.320 --> 00:48:23.320
+ Uh, but the generally, yes, it's a Harlequin with having the timex modes.
+
+00:48:23.320 --> 00:48:24.320
+ Thank you.
+
+00:48:24.320 --> 00:48:25.320
+ Interesting.
+
+00:48:25.320 --> 00:48:26.320
+ Interesting.
+
+00:48:26.320 --> 00:48:31.320
+ But of course, there is nothing related to the MMU.
+
+00:48:31.320 --> 00:48:39.320
+ So it's just the graphics are embedded because if you would like to additional things, probably another row of the.
+
+00:48:39.320 --> 00:48:42.320
+ And, uh, this great logic will be needed down there.
+
+00:48:42.320 --> 00:48:43.320
+ Yeah.
+
+00:48:43.320 --> 00:48:44.320
+ That makes sense.
+
+00:48:44.320 --> 00:48:44.320
+ Yeah.
+
+00:48:44.320 --> 00:48:54.320
+ And the other thing too, you know, like, uh, going to 3.3 volts or even lower logic, you know, I don't know if there's any Z80 equivalents out there that run at that.
+
+00:48:54.320 --> 00:49:03.320
+ And also, you know, if you have the sound chip, I don't think, is there a sound chip that does the AY, you know, the 8910 that's a 3.3 volt part.
+
+00:49:03.320 --> 00:49:10.320
+ You know, there's, there's, there's sections, I think in there that you, you can't really get a lower voltage replacement for.
+
+00:49:10.320 --> 00:49:11.320
+ Right.
+
+00:49:11.320 --> 00:49:17.320
+ And so that would really kind of, you know, you don't want to have level shifters for all of that stuff.
+
+00:49:17.320 --> 00:49:29.320
+ Well, Carl, the, the FPG I am working with has the memory and enough logic resources so that if you wanted to have a 3.3 volt bus, you could basically put it all in one chip.
+
+00:49:29.320 --> 00:49:31.320
+ AY video, the whole smash.
+
+00:49:31.320 --> 00:49:33.320
+ Right, right, right.
+
+00:49:33.320 --> 00:49:41.320
+ Possibly you can use just, uh, ESP12 and you can put the whole Timex in the one chip, what was already VGA output, everything.
+
+00:49:41.320 --> 00:49:45.320
+ But, uh, that one is a kind of the hobby.
+
+00:49:45.320 --> 00:49:52.320
+ And it should be from the components, what we can afford, what we can buy with no special skill for the programming.
+
+00:49:52.320 --> 00:49:56.320
+ Uh, look what happens with ZX Spectrum next.
+
+00:49:56.320 --> 00:50:05.320
+ Now they're changing FPGA because the previous, uh, Spartan 6 is not available or the lead time is nearly two years.
+
+00:50:05.320 --> 00:50:07.320
+ Every who's making on the FPGAs.
+
+00:50:07.320 --> 00:50:14.320
+ Uh, I work for international company and we have facing issues with the availability of FPGAs.
+
+00:50:14.320 --> 00:50:17.320
+ What we use in our, uh, products.
+
+00:50:17.320 --> 00:50:20.320
+ So I think FPGA is brilliant.
+
+00:50:20.320 --> 00:50:29.320
+ However, for the normal user, if someone costs, uh, let's say the FPGA cost a year ago, about $10 or $20.
+
+00:50:29.320 --> 00:50:31.320
+ Now costs $100.
+
+00:50:31.320 --> 00:50:33.320
+ Um, yeah.
+
+00:50:33.320 --> 00:50:41.320
+ Uh, the thing is, if you look at, uh, eFenix, they're a Chinese FPGA manufacturer and they're actually the ones I'm using now.
+
+00:50:41.320 --> 00:50:45.320
+ And you can actually get the things at a reasonable price.
+
+00:50:45.320 --> 00:50:57.320
+ Um, yes, but you know, uh, I looking from as well, my professional world, we have some issues with the Chinese makers generally.
+
+00:50:57.320 --> 00:50:58.320
+ Oh yeah.
+
+00:50:58.320 --> 00:51:04.320
+ I, um, my professional work was with primarily Altera and some Xilinx and you're right.
+
+00:51:04.320 --> 00:51:08.320
+ I mean, you really want to go with a company you can trust.
+
+00:51:08.320 --> 00:51:13.320
+ So, Claudius, thank you so much.
+
+00:51:13.320 --> 00:51:16.320
+ Oh, Marcel's got a question.
+
+00:51:16.320 --> 00:51:18.320
+ You're gonna have to unmute yourself, Marcel.
+
+00:51:18.320 --> 00:51:19.320
+ Yeah.
+
+00:51:19.320 --> 00:51:21.320
+ Uh, first of all, uh, first meeting.
+
+00:51:21.320 --> 00:51:23.320
+ Hi guys from, uh, Montreal.
+
+00:51:23.320 --> 00:51:24.320
+ Cool.
+
+00:51:24.320 --> 00:51:26.320
+ Um, I'm pretty new around here.
+
+00:51:26.320 --> 00:51:35.320
+ And, uh, I'd like to know your opinion on the, uh, on the Alec one, because, uh, I was thinking of getting one, uh, to play with.
+
+00:51:35.320 --> 00:51:40.320
+ I already have a 2068 and a few, uh, that excited one.
+
+00:51:40.320 --> 00:51:52.320
+ And, uh, uh, I wasn't the verb of maybe getting their kit or the full built in and, uh, try it out in, in Canada.
+
+00:51:52.320 --> 00:51:56.320
+ So, uh, anyone that could give me some hints, uh, in there.
+
+00:51:56.320 --> 00:52:01.320
+ Does anybody else here own a Harlequin?
+
+00:52:01.320 --> 00:52:02.320
+ I'm sorry.
+
+00:52:02.320 --> 00:52:03.320
+ Not a Harlequin.
+
+00:52:03.320 --> 00:52:05.320
+ You said a Harlequin or a, uh.
+
+00:52:05.320 --> 00:52:06.320
+ Yeah.
+
+00:52:06.320 --> 00:52:10.320
+ He wants a, he wants a full discreet logic, uh, replacement, right?
+
+00:52:10.320 --> 00:52:11.320
+ Yeah.
+
+00:52:11.320 --> 00:52:17.320
+ So, um, Marcel, I've built, well, I've built three.
+
+00:52:17.320 --> 00:52:18.320
+ One was successful.
+
+00:52:18.320 --> 00:52:20.320
+ The other two are with Joe.
+
+00:52:20.320 --> 00:52:33.320
+ Um, and it uses the same, uh, analog to digital, uh, chip that, that Claudius is using on his design.
+
+00:52:33.320 --> 00:52:42.320
+ The 8724, uh, the color was a little overdriven, but I don't know if that's a spectrum thing or if that's a Harlequin thing.
+
+00:52:42.320 --> 00:52:56.320
+ Um, and it's, uh, you can get, you know, like the case and the keyboard and all the other jazz from ZX Renew, I believe.
+
+00:52:56.320 --> 00:53:01.320
+ Um, but if I'm wrong, I'll put the correct link in the, in the meeting notes.
+
+00:53:01.320 --> 00:53:02.320
+ Um, yeah, it's cool.
+
+00:53:02.320 --> 00:53:07.320
+ It's cool, but you know, it's not a 2068 and mine is sitting in the drawer.
+
+00:53:07.320 --> 00:53:14.320
+ So yeah, the big thing is too, is, you know, Claudius, that's his Harlequin is for the 2048 case.
+
+00:53:14.320 --> 00:53:15.320
+ Yeah.
+
+00:53:15.320 --> 00:53:16.320
+ Right.
+
+00:53:16.320 --> 00:53:21.320
+ Most of the Harlequins are for the, the original, you know, rubber key, uh, you know, the 16 K 48 K case.
+
+00:53:21.320 --> 00:53:24.320
+ So just keep that in mind.
+
+00:53:24.320 --> 00:53:25.320
+ Hey, Gustavo.
+
+00:53:25.320 --> 00:53:26.320
+ All right.
+
+00:53:26.320 --> 00:53:27.320
+ Yeah.
+
+00:53:27.320 --> 00:53:36.320
+ No, the question is, is the following that you have a plan to, to do a board to put inside the 2068.
+
+00:53:36.320 --> 00:53:50.320
+ The, the, the, the, the, the big brother machine or should only stop the design on the 2048.
+
+00:53:50.320 --> 00:53:52.320
+ Well, it's a good question.
+
+00:53:52.320 --> 00:53:55.320
+ Uh, uh, the size of the board is started.
+
+00:53:55.320 --> 00:53:59.320
+ Uh, it's a bit putting me off because the board, as you know, it's a massive board.
+
+00:53:59.320 --> 00:54:02.320
+ It's like a double of this size.
+
+00:54:02.320 --> 00:54:08.320
+ Um, I have five workings, uh, Portuguese 2068.
+
+00:54:08.320 --> 00:54:13.320
+ Even one, what was made in Poland is when you pull it one and they are working.
+
+00:54:13.320 --> 00:54:18.320
+ So currently I can't see need for those.
+
+00:54:18.320 --> 00:54:19.320
+ Yes.
+
+00:54:19.320 --> 00:54:27.320
+ I can do the design, but there was not on my horizon because typically, uh, my heart was with the small, the smallest time.
+
+00:54:27.320 --> 00:54:28.320
+ It's available.
+
+00:54:28.320 --> 00:54:30.320
+ Hey, Jeff.
+
+00:54:30.320 --> 00:54:31.320
+ Okay.
+
+00:54:31.320 --> 00:54:32.320
+ Yes.
+
+00:54:32.320 --> 00:54:33.320
+ Yes.
+
+00:54:33.320 --> 00:54:33.320
+ But yes.
+
+00:54:33.320 --> 00:54:39.320
+ The, the question is in America, we have many, many users for the original Timex computer.
+
+00:54:39.320 --> 00:54:44.320
+ Maybe we, we have the defective on the main board.
+
+00:54:44.320 --> 00:54:51.320
+ We replace all the board and continue with the machine working, except that it's not made by Timex.
+
+00:54:51.320 --> 00:54:52.320
+ It's made by you.
+
+00:54:52.320 --> 00:54:57.320
+ Uh, well, however, by mind you have a different SCLD.
+
+00:54:57.320 --> 00:54:58.320
+ Yes.
+
+00:54:58.320 --> 00:55:06.320
+ Because Timex 2000, TS 2000 and TS 2068 PAL, they are different.
+
+00:55:06.320 --> 00:55:09.320
+ It means they need to be redone.
+
+00:55:09.320 --> 00:55:27.320
+ In fact, not the, uh, CPLD itself, but the older interfacing around, and they could be even more difficult because we need to, uh, RGB is that one thing, but the older will be maybe a changing slightly.
+
+00:55:27.320 --> 00:55:34.320
+ There is, uh, I haven't thought about those, but the generally for me, Timex Sinclair 2068.
+
+00:55:34.320 --> 00:55:35.320
+ Yes.
+
+00:55:35.320 --> 00:55:36.320
+ A brilliant machine.
+
+00:55:36.320 --> 00:55:43.320
+ I have one in a very good condition, but it's like for your, for your side of the, of the pond.
+
+00:55:43.320 --> 00:55:46.320
+ I think, Oh, whatever they do in the Europe is a different.
+
+00:55:46.320 --> 00:55:50.320
+ We have it, but we stick with the American version for me.
+
+00:55:50.320 --> 00:55:51.320
+ It's interesting.
+
+00:55:51.320 --> 00:55:52.320
+ I have it.
+
+00:55:52.320 --> 00:55:56.320
+ I use it once or twice, but the generally it's not the machine.
+
+00:55:56.320 --> 00:55:58.320
+ What my heart is with.
+
+00:55:58.320 --> 00:56:03.320
+ If someone wants to make the redesign, the PCB, uh, David, uh, got more ready.
+
+00:56:03.320 --> 00:56:04.320
+ Already my email address.
+
+00:56:04.320 --> 00:56:06.320
+ If someone support.
+
+00:56:06.320 --> 00:56:07.320
+ Yes.
+
+00:56:07.320 --> 00:56:09.320
+ Uh, as far as I can, I could support.
+
+00:56:11.320 --> 00:56:12.320
+ Oh, yes.
+
+00:56:12.320 --> 00:56:18.320
+ But the, yes, I know what the Timex, the original, the NTSC version has a RGB.
+
+00:56:18.320 --> 00:56:19.320
+ Right.
+
+00:56:19.320 --> 00:56:20.320
+ That's what he was just saying.
+
+00:56:20.320 --> 00:56:20.320
+ Yeah.
+
+00:56:20.320 --> 00:56:25.320
+ There's some other issues that are, uh, you know, make it a bit, bit more.
+
+00:56:25.320 --> 00:56:28.320
+ Well, the, yeah, the North American 2068 had both.
+
+00:56:28.320 --> 00:56:29.320
+ Right.
+
+00:56:29.320 --> 00:56:32.320
+ It has RGB and it has YUV.
+
+00:56:32.320 --> 00:56:33.320
+ Yes.
+
+00:56:33.320 --> 00:56:38.320
+ But in the reality, how many users use these signals on the, on the bus?
+
+00:56:38.320 --> 00:56:43.320
+ The RGB or the, well, a lot of folks used it back in the day.
+
+00:56:43.320 --> 00:56:46.320
+ They, you know, would hook up monitors.
+
+00:56:46.320 --> 00:56:49.320
+ Um, yeah, the YUV outputs are only internal.
+
+00:56:49.320 --> 00:56:50.320
+ They, they don't come out.
+
+00:56:50.320 --> 00:56:53.320
+ Uh, they're, they're, they're not externally accessible.
+
+00:56:53.320 --> 00:56:54.320
+ So.
+
+00:56:54.320 --> 00:56:57.320
+ I want to give Jeff a chance.
+
+00:56:57.320 --> 00:56:58.320
+ Jeff K.
+
+00:56:58.320 --> 00:56:59.320
+ Yeah.
+
+00:56:59.320 --> 00:57:00.320
+ Real quickly.
+
+00:57:00.320 --> 00:57:07.320
+ You're talking about the USB support, Wi-Fi and Bluetooth, but the plus 15 and minus 15
+
+00:57:07.320 --> 00:57:08.320
+ were removed.
+
+00:57:08.320 --> 00:57:12.320
+ So there were never any plans to include a RS two 32 interface.
+
+00:57:12.320 --> 00:57:15.320
+ Then we're talking to other eighties computers that era.
+
+00:57:15.320 --> 00:57:23.320
+ Uh, there was no, because as you said, there is a way moving away of the plus minus 15, because
+
+00:57:23.320 --> 00:57:29.320
+ you can use the max two, five, three, uh, two, three, two, uh, cheap.
+
+00:57:29.320 --> 00:57:34.320
+ What effectively can work with plus five and you can quite easily generate minus five.
+
+00:57:34.320 --> 00:57:37.320
+ So it can make a swing slightly different.
+
+00:57:37.320 --> 00:57:43.320
+ Uh, however, there are the numbers of already the modules, what you can buy in China, for example,
+
+00:57:43.320 --> 00:57:51.320
+ with those chips, and you can stick directly to the, uh, a Y chip to the iOS there.
+
+00:57:51.320 --> 00:57:54.320
+ So the few projects are already on the internet.
+
+00:57:54.320 --> 00:57:55.320
+ They are published.
+
+00:57:55.320 --> 00:57:57.320
+ So it's really not the way what I wanted.
+
+00:57:57.320 --> 00:58:02.320
+ I wanted to simplify because this day is going to RS two free two.
+
+00:58:02.320 --> 00:58:05.320
+ Anyway, we end up with the translation to the USB.
+
+00:58:06.320 --> 00:58:07.320
+ Okay.
+
+00:58:07.320 --> 00:58:08.320
+ Hey, Jeff.
+
+00:58:08.320 --> 00:58:09.320
+ Jeff.
+
+00:58:09.320 --> 00:58:12.320
+ Are you familiar with the 2050 modem?
+
+00:58:12.320 --> 00:58:15.320
+ The time X from that.
+
+00:58:15.320 --> 00:58:21.320
+ Um, when you published the ROM disassembly, that other book, I think it kind of mentioned
+
+00:58:21.320 --> 00:58:25.320
+ the 2050 and I wasn't aware of it before I saw that other book that you published.
+
+00:58:25.320 --> 00:58:31.320
+ So, so time X, um, contracted with this company called Westridge to have to build a modem.
+
+00:58:31.320 --> 00:58:32.320
+ Right.
+
+00:58:32.320 --> 00:58:39.320
+ And it has an Intel 8251, which is a, a USR chip in it.
+
+00:58:39.320 --> 00:58:40.320
+ Right.
+
+00:58:40.320 --> 00:58:50.320
+ And, um, time X, time X went out of business or left, uh, before they can actually ship
+
+00:58:50.320 --> 00:58:51.320
+ any of these things.
+
+00:58:51.320 --> 00:58:56.320
+ And Westridge ended up being bought by anchor automation.
+
+00:58:56.320 --> 00:58:59.320
+ The other modem, you know, one of the other modem companies in the eighties.
+
+00:58:59.320 --> 00:59:08.320
+ And somehow these things ended up in, in, you know, the hands of folks like Stuart at zebra
+
+00:59:08.320 --> 00:59:11.320
+ and, uh, sunset electronics and all kinds of places.
+
+00:59:11.320 --> 00:59:14.320
+ People could, you know, people ended up getting to 2050 modems and using them.
+
+00:59:14.320 --> 00:59:22.320
+ But then they were also theoretically defective 2050s that a bunch of folks got and turned into
+
+00:59:22.320 --> 00:59:26.320
+ RS two 32 ports because, you know, it's 90% there.
+
+00:59:26.320 --> 00:59:33.320
+ Um, you know, and, uh, the, the voltage conversion, I think was done at, at, at, on that device.
+
+00:59:33.320 --> 00:59:35.320
+ Not, not within the computer itself.
+
+00:59:35.320 --> 00:59:38.320
+ No, I appreciate that.
+
+00:59:38.320 --> 00:59:41.320
+ Like say it's a very cool project.
+
+00:59:41.320 --> 00:59:42.320
+ It's very neat.
+
+00:59:42.320 --> 00:59:43.320
+ So I appreciate this.
+
+00:59:43.320 --> 00:59:44.320
+ Yeah.
+
+00:59:44.320 --> 00:59:45.320
+ Yeah.
+
+00:59:45.320 --> 00:59:46.320
+ Thank you, Claudius.
+
+00:59:46.320 --> 00:59:55.320
+ Does anybody else have questions for Claudius or would you like to chat about other things?
+
+00:59:55.320 --> 00:59:57.320
+ Oh, there's Ada.
+
+00:59:57.320 --> 00:59:58.320
+ Yes.
+
+00:59:58.320 --> 00:59:59.320
+ Ada.
+
+00:59:59.320 --> 01:00:00.320
+ Lay it on us.
+
+01:00:00.320 --> 01:00:04.320
+ You're gonna have to unmute.
+
+01:00:04.320 --> 01:00:05.320
+ Thank you.
+
+01:00:05.320 --> 01:00:06.320
+ Hi, Claudius.
+
+01:00:06.320 --> 01:00:08.320
+ Nice work.
+
+01:00:08.320 --> 01:00:16.320
+ Can, can you, or do you have any intention to put HDMI video capability on that board and
+
+01:00:16.320 --> 01:00:23.320
+ removing non HDMI video parts?
+
+01:00:23.320 --> 01:00:26.320
+ I know what you're coming from.
+
+01:00:26.320 --> 01:00:31.320
+ Uh, no, the reason why, because HDMI is licensed.
+
+01:00:31.320 --> 01:00:37.320
+ Uh, yes, you can build something.
+
+01:00:37.320 --> 01:00:47.320
+ However, if you want to resell it, you can do only one, uh, device per, uh, buyer.
+
+01:00:47.320 --> 01:00:49.320
+ If you want to avoid any licenses.
+
+01:00:49.320 --> 01:00:51.320
+ So everybody's doing slightly differently.
+
+01:00:51.320 --> 01:00:59.320
+ Like David, you did the kind of the, uh, uh, RGB converted to Ziga cable.
+
+01:00:59.320 --> 01:01:05.320
+ And later on using external HDMI device effectively being license free from HDMI.
+
+01:01:05.320 --> 01:01:06.320
+ Yes.
+
+01:01:06.320 --> 01:01:09.320
+ And to be honest, HDMI is quite modern.
+
+01:01:09.320 --> 01:01:12.320
+ It's not back to the, what we are talking about eight bit computers.
+
+01:01:12.320 --> 01:01:17.320
+ And as well, there are few projects what can be attached directly to the expansion board.
+
+01:01:17.320 --> 01:01:22.320
+ Uh, like, uh, TK PI from Victor Trucco.
+
+01:01:22.320 --> 01:01:27.320
+ And as well, what you're using, you're using raspberry PI effectively in the whole raspberry PI.
+
+01:01:27.320 --> 01:01:30.320
+ You can fit probably tensile X spectrum and time access together.
+
+01:01:30.320 --> 01:01:31.320
+ Yeah.
+
+01:01:31.320 --> 01:01:32.320
+ True.
+
+01:01:33.320 --> 01:01:42.320
+ So as far as these days composite output is still available in the many of the, even the modern TVs.
+
+01:01:42.320 --> 01:01:48.320
+ And RGBs sometimes they are available and the rest just a converter to someone use externally.
+
+01:01:48.320 --> 01:01:53.320
+ I think is the, the, the way what the kind of the retro computing still can be used.
+
+01:01:55.320 --> 01:01:56.320
+ Thank you.
+
+01:01:57.320 --> 01:02:03.320
+ And kind of getting back to Gustavo's, you know, making a board to fit into the 2068 case.
+
+01:02:03.320 --> 01:02:08.320
+ I mean, your pal, or I guess Mark's, is it Mark to develop it?
+
+01:02:08.320 --> 01:02:15.320
+ Anyway, whoever developed that, that SCLD chip, that's basically the 2068 SCLD chip.
+
+01:02:15.320 --> 01:02:16.320
+ Correct.
+
+01:02:16.320 --> 01:02:18.320
+ From the, from the Portugal version.
+
+01:02:18.320 --> 01:02:23.320
+ So it could be put into a, you know, a PCB that would fit into the 2068 case.
+
+01:02:23.320 --> 01:02:33.320
+ But like I said, it's somebody would have to, you know, do the development on it and get it to, you know, I don't know how much such a big board would cost.
+
+01:02:33.320 --> 01:02:35.320
+ I mean, even a bare board.
+
+01:02:35.320 --> 01:02:43.320
+ I mean, it probably could be simplified quite a bit in, in modern terms because, you know,
+
+01:02:43.320 --> 01:02:50.320
+ there's a, there's a lot of discrete components right on the 2068 port.
+
+01:02:50.320 --> 01:02:59.320
+ A lot of resistors, capacitors, things like that on there that we may be able to, to simplify, but, but I don't see why it wouldn't be possible to do that.
+
+01:02:59.320 --> 01:03:06.320
+ Obviously it's the same as CLD is used in the Portugal 2068, which has pretty much all the capabilities, right.
+
+01:03:06.320 --> 01:03:07.320
+ Right.
+
+01:03:07.320 --> 01:03:15.320
+ That the American version has the cartridge port, the joystick ports, the sound chip.
+
+01:03:15.320 --> 01:03:18.320
+ Unfortunately, Joe, a cartridge port is different.
+
+01:03:18.320 --> 01:03:24.320
+ Oh, is it on the 20, on the TC 2068, the cartridge, the cartridge ports, we know it's physically.
+
+01:03:24.320 --> 01:03:32.320
+ No, it's not, it's not only the physically as well, the few signals which you have available there.
+
+01:03:32.320 --> 01:03:35.320
+ They are not available in the European version, in the Portuguese version.
+
+01:03:35.320 --> 01:03:36.320
+ Hmm.
+
+01:03:36.320 --> 01:03:40.320
+ And as well, they are few swap over and the meaning is slightly different.
+
+01:03:40.320 --> 01:03:44.320
+ We're talking about one or two, uh, connectors there.
+
+01:03:44.320 --> 01:03:57.320
+ I know because I designed a few cards for Timex, like that one, what you have already the, uh, a pro, uh, rom for, from ZX Spectrum.
+
+01:03:57.320 --> 01:04:03.320
+ You have, uh, a white chip, you have a camstone joystick and you have audio output.
+
+01:04:03.320 --> 01:04:09.320
+ And that one works only with the Portuguese one.
+
+01:04:09.320 --> 01:04:10.320
+ Hmm.
+
+01:04:10.320 --> 01:04:11.320
+ So they are differences.
+
+01:04:11.320 --> 01:04:13.320
+ Unfortunately, they are not like for like.
+
+01:04:13.320 --> 01:04:14.320
+ Interesting.
+
+01:04:14.320 --> 01:04:15.320
+ Okay.
+
+01:04:15.320 --> 01:04:19.320
+ So Mark's SCLD is not a direct replacement for the 2068 then?
+
+01:04:19.320 --> 01:04:20.320
+ No.
+
+01:04:20.320 --> 01:04:21.320
+ Is what you're saying?
+
+01:04:21.320 --> 01:04:22.320
+ No, no.
+
+01:04:22.320 --> 01:04:23.320
+ It's not for American one.
+
+01:04:23.320 --> 01:04:25.320
+ It's for the European one.
+
+01:04:25.320 --> 01:04:32.320
+ To make the European one will be probably for me the first step because I can salvage something or strip the board.
+
+01:04:33.320 --> 01:04:35.320
+ Uh, because I have a few machines.
+
+01:04:35.320 --> 01:04:39.320
+ So Claudius, I'm curious about your, your cartridge.
+
+01:04:39.320 --> 01:04:49.320
+ And do you, do you have any documentation about the 2068s or the TC 2068s joystick port, uh, cartridge port?
+
+01:04:49.320 --> 01:04:50.320
+ Uh, yes.
+
+01:04:50.320 --> 01:04:54.320
+ There is a schematic available on the one of the Polish website.
+
+01:04:54.320 --> 01:04:55.320
+ Okay.
+
+01:04:55.320 --> 01:04:56.320
+ It's unfortunately scammed one.
+
+01:04:56.320 --> 01:04:57.320
+ Okay.
+
+01:04:57.320 --> 01:04:58.320
+ With a few markups.
+
+01:04:58.320 --> 01:05:00.320
+ If I can share the screen.
+
+01:05:00.320 --> 01:05:06.320
+ Let's make, if I show you the kind of the documentation, what we are dealing with in the Europe.
+
+01:05:06.320 --> 01:05:09.320
+ So you'd be a bit surprised.
+
+01:05:09.320 --> 01:05:28.320
+ Well, the reason I asked is I know that, um, I think Stuart bought, um, TC 2068, uh, Spectrum cartridges and shaved off the top because there's a physical, a physical, uh, size difference.
+
+01:05:28.320 --> 01:05:30.320
+ And sold those.
+
+01:05:30.320 --> 01:05:34.320
+ And they, they worked apparently for us.
+
+01:05:34.320 --> 01:05:40.320
+ I don't think he made any changes to the, to the, you know, what the connector or anything.
+
+01:05:40.320 --> 01:05:45.320
+ Uh, no, the, the, the, the, the small differences is, is more, uh, higher.
+
+01:05:45.320 --> 01:05:48.320
+ The, the cartridge for the Portuguese version.
+
+01:05:48.320 --> 01:05:54.320
+ Uh, I don't remember if the IO or Q or one of the signal was removed.
+
+01:05:54.320 --> 01:06:01.320
+ Oh, uh, because I'd use the chip select ROM to replace the, the ROM replacement.
+
+01:06:01.320 --> 01:06:02.320
+ Okay.
+
+01:06:02.320 --> 01:06:03.320
+ I don't know.
+
+01:06:03.320 --> 01:06:05.320
+ One of the, the similar different.
+
+01:06:05.320 --> 01:06:09.320
+ I will show you the, if the computer allows me.
+
+01:06:09.320 --> 01:06:12.320
+ I don't know if you can see my screen now.
+
+01:06:12.320 --> 01:06:13.320
+ Yes.
+
+01:06:13.320 --> 01:06:14.320
+ Yes.
+
+01:06:14.320 --> 01:06:16.320
+ I, we see your screen.
+
+01:06:16.320 --> 01:06:25.320
+ So that one is, uh, uh, schematic diagram for the Timex computer 2068, the Portuguese one.
+
+01:06:25.320 --> 01:06:33.320
+ Claudius, we're seeing your file, uh, finder, not, um, not an actual file.
+
+01:06:33.320 --> 01:06:38.320
+ Oh, well, why it's not showing it's on the correct screen.
+
+01:06:38.320 --> 01:06:41.320
+ Did you show your desktop?
+
+01:06:41.320 --> 01:06:43.320
+ Which one is showing?
+
+01:06:43.320 --> 01:06:44.320
+ Can you share?
+
+01:06:44.320 --> 01:06:46.320
+ Does not happen in the Timex machine.
+
+01:06:46.320 --> 01:06:47.320
+ There we go.
+
+01:06:47.320 --> 01:06:48.320
+ Now we got a schematic.
+
+01:06:48.320 --> 01:06:51.320
+ So you have the, uh, spectrum bus, what they call it in the Timex machine.
+
+01:06:51.320 --> 01:07:08.320
+ So effectively, whatever you have on the middle section, except two, uh, two connectors on the
+
+01:07:08.320 --> 01:07:09.320
+ side.
+
+01:07:09.320 --> 01:07:14.320
+ And as well, the free connectors on the back, six connectors on the back, the middle is compatible
+
+01:07:14.320 --> 01:07:16.320
+ with the ZX spectrum.
+
+01:07:16.320 --> 01:07:23.320
+ So anything what was related and specific for Timex were thrown away like X-ROM and, uh, uh,
+
+01:07:23.320 --> 01:07:25.320
+ bank enabled signal on the side.
+
+01:07:25.320 --> 01:07:31.320
+ And as well, the RGB's bright and the C-Sync is on the other side.
+
+01:07:31.320 --> 01:07:32.320
+ Mm-hmm.
+
+01:07:32.320 --> 01:07:36.320
+ This one is what you have.
+
+01:07:36.320 --> 01:07:37.320
+ The difference is definitely.
+
+01:07:37.320 --> 01:07:42.320
+ It's that, uh, rom, uh, CS and mem this, what you don't have.
+
+01:07:42.320 --> 01:07:43.320
+ Nope.
+
+01:07:43.320 --> 01:07:44.320
+ That's right.
+
+01:07:44.320 --> 01:07:49.320
+ And there is something else in the other position.
+
+01:07:49.320 --> 01:07:52.320
+ I don't remember now, but I went through this.
+
+01:07:52.320 --> 01:07:53.320
+ Uh, that one is as well.
+
+01:07:53.320 --> 01:07:55.320
+ The schematic with my markup.
+
+01:07:55.320 --> 01:08:02.320
+ So you can see when I did some, uh, trace checking, as you can say, it's the quality,
+
+01:08:02.320 --> 01:08:03.320
+ what we typically having.
+
+01:08:03.320 --> 01:08:04.320
+ Yeah.
+
+01:08:04.320 --> 01:08:05.320
+ Yeah.
+
+01:08:05.320 --> 01:08:08.320
+ That one is brilliant, but I show you the other one.
+
+01:08:08.320 --> 01:08:13.320
+ Uh, when we really struggle to have anything visible.
+
+01:08:13.320 --> 01:08:14.320
+ Hmm.
+
+01:08:14.320 --> 01:08:23.320
+ That one is a Timex, the Timex computer 2048, the scan of the original documentation.
+
+01:08:23.320 --> 01:08:24.320
+ Hmm.
+
+01:08:24.320 --> 01:08:32.320
+ Um, Claudius, I have a question, uh, regarding the machine selling in, in, in Europe.
+
+01:08:32.320 --> 01:08:42.320
+ Um, one of the models I have, uh, inside a new chip is a 8255.
+
+01:08:42.320 --> 01:08:45.320
+ Uh, uh, uh, maybe I use a Centronic port.
+
+01:08:45.320 --> 01:08:50.320
+ Uh, I don't know if it was in Poland or in what country.
+
+01:08:50.320 --> 01:08:55.320
+ Remove one joystick port, uh, not a parallel port there.
+
+01:08:55.320 --> 01:08:56.320
+ Uh, yes.
+
+01:08:56.320 --> 01:08:57.320
+ Uh, yes.
+
+01:08:57.320 --> 01:08:59.320
+ Uh, it was machine what effectively shared.
+
+01:08:59.320 --> 01:09:02.320
+ Uh, it was Polish, a joint venture company.
+
+01:09:02.320 --> 01:09:05.320
+ The end of the eighties, beginning of nineties.
+
+01:09:05.320 --> 01:09:08.320
+ Uh, uh, uh, was called Unipol Brit.
+
+01:09:08.320 --> 01:09:11.320
+ So it was United States, Poland and Britain.
+
+01:09:11.320 --> 01:09:13.320
+ Uh, it was the joint venture company.
+
+01:09:13.320 --> 01:09:18.320
+ They bought the numbers of the PCBs and the cases from Timex Portugal.
+
+01:09:18.320 --> 01:09:22.320
+ In the exchange, we trade the monitors for the Timex.
+
+01:09:22.320 --> 01:09:31.320
+ Uh, and those machines used to have the removed, uh, one, uh, port on the right-hand side.
+
+01:09:31.320 --> 01:09:41.320
+ And they installed, uh, the, as you said, the kind of the Centronic sports, the equivalent using the 8255, uh, chip.
+
+01:09:41.320 --> 01:09:42.320
+ Yeah.
+
+01:09:42.320 --> 01:09:44.320
+ And it was quite nasty board, uh, underneath.
+
+01:09:44.320 --> 01:09:45.320
+ I have this machine.
+
+01:09:45.320 --> 01:09:46.320
+ Oh, okay.
+
+01:09:46.320 --> 01:09:47.320
+ Right.
+
+01:09:47.320 --> 01:09:51.320
+ The question is the following because I never resolved at this point.
+
+01:09:51.320 --> 01:10:00.320
+ Uh, the handle of this port are integrated on the operating system or just only use as a program.
+
+01:10:01.320 --> 01:10:03.320
+ Unipol Brit machine.
+
+01:10:03.320 --> 01:10:06.320
+ We've got modified ROM.
+
+01:10:06.320 --> 01:10:08.320
+ Oh, okay.
+
+01:10:08.320 --> 01:10:10.320
+ Uh, I not sure.
+
+01:10:10.320 --> 01:10:13.320
+ Not sure if I have a manual for those.
+
+01:10:13.320 --> 01:10:16.320
+ Uh, however, documentation is not available.
+
+01:10:16.320 --> 01:10:21.320
+ So we did a number of the things, uh, in the Polish forum.
+
+01:10:21.320 --> 01:10:27.320
+ Uh, recently, even we recreated the schematic of the Timex FDD 3000.
+
+01:10:27.320 --> 01:10:31.320
+ The large, uh, large board when you have two Motorola chip.
+
+01:10:31.320 --> 01:10:34.320
+ The case as well from the stance, we draw it completely.
+
+01:10:34.320 --> 01:10:36.320
+ Uh, so.
+
+01:10:36.320 --> 01:10:37.320
+ Okay.
+
+01:10:37.320 --> 01:10:38.320
+ Okay.
+
+01:10:38.320 --> 01:10:40.320
+ The interface for the FDD.
+
+01:10:40.320 --> 01:10:41.320
+ Use the Motorola chip.
+
+01:10:41.320 --> 01:10:43.320
+ I was created in Poland.
+
+01:10:43.320 --> 01:10:44.320
+ No, no, no, no.
+
+01:10:44.320 --> 01:10:46.320
+ It was created by in Timex.
+
+01:10:46.320 --> 01:10:51.320
+ However, we redraw the schematics because there is no documentation available.
+
+01:10:51.320 --> 01:10:54.320
+ To be honest, uh, whatever Timex did.
+
+01:10:54.320 --> 01:11:00.320
+ There was a deal between the Portuguese government and the British government.
+
+01:11:00.320 --> 01:11:02.320
+ Uh, that.
+
+01:11:02.320 --> 01:11:07.320
+ Uh, that it was in the time when the Alan Sugar bought Sinclair.
+
+01:11:07.320 --> 01:11:15.320
+ Effectively, all the assets from R and the Timex Portugal went to Sinclair's and the Timex
+
+01:11:15.320 --> 01:11:20.320
+ stop making the boards and as well, all the computers, even for the Sinclair and themselves.
+
+01:11:20.320 --> 01:11:24.320
+ It was about 1987, 1988.
+
+01:11:24.320 --> 01:11:27.320
+ There was a government level done deal.
+
+01:11:27.320 --> 01:11:30.320
+ And after those, all the factories were shut down.
+
+01:11:30.320 --> 01:11:34.320
+ All the documentations were, were hand over to Sinclair.
+
+01:11:34.320 --> 01:11:43.320
+ And these days the, we don't know if it was scanned or digital, uh, digitalized anyway, and probably
+
+01:11:43.320 --> 01:11:44.320
+ in the, in the, some archives.
+
+01:11:44.320 --> 01:11:50.320
+ So whatever we have, we have from the different people, what can find in the lofts.
+
+01:11:50.320 --> 01:11:57.320
+ And that reminds mainly the Timex, uh, R and D department, probably this person.
+
+01:11:57.320 --> 01:12:02.320
+ So quite mature age or possibly they are not available anymore.
+
+01:12:02.320 --> 01:12:04.320
+ Even the contacts with them.
+
+01:12:04.320 --> 01:12:05.320
+ Claudius.
+
+01:12:05.320 --> 01:12:07.320
+ I want to thank you.
+
+01:12:07.320 --> 01:12:09.320
+ Gustavo, hang on just a sec.
+
+01:12:09.320 --> 01:12:14.320
+ Um, so Claudius, thank you so much for joining us and talking about your project.
+
+01:12:14.320 --> 01:12:16.320
+ It sounds like we should have another meeting.
+
+01:12:16.320 --> 01:12:21.320
+ We should have you back another time to talk about the Unipoll.
+
+01:12:21.320 --> 01:12:25.320
+ Brett, um, Ryan wants to know if there's a website for your project.
+
+01:12:25.320 --> 01:12:31.320
+ So can you drop the URL for your GitHub in the chat for everybody?
+
+01:12:31.320 --> 01:12:34.320
+ And we'll, that'll get preserved on the meeting notes.
+
+01:12:34.320 --> 01:12:40.320
+ I want to make sure that we have time for other folks to talk about their projects.
+
+01:12:40.320 --> 01:12:45.320
+ I'm particularly curious because we haven't heard from Jeff in a long time about his project.
+
+01:12:45.320 --> 01:12:50.320
+ Um, both the Jeff's actually.
+
+01:12:50.320 --> 01:12:51.320
+ Okay.
+
+01:12:51.320 --> 01:12:52.320
+ Thank you.
+
+01:12:52.320 --> 01:12:54.320
+ Thank you for all the responses.
+
+01:12:54.320 --> 01:12:55.320
+ Hey, Jeff Burrell.
+
+01:12:55.320 --> 01:12:56.320
+ Can I put you on the spot?
+
+01:12:56.320 --> 01:12:57.320
+ Um, sure.
+
+01:12:57.320 --> 01:13:04.320
+ Well, you, I mean, you've got that, that 2060 behind you with that fascinating looking circuit board.
+
+01:13:04.320 --> 01:13:05.320
+ At least tell us.
+
+01:13:05.320 --> 01:13:07.320
+ Um, I've been working away at it as time allows.
+
+01:13:07.320 --> 01:13:23.320
+ Um, I got sidetracked on, um, uh, writing a Python program to convert, um, to convert, uh, tap files to an audio format that I can spool out and load into my 2068.
+
+01:13:23.320 --> 01:13:39.320
+ So as soon as I get, I, it got to be a real pain trying to transfer software between my PC and my 2068.
+
+01:13:39.320 --> 01:13:44.320
+ So I just decided to bite the bullet and write a utility for that.
+
+01:13:44.320 --> 01:13:50.320
+ And so how are you planning on playing those audio files into the 2068?
+
+01:13:50.320 --> 01:13:57.320
+ Um, they go out of, I bought a, uh, a small USB, um, audio device.
+
+01:13:57.320 --> 01:14:03.320
+ So I have that plugged into my hub and it, um, I'm right now I'm using audacity to just spool it out.
+
+01:14:03.320 --> 01:14:04.320
+ Okay.
+
+01:14:04.320 --> 01:14:15.320
+ I needed, I needed to get a audio amplifier, um, as I forget who mentioned it, but the output of most PCs just doesn't give you enough oomph.
+
+01:14:15.320 --> 01:14:16.320
+ So.
+
+01:14:16.320 --> 01:14:17.320
+ Mm-hmm.
+
+01:14:17.320 --> 01:14:18.320
+ Very cool.
+
+01:14:18.320 --> 01:14:19.320
+ Very cool.
+
+01:14:19.320 --> 01:14:25.320
+ And, you know, just for the sake of, of, of catching everybody else up, who's not seen prior meetings.
+
+01:14:25.320 --> 01:14:29.320
+ Can you tell us the bigger picture of what you're doing?
+
+01:14:29.320 --> 01:14:30.320
+ Oh, yeah.
+
+01:14:30.320 --> 01:14:34.320
+ Uh, I'm designing an FPGA that, uh, will do two things.
+
+01:14:34.320 --> 01:14:40.320
+ First thing is it will, um, provide better quality, uh, video for the 2068.
+
+01:14:40.320 --> 01:14:41.320
+ That part is working.
+
+01:14:41.320 --> 01:14:42.320
+ It's locked down.
+
+01:14:42.320 --> 01:14:43.320
+ It's done.
+
+01:14:43.320 --> 01:14:48.320
+ So right now it has the standard 26, all the standard 2068 modes.
+
+01:14:49.320 --> 01:14:51.320
+ It has ULA plus capability.
+
+01:14:52.320 --> 01:14:58.320
+ I've also included a, um, um, a knockoff of Grant Searle's terminal program.
+
+01:14:58.320 --> 01:15:01.320
+ So that there's an 80 column, uh, display.
+
+01:15:01.320 --> 01:15:05.320
+ So, uh, when it comes time to do CPM, that'll be there.
+
+01:15:05.320 --> 01:15:12.320
+ And there's also, um, uh, VDP 99, 18 core in there that just, that, uh, I know works.
+
+01:15:12.320 --> 01:15:15.320
+ Um, and, uh, it's just sort of sitting around.
+
+01:15:15.320 --> 01:15:20.320
+ Then there's also an interface to a Raspberry Pi Pico.
+
+01:15:20.320 --> 01:15:24.320
+ And I've been working on the software so that it can download.
+
+01:15:24.320 --> 01:15:29.320
+ Um, it can download software from your PC via a USB serial port.
+
+01:15:29.320 --> 01:15:41.320
+ And there's also a port, uh, available for connection to a, uh, SD card to allow you to, um, load programs from the SD card as well.
+
+01:15:41.320 --> 01:15:42.320
+ Wow.
+
+01:15:42.320 --> 01:15:43.320
+ Wow.
+
+01:15:43.320 --> 01:15:46.320
+ And, and you'll have that ready next week.
+
+01:15:46.320 --> 01:15:47.320
+ Yeah.
+
+01:15:50.320 --> 01:16:05.320
+ I'm just wondering if there's, if there's any, uh, reason to, uh, just go ahead and release the video upgrades to the 2068 and, uh, essentially leave all this file stuff for, uh, when it gets done.
+
+01:16:05.320 --> 01:16:15.320
+ Um, well, you know, speaking for the people who have, you know, asked for such things for a long time, I would say yes.
+
+01:16:15.320 --> 01:16:26.320
+ Um, there's a lot of folks who, you know, really just want that better video and they're really, you know, everybody's frustrated by the, by the poor video quality of the, the 2068.
+
+01:16:26.320 --> 01:16:27.320
+ Okay.
+
+01:16:27.320 --> 01:16:35.320
+ I mean, that's, that's something I could, I could put on its own printed circuit board and, and release as a, uh, uh, as an option.
+
+01:16:35.320 --> 01:16:36.320
+ I think folks would love that.
+
+01:16:36.320 --> 01:16:37.320
+ I absolutely love that.
+
+01:16:37.320 --> 01:16:38.320
+ Hey, Adam.
+
+01:16:38.320 --> 01:16:39.320
+ Yeah.
+
+01:16:39.320 --> 01:16:40.320
+ How's it going?
+
+01:16:40.320 --> 01:16:42.320
+ Uh, Jeff, so I have a question for you.
+
+01:16:42.320 --> 01:16:49.320
+ So, uh, are you going to plan to, uh, support dot P files like the back bit cart does because the back bit cart just loads from dot P files.
+
+01:16:49.320 --> 01:16:50.320
+ So they, excuse me.
+
+01:16:50.320 --> 01:16:51.320
+ Oh, excuse me.
+
+01:16:51.320 --> 01:16:56.320
+ So they load basically instantly rather than having to deal with, uh, dot tap files or TZX.
+
+01:16:56.320 --> 01:17:09.320
+ Well, the, uh, dot, uh, well, I'd, I'd use dot tap files because, um, frankly, uh, for either the PC or the Raspberry Pi, you know, dealing with those is trivial.
+
+01:17:09.320 --> 01:17:12.320
+ It's, it's almost as fast as using any native format.
+
+01:17:12.320 --> 01:17:14.320
+ I'd have to look at the dot P files.
+
+01:17:14.320 --> 01:17:15.320
+ That would be an option.
+
+01:17:15.320 --> 01:17:19.320
+ Do you really use dot P for the 26, eight.
+
+01:17:19.320 --> 01:17:22.320
+ I thought these are primarily for the 81.
+
+01:17:22.320 --> 01:17:23.320
+ That's what I thought too.
+
+01:17:23.320 --> 01:17:24.320
+ Oh, you know, excuse me.
+
+01:17:24.320 --> 01:17:29.320
+ I've been using that 1000 for the last couple of days and well, sorry, it is that it is.
+
+01:17:29.320 --> 01:17:30.320
+ Yeah.
+
+01:17:30.320 --> 01:17:31.320
+ You're right.
+
+01:17:31.320 --> 01:17:32.320
+ And, and Jeff's upgrade.
+
+01:17:32.320 --> 01:17:33.320
+ Yeah.
+
+01:17:33.320 --> 01:17:36.320
+ The next step he'll make is it, it'll come make it available for the, for the 1000.
+
+01:17:36.320 --> 01:17:37.320
+ Right.
+
+01:17:37.320 --> 01:17:38.320
+ Jeff.
+
+01:17:38.320 --> 01:17:39.320
+ What the video.
+
+01:17:39.320 --> 01:17:40.320
+ Yeah.
+
+01:17:40.320 --> 01:17:48.320
+ Um, that's the thing is that the board is, the board is basically standalone.
+
+01:17:48.320 --> 01:17:50.320
+ It, it snoops the bus.
+
+01:17:50.320 --> 01:17:58.320
+ Um, and so it's possible that the 2060 or that the 1000 could get upgraded video.
+
+01:17:58.320 --> 01:17:59.320
+ Yeah.
+
+01:17:59.320 --> 01:18:08.320
+ Well, you mentioned that you have the, the TI 99, 18, um, core or whatever in there.
+
+01:18:08.320 --> 01:18:18.320
+ And that reminds me that, um, John Oliver and Fred knack Bauer, uh, designed an expansion for the 1000.
+
+01:18:18.320 --> 01:18:20.320
+ It was a two board, uh, thing.
+
+01:18:20.320 --> 01:18:26.320
+ Um, one board that had the 99, 18 and the other one, I think had some, um, some EPROMs on it.
+
+01:18:26.320 --> 01:18:32.320
+ Um, to let the, the 1000 use the 99, 18 natively.
+
+01:18:32.320 --> 01:18:44.320
+ And so like part of the, what they did was rewrite the, the 1000s EPROM to talk to the 99, 18, just for the video portion, which sped stuff up too.
+
+01:18:44.320 --> 01:18:48.320
+ Because, you know, the ZA, ZA is no longer generating video.
+
+01:18:48.320 --> 01:18:49.320
+ Uh, yeah.
+
+01:18:49.320 --> 01:19:07.320
+ I wouldn't want to promise anything except to say, well, no, except to say that since the 2068 bus is a superset of the 1000 bus, um, it would just require a little bit of modification to the video, uh, interface from the bus to deal with that.
+
+01:19:07.320 --> 01:19:08.320
+ Yeah.
+
+01:19:08.320 --> 01:19:09.320
+ Yeah.
+
+01:19:09.320 --> 01:19:10.320
+ Very cool.
+
+01:19:10.320 --> 01:19:11.320
+ Cool.
+
+01:19:11.320 --> 01:19:12.320
+ Thank you, Jeff.
+
+01:19:12.320 --> 01:19:19.320
+ I decided to put something other than the back end of my sunroom up.
+
+01:19:19.320 --> 01:19:24.320
+ Well, and, and Keith, Keith has his, uh, his 2068 for his background.
+
+01:19:24.320 --> 01:19:31.320
+ Um, with his, you know, his little auric keyboard and his and deck, uh, and deck disc drives.
+
+01:19:31.320 --> 01:19:37.320
+ Uh, actually, while I'm, while I'm sitting here, everybody's been talking about a replacement board for the 2068.
+
+01:19:37.320 --> 01:19:43.320
+ The really big issue there is the 3.3 volt, um, buses for FPGAs.
+
+01:19:43.320 --> 01:19:58.320
+ And so, you know, the real question there is that for the 2068, um, it wouldn't be hard to put the necessary bus buffers, um, on the output to allow five volt operation.
+
+01:19:58.320 --> 01:20:13.320
+ The real issue there is that there are some subtleties in dealing with, um, dealing with, uh, things like bus request and bus grant for the, the Z80 that makes that a little bit tricky to do.
+
+01:20:13.320 --> 01:20:28.320
+ But then the question is, um, you know, what's the, what would be the, I hate to use the term market, but what would be the market for a replacement board for 2068?
+
+01:20:28.320 --> 01:20:36.320
+ Well, I don't think, I don't think there's a big market in the United States, right? For the Timex Sinclair 2068, but I think there's a market for it in Portugal.
+
+01:20:36.320 --> 01:20:41.320
+ I think they made a crap ton of Timex computer 2068.
+
+01:20:41.320 --> 01:20:44.320
+ So, um, hey, Claudius, you have your hand up.
+
+01:20:44.320 --> 01:20:53.320
+ Well, uh, bear in mind that these days we have a plenty of this FPGA implementations and emulators even.
+
+01:20:53.320 --> 01:21:02.320
+ However, I haven't not, I noticed that implementation, what they have of any Timex is not really the right one.
+
+01:21:02.320 --> 01:21:13.320
+ Even if the, uh, ZX Spectrum next, the implementation, what is there is effectively adding just the, um, additional graphic modes.
+
+01:21:13.320 --> 01:21:21.320
+ They forget completely about MMU, different ports, what are used, even the differences with the generation of the interrupt.
+
+01:21:21.320 --> 01:21:22.320
+ Yep.
+
+01:21:23.320 --> 01:21:27.320
+ As a next owner, I'm not, I'm not happy about that, but that's okay.
+
+01:21:27.320 --> 01:21:34.320
+ So, yes, there is a niche, but like the recreating a board, what we discussed in my presentation.
+
+01:21:34.320 --> 01:21:42.320
+ Effectively, it's a cost because to be honest, I made four different boards before I was happy with the design.
+
+01:21:42.320 --> 01:21:48.320
+ Even if you make them in China, you need to have a deep pocket.
+
+01:21:48.320 --> 01:21:49.320
+ Mm-hmm.
+
+01:21:49.320 --> 01:21:58.320
+ Of course, if someone is, will be like, they can offset some money because we've got a running business of, with electronics and doing the spare time, brilliant.
+
+01:21:58.320 --> 01:22:00.320
+ But for example, I can't afford this.
+
+01:22:00.320 --> 01:22:10.320
+ Even if I would like to do so, I can draw the board, but really spending another $100 on the board, what will go to the skip in a week?
+
+01:22:10.320 --> 01:22:11.320
+ Three times?
+
+01:22:11.320 --> 01:22:13.320
+ It's already $300 spent.
+
+01:22:13.320 --> 01:22:14.320
+ Yeah.
+
+01:22:14.320 --> 01:22:15.320
+ Yeah.
+
+01:22:15.320 --> 01:22:18.320
+ I've been there, done that, got a lot of t-shirts.
+
+01:22:18.320 --> 01:22:19.320
+ Uh-huh.
+
+01:22:19.320 --> 01:22:20.320
+ Hey, Ada.
+
+01:22:20.320 --> 01:22:25.320
+ You're gonna have to unmute, Ada.
+
+01:22:25.320 --> 01:22:34.320
+ Thank you.
+
+01:22:34.320 --> 01:22:35.320
+ I'm thinking about money.
+
+01:22:35.320 --> 01:22:49.320
+ Since there are still these old Timex-Sinclair crazy folks, can we create a fund to encourage all these developers?
+
+01:22:49.320 --> 01:22:52.320
+ And if they come up with a product, more power to them.
+
+01:22:52.320 --> 01:22:59.320
+ If they don't come up with the product, so we burned individually $100 here, $200 there.
+
+01:22:59.320 --> 01:23:07.320
+ But if we could create a fund, I think we could really encourage even the young people to develop stuff.
+
+01:23:11.320 --> 01:23:12.320
+ That's it.
+
+01:23:12.320 --> 01:23:13.320
+ Yeah.
+
+01:23:13.320 --> 01:23:14.320
+ Yeah.
+
+01:23:14.320 --> 01:23:21.320
+ Or, as you know, Claudia says, you know, fund it out of your very deep or not so deep pockets.
+
+01:23:21.320 --> 01:23:22.320
+ Yeah.
+
+01:23:22.320 --> 01:23:35.320
+ You know, the big thing, you know, as far as a board replacement is concerned for the 2068 is, you know, what's really bad on there that you can't replace.
+
+01:23:35.320 --> 01:23:36.320
+ Right?
+
+01:23:36.320 --> 01:23:38.320
+ Everything is through hole except for one part.
+
+01:23:38.320 --> 01:23:39.320
+ Right?
+
+01:23:39.320 --> 01:23:40.320
+ The SELD.
+
+01:23:40.320 --> 01:23:45.320
+ If the SELD is bad on the 2068 board, you're kind of screwed.
+
+01:23:45.320 --> 01:23:46.320
+ Right?
+
+01:23:46.320 --> 01:23:56.320
+ Although, with Claudius and this SELD replacement, it won't work in the American ones, but it probably should work in the Portugal ones.
+
+01:23:56.320 --> 01:23:57.320
+ Right?
+
+01:23:57.320 --> 01:23:59.320
+ So, they could replace it there.
+
+01:23:59.320 --> 01:24:04.320
+ So, developing a new board, yeah, I don't know.
+
+01:24:04.320 --> 01:24:10.320
+ I think it'd be better to just replace the SELD in an existing board, right?
+
+01:24:10.320 --> 01:24:17.320
+ Because everything else is pretty easily replaced, unless you pull traces when you desolder things.
+
+01:24:17.320 --> 01:24:19.320
+ Then that gets a little tough, but...
+
+01:24:19.320 --> 01:24:33.320
+ Yeah, the real problem is that trying to find 5-volt operational or 5-volt tolerant logic devices that have the necessary resources to do an SELD is just...
+
+01:24:33.320 --> 01:24:40.320
+ Well, I think it was Claudius mentioned they're like 50, 60 bucks a pop if you can get them.
+
+01:24:40.320 --> 01:24:41.320
+ Yeah.
+
+01:24:41.320 --> 01:24:42.320
+ Yeah.
+
+01:24:42.320 --> 01:24:43.320
+ Yes.
+
+01:24:43.320 --> 01:24:44.320
+ It's that one.
+
+01:24:44.320 --> 01:24:46.320
+ And Carl, it's not the issue...
+
+01:24:46.320 --> 01:24:48.320
+ I could clarify this.
+
+01:24:48.320 --> 01:24:55.320
+ SELD replacement was done by Mark for his Timex computer 2068, what was in the poor condition.
+
+01:24:55.320 --> 01:25:01.320
+ So, it's originated already in TC 2068.
+
+01:25:01.320 --> 01:25:02.320
+ Okay.
+
+01:25:02.320 --> 01:25:03.320
+ Right.
+
+01:25:03.320 --> 01:25:10.320
+ So, I've got all the features, and I haven't tested because all my machines are in the good condition.
+
+01:25:10.320 --> 01:25:16.320
+ However, I know I have a few pictures from Mark, one that he tested in his TC 2068.
+
+01:25:16.320 --> 01:25:17.320
+ Yeah.
+
+01:25:17.320 --> 01:25:19.320
+ And to be honest, I've got about...
+
+01:25:19.320 --> 01:25:21.320
+ You know, I've had...
+
+01:25:21.320 --> 01:25:28.320
+ You know, I used to work with, like I said, Art, that bought a bunch of Timexes from, you know, when they went out of business.
+
+01:25:28.320 --> 01:25:34.320
+ And actually, to see failed SCLDs, in my experience, has been as very, very low.
+
+01:25:34.320 --> 01:25:35.320
+ I'm sure they fail.
+
+01:25:35.320 --> 01:25:43.320
+ You know, I'm not saying they don't, but I've replaced RAM and, you know, other things on 2068.
+
+01:25:43.320 --> 01:25:45.320
+ I've never replaced your...
+
+01:25:45.320 --> 01:25:50.320
+ Had to not throw one away because the SLD was bad, in my personal experience.
+
+01:25:50.320 --> 01:25:51.320
+ So, you know, I don't...
+
+01:25:51.320 --> 01:25:53.320
+ I think the failure rate for those is pretty low.
+
+01:25:53.320 --> 01:25:54.320
+ Yeah.
+
+01:25:54.320 --> 01:26:03.320
+ But it's nice to see that somebody's made one at least for the European version or the Portugal version.
+
+01:26:03.320 --> 01:26:07.320
+ It'd be nice for the, you know, to make one for the American version.
+
+01:26:07.320 --> 01:26:12.320
+ But of course, you know, the market there's probably even smaller.
+
+01:26:12.320 --> 01:26:13.320
+ Great.
+
+01:26:13.320 --> 01:26:15.320
+ Hey, we have about 30 minutes left.
+
+01:26:15.320 --> 01:26:23.320
+ Does anybody else want to, you know, jump in and catch us up on what you've been doing or talk about something that you've been doing?
+
+01:26:23.320 --> 01:26:25.320
+ I would like to hear from the new person from Canada.
+
+01:26:25.320 --> 01:26:28.320
+ Maybe he can tell us a little bit about himself.
+
+01:26:28.320 --> 01:26:29.320
+ Oh, he left.
+
+01:26:29.320 --> 01:26:30.320
+ Oh, did he?
+
+01:26:30.320 --> 01:26:31.320
+ Oh.
+
+01:26:31.320 --> 01:26:32.320
+ Yeah, yeah.
+
+01:26:32.320 --> 01:26:33.320
+ I hope he comes back.
+
+01:26:33.320 --> 01:26:34.320
+ Okay.
+
+01:26:34.320 --> 01:26:35.320
+ Maybe he saw us and that's why he left.
+
+01:26:35.320 --> 01:26:36.320
+ He's like, ah, the Adam guy.
+
+01:26:36.320 --> 01:26:37.320
+ Exactly.
+
+01:26:37.320 --> 01:26:38.320
+ Here it is.
+
+01:26:38.320 --> 01:26:39.320
+ He's like, that's enough of that.
+
+01:26:39.320 --> 01:26:47.320
+ Jeff, K, have you made much progress on your...
+
+01:26:47.320 --> 01:26:48.320
+ No.
+
+01:26:48.320 --> 01:26:54.320
+ Well, like the other Jeff B was talking about being there and like spending money and getting the t-shirt.
+
+01:26:54.320 --> 01:26:58.320
+ All I pretty much have to show is I bought a t-shirt, which I appreciate you doing the design.
+
+01:26:58.320 --> 01:27:05.320
+ But no, I mean, I'm still piddling away, but I haven't really asked any questions on the group because I haven't really done anything.
+
+01:27:05.320 --> 01:27:18.320
+ So that's why I appreciate the Albuquerque group to be an inspiration that, yes, there are people that get together in person, get that commodity going, you know, and just kind of do projects.
+
+01:27:18.320 --> 01:27:20.320
+ So, no, I appreciate that.
+
+01:27:20.320 --> 01:27:26.320
+ It should give me an incentive to do my stuff, but the last month or so I have not done anything of note.
+
+01:27:26.320 --> 01:27:27.320
+ I hear you.
+
+01:27:27.320 --> 01:27:41.320
+ And speaking of the Albuquerque group, perhaps the president of the group could catch us up on his learning the 1000 or ZX81.
+
+01:27:41.320 --> 01:27:43.320
+ Who's the president of the group?
+
+01:27:43.320 --> 01:27:44.320
+ That's you.
+
+01:27:44.320 --> 01:27:45.320
+ Oh, shit.
+
+01:27:45.320 --> 01:27:51.320
+ Well, I've been messing around with the 1000.
+
+01:27:51.320 --> 01:27:52.320
+ Yesterday I got in the mail.
+
+01:27:52.320 --> 01:27:53.320
+ It was kind of funny.
+
+01:27:53.320 --> 01:27:59.320
+ Ryan sent me a text message and I was walking back from the mailbox and I had just gotten the converter for the Backbit cart.
+
+01:27:59.320 --> 01:28:05.320
+ And I had some company come over yesterday, so I didn't really get to play with it other than trying it out.
+
+01:28:05.320 --> 01:28:11.320
+ So this morning I did try it and it works, obviously.
+
+01:28:11.320 --> 01:28:22.320
+ I've also been messing around with a really generically called emulator called the ZX81 app, which is really a weird name since it's got app in its title.
+
+01:28:22.320 --> 01:28:29.320
+ But that was pointed out to me by Ryan and I've been messing around with it on my iPad and it can't load software.
+
+01:28:29.320 --> 01:28:37.320
+ So it comes with just some free software that's freely available and I think is either PD or they've got the rights to it or whatever.
+
+01:28:37.320 --> 01:28:40.320
+ But I've been playing a game and they're called Alien Mind.
+
+01:28:40.320 --> 01:28:44.320
+ And I thought the ZX81 emulation was really good on the iPad.
+
+01:28:44.320 --> 01:28:51.320
+ But when I loaded the same game up on my 1000, my 1000 is over there, it plays quite a bit slower.
+
+01:28:51.320 --> 01:28:57.320
+ So I'm not sure if I'm using a different version of the software or what's going on there.
+
+01:28:57.320 --> 01:28:59.320
+ But it's been really helpful.
+
+01:28:59.320 --> 01:29:00.320
+ Carl has been doing all this work for us.
+
+01:29:00.320 --> 01:29:04.320
+ Ryan gave me this TS1000, which can take back any time.
+
+01:29:04.320 --> 01:29:12.320
+ So it's really nice to be able to have three people in the same room chatting and kind of understanding one another and nerding out, as my wife says.
+
+01:29:12.320 --> 01:29:14.320
+ She's like, you guys still nerding out?
+
+01:29:14.320 --> 01:29:16.320
+ I'm like, yeah.
+
+01:29:16.320 --> 01:29:18.320
+ Yeah, but it's fun.
+
+01:29:18.320 --> 01:29:19.320
+ It's great.
+
+01:29:19.320 --> 01:29:21.320
+ What do you guys think, Carl and Ryan?
+
+01:29:21.320 --> 01:29:26.320
+ Well, you know, like I said, I'm the hardware guy, right?
+
+01:29:26.320 --> 01:29:36.320
+ So I'm just, I'm the one that's doing all these modernizations of the, you know, the Timex 1000 and Ryan ZX81.
+
+01:29:36.320 --> 01:29:45.320
+ So kind of, you know, a lot of you probably read the posts, but you know, basically, you know, changing the linear regulator out for switching one, right?
+
+01:29:45.320 --> 01:29:57.320
+ So that helps get rid of the heat sink and some heat issues, putting a heat sink on the ULAs, right, which is probably going to not really help.
+
+01:29:57.320 --> 01:30:01.320
+ I've read stuff that says, you know, putting heat sink on it doesn't really matter.
+
+01:30:01.320 --> 01:30:05.320
+ It's going to, it's going to die sometime anyway, but hey, it can't hurt, right?
+
+01:30:05.320 --> 01:30:07.320
+ So we put heat sinks on the ULA.
+
+01:30:07.320 --> 01:30:22.320
+ We put, you know, Stuart sent me like a care package that has, he had a lot of parts in it, but the main thing was some of the composite mods that, you know, the ZX8-CCB.
+
+01:30:22.320 --> 01:30:34.320
+ And I initially, when we put it into atoms and adjusted the little bitty pots on there, we got it working really well.
+
+01:30:34.320 --> 01:30:40.320
+ And then we put it together and loaded 3D Monster Maze and it looked like it was tearing.
+
+01:30:40.320 --> 01:30:42.320
+ It was, it was pretty crappy video.
+
+01:30:42.320 --> 01:30:45.320
+ So I don't know what, what happened there with that.
+
+01:30:45.320 --> 01:30:51.320
+ But being that I put the board inside the modulator case, well, you can't adjust it anymore.
+
+01:30:51.320 --> 01:30:53.320
+ You have to take it apart.
+
+01:30:53.320 --> 01:30:57.320
+ Well, also Carl, remember it changed, it worked with some games and not others.
+
+01:30:57.320 --> 01:31:01.320
+ Like it would tear depending on whatever game was being used.
+
+01:31:01.320 --> 01:31:02.320
+ Right, right.
+
+01:31:02.320 --> 01:31:03.320
+ Yeah.
+
+01:31:03.320 --> 01:31:05.320
+ And I think it's really good boils down to the pixel clock.
+
+01:31:05.320 --> 01:31:13.320
+ I mean, if you look at the schematic for that thing, it's kind of a unique way that it's doing its, you know, video conversion.
+
+01:31:13.320 --> 01:31:19.320
+ But in any case, what I ended up doing is relocating that board.
+
+01:31:19.320 --> 01:31:31.320
+ I took the channel 2, 3 switch out, right, of the board and I lined up the pots so that you could actually get to them through that channel 2, 3 switch cutout.
+
+01:31:31.320 --> 01:31:32.320
+ Right.
+
+01:31:32.320 --> 01:31:39.320
+ So that way you didn't have to take it apart and you could still adjust it for, you know, different monitors or if you ever needed to adjust it, you could.
+
+01:31:39.320 --> 01:31:40.320
+ Right.
+
+01:31:40.320 --> 01:31:41.320
+ So, and I didn't want to.
+
+01:31:41.320 --> 01:31:46.320
+ Well, I was originally going to put it like under the keyboard and drill a couple of holes so that you could get access to it.
+
+01:31:46.320 --> 01:31:47.320
+ But I mean, why not?
+
+01:31:47.320 --> 01:31:51.320
+ I mean, the hole's already cut in the case that we don't have to modify it anymore.
+
+01:31:51.320 --> 01:32:04.320
+ And the other thing is, I think tomorrow I'm actually getting some boards for, if you ever go to, I think it's zx.zig.net, zx.zig.
+
+01:32:04.320 --> 01:32:09.320
+ And he has a, he put out a great video on the ZX81 video conditioning.
+
+01:32:09.320 --> 01:32:10.320
+ That's what it's called.
+
+01:32:10.320 --> 01:32:15.320
+ And he goes through with the oscilloscope and shows what the signal looks like without the back porch.
+
+01:32:15.320 --> 01:32:21.320
+ He developed a little circuit that uses the 555 timer, right, to create the back porch.
+
+01:32:21.320 --> 01:32:26.320
+ Somebody, you know, made a KCAD, you know, Gerber's and everything.
+
+01:32:26.320 --> 01:32:30.320
+ So I just ordered them from JLCPCB, which was kind of talking about that earlier.
+
+01:32:30.320 --> 01:32:33.320
+ But anyway, they come tomorrow and I've already got the parts for it.
+
+01:32:33.320 --> 01:32:36.320
+ So I'll throw, you know, one or two of those together.
+
+01:32:36.320 --> 01:32:40.320
+ I've got Ryan's third 1000.
+
+01:32:40.320 --> 01:32:50.320
+ And so I plan on putting it in that in addition to using the ZX8 CCB.
+
+01:32:50.320 --> 01:32:57.320
+ So I can kind of get an idea of, you know, how both work in the same machine.
+
+01:32:57.320 --> 01:33:00.320
+ I'm not sure what Claudius has shown there.
+
+01:33:00.320 --> 01:33:05.320
+ It looks like he's got a 2068 with the CLPD in there.
+
+01:33:05.320 --> 01:33:09.320
+ I think he was showing a power thing, Claudius.
+
+01:33:09.320 --> 01:33:13.320
+ Yeah, it looked like a power supply, the switching power supply.
+
+01:33:13.320 --> 01:33:14.320
+ Replacement.
+
+01:33:14.320 --> 01:33:25.320
+ So, Carl, you are using the, especially you have American ZX81 and TS1000.
+
+01:33:25.320 --> 01:33:30.320
+ They used to use the ULA, which have got already the back porch.
+
+01:33:30.320 --> 01:33:35.320
+ Because there were the addition to C210.
+
+01:33:35.320 --> 01:33:38.320
+ So you don't need any special conditioning.
+
+01:33:38.320 --> 01:33:44.320
+ And as well, the ULA, that one generated already the 60 frames.
+
+01:33:44.320 --> 01:33:49.320
+ If you remove the one of the resistors at 30, you will have a 50 Hertz frame.
+
+01:33:49.320 --> 01:33:52.320
+ So it will speed up about 30% of the machine quite easily.
+
+01:33:52.320 --> 01:33:53.320
+ Right, right.
+
+01:33:53.320 --> 01:33:58.320
+ So to make the component video out, you just need a transistor buffer.
+
+01:33:58.320 --> 01:34:02.320
+ You don't need any special feature like that one.
+
+01:34:02.320 --> 01:34:05.320
+ What is this NE555 conditioner?
+
+01:34:05.320 --> 01:34:07.320
+ What is for ZX81?
+
+01:34:07.320 --> 01:34:10.320
+ What can be fitted inside the modulator case?
+
+01:34:10.320 --> 01:34:13.320
+ It's exactly the size for the modulator.
+
+01:34:13.320 --> 01:34:14.320
+ I don't know.
+
+01:34:14.320 --> 01:34:15.320
+ Right.
+
+01:34:15.320 --> 01:34:26.320
+ So you need to, I did a modification of Timex Sinclair 1500 using just a transistor.
+
+01:34:26.320 --> 01:34:32.320
+ I will publish maybe on the group, the schematic, what I did.
+
+01:34:32.320 --> 01:34:33.320
+ Okay.
+
+01:34:33.320 --> 01:34:36.320
+ It was really the 20 minutes modification.
+
+01:34:36.320 --> 01:34:41.320
+ We were talking as well about the Timex 2068.
+
+01:34:41.320 --> 01:34:43.320
+ So that one is European version.
+
+01:34:45.320 --> 01:34:47.320
+ So as I said, the board is massive.
+
+01:34:47.320 --> 01:34:49.320
+ Don't look what they're sticking inside.
+
+01:34:49.320 --> 01:34:57.320
+ It's an adds on for 128k RAM, which doesn't work quite well.
+
+01:34:57.320 --> 01:35:02.320
+ That one is removing the, the black, the bright from the black.
+
+01:35:04.320 --> 01:35:06.320
+ Because this machine got the same flow.
+
+01:35:06.320 --> 01:35:10.320
+ What is in the TS American 2068.
+
+01:35:10.320 --> 01:35:15.320
+ So it's 16 colors instead of having 15 colors.
+
+01:35:15.320 --> 01:35:16.320
+ Okay.
+
+01:35:16.320 --> 01:35:18.320
+ So that's a, that's a Portuguese.
+
+01:35:18.320 --> 01:35:19.320
+ That's a Timex computer 2068.
+
+01:35:19.320 --> 01:35:20.320
+ Yeah.
+
+01:35:20.320 --> 01:35:22.320
+ Because you got an 85 date code on there.
+
+01:35:22.320 --> 01:35:23.320
+ So that's pretty late.
+
+01:35:25.320 --> 01:35:32.320
+ And so, yeah, so you, but you actually have a bright, there's actually a bright output on the, that 2068 SCLD.
+
+01:35:32.320 --> 01:35:36.320
+ So we don't have that on the American ones, unfortunately.
+
+01:35:36.320 --> 01:35:37.320
+ Yes.
+
+01:35:37.320 --> 01:35:43.320
+ So, and as well, the recreating the, um, SCLD for American ones.
+
+01:35:43.320 --> 01:35:44.320
+ Yes.
+
+01:35:44.320 --> 01:35:48.320
+ They could additional feature using a mark SCLD.
+
+01:35:48.320 --> 01:35:55.320
+ So effectively remove this, uh, a Y V, uh, component video completely.
+
+01:35:55.320 --> 01:36:00.320
+ Like a slightly different and make RGB and your output of 15 or 16 colors.
+
+01:36:00.320 --> 01:36:08.320
+ If someone wants, uh, and you can say it's much less of the screening.
+
+01:36:08.320 --> 01:36:16.320
+ Uh, and as well, the, um, EMC tests were done by the Portuguese because all the American machines are typically painted internally.
+
+01:36:16.320 --> 01:36:18.320
+ Metallic paints are everywhere.
+
+01:36:18.320 --> 01:36:20.320
+ Everything is screened.
+
+01:36:20.320 --> 01:36:24.320
+ So that one, they are not, but the size of the machine.
+
+01:36:24.320 --> 01:36:25.320
+ Yes.
+
+01:36:25.320 --> 01:36:26.320
+ It's exactly the same.
+
+01:36:26.320 --> 01:36:28.320
+ Even the, the ROM chips are exactly the same.
+
+01:36:28.320 --> 01:36:29.520
+ Right.
+
+01:36:30.320 --> 01:36:38.320
+ That's why I'm saying, you know, I know, cause I have a TC 2068 and I also have a TC 2048 and the, you know, the, the SCLDs that are inside of them are identical.
+
+01:36:38.320 --> 01:36:39.320
+ Right.
+
+01:36:39.320 --> 01:36:40.320
+ You look on the 2048 one.
+
+01:36:40.320 --> 01:36:42.320
+ You look on the 2048 one.
+
+01:36:42.320 --> 01:36:46.320
+ It says, you know, pal TS or TC 2068 on the, uh, yeah.
+
+01:36:46.320 --> 01:36:47.320
+ Yeah.
+
+01:36:47.320 --> 01:36:47.320
+ On the SCLD chip.
+
+01:36:47.320 --> 01:36:47.320
+ Yeah.
+
+01:36:47.320 --> 01:36:48.320
+ On the SCLD chip.
+
+01:36:48.320 --> 01:36:54.320
+ Well, our, our American SCLDs say, um, TS 2000, right.
+
+01:36:54.320 --> 01:36:55.320
+ The American ones are different.
+
+01:36:55.320 --> 01:36:56.320
+ Okay.
+
+01:36:56.320 --> 01:36:57.320
+ Right.
+
+01:36:57.320 --> 01:36:58.320
+ I'm sorry.
+
+01:36:58.320 --> 01:36:59.320
+ You're saying the internal.
+
+01:36:59.320 --> 01:37:00.320
+ Got it.
+
+01:37:00.320 --> 01:37:03.320
+ The American SCLD is unique to the American one.
+
+01:37:03.320 --> 01:37:06.320
+ And then the Portuguese one, they kind of redesigned it.
+
+01:37:06.320 --> 01:37:11.320
+ Like I said, and you know, it has RGB and it has a bright.
+
+01:37:11.320 --> 01:37:12.320
+ Yeah.
+
+01:37:12.320 --> 01:37:12.320
+ Right.
+
+01:37:12.320 --> 01:37:14.320
+ Whereas the American SCLD, it has both.
+
+01:37:14.320 --> 01:37:19.320
+ It has RGB and it has component video, but no bright output pin.
+
+01:37:19.320 --> 01:37:20.320
+ Yeah.
+
+01:37:20.320 --> 01:37:24.320
+ Plus obviously the American one uses the switching regulator.
+
+01:37:24.320 --> 01:37:26.320
+ The, uh, TC 2068 does not.
+
+01:37:26.320 --> 01:37:28.320
+ It uses all linear regulators.
+
+01:37:28.320 --> 01:37:31.320
+ So they get rid of that problem.
+
+01:37:31.320 --> 01:37:33.320
+ Uh, well, it's with the hiss, right?
+
+01:37:33.320 --> 01:37:38.320
+ It took the American 2068 always had that, uh, that audio hiss that you could hear.
+
+01:37:38.320 --> 01:37:44.320
+ Well, some people can hear it better than others, but, uh, but in any case, go ahead.
+
+01:37:44.320 --> 01:37:45.320
+ Carl.
+
+01:37:45.320 --> 01:37:46.320
+ Yes.
+
+01:37:46.320 --> 01:37:47.320
+ This is Gustavo.
+
+01:37:47.320 --> 01:37:48.320
+ A question.
+
+01:37:48.320 --> 01:37:55.320
+ When you set the bright, uh, you know, modify the, the Hey or the signal in analog part.
+
+01:37:55.320 --> 01:38:06.320
+ You don't need the pin to do that because the level of the, of the, of the video in analog is changed, but not in the TTL signals.
+
+01:38:07.320 --> 01:38:14.320
+ Well, the problem with the American 2068 says the RGB outputs don't have any kind of bright component.
+
+01:38:14.320 --> 01:38:18.320
+ They didn't put that in, uh, when they designed that as CLD.
+
+01:38:18.320 --> 01:38:22.320
+ And so the bright only really comes out of the component video.
+
+01:38:22.320 --> 01:38:24.320
+ And so, uh, you know, that's kind of.
+
+01:38:24.320 --> 01:38:25.320
+ The composite video you mean?
+
+01:38:25.320 --> 01:38:27.320
+ Well, it's, it's, it's component inside.
+
+01:38:27.320 --> 01:38:29.320
+ It's why are you are wired.
+
+01:38:29.320 --> 01:38:31.320
+ It's component video inside.
+
+01:38:31.320 --> 01:38:35.320
+ It's similar to what the TI 90 99 28 uses.
+
+01:38:35.320 --> 01:38:36.320
+ The 18.
+
+01:38:36.320 --> 01:38:37.320
+ Yeah.
+
+01:38:37.320 --> 01:38:38.320
+ Yeah.
+
+01:38:38.320 --> 01:38:44.320
+ The 18 is a North American version of using the TI 99 for a, and that has a composite.
+
+01:38:44.320 --> 01:38:51.320
+ And it, but, but doesn't put out component that the European 99 for a is they use the 99 28.
+
+01:38:51.320 --> 01:38:52.320
+ Yeah.
+
+01:38:52.320 --> 01:38:53.320
+ Or the 99 29 chip.
+
+01:38:53.320 --> 01:38:55.320
+ And that actually puts out component video.
+
+01:38:56.320 --> 01:38:57.320
+ Right.
+
+01:38:57.320 --> 01:39:04.320
+ And that's what that TMS dash RGB board is designed to convert to, uh, to, um, RGB.
+
+01:39:04.320 --> 01:39:05.320
+ Yep.
+
+01:39:05.320 --> 01:39:06.320
+ Right.
+
+01:39:06.320 --> 01:39:14.320
+ And that's kind of what I'm, I need to get around to that, but I've got a couple of those boards, you know, and then I got to build them, but they're all surface mount parts and are tiny.
+
+01:39:14.320 --> 01:39:23.320
+ And I got the stencil and all that, but anyway, that was, uh, an attempt to get, you know, the component video out of the American 20 68.
+
+01:39:23.320 --> 01:39:29.320
+ So that we could actually get the bright colors right out of it.
+
+01:39:29.320 --> 01:39:35.320
+ And so that's kind of the, you know, the nice thing about the Portuguese units is they have the bright pin right there.
+
+01:39:35.320 --> 01:39:45.320
+ It's, it's, it's easy to hook up to a monitor because a lot of monitors at that time had RGB I right RGB intensity.
+
+01:39:45.320 --> 01:39:46.320
+ That's the bright.
+
+01:39:46.320 --> 01:39:47.320
+ Right.
+
+01:39:47.320 --> 01:39:48.320
+ They had RGB I input.
+
+01:39:48.320 --> 01:39:49.320
+ So there you go.
+
+01:39:49.320 --> 01:39:52.320
+ You know, the 20 68 in America's, we can't get that signal.
+
+01:39:52.320 --> 01:40:03.320
+ It's internal to the SELD and there's no way that we can actually, you know, pull that out separately so that we can use it with our RGB monitors here in America.
+
+01:40:03.320 --> 01:40:04.320
+ Right.
+
+01:40:04.320 --> 01:40:09.320
+ So there's, you know, and I thought, I know David also sent me a little board.
+
+01:40:09.320 --> 01:40:15.320
+ I had to finish populating it out that also takes a component video and converts it to RGB.
+
+01:40:15.320 --> 01:40:16.320
+ In theory.
+
+01:40:16.320 --> 01:40:17.320
+ In theory.
+
+01:40:17.320 --> 01:40:18.320
+ I have another one to send you.
+
+01:40:18.320 --> 01:40:24.320
+ And, um, I have to go back to my email and they got the other person I need to send it to.
+
+01:40:24.320 --> 01:40:32.320
+ And, uh, you know, so all this was in, in trying to get better component video out of the 20 68 with bright.
+
+01:40:32.320 --> 01:40:33.320
+ Right.
+
+01:40:33.320 --> 01:40:36.320
+ Cause the, we obviously have the RGB things that we have now, you know, David has one.
+
+01:40:36.320 --> 01:40:41.320
+ And, uh, I think, uh, super flow also made his, which is basically the same thing.
+
+01:40:41.320 --> 01:40:51.320
+ You're just bringing the RGB out to a, you know, a mini den nine that goes to the, the, you know, the Sega Genesis converter, but there's no bright.
+
+01:40:52.320 --> 01:40:52.320
+ Right.
+
+01:40:52.320 --> 01:40:53.320
+ The bright doesn't work on there.
+
+01:40:53.320 --> 01:40:53.320
+ Right.
+
+01:40:53.320 --> 01:40:54.320
+ The bright doesn't work on there.
+
+01:40:54.320 --> 01:41:05.320
+ So, uh, you know, we're trying to actually okay, Carl, because when I load up spectrum software, like almost all the spectrum software, for whatever reason, it uses the bright black and the black.
+
+01:41:05.320 --> 01:41:08.320
+ And so the screens and the games look really strange.
+
+01:41:08.320 --> 01:41:12.320
+ And so I don't mind actually losing the colors from, from a lot of things.
+
+01:41:12.320 --> 01:41:14.320
+ So I lose what with the extra seven or eight colors.
+
+01:41:14.320 --> 01:41:28.320
+ Well, and that brings up a good question because the 2068 can't put out bright, even though you've got it going through a, you know, a twister board and, uh, you know, the RGB that's coming out of the SLD and the 2068 hardware to begin with.
+
+01:41:28.320 --> 01:41:29.320
+ There's no bright.
+
+01:41:29.320 --> 01:41:39.320
+ So I don't know how, you know, I did see that when we were playing that one game where the, the bright black is, you know, gets as the characters moving around, it gets blacked out.
+
+01:41:39.320 --> 01:41:40.320
+ Right.
+
+01:41:40.320 --> 01:41:48.320
+ But it's bright, but, but I'm not sure why, how you would consider that bright because the RGB output from the 2680 is not making a bright.
+
+01:41:48.320 --> 01:41:55.320
+ We, we're not getting, so I'm not sure how that artifact is happening on, on that case in that magic, magic.
+
+01:41:55.320 --> 01:42:01.320
+ Well, something's going on there, but, uh, you know, I, I don't have the cycles.
+
+01:42:01.320 --> 01:42:03.320
+ I see Claudia has had his hand up for a bit.
+
+01:42:03.320 --> 01:42:04.320
+ Yeah, Claudia's toes.
+
+01:42:04.320 --> 01:42:05.320
+ Oh, okay.
+
+01:42:05.320 --> 01:42:10.320
+ Maybe it's because we don't have 40 pins on the SLD.
+
+01:42:10.320 --> 01:42:11.320
+ It's not there.
+
+01:42:11.320 --> 01:42:12.320
+ It's not there on the SLD.
+
+01:42:12.320 --> 01:42:13.320
+ Yeah.
+
+01:42:13.320 --> 01:42:23.320
+ Uh, but if you would like to have, uh, all the colors on the HMI, please have a look on the TK PI project.
+
+01:42:23.320 --> 01:42:31.320
+ What was done in Argentina, um, Brazil, I think a couple of years back.
+
+01:42:31.320 --> 01:42:41.320
+ It's nothing, the, uh, data bus effectively on the extension port and the recreating the, uh, generation of the signal.
+
+01:42:41.320 --> 01:42:42.320
+ What ULA is doing.
+
+01:42:42.320 --> 01:42:46.320
+ Similar to what sounds like similar to what Jeff, uh, Braille is doing.
+
+01:42:46.320 --> 01:42:47.320
+ Yes.
+
+01:42:47.320 --> 01:42:53.320
+ So that one is using raspberry PI and giving the RGB output.
+
+01:42:53.320 --> 01:42:58.320
+ So that one can give you possibly the bright information.
+
+01:42:58.320 --> 01:43:05.320
+ The other way would be trying to recreate the bright from the component video signals, what you have on TS 2000.
+
+01:43:05.320 --> 01:43:16.320
+ So, uh, SLD generate, uh, GBs, TTL levels, do the differential components and you will be converting back to the RGBs.
+
+01:43:16.320 --> 01:43:17.320
+ Mm-hmm.
+
+01:43:17.320 --> 01:43:18.320
+ Yeah.
+
+01:43:18.320 --> 01:43:22.320
+ That's what these like the TMS, uh, dash RGB project.
+
+01:43:22.320 --> 01:43:23.320
+ Same thing.
+
+01:43:23.320 --> 01:43:24.320
+ It takes component video.
+
+01:43:24.320 --> 01:43:26.320
+ And converts it to RGB.
+
+01:43:26.320 --> 01:43:30.320
+ Um, and so that would preserve the bright colors.
+
+01:43:30.320 --> 01:43:49.320
+ Uh, I'm presuming we haven't, I don't know anybody that's actually built one or, and, and, and tried it out, but it should in theory preserve the bright because that's, what's coming out of those other component video out of the TS 2000 ULA.
+
+01:43:49.320 --> 01:43:53.320
+ As Adam would say, we have just more than 10 minutes left.
+
+01:43:53.320 --> 01:44:03.320
+ Um, was there anything that anybody else wanted to jump in on Joe you're good.
+
+01:44:03.320 --> 01:44:04.320
+ Okay.
+
+01:44:04.320 --> 01:44:05.320
+ Rich.
+
+01:44:05.320 --> 01:44:08.320
+ No, I have a question.
+
+01:44:08.320 --> 01:44:16.320
+ If, uh, if we're not going to wrap it up for maybe, uh, just anyone here who's, uh, I'm always interested in hearing how people are using their real hardware or even just emulation.
+
+01:44:16.320 --> 01:44:24.320
+ Like, uh, like I was saying, I was using ZX 81 app on my iPad and like it came with some free software and it's been really interesting to dive into that.
+
+01:44:24.320 --> 01:44:26.320
+ So, and it was, it's also free the emulator.
+
+01:44:26.320 --> 01:44:30.320
+ So, or maybe it was 99 cents or something, but it was practically free if it wasn't free.
+
+01:44:31.320 --> 01:44:32.320
+ So I recommend someone try that out.
+
+01:44:32.320 --> 01:44:37.320
+ It's, it works pretty good if you have an iPad and, uh, yeah, it works on your phone too.
+
+01:44:37.320 --> 01:44:40.320
+ Cause I've had it on my phone for a couple of years now.
+
+01:44:40.320 --> 01:44:41.320
+ Yeah.
+
+01:44:41.320 --> 01:44:42.320
+ I actually tried an M or not an emulator.
+
+01:44:42.320 --> 01:44:45.320
+ I tried a, uh, a demo called metropolis.
+
+01:44:45.320 --> 01:44:51.320
+ Um, which actually is, um, it just showed, you know, the movie metropolis from 1920s or whatever.
+
+01:44:51.320 --> 01:44:54.320
+ It, uh, it does a really high res screen, really high res.
+
+01:44:54.320 --> 01:44:57.320
+ It does a high res, a fake screen, uh, on the ZX 81.
+
+01:44:57.320 --> 01:45:04.320
+ I'm going to try that up on, uh, my time X 1000 this week and, uh, see how it looks on, on an NTSC television.
+
+01:45:04.320 --> 01:45:08.320
+ Uh, Adam, I have a question for you.
+
+01:45:08.320 --> 01:45:14.320
+ Um, regarding the CX 81 or TF 1000 machine.
+
+01:45:14.320 --> 01:45:17.320
+ Do you know if exists two or three version of the ROM?
+
+01:45:17.320 --> 01:45:19.320
+ Oh, that's something to ask Carl.
+
+01:45:19.320 --> 01:45:20.320
+ That's.
+
+01:45:20.320 --> 01:45:25.320
+ Gustavo, you're asking the man who just got it.
+
+01:45:25.320 --> 01:45:26.320
+ What?
+
+01:45:26.320 --> 01:45:27.320
+ Two weeks ago.
+
+01:45:27.320 --> 01:45:28.320
+ Yeah.
+
+01:45:28.320 --> 01:45:28.320
+ Last weekend.
+
+01:45:28.320 --> 01:45:29.320
+ Really?
+
+01:45:29.320 --> 01:45:30.320
+ Yeah.
+
+01:45:30.320 --> 01:45:31.320
+ Okay.
+
+01:45:31.320 --> 01:45:32.320
+ No.
+
+01:45:32.320 --> 01:45:33.320
+ Yeah.
+
+01:45:33.320 --> 01:45:37.320
+ As far as I know, there's only, I think there was like an early version of the ZX.
+
+01:45:37.320 --> 01:45:41.320
+ ZX 81 ROM that they, they had some bugs in.
+
+01:45:41.320 --> 01:45:42.320
+ Yep.
+
+01:45:42.320 --> 01:45:46.320
+ And that they fixed and they patched it and they, so there's, that's two versions.
+
+01:45:46.320 --> 01:45:47.320
+ Right.
+
+01:45:47.320 --> 01:45:52.320
+ And then, uh, the 1500, they changed it a little bit to check for the cartridge adapter.
+
+01:45:52.320 --> 01:45:53.320
+ Right.
+
+01:45:53.320 --> 01:45:55.320
+ So that it would auto start the cartridge.
+
+01:45:55.320 --> 01:45:56.320
+ Yeah.
+
+01:45:56.320 --> 01:46:02.320
+ But, um, other than that, that's the only ROMs that I know that are for the ZX 81 1000 line.
+
+01:46:02.320 --> 01:46:07.320
+ Didn't they, Carl, didn't they screw up, make another bug when they made the 1500 ROM?
+
+01:46:07.320 --> 01:46:11.320
+ No, because I, I think that they have a problem with the printer.
+
+01:46:11.320 --> 01:46:21.320
+ When you try to print the decimal number, maybe the, the operating system fail and print the letters in the middle.
+
+01:46:21.320 --> 01:46:22.320
+ Yeah.
+
+01:46:22.320 --> 01:46:23.320
+ Yeah.
+
+01:46:23.320 --> 01:46:29.320
+ There's the, yeah, there is a bug in the, in the, if you said, and it's, and it's, it's with really small numbers.
+
+01:46:29.320 --> 01:46:30.320
+ Yeah.
+
+01:46:30.320 --> 01:46:31.320
+ Correct.
+
+01:46:31.320 --> 01:46:32.320
+ Exactly.
+
+01:46:32.320 --> 01:46:34.320
+ Claudia is just going to tell us the right answer.
+
+01:46:34.320 --> 01:46:35.320
+ Yeah.
+
+01:46:35.320 --> 01:46:42.320
+ And I, I think that this problem was a solid on the 1500 machine because I know use, I know
+
+01:46:42.320 --> 01:46:47.320
+ have, I never use a CX 81 or 1000 machines.
+
+01:46:47.320 --> 01:46:51.320
+ I started the, in the beginning with the 2068.
+
+01:46:51.320 --> 01:46:53.320
+ That was my first machine.
+
+01:46:53.320 --> 01:46:54.320
+ Yeah.
+
+01:46:54.320 --> 01:46:57.320
+ Now I am working on that, but I'm not.
+
+01:46:57.320 --> 01:47:01.320
+ Well, I think, like I said, there was an early version of the ZX, the original version
+
+01:47:01.320 --> 01:47:05.320
+ of the ZX 81 ROM that had the bug in it, but I know they saw, found that and they fixed
+
+01:47:05.320 --> 01:47:06.320
+ it at some point.
+
+01:47:06.320 --> 01:47:09.320
+ I think it was fixed before the 1000 even came out.
+
+01:47:09.320 --> 01:47:10.320
+ Right.
+
+01:47:10.320 --> 01:47:12.320
+ Because that was way later in 82.
+
+01:47:12.320 --> 01:47:16.320
+ So I think all the 1000s probably don't have that bug either.
+
+01:47:16.320 --> 01:47:18.320
+ So it may be something Adam could try.
+
+01:47:18.320 --> 01:47:21.320
+ I don't know what, I'm sure that's documented somewhere.
+
+01:47:21.320 --> 01:47:22.320
+ I'm sure.
+
+01:47:22.320 --> 01:47:24.320
+ Well, show me later, you know.
+
+01:47:24.320 --> 01:47:27.320
+ No, yeah, no.
+
+01:47:27.320 --> 01:47:29.320
+ The idea is to see the real ROM.
+
+01:47:29.320 --> 01:47:36.320
+ I don't know if any of the group has the image ROM for the original DS, 50,000.
+
+01:47:36.320 --> 01:47:37.320
+ 1500.
+
+01:47:37.320 --> 01:47:38.320
+ 1500.
+
+01:47:38.320 --> 01:47:39.320
+ Well, maybe.
+
+01:47:39.320 --> 01:47:44.320
+ Hey Claudius, you, you had your hand raised a minute ago.
+
+01:47:44.320 --> 01:47:45.320
+ Yes.
+
+01:47:45.320 --> 01:47:52.320
+ But the main issue with the ZX 81 ROM, the early one was the ROM couldn't make the few mathematical
+
+01:47:52.320 --> 01:47:55.320
+ functions correctly, even the square.
+
+01:47:55.320 --> 01:47:57.320
+ So there was a main issue.
+
+01:47:57.320 --> 01:48:01.320
+ There is a video somewhere on the YouTube, what you can watch.
+
+01:48:01.320 --> 01:48:07.320
+ There is a interview with John Grant, who created effectively the ROM.
+
+01:48:07.320 --> 01:48:08.320
+ Oh.
+
+01:48:08.320 --> 01:48:09.320
+ Oh, there is a podcast.
+
+01:48:09.320 --> 01:48:10.320
+ I don't remember.
+
+01:48:10.320 --> 01:48:15.320
+ It rings me a bell, but I listened those about a couple of years back.
+
+01:48:15.320 --> 01:48:20.320
+ And looking at your hardware, Claudius, that kind of jogs my memory that they actually, they
+
+01:48:20.320 --> 01:48:27.320
+ put like a transistor or something like that on those ZX 81s that had the bug to fix it.
+
+01:48:27.320 --> 01:48:31.320
+ There was actually a hardware mod, wasn't there?
+
+01:48:31.320 --> 01:48:34.320
+ No, it was in early spectrums.
+
+01:48:34.320 --> 01:48:37.320
+ Oh, that was a spectrum.
+
+01:48:37.320 --> 01:48:38.320
+ Okay.
+
+01:48:38.320 --> 01:48:39.320
+ There were two bugs.
+
+01:48:39.320 --> 01:48:40.320
+ You're right.
+
+01:48:40.320 --> 01:48:41.320
+ There were two bugs.
+
+01:48:41.320 --> 01:48:43.320
+ The first one was a dead cockroach.
+
+01:48:43.320 --> 01:48:47.320
+ What everybody knows, there was about the issue.
+
+01:48:47.320 --> 01:48:54.320
+ And the second was, there was as well with the interrupt requests.
+
+01:48:54.320 --> 01:48:55.320
+ It was too harsh.
+
+01:48:55.320 --> 01:49:02.320
+ And they tried to use using just making or gate using a resistor and diode, which didn't
+
+01:49:02.320 --> 01:49:03.320
+ work.
+
+01:49:03.320 --> 01:49:09.320
+ So finally they put the fast transistors and this transistor exists in every ZX spectrum
+
+01:49:09.320 --> 01:49:13.320
+ board from revision three up to the revision six eight.
+
+01:49:13.320 --> 01:49:14.320
+ Hmm.
+
+01:49:14.320 --> 01:49:15.320
+ That's right.
+
+01:49:15.320 --> 01:49:16.320
+ That was on the spectrum.
+
+01:49:16.320 --> 01:49:17.320
+ Right.
+
+01:49:17.320 --> 01:49:18.320
+ Cause I remember.
+
+01:49:18.320 --> 01:49:19.320
+ Yeah.
+
+01:49:19.320 --> 01:49:20.320
+ There was like a cockroach.
+
+01:49:20.320 --> 01:49:21.320
+ That's what they called them.
+
+01:49:21.320 --> 01:49:23.320
+ The cockroach was for the ULA issue.
+
+01:49:23.320 --> 01:49:29.320
+ What they have early ULA that wasn't required for the series 5,000 in the series 6,000.
+
+01:49:29.320 --> 01:49:36.320
+ There was no need of the dead cockroach because there was a mistake inside the ULA itself.
+
+01:49:36.320 --> 01:49:37.320
+ Yeah.
+
+01:49:37.320 --> 01:49:43.320
+ And luckily Adam's machine, he has the latest ULA so that it does generate the back porch.
+
+01:49:43.320 --> 01:49:46.320
+ So his video seems to be pretty good on Ryan's machine.
+
+01:49:46.320 --> 01:49:47.320
+ Yeah.
+
+01:49:47.320 --> 01:49:48.320
+ His is a ZX 81.
+
+01:49:48.320 --> 01:49:49.320
+ Right.
+
+01:49:49.320 --> 01:49:53.320
+ Which was the date codes in that thing are early, early 82.
+
+01:49:53.320 --> 01:49:56.320
+ Um, so he has the 170 or the 182.
+
+01:49:56.320 --> 01:49:57.320
+ Uh, 184.
+
+01:49:57.320 --> 01:49:58.320
+ 184.
+
+01:49:58.320 --> 01:49:59.320
+ 184.
+
+01:49:59.320 --> 01:50:00.320
+ 184.
+
+01:50:00.320 --> 01:50:01.320
+ Right.
+
+01:50:01.320 --> 01:50:04.320
+ Which does not have the, well, none of them had the back porch issue until the 210.
+
+01:50:04.320 --> 01:50:10.320
+ Um, so I could get the video to work on his, but it was very, very picky.
+
+01:50:10.320 --> 01:50:15.320
+ And we found a little issue when we were trying the back bit cartridge.
+
+01:50:15.320 --> 01:50:21.320
+ Um, when the back bit cartridge boots up, you know, it has a splash screen, you know,
+
+01:50:21.320 --> 01:50:23.320
+ back bit, whatever has the version number.
+
+01:50:23.320 --> 01:50:26.320
+ Uh, and that's, that displays perfectly fine.
+
+01:50:26.320 --> 01:50:28.320
+ But then when it goes to the menu, right.
+
+01:50:28.320 --> 01:50:30.320
+ For you to pick what you want to load.
+
+01:50:30.320 --> 01:50:35.320
+ That's when you get all the tearing, all the, you know, the black tearing, which is a pixel
+
+01:50:35.320 --> 01:50:36.320
+ clock issue.
+
+01:50:36.320 --> 01:50:37.320
+ What I'm looking at.
+
+01:50:37.320 --> 01:50:43.320
+ Uh, and I, I think Brian, Ryan actually did some more, you know, messing around with that.
+
+01:50:43.320 --> 01:50:47.320
+ Cause I know he said the longer that it's on the worse that it gets.
+
+01:50:47.320 --> 01:50:48.320
+ Yeah.
+
+01:50:48.320 --> 01:50:53.320
+ Well, Evie actually ordered a, a ZX 81 to test this issue because I brought it up in her forums.
+
+01:50:53.320 --> 01:50:58.320
+ And so she's going to try to track it down and see if it's the composite mod or what have you.
+
+01:50:58.320 --> 01:51:00.320
+ So here, I'll show you guys.
+
+01:51:00.320 --> 01:51:03.320
+ Pin your video, Ryan.
+
+01:51:03.320 --> 01:51:08.320
+ So I'm going to plug it in with the back pin on.
+
+01:51:08.320 --> 01:51:09.320
+ Ooh, a tape player.
+
+01:51:09.320 --> 01:51:10.320
+ Wow.
+
+01:51:10.320 --> 01:51:12.320
+ It looks like a 16 K ramp pack though.
+
+01:51:12.320 --> 01:51:13.320
+ It does.
+
+01:51:13.320 --> 01:51:14.320
+ What happens if you wobble it?
+
+01:51:14.320 --> 01:51:15.320
+ Wow.
+
+01:51:15.320 --> 01:51:16.320
+ That was.
+
+01:51:16.320 --> 01:51:17.320
+ Oh, is this the, is this the noise?
+
+01:51:17.320 --> 01:51:18.320
+ Yeah.
+
+01:51:18.320 --> 01:51:19.320
+ This is the artifact and that it creates.
+
+01:51:19.320 --> 01:51:20.320
+ Okay.
+
+01:51:20.320 --> 01:51:37.320
+ So now I, the longer I leave, I did testing and it seems like the longer that longer the computer
+
+01:51:37.320 --> 01:51:38.320
+ is on.
+
+01:51:38.320 --> 01:51:40.320
+ So what's affecting it.
+
+01:51:40.320 --> 01:51:50.320
+ If I let the back bit be cold, but have the computer warm and then unplug the back bit
+
+01:51:50.320 --> 01:51:53.320
+ in, you'll get, you'll get the noise.
+
+01:51:53.320 --> 01:51:56.320
+ You'll get, it'll still have a lot of noise.
+
+01:51:56.320 --> 01:51:59.320
+ And it seems to be as the computer warms up.
+
+01:51:59.320 --> 01:52:05.320
+ What happens if you spray the ULA with compressed air, you know, really cold, compressed air?
+
+01:52:05.320 --> 01:52:15.320
+ Well, you would have to open it up and the, the, the tails of the keyboard are so short that
+
+01:52:15.320 --> 01:52:16.320
+ we don't want to do that.
+
+01:52:16.320 --> 01:52:17.320
+ Okay.
+
+01:52:17.320 --> 01:52:20.320
+ I would advise to buy the ULA replacement.
+
+01:52:20.320 --> 01:52:22.320
+ It's look like ULA is dying.
+
+01:52:22.320 --> 01:52:24.320
+ Oh, is that what that is?
+
+01:52:24.320 --> 01:52:25.320
+ Yes.
+
+01:52:25.320 --> 01:52:30.320
+ So, so Ryan, you can, you should get the VLA, the VLA 81.
+
+01:52:30.320 --> 01:52:34.320
+ And you can be, you can be the, the, the demonstrator of that.
+
+01:52:34.320 --> 01:52:35.320
+ Well, I have two of them.
+
+01:52:35.320 --> 01:52:40.320
+ Oh, and I haven't put them in because we're trying to keep these all original, right?
+
+01:52:40.320 --> 01:52:44.320
+ Because the VLA 81, uh, is an enhancement.
+
+01:52:44.320 --> 01:52:45.320
+ It's not just a replacement.
+
+01:52:45.320 --> 01:52:46.320
+ It's an enhancement, right?
+
+01:52:46.320 --> 01:52:50.320
+ There's, uh, you can do some expansion Ram, right?
+
+01:52:50.320 --> 01:52:51.320
+ For high-res graphics.
+
+01:52:51.320 --> 01:52:54.320
+ There's some mode switches on there.
+
+01:52:54.320 --> 01:52:57.320
+ And of course it fixes the video stuff.
+
+01:52:57.320 --> 01:53:03.320
+ So, uh, I suppose we could put one of those in Ryan's machine.
+
+01:53:03.320 --> 01:53:10.320
+ Um, and I have, like I said, his other one, which has the same ULA, the one 84.
+
+01:53:10.320 --> 01:53:13.320
+ Uh, and I have a back bit.
+
+01:53:13.320 --> 01:53:25.320
+ I have the TS 1000 adapter so I can try it on, on his system, but I was waiting for these boards to come in tomorrow with the five, five, five timer, because we need to regenerate the back porch.
+
+01:53:25.320 --> 01:53:26.320
+ Right.
+
+01:53:26.320 --> 01:53:33.320
+ Um, and I just don't really care for the way that the Z X eight CCB that we used in his generates the back porch.
+
+01:53:33.320 --> 01:53:36.320
+ If you look at the schematic, they're using logic gates.
+
+01:53:36.320 --> 01:53:38.320
+ Just they're using NAND gates.
+
+01:53:38.320 --> 01:53:40.320
+ There's no timer per se.
+
+01:53:40.320 --> 01:53:48.320
+ You know, I'm sure they're using an RC thing in there, but, uh, some guy even had a thing on the YouTube where he discussed in depth how that thing works.
+
+01:53:48.320 --> 01:53:55.320
+ And it's, uh, it's not precise right on the back porch, but Gustavo has his hand up again.
+
+01:53:55.320 --> 01:53:56.320
+ Oh, okay.
+
+01:53:56.320 --> 01:53:57.320
+ Oh yeah.
+
+01:53:57.320 --> 01:53:58.320
+ No.
+
+01:53:58.320 --> 01:54:04.320
+ Who knows why the CX 81 does not support the ASCII code like a spectrum?
+
+01:54:04.320 --> 01:54:06.320
+ Uh, Clive Sinclair.
+
+01:54:06.320 --> 01:54:16.320
+ Oh, I found that the reason because it's all the codes are changed.
+
+01:54:16.320 --> 01:54:21.320
+ I've used the same quantity of, of tokens or, or the codes inside the room.
+
+01:54:21.320 --> 01:54:22.320
+ That's crazy.
+
+01:54:22.320 --> 01:54:23.320
+ It is.
+
+01:54:23.320 --> 01:54:24.320
+ Yes.
+
+01:54:24.320 --> 01:54:27.320
+ Frustration for those of us who started on the 1000.
+
+01:54:27.320 --> 01:54:28.320
+ Gustavo.
+
+01:54:28.320 --> 01:54:30.320
+ I read more years back.
+
+01:54:30.320 --> 01:54:34.320
+ I read more years back than I can imagine that.
+
+01:54:34.320 --> 01:54:41.320
+ Um, part of that, part of the reason was that the codes were selected, uh, because of the way the video hardware worked.
+
+01:54:41.320 --> 01:54:42.320
+ Yeah.
+
+01:54:42.320 --> 01:54:43.320
+ Okay.
+
+01:54:43.320 --> 01:54:45.320
+ That's why that's basically zero.
+
+01:54:45.320 --> 01:54:46.320
+ All right.
+
+01:54:46.320 --> 01:54:47.320
+ Yeah.
+
+01:54:47.320 --> 01:54:48.320
+ Yeah.
+
+01:54:48.320 --> 01:54:49.320
+ Yeah.
+
+01:54:49.320 --> 01:55:06.320
+ Any of these questions like this, you know, it's, I think a lot of them go back to exactly that, that in order to achieve what they did, um, you know, they, there were things that compromises had to be made.
+
+01:55:06.320 --> 01:55:23.320
+ And I don't know the details of that, that would be an interesting thing, but the, uh, yeah, I mean, there would have been a reason because obviously ASCII was well, was well established, uh, back then.
+
+01:55:23.320 --> 01:55:36.320
+ So there was clearly reasons, um, you know, you think, well, then why, why would you have, why if you had an entire, uh, section of the character set that's inverse, why wouldn't you just have lowercase?
+
+01:55:36.320 --> 01:55:43.320
+ Well, that would have been that the inverse is clearly because you're duplicating the existing uppercase and inverted.
+
+01:55:43.320 --> 01:55:51.320
+ Well, that's much that takes only a few bytes to do probably versus all the extra bytes to store all the lowercase patterns.
+
+01:55:52.320 --> 01:56:00.320
+ And there was, you know, probably a combination of reasons in order to get, they said, well, we can't have lowercase just because we need the memory and the ROM.
+
+01:56:00.320 --> 01:56:04.320
+ Well, if you don't have lowercase that leads to, well, okay, let's do something else.
+
+01:56:04.320 --> 01:56:10.320
+ And then, well, if we don't have lowercase and we're already not ASCII really anyway.
+
+01:56:10.320 --> 01:56:12.320
+ So that's probably what they don't forget.
+
+01:56:12.320 --> 01:56:16.320
+ Don't forget too, that the ROM in the 81 is packed.
+
+01:56:16.320 --> 01:56:19.320
+ It is, it is, it is full there.
+
+01:56:19.320 --> 01:56:22.320
+ There, there is no extra space for lowercase anyhow.
+
+01:56:22.320 --> 01:56:26.320
+ So much less as an exclamation point.
+
+01:56:26.320 --> 01:56:30.320
+ Well, you know, they always could, uh, you just put a 16 K ROM in there.
+
+01:56:30.320 --> 01:56:32.320
+ I mean, it's not like that address spaces.
+
+01:56:32.320 --> 01:56:41.320
+ I mean, it's used for high risk graphics and some modes, but they could have put a bigger ROM in there, but then now there's your compatibility.
+
+01:56:41.320 --> 01:56:42.320
+ Yeah.
+
+01:56:42.320 --> 01:56:46.320
+ Hey, uh, maybe we can take one more question from Claudius or comment, and then we'll close it up.
+
+01:56:46.320 --> 01:56:48.320
+ And David can tell us when the next meeting will be.
+
+01:56:48.320 --> 01:56:49.320
+ Thank you.
+
+01:56:49.320 --> 01:56:50.320
+ Yeah.
+
+01:56:50.320 --> 01:57:00.320
+ So the one thing that you need to remember the ZX81 was the successor of ZX80 and the original ZX80, you've got only four kilobytes of ROM.
+
+01:57:00.320 --> 01:57:10.320
+ Uh, and so whatever we have in ZX81 is ZX80 plus the slow mode.
+
+01:57:10.320 --> 01:57:14.320
+ Uh, and, uh, uh, non masking interrupts in generator.
+
+01:57:14.320 --> 01:57:17.320
+ And that's it in the four chips.
+
+01:57:17.320 --> 01:57:26.320
+ So the, because you can quite easily convert that N is ZX80 into ZX81 with the, some additional logic and replacing the ROM.
+
+01:57:26.320 --> 01:57:31.320
+ Even Sinclair made some kind of the kits for whoever wanted in the eighties.
+
+01:57:31.320 --> 01:57:32.320
+ Yeah.
+
+01:57:32.320 --> 01:57:33.320
+ So there was like inherited.
+
+01:57:33.320 --> 01:57:35.320
+ So the new ROM, what do they created?
+
+01:57:35.320 --> 01:57:36.320
+ What was that X 82?
+
+01:57:36.320 --> 01:57:37.320
+ What does that X spectrum?
+
+01:57:37.320 --> 01:57:38.320
+ Yeah.
+
+01:57:38.320 --> 01:57:39.320
+ Yeah.
+
+01:57:39.320 --> 01:57:40.320
+ Yeah.
+
+01:57:40.320 --> 01:57:42.320
+ Wasn't a lot of the ROM to an 81 for math.
+
+01:57:42.320 --> 01:57:44.320
+ They, they up the math capabilities too.
+
+01:57:44.320 --> 01:57:45.320
+ Yes.
+
+01:57:45.320 --> 01:57:46.320
+ Yeah.
+
+01:57:46.320 --> 01:57:47.320
+ Yeah.
+
+01:57:47.320 --> 01:57:47.320
+ Well, yeah.
+
+01:57:47.320 --> 01:57:49.320
+ The, the 80 was integer math.
+
+01:57:49.320 --> 01:57:50.320
+ Um, right.
+
+01:57:50.320 --> 01:57:53.320
+ And so floating point.
+
+01:57:53.320 --> 01:57:54.320
+ Right.
+
+01:57:54.320 --> 01:57:56.320
+ But then the hardware was virtually the same.
+
+01:57:57.320 --> 01:57:58.320
+ Yeah.
+
+01:57:58.320 --> 01:58:09.320
+ And so that would have been, so other than, you know, other than slow mode, you've got a hardware design that was designed whenever that the ZX80 was, which I guess was late 79.
+
+01:58:09.320 --> 01:58:10.320
+ Yeah.
+
+01:58:10.320 --> 01:58:11.320
+ Yeah.
+
+01:58:11.320 --> 01:58:12.320
+ Yeah.
+
+01:58:12.320 --> 01:58:13.320
+ Yeah, exactly.
+
+01:58:13.320 --> 01:58:16.320
+ On that note, we're over time.
+
+01:58:16.320 --> 01:58:19.320
+ Um, and I have to run.
+
+01:58:19.320 --> 01:58:23.320
+ Um, now our next meeting is, let me just double check.
+
+01:58:23.320 --> 01:58:26.320
+ It's the first Monday of April, April 3rd.
+
+01:58:26.320 --> 01:58:31.320
+ Um, and Adam loves to give me grief about this.
+
+01:58:31.320 --> 01:58:32.320
+ What did I do?
+
+01:58:32.320 --> 01:58:43.320
+ We're going to have, um, uh, uh, Robert Fisher, uh, joining us.
+
+01:58:43.320 --> 01:58:51.320
+ And Bob, as he goes by, um, was a teacher, um, band teacher.
+
+01:58:51.320 --> 01:58:57.320
+ Uh, he wrote a program for doing, uh, keeping, you know, track of your, your grade book and stuff.
+
+01:58:57.320 --> 01:59:12.320
+ Uh, but he was a, um, profile 2068 power user, uh, to such an extent that he put out his own newsletter, um, about the, you know, improvements that he did to the program.
+
+01:59:12.320 --> 01:59:23.320
+ Um, and he, and, um, um, um, Rod Gowan, um, from a company called RMG enterprises.
+
+01:59:23.320 --> 01:59:33.320
+ Eventually put out a cartridge based version of, um, of profile 2068 with all these improvements to it.
+
+01:59:33.320 --> 01:59:46.320
+ Um, and, and they were Bob and, and Tom Woods, who you may remember from a prior meeting, uh, used to correspond a whole lot because Bob was the power user.
+
+01:59:46.320 --> 01:59:57.320
+ So that'd be Monday, April 3rd at 9:00 PM Eastern and cascading across the time zones as it does.
+
+01:59:57.320 --> 02:00:13.320
+ Um, for those of us in America, this is not a problem for those of us in other countries who either do not follow the daylight savings time or whose daylight savings time changes at a different time print time point in time.
+
+02:00:13.320 --> 02:00:22.320
+ Um, all I can say is, uh, catch up to America because we're leading the role in screwing up time zones.
+
+02:00:22.320 --> 02:00:27.320
+ Um, that's the best I got.
+
+02:00:27.320 --> 02:00:30.320
+ Well, the other thing is too, they're like at least seven, eight hours ahead of us.
+
+02:00:30.320 --> 02:00:31.320
+ Yeah.
+
+02:00:31.320 --> 02:00:36.320
+ So if it's nine o'clock at night, it's going to be like, you know, four o'clock in the morning for them.
+
+02:00:36.320 --> 02:00:39.320
+ Well, Gustavo's in a, in, in Argentina.
+
+02:00:39.320 --> 02:00:47.320
+ And this year, if you Google, you know, Argentina and daylight savings time, there's this note about how they're not observing it this year at all.
+
+02:00:47.320 --> 02:00:50.320
+ That's some sort of weird, you know, political thing.
+
+02:00:50.320 --> 02:00:59.320
+ Um, so, um, on that note, we'll see you in two weeks ish, maybe a little bit less.
+
+02:00:59.320 --> 02:01:00.320
+ Excellent.
+
+02:01:00.320 --> 02:01:01.320
+ Perfect.
+
+02:01:01.320 --> 02:01:02.320
+ 15 days.
+
+02:01:02.320 --> 02:01:03.320
+ Cool.
+
+02:01:03.320 --> 02:01:04.320
+ Wow.
+
+02:01:04.320 --> 02:01:05.320
+ Carl.
+
+02:01:05.320 --> 02:01:06.320
+ Awesome.
+
+02:01:06.320 --> 02:01:07.320
+ Yeah.
+
+02:01:07.320 --> 02:01:08.320
+ All right.
+
+02:01:08.320 --> 02:01:09.320
+ Thank you guys.
+
+02:01:09.320 --> 02:01:10.320
+ Thank you everyone.
+
+02:01:10.320 --> 02:01:11.320
+ It was great meeting.
+
+02:01:11.320 --> 02:01:12.320
+ All right.
+
+02:01:12.320 --> 02:01:13.320
+ Thank you.
+
+02:01:13.320 --> 02:01:14.320
+ Thanks everybody.
+
+02:01:14.320 --> 02:01:15.320
+ Bye all.
+
+02:01:15.320 --> 02:01:16.320
+ Bye.
+

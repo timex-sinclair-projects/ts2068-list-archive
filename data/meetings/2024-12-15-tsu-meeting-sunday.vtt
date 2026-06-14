@@ -1,0 +1,7307 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:29.980
+ Okay, it's our last, yes, last meeting of the calendar year. It's December 15th, the third Sunday in December. I'm wearing my seasonally appropriate sweater. Somewhat? I don't know. Anyway, today we have an actual agenda, as opposed to other meetings, which don't always have agendas.
+
+00:00:30.000 --> 00:00:52.680
+ Today we have Jim Baumgartner with us. Jim, I'm going to give a little tiny intro to, and then kick it over to him. Tim Horner is going to also show us this hardware project that he's been working on for quite a while, which I think one or two of you will like a whole lot.
+
+00:00:52.680 --> 00:01:09.600
+ Adam and Ryan and Carl went to a retro computing something yesterday. And so, Adam, I'm sure will share with us the excitement of that.
+
+00:01:10.160 --> 00:01:11.600
+ Yeah, I've got some pictures, too, I can share.
+
+00:01:11.680 --> 00:01:12.640
+ Oh, cool. Yes.
+
+00:01:14.880 --> 00:01:28.180
+ And then, I'm hoping we can squeeze in Tim and Gustavo to talk a little bit about their work on updating Boreal Basic to work with the 2068.
+
+00:01:29.760 --> 00:01:50.280
+ So, first up is Jim. Jim does a lot of things. I found Jim because I have this Google Alert setup so that any time Timex Sinclair computers are mentioned on the things that Google finds, I get this little email.
+
+00:01:50.280 --> 00:02:12.100
+ So, and a few months ago, I got this email that said that this guy had used his Timex to do some computer enhanced computer, what we used to call computer art back in the day when he was in college, which was a few years ago, just like the rest of us.
+
+00:02:14.100 --> 00:02:27.160
+ And so, I got a hold of Jim, and I talked to Jim, and we had an absolute blast talking about the stuff that he did, and the whole world of computer and electronic art.
+
+00:02:27.160 --> 00:02:47.960
+ And so, I asked Jim to come here and talk to us about it, and I shared in, I think I shared in the groups.io, a link to his video where he recreated this particular, one of the projects that he had done a number of years ago.
+
+00:02:48.600 --> 00:02:54.480
+ So, with that, Jim, I'm going to pass the spotlight to you.
+
+00:02:55.320 --> 00:03:00.820
+ All right, I am going to start by saying hi.
+
+00:03:00.960 --> 00:03:01.620
+ Hi, everyone.
+
+00:03:02.860 --> 00:03:04.720
+ And then I'll share my screen in a moment.
+
+00:03:09.760 --> 00:03:10.240
+ Okay.
+
+00:03:10.640 --> 00:03:12.580
+ I am sharing my desktop.
+
+00:03:14.480 --> 00:03:21.620
+ And then I am going to, this is the 60-year-old man navigating Zoom.
+
+00:03:23.720 --> 00:03:26.140
+ And then I'm going to go full screen.
+
+00:03:26.580 --> 00:03:28.640
+ And you should be seeing a slide that says Jim Baumgartner.
+
+00:03:28.740 --> 00:03:29.360
+ Is that correct?
+
+00:03:29.620 --> 00:03:30.040
+ That's correct.
+
+00:03:30.560 --> 00:03:31.460
+ CrazyDamp.com.
+
+00:03:32.600 --> 00:03:33.000
+ Yes.
+
+00:03:33.300 --> 00:03:34.020
+ Shameless plug.
+
+00:03:34.460 --> 00:03:35.700
+ I'll do one of those later.
+
+00:03:35.720 --> 00:03:36.340
+ What do you mean shameless?
+
+00:03:39.560 --> 00:03:39.960
+ Shameful?
+
+00:03:40.400 --> 00:03:40.640
+ No.
+
+00:03:40.760 --> 00:03:41.080
+ No, no.
+
+00:03:41.140 --> 00:03:41.840
+ That's how we do it around.
+
+00:03:41.940 --> 00:03:42.820
+ There's no shame.
+
+00:03:43.000 --> 00:03:43.640
+ There's no shame.
+
+00:03:43.940 --> 00:03:45.040
+ There's no shame in plugging.
+
+00:03:45.320 --> 00:03:45.740
+ That's right.
+
+00:03:46.400 --> 00:03:46.640
+ Right.
+
+00:03:47.640 --> 00:03:49.920
+ So, yeah.
+
+00:03:50.120 --> 00:04:01.000
+ So, I have been doing computer stuff now since my first exposure to a Sinclair computer professionally.
+
+00:04:02.640 --> 00:04:07.200
+ I was a child of the 60s and 70s.
+
+00:04:07.420 --> 00:04:13.860
+ And I would not have predicted that up until that first exposure.
+
+00:04:14.980 --> 00:04:23.960
+ I think there's probably some of you that are, were probably more into physical sciences and technical stuff as kids.
+
+00:04:24.500 --> 00:04:26.300
+ I was not one of those kids.
+
+00:04:26.740 --> 00:04:31.420
+ I didn't, I didn't have a collection of Forrest Mims book from Radio Shack.
+
+00:04:33.480 --> 00:04:35.480
+ I was into liberal arts stuff.
+
+00:04:35.720 --> 00:04:44.260
+ When I applied myself, which was not often, at school, the classes I did well in were typically music and English.
+
+00:04:45.460 --> 00:04:48.260
+ And I did a lot of reading and a lot of piano playing.
+
+00:04:49.020 --> 00:04:56.560
+ And I thought computers were evil because that's what we were taught to believe in the 60s and 70s.
+
+00:04:56.560 --> 00:05:01.960
+ If you watched any kind of television shows that had computers in them or movies.
+
+00:05:03.320 --> 00:05:09.300
+ So, I had a low opinion of computers, as many people still do, apparently.
+
+00:05:10.880 --> 00:05:12.300
+ But that all changed.
+
+00:05:12.780 --> 00:05:20.520
+ So, when I got out of high school, I attended an art school in California to study music.
+
+00:05:21.580 --> 00:05:30.520
+ And unbeknownst to me, I kind of just picked the school randomly out of knowing almost nothing about it,
+
+00:05:30.520 --> 00:05:35.180
+ except that I could go there and study music full-time, which is what I wanted to do, so I could be a rock star.
+
+00:05:37.240 --> 00:05:44.640
+ And unbeknownst to me, it was actually a really great school that focused on contemporary music.
+
+00:05:45.080 --> 00:05:52.060
+ And they had two really cool music studios that had these big modular synthesizers in them.
+
+00:05:52.060 --> 00:05:59.000
+ Buchla synthesizers pictured in this photo from left to right are me on roller skates.
+
+00:05:59.640 --> 00:06:05.540
+ Barry Schrader, who was my mentor, who retired a few years ago.
+
+00:06:05.540 --> 00:06:12.480
+ Mort Sabotnik, who's a famous Buchla composer, dude, and who taught the grad students.
+
+00:06:12.480 --> 00:06:22.300
+ And John Payne, whose daily job was to repair that beast of an instrument and was a very talented electrical engineer and audio engineer.
+
+00:06:23.580 --> 00:06:33.580
+ So, by my second year at CalArts, I had access to the studio and I was doing a lot of what was then called electroacoustic music
+
+00:06:33.580 --> 00:06:43.320
+ and doing a lot of splicing of reel-to-reel tape and a lot of patching of the synthesizer.
+
+00:06:43.320 --> 00:06:54.980
+ And that was essentially my first exposure to computing, oddly enough, because a synthesizer is basically an analog computer.
+
+00:06:55.320 --> 00:06:56.720
+ I did not know that at the time.
+
+00:06:59.420 --> 00:06:59.940
+ Question?
+
+00:07:00.860 --> 00:07:01.380
+ No.
+
+00:07:01.560 --> 00:07:01.740
+ Okay.
+
+00:07:02.400 --> 00:07:11.160
+ So, I was also learning about stuff I had no exposure to prior to CalArts as a high school student in Phoenix.
+
+00:07:11.160 --> 00:07:17.960
+ So, one of them was the American composer, John Cage, who was super interesting to me because he was so bizarre.
+
+00:07:18.880 --> 00:07:29.600
+ Some of you probably know him because of his most famous piece, which is 433, which is a piece of music that consists of no playing for four minutes.
+
+00:07:29.900 --> 00:07:33.300
+ No playing of instruments for four minutes and 33 seconds.
+
+00:07:34.880 --> 00:07:43.460
+ Most of the pieces of his that I learned about at CalArts were not that particular piece, but a lot of his pieces that used chance operations.
+
+00:07:43.460 --> 00:07:47.220
+ This is a piece he did the same year as 433 called Williams Mix.
+
+00:07:47.960 --> 00:07:51.640
+ That was the first eight-track tape piece.
+
+00:07:52.740 --> 00:07:57.280
+ And chance operations were used to construct it.
+
+00:07:58.540 --> 00:08:07.680
+ Cage was very much, in both of these pieces, trying to remove the composer's ego from the process.
+
+00:08:08.000 --> 00:08:18.600
+ And if you think about 1952, late 40s, early 50s, he had just had a really good example of what happens when you let your ego get out of control.
+
+00:08:20.260 --> 00:08:28.880
+ And so, it seemed like a really good idea at the time to remove the male ego from the process of creation.
+
+00:08:29.020 --> 00:08:31.580
+ And that is very much what a lot of his music is about.
+
+00:08:31.660 --> 00:08:43.260
+ And so, he's creating structures, but then he's creating opportunities for nature or randomness to basically express its own natural voice rather than him expressing his opinionated voice.
+
+00:08:43.260 --> 00:08:49.660
+ And William's Mix is basically that, and I will play a brief sample of it just to annoy you.
+
+00:08:49.860 --> 00:09:00.220
+ Oh, by the way, for those of you that listened to the piece that David linked to earlier, my apologies if you had to listen to more than 30 seconds of it.
+
+00:09:00.340 --> 00:09:03.100
+ Anyway, here's a little bit of William's Mix.
+
+00:09:04.020 --> 00:09:04.760
+ Can you hear that?
+
+00:09:04.760 --> 00:09:05.200
+ Can you hear that?
+
+00:09:13.200 --> 00:09:22.120
+ Now, remember this because the piece I'm going to show you that I made in college is essentially a rip-off of William's Mix.
+
+00:09:22.800 --> 00:09:24.240
+ But it sounds very different.
+
+00:09:24.900 --> 00:09:25.400
+ And they're sweet.
+
+00:09:33.240 --> 00:09:33.640
+ Okay.
+
+00:09:34.040 --> 00:09:34.960
+ So, that's William's Mix.
+
+00:09:36.020 --> 00:09:36.420
+ Oh.
+
+00:09:37.980 --> 00:09:38.460
+ Okay.
+
+00:09:39.000 --> 00:09:41.160
+ Jim, what were your sources for all that?
+
+00:09:41.200 --> 00:09:42.980
+ Because you hear all sorts of different things in there.
+
+00:09:43.140 --> 00:09:49.380
+ Likely recordings of random stuff that he made on reel-to-reel tape.
+
+00:09:49.740 --> 00:09:52.640
+ Ah, so he made all that himself and then spliced it in different ways.
+
+00:09:52.800 --> 00:09:53.080
+ Yes.
+
+00:09:53.380 --> 00:09:55.140
+ And also, there were probably some music...
+
+00:09:55.140 --> 00:09:56.860
+ I don't know for sure.
+
+00:09:56.960 --> 00:10:00.820
+ There were probably some music-like sources which might have come from LPs.
+
+00:10:01.360 --> 00:10:01.700
+ I see.
+
+00:10:03.040 --> 00:10:03.440
+ Yeah.
+
+00:10:04.540 --> 00:10:10.780
+ But it was different stuff recorded on tape and then mixed together using random choices.
+
+00:10:10.780 --> 00:10:20.160
+ So if you look at the score, is that a trapezoid or a rhombus?
+
+00:10:21.160 --> 00:10:22.400
+ No, it's just a polygon.
+
+00:10:22.560 --> 00:10:29.620
+ Each of these polygons is a different piece of source material that's being mixed in.
+
+00:10:29.620 --> 00:10:32.080
+ And then these slopes represent fade-outs.
+
+00:10:33.940 --> 00:10:41.380
+ I'm not sure what the forked tail business is because the effect of it to your ear would essentially be the same as a fade-in.
+
+00:10:42.120 --> 00:10:45.940
+ And this is one of his early chance pieces.
+
+00:10:45.940 --> 00:10:50.740
+ He got more sophisticated with his use of chance operations over the next two decades.
+
+00:10:51.520 --> 00:10:54.280
+ And was still using chance operations in the 70s.
+
+00:10:56.020 --> 00:10:56.460
+ Okay.
+
+00:10:57.620 --> 00:10:57.940
+ Okay.
+
+00:10:58.820 --> 00:11:07.740
+ So, my third year at CalArts was started in the fall of 1982.
+
+00:11:09.600 --> 00:11:15.860
+ Which, as you know, was a few years after the introduction of the Timex Sinclair in the United States.
+
+00:11:18.000 --> 00:11:20.100
+ And I was unaware of its existence.
+
+00:11:20.660 --> 00:11:31.060
+ But then one day, and I can't tell you what month it was, but it was probably around November or December.
+
+00:11:32.340 --> 00:11:36.700
+ I was walking down the hall and I peeked into Brian Evans' room.
+
+00:11:36.700 --> 00:11:45.140
+ Brian Evans was a graduate student who was one of those weird students who was 10 years older than everyone else that we thought was an old man.
+
+00:11:45.960 --> 00:11:48.680
+ He was probably in his early 30s.
+
+00:11:49.800 --> 00:11:59.480
+ And he had a little TV, black and white TV, that was drawing a square spiral shape like that.
+
+00:12:00.520 --> 00:12:02.360
+ Out of little square blocks.
+
+00:12:02.840 --> 00:12:04.740
+ And I was like, what's that?
+
+00:12:05.680 --> 00:12:07.700
+ And he said, oh, it's a Timex Sinclair.
+
+00:12:07.820 --> 00:12:08.880
+ And I said, where'd you get it?
+
+00:12:08.920 --> 00:12:09.680
+ He said, Kmart.
+
+00:12:09.780 --> 00:12:10.980
+ It costs 100 bucks.
+
+00:12:11.160 --> 00:12:13.580
+ And I immediately got in my car.
+
+00:12:14.320 --> 00:12:18.240
+ Because I had 100 bucks burning in my pocket and I went and bought one.
+
+00:12:18.240 --> 00:12:22.400
+ And then subsequently, my grades plummeted.
+
+00:12:23.440 --> 00:12:27.340
+ So I got addicted to the Timex Sinclair very quickly.
+
+00:12:27.600 --> 00:12:29.000
+ I took to it very quickly.
+
+00:12:30.000 --> 00:12:36.740
+ And I think it was because of my prior exposure to analog synthesizers that I was able to do so.
+
+00:12:37.280 --> 00:12:46.260
+ I have a distinct memory very early on of encountering the page in the manual that described the random number generator.
+
+00:12:46.260 --> 00:12:52.280
+ And that made me very excited because I knew then that I could use it to do all kinds of cool things.
+
+00:12:53.680 --> 00:13:05.800
+ And the things that I wanted to do with it immediately were to fill the screen with random stuff to reproduce Brian's Spiral, which I did probably a few weeks later.
+
+00:13:08.380 --> 00:13:14.760
+ I wanted to make a program to read tarot cards because I was in the woo-woo stuff like tarot cards at the time.
+
+00:13:16.580 --> 00:13:19.660
+ And I wanted to make music with it.
+
+00:13:20.280 --> 00:13:25.760
+ And I knew that the random function was the key to all those cool things.
+
+00:13:25.760 --> 00:13:31.440
+ And that was my favorite page of the entire manual, was that page right there.
+
+00:13:32.180 --> 00:13:43.020
+ And I immediately knew what it was good for because the Buchla also had a module that was my favorite module on the Buchla, which was called the Source of Uncertainty.
+
+00:13:44.060 --> 00:13:49.780
+ And it was a module that would just output fluctuating or smoothly fluctuating or discrete random voltages.
+
+00:13:50.280 --> 00:13:57.480
+ And then you could use it to control the pitch of an oscillator and make random melodies or other things.
+
+00:13:57.860 --> 00:14:06.760
+ And almost every patch that I made on the Buchla used as its source of creativity or source of...
+
+00:14:08.760 --> 00:14:20.720
+ I don't know what you call it, was basically started with the source of uncertainty controlling a bunch of stuff to make interesting sounds.
+
+00:14:20.800 --> 00:14:25.440
+ And if you took that out of the mix, what you got was stasis, right?
+
+00:14:25.440 --> 00:14:33.880
+ So I already knew that randomness was important and noise.
+
+00:14:34.420 --> 00:14:40.520
+ And I already had a pretty good understanding of how to manipulate it in the analog realm.
+
+00:14:40.920 --> 00:14:44.060
+ And so that little page made me very excited.
+
+00:14:44.400 --> 00:14:51.440
+ And so pretty quickly, probably in the first three days, I was doing stuff like this program, although this is a Commodore program.
+
+00:14:51.440 --> 00:14:56.760
+ And if any of you have not seen this book, it's worth...
+
+00:14:56.760 --> 00:14:59.080
+ It's definitely should be on your shelf.
+
+00:15:00.320 --> 00:15:02.160
+ And that's about, you know...
+
+00:15:02.160 --> 00:15:06.740
+ I do want to mention, since you brought up this book, the author allows it to be downloaded as a PDF.
+
+00:15:07.420 --> 00:15:08.420
+ Yes, that is correct.
+
+00:15:08.860 --> 00:15:10.740
+ But buy it anyway, because...
+
+00:15:10.740 --> 00:15:11.300
+ Yes, it's awesome.
+
+00:15:11.800 --> 00:15:12.560
+ Yeah, it's awesome.
+
+00:15:13.160 --> 00:15:27.560
+ And I remember just independently coming up with a program very much like this on the Timex Sinclair and then doing variations on this, where we just alternate between sets of graphic characters and having the screen scroll.
+
+00:15:28.220 --> 00:15:40.060
+ And then I remember going into local department stores where they had computers on display and typing in this program, right?
+
+00:15:40.520 --> 00:15:44.320
+ And then leaving it to run and then just walking away.
+
+00:15:44.420 --> 00:15:54.500
+ It was like a little sort of art vandalism that you would do in the computer department, whatever department they had these things in at the time.
+
+00:15:54.500 --> 00:15:57.520
+ And because it was just such a quick thing.
+
+00:15:57.640 --> 00:16:14.380
+ And I also remember very early on having this fantasy that I could write a two or three line program that would be like the holy grail of programming.
+
+00:16:14.380 --> 00:16:21.880
+ That somewhere there was a program that was two or three lines long that would be really, really interesting and useful.
+
+00:16:22.520 --> 00:16:25.620
+ And it was just a weird intuition.
+
+00:16:26.340 --> 00:16:30.480
+ And I kind of feel like neural nets are that thing.
+
+00:16:31.540 --> 00:16:34.940
+ The basic concepts behind neural networks are very simple.
+
+00:16:35.720 --> 00:16:40.360
+ But they are capable of great wonders these days.
+
+00:16:41.040 --> 00:16:42.100
+ So anyway, cool book.
+
+00:16:43.520 --> 00:16:52.680
+ I started using programs like this as input into the video synthesizer that they had at CalArts at the time.
+
+00:16:52.940 --> 00:16:54.520
+ Sorry for the low resolution photo.
+
+00:16:56.000 --> 00:16:57.360
+ But they had one of these.
+
+00:16:57.440 --> 00:16:59.000
+ There weren't very many of these out there.
+
+00:16:59.060 --> 00:17:01.900
+ But it was essentially an analog synthesizer for video signals.
+
+00:17:03.080 --> 00:17:12.240
+ And I used Timex Sinclair Output into the video synthesizer.
+
+00:17:12.340 --> 00:17:18.640
+ And then they would warp it and spin it around and apply sine waves to it and various things and produce cool stuff.
+
+00:17:20.300 --> 00:17:21.940
+ How are you getting that input into it?
+
+00:17:21.940 --> 00:17:23.500
+ Like through the RF connection somehow?
+
+00:17:24.240 --> 00:17:24.460
+ Yeah.
+
+00:17:26.560 --> 00:17:31.360
+ Basically, I just had to get it into RCA, I think.
+
+00:17:31.580 --> 00:17:34.660
+ And then there were RCA inputs, basically.
+
+00:17:37.300 --> 00:17:39.500
+ You know, I honestly don't remember exactly.
+
+00:17:39.700 --> 00:17:43.660
+ But I think my memory is that there was an RCA input.
+
+00:17:44.340 --> 00:17:44.580
+ Okay.
+
+00:17:44.680 --> 00:17:45.260
+ That makes sense.
+
+00:17:45.760 --> 00:17:45.900
+ Yeah.
+
+00:17:46.700 --> 00:17:48.660
+ Shim, this is Gustavo.
+
+00:17:48.700 --> 00:17:49.340
+ I have a question.
+
+00:17:49.960 --> 00:17:50.100
+ Yeah.
+
+00:17:50.160 --> 00:18:02.520
+ Do you remember any problem with the video setting or video clocking problem to connect the computer with this video synthesizer?
+
+00:18:02.880 --> 00:18:04.760
+ We probably had them.
+
+00:18:05.500 --> 00:18:06.100
+ Oh.
+
+00:18:08.480 --> 00:18:10.960
+ And probably just lived with it.
+
+00:18:11.380 --> 00:18:13.520
+ I mean, I do remember seeing scan lines.
+
+00:18:14.680 --> 00:18:15.200
+ Exactly.
+
+00:18:15.620 --> 00:18:15.740
+ Yeah.
+
+00:18:15.820 --> 00:18:16.000
+ Right.
+
+00:18:16.260 --> 00:18:18.540
+ I do remember seeing scan lines.
+
+00:18:18.540 --> 00:18:21.900
+ I don't know how, yeah, sync was done.
+
+00:18:23.240 --> 00:18:25.860
+ But it's a good question.
+
+00:18:26.840 --> 00:18:26.960
+ Yeah.
+
+00:18:27.020 --> 00:18:39.260
+ No, but I remember with my computer in the 80s, I create a 10 seconds presentation in the digital mode with color using a Timex 2068.
+
+00:18:39.960 --> 00:18:52.040
+ And when I go to the TV studio and connect the machine to the TV system, we have a lot of problems to put the sync, the computer.
+
+00:18:52.380 --> 00:18:54.200
+ But the Timex in this case.
+
+00:18:54.600 --> 00:18:59.700
+ Finally, after many, many actors, okay, really was great.
+
+00:19:00.080 --> 00:19:04.640
+ But that's why I ask you, because you're working in the same area.
+
+00:19:05.300 --> 00:19:05.580
+ Yes.
+
+00:19:05.700 --> 00:19:11.320
+ But in all likelihood, not nearly to the degree of devotion and care that you were.
+
+00:19:11.720 --> 00:19:12.360
+ This was a few.
+
+00:19:16.000 --> 00:19:16.320
+ Okay.
+
+00:19:17.100 --> 00:19:17.340
+ Yeah.
+
+00:19:18.100 --> 00:19:18.440
+ Nice.
+
+00:19:19.980 --> 00:19:20.340
+ Yeah.
+
+00:19:21.780 --> 00:19:38.160
+ By the way, one of the sad things about all this stuff is that pretty much every tape, you know, videotape and audio tape and physical score, paper score that I produced at CalArts is gone.
+
+00:19:38.160 --> 00:19:46.160
+ Because I had them in storage, and the storage space had a fire back in the late 80s.
+
+00:19:47.080 --> 00:19:54.260
+ And so pretty much everything I'm telling you, I have to reconstruct from memory because I don't have the physical evidence.
+
+00:19:54.460 --> 00:19:57.160
+ And my memory, just like all our memories, is extremely unreliable.
+
+00:19:57.900 --> 00:20:02.740
+ I build up narratives that aren't true, and I kind of have to reconstruct things.
+
+00:20:02.820 --> 00:20:04.360
+ So it's definitely a problem.
+
+00:20:04.460 --> 00:20:07.520
+ And my apologies for any lies that I'm telling you today inadvertently.
+
+00:20:07.520 --> 00:20:08.740
+ No, no, no problem.
+
+00:20:08.740 --> 00:20:11.880
+ I remember the Ampex video recorder.
+
+00:20:12.080 --> 00:20:12.200
+ Yeah.
+
+00:20:12.440 --> 00:20:12.760
+ Okay.
+
+00:20:13.060 --> 00:20:13.400
+ All times.
+
+00:20:14.200 --> 00:20:14.720
+ Thank you.
+
+00:20:15.180 --> 00:20:21.140
+ So getting back to music, I had an assignment to do a longer composition.
+
+00:20:21.600 --> 00:20:27.500
+ I was taking an advanced electroacoustics composition class and had an assignment to do a longer composition.
+
+00:20:27.800 --> 00:20:29.380
+ So I planned a piece.
+
+00:20:30.320 --> 00:20:38.460
+ And this is a quick reconstruction of the score that I just did this morning and photographed on graph paper.
+
+00:20:38.940 --> 00:20:43.880
+ So, and I did it on, I did it on basically sheets of graph paper that were taped together.
+
+00:20:43.880 --> 00:20:47.640
+ So I plotted out four tracks.
+
+00:20:47.640 --> 00:20:54.440
+ The intent was to do two tracks per stereo channel and ultimately mix the piece down to a quarter inch tape.
+
+00:20:57.140 --> 00:20:58.360
+ The source material.
+
+00:20:58.360 --> 00:21:00.980
+ So this is essentially a form of Williams mix.
+
+00:21:02.860 --> 00:21:07.980
+ So I didn't know, I hadn't had all that much exposure to the actual piece Williams mix at the time.
+
+00:21:08.140 --> 00:21:16.960
+ So, but, and also I did not have Wikipedia, but I, you know, but I was trying, but I wanted to do a piece that was based on chance operations.
+
+00:21:16.960 --> 00:21:27.260
+ And I just thought to myself, if I want to do a piece that has a lot of different sounds and, um, multiple tracks, how am I going to do that?
+
+00:21:27.320 --> 00:21:38.700
+ And so, um, so, so, so the basic idea for the piece, which was called wound room, uh, was to record ambient sounds in my dorm room.
+
+00:21:38.700 --> 00:21:45.060
+ I recorded 32 of them onto reel to reel tape, borrowed a, you know, I borrowed a reel to reel tape recorder.
+
+00:21:45.060 --> 00:21:54.480
+ I recorded them in my room just by leaving the tape running all day in the room and then going back and kind of listening to it.
+
+00:21:55.000 --> 00:21:58.040
+ And actually it was probably more like two or three hours.
+
+00:21:58.040 --> 00:22:01.320
+ And then just picking out bits and pieces that sounded interesting.
+
+00:22:01.460 --> 00:22:04.640
+ So maybe someone was walking by with a boom box and it picked up a little music.
+
+00:22:04.640 --> 00:22:07.320
+ So I got that, I got some conversation in the room.
+
+00:22:08.700 --> 00:22:14.020
+ Um, I got the sound of the air conditioning, turning on and off, uh, things like that.
+
+00:22:14.320 --> 00:22:22.680
+ Um, and so I produced out of that tape, 32 tape loops.
+
+00:22:24.040 --> 00:22:33.840
+ Um, and each one was, you know, anywhere from eight inches to 20 inches of tape that was spliced together to make a loop.
+
+00:22:33.840 --> 00:22:34.720
+ So you could play it.
+
+00:22:34.720 --> 00:22:38.600
+ So, so you would load the, you would load the tape loop into the tape recorder.
+
+00:22:38.700 --> 00:22:42.880
+ And then hold one end with a pencil to, to maintain tension.
+
+00:22:42.880 --> 00:22:45.200
+ And then, and then the tape recorder would play the loop.
+
+00:22:46.360 --> 00:22:47.660
+ And, uh, so I had these tapes.
+
+00:22:47.720 --> 00:22:50.320
+ So I had this collection of tape loops that were stored in a paper bag.
+
+00:22:51.560 --> 00:22:58.180
+ And then for each track of the piece, I had this set of, are these trapezoids or, I think they're trapezoids.
+
+00:22:58.380 --> 00:22:59.500
+ I'm going to call them trapezoids.
+
+00:23:01.100 --> 00:23:04.180
+ Uh, uh, uh, I had these, these set of shapes.
+
+00:23:04.440 --> 00:23:07.140
+ One end is how long it takes to mix in.
+
+00:23:07.800 --> 00:23:11.120
+ And then it plays for a certain amount of time and then it mixes out.
+
+00:23:11.120 --> 00:23:14.920
+ And as it, as it fades out, the next piece is coming in.
+
+00:23:15.540 --> 00:23:27.400
+ And so random numbers were needed to determine basically the length of this slope, the length of this duration, the length of this slope, and so on for each track.
+
+00:23:28.300 --> 00:23:34.720
+ Um, and then in addition, random numbers, I, I, I computed two random numbers for each sound.
+
+00:23:34.720 --> 00:23:37.760
+ So the first random number is the tape loop that's being used.
+
+00:23:38.000 --> 00:23:44.560
+ And the second random number was used to determine the effects that would be applied to the tape loop while it was being heard.
+
+00:23:44.640 --> 00:23:54.500
+ And that included pitch changes, playing it in reverse, um, filtering it in various ways, applying, uh, delay effects to it, et cetera.
+
+00:23:54.500 --> 00:24:01.500
+ And so there was a set of effects that were applied to it that were, um, mostly accomplished on the Buchla itself.
+
+00:24:02.460 --> 00:24:10.220
+ Uh, so, so the, the output of the tape recorder was fed through the Buchla and then back out to another tape recorder that was recording it.
+
+00:24:10.900 --> 00:24:15.140
+ And I used, uh, two track tape basically to record.
+
+00:24:15.880 --> 00:24:21.200
+ So, uh, so, so track a here would have been recorded to two track tape on the left channel.
+
+00:24:21.200 --> 00:24:28.160
+ I would have done this sound just by manually mixing it in over five seconds, letting it play, mixing it out.
+
+00:24:28.760 --> 00:24:37.020
+ And then at the 10 second mark, I would, or, you know, when, when this one was due to come in, I would then start recording that one, fade it in.
+
+00:24:38.060 --> 00:24:48.560
+ Then I would mix that whole thing down to a single channel onto, um, another tape that gave me track a, and I would do the same thing for track B, track C, track D.
+
+00:24:48.700 --> 00:24:51.020
+ And then the whole thing was mixed down to a quarter inch tape.
+
+00:24:52.320 --> 00:24:55.160
+ Um, and that was the piece basically.
+
+00:24:55.620 --> 00:25:01.600
+ Uh, so, uh, so let's talk about the random numbers.
+
+00:25:01.680 --> 00:25:05.640
+ So, so I needed, so to make this piece, I needed random numbers.
+
+00:25:05.740 --> 00:25:09.000
+ Now, I don't know what came first, the Timex Sinclair or this piece.
+
+00:25:10.980 --> 00:25:18.020
+ Um, my memory says I had the Sinclair and I kind of designed the piece around the Sinclair, but I suspect that's not what happened.
+
+00:25:18.100 --> 00:25:25.760
+ What probably happened was I was already working on the piece and I was finding it extremely tedious to produce large collections of random numbers.
+
+00:25:27.900 --> 00:25:37.780
+ And the way that I was producing the random numbers initially was using the three coin method of generating I Ching hexagrams.
+
+00:25:37.840 --> 00:25:43.460
+ This was a thing that John Cage did, although he used Yarrow stalks because he was a beast.
+
+00:25:44.700 --> 00:25:49.660
+ Um, so for those of you that aren't, uh, aren't familiar with the I Ching, this is the I Ching.
+
+00:25:49.940 --> 00:25:51.620
+ This is the copy I had at CalArts.
+
+00:25:51.700 --> 00:25:54.380
+ I still happen to have that because I didn't have it in storage.
+
+00:25:55.200 --> 00:25:58.760
+ And it's a set of 64 verses.
+
+00:25:59.760 --> 00:25:59.940
+ Woo!
+
+00:26:00.600 --> 00:26:10.820
+ Each of which is associated with a, uh, hexagram, which is the six lines, which is essentially a binary code.
+
+00:26:11.640 --> 00:26:15.640
+ And it gives you a number from zero to 63 or one to 64, one to 64.
+
+00:26:15.640 --> 00:26:20.040
+ When you're talking about the I Ching, it's not base zero or it doesn't start, they don't start counting it at zero.
+
+00:26:20.740 --> 00:26:24.740
+ And it naturally lends itself to binary encoding, obviously.
+
+00:26:25.200 --> 00:26:29.660
+ Um, and you could simply just use a flat random number generator to generate it.
+
+00:26:29.660 --> 00:26:39.000
+ And a common easier method of generating these hexagrams is to flip, uh, three coins to produce the result of each line.
+
+00:26:40.940 --> 00:26:44.480
+ And if you do that, it gives you a, uh, a flat distribution.
+
+00:26:44.480 --> 00:26:49.260
+ So you have an equal likelihood of getting any of the hexagrams.
+
+00:26:50.260 --> 00:26:56.020
+ Um, but the traditional method is to use a bundle of 50 yarrow stocks.
+
+00:26:56.580 --> 00:27:04.820
+ Um, and then there's a, an elaborate method to subdivide, to subdivide the stocks and manipulate them in your hands.
+
+00:27:04.820 --> 00:27:21.220
+ And that method, the traditional method has different statistics than the coin flip method, in which certain hexagrams are more likely to occur, especially ones with broken lines, are more likely to occur, uh, the yin ones are more likely to occur than the yang ones that have the solid lines.
+
+00:27:22.820 --> 00:27:24.220
+ Um, that's interesting.
+
+00:27:24.680 --> 00:27:40.940
+ And in general, um, I think it is, it's an interesting idea when you're using random numbers to make art or, you know, screensavers and things like that to not just use a perfectly flat random number, uh, flat PRNG.
+
+00:27:42.020 --> 00:27:48.140
+ Um, those are desirable if you're doing cryptography, you want it as flat, as statistically flat as possible.
+
+00:27:48.440 --> 00:27:58.960
+ But for art, it's kind of nice to have a sweet spot and then have outliers that don't occur as frequently because, because, because then you're kind of, you kind of stay in a comfort zone.
+
+00:27:59.380 --> 00:28:06.260
+ And then when you get something different, it's a, it's a rare and perceptually that makes it more interesting, I think.
+
+00:28:06.480 --> 00:28:08.320
+ So that's what I was hoping to get.
+
+00:28:08.500 --> 00:28:12.420
+ Although whether I got it, I don't know, but I did.
+
+00:28:13.100 --> 00:28:18.420
+ So, you know, Jim, I, that reminds me, it sounds like, did you go completely random or did you sometimes focus?
+
+00:28:18.440 --> 00:28:32.020
+ I went completely random, but I was using an algorithm that, that had a weight that, that, that had preference for certain sounds.
+
+00:28:32.180 --> 00:28:39.680
+ And, and, and you could hear that in the piece a little bit, but again, the piece was very laborious to construct.
+
+00:28:39.680 --> 00:28:44.040
+ So I, I didn't, I didn't, I didn't have anything to compare it to, but that was the intent.
+
+00:28:45.120 --> 00:28:46.580
+ Um, great question though.
+
+00:28:46.740 --> 00:28:52.860
+ Um, it, it feels like if you're doing a, an aleatoric piece.
+
+00:28:55.860 --> 00:29:01.560
+ In tribute to John Cage, it kind of violates the spirit to actually tweak it.
+
+00:29:02.120 --> 00:29:05.360
+ I would be very interested to know if Cage actually tweaked his own stuff.
+
+00:29:05.440 --> 00:29:06.600
+ I seriously doubt it.
+
+00:29:06.600 --> 00:29:10.200
+ It was, it wasn't, it wasn't his MO.
+
+00:29:11.220 --> 00:29:16.740
+ Um, so the final piece was about five and a half minutes long.
+
+00:29:17.060 --> 00:29:19.700
+ It would have been about 200 feet of tape.
+
+00:29:20.300 --> 00:29:31.000
+ It was performed, uh, two years in a row at an electroacoustic music festival at Cal Arts in the Royal Disney Concert Hall, which was sort of a small to medium sized recital hall.
+
+00:29:32.020 --> 00:29:37.860
+ Um, a 200 foot tape roughly fits a 14 foot by 14 foot room.
+
+00:29:38.440 --> 00:29:42.560
+ And in my memory, the tape recorder was over here in the corner.
+
+00:29:42.900 --> 00:29:48.920
+ The tape went all the way around the room, all the way back, uh, to the entrance doors.
+
+00:29:49.540 --> 00:29:56.880
+ Then there were, uh, I had mounted spools on the wall so that it would go over the entrance door so people could go in without bumping into the tape.
+
+00:29:57.360 --> 00:30:00.080
+ And so it basically encircled the room.
+
+00:30:00.380 --> 00:30:02.400
+ It was being pulled by the tape recorder.
+
+00:30:02.720 --> 00:30:06.000
+ There was no planning in this in my memory.
+
+00:30:06.000 --> 00:30:10.920
+ I just got lucky that it happened to pretty much fit the size of the room that it was played in.
+
+00:30:12.440 --> 00:30:35.100
+ And, um, that score that I showed you, uh, I gave to a friend of mine who was in the art school and he made a pretty version of it using magazine cutouts from magazines, uh, where each trapezoid or whatever it is, is replaced with a, uh, magazine cutout.
+
+00:30:35.780 --> 00:30:41.540
+ Um, and that was projected using a slide carousel on the wall that was not synchronized in any way to the tape.
+
+00:30:42.260 --> 00:30:45.540
+ And so there was basically a projection here of the score.
+
+00:30:45.780 --> 00:30:49.780
+ There was a single chair in the middle of the room for people that walked in and it just ran all day.
+
+00:30:51.220 --> 00:30:52.260
+ And that was the piece.
+
+00:30:52.660 --> 00:30:57.780
+ Um, this is a reconstruction of the piece that I did, uh, using, uh, FFmpeg.
+
+00:30:58.500 --> 00:31:00.900
+ And this was sort of an interesting intellectual project.
+
+00:31:00.900 --> 00:31:05.700
+ This one's eight channels rather than four channels, but I used, uh, essentially the same techniques.
+
+00:31:06.500 --> 00:31:10.820
+ Um, I recorded ambient sounds in the house during the pandemic.
+
+00:31:11.220 --> 00:31:16.820
+ Um, and then I attempted to construct the piece entirely with FFmpeg.
+
+00:31:16.820 --> 00:31:28.500
+ So the visuals you're seeing were constructed using call like clipping calls and combining, uh, videos, uh, still images in FFmpeg.
+
+00:31:28.500 --> 00:31:32.740
+ And the audio was mixed and the effects were applied using FFmpeg.
+
+00:31:32.740 --> 00:31:43.140
+ So I made a little Python library that basically allowed me to, um, create a script of events that were then converted into FFmpeg calls.
+
+00:31:43.140 --> 00:31:47.460
+ And the entire piece took about, you know, 15 minutes, 20 minutes to construct.
+
+00:31:48.100 --> 00:31:49.940
+ And that's the thing that was sent to you.
+
+00:31:50.580 --> 00:31:52.980
+ And I'll just play a few minutes of it.
+
+00:31:52.980 --> 00:32:06.420
+ Um, so again, a reconstruction, a tribute, uh, uh, uh, to quote Tenation C of a song which no longer exists, uh, that was burned in the fire.
+
+00:32:06.420 --> 00:32:11.300
+ Um, and made using modern techniques without the use of a time accident.
+
+00:32:12.820 --> 00:32:16.180
+ Coded in Python and constructed an FFmpeg.
+
+00:32:16.180 --> 00:32:18.100
+ But it sounded a little bit like this.
+
+00:32:19.700 --> 00:32:21.460
+ It's a little different than Williams Mix.
+
+00:32:21.460 --> 00:32:22.660
+ There's less going on.
+
+00:32:22.660 --> 00:32:26.580
+ That has a lot to do with the timing and the sound choices.
+
+00:32:34.660 --> 00:32:35.940
+ So do I hear people talking?
+
+00:32:35.940 --> 00:32:36.660
+ Is that what that is?
+
+00:32:36.660 --> 00:32:37.140
+ Yep.
+
+00:32:37.140 --> 00:32:43.860
+ And you're, and they're sped up because a random number said that particular clip needs to be played at double speed.
+
+00:32:46.820 --> 00:32:47.540
+ That's my wife.
+
+00:32:47.540 --> 00:32:52.420
+ And, and dead center is a little drawing of the, uh, composition.
+
+00:32:54.100 --> 00:32:54.500
+ Yep.
+
+00:33:02.980 --> 00:33:05.620
+ That was probably another graph paper reconstruction of B.
+
+00:33:05.620 --> 00:33:06.420
+ Yeah.
+
+00:33:06.420 --> 00:33:07.460
+ Um.
+
+00:33:07.460 --> 00:33:22.820
+ So, how, I'm just curious, you know, from the Python perspective, how difficult was it to, for you to figure this out?
+
+00:33:22.820 --> 00:33:23.380
+ Yeah.
+
+00:33:23.380 --> 00:33:24.660
+ It's a weekend project.
+
+00:33:24.660 --> 00:33:25.380
+ Okay.
+
+00:33:25.380 --> 00:33:25.780
+ Yeah.
+
+00:33:25.780 --> 00:33:26.260
+ Okay.
+
+00:33:26.260 --> 00:33:33.940
+ It wasn't, I, I got really excited by the idea that I could construct it entirely in FFmpeg.
+
+00:33:33.940 --> 00:33:38.180
+ It seemed, it was like one of those weird, I don't know, a lot of you are probably the same way where you're like,
+
+00:33:38.180 --> 00:33:44.100
+ how can I make a program that does this amazing thing on a original Sinclair architecture, right?
+
+00:33:45.380 --> 00:33:53.300
+ So it's, it's an interesting constraint to be under because FFmpeg wasn't really designed to be a music audio graphics workstation.
+
+00:33:53.780 --> 00:33:59.300
+ So that was sort of the interesting challenge was, can I make this relatively simple piece?
+
+00:34:02.260 --> 00:34:03.940
+ Can I make this relatively simple piece?
+
+00:34:08.020 --> 00:34:17.860
+ Have both the display, the synchronized display score and the audio pretty much completely mixed by command line calls to FFmpeg.
+
+00:34:19.380 --> 00:34:29.140
+ Um, and so most of the work was, most of the work was figuring, was like testing the individual operations,
+
+00:34:29.140 --> 00:34:33.460
+ like the individual audio effects and the individual video things they needed to do,
+
+00:34:33.460 --> 00:34:38.420
+ just to see that I could do them and then combine them into multiple calls.
+
+00:34:38.420 --> 00:34:40.180
+ So that it was just mostly trial and error.
+
+00:34:40.900 --> 00:34:44.180
+ Um, and then the actual construction of the piece was relatively simple because,
+
+00:34:46.260 --> 00:34:48.500
+ yeah, it's not a, not a complicated piece.
+
+00:34:49.380 --> 00:34:50.420
+ So that's the piece.
+
+00:34:51.140 --> 00:34:53.460
+ I don't listen to stuff like this for pleasure.
+
+00:34:53.460 --> 00:35:06.420
+ Um, so, um, I just find it interesting.
+
+00:35:08.500 --> 00:35:10.500
+ Okay, now how do I get out of here?
+
+00:35:10.500 --> 00:35:11.460
+ There we go.
+
+00:35:11.460 --> 00:35:13.780
+ Oh, this is the shameless plug portion of the.
+
+00:35:13.780 --> 00:35:14.100
+ Yeah.
+
+00:35:15.780 --> 00:35:18.260
+ Hey, go to my puzzle website, get free puzzles.
+
+00:35:19.380 --> 00:35:21.380
+ Um, feed your puzzle addiction.
+
+00:35:22.100 --> 00:35:26.260
+ Um, so I've been, I've been doing puzzles since, uh, for about almost 20 years now.
+
+00:35:26.260 --> 00:35:33.060
+ And, uh, I have lots of them and, uh, um, some of them run daily in the print edition of the New York Times.
+
+00:35:33.380 --> 00:35:40.820
+ And, um, many of them are available in interactive form for you to do on your iPad or phone.
+
+00:35:40.820 --> 00:35:46.180
+ Although an iPad's better and, uh, they are all there for you to have for free.
+
+00:35:47.540 --> 00:35:48.020
+ Enjoy.
+
+00:35:49.540 --> 00:35:50.900
+ And that is my presentation.
+
+00:35:51.540 --> 00:36:01.940
+ Jim, how did you get from, you know, going to school for, uh, you know, composition to now I, now I make puzzles on the daily.
+
+00:36:03.460 --> 00:36:04.900
+ Well, that was a long journey.
+
+00:36:04.900 --> 00:36:10.180
+ Um, first of all, um, let's see, I picked up computers.
+
+00:36:10.820 --> 00:36:15.620
+ In 82, which was my third year in, in the bachelor program at CalArts.
+
+00:36:16.980 --> 00:36:24.900
+ At that point, I got so addicted to programming the Timex Sinclair and, and later the Vic 20, a few months later.
+
+00:36:26.100 --> 00:36:30.260
+ That I would just, I would be up all night programming that thing.
+
+00:36:30.260 --> 00:36:33.060
+ And then I would just be like a zombie in the morning.
+
+00:36:33.300 --> 00:36:35.620
+ Um, I just loved it so much.
+
+00:36:35.620 --> 00:36:37.540
+ And then my grades tanked.
+
+00:36:37.540 --> 00:36:39.540
+ Well, the weed didn't help either.
+
+00:36:39.540 --> 00:36:49.060
+ And, uh, and, uh, so it was pretty clear by the time I was in my senior year.
+
+00:36:50.740 --> 00:36:55.940
+ That I was not going to get, um, financial aid for the master's program.
+
+00:36:58.020 --> 00:37:03.540
+ And so I was going to be kicked out or, or, you know, I was going to graduate and then I would be out in the street.
+
+00:37:03.540 --> 00:37:07.860
+ And then I could either try to have a career in the music industry.
+
+00:37:09.540 --> 00:37:17.620
+ And, or use my computer skills, which were already obviously in higher demand than music skills.
+
+00:37:18.100 --> 00:37:20.740
+ Like there's no ad, there were no ads in the classified section.
+
+00:37:22.020 --> 00:37:24.580
+ Need a composer must have a BFA.
+
+00:37:27.140 --> 00:37:27.540
+ Right.
+
+00:37:28.740 --> 00:37:29.940
+ I have never seen that.
+
+00:37:29.940 --> 00:37:40.980
+ Um, and, but there were a lot of, a lot of jobs for people who knew how to use computers, um, who were self-taught at that time.
+
+00:37:40.980 --> 00:37:41.860
+ There still are.
+
+00:37:41.860 --> 00:37:42.420
+ Yeah.
+
+00:37:42.420 --> 00:37:42.820
+ Yeah.
+
+00:37:42.820 --> 00:37:43.220
+ Yeah.
+
+00:37:43.780 --> 00:37:52.020
+ And, uh, I, I, I don't think, you know, having a computer science background is a prerequisite for, for being a good software engineer.
+
+00:37:52.020 --> 00:37:55.060
+ It, it, it's nice, but it's not, it's not necessary.
+
+00:37:55.060 --> 00:38:02.740
+ So, so I got a job, uh, even before I graduated, I got a job, um, doing programming at, uh, at a local small business.
+
+00:38:02.740 --> 00:38:20.900
+ And then, um, a few months after I graduated, I got a better job at a salary position and, uh, continued working, doing programming, learn C, um, which took a few tries.
+
+00:38:22.020 --> 00:38:33.300
+ Going from basic, going from basic to C was a challenge because the whole pointer thing kind of made my brain explode because basic was so much easier.
+
+00:38:33.300 --> 00:38:36.660
+ Um, and, um, Oh yeah.
+
+00:38:36.660 --> 00:38:43.860
+ And then I, uh, the first job we were using D based D based two and D based did not have a random number generator.
+
+00:38:43.860 --> 00:38:48.180
+ And I was trying to do music programming and D based, but it didn't have a random number generator.
+
+00:38:48.740 --> 00:38:58.820
+ So I would spawn out to a basic program, have it generate like 200 numbers and then go back into D based and use the table of 200 numbers to generate music.
+
+00:38:58.820 --> 00:39:02.020
+ Cause D based was a more elegant language otherwise.
+
+00:39:02.980 --> 00:39:04.060
+ And it was really dumb.
+
+00:39:04.060 --> 00:39:10.100
+ Uh, eventually I just scrapped D based and just was doing music programming and, and basic.
+
+00:39:10.100 --> 00:39:25.140
+ And, um, um, the last year I was at Cal arts, I did a very elaborate piece that was for seven pianists playing six upright pianos in a grand arranged in a circle, uh, playing computer generated counterpoint.
+
+00:39:26.180 --> 00:39:35.200
+ And that was, and that was, that was more, uh, more computationally sophisticated piece than, than the time mixing player piece.
+
+00:39:36.560 --> 00:39:44.320
+ Um, so yeah, so at that point I'm working in, uh, it was a real estate information firm dial up service.
+
+00:39:44.320 --> 00:39:52.360
+ And then I got into, I was one of the many people that got into multimedia edutainment in the early nineties.
+
+00:39:52.360 --> 00:40:08.440
+ I was working for time Warner, um, and then co-founded a early internet startup called the palace, which was a avatar chat system that I created while I was at time Warner that got spun out into a company.
+
+00:40:08.440 --> 00:40:14.140
+ It then died during the, um, the first.com bubble, if you all remember that.
+
+00:40:15.100 --> 00:40:21.220
+ Um, and then I was doing, I was working for, uh,
+
+00:40:21.220 --> 00:40:30.300
+ um, doing, um, embedded programming for cable TV boxes, have some patents for that, not, but I hate patents.
+
+00:40:30.300 --> 00:40:34.880
+ And then, uh, um, what happened?
+
+00:40:35.460 --> 00:40:46.460
+ Uh, and, uh, Yahoo, um, Flickr, um, the variety of startups.
+
+00:40:46.460 --> 00:40:50.680
+ And then eventually, um, how did I get into puzzles?
+
+00:40:50.780 --> 00:40:56.120
+ So, so while I was doing all that stuff, the Sudoku craze happened and I got interested in puzzle construction.
+
+00:40:56.120 --> 00:40:59.120
+ I'd already been interested in, um, computer chess.
+
+00:41:00.760 --> 00:41:10.480
+ In general, by the way, if you're interested in the puzzle stuff, um, I was on a podcast and talked about it at greater length, uh, called good game.
+
+00:41:10.540 --> 00:41:22.520
+ Um, the good game podcast and talked about it, but basically because, you know, I'm, I'm self-taught and, uh, I'm self-taught because I'm really shitty at any other kind of taught.
+
+00:41:22.620 --> 00:41:24.020
+ Uh, I, I don't listen.
+
+00:41:24.060 --> 00:41:24.920
+ I'm not a good listener.
+
+00:41:25.300 --> 00:41:27.420
+ I need to kind of do hands-on trial and error.
+
+00:41:27.460 --> 00:41:28.040
+ That's how I learned.
+
+00:41:28.120 --> 00:41:29.160
+ I learned with my fingers.
+
+00:41:30.040 --> 00:41:37.760
+ Um, and so I did a lot of, uh, clones of popular software as a way to teach myself.
+
+00:41:37.760 --> 00:41:49.020
+ Like how do you do a communication program like pro com, um, or, or, um, Q modem or, you know, one of those, uh, so I made my own, how do you do a spreadsheet?
+
+00:41:49.020 --> 00:41:53.920
+ So I made my own and then every now and then I would encounter something like I had no idea how it was done.
+
+00:41:53.920 --> 00:41:55.760
+ And one of those was computer chess engines.
+
+00:41:55.760 --> 00:42:01.040
+ And so I spent, so, so then I got really into computer chess engines just because I wanted to understand how it was done.
+
+00:42:01.040 --> 00:42:08.880
+ And similarly, I got into programming Sudoku because I didn't know how it was done initially.
+
+00:42:09.940 --> 00:42:15.880
+ And since then, and that was like 2005, uh, since then I've gotten really into it.
+
+00:42:16.380 --> 00:42:24.300
+ Uh, and I have programmed probably a hundred different logic puzzles, uh, including some fairly elaborate ones.
+
+00:42:24.300 --> 00:42:30.140
+ And it's a, it's a, it's a fun, you know, that's my puzzle is, is to, is to make the puzzles.
+
+00:42:30.400 --> 00:42:32.060
+ It's fun and also exercise.
+
+00:42:33.160 --> 00:42:33.820
+ Very cool.
+
+00:42:34.240 --> 00:42:34.740
+ Very cool.
+
+00:42:36.800 --> 00:42:40.120
+ Uh, anybody has any questions for Jim?
+
+00:42:40.980 --> 00:42:47.540
+ If anybody's interested, I created a 400 puzzle, 16 by 16 Sudoku PDF.
+
+00:42:50.500 --> 00:42:51.020
+ Nice.
+
+00:42:52.240 --> 00:42:52.840
+ Uh, yeah.
+
+00:42:52.940 --> 00:42:53.840
+ If you'd like to start with.
+
+00:42:54.160 --> 00:42:54.320
+ No answers.
+
+00:42:55.960 --> 00:42:56.480
+ Yeah.
+
+00:42:57.900 --> 00:42:59.480
+ I'm always interested in location.
+
+00:42:59.760 --> 00:43:01.240
+ Uh, Jim, are you still in the Bay area?
+
+00:43:02.460 --> 00:43:06.960
+ No, I'm, I, I, I, I'm still in Los Angeles, which is where Cal arts was.
+
+00:43:07.400 --> 00:43:12.060
+ Oh, I thought it was, I thought Cal arts was in SFO or SF, but okay.
+
+00:43:12.360 --> 00:43:12.500
+ Yeah.
+
+00:43:12.500 --> 00:43:13.080
+ It makes sense.
+
+00:43:13.320 --> 00:43:20.900
+ Uh, so Botnick was from there cause he was at the, at the mills tape center up there, but he came down to LA to, to, to teach at Cal arts.
+
+00:43:21.400 --> 00:43:24.920
+ Um, but no, I've, I've been in LA ever since I'm originally from the East coast.
+
+00:43:26.880 --> 00:43:28.560
+ Um, but, uh, but, uh, yeah.
+
+00:43:28.560 --> 00:43:29.820
+ I'm in the Bay area, so yeah.
+
+00:43:29.820 --> 00:43:30.720
+ Just North of you.
+
+00:43:32.260 --> 00:43:32.620
+ Cool.
+
+00:43:32.740 --> 00:43:32.960
+ Where?
+
+00:43:33.900 --> 00:43:34.920
+ Um, the Bay area.
+
+00:43:35.140 --> 00:43:40.340
+ I live in Union City, North of Fremont, South of Oakland, North of San Jose, that sort of thing.
+
+00:43:40.700 --> 00:43:41.060
+ Yeah.
+
+00:43:41.400 --> 00:43:48.740
+ Well, for years I wanted to live in the Bay area, but, um, and, uh, it just never worked out.
+
+00:43:48.740 --> 00:43:51.360
+ And now I'm kind of glad I don't.
+
+00:43:52.100 --> 00:43:53.200
+ Well, I grew up here.
+
+00:43:53.560 --> 00:43:59.660
+ I've been, the last time I was in LA, I had a day to burn at LA and I've seen nothing I was interested in seeing.
+
+00:44:00.080 --> 00:44:01.440
+ So I like it up here.
+
+00:44:02.260 --> 00:44:02.380
+ Yeah.
+
+00:44:02.420 --> 00:44:02.600
+ Yeah.
+
+00:44:02.780 --> 00:44:04.040
+ I just said, totally understood.
+
+00:44:04.560 --> 00:44:11.200
+ Well, Jim, um, you haven't actually, like you said, you got into computer programming after you graduated with a music degree.
+
+00:44:11.960 --> 00:44:16.080
+ No, I got into computer programming while I was studying for my music degree.
+
+00:44:16.320 --> 00:44:18.100
+ But that's, but you finished with a music degree, correct?
+
+00:44:18.700 --> 00:44:18.980
+ Yes.
+
+00:44:19.320 --> 00:44:19.520
+ Yeah.
+
+00:44:19.580 --> 00:44:22.560
+ So I guess my question is, have you done any music professionally?
+
+00:44:22.560 --> 00:44:23.860
+ I don't think I heard that.
+
+00:44:24.320 --> 00:44:30.440
+ Cause I see you in the background there, you have keyboard and like a music stand and some other instrument right by the door.
+
+00:44:30.500 --> 00:44:30.940
+ It looks like.
+
+00:44:31.340 --> 00:44:32.140
+ So tell me about that.
+
+00:44:32.600 --> 00:44:33.620
+ I do it for pleasure.
+
+00:44:33.720 --> 00:44:34.000
+ I see.
+
+00:44:34.900 --> 00:44:46.500
+ And, uh, I've been a little weary of trying to do it for more than pleasure because there are things that I've done for pleasure, which people have paid me to do.
+
+00:44:46.560 --> 00:44:47.720
+ And then they no longer are fun.
+
+00:44:48.640 --> 00:44:49.460
+ That makes sense.
+
+00:44:50.180 --> 00:44:54.180
+ I'm a little weary of that, but, um, uh,
+
+00:44:54.180 --> 00:44:54.820
+ but yes, I do.
+
+00:44:54.900 --> 00:44:57.040
+ I continue to do music for pleasure every few months.
+
+00:44:57.080 --> 00:44:58.500
+ I get really into modular synthesis.
+
+00:44:58.800 --> 00:45:00.940
+ That's there's a Eurorack system behind me.
+
+00:45:01.180 --> 00:45:06.380
+ Um, and I'm in a band with my kids and, uh, uh, yeah.
+
+00:45:06.760 --> 00:45:16.900
+ And we, you know, get occasional gigs at local bars and people's parties and stuff, but nothing, nothing serious.
+
+00:45:18.280 --> 00:45:23.180
+ Um, I have done a lot of, I have continued to periodically do a lot of experimental music.
+
+00:45:23.540 --> 00:45:30.680
+ Um, one of the more interesting things I did about, uh, almost 20 years ago was, is called the Whitney music box.
+
+00:45:31.040 --> 00:45:32.380
+ You can Google that.
+
+00:45:32.380 --> 00:45:40.180
+ And, uh, uh, it's, uh, it's sort of an interesting, um, music, music plus math thing.
+
+00:45:41.780 --> 00:45:43.040
+ It's worth checking out.
+
+00:45:44.420 --> 00:46:00.820
+ Jim, when you, um, when we were first talking and you mentioned the I Ching, it reminded me that, um, someone, I don't know who, who, uh, someone wrote a program called the Dragon's Companion for the 2068.
+
+00:46:01.060 --> 00:46:03.920
+ I'm just going to show that real quick here, because I have some screen captures.
+
+00:46:04.600 --> 00:46:10.460
+ Um, so here's my, my suggestion is, uh, 2068s are available on eBay.
+
+00:46:10.460 --> 00:46:20.420
+ They're kind of pricey for what they are, but you know, you can get one and, um, this will, you know, do, do it, do it for you.
+
+00:46:20.480 --> 00:46:23.060
+ You know, it's a coin toss, um, I Ching.
+
+00:46:24.020 --> 00:46:27.300
+ And so there's a couple interesting things about this.
+
+00:46:27.640 --> 00:46:30.240
+ Uh, I don't know if you can pick up in the upper left-hand corner.
+
+00:46:30.340 --> 00:46:32.600
+ It says, how do you do 85 columns?
+
+00:46:32.600 --> 00:46:48.700
+ I think that part of the author, the person who wrote the program, part of his idea was here just to demonstrate this 85 column mode that was available in the 2068, the 2068, like the 1000 was 32 by 24.
+
+00:46:49.160 --> 00:46:49.600
+ Yeah.
+
+00:46:50.240 --> 00:46:51.900
+ So you had to do some special programming.
+
+00:46:52.560 --> 00:46:58.060
+ Um, but this will, you know, give you the, you know, toss the I Ching for you.
+
+00:46:58.820 --> 00:47:06.000
+ Tell you what the, you know, what the various, uh, uh, uh, hex, hex, hexagrams mean.
+
+00:47:06.860 --> 00:47:07.380
+ Theoretically.
+
+00:47:08.380 --> 00:47:12.400
+ Um, and then tells you a little bit about it.
+
+00:47:13.880 --> 00:47:14.880
+ Absolutely insane.
+
+00:47:15.640 --> 00:47:17.200
+ Yeah, that was very cool.
+
+00:47:17.740 --> 00:47:24.580
+ Um, the program I, I, I wrote just generated lists of numbers, which I then manually wrote down.
+
+00:47:24.720 --> 00:47:25.340
+ Oh my gosh.
+
+00:47:25.700 --> 00:47:26.040
+ Okay.
+
+00:47:26.460 --> 00:47:35.780
+ Now, if I had known that there were books that you could buy that were filled with random numbers, I probably would have gone and bought one, but I didn't know they existed because we didn't have Wikipedia.
+
+00:47:37.580 --> 00:47:39.300
+ And I wasn't going to tell tech.
+
+00:47:41.980 --> 00:47:42.720
+ Very cool.
+
+00:47:43.120 --> 00:47:43.560
+ Very cool.
+
+00:47:43.760 --> 00:47:44.360
+ Well, thank you, Jim.
+
+00:47:44.620 --> 00:47:45.500
+ Thank you very much.
+
+00:47:46.020 --> 00:47:53.580
+ Um, I love hearing about, you know, how, how people use their computers and usually it's, you know, I got it.
+
+00:47:53.640 --> 00:47:55.860
+ I learned to program, uh, my grades tank.
+
+00:47:56.000 --> 00:48:01.960
+ So, you know, you fit that portion, uh, not often.
+
+00:48:02.620 --> 00:48:06.900
+ I took it apart and, and, and, and learned how to solder things.
+
+00:48:07.160 --> 00:48:16.720
+ That is also usually a big portion of, you know, at least 50% of the population is I took it apart and I put a new heat sink on it and, you know, attached a keyboard to it.
+
+00:48:17.360 --> 00:48:19.860
+ And the other 50% is they do that and they break it.
+
+00:48:20.260 --> 00:48:20.580
+ Right.
+
+00:48:20.960 --> 00:48:21.160
+ Right.
+
+00:48:21.800 --> 00:48:23.100
+ I took it apart and then it broke.
+
+00:48:27.420 --> 00:48:31.640
+ Uh, yeah, I never, I, I, I, I never got that deep into it.
+
+00:48:31.720 --> 00:48:36.880
+ I was really interested in programming, but that was kind of where it ended.
+
+00:48:37.420 --> 00:48:37.680
+ Yeah.
+
+00:48:38.160 --> 00:48:38.400
+ Yeah.
+
+00:48:38.700 --> 00:48:39.260
+ Very cool.
+
+00:48:40.540 --> 00:48:41.260
+ Very cool.
+
+00:48:41.560 --> 00:48:42.080
+ Thank you, sir.
+
+00:48:44.080 --> 00:48:46.000
+ Hey, Tim Horner.
+
+00:48:47.840 --> 00:48:48.280
+ Yep.
+
+00:48:49.380 --> 00:48:51.300
+ Uh, are you ready for the baton?
+
+00:48:52.900 --> 00:48:53.340
+ Yes.
+
+00:48:53.420 --> 00:48:53.640
+ Yes.
+
+00:48:53.700 --> 00:48:54.360
+ Everyone's ready.
+
+00:48:54.720 --> 00:48:54.960
+ Okay.
+
+00:48:55.080 --> 00:48:56.560
+ I'm going to spotlight you.
+
+00:48:57.000 --> 00:49:10.860
+ And I'll really, all I'm going to say, Tim, is about your, your, uh, what you're going to show us is that, uh, I think that this is a thing that a few of you will like.
+
+00:49:12.080 --> 00:49:13.200
+ So take it away, Tim.
+
+00:49:13.740 --> 00:49:14.400
+ Good teaser.
+
+00:49:14.960 --> 00:49:16.100
+ Um, cool.
+
+00:49:16.420 --> 00:49:17.840
+ Um, um, some backstory.
+
+00:49:18.320 --> 00:49:24.000
+ Um, a few years ago, um, I, I play with Timex Sinclair stuff.
+
+00:49:24.000 --> 00:49:29.480
+ Um, and a few years ago, my partner wanted to get me a present and I says, as long as it's broken.
+
+00:49:29.720 --> 00:49:38.180
+ Um, and so she got some broken, um, ZX81s from the UK and it came with some ZX printers and they're the rabbit hole starts.
+
+00:49:38.500 --> 00:49:41.860
+ Um, so, um, and this is actually one of them.
+
+00:49:42.220 --> 00:49:48.240
+ Um, it, um, it had a broken belt in it because all they all do, the belt deteriorates.
+
+00:49:48.240 --> 00:49:54.520
+ Um, so I 3D printed a, a new belt for it, got it working, um, and then got into, well, how does it work?
+
+00:49:55.000 --> 00:50:06.120
+ And so Stuart's, um, come on this meeting before and, and I did some stuff with him where we drove, uh, either one of these or a, a TS2040, um, with an Arduino.
+
+00:50:06.560 --> 00:50:09.680
+ And Stuart's got a wonderful site with all instructions.
+
+00:50:09.900 --> 00:50:18.620
+ He sells a little kit on eBay to, if you're, if you want to not use a Timex or a, or a, or a Zeddy to, um, to chat to these things, it does that.
+
+00:50:19.160 --> 00:50:24.960
+ Um, so that was, um, driving one, but then of course the counterpart is how to be one.
+
+00:50:25.340 --> 00:50:31.140
+ And so, um, I teased this to David like May or April, quite a while ago.
+
+00:50:31.520 --> 00:50:36.540
+ Um, and so, um, um, here's a version of the board.
+
+00:50:36.560 --> 00:50:45.180
+ Um, with serial and parallel ports, um, the mandatory Pico, um, little SD card.
+
+00:50:45.600 --> 00:51:01.720
+ Um, and so, um, what it does is it lets you print, um, to a regular printer from, um, uh, from your, either a ZX81, a TS1000, Spectrum, and, and, and obviously the 2068.
+
+00:51:02.060 --> 00:51:08.200
+ So, um, um, if I could flip screens, Oh, that's, that was off.
+
+00:51:08.540 --> 00:51:09.840
+ Let me try the other button.
+
+00:51:10.800 --> 00:51:13.600
+ Oh, right.
+
+00:51:14.660 --> 00:51:16.080
+ Hopefully that's flipped over.
+
+00:51:16.540 --> 00:51:18.820
+ Is that back the front for you guys or right the way around?
+
+00:51:19.120 --> 00:51:19.820
+ It's the right way around.
+
+00:51:20.520 --> 00:51:20.760
+ Cool.
+
+00:51:21.360 --> 00:51:27.360
+ Um, so, um, um, if I, um, if I run this, which is just, oh, what's run?
+
+00:51:27.680 --> 00:51:38.520
+ Um, hang on, I have to get on some way of seeing, um, if I run this, um, break and hit sort of copy, which copies the screen.
+
+00:51:40.480 --> 00:51:47.320
+ Um, in the background is the dulcet sound of my dot matrix printer, um, which can bear with me.
+
+00:51:53.320 --> 00:51:58.500
+ It's, um, flip back to me, because you probably don't need to see this.
+
+00:51:58.960 --> 00:52:01.140
+ Um, come on.
+
+00:52:02.340 --> 00:52:08.260
+ Um, has printed out, uh, well, it's hard to see, um, printed out what we just saw on the screen.
+
+00:52:08.960 --> 00:52:12.300
+ Um, I've got a little, um, thing that does sort of double the, the dots.
+
+00:52:12.500 --> 00:52:14.300
+ So it's sort of a higher resolution.
+
+00:52:14.880 --> 00:52:17.580
+ Um, but the same number of it's, it's 120 dots print.
+
+00:52:17.580 --> 00:52:18.940
+ So it just doubles everything up.
+
+00:52:19.500 --> 00:52:22.380
+ Um, it also, um,
+
+00:52:24.000 --> 00:52:28.420
+ It also works with these little, uh, FPOS three inch, um, printers.
+
+00:52:28.980 --> 00:52:31.680
+ Um, so if I hit the copy again,
+
+00:52:32.580 --> 00:52:35.820
+ Oh, and, um,
+
+00:52:39.720 --> 00:52:40.900
+ And why didn't I copy?
+
+00:52:41.220 --> 00:52:41.600
+ There you go.
+
+00:52:41.660 --> 00:52:42.480
+ The demo gods.
+
+00:52:42.900 --> 00:52:43.880
+ Oh, it's turned off.
+
+00:52:44.760 --> 00:52:45.480
+ Let me turn it on.
+
+00:52:46.880 --> 00:52:47.180
+ Right.
+
+00:52:47.520 --> 00:52:48.560
+ One more time with feeling.
+
+00:52:54.740 --> 00:52:55.580
+ And so that's.
+
+00:52:56.040 --> 00:52:57.320
+ Is that printer a noiseless?
+
+00:52:57.560 --> 00:52:58.640
+ I mean, relatively speaking.
+
+00:52:59.260 --> 00:53:00.020
+ Fairly quiet.
+
+00:53:00.080 --> 00:53:02.700
+ And there's the, the same hello thing.
+
+00:53:02.940 --> 00:53:03.200
+ Yeah.
+
+00:53:03.200 --> 00:53:03.980
+ It's pretty quiet.
+
+00:53:04.040 --> 00:53:09.740
+ Um, it's, um, it's plugged in with serial at the moment, but these come with wifi and Bluetooth.
+
+00:53:09.740 --> 00:53:13.560
+ So on my to do list is to actually have completely wireless cause it's battery powered.
+
+00:53:13.620 --> 00:53:14.880
+ It's, it's rechargeable.
+
+00:53:15.100 --> 00:53:21.040
+ So, um, um, and, and you can get sort of better resolution too, but, um, anyway, so that's the.
+
+00:53:22.220 --> 00:53:25.900
+ Now everyone thinks, well, Hey, this was available back in the, in the eighties,
+
+00:53:25.900 --> 00:53:30.760
+ Memotech and DK Tronics and everyone else allowed you to print off, uh, on it with a regular printer.
+
+00:53:31.580 --> 00:53:34.100
+ But there's more, if I could share a screen.
+
+00:53:36.720 --> 00:53:40.620
+ Um, that one, let me just hide this.
+
+00:53:42.200 --> 00:53:43.640
+ Oh, no, I actually want to flip over.
+
+00:53:45.100 --> 00:53:48.400
+ So it's actually the three prints that I just did have been actually captured.
+
+00:53:48.400 --> 00:53:53.720
+ Um, I wonder if your screen, um, have been captured on the, on the machine.
+
+00:53:53.720 --> 00:54:03.880
+ Um, and if indeed, if I, um, if I just L print something, um, something like that, give it a second.
+
+00:54:06.040 --> 00:54:09.280
+ Um, he says, give it a second and it doesn't refresh.
+
+00:54:12.460 --> 00:54:16.660
+ Oh, there is, um, it should have auto refresh, but you know, still, still a few things.
+
+00:54:16.660 --> 00:54:18.160
+ Um, you didn't share your screen.
+
+00:54:19.000 --> 00:54:19.900
+ Oh, sorry.
+
+00:54:21.940 --> 00:54:22.960
+ Sorry, sorry, sorry.
+
+00:54:22.960 --> 00:54:23.440
+ Sorry.
+
+00:54:23.500 --> 00:54:24.700
+ Let me hit the share button.
+
+00:54:24.880 --> 00:54:25.180
+ Right.
+
+00:54:26.080 --> 00:54:29.080
+ Um, so hopefully you can see it now.
+
+00:54:29.320 --> 00:54:34.240
+ Um, and so, um, yeah, so, you know, I'll hopefully see if another L print works.
+
+00:54:37.720 --> 00:54:42.220
+ Um, um, yeah, not sure why it didn't come through.
+
+00:54:43.120 --> 00:54:45.100
+ Um, but anyway, there's the, the second one I just did.
+
+00:54:45.340 --> 00:54:46.100
+ Um, so that's.
+
+00:54:46.100 --> 00:54:47.340
+ Are those bitmaps, Tim?
+
+00:54:47.440 --> 00:54:48.140
+ What are, what are those?
+
+00:54:48.680 --> 00:54:51.040
+ Yeah, we, well, let me, let me leap into that.
+
+00:54:51.400 --> 00:54:54.160
+ So, um, so by default, you capture it here.
+
+00:54:54.260 --> 00:54:57.240
+ You can turn off the printing to the actual printers and just have capture.
+
+00:54:57.660 --> 00:54:59.340
+ Um, you can turn off the capture.
+
+00:54:59.900 --> 00:55:03.320
+ You can turn off the actual printer if you want, so that you're just getting capture.
+
+00:55:03.720 --> 00:55:09.260
+ Um, so you don't need to plug a device in, um, um, but yeah, so these are, um, these are
+
+00:55:09.260 --> 00:55:16.920
+ if you sort of save image, um, R and D bitmaps, B and P files, um, um, but there's way more
+
+00:55:16.920 --> 00:55:17.260
+ to that.
+
+00:55:17.340 --> 00:55:19.140
+ The, um, there's all sorts of options.
+
+00:55:19.520 --> 00:55:23.600
+ You can sort of say, Hey, this is, uh, the gray background, but Hey, I want a TS 2040,
+
+00:55:23.600 --> 00:55:25.780
+ which pretty much put it on white paper.
+
+00:55:26.220 --> 00:55:29.840
+ Um, um, you can say whether you want it as a PNG or a JPEG.
+
+00:55:29.840 --> 00:55:34.460
+ And then if you, um, save as now, you've got a JPEG file.
+
+00:55:34.940 --> 00:55:37.100
+ Um, so that would all be well and good.
+
+00:55:38.060 --> 00:55:44.280
+ Um, but also, and there's more, um, you can, um, you can actually flip these over and it
+
+00:55:44.280 --> 00:55:45.840
+ actually does a, this is a font.
+
+00:55:45.840 --> 00:55:48.320
+ Now it's at these, this has now been converted to text.
+
+00:55:49.320 --> 00:55:54.980
+ So if you, um, uh, if you go into notepad and paste it, it's actually readable text.
+
+00:55:54.980 --> 00:55:58.340
+ It doesn't look like a sort of an OCR budget OCR on it.
+
+00:55:59.720 --> 00:56:02.780
+ Um, and so all of these, uh, this is actually a font.
+
+00:56:03.140 --> 00:56:05.820
+ If you hit the Z make bass, it actually gives you an encode.
+
+00:56:05.820 --> 00:56:07.760
+ You could then load with Z make bass.
+
+00:56:07.820 --> 00:56:13.200
+ And so, um, it doesn't matter with regular texts, but if I go to the SD card, which is
+
+00:56:13.200 --> 00:56:20.360
+ also there, um, if you, um, if you pick something like this, um, that has, um, various
+
+00:56:20.360 --> 00:56:24.880
+ font character, you see on the Z make bass, they use this backslash quote and stuff to,
+
+00:56:25.000 --> 00:56:29.620
+ to refer to the, um, does sort of the block characters and other various characters.
+
+00:56:30.140 --> 00:56:35.660
+ Um, so yeah, it does a conversion into a format that then you can actually reload into the
+
+00:56:35.660 --> 00:56:36.140
+ machine.
+
+00:56:36.760 --> 00:56:42.540
+ Um, the, um, it also recognizes if the line starts with line numbers.
+
+00:56:42.780 --> 00:56:47.160
+ So if you flip this, either what it's done, if you look back here, this line actually wrapped
+
+00:56:47.160 --> 00:56:51.240
+ line one 60, but it recognizes it starts with a line number sort of unwraps it.
+
+00:56:51.720 --> 00:56:54.020
+ So you sort of, this is actually a single line now.
+
+00:56:54.760 --> 00:57:01.900
+ Um, so, um, uh, and you can sort of, you can grab these guys and copy them and paste them
+
+00:57:01.900 --> 00:57:02.340
+ around.
+
+00:57:02.340 --> 00:57:06.720
+ So you can move them back and forth between the, the various devices, um, the various,
+
+00:57:06.720 --> 00:57:08.400
+ um, internal and SD card.
+
+00:57:09.120 --> 00:57:14.220
+ Um, uh, what else is useful or the printing you can, um, if you turn the printer on, it can
+
+00:57:14.220 --> 00:57:18.480
+ either be serial where you can figure up all the settings or parallel, which is much easier
+
+00:57:18.480 --> 00:57:18.960
+ to drive.
+
+00:57:19.440 --> 00:57:23.080
+ And that corresponds to the two ports on the, on the device.
+
+00:57:24.360 --> 00:57:29.900
+ Um, and to, um, and to really sort of, you know, dial it up to 11, um, I thought
+
+00:57:29.900 --> 00:57:32.600
+ installation's always a trouble with these sorts of bits of software.
+
+00:57:32.600 --> 00:57:36.920
+ Oh, by the way, sorry, I forgot to mention, this is being hosted just locally on my machine,
+
+00:57:37.020 --> 00:57:38.480
+ but it actually hosts itself.
+
+00:57:38.940 --> 00:57:42.400
+ So you can open, and this is actually onto the device itself.
+
+00:57:43.340 --> 00:57:46.240
+ And so this is the Pico sharing up the pages.
+
+00:57:46.440 --> 00:57:47.480
+ It's sort of self hosting.
+
+00:57:47.780 --> 00:57:49.020
+ It's connected to the wifi.
+
+00:57:49.640 --> 00:57:51.400
+ It's chatting at the moment over the wifi.
+
+00:57:52.420 --> 00:57:56.360
+ Um, um, and, but configuring is always a bit of a hassle.
+
+00:57:56.940 --> 00:58:02.080
+ So, um, what I did is, um, um, included in here the ability to connect over just, so the
+
+00:58:02.080 --> 00:58:04.220
+ idea is you'd copy on the micro Python.
+
+00:58:04.360 --> 00:58:05.380
+ That's just a file.
+
+00:58:05.600 --> 00:58:07.060
+ You, the thing acts like a drive.
+
+00:58:07.160 --> 00:58:07.820
+ You drag that on.
+
+00:58:07.980 --> 00:58:12.140
+ Once you've got micro Python on there, um, you can connect it over a serial port, over
+
+00:58:12.140 --> 00:58:14.380
+ a USB port, and you can jump in.
+
+00:58:15.600 --> 00:58:16.900
+ And that's not talking.
+
+00:58:17.000 --> 00:58:17.800
+ Why is that not chatting?
+
+00:58:18.060 --> 00:58:21.740
+ Um, that's annoying.
+
+00:58:22.240 --> 00:58:26.520
+ Um, so yeah, you can actually configure the, the network and the password, although it's
+
+00:58:26.520 --> 00:58:29.260
+ not talking at the moment for some strange reason.
+
+00:58:29.840 --> 00:58:30.240
+ Interesting.
+
+00:58:30.900 --> 00:58:32.240
+ Um, are you established?
+
+00:58:32.920 --> 00:58:33.400
+ Yeah.
+
+00:58:33.460 --> 00:58:35.220
+ I don't know why it's sort of gone.
+
+00:58:37.180 --> 00:58:37.620
+ Hmm.
+
+00:58:38.120 --> 00:58:39.720
+ Maybe the old off and on is a plan.
+
+00:58:45.720 --> 00:58:46.440
+ We need Roy.
+
+00:58:46.440 --> 00:58:50.580
+ Oh, yeah, let me, um, power everything off a lot.
+
+00:58:54.080 --> 00:58:56.660
+ The demo gods, um, defeating me.
+
+00:59:00.340 --> 00:59:00.780
+ Right.
+
+00:59:00.900 --> 00:59:01.540
+ That's connected.
+
+00:59:08.000 --> 00:59:08.440
+ Interesting.
+
+00:59:09.500 --> 00:59:12.980
+ Um, well, that's annoying because I was going to show the install, which copies the software
+
+00:59:12.980 --> 00:59:13.600
+ down to it.
+
+00:59:14.020 --> 00:59:18.560
+ Um, but for some odd reason, the, the serial is not working.
+
+00:59:19.120 --> 00:59:21.220
+ Do you have to change it from control over serial?
+
+00:59:21.400 --> 00:59:22.220
+ Do you have to turn that off?
+
+00:59:23.020 --> 00:59:24.280
+ Yeah, not really.
+
+00:59:24.420 --> 00:59:25.920
+ It's, um, yeah.
+
+00:59:26.040 --> 00:59:29.540
+ So yeah, theoretically this should work, but it's going to fail because yeah.
+
+00:59:29.660 --> 00:59:29.920
+ Anyway.
+
+00:59:30.100 --> 00:59:33.820
+ So what it would do is normally have a little progress bar and copy all these files over.
+
+00:59:33.820 --> 00:59:39.080
+ Um, if it was working for the demo, which it has not, not worked before, but you know,
+
+00:59:39.320 --> 00:59:40.100
+ how can it be?
+
+00:59:41.060 --> 00:59:42.180
+ Um, yeah.
+
+00:59:42.180 --> 00:59:42.760
+ And that's all.
+
+00:59:42.840 --> 00:59:49.880
+ And the other one is, uh, if you flip back to here, um, the, um, you can hit like a print
+
+00:59:49.880 --> 00:59:55.040
+ and actually put it on your, your regular PC printer, if you want to, um, um, is there
+
+00:59:55.040 --> 00:59:59.140
+ anything else interesting on, oh, there's a download button, which just pulls the, the JPEG
+
+00:59:59.140 --> 01:00:03.220
+ or the PDF or whatever you've got down to the appropriate place, um, just wherever your
+
+01:00:03.220 --> 01:00:04.360
+ downloads go to.
+
+01:00:04.860 --> 01:00:08.860
+ Um, and I think that's sort of pretty much everything.
+
+01:00:10.680 --> 01:00:18.440
+ Um, so Tim, you wrote, you, you designed this, I'll, I'll, I'll be, you know, very, uh,
+
+01:00:18.580 --> 01:00:19.480
+ high scientific here.
+
+01:00:19.480 --> 01:00:25.920
+ You've designed this doodad that plugs into the back of, you know, anything from an 81
+
+01:00:25.920 --> 01:00:40.140
+ to a spectrum to a 2068 captures, um, L print, L list and copy output.
+
+01:00:41.820 --> 01:00:47.560
+ Um, and then can send it to a real printer to a, of either serial or parallel.
+
+01:00:47.700 --> 01:00:51.240
+ So like an Epson, you know, whatever that you can get these days.
+
+01:00:52.080 --> 01:00:58.600
+ Um, I, I can't even imagine where you would get a serial printer these days, but, uh, and,
+
+01:00:58.740 --> 01:01:03.620
+ and, you know, for authenticity, if you know, if your heart, heart desires such a thing,
+
+01:01:03.640 --> 01:01:09.060
+ you can get a, uh, tiny thermal printer from someplace like Ali express and print to that.
+
+01:01:09.060 --> 01:01:17.020
+ Um, or send it to your computer and not only do you get the graphic capture of it, you get,
+
+01:01:17.220 --> 01:01:23.580
+ you know, like you said, the, the cheap OCR, the crazy output.
+
+01:01:24.200 --> 01:01:28.560
+ Now the OCR doesn't work on, on the sine wave plots, right?
+
+01:01:30.080 --> 01:01:30.600
+ Yeah.
+
+01:01:31.060 --> 01:01:31.580
+ Yeah.
+
+01:01:31.660 --> 01:01:31.840
+ Sorry.
+
+01:01:32.200 --> 01:01:33.020
+ You get wackiness.
+
+01:01:34.100 --> 01:01:34.620
+ Yeah.
+
+01:01:34.740 --> 01:01:34.960
+ Yeah.
+
+01:01:35.120 --> 01:01:38.080
+ I'll briefly do the thing of that.
+
+01:01:38.080 --> 01:01:39.540
+ Um, um, um, share.
+
+01:01:40.320 --> 01:01:44.920
+ Um, so if I go to, oh, everything's unplugged now, I've got it in my hand.
+
+01:01:45.040 --> 01:01:51.820
+ Um, um, yeah, it, it produces the, if it finds a character, it can't figure out in the font.
+
+01:01:51.880 --> 01:01:53.500
+ It just produced a sort of question mark.
+
+01:01:53.500 --> 01:01:56.440
+ So you get a, a set of question marks.
+
+01:01:56.740 --> 01:02:02.720
+ Um, the, um, I should, I've actually unplugged it, but the, um, it either comes with like the
+
+01:02:02.720 --> 01:02:09.340
+ built-in ports, um, or the, um, the same sort of connector as your sort of semi-standard PC.
+
+01:02:09.340 --> 01:02:10.680
+ And that, then that's what this was.
+
+01:02:10.680 --> 01:02:13.460
+ Oh, regular PC ports.
+
+01:02:13.460 --> 01:02:17.020
+ So it's gotta be about a dozen, uh, dozen of those on eBay right now.
+
+01:02:17.020 --> 01:02:21.500
+ Yeah, you can get the serial parallel together as well.
+
+01:02:21.500 --> 01:02:25.020
+ Um, um, um, yeah.
+
+01:02:25.020 --> 01:02:26.580
+ So, uh, exactly good summary, David.
+
+01:02:26.580 --> 01:02:28.120
+ That's, that's exactly what it does.
+
+01:02:29.200 --> 01:02:33.520
+ This is, um, all the software runs on the browser.
+
+01:02:35.360 --> 01:02:41.500
+ Yeah, the, the, the user stuff's all front end in the browser and then the, the, the back
+
+01:02:41.500 --> 01:02:42.300
+ end's all Python.
+
+01:02:42.300 --> 01:02:44.700
+ Um, what's doing the browser?
+
+01:02:44.700 --> 01:02:49.660
+ Is it the, what's, what's serving the software for the browser?
+
+01:02:49.660 --> 01:02:51.560
+ Is it the Pico?
+
+01:02:52.560 --> 01:02:53.120
+ Uh, yeah.
+
+01:02:53.120 --> 01:02:59.300
+ So the second screen I hit, um, uh, if it doesn't, if it doesn't can, cause it's unplugged.
+
+01:02:59.300 --> 01:03:02.220
+ Um, let me, um, share that.
+
+01:03:04.040 --> 01:03:07.260
+ So this screen here was just served locally.
+
+01:03:07.260 --> 01:03:10.660
+ I've just got, um, there's like half a dozen different ways of serving files locally.
+
+01:03:10.660 --> 01:03:13.580
+ I've got a Python, one line Python command that does it.
+
+01:03:13.960 --> 01:03:17.300
+ But if you're in a node, there's a one line node thing will serve up files locally.
+
+01:03:17.300 --> 01:03:21.160
+ Uh, you can do it with PHP, all sorts of, um, and languages.
+
+01:03:21.160 --> 01:03:22.340
+ You can share up files locally.
+
+01:03:22.340 --> 01:03:23.140
+ That's what this is.
+
+01:03:23.240 --> 01:03:25.920
+ And this one is actually hosted on the Pico itself.
+
+01:03:26.420 --> 01:03:26.820
+ Wow.
+
+01:03:27.420 --> 01:03:29.740
+ So that's the self-hosting as it were.
+
+01:03:29.740 --> 01:03:33.580
+ Um, so the intention is to have this up on.
+
+01:03:33.920 --> 01:03:38.220
+ Um, one of the GitHub pages, um, you should be able to connect and download the, install
+
+01:03:38.220 --> 01:03:42.480
+ the software, um, which unfortunately couldn't demo for some insane reason.
+
+01:03:42.480 --> 01:03:47.300
+ Um, and then, um, and then once it's installed, you can then just then browse to it locally.
+
+01:03:47.300 --> 01:03:49.140
+ Um, so yeah.
+
+01:03:49.140 --> 01:03:50.140
+ Wow.
+
+01:03:50.140 --> 01:03:51.140
+ Yeah.
+
+01:03:51.140 --> 01:03:59.640
+ So the, um, the Pico is a, a web socket server and a regular web server, HTML web server.
+
+01:03:59.640 --> 01:04:04.760
+ And if the web socket stuff was working, it would actually refresh as the stuff comes through.
+
+01:04:04.760 --> 01:04:07.060
+ Um, but clearly nothing's working today.
+
+01:04:07.060 --> 01:04:11.120
+ Um, although both of those things did work an hour ago.
+
+01:04:11.120 --> 01:04:12.120
+ Yeah.
+
+01:04:12.120 --> 01:04:13.120
+ Yeah.
+
+01:04:13.120 --> 01:04:18.120
+ Well, the only thing missing is the smell of the burning paper, right?
+
+01:04:18.120 --> 01:04:19.120
+ Hmm.
+
+01:04:19.120 --> 01:04:20.120
+ Hmm.
+
+01:04:20.120 --> 01:04:21.120
+ Hmm.
+
+01:04:21.120 --> 01:04:24.120
+ Um, yeah.
+
+01:04:24.120 --> 01:04:33.120
+ And so, um, um, it's just the, uh, the board and, um, it plugs into ZX81 spectrum, um, TS1000.
+
+01:04:33.120 --> 01:04:42.120
+ Um, it works everywhere except caveat, um, on a ZX81 with no extra memory unexpanded.
+
+01:04:42.120 --> 01:04:45.120
+ It doesn't actually have a full screen, um, just due to the design.
+
+01:04:45.120 --> 01:04:50.820
+ So when you hit copy, it, it sort of doesn't work because it's expecting, you know, the 32
+
+01:04:50.820 --> 01:04:52.120
+ characters, 256 pictures across.
+
+01:04:52.120 --> 01:04:54.120
+ So that's the only place it doesn't work.
+
+01:04:54.120 --> 01:04:58.120
+ A TS1000 has 2K memory and it expands out and it all works.
+
+01:04:58.120 --> 01:05:04.120
+ So the copy doesn't work on an unexpanded ZX81, but everything, the old print and L list and
+
+01:05:04.120 --> 01:05:05.120
+ everything else works everywhere.
+
+01:05:05.120 --> 01:05:10.120
+ Uh, David's asking, does it work on a, um, um, David Solli's asking, does it work on a
+
+01:05:10.120 --> 01:05:17.120
+ spectrum next effort spectrum next supports ZX printer, um, or a TS, um, 2040?
+
+01:05:17.120 --> 01:05:18.120
+ Yes, it does.
+
+01:05:18.120 --> 01:05:20.120
+ I haven't tried that.
+
+01:05:20.120 --> 01:05:26.120
+ I've tried it on a, I've tried it on the Timex, the ZX81, uh, spectrum plus, uh, a regular
+
+01:05:26.120 --> 01:05:33.120
+ spectrum and the TS2068 and everything works except for the copy on the unexpanded ZX81.
+
+01:05:33.120 --> 01:05:35.120
+ Cause it actually emulates.
+
+01:05:35.120 --> 01:05:41.120
+ Uh, cause the original ones back in the eighties that did Centronics printing, they just substitute
+
+01:05:41.120 --> 01:05:43.120
+ the Roman and do their own print routines.
+
+01:05:43.120 --> 01:05:45.120
+ This, this doesn't do that.
+
+01:05:45.120 --> 01:05:47.120
+ It just, it just acts like a printer.
+
+01:05:47.120 --> 01:05:48.120
+ Sorry.
+
+01:05:48.120 --> 01:05:49.120
+ You're going to save this stuff.
+
+01:05:49.120 --> 01:05:50.120
+ Yes.
+
+01:05:50.120 --> 01:05:58.120
+ No, the question is, eh, you emulate, eh, 2040 printer or spectrum printer.
+
+01:05:58.120 --> 01:06:02.120
+ The question is regarding the input output port.
+
+01:06:02.120 --> 01:06:09.120
+ The original printer does not is full decoded on the IO map.
+
+01:06:09.120 --> 01:06:19.120
+ Eh, you are using the same decoding IO lines or just full decoding the F1 port.
+
+01:06:19.120 --> 01:06:20.120
+ Yeah.
+
+01:06:20.120 --> 01:06:24.120
+ It's using the same decoding as the TS2068.
+
+01:06:24.120 --> 01:06:31.120
+ The original ZX81, um, only used one address port and on the, obviously it clashed in the
+
+01:06:31.120 --> 01:06:32.120
+ 2068.
+
+01:06:32.120 --> 01:06:35.120
+ So they use two, um, they use address two and address seven.
+
+01:06:35.120 --> 01:06:41.120
+ Um, so it does the same partial decoding as, as the actual TS2040, um, which is backward
+
+01:06:41.120 --> 01:06:43.120
+ compatible with the ZX printer.
+
+01:06:43.120 --> 01:06:48.120
+ Um, but yeah, it, it, it, it, you know, it's mirrored all over the place.
+
+01:06:48.120 --> 01:06:51.120
+ Um, but essentially it does the same decoding.
+
+01:06:51.120 --> 01:06:52.120
+ Hmm.
+
+01:06:52.120 --> 01:06:53.120
+ Okay.
+
+01:06:53.120 --> 01:06:54.120
+ Yeah.
+
+01:06:54.120 --> 01:06:55.120
+ My question was oriented.
+
+01:06:55.120 --> 01:07:03.120
+ If in case you're have a full decoding, I can use the mirror, eh, IO ports.
+
+01:07:03.120 --> 01:07:05.120
+ That isn't my question oriented.
+
+01:07:05.120 --> 01:07:10.120
+ If you use single one, I can use the next of the ports.
+
+01:07:10.120 --> 01:07:11.120
+ Yep.
+
+01:07:11.120 --> 01:07:12.120
+ Yep.
+
+01:07:12.120 --> 01:07:13.120
+ Yeah.
+
+01:07:13.120 --> 01:07:14.120
+ It's, it's, it's, it's an emulation.
+
+01:07:14.120 --> 01:07:19.120
+ It's exactly the same as the 2040, um, in that respect.
+
+01:07:19.120 --> 01:07:20.120
+ Great.
+
+01:07:20.120 --> 01:07:27.120
+ And Tim, for, for the deep, uh, trivia aficionados, you discovered something about the difference between
+
+01:07:27.120 --> 01:07:34.120
+ the spectrum, uh, character set and the 2068 character set.
+
+01:07:34.120 --> 01:07:35.120
+ Yeah.
+
+01:07:35.120 --> 01:07:43.120
+ If you nerd out on fonts, the, um, it turns out for whatever reason, although the TS2068 is
+
+01:07:43.120 --> 01:07:45.120
+ is a spectrum with extra bits.
+
+01:07:45.120 --> 01:07:50.120
+ Someone decided the W lowercase W and lowercase M, uh, shouldn't be so skinny.
+
+01:07:50.120 --> 01:07:52.120
+ So they made them one pixel.
+
+01:07:52.120 --> 01:07:58.120
+ They put an extra dot between the, the little bumps of the M and the, the hoops of the W.
+
+01:07:58.120 --> 01:08:03.120
+ And so I found that out with my OCR when I was, um, when I printed and, and it wouldn't sort
+
+01:08:03.120 --> 01:08:04.120
+ of capture the characters.
+
+01:08:04.120 --> 01:08:08.120
+ And so, um, um, so this supports both.
+
+01:08:08.120 --> 01:08:12.120
+ Now it, uh, if it detects one or the other, it just assumes it's a lowercase W.
+
+01:08:12.120 --> 01:08:17.120
+ Um, I think that came up before, uh, I think Ryan might've actually talked about it.
+
+01:08:17.120 --> 01:08:18.120
+ I think.
+
+01:08:18.120 --> 01:08:19.120
+ Yeah.
+
+01:08:19.120 --> 01:08:20.120
+ Yeah.
+
+01:08:20.120 --> 01:08:21.120
+ Sorry, David.
+
+01:08:21.120 --> 01:08:22.120
+ Oh, no, it's good.
+
+01:08:22.120 --> 01:08:23.120
+ Yeah.
+
+01:08:23.120 --> 01:08:24.120
+ That's possible.
+
+01:08:24.120 --> 01:08:37.120
+ What I was asking, um, was clearly he's doing the OCR in, in the Python on the Pico.
+
+01:08:37.120 --> 01:08:42.120
+ If there would be, you know, you would need a little routine, you could have a little machine
+
+01:08:42.120 --> 01:08:51.120
+ code routine that you call that would send the current font via the font pointer to the
+
+01:08:51.120 --> 01:08:53.120
+ Pico to use.
+
+01:08:53.120 --> 01:08:59.120
+ So if you, you know, it'd be an extra step that you obviously had to load that code and
+
+01:08:59.120 --> 01:09:00.120
+ run it.
+
+01:09:00.120 --> 01:09:04.120
+ And then it would just use whatever font was in use on the device.
+
+01:09:04.120 --> 01:09:11.120
+ Now you can't use that on the, uh, 81, of course, but sort of the, the decodes all in
+
+01:09:11.120 --> 01:09:12.120
+ JavaScript side.
+
+01:09:12.120 --> 01:09:15.120
+ It's just bitmaps as far as the, the Python.
+
+01:09:15.120 --> 01:09:22.120
+ And this is this thing and the, um, and the really, so if you send a custom character,
+
+01:09:22.120 --> 01:09:23.120
+ it's just bitmaps.
+
+01:09:23.120 --> 01:09:24.120
+ It'll just all work.
+
+01:09:24.120 --> 01:09:29.120
+ And so the only real usage of having the UDG stuff would be to then do the, the OCR
+
+01:09:29.120 --> 01:09:30.120
+ on it.
+
+01:09:30.120 --> 01:09:34.120
+ And even then you'd have to then also build a font that shows the character.
+
+01:09:34.120 --> 01:09:35.120
+ The UDD.
+
+01:09:35.120 --> 01:09:39.120
+ So you'd have to sort of build a font on the fly, um, to make that work.
+
+01:09:39.120 --> 01:09:43.120
+ Um, if you wanted to do the OCR, but, um, but that's, that's doable.
+
+01:09:43.120 --> 01:09:46.120
+ There's, there's, yeah, just another thing to do.
+
+01:09:46.120 --> 01:09:50.120
+ I'm sure there's a, a JavaScript library out there that builds fonts.
+
+01:09:50.120 --> 01:09:56.120
+ Um, and David's using that on his website, which is a Timex font.
+
+01:09:56.120 --> 01:10:01.120
+ And then there's a font for a ZX81 spectrum, which can actually coexist with each other.
+
+01:10:01.120 --> 01:10:02.120
+ Oh, sorry, David.
+
+01:10:02.120 --> 01:10:03.120
+ Yeah.
+
+01:10:03.120 --> 01:10:04.120
+ Yeah.
+
+01:10:04.120 --> 01:10:07.120
+ Well, so I was going to say that you, uh, you know, you encoded this all into a true type
+
+01:10:07.120 --> 01:10:08.120
+ font.
+
+01:10:08.120 --> 01:10:09.120
+ Yep.
+
+01:10:09.120 --> 01:10:11.120
+ Uh, five piece, which is available on GitHub.
+
+01:10:11.120 --> 01:10:12.120
+ Yeah.
+
+01:10:12.120 --> 01:10:18.120
+ So that was another rabbit hole was building the fonts, but yeah, so there's all the block
+
+01:10:18.120 --> 01:10:21.120
+ characters actually mapped to the equivalent Unicode block characters.
+
+01:10:21.120 --> 01:10:27.120
+ Um, no, if I hadn't unplugged everything, um, I could have shown in the, the hash there's,
+
+01:10:27.120 --> 01:10:28.120
+ there's a checkerboard.
+
+01:10:28.120 --> 01:10:30.120
+ They all map over to the Unicode.
+
+01:10:30.120 --> 01:10:37.120
+ Um, some of them don't, um, the inverse characters don't map over, but there's a sort of inverse,
+
+01:10:37.120 --> 01:10:40.120
+ um, ABC, um, but with a circle around them.
+
+01:10:40.120 --> 01:10:44.120
+ So everything maps over as much as possible to the Unicode character sets.
+
+01:10:44.120 --> 01:10:50.120
+ Um, um, and depending on which Unicode, which font you've got, they have more or less support.
+
+01:10:50.120 --> 01:10:53.120
+ For, um, for, for some of those characters.
+
+01:10:53.120 --> 01:10:59.120
+ Um, yeah, I should plug it back in and be able to share that, but whatever.
+
+01:10:59.120 --> 01:11:01.120
+ I suppose it's academic early.
+
+01:11:01.120 --> 01:11:12.120
+ Um, the, the, the M and W has this different bitmap.
+
+01:11:12.120 --> 01:11:13.120
+ Yeah.
+
+01:11:13.120 --> 01:11:16.120
+ They're the only characters, the lowercase M lowercase M and lowercase.
+
+01:11:16.120 --> 01:11:17.120
+ Yeah.
+
+01:11:17.120 --> 01:11:18.120
+ Yeah.
+
+01:11:18.120 --> 01:11:19.120
+ Yeah.
+
+01:11:19.120 --> 01:11:20.120
+ Yeah.
+
+01:11:20.120 --> 01:11:23.120
+ It's, um, I don't know why, why they decided that was a, um, a thing to do.
+
+01:11:23.120 --> 01:11:26.120
+ Um, yeah, that's such a bizarre thing to decide to change.
+
+01:11:26.120 --> 01:11:27.120
+ Yeah.
+
+01:11:27.120 --> 01:11:30.120
+ Let me just quickly do a show and tell of that.
+
+01:11:30.120 --> 01:11:35.120
+ Um, oh, and I pick share second button.
+
+01:11:35.120 --> 01:11:36.120
+ Um, yeah.
+
+01:11:36.120 --> 01:11:42.120
+ So if you down this and flip it over, see, these are all Unicode characters.
+
+01:11:42.120 --> 01:11:48.120
+ Um, but it doesn't understand the backward, the question marks are actually in the, this is ZX81.
+
+01:11:48.120 --> 01:11:50.120
+ Um, that's actually in that font.
+
+01:11:50.120 --> 01:11:51.120
+ Um, the pounds there.
+
+01:11:51.120 --> 01:12:07.120
+ Um, so if you, if you copy all this and put it into notepad, um, um, these are all the, whatever the font is default font on windows notepad and see the inverse ones.
+
+01:12:07.120 --> 01:12:08.120
+ I pick those.
+
+01:12:08.120 --> 01:12:13.120
+ Um, it doesn't understand the, a couple of the characters, but most of them I found equivalents.
+
+01:12:13.120 --> 01:12:16.120
+ Oh, there's three that it doesn't understand as part of the block stuff.
+
+01:12:16.120 --> 01:12:22.120
+ Um, but then this is the Unicode pound and, um, and all the various other characters.
+
+01:12:22.120 --> 01:12:25.120
+ Um, the hash it understands.
+
+01:12:25.120 --> 01:12:31.120
+ Um, but yes, so the, um, I think the Unicode doesn't have those gray blocks.
+
+01:12:31.120 --> 01:12:32.120
+ Right.
+
+01:12:32.120 --> 01:12:33.120
+ Oh yeah.
+
+01:12:33.120 --> 01:12:34.120
+ Yeah.
+
+01:12:34.120 --> 01:12:35.120
+ The funky.
+
+01:12:35.120 --> 01:12:36.120
+ Yeah.
+
+01:12:36.120 --> 01:12:37.120
+ Whatever it, hang on.
+
+01:12:37.120 --> 01:12:40.120
+ What is it on the, or some of the, or some of them, I think there is.
+
+01:12:40.120 --> 01:12:41.120
+ Yeah.
+
+01:12:41.120 --> 01:12:42.120
+ Two.
+
+01:12:42.120 --> 01:12:47.120
+ It's these, these here, the ones that are part black and part, um, checkerboard.
+
+01:12:47.120 --> 01:12:48.120
+ Yeah.
+
+01:12:48.120 --> 01:12:49.120
+ Yeah.
+
+01:12:49.120 --> 01:12:53.120
+ I think there's like a gray one, but not the, um, not the others.
+
+01:12:53.120 --> 01:12:54.120
+ Yeah.
+
+01:12:54.120 --> 01:12:58.120
+ So it hasn't found these, um, but it has found these.
+
+01:12:58.120 --> 01:13:02.120
+ Um, and, um, if I look back.
+
+01:13:02.120 --> 01:13:03.120
+ Yeah.
+
+01:13:03.120 --> 01:13:06.120
+ So it's just a few of those, but it's found a couple of, and it depends which font you've
+
+01:13:06.120 --> 01:13:09.120
+ got, how much support there is for the, for the other characters.
+
+01:13:09.120 --> 01:13:12.120
+ Um, and Tim, the listing.
+
+01:13:12.120 --> 01:13:13.120
+ Oh, sorry.
+
+01:13:13.120 --> 01:13:14.120
+ The listing you have.
+
+01:13:14.120 --> 01:13:15.120
+ Oh, so yeah.
+
+01:13:15.120 --> 01:13:16.120
+ Yeah.
+
+01:13:16.120 --> 01:13:19.120
+ As a, an example, I think of the, um, the lowercase.
+
+01:13:19.120 --> 01:13:20.120
+ Oh yeah.
+
+01:13:20.120 --> 01:13:21.120
+ Yeah.
+
+01:13:21.120 --> 01:13:22.120
+ Yeah.
+
+01:13:22.120 --> 01:13:25.120
+ The, um, um, um, wrong share.
+
+01:13:25.120 --> 01:13:35.120
+ Um, um, um, um, yeah, so the, um, uh, where's the, um, which font you've got?
+
+01:13:35.120 --> 01:13:36.120
+ Um, uh, where's the lower?
+
+01:13:36.120 --> 01:13:37.120
+ Oh, so it's down here.
+
+01:13:37.120 --> 01:13:41.120
+ The, um, the lowercase M there with the extra, extra wide.
+
+01:13:41.120 --> 01:13:44.120
+ Um, but if I flip it over, this is still on a spectrum font.
+
+01:13:44.120 --> 01:13:50.120
+ And so if you pay attention to the M and flip it, um, the M is the skinnier M, um, in
+
+01:13:50.120 --> 01:13:52.120
+ my font, my, my windows font.
+
+01:13:52.120 --> 01:13:53.120
+ And the W.
+
+01:13:53.120 --> 01:13:54.120
+ Yeah.
+
+01:13:54.120 --> 01:13:55.120
+ You can really see.
+
+01:13:55.120 --> 01:13:56.120
+ And the W.
+
+01:13:56.120 --> 01:13:59.120
+ So, um, um, but the actual bitmap is the, the actual time X, um, ones.
+
+01:13:59.120 --> 01:14:03.120
+ This is a time X character set with this bit of code.
+
+01:14:03.120 --> 01:14:06.120
+ Um, which you can obviously just grab the code for it.
+
+01:14:06.120 --> 01:14:09.120
+ Um, this is the ZX 81 character set.
+
+01:14:09.120 --> 01:14:12.120
+ Um, this is the code that generates.
+
+01:14:12.120 --> 01:14:16.120
+ This is a picture from the ZX printer manual, which is sort of like a sort of flower thing.
+
+01:14:16.120 --> 01:14:19.120
+ And then the two sine and cosine waves.
+
+01:14:19.120 --> 01:14:24.120
+ Um, and sort of, so these are the L lists of the thing before them.
+
+01:14:24.120 --> 01:14:28.120
+ Um, this is all sort of responsive.
+
+01:14:28.120 --> 01:14:32.120
+ So if you, you know, if you make your screen skinnier, they all go in line.
+
+01:14:32.120 --> 01:14:36.120
+ And if you make it wider, they make and see if I zoom out, it'll eventually fit them in.
+
+01:14:36.120 --> 01:14:38.120
+ So it doesn't work on a phone.
+
+01:14:38.120 --> 01:14:41.120
+ I haven't done the effort to do the small screen, but it works on the big screens.
+
+01:14:41.120 --> 01:14:44.120
+ It'll, it can probably shut off the selection.
+
+01:14:45.120 --> 01:14:50.120
+ Um, and you can, um, you can select any of these and hit copy.
+
+01:14:50.120 --> 01:14:58.120
+ And then over on the SD card, um, you can, um, paste it in and it sort of, you know, moves in between the SD and the internal.
+
+01:14:58.120 --> 01:15:00.120
+ That's just crazy.
+
+01:15:01.120 --> 01:15:02.120
+ Yeah.
+
+01:15:02.120 --> 01:15:08.120
+ So how, how close, um, to, you know, ready for prime time?
+
+01:15:09.120 --> 01:15:14.120
+ Um, yeah, David, we've got to chat because, um, I think you might help out with the production.
+
+01:15:14.120 --> 01:15:24.120
+ The, I've, this is actually largely populated by the board manufacturers, apart from the connectors and, um, and the softwares apart from you.
+
+01:15:24.120 --> 01:15:25.120
+ Hey, Tim, you're still sharing our screen.
+
+01:15:25.120 --> 01:15:28.120
+ So you're showing us like that stuff.
+
+01:15:28.120 --> 01:15:30.120
+ And, uh, let's, let's, um, let's drop that.
+
+01:15:30.120 --> 01:15:31.120
+ Um, yeah.
+
+01:15:31.120 --> 01:15:38.120
+ So this is, um, um, this is largely, um, populated by the board manufacturers, apart from the edge connector and the couple of connectors.
+
+01:15:38.120 --> 01:15:50.120
+ Um, so yeah, we've, we've got to talk about, I don't see why we couldn't, um, why we couldn't, um, uh, why we couldn't make the hardware now and then just get there's all.
+
+01:15:50.120 --> 01:15:55.120
+ Well, I mean, I clearly the demo of the software didn't entirely work with the serial, which is annoying.
+
+01:15:55.120 --> 01:16:00.120
+ Um, um, but the, um, but yeah, it just a little bit of bug fixing.
+
+01:16:00.120 --> 01:16:01.120
+ So really close.
+
+01:16:01.120 --> 01:16:08.120
+ Um, we just got to sort out, uh, David, maybe you can help out with some of the, um, you know, productizing of it.
+
+01:16:09.120 --> 01:16:12.120
+ Since I'm in the U S and you're not.
+
+01:16:12.120 --> 01:16:16.120
+ Oh, and also you do great work, you know, the manuals and all the, the doc.
+
+01:16:16.120 --> 01:16:17.120
+ Yeah.
+
+01:16:17.120 --> 01:16:18.120
+ Yeah.
+
+01:16:18.120 --> 01:16:19.120
+ That's right.
+
+01:16:19.120 --> 01:16:31.120
+ So Kim, um, so the printers it prints to are just the ones that would be connected directly.
+
+01:16:32.120 --> 01:16:33.120
+ Yeah.
+
+01:16:33.120 --> 01:16:36.120
+ Like I was saying this thing, you can get a wifi version.
+
+01:16:36.120 --> 01:16:42.120
+ And so, um, if I get that working, then other wifi printers are, um, you could actually print directly.
+
+01:16:42.120 --> 01:16:45.120
+ Cause, um, what protocol would that be?
+
+01:16:45.120 --> 01:16:50.120
+ Uh, this currently supports the Epson, the ESCP escape P or whatever.
+
+01:16:50.120 --> 01:16:55.120
+ Um, and so does these receipt, the receipt printers and my Epson behind me both support ESCP.
+
+01:16:56.120 --> 01:17:00.120
+ Um, I'm at the, uh, the print server protocol.
+
+01:17:01.120 --> 01:17:02.120
+ Yeah.
+
+01:17:02.120 --> 01:17:06.120
+ So there's a handful of them, but it seems as if they've settled on a sort of fairly simple one.
+
+01:17:06.120 --> 01:17:08.120
+ And so then it's not so much talking to it.
+
+01:17:08.120 --> 01:17:14.120
+ It's the, the, um, uh, it's the print control language, whatever, whatever you're using for that.
+
+01:17:14.120 --> 01:17:16.120
+ And so I, I'm not entirely sure.
+
+01:17:16.120 --> 01:17:20.120
+ I'll go buy a cheap, um, printer, wifi printer and, and see if it works.
+
+01:17:20.120 --> 01:17:24.120
+ There's a few different bitmap formats that they can send it through as, and I've had a look.
+
+01:17:24.120 --> 01:17:26.120
+ I just haven't had a play with it yet.
+
+01:17:26.120 --> 01:17:28.120
+ Um, so you have your attention.
+
+01:17:28.120 --> 01:17:35.120
+ Cause I was thinking of, of existing printers that you might have on your network, for example.
+
+01:17:37.120 --> 01:17:38.120
+ Yeah.
+
+01:17:38.120 --> 01:17:41.120
+ So I'll get this working cause the printer control language is the same.
+
+01:17:41.120 --> 01:17:42.120
+ It just needs the wifi.
+
+01:17:43.120 --> 01:17:51.120
+ Um, and then once I get that working, I'll then, um, I'll buy, like I say, a budget printer and just try it and, and just figure out what the current defaults.
+
+01:17:51.120 --> 01:17:55.120
+ There's, there's an Apple, um, um, print server thing, wifi print server.
+
+01:17:55.120 --> 01:17:58.120
+ And there's, there's two other, um, different formats.
+
+01:17:58.120 --> 01:18:02.120
+ Um, but I think a lot of them will support air print these days, I think.
+
+01:18:02.120 --> 01:18:03.120
+ Yeah.
+
+01:18:03.120 --> 01:18:04.120
+ That's the, the Apple one.
+
+01:18:04.120 --> 01:18:05.120
+ Yeah.
+
+01:18:05.120 --> 01:18:09.120
+ The, um, um, um, and, um, and, and that's not very complex.
+
+01:18:09.120 --> 01:18:21.120
+ In fact, the, um, bit maps are actually compressed on, on here and the compression uses an Apple compression pack bits from back in the eighties, which is a fallback protocol for faxes.
+
+01:18:21.120 --> 01:18:25.120
+ Um, they use a more complicated compression, but they can fall back to this.
+
+01:18:25.120 --> 01:18:29.120
+ And I suspect that the, um, um, the air print, um, uses the same thing.
+
+01:18:29.120 --> 01:18:35.120
+ So I'm sort of already got the, um, the, the compression bitmap compression algorithm sort of sorted.
+
+01:18:36.120 --> 01:18:37.120
+ Um, that's all done in Python.
+
+01:18:37.120 --> 01:18:44.120
+ And then when it pulls it back to, um, the, the webpage, it then uncompresses it because your computer's insanely quick.
+
+01:18:44.120 --> 01:18:45.120
+ That's great.
+
+01:18:45.120 --> 01:18:46.120
+ Yeah.
+
+01:18:46.120 --> 01:18:48.120
+ And the normal lips on escape.
+
+01:18:48.120 --> 01:18:51.120
+ We use the escape P two.
+
+01:18:51.120 --> 01:18:52.120
+ Yeah.
+
+01:18:52.120 --> 01:18:54.120
+ This is just escape.
+
+01:18:54.120 --> 01:18:55.120
+ Yeah.
+
+01:18:55.120 --> 01:19:00.120
+ This is just escape P, but I mean, the, the graphics print command I'm using is generic enough that it works on.
+
+01:19:00.120 --> 01:19:05.120
+ These are, uh, ESC pause, which is a sort of subset of the SCP.
+
+01:19:05.120 --> 01:19:09.120
+ And, uh, and, uh, it's the same thing except the double density.
+
+01:19:09.120 --> 01:19:13.120
+ Um, the double density, the, this thing doesn't support, but the, um, the printer does.
+
+01:19:13.120 --> 01:19:14.120
+ Sorry, David.
+
+01:19:14.120 --> 01:19:16.120
+ Uh, the pause point of sale.
+
+01:19:17.120 --> 01:19:17.120
+ Yeah.
+
+01:19:17.120 --> 01:19:18.120
+ Yes.
+
+01:19:18.120 --> 01:19:18.120
+ Yes.
+
+01:19:18.120 --> 01:19:19.120
+ Yes.
+
+01:19:19.120 --> 01:19:25.120
+ Did not occur to me that there would be a, you know, ESC Epson printer thing just for point of sale printers.
+
+01:19:25.120 --> 01:19:26.120
+ How bizarre.
+
+01:19:26.120 --> 01:19:27.120
+ Yeah.
+
+01:19:27.120 --> 01:19:28.120
+ It's like, it's largely compatible.
+
+01:19:28.120 --> 01:19:36.120
+ Um, but it also includes barcodes and, um, and a few other extensions, which probably don't turn up on, on your dot matrix printer.
+
+01:19:36.120 --> 01:19:39.120
+ Um, um, yeah.
+
+01:19:39.120 --> 01:19:40.120
+ Cool.
+
+01:19:40.120 --> 01:19:42.120
+ You shun the printer to the century 21.
+
+01:19:42.120 --> 01:19:43.120
+ Great.
+
+01:19:46.120 --> 01:19:47.120
+ Great solution.
+
+01:19:47.120 --> 01:19:48.120
+ Yeah.
+
+01:19:48.120 --> 01:19:49.120
+ Thank you, Tim.
+
+01:19:49.120 --> 01:19:52.120
+ Um, Joe.
+
+01:19:52.120 --> 01:19:53.120
+ Oh, go ahead.
+
+01:19:53.120 --> 01:19:54.120
+ Right.
+
+01:19:54.120 --> 01:19:55.120
+ Yeah.
+
+01:19:55.120 --> 01:19:57.120
+ Um, just a quick thing for Tim.
+
+01:19:57.120 --> 01:20:05.120
+ Uh, I don't know if you, a while back I was showing, uh, uh, inspired by what you did.
+
+01:20:05.120 --> 01:20:16.120
+ I think with the font was, I would, I was playing around with this other version of a Sinclair font and maybe I could use your help in making the font file.
+
+01:20:16.120 --> 01:20:22.120
+ Um, there's basically, I'll go ahead.
+
+01:20:22.120 --> 01:20:23.120
+ Go ahead.
+
+01:20:23.120 --> 01:20:28.120
+ I was going to say there's a, there's a website called font struct F O N T S T R U C T.
+
+01:20:28.120 --> 01:20:29.120
+ Um, okay.
+
+01:20:29.120 --> 01:20:33.120
+ And you can just, uh, it used to have to register with them, but you can sort of get on.
+
+01:20:33.120 --> 01:20:43.120
+ I think you can get on without logging in and, uh, and it lets you build bitmap fonts, um, that then end up as true type that you can convert to web.
+
+01:20:43.120 --> 01:20:46.120
+ Um, um, files and various other ones.
+
+01:20:46.120 --> 01:20:53.120
+ Um, and I actually started with someone's spectrum font, um, which he wasn't quite accurate.
+
+01:20:53.120 --> 01:20:56.120
+ So I fixed a few of the bits and it added all the block characters.
+
+01:20:56.120 --> 01:21:05.120
+ Um, did the Z X 81, the Z X 81 font in there, and then did the time X font as well, which David shared, um, on the GitHub and to the greater group.
+
+01:21:05.120 --> 01:21:08.120
+ Um, but yeah, by all means contact me, Ryan.
+
+01:21:08.120 --> 01:21:10.120
+ Um, unfortunately I went down the font rabbit hole.
+
+01:21:10.120 --> 01:21:12.120
+ So I know a little bit about it.
+
+01:21:12.120 --> 01:21:15.120
+ Well, I hear David.
+
+01:21:15.120 --> 01:21:16.120
+ I'll see if you saw that.
+
+01:21:16.120 --> 01:21:19.120
+ I joined on my pie as a test.
+
+01:21:19.120 --> 01:21:23.120
+ So see if it's working better.
+
+01:21:23.120 --> 01:21:27.120
+ Now I'm going to try to share this little window video on for that.
+
+01:21:27.120 --> 01:21:32.120
+ No, here we go.
+
+01:21:32.120 --> 01:21:39.120
+ So, so Tim, this is what I was doing was a mana space font.
+
+01:21:39.120 --> 01:21:44.120
+ Of what that looks like the Sinclair font, but isn't pixelated.
+
+01:21:44.120 --> 01:21:46.120
+ Mm hmm.
+
+01:21:46.120 --> 01:21:52.120
+ I'm just having, I was using font forge here and I just was having trouble getting this to get converted properly.
+
+01:21:52.120 --> 01:21:55.120
+ The, it just comes out kind of crazy.
+
+01:21:55.120 --> 01:22:05.120
+ Um, but basically, yeah, so I can contact you, but this is the, I, this was the idea I had and I got all the forms done.
+
+01:22:05.120 --> 01:22:12.120
+ And I probably just need to start with a better font template and like paste these into it or something.
+
+01:22:12.120 --> 01:22:16.120
+ Um, but yeah, that's what I was doing.
+
+01:22:16.120 --> 01:22:27.120
+ So that this is something that wasn't pixelated, but it was like, maybe ideally daily usable in some sense, maybe in a terminal.
+
+01:22:27.120 --> 01:22:28.120
+ Mm hmm.
+
+01:22:28.120 --> 01:22:31.120
+ font struct does support all the curves and smoothest stuff as well.
+
+01:22:31.120 --> 01:22:33.120
+ There's heaps of stuff over there.
+
+01:22:33.120 --> 01:22:35.120
+ I'm only selling it because it did.
+
+01:22:35.120 --> 01:22:37.120
+ It worked well for me.
+
+01:22:37.120 --> 01:22:41.120
+ Um, and it handles the mono space and, um, and all the various other bits.
+
+01:22:41.120 --> 01:22:44.120
+ You might even find something, but you've obviously done all the work.
+
+01:22:44.120 --> 01:22:57.120
+ So, um, yeah, it's just when I try to get it to a font that it's the font metrics seem to be a little weird.
+
+01:22:57.120 --> 01:23:04.120
+ Um, the, um, the eco logo up here and the one that's on the webpage, um, or maybe I'll quickly share that.
+
+01:23:04.120 --> 01:23:07.120
+ Cause you know, the geek out on it.
+
+01:23:07.120 --> 01:23:12.120
+ Um, um, this, um, um, this font, this is actually a font as well.
+
+01:23:12.120 --> 01:23:21.120
+ Um, there's a time X Sinclair font where some, the only letters are the S I M C L A I R, um, um, um, out in the world.
+
+01:23:21.120 --> 01:23:28.120
+ Um, but someone's gone and extended that font to include things that like P, which weren't right originally in there.
+
+01:23:28.120 --> 01:23:30.120
+ Um, and I don't think O is either.
+
+01:23:30.120 --> 01:23:33.120
+ Um, and so, um, this is actually a font itself.
+
+01:23:33.120 --> 01:23:44.120
+ The, um, just scaled up, um, the, um, um, so yeah, so someone's bothered to do that.
+
+01:23:44.120 --> 01:23:45.120
+ I didn't do it.
+
+01:23:45.120 --> 01:23:54.120
+ Um, a third party did, but, um, yeah, I could have just done a bit map, but you know, more geeking out.
+
+01:23:54.120 --> 01:23:55.120
+ Very cool, Tim.
+
+01:23:55.120 --> 01:23:56.120
+ Very cool.
+
+01:23:56.120 --> 01:24:01.120
+ Hey, Joe, I want to stick with hardware just for a minute.
+
+01:24:01.120 --> 01:24:15.120
+ And then I want to go to, um, um, Adam, the, the Albuquerque user group, as they are officially known, um, to, to talk about what they did yesterday.
+
+01:24:15.120 --> 01:24:19.120
+ Joe, can you, can you give us like a 10 minutes of your.
+
+01:24:19.120 --> 01:24:20.120
+ Sure.
+
+01:24:20.120 --> 01:24:22.120
+ Uh, my internet's being flaky today.
+
+01:24:22.120 --> 01:24:24.120
+ So I've been blanking out.
+
+01:24:24.120 --> 01:24:29.120
+ I just, uh, a little bit more reliable and I don't get blank.
+
+01:24:29.120 --> 01:24:30.120
+ Blank.
+
+01:24:30.120 --> 01:24:30.120
+ But anyway.
+
+01:24:30.120 --> 01:24:36.120
+ Uh, so what I've been working on is a 3D print for a Sinclair printer or a Sinclair.
+
+01:24:36.120 --> 01:24:37.120
+ Uh, Sinclair keyboard.
+
+01:24:37.120 --> 01:24:38.120
+ Right.
+
+01:24:38.120 --> 01:24:43.120
+ Uh, something that anybody can make with a 3D printer or, or get made.
+
+01:24:43.120 --> 01:24:46.120
+ Um, the key caps are 3D printed.
+
+01:24:46.120 --> 01:24:53.120
+ Um, they use just regular, uh, MX style keys, switches.
+
+01:24:53.120 --> 01:24:54.120
+ Right.
+
+01:24:54.120 --> 01:25:10.120
+ And, uh, the labels are actually just printed paper that has been spray painted with clear, uh, paint to make them like plastic and then glued onto the key caps.
+
+01:25:10.120 --> 01:25:13.120
+ So it's, it's very, it's all low tech, right?
+
+01:25:13.120 --> 01:25:17.120
+ It's all very low tech, uh, 1980s type stuff.
+
+01:25:17.120 --> 01:25:20.120
+ So the back of the keyboard, there's no board.
+
+01:25:20.120 --> 01:25:22.120
+ It's just wired like that.
+
+01:25:23.120 --> 01:25:24.120
+ You just point to point wiring.
+
+01:25:24.120 --> 01:25:25.120
+ Right.
+
+01:25:25.120 --> 01:25:29.120
+ Uh, this is just multicolor, uh, wire wrap wire.
+
+01:25:30.120 --> 01:25:36.120
+ It's very easy to work with because the soldering iron melts right through the plastic as you're soldering it.
+
+01:25:36.120 --> 01:25:37.120
+ Right.
+
+01:25:37.120 --> 01:25:38.120
+ Yeah.
+
+01:25:38.120 --> 01:25:38.120
+ Yeah.
+
+01:25:38.120 --> 01:25:39.120
+ That's right.
+
+01:25:39.120 --> 01:25:41.120
+ And string it one to the next.
+
+01:25:41.120 --> 01:25:44.120
+ And then I just use some little connectors.
+
+01:25:44.120 --> 01:25:50.120
+ Uh, you could use whatever kind of connector you want to connect to the, to the board itself.
+
+01:25:50.120 --> 01:25:54.120
+ But I, I just use that so I can mount it on a board like this so I can do testing.
+
+01:25:54.120 --> 01:26:02.120
+ Like, you know, I've got a different ROM and, uh, the Westby on there.
+
+01:26:02.120 --> 01:26:03.120
+ Yeah.
+
+01:26:03.120 --> 01:26:04.120
+ Very cool.
+
+01:26:04.120 --> 01:26:05.120
+ So yeah.
+
+01:26:05.120 --> 01:26:06.120
+ You need to print a baseboard too.
+
+01:26:06.120 --> 01:26:07.120
+ It looks like a piece of plywood.
+
+01:26:07.120 --> 01:26:08.120
+ Yeah.
+
+01:26:08.120 --> 01:26:09.120
+ This is just a piece of plywood.
+
+01:26:09.120 --> 01:26:15.120
+ It was faster and easier to do that because I wanted something bigger than would fit on my print bed.
+
+01:26:15.120 --> 01:26:17.120
+ So I want plywood.
+
+01:26:17.120 --> 01:26:19.120
+ It was, it was handy.
+
+01:26:19.120 --> 01:26:20.120
+ Okay.
+
+01:26:20.120 --> 01:26:21.120
+ Very cool.
+
+01:26:21.120 --> 01:26:24.120
+ But yeah, I can share the STL files for the key caps.
+
+01:26:24.120 --> 01:26:26.120
+ How long did it take to print those keys?
+
+01:26:26.120 --> 01:26:39.120
+ Uh, the keys themselves, I think it took, uh, four hours and similar with the, uh, with the framework.
+
+01:26:39.120 --> 01:26:43.120
+ Of course that all depends on how fast your printer prints.
+
+01:26:43.120 --> 01:26:44.120
+ Yeah.
+
+01:26:44.120 --> 01:26:45.120
+ Yeah.
+
+01:26:45.120 --> 01:26:49.120
+ And this is, uh, um, the filament kind of 3d printing.
+
+01:26:49.120 --> 01:26:50.120
+ Filament kind of 3d printing.
+
+01:26:50.120 --> 01:26:51.120
+ Right.
+
+01:26:51.120 --> 01:26:52.120
+ Yeah.
+
+01:26:52.120 --> 01:26:55.120
+ Uh, theoretically you could get it resin printed as well.
+
+01:26:55.120 --> 01:26:59.120
+ It'd be a little bit better, but the keys just snap right in.
+
+01:26:59.120 --> 01:27:01.120
+ You don't have to glue them down or anything.
+
+01:27:01.120 --> 01:27:04.120
+ The key switches, and then you can wire them in the back.
+
+01:27:04.120 --> 01:27:05.120
+ Wow.
+
+01:27:05.120 --> 01:27:08.120
+ And, uh, go with that.
+
+01:27:08.120 --> 01:27:09.120
+ Very nice.
+
+01:27:09.120 --> 01:27:10.120
+ Very nice.
+
+01:27:10.120 --> 01:27:11.120
+ Cool.
+
+01:27:11.120 --> 01:27:17.120
+ Uh, I also have, uh, put together just recently here, a little board.
+
+01:27:17.120 --> 01:27:25.120
+ This is based on the, um, circuit diagrams that showed up in syntax magazine years ago for
+
+01:27:25.120 --> 01:27:26.120
+ using the extra keys.
+
+01:27:26.120 --> 01:27:27.120
+ Oh.
+
+01:27:27.120 --> 01:27:28.120
+ Okay.
+
+01:27:28.120 --> 01:27:37.120
+ So you can just throw in some ICs to, um, automatically shift keys.
+
+01:27:37.120 --> 01:27:44.120
+ And I picked the popular ones like, uh, the cursor keys up, down left and right, uh, function,
+
+01:27:44.120 --> 01:27:45.120
+ edit graphic.
+
+01:27:45.120 --> 01:27:52.120
+ Uh, and then the other one, this little strip down here is just a bunch of diodes, diode
+
+01:27:52.120 --> 01:27:53.120
+ logic.
+
+01:27:53.120 --> 01:27:59.120
+ Um, and anything that's on the same line as the shift key.
+
+01:27:59.120 --> 01:28:00.120
+ Right.
+
+01:28:00.120 --> 01:28:06.120
+ Uh, so things like what, uh, shifted one is edit.
+
+01:28:06.120 --> 01:28:07.120
+ Right.
+
+01:28:07.120 --> 01:28:12.120
+ And, and shifted zero is delete and shifted T is the quotation mark.
+
+01:28:12.120 --> 01:28:13.120
+ Right.
+
+01:28:13.120 --> 01:28:16.120
+ Those all can just be handled with just diodes.
+
+01:28:16.120 --> 01:28:18.120
+ So it's very cheap and easy to do.
+
+01:28:18.120 --> 01:28:19.120
+ Wow.
+
+01:28:19.120 --> 01:28:20.120
+ That's crazy.
+
+01:28:20.120 --> 01:28:21.120
+ Yeah.
+
+01:28:21.120 --> 01:28:23.120
+ How long have you been hiding this from us?
+
+01:28:23.120 --> 01:28:27.120
+ Uh, I made this last week.
+
+01:28:27.120 --> 01:28:28.120
+ Wow.
+
+01:28:28.120 --> 01:28:33.120
+ Well, I mean, I, I fiddled around with some prototype ideas and that kind of stuff, just,
+
+01:28:33.120 --> 01:28:39.120
+ but I, I, I wanted something that I could make that I could throw on a board like this for
+
+01:28:39.120 --> 01:28:43.120
+ who are doing my little experimentation machines, you know?
+
+01:28:43.120 --> 01:28:44.120
+ Yeah.
+
+01:28:44.120 --> 01:28:54.120
+ So, and I mean, this isn't just, uh, just a, uh, Timex Sinclair 1000 or ZX81 type thing.
+
+01:28:54.120 --> 01:29:02.120
+ You could use it on a spectrum or a 2068, you know, uh, if you wanted to board or put your
+
+01:29:02.120 --> 01:29:08.120
+ computer on a board for experimentation or probing with a, with a oscilloscope or whatever you
+
+01:29:08.120 --> 01:29:14.120
+ want to do playing with it, you know, it's a whole lot easier than being in a regular case.
+
+01:29:14.120 --> 01:29:15.120
+ Very nice.
+
+01:29:15.120 --> 01:29:22.120
+ So, yeah, I will, uh, I'll make these available, I guess, on the, uh, on the group for everybody
+
+01:29:22.120 --> 01:29:24.120
+ to play with if they want to.
+
+01:29:24.120 --> 01:29:25.120
+ Cool.
+
+01:29:25.120 --> 01:29:26.120
+ Yeah.
+
+01:29:26.120 --> 01:29:29.120
+ Joe, we'll let's, let's talk about putting a, put it on GitHub.
+
+01:29:29.120 --> 01:29:32.120
+ So people who are not in the group can discover it as well.
+
+01:29:32.120 --> 01:29:33.120
+ Oh, okay.
+
+01:29:33.120 --> 01:29:37.120
+ Cause you know, I don't personally.
+
+01:29:37.120 --> 01:29:41.120
+ I love groups.io, but it's like Facebook.
+
+01:29:41.120 --> 01:29:42.120
+ It's a walled garden.
+
+01:29:42.120 --> 01:29:45.120
+ You have to, you know, get into it and shit's not discoverable.
+
+01:29:45.120 --> 01:29:50.120
+ And, you know, people, you know, speaking of that, David, you're like now, uh, uh, someone
+
+01:29:50.120 --> 01:29:52.120
+ who can make changes on there as of the other day.
+
+01:29:52.120 --> 01:29:54.120
+ So you can't talk bad about it.
+
+01:29:54.120 --> 01:29:55.120
+ Yeah.
+
+01:29:55.120 --> 01:29:56.120
+ Let's not talk about it.
+
+01:29:56.120 --> 01:29:57.120
+ Yeah.
+
+01:29:57.120 --> 01:29:58.120
+ Let's not talk about that.
+
+01:29:58.120 --> 01:30:02.120
+ Uh, I, I've already started receiving messages.
+
+01:30:02.120 --> 01:30:11.120
+ Um, so Adam or the, the, um, Albuquerque contingent.
+
+01:30:11.120 --> 01:30:12.120
+ Sure.
+
+01:30:12.120 --> 01:30:14.120
+ Um, so hi everyone.
+
+01:30:14.120 --> 01:30:15.120
+ Uh, Adam from Albuquerque, I guess.
+
+01:30:15.120 --> 01:30:20.120
+ Um, David wants me to talk about, um, the meeting that happened yesterday, but in order
+
+01:30:20.120 --> 01:30:23.120
+ to talk about that, I have to go to back to the meeting that happened last weekend.
+
+01:30:23.120 --> 01:30:28.120
+ So last weekend I just had, uh, a friend of mine named Chris, who we get together every
+
+01:30:28.120 --> 01:30:31.120
+ couple of months was coming over on Saturday night.
+
+01:30:31.120 --> 01:30:34.120
+ I thought, well, let's see if I can get some other people to come over at the same time.
+
+01:30:34.120 --> 01:30:40.120
+ So Carl came over, um, obviously Carl miles, who we all know here and another friend of
+
+01:30:40.120 --> 01:30:44.120
+ mine who we get together for the, uh, Atari and Timex stuff.
+
+01:30:44.120 --> 01:30:48.120
+ And there are four of us and, um, uh, Carl brought over his, the Sinclair.
+
+01:30:48.120 --> 01:30:52.120
+ So that's the new, uh, Sinclair that got released a few weeks ago.
+
+01:30:52.120 --> 01:30:57.120
+ And, um, we ended up using that for about, I don't know, a couple hours and had a good
+
+01:30:57.120 --> 01:31:00.120
+ time, uh, playing that, but you can't buy it in the United States.
+
+01:31:00.120 --> 01:31:04.120
+ So, uh, I was talking this week on the group about how I want to try to get one, but it's
+
+01:31:04.120 --> 01:31:07.120
+ not going to work out because it's going to ship while I'm out of town.
+
+01:31:07.120 --> 01:31:12.120
+ Um, but that brings back, um, we were like five of us were sending emails back and forth
+
+01:31:12.120 --> 01:31:16.120
+ and I was like getting totally confused this week about, I was like, well, damn, I like,
+
+01:31:16.120 --> 01:31:17.120
+ I couldn't keep up.
+
+01:31:17.120 --> 01:31:18.120
+ And it was just like the five of us.
+
+01:31:18.120 --> 01:31:21.120
+ I'm like, I'm going to start another group for like the Albuquerque contingent.
+
+01:31:21.120 --> 01:31:22.120
+ Of us.
+
+01:31:22.120 --> 01:31:24.120
+ And I started looking into it.
+
+01:31:24.120 --> 01:31:25.120
+ I'm like, wait a second.
+
+01:31:25.120 --> 01:31:28.120
+ There's like, I typed in like something just to, just to make sure like where it would be
+
+01:31:28.120 --> 01:31:29.120
+ the best place to do it.
+
+01:31:29.120 --> 01:31:34.120
+ And I found out that there's an Albuquerque, um, class or retro computer club.
+
+01:31:34.120 --> 01:31:36.120
+ And I found this out on like Wednesday or Thursday.
+
+01:31:36.120 --> 01:31:38.120
+ And I'm like, well, I mean, I guess I knew about it.
+
+01:31:38.120 --> 01:31:39.120
+ I take that back.
+
+01:31:39.120 --> 01:31:43.120
+ But last time I checked, all they covered was Mac and PCs going back to like 20 years
+
+01:31:43.120 --> 01:31:46.120
+ ago, which is like practically new to me.
+
+01:31:46.120 --> 01:31:51.120
+ So, um, I saw that they were having a meeting Saturday, meaning yesterday.
+
+01:31:51.120 --> 01:31:54.120
+ And, um, I was like, eh, I'm not too interested.
+
+01:31:54.120 --> 01:31:58.120
+ And then I looked at some of their past meetings and they had like, um, computers going all
+
+01:31:58.120 --> 01:31:59.120
+ the way back to the seventies.
+
+01:31:59.120 --> 01:32:03.120
+ So I obviously misunderstood that they, they cover all sorts of things.
+
+01:32:03.120 --> 01:32:09.120
+ So I contacted the person who runs this group and he, um, sent me an invite to their discord,
+
+01:32:09.120 --> 01:32:11.120
+ um, like server.
+
+01:32:11.120 --> 01:32:16.120
+ If everyone here knows what discord is, I'm assuming, uh, but it's a way to communicate
+
+01:32:16.120 --> 01:32:17.120
+ with other people.
+
+01:32:17.120 --> 01:32:20.120
+ And so I started communicating with people on like Friday.
+
+01:32:20.120 --> 01:32:22.120
+ Like that's when I joined and the meeting was the next day.
+
+01:32:22.120 --> 01:32:25.120
+ And so I'm like contacting all these people on there trying to figure out what the heck's
+
+01:32:25.120 --> 01:32:27.120
+ going on, where it is.
+
+01:32:27.120 --> 01:32:32.120
+ And I brought Ryan into the loop and Carl and some other people, but it was such a short
+
+01:32:32.120 --> 01:32:37.120
+ notice that these other local people couldn't go, but Ryan and I, and Carl did go.
+
+01:32:37.120 --> 01:32:39.120
+ And the meeting was from 11 to four.
+
+01:32:39.120 --> 01:32:42.120
+ And there was, um, I, we got there at like noon.
+
+01:32:42.120 --> 01:32:44.120
+ Carl got there a little after that.
+
+01:32:44.120 --> 01:32:47.120
+ And, um, I wasn't planning to bring anything at all.
+
+01:32:47.120 --> 01:32:49.120
+ Cause I was like, well, I just want to see what other people bring.
+
+01:32:49.120 --> 01:32:54.120
+ But someone, I think it was you, David said, you got to like, um, bring something to represent
+
+01:32:54.120 --> 01:32:55.120
+ Timex.
+
+01:32:55.120 --> 01:32:56.120
+ I was like, well, screw it.
+
+01:32:56.120 --> 01:32:57.120
+ We'll do that.
+
+01:32:57.120 --> 01:32:59.120
+ So we brought two 2068s.
+
+01:32:59.120 --> 01:33:02.120
+ Carl brought his, uh, like 1000 or 1500.
+
+01:33:02.120 --> 01:33:04.120
+ That's like in a 1000 case.
+
+01:33:04.120 --> 01:33:08.120
+ Um, we brought, um, some, some other random stuff.
+
+01:33:08.120 --> 01:33:11.120
+ And what do you know, we weren't the only people with Timex there.
+
+01:33:11.120 --> 01:33:14.120
+ Um, there was another guy who I met him.
+
+01:33:14.120 --> 01:33:15.120
+ His name is Sean.
+
+01:33:15.120 --> 01:33:21.120
+ And he had a ZX 81 and like a case, um, called Sun Tronix or something like that.
+
+01:33:21.120 --> 01:33:23.120
+ And, uh, he's like, Oh yeah, I'll show it to you on a site.
+
+01:33:23.120 --> 01:33:24.120
+ And he links me to your site.
+
+01:33:24.120 --> 01:33:26.120
+ And I was like, hell, that's David Anderson site.
+
+01:33:26.120 --> 01:33:27.120
+ Okay.
+
+01:33:27.120 --> 01:33:28.120
+ I gotcha.
+
+01:33:28.120 --> 01:33:35.120
+ So I was, I kind of explained it to him about the group and he brought some other stuff,
+
+01:33:35.120 --> 01:33:37.120
+ but he, he's a Timex fan.
+
+01:33:37.120 --> 01:33:38.120
+ So maybe we'll get together.
+
+01:33:38.120 --> 01:33:40.120
+ I've talked to some other people there.
+
+01:33:40.120 --> 01:33:44.120
+ Um, some Atari folks, and, um, probably going to come over and have like a little meeting
+
+01:33:44.120 --> 01:33:45.120
+ at my house.
+
+01:33:45.120 --> 01:33:49.120
+ That's, you know, cause there was a lot of people when I say a lot, there was probably
+
+01:33:49.120 --> 01:33:52.120
+ like, um, 30 people there.
+
+01:33:52.120 --> 01:33:55.120
+ Um, probably probably probably more than that.
+
+01:33:55.120 --> 01:33:57.120
+ Ryan, how many people do you think were there?
+
+01:34:01.120 --> 01:34:02.120
+ Ryan?
+
+01:34:02.120 --> 01:34:05.120
+ Well, we'll just go at my 30 number, but it's probably more like 45.
+
+01:34:05.120 --> 01:34:10.120
+ And then there were also people who just came to visit because it's semi advertised.
+
+01:34:10.120 --> 01:34:15.120
+ And, um, I, someone links to, um, a local television ad, not ad, but segment.
+
+01:34:15.120 --> 01:34:19.120
+ That was like three minutes from this past summer that covered it as well, which was kind
+
+01:34:19.120 --> 01:34:20.120
+ of cool to see.
+
+01:34:20.120 --> 01:34:21.120
+ I didn't know about it.
+
+01:34:22.120 --> 01:34:28.120
+ Um, Adam, do you, can you show the picture of Carl's table?
+
+01:34:28.120 --> 01:34:29.120
+ Do you have that?
+
+01:34:29.120 --> 01:34:30.120
+ Oh yeah, uh, I can do that.
+
+01:34:30.120 --> 01:34:33.120
+ Um, let me bring that up here.
+
+01:34:35.120 --> 01:34:37.120
+ Of course, I don't want to do that.
+
+01:34:37.120 --> 01:34:38.120
+ All right.
+
+01:34:38.120 --> 01:34:40.120
+ I was looking for you earlier.
+
+01:34:40.120 --> 01:34:41.120
+ Yeah.
+
+01:34:41.120 --> 01:34:42.120
+ I noticed you weren't there.
+
+01:34:42.120 --> 01:34:48.120
+ So, um, let me bring that up and I think I have it handy.
+
+01:34:48.120 --> 01:34:49.120
+ Maybe.
+
+01:34:49.120 --> 01:34:51.120
+ I don't know if there was that many people.
+
+01:34:51.120 --> 01:34:54.120
+ I would say it's probably maybe a dozen to 20.
+
+01:34:54.120 --> 01:34:55.120
+ Oh no.
+
+01:34:55.120 --> 01:34:57.120
+ There, I mean, there were more computers in that set up there.
+
+01:34:57.120 --> 01:35:00.120
+ So there was definitely, definitely more than that.
+
+01:35:00.120 --> 01:35:01.120
+ I would say.
+
+01:35:01.120 --> 01:35:02.120
+ Um, okay.
+
+01:35:02.120 --> 01:35:03.120
+ Okay.
+
+01:35:03.120 --> 01:35:04.120
+ So, okay.
+
+01:35:04.120 --> 01:35:05.120
+ So I've got this up here.
+
+01:35:05.120 --> 01:35:08.120
+ Let me go to my zoom meeting and share my screen.
+
+01:35:08.120 --> 01:35:12.120
+ Um, sort of got to get back to that.
+
+01:35:12.120 --> 01:35:18.120
+ Um, sorry, I'm not very good at this, as you all know.
+
+01:35:18.120 --> 01:35:19.120
+ That's okay.
+
+01:35:19.120 --> 01:35:22.120
+ Uh, so, Carl.
+
+01:35:22.120 --> 01:35:34.120
+ Um, you, you had, you know, you had some time X's, uh, various, um, countries of origin.
+
+01:35:34.120 --> 01:35:35.120
+ That's a good way to put it.
+
+01:35:35.120 --> 01:35:36.120
+ Uh, yeah.
+
+01:35:36.120 --> 01:35:37.120
+ Yeah.
+
+01:35:37.120 --> 01:35:39.120
+ And then you had those other things which are not time X.
+
+01:35:39.120 --> 01:35:40.120
+ Oh yeah.
+
+01:35:40.120 --> 01:35:43.120
+ Um, I mean, I still looking to share my screen.
+
+01:35:43.120 --> 01:35:44.120
+ Is that cooler?
+
+01:35:44.120 --> 01:35:45.120
+ Yeah.
+
+01:35:45.120 --> 01:35:46.120
+ Yeah.
+
+01:35:46.120 --> 01:35:47.120
+ Yeah.
+
+01:35:47.120 --> 01:35:48.120
+ Okay.
+
+01:35:48.120 --> 01:35:49.120
+ Yeah.
+
+01:35:49.120 --> 01:35:50.120
+ We're just, uh, we're just riffing while you do it.
+
+01:35:50.120 --> 01:35:51.120
+ Okay.
+
+01:35:51.120 --> 01:35:52.120
+ Okay.
+
+01:35:52.120 --> 01:35:53.120
+ So can you see like a couple of pictures here?
+
+01:35:53.120 --> 01:35:54.120
+ Not yet.
+
+01:35:54.120 --> 01:35:55.120
+ It's started.
+
+01:35:55.120 --> 01:35:56.120
+ Okay.
+
+01:35:56.120 --> 01:35:57.120
+ Now, now we can.
+
+01:35:57.120 --> 01:35:58.120
+ Okay.
+
+01:35:58.120 --> 01:35:59.120
+ Well, okay.
+
+01:35:59.120 --> 01:36:00.120
+ So the, um, this was called the holiday text ravaganza.
+
+01:36:00.120 --> 01:36:01.120
+ Um, this group has been around for about three years.
+
+01:36:01.120 --> 01:36:02.120
+ Okay.
+
+01:36:02.120 --> 01:36:05.120
+ And, um, I just picked, uh, took out some highlights.
+
+01:36:05.120 --> 01:36:08.120
+ So this is that guy, Sean, that I met yesterday.
+
+01:36:08.120 --> 01:36:10.120
+ Can you, is this keeping up with what I'm saying?
+
+01:36:10.120 --> 01:36:12.120
+ Uh, you, I think you only shared your.
+
+01:36:12.120 --> 01:36:13.120
+ Directory.
+
+01:36:13.120 --> 01:36:15.120
+ The folder itself and not the desktop.
+
+01:36:15.120 --> 01:36:16.120
+ Oh.
+
+01:36:16.120 --> 01:36:17.120
+ Well.
+
+01:36:17.120 --> 01:36:18.120
+ Cause the, when you.
+
+01:36:18.120 --> 01:36:20.120
+ This is what happens to me whenever you have me share a screen.
+
+01:36:20.120 --> 01:36:22.120
+ I don't know what the hell I'm doing.
+
+01:36:22.120 --> 01:36:23.120
+ So.
+
+01:36:23.120 --> 01:36:26.120
+ Um, let's see.
+
+01:36:26.120 --> 01:36:27.120
+ Yeah, baby.
+
+01:36:27.120 --> 01:36:28.120
+ Come help me.
+
+01:36:28.120 --> 01:36:29.120
+ Right.
+
+01:36:29.120 --> 01:36:30.120
+ My wife is smart.
+
+01:36:30.120 --> 01:36:31.120
+ Adam is dumb.
+
+01:36:31.120 --> 01:36:32.120
+ I think.
+
+01:36:32.120 --> 01:36:34.120
+ I think if you open.
+
+01:36:34.120 --> 01:36:35.120
+ The viewer screen.
+
+01:36:35.120 --> 01:36:36.120
+ Yeah.
+
+01:36:36.120 --> 01:36:37.120
+ And then share that window.
+
+01:36:37.120 --> 01:36:38.120
+ And then you can just.
+
+01:36:38.120 --> 01:36:39.120
+ Rescue me, baby.
+
+01:36:39.120 --> 01:36:40.120
+ Rescue me.
+
+01:36:40.120 --> 01:36:41.120
+ In the viewer screen.
+
+01:36:41.120 --> 01:36:42.120
+ You can just.
+
+01:36:42.120 --> 01:36:43.120
+ Go left and right.
+
+01:36:43.120 --> 01:36:44.120
+ To the next.
+
+01:36:44.120 --> 01:36:45.120
+ Picture.
+
+01:36:45.120 --> 01:36:45.120
+ Yeah.
+
+01:36:45.120 --> 01:36:46.120
+ Once again.
+
+01:36:46.120 --> 01:36:48.120
+ Proving we are masters of Timex computers.
+
+01:36:48.120 --> 01:36:49.120
+ Anything more sophisticated.
+
+01:36:49.120 --> 01:36:50.120
+ Okay.
+
+01:36:50.120 --> 01:36:51.120
+ I'm just trying to share my screen, baby.
+
+01:36:51.120 --> 01:36:53.120
+ Try double clicking one of the images.
+
+01:36:53.120 --> 01:36:54.120
+ That's what I'm doing.
+
+01:36:54.120 --> 01:36:56.120
+ That's what I'm doing.
+
+01:36:56.120 --> 01:36:57.120
+ And.
+
+01:36:57.120 --> 01:36:58.120
+ He only.
+
+01:36:58.120 --> 01:37:00.120
+ Opening up is in the background.
+
+01:37:00.120 --> 01:37:01.120
+ Adam.
+
+01:37:01.120 --> 01:37:02.120
+ You need to share.
+
+01:37:02.120 --> 01:37:03.120
+ Open.
+
+01:37:03.120 --> 01:37:05.120
+ You need to share the viewer window.
+
+01:37:05.120 --> 01:37:06.120
+ That's.
+
+01:37:06.120 --> 01:37:07.120
+ This is my wife.
+
+01:37:07.120 --> 01:37:08.120
+ Say hello, baby.
+
+01:37:10.120 --> 01:37:12.120
+ Pictures here.
+
+01:37:12.120 --> 01:37:13.120
+ Yeah.
+
+01:37:13.120 --> 01:37:16.120
+ You need to share whatever the showing the picture.
+
+01:37:16.120 --> 01:37:18.120
+ Apparently they cannot.
+
+01:37:18.120 --> 01:37:19.120
+ Yeah.
+
+01:37:19.120 --> 01:37:20.120
+ The folder.
+
+01:37:20.120 --> 01:37:21.120
+ So go to there.
+
+01:37:21.120 --> 01:37:22.120
+ The one.
+
+01:37:22.120 --> 01:37:24.120
+ I want to do desktop.
+
+01:37:24.120 --> 01:37:25.120
+ Which.
+
+01:37:25.120 --> 01:37:26.120
+ I don't.
+
+01:37:26.120 --> 01:37:27.120
+ I don't see it.
+
+01:37:27.120 --> 01:37:28.120
+ It's okay.
+
+01:37:28.120 --> 01:37:29.120
+ We can just talk about the meeting.
+
+01:37:29.120 --> 01:37:30.120
+ I'll share them on the group.
+
+01:37:30.120 --> 01:37:31.120
+ So.
+
+01:37:31.120 --> 01:37:32.120
+ Okay.
+
+01:37:32.120 --> 01:37:33.120
+ So you met a.
+
+01:37:33.120 --> 01:37:34.120
+ Yet another Timex person.
+
+01:37:34.120 --> 01:37:35.120
+ That brings you up to.
+
+01:37:35.120 --> 01:37:36.120
+ Four.
+
+01:37:36.120 --> 01:37:37.120
+ Officially.
+
+01:37:37.120 --> 01:37:38.120
+ Right?
+
+01:37:38.120 --> 01:37:39.120
+ Well.
+
+01:37:39.120 --> 01:37:42.120
+ I can't pick the window to share.
+
+01:37:42.120 --> 01:37:43.120
+ I don't know why.
+
+01:37:43.120 --> 01:37:44.120
+ That's okay.
+
+01:37:44.120 --> 01:37:45.120
+ That's okay.
+
+01:37:45.120 --> 01:37:46.120
+ Yeah.
+
+01:37:46.120 --> 01:37:47.120
+ So when.
+
+01:37:47.120 --> 01:37:48.120
+ What was your question, David?
+
+01:37:48.120 --> 01:37:49.120
+ It brings you up to.
+
+01:37:49.120 --> 01:37:50.120
+ Four.
+
+01:37:50.120 --> 01:37:51.120
+ Um.
+
+01:37:51.120 --> 01:37:52.120
+ No, no.
+
+01:37:52.120 --> 01:37:53.120
+ Five.
+
+01:37:53.120 --> 01:37:54.120
+ Five.
+
+01:37:54.120 --> 01:37:54.120
+ Because.
+
+01:37:54.120 --> 01:37:55.120
+ Yeah.
+
+01:37:55.120 --> 01:37:56.120
+ Is in.
+
+01:37:56.120 --> 01:37:56.120
+ Yeah.
+
+01:37:56.120 --> 01:37:57.120
+ Albuquerque.
+
+01:37:57.120 --> 01:37:59.120
+ It brings you up to five folks in the Albuquerque.
+
+01:37:59.120 --> 01:38:00.120
+ Timex.
+
+01:38:00.120 --> 01:38:01.120
+ That is correct.
+
+01:38:01.120 --> 01:38:02.120
+ Yeah.
+
+01:38:02.120 --> 01:38:03.120
+ That's crazy.
+
+01:38:03.120 --> 01:38:04.120
+ How did.
+
+01:38:04.120 --> 01:38:06.120
+ How did Albuquerque become the epicenter?
+
+01:38:06.120 --> 01:38:07.120
+ Am I.
+
+01:38:07.120 --> 01:38:08.120
+ Am I sharing the correct screen now?
+
+01:38:08.120 --> 01:38:09.120
+ Okay.
+
+01:38:09.120 --> 01:38:10.120
+ Thank you.
+
+01:38:10.120 --> 01:38:11.120
+ But don't leave.
+
+01:38:11.120 --> 01:38:12.120
+ Because who knows where I'm going to break yet.
+
+01:38:12.120 --> 01:38:13.120
+ Okay.
+
+01:38:13.120 --> 01:38:14.120
+ Okay.
+
+01:38:14.120 --> 01:38:18.120
+ So anyway, what I was trying to say earlier was this is the holiday textravaganza.
+
+01:38:18.120 --> 01:38:19.120
+ And.
+
+01:38:19.120 --> 01:38:20.120
+ Um.
+
+01:38:20.120 --> 01:38:21.120
+ So next up we have.
+
+01:38:21.120 --> 01:38:22.120
+ Uh.
+
+01:38:22.120 --> 01:38:23.120
+ Um.
+
+01:38:23.120 --> 01:38:27.120
+ Can you see that next screen yet of this person?
+
+01:38:27.120 --> 01:38:28.120
+ Yep.
+
+01:38:28.120 --> 01:38:29.120
+ Yeah.
+
+01:38:29.120 --> 01:38:30.120
+ Okay.
+
+01:38:30.120 --> 01:38:31.120
+ So he.
+
+01:38:31.120 --> 01:38:32.120
+ I happened to see this.
+
+01:38:32.120 --> 01:38:33.120
+ And he was.
+
+01:38:33.120 --> 01:38:34.120
+ Um.
+
+01:38:34.120 --> 01:38:35.120
+ I was like, wait a minute.
+
+01:38:35.120 --> 01:38:36.120
+ That looks familiar.
+
+01:38:36.120 --> 01:38:37.120
+ And.
+
+01:38:37.120 --> 01:38:38.120
+ Uh.
+
+01:38:38.120 --> 01:38:39.120
+ We started chatting.
+
+01:38:39.120 --> 01:38:40.120
+ And I probably talked to him more than anyone else.
+
+01:38:40.120 --> 01:38:41.120
+ Except for Carl.
+
+01:38:41.120 --> 01:38:42.120
+ And.
+
+01:38:42.120 --> 01:38:43.120
+ Um.
+
+01:38:43.120 --> 01:38:44.120
+ He just was.
+
+01:38:44.120 --> 01:38:45.120
+ Brought some miscellaneous stuff.
+
+01:38:45.120 --> 01:38:47.120
+ And he found this at an estate sale locally.
+
+01:38:47.120 --> 01:38:48.120
+ For just a couple bucks.
+
+01:38:48.120 --> 01:38:49.120
+ Um.
+
+01:38:49.120 --> 01:38:50.120
+ And he said there was a ton of other stuff.
+
+01:38:50.120 --> 01:38:51.120
+ And he was telling me about it.
+
+01:38:51.120 --> 01:38:52.120
+ And everyone.
+
+01:38:52.120 --> 01:38:53.120
+ Like here.
+
+01:38:53.120 --> 01:38:54.120
+ Had.
+
+01:38:54.120 --> 01:38:55.120
+ Here.
+
+01:38:55.120 --> 01:38:56.120
+ At the meeting.
+
+01:38:56.120 --> 01:38:57.120
+ Had stories like that.
+
+01:38:57.120 --> 01:38:59.120
+ Or a local ship place.
+
+01:38:59.120 --> 01:39:00.120
+ They found.
+
+01:39:00.120 --> 01:39:01.120
+ Whatever they found.
+
+01:39:01.120 --> 01:39:02.120
+ Apples.
+
+01:39:02.120 --> 01:39:03.120
+ Macs.
+
+01:39:03.120 --> 01:39:04.120
+ Whatever they were into.
+
+01:39:04.120 --> 01:39:05.120
+ And I don't go to those places anymore.
+
+01:39:05.120 --> 01:39:05.120
+ So.
+
+01:39:05.120 --> 01:39:06.120
+ There's still things to be found.
+
+01:39:06.120 --> 01:39:07.120
+ So.
+
+01:39:07.120 --> 01:39:08.120
+ Um.
+
+01:39:08.120 --> 01:39:09.120
+ Kind of surprising.
+
+01:39:09.120 --> 01:39:10.120
+ Um.
+
+01:39:10.120 --> 01:39:11.120
+ Let's see.
+
+01:39:11.120 --> 01:39:12.120
+ So this is.
+
+01:39:12.120 --> 01:39:13.120
+ He had this.
+
+01:39:13.120 --> 01:39:14.120
+ Set up.
+
+01:39:14.120 --> 01:39:15.120
+ On top of like a little.
+
+01:39:15.120 --> 01:39:16.120
+ Old.
+
+01:39:16.120 --> 01:39:17.120
+ Monitor.
+
+01:39:17.120 --> 01:39:18.120
+ And I was typing into.
+
+01:39:18.120 --> 01:39:19.120
+ He's like.
+
+01:39:19.120 --> 01:39:20.120
+ I don't know how to use that keyboard.
+
+01:39:20.120 --> 01:39:21.120
+ I'm like.
+
+01:39:21.120 --> 01:39:22.120
+ I don't either.
+
+01:39:22.120 --> 01:39:23.120
+ Ryan picks on me for not knowing how to use this.
+
+01:39:23.120 --> 01:39:24.120
+ So I typed in a short program.
+
+01:39:24.120 --> 01:39:25.120
+ And.
+
+01:39:25.120 --> 01:39:26.120
+ It's a pretty nice little keyboard.
+
+01:39:26.120 --> 01:39:29.120
+ I can tell you that.
+
+01:39:29.120 --> 01:39:30.120
+ You know.
+
+01:39:30.120 --> 01:39:31.120
+ When I was.
+
+01:39:31.120 --> 01:39:32.120
+ 14.
+
+01:39:32.120 --> 01:39:33.120
+ I.
+
+01:39:33.120 --> 01:39:34.120
+ Desperately wanted one of those.
+
+01:39:34.120 --> 01:39:35.120
+ I mean.
+
+01:39:35.120 --> 01:39:36.120
+ They were in the.
+
+01:39:36.120 --> 01:39:37.120
+ Ads and sync magazine.
+
+01:39:37.120 --> 01:39:38.120
+ It was amazing.
+
+01:39:38.120 --> 01:39:39.120
+ Uh.
+
+01:39:39.120 --> 01:39:40.120
+ Yeah.
+
+01:39:40.120 --> 01:39:41.120
+ He was saying that the price of it was twice as much as the computer.
+
+01:39:41.120 --> 01:39:42.120
+ Yeah.
+
+01:39:42.120 --> 01:39:43.120
+ I don't know if that's.
+
+01:39:43.120 --> 01:39:44.120
+ That's true.
+
+01:39:44.120 --> 01:39:45.120
+ Yeah.
+
+01:39:45.120 --> 01:39:46.120
+ Yeah.
+
+01:39:46.120 --> 01:39:47.120
+ It was.
+
+01:39:47.120 --> 01:39:48.120
+ I don't know.
+
+01:39:48.120 --> 01:39:49.120
+ I think originally.
+
+01:39:49.120 --> 01:39:50.120
+ I think it was like 60 bucks.
+
+01:39:50.120 --> 01:39:51.120
+ Maybe 70 bucks for it.
+
+01:39:51.120 --> 01:39:52.120
+ You know.
+
+01:39:52.120 --> 01:39:53.120
+ Back in the day.
+
+01:39:53.120 --> 01:39:54.120
+ Yeah.
+
+01:39:54.120 --> 01:39:55.120
+ That's not expensive.
+
+01:39:55.120 --> 01:39:56.120
+ Of course it is now.
+
+01:39:56.120 --> 01:39:57.120
+ Yeah.
+
+01:39:57.120 --> 01:39:58.120
+ Because they're so rare.
+
+01:39:58.120 --> 01:39:59.120
+ Yes.
+
+01:39:59.120 --> 01:40:00.120
+ All right.
+
+01:40:00.120 --> 01:40:01.120
+ Let's continue here.
+
+01:40:01.120 --> 01:40:01.120
+ So this is.
+
+01:40:01.120 --> 01:40:02.120
+ Our little table here.
+
+01:40:02.120 --> 01:40:03.120
+ Um.
+
+01:40:03.120 --> 01:40:04.120
+ We have Ryan.
+
+01:40:04.120 --> 01:40:05.120
+ Um.
+
+01:40:05.120 --> 01:40:06.120
+ He's using his 2060.
+
+01:40:06.120 --> 01:40:07.120
+ Although I thought.
+
+01:40:07.120 --> 01:40:08.120
+ It looks in a picture like he's using his.
+
+01:40:08.120 --> 01:40:09.120
+ 81.
+
+01:40:09.120 --> 01:40:09.120
+ But.
+
+01:40:09.120 --> 01:40:10.120
+ I guess not.
+
+01:40:10.120 --> 01:40:11.120
+ Um.
+
+01:40:11.120 --> 01:40:12.120
+ What are you showing there Ryan?
+
+01:40:12.120 --> 01:40:13.120
+ Oh.
+
+01:40:13.120 --> 01:40:14.120
+ That's.
+
+01:40:14.120 --> 01:40:15.120
+ No.
+
+01:40:15.120 --> 01:40:16.120
+ That's the 2068.
+
+01:40:16.120 --> 01:40:17.120
+ Yeah.
+
+01:40:17.120 --> 01:40:18.120
+ Uh.
+
+01:40:18.120 --> 01:40:19.120
+ Just the game.
+
+01:40:19.120 --> 01:40:20.120
+ It's mostly black and white.
+
+01:40:20.120 --> 01:40:21.120
+ That's my.
+
+01:40:21.120 --> 01:40:22.120
+ I guess you.
+
+01:40:22.120 --> 01:40:23.120
+ That.
+
+01:40:23.120 --> 01:40:24.120
+ At that time.
+
+01:40:24.120 --> 01:40:25.120
+ I was.
+
+01:40:25.120 --> 01:40:26.120
+ I had loaded my.
+
+01:40:26.120 --> 01:40:27.120
+ Uh.
+
+01:40:27.120 --> 01:40:28.120
+ Thief game.
+
+01:40:28.120 --> 01:40:29.120
+ Okay.
+
+01:40:29.120 --> 01:40:31.120
+ I was playing a level.
+
+01:40:31.120 --> 01:40:32.120
+ Of that.
+
+01:40:32.120 --> 01:40:33.120
+ All right.
+
+01:40:33.120 --> 01:40:35.120
+ Ryan have you shared that game with anybody?
+
+01:40:35.120 --> 01:40:36.120
+ I thought.
+
+01:40:36.120 --> 01:40:37.120
+ Didn't I?
+
+01:40:37.120 --> 01:40:38.120
+ Did I post that?
+
+01:40:38.120 --> 01:40:39.120
+ Yes.
+
+01:40:39.120 --> 01:40:40.120
+ Okay.
+
+01:40:40.120 --> 01:40:41.120
+ I think it's on your site now actually.
+
+01:40:41.120 --> 01:40:42.120
+ Well.
+
+01:40:42.120 --> 01:40:43.120
+ You know.
+
+01:40:43.120 --> 01:40:44.120
+ But I don't know.
+
+01:40:44.120 --> 01:40:45.120
+ Very well could be.
+
+01:40:45.120 --> 01:40:46.120
+ Well.
+
+01:40:46.120 --> 01:40:47.120
+ I mean.
+
+01:40:47.120 --> 01:40:48.120
+ I do need to get.
+
+01:40:48.120 --> 01:40:50.120
+ More of the stuff I've recovered.
+
+01:40:50.120 --> 01:40:51.120
+ Posted up.
+
+01:40:51.120 --> 01:40:52.120
+ I was.
+
+01:40:54.120 --> 01:40:57.120
+ I guess I could post up some of the ones I was doing.
+
+01:40:57.120 --> 01:40:58.120
+ Um.
+
+01:40:59.120 --> 01:41:02.120
+ I guess I should do it at least to the GitHub I suppose.
+
+01:41:02.120 --> 01:41:03.120
+ Yes.
+
+01:41:03.120 --> 01:41:04.120
+ Please.
+
+01:41:04.120 --> 01:41:05.120
+ I was trying to make.
+
+01:41:05.120 --> 01:41:06.120
+ Uh.
+
+01:41:06.120 --> 01:41:07.120
+ Well.
+
+01:41:07.120 --> 01:41:08.120
+ There is color on the screen.
+
+01:41:08.120 --> 01:41:09.120
+ The time is in color.
+
+01:41:09.120 --> 01:41:10.120
+ Yeah.
+
+01:41:10.120 --> 01:41:11.120
+ Well.
+
+01:41:11.120 --> 01:41:12.120
+ I was working.
+
+01:41:12.120 --> 01:41:13.120
+ On version.
+
+01:41:13.120 --> 01:41:15.120
+ Once I recovered this.
+
+01:41:15.120 --> 01:41:15.120
+ I.
+
+01:41:15.120 --> 01:41:18.120
+ Immediately started thinking about a version two.
+
+01:41:18.120 --> 01:41:20.120
+ Where the game is in color.
+
+01:41:20.120 --> 01:41:21.120
+ But.
+
+01:41:21.120 --> 01:41:23.120
+ That's the one of the things is.
+
+01:41:24.120 --> 01:41:25.120
+ To.
+
+01:41:25.120 --> 01:41:26.120
+ That's slow.
+
+01:41:26.120 --> 01:41:27.120
+ Is.
+
+01:41:27.120 --> 01:41:28.120
+ To make.
+
+01:41:28.120 --> 01:41:29.120
+ Each of the different elements.
+
+01:41:29.120 --> 01:41:31.120
+ A different color.
+
+01:41:31.120 --> 01:41:32.120
+ You've got an.
+
+01:41:32.120 --> 01:41:33.120
+ Insert code.
+
+01:41:33.120 --> 01:41:34.120
+ That basically says.
+
+01:41:34.120 --> 01:41:35.120
+ Oh.
+
+01:41:35.120 --> 01:41:36.120
+ What color should this be.
+
+01:41:36.120 --> 01:41:37.120
+ Ryan.
+
+01:41:37.120 --> 01:41:38.120
+ I'm going to skip on to.
+
+01:41:38.120 --> 01:41:39.120
+ You know.
+
+01:41:39.120 --> 01:41:40.120
+ Before I screw something up.
+
+01:41:40.120 --> 01:41:41.120
+ It makes it slow.
+
+01:41:43.120 --> 01:41:44.120
+ Let's see.
+
+01:41:44.120 --> 01:41:45.120
+ Let's see.
+
+01:41:45.120 --> 01:41:46.120
+ We have.
+
+01:41:46.120 --> 01:41:47.120
+ Uh.
+
+01:41:47.120 --> 01:41:48.120
+ Okay.
+
+01:41:48.120 --> 01:41:49.120
+ So.
+
+01:41:49.120 --> 01:41:50.120
+ This is Carl's table.
+
+01:41:50.120 --> 01:41:51.120
+ Uh huh.
+
+01:41:51.120 --> 01:41:52.120
+ He got there a little later.
+
+01:41:52.120 --> 01:41:53.120
+ So he got a table right by the door.
+
+01:41:53.120 --> 01:41:55.120
+ Basically the last table that could have fit in this room.
+
+01:41:55.120 --> 01:41:56.120
+ Um.
+
+01:41:56.120 --> 01:41:57.120
+ And.
+
+01:41:57.120 --> 01:41:58.120
+ I have some close ups.
+
+01:41:58.120 --> 01:41:59.120
+ And so.
+
+01:41:59.120 --> 01:41:59.120
+ Uh.
+
+01:41:59.120 --> 01:42:00.120
+ Carl.
+
+01:42:00.120 --> 01:42:01.120
+ In a second.
+
+01:42:01.120 --> 01:42:02.120
+ When I get to your table.
+
+01:42:02.120 --> 01:42:03.120
+ Why don't you talk about what you have on display there?
+
+01:42:03.120 --> 01:42:04.120
+ Well.
+
+01:42:04.120 --> 01:42:05.120
+ I guess this is what.
+
+01:42:05.120 --> 01:42:06.120
+ Looking at the left side.
+
+01:42:06.120 --> 01:42:08.120
+ So there's obviously our K Pro 2.
+
+01:42:08.120 --> 01:42:09.120
+ That we've kind of.
+
+01:42:09.120 --> 01:42:10.120
+ Oh.
+
+01:42:10.120 --> 01:42:11.120
+ Is it showing backwards for you guys?
+
+01:42:11.120 --> 01:42:12.120
+ I see.
+
+01:42:12.120 --> 01:42:13.120
+ No.
+
+01:42:13.120 --> 01:42:14.120
+ It's.
+
+01:42:14.120 --> 01:42:15.120
+ It's correct.
+
+01:42:15.120 --> 01:42:16.120
+ Uh.
+
+01:42:16.120 --> 01:42:18.120
+ So that's the K Pro 2 that we got.
+
+01:42:18.120 --> 01:42:19.120
+ Uh.
+
+01:42:19.120 --> 01:42:20.120
+ And that we put the.
+
+01:42:20.120 --> 01:42:21.120
+ You know.
+
+01:42:21.120 --> 01:42:22.120
+ The GoTek USB.
+
+01:42:22.120 --> 01:42:23.120
+ That's kind of what.
+
+01:42:23.120 --> 01:42:24.120
+ Brought a lot of people's attention to that.
+
+01:42:24.120 --> 01:42:25.120
+ They're all like.
+
+01:42:25.120 --> 01:42:27.120
+ Is that a USB sticking out of that?
+
+01:42:27.120 --> 01:42:28.120
+ Because it's like.
+
+01:42:28.120 --> 01:42:29.120
+ Yeah.
+
+01:42:29.120 --> 01:42:30.120
+ You don't.
+
+01:42:30.120 --> 01:42:31.120
+ K Pro 2 with a USB stick.
+
+01:42:31.120 --> 01:42:32.120
+ Sticking out of it.
+
+01:42:32.120 --> 01:42:33.120
+ What's going on there?
+
+01:42:34.120 --> 01:42:35.120
+ Um.
+
+01:42:35.120 --> 01:42:36.120
+ And then.
+
+01:42:36.120 --> 01:42:38.120
+ I got my little Zoltar.
+
+01:42:38.120 --> 01:42:40.120
+ Thing from New Wave Toys.
+
+01:42:40.120 --> 01:42:41.120
+ It's a little replica.
+
+01:42:41.120 --> 01:42:43.120
+ So he moves his hand over the little.
+
+01:42:43.120 --> 01:42:44.120
+ You know.
+
+01:42:44.120 --> 01:42:45.120
+ Spits out the tickets.
+
+01:42:45.120 --> 01:42:46.120
+ Uh.
+
+01:42:46.120 --> 01:42:48.120
+ Just like the big one would.
+
+01:42:48.120 --> 01:42:49.120
+ And then there's a couple of.
+
+01:42:49.120 --> 01:42:50.120
+ In front of that.
+
+01:42:50.120 --> 01:42:51.120
+ There's a.
+
+01:42:51.120 --> 01:42:52.120
+ Uh.
+
+01:42:52.120 --> 01:42:53.120
+ Casio.
+
+01:42:53.120 --> 01:42:54.120
+ Um.
+
+01:42:54.120 --> 01:42:56.120
+ FX 795 pocket computer.
+
+01:42:56.120 --> 01:42:57.120
+ Uh.
+
+01:42:57.120 --> 01:42:58.120
+ From about.
+
+01:42:58.120 --> 01:42:59.120
+ 86.
+
+01:42:59.120 --> 01:43:01.120
+ And then next to that is a.
+
+01:43:01.120 --> 01:43:02.120
+ Another Casio.
+
+01:43:02.120 --> 01:43:03.120
+ Uh.
+
+01:43:03.120 --> 01:43:04.120
+ FX 730.
+
+01:43:04.120 --> 01:43:05.120
+ I believe.
+
+01:43:05.120 --> 01:43:06.120
+ Which is another pocket computer.
+
+01:43:06.120 --> 01:43:07.120
+ That used little.
+
+01:43:07.120 --> 01:43:08.120
+ Um.
+
+01:43:08.120 --> 01:43:09.120
+ RAM cartridges.
+
+01:43:09.120 --> 01:43:10.120
+ Uh.
+
+01:43:10.120 --> 01:43:11.120
+ That you could put in.
+
+01:43:11.120 --> 01:43:11.120
+ You know.
+
+01:43:11.120 --> 01:43:12.120
+ Take in and out of that thing.
+
+01:43:12.120 --> 01:43:13.120
+ Which is kind of nice.
+
+01:43:13.120 --> 01:43:14.120
+ Uh.
+
+01:43:14.120 --> 01:43:16.120
+ To the right of that.
+
+01:43:16.120 --> 01:43:17.120
+ Well.
+
+01:43:17.120 --> 01:43:18.120
+ It's actually.
+
+01:43:18.120 --> 01:43:19.120
+ That Casio is actually on top of a.
+
+01:43:19.120 --> 01:43:20.120
+ Uh.
+
+01:43:20.120 --> 01:43:21.120
+ Ti.
+
+01:43:21.120 --> 01:43:22.120
+ Um.
+
+01:43:22.120 --> 01:43:23.120
+ 74.
+
+01:43:23.120 --> 01:43:23.120
+ Uh.
+
+01:43:23.120 --> 01:43:24.120
+ The.
+
+01:43:24.120 --> 01:43:25.120
+ The basic calc.
+
+01:43:25.120 --> 01:43:26.120
+ Uh.
+
+01:43:26.120 --> 01:43:27.120
+ Little pocket computer that they had.
+
+01:43:27.120 --> 01:43:28.120
+ I.
+
+01:43:28.120 --> 01:43:29.120
+ I was still kind of setting up.
+
+01:43:29.120 --> 01:43:30.120
+ I guess.
+
+01:43:30.120 --> 01:43:31.120
+ Maybe that's why it's on top of it.
+
+01:43:31.120 --> 01:43:32.120
+ But anyway.
+
+01:43:32.120 --> 01:43:33.120
+ That's what's underneath the Casio.
+
+01:43:33.120 --> 01:43:34.120
+ Uh.
+
+01:43:34.120 --> 01:43:35.120
+ The right of that is a.
+
+01:43:35.120 --> 01:43:36.120
+ Ti.
+
+01:43:36.120 --> 01:43:37.120
+ Uh.
+
+01:43:37.120 --> 01:43:38.120
+ CC40.
+
+01:43:38.120 --> 01:43:38.120
+ Uh.
+
+01:43:38.120 --> 01:43:39.120
+ Compact computer 40.
+
+01:43:39.120 --> 01:43:40.120
+ Um.
+
+01:43:40.120 --> 01:43:43.120
+ And then above that is a.
+
+01:43:43.120 --> 01:43:44.120
+ Uh.
+
+01:43:44.120 --> 01:43:45.120
+ The 2048.
+
+01:43:45.120 --> 01:43:46.120
+ Right.
+
+01:43:46.120 --> 01:43:47.120
+ Timex computer 2048.
+
+01:43:47.120 --> 01:43:48.120
+ Um.
+
+01:43:48.120 --> 01:43:49.120
+ And then there's a couple micro drives.
+
+01:43:49.120 --> 01:43:50.120
+ You know.
+
+01:43:50.120 --> 01:43:51.120
+ I brought the micro drives.
+
+01:43:51.120 --> 01:43:54.120
+ Because I don't think anybody's really seen those in person.
+
+01:43:54.120 --> 01:43:55.120
+ So it's kind of like.
+
+01:43:55.120 --> 01:43:56.120
+ Uh.
+
+01:43:56.120 --> 01:43:57.120
+ You know.
+
+01:43:57.120 --> 01:43:58.120
+ Nice to bring those.
+
+01:43:58.120 --> 01:43:59.120
+ Plus the silver one.
+
+01:43:59.120 --> 01:44:02.120
+ Which is what timex would have eventually probably had.
+
+01:44:02.120 --> 01:44:03.120
+ And then you can see the.
+
+01:44:03.120 --> 01:44:05.120
+ My TS 1500 there.
+
+01:44:05.120 --> 01:44:06.120
+ With the silver case.
+
+01:44:06.120 --> 01:44:07.120
+ And the 1000.
+
+01:44:07.120 --> 01:44:08.120
+ Like.
+
+01:44:08.120 --> 01:44:09.120
+ Uh.
+
+01:44:09.120 --> 01:44:10.120
+ He was talking about there.
+
+01:44:10.120 --> 01:44:11.120
+ And.
+
+01:44:11.120 --> 01:44:12.120
+ On the monitor.
+
+01:44:12.120 --> 01:44:14.120
+ You can see that.
+
+01:44:14.120 --> 01:44:15.120
+ Uh.
+
+01:44:15.120 --> 01:44:16.120
+ So I brought a bunch of other stuff.
+
+01:44:16.120 --> 01:44:18.120
+ Because I just got the ROM.
+
+01:44:18.120 --> 01:44:19.120
+ Cartridge thing working.
+
+01:44:19.120 --> 01:44:20.120
+ Just the night before.
+
+01:44:20.120 --> 01:44:22.120
+ I stayed up till like two o'clock.
+
+01:44:22.120 --> 01:44:23.120
+ Troubleshooting this thing.
+
+01:44:23.120 --> 01:44:24.120
+ In the morning.
+
+01:44:24.120 --> 01:44:26.120
+ And you can kind of see the timex.
+
+01:44:26.120 --> 01:44:28.120
+ That's the store demonstrator.
+
+01:44:28.120 --> 01:44:29.120
+ Uh.
+
+01:44:29.120 --> 01:44:30.120
+ That timex made.
+
+01:44:30.120 --> 01:44:31.120
+ Uh.
+
+01:44:31.120 --> 01:44:32.120
+ That's the ROM.
+
+01:44:32.120 --> 01:44:33.120
+ Uh.
+
+01:44:33.120 --> 01:44:34.120
+ So you don't need the card that you.
+
+01:44:34.120 --> 01:44:35.120
+ You know.
+
+01:44:35.120 --> 01:44:36.120
+ That it came with.
+
+01:44:36.120 --> 01:44:37.120
+ Right.
+
+01:44:37.120 --> 01:44:38.120
+ It had a big old hardware card.
+
+01:44:38.120 --> 01:44:39.120
+ That you plugged in.
+
+01:44:39.120 --> 01:44:40.120
+ Uh.
+
+01:44:40.120 --> 01:44:41.120
+ So you don't need that.
+
+01:44:41.120 --> 01:44:42.120
+ It's just.
+
+01:44:42.120 --> 01:44:43.120
+ Um.
+
+01:44:43.120 --> 01:44:45.120
+ It's just running on a.
+
+01:44:45.120 --> 01:44:46.120
+ On a.
+
+01:44:46.120 --> 01:44:47.120
+ You know.
+
+01:44:47.120 --> 01:44:48.120
+ On a flash.
+
+01:44:48.120 --> 01:44:49.120
+ Chip.
+
+01:44:49.120 --> 01:44:50.120
+ I don't know if you have more pictures from the other side.
+
+01:44:50.120 --> 01:44:51.120
+ Uh.
+
+01:44:51.120 --> 01:44:51.120
+ Or.
+
+01:44:51.120 --> 01:44:52.120
+ Let's see.
+
+01:44:52.120 --> 01:44:53.120
+ I've got.
+
+01:44:53.120 --> 01:44:54.120
+ I kind of sorted these.
+
+01:44:54.120 --> 01:44:55.120
+ Let's see what we have next.
+
+01:44:55.120 --> 01:44:56.120
+ I don't really know.
+
+01:44:56.120 --> 01:44:57.120
+ Okay.
+
+01:44:57.120 --> 01:44:58.120
+ This one.
+
+01:44:58.120 --> 01:44:59.120
+ Um.
+
+01:44:59.120 --> 01:45:00.120
+ I guess it's not.
+
+01:45:00.120 --> 01:45:01.120
+ Showing.
+
+01:45:01.120 --> 01:45:02.120
+ I guess.
+
+01:45:02.120 --> 01:45:03.120
+ On your shirt.
+
+01:45:03.120 --> 01:45:04.120
+ Adam.
+
+01:45:04.120 --> 01:45:05.120
+ Oh.
+
+01:45:05.120 --> 01:45:06.120
+ Um.
+
+01:45:06.120 --> 01:45:07.120
+ So I'm wearing.
+
+01:45:07.120 --> 01:45:08.120
+ A Christmas tie.
+
+01:45:08.120 --> 01:45:09.120
+ And you can see.
+
+01:45:09.120 --> 01:45:10.120
+ In the next picture.
+
+01:45:10.120 --> 01:45:11.120
+ I'm wearing your shirt.
+
+01:45:11.120 --> 01:45:12.120
+ Or not your shirt.
+
+01:45:12.120 --> 01:45:13.120
+ But the one you sent to me.
+
+01:45:13.120 --> 01:45:14.120
+ Yeah.
+
+01:45:14.120 --> 01:45:14.120
+ Um.
+
+01:45:14.120 --> 01:45:15.120
+ So we're all wearing something.
+
+01:45:15.120 --> 01:45:16.120
+ You know.
+
+01:45:16.120 --> 01:45:17.120
+ Game related.
+
+01:45:17.120 --> 01:45:18.120
+ Or what have you.
+
+01:45:18.120 --> 01:45:19.120
+ In the background.
+
+01:45:19.120 --> 01:45:20.120
+ You can see.
+
+01:45:20.120 --> 01:45:21.120
+ The Ryan.
+
+01:45:21.120 --> 01:45:22.120
+ The Ryan.
+
+01:45:22.120 --> 01:45:23.120
+ The table that Ryan and I put together.
+
+01:45:23.120 --> 01:45:24.120
+ Which I.
+
+01:45:24.120 --> 01:45:25.120
+ I might have a better picture.
+
+01:45:25.120 --> 01:45:26.120
+ I'm not sure.
+
+01:45:26.120 --> 01:45:27.120
+ Um.
+
+01:45:27.120 --> 01:45:28.120
+ It looks like we're.
+
+01:45:28.120 --> 01:45:28.120
+ Uh.
+
+01:45:28.120 --> 01:45:29.120
+ Taken by just strangers.
+
+01:45:29.120 --> 01:45:30.120
+ And.
+
+01:45:30.120 --> 01:45:31.120
+ I don't know.
+
+01:45:31.120 --> 01:45:32.120
+ They weren't the best.
+
+01:45:32.120 --> 01:45:33.120
+ Um.
+
+01:45:33.120 --> 01:45:34.120
+ Let's see how many more I have here.
+
+01:45:34.120 --> 01:45:35.120
+ And that.
+
+01:45:35.120 --> 01:45:36.120
+ That's.
+
+01:45:36.120 --> 01:45:37.120
+ Actually.
+
+01:45:37.120 --> 01:45:38.120
+ Let's see if I go.
+
+01:45:38.120 --> 01:45:39.120
+ This is.
+
+01:45:39.120 --> 01:45:41.120
+ So that's the video.
+
+01:45:41.120 --> 01:45:42.120
+ Or was.
+
+01:45:42.120 --> 01:45:43.120
+ Let me stop screen staring.
+
+01:45:43.120 --> 01:45:44.120
+ But.
+
+01:45:46.120 --> 01:45:48.120
+ Is there still playing that?
+
+01:45:48.120 --> 01:45:49.120
+ No.
+
+01:45:49.120 --> 01:45:50.120
+ No, no.
+
+01:45:50.120 --> 01:45:51.120
+ It's just you now.
+
+01:45:51.120 --> 01:45:52.120
+ Mmm.
+
+01:45:54.120 --> 01:45:55.120
+ Son of a.
+
+01:45:55.120 --> 01:45:56.120
+ Sorry.
+
+01:45:56.120 --> 01:45:57.120
+ That's okay.
+
+01:45:57.120 --> 01:45:58.120
+ So how often do they meet?
+
+01:45:58.120 --> 01:45:59.120
+ Um.
+
+01:45:59.120 --> 01:46:00.120
+ Apparently they meet.
+
+01:46:00.120 --> 01:46:01.120
+ Um.
+
+01:46:01.120 --> 01:46:02.120
+ Four times a year.
+
+01:46:02.120 --> 01:46:03.120
+ Every.
+
+01:46:03.120 --> 01:46:04.120
+ Every three months.
+
+01:46:04.120 --> 01:46:05.120
+ Okay.
+
+01:46:05.120 --> 01:46:06.120
+ Yeah.
+
+01:46:06.120 --> 01:46:07.120
+ And they have a meeting like they did yesterday.
+
+01:46:07.120 --> 01:46:08.120
+ So.
+
+01:46:08.120 --> 01:46:09.120
+ I was told.
+
+01:46:09.120 --> 01:46:10.120
+ That yesterday's meeting.
+
+01:46:10.120 --> 01:46:11.120
+ Is like the big one of the year.
+
+01:46:11.120 --> 01:46:12.120
+ Cause it's December.
+
+01:46:12.120 --> 01:46:13.120
+ Um.
+
+01:46:13.120 --> 01:46:14.120
+ So.
+
+01:46:14.120 --> 01:46:15.120
+ Um.
+
+01:46:15.120 --> 01:46:16.120
+ Other meetings.
+
+01:46:16.120 --> 01:46:17.120
+ They said they have like.
+
+01:46:17.120 --> 01:46:18.120
+ Maybe half the attendance.
+
+01:46:18.120 --> 01:46:19.120
+ Um.
+
+01:46:19.120 --> 01:46:20.120
+ But I've seen.
+
+01:46:20.120 --> 01:46:21.120
+ Pictures of other meetings.
+
+01:46:21.120 --> 01:46:22.120
+ And there.
+
+01:46:22.120 --> 01:46:23.120
+ There's quite a few people.
+
+01:46:23.120 --> 01:46:24.120
+ So.
+
+01:46:24.120 --> 01:46:25.120
+ Yeah.
+
+01:46:25.120 --> 01:46:26.120
+ Very cool.
+
+01:46:26.120 --> 01:46:27.120
+ So yeah.
+
+01:46:27.120 --> 01:46:28.120
+ You're gonna.
+
+01:46:28.120 --> 01:46:29.120
+ Uh.
+
+01:46:29.120 --> 01:46:30.120
+ Drag that.
+
+01:46:30.120 --> 01:46:31.120
+ The new guy.
+
+01:46:31.120 --> 01:46:32.120
+ Sure.
+
+01:46:32.120 --> 01:46:33.120
+ Why not?
+
+01:46:33.120 --> 01:46:34.120
+ And I'll.
+
+01:46:34.120 --> 01:46:35.120
+ I'll.
+
+01:46:35.120 --> 01:46:36.120
+ Very nice.
+
+01:46:36.120 --> 01:46:37.120
+ Very nice.
+
+01:46:37.120 --> 01:46:38.120
+ Cool.
+
+01:46:38.120 --> 01:46:39.120
+ Yeah.
+
+01:46:39.120 --> 01:46:40.120
+ I think.
+
+01:46:40.120 --> 01:46:41.120
+ I think I have.
+
+01:46:41.120 --> 01:46:42.120
+ I remember buying one of those.
+
+01:46:42.120 --> 01:46:43.120
+ It's in a case like that somewhere.
+
+01:46:43.120 --> 01:46:44.120
+ So.
+
+01:46:44.120 --> 01:46:45.120
+ I.
+
+01:46:45.120 --> 01:46:46.120
+ I think I have one of those.
+
+01:46:46.120 --> 01:46:47.120
+ Something really similar.
+
+01:46:47.120 --> 01:46:48.120
+ Cause I know.
+
+01:46:48.120 --> 01:46:49.120
+ Other companies came out.
+
+01:46:49.120 --> 01:46:50.120
+ With little things like that too.
+
+01:46:50.120 --> 01:46:51.120
+ Yeah.
+
+01:46:51.120 --> 01:46:52.120
+ It was heavy by the way.
+
+01:46:52.120 --> 01:46:54.120
+ I was surprised that it's weight.
+
+01:46:54.120 --> 01:46:55.120
+ Really?
+
+01:46:55.120 --> 01:46:56.120
+ Yeah.
+
+01:46:56.120 --> 01:46:57.120
+ Oh.
+
+01:46:57.120 --> 01:46:57.120
+ Yeah.
+
+01:46:57.120 --> 01:46:58.120
+ The plastic cases.
+
+01:46:58.120 --> 01:46:59.120
+ Is.
+
+01:46:59.120 --> 01:47:00.120
+ Uh.
+
+01:47:00.120 --> 01:47:01.120
+ Yeah.
+
+01:47:01.120 --> 01:47:03.120
+ I think it was made of metal or something.
+
+01:47:03.120 --> 01:47:04.120
+ Or partly metal.
+
+01:47:04.120 --> 01:47:05.120
+ It was.
+
+01:47:05.120 --> 01:47:06.120
+ I don't think it's just.
+
+01:47:06.120 --> 01:47:07.120
+ Maybe the base.
+
+01:47:07.120 --> 01:47:08.120
+ Maybe the base is metal.
+
+01:47:08.120 --> 01:47:09.120
+ But I know the top part is plastic.
+
+01:47:09.120 --> 01:47:10.120
+ Yeah.
+
+01:47:10.120 --> 01:47:11.120
+ It's all plastic.
+
+01:47:11.120 --> 01:47:12.120
+ Okay.
+
+01:47:12.120 --> 01:47:13.120
+ It could be the keyboard itself.
+
+01:47:13.120 --> 01:47:14.120
+ Which would make sense that.
+
+01:47:14.120 --> 01:47:15.120
+ That.
+
+01:47:15.120 --> 01:47:16.120
+ You know.
+
+01:47:16.120 --> 01:47:17.120
+ And plastic and stuff.
+
+01:47:17.120 --> 01:47:18.120
+ Um.
+
+01:47:19.120 --> 01:47:20.120
+ Hey.
+
+01:47:20.120 --> 01:47:21.120
+ Tim.
+
+01:47:21.120 --> 01:47:22.120
+ Swenson.
+
+01:47:22.120 --> 01:47:23.120
+ And Gustavo.
+
+01:47:23.120 --> 01:47:25.120
+ Do you want to.
+
+01:47:25.120 --> 01:47:27.120
+ Give just a short.
+
+01:47:27.120 --> 01:47:28.120
+ Update.
+
+01:47:28.120 --> 01:47:29.120
+ On.
+
+01:47:29.120 --> 01:47:31.120
+ Where y'all are at.
+
+01:47:31.120 --> 01:47:32.120
+ With.
+
+01:47:32.120 --> 01:47:33.120
+ Boreal.
+
+01:47:33.120 --> 01:47:34.120
+ Slash.
+
+01:47:34.120 --> 01:47:35.120
+ ZX basic.
+
+01:47:35.120 --> 01:47:36.120
+ So.
+
+01:47:36.120 --> 01:47:37.120
+ Uh.
+
+01:47:37.120 --> 01:47:38.120
+ I guess.
+
+01:47:38.120 --> 01:47:39.120
+ With the last meeting we had.
+
+01:47:39.120 --> 01:47:40.120
+ We talked about this.
+
+01:47:40.120 --> 01:47:41.120
+ Maybe before.
+
+01:47:41.120 --> 01:47:42.120
+ Anyhow.
+
+01:47:42.120 --> 01:47:43.120
+ We able to.
+
+01:47:43.120 --> 01:47:44.120
+ So the issues I had before.
+
+01:47:44.120 --> 01:47:45.120
+ Uh.
+
+01:47:45.120 --> 01:47:46.120
+ That is.
+
+01:47:46.120 --> 01:47:48.120
+ I think at least two commands that didn't work.
+
+01:47:48.120 --> 01:47:49.120
+ Got those resolved.
+
+01:47:49.120 --> 01:47:50.120
+ They're working now.
+
+01:47:50.120 --> 01:47:52.120
+ The next step is getting the load and save.
+
+01:47:52.120 --> 01:47:55.120
+ But because that requires the EX ROM.
+
+01:47:55.120 --> 01:47:56.120
+ Uh.
+
+01:47:56.120 --> 01:47:58.120
+ I definitely punted to Gustavo.
+
+01:47:58.120 --> 01:48:00.120
+ Yeah.
+
+01:48:00.120 --> 01:48:01.120
+ No.
+
+01:48:01.120 --> 01:48:02.120
+ The.
+
+01:48:02.120 --> 01:48:03.120
+ The.
+
+01:48:03.120 --> 01:48:04.120
+ The work you need to add.
+
+01:48:04.120 --> 01:48:05.120
+ The switching.
+
+01:48:05.120 --> 01:48:06.120
+ Routine.
+
+01:48:06.120 --> 01:48:07.120
+ Uh.
+
+01:48:07.120 --> 01:48:08.120
+ You can add.
+
+01:48:08.120 --> 01:48:09.120
+ This routine in.
+
+01:48:09.120 --> 01:48:10.120
+ In the compiler output.
+
+01:48:10.120 --> 01:48:11.120
+ Assembler.
+
+01:48:11.120 --> 01:48:13.120
+ And it's really easy to integrate.
+
+01:48:13.120 --> 01:48:14.120
+ With the result.
+
+01:48:14.120 --> 01:48:16.120
+ That's why I sent to you.
+
+01:48:16.120 --> 01:48:17.120
+ Uh.
+
+01:48:17.120 --> 01:48:18.120
+ A.
+
+01:48:18.120 --> 01:48:19.120
+ A sample.
+
+01:48:19.120 --> 01:48:20.120
+ Uh.
+
+01:48:20.120 --> 01:48:21.120
+ Then you.
+
+01:48:21.120 --> 01:48:22.120
+ Could test.
+
+01:48:22.120 --> 01:48:23.120
+ Very simple.
+
+01:48:23.120 --> 01:48:24.120
+ Very cool.
+
+01:48:24.120 --> 01:48:25.120
+ Well.
+
+01:48:25.120 --> 01:48:26.120
+ The thing is.
+
+01:48:26.120 --> 01:48:27.120
+ I don't.
+
+01:48:27.120 --> 01:48:28.120
+ So.
+
+01:48:28.120 --> 01:48:29.120
+ All the work I was doing.
+
+01:48:29.120 --> 01:48:30.120
+ I didn't.
+
+01:48:30.120 --> 01:48:31.120
+ I didn't even try and understand anything that was going on.
+
+01:48:31.120 --> 01:48:31.120
+ Those.
+
+01:48:31.120 --> 01:48:32.120
+ Dot.
+
+01:48:32.120 --> 01:48:33.120
+ ASM files.
+
+01:48:33.120 --> 01:48:34.120
+ I said.
+
+01:48:34.120 --> 01:48:35.120
+ Oh.
+
+01:48:35.120 --> 01:48:36.120
+ They're using this value.
+
+01:48:36.120 --> 01:48:37.120
+ And it'll work just fine.
+
+01:48:37.120 --> 01:48:38.120
+ Uh.
+
+01:48:38.120 --> 01:48:39.120
+ But with the EX ROM.
+
+01:48:39.120 --> 01:48:41.120
+ The example you gave me said.
+
+01:48:41.120 --> 01:48:41.120
+ Well.
+
+01:48:41.120 --> 01:48:42.120
+ You do this.
+
+01:48:42.120 --> 01:48:43.120
+ And then you do some other setup.
+
+01:48:43.120 --> 01:48:44.120
+ When you need for the.
+
+01:48:44.120 --> 01:48:45.120
+ I'm like.
+
+01:48:45.120 --> 01:48:46.120
+ Ah.
+
+01:48:46.120 --> 01:48:47.120
+ Looking at what they're doing.
+
+01:48:47.120 --> 01:48:48.120
+ I'm not too sure.
+
+01:48:48.120 --> 01:48:49.120
+ Uh.
+
+01:48:49.120 --> 01:48:50.120
+ A little more.
+
+01:48:50.120 --> 01:48:51.120
+ A little beyond my ability.
+
+01:48:51.120 --> 01:48:52.120
+ So I thought maybe I just.
+
+01:48:52.120 --> 01:48:53.120
+ Well.
+
+01:48:53.120 --> 01:48:54.120
+ Uh.
+
+01:48:54.120 --> 01:48:57.120
+ The only part.
+
+01:48:57.120 --> 01:48:58.120
+ Is the compiler.
+
+01:48:58.120 --> 01:48:59.120
+ Rewrite.
+
+01:48:59.120 --> 01:49:00.120
+ In the.
+
+01:49:00.120 --> 01:49:03.120
+ In the kernel of the compiler.
+
+01:49:03.120 --> 01:49:05.120
+ Or in the runtime of the compiler.
+
+01:49:05.120 --> 01:49:07.120
+ Some parts of the ROM.
+
+01:49:07.120 --> 01:49:08.120
+ Why do that?
+
+01:49:08.120 --> 01:49:09.120
+ Because.
+
+01:49:09.120 --> 01:49:11.120
+ The ROM routines.
+
+01:49:11.120 --> 01:49:12.120
+ Exit.
+
+01:49:12.120 --> 01:49:13.120
+ With the Restorate.
+
+01:49:13.120 --> 01:49:14.120
+ An error.
+
+01:49:14.120 --> 01:49:15.120
+ Or.
+
+01:49:15.120 --> 01:49:17.120
+ Return to the caller.
+
+01:49:17.120 --> 01:49:19.120
+ And the compiler need to insert.
+
+01:49:19.120 --> 01:49:20.120
+ Intercept.
+
+01:49:20.120 --> 01:49:21.120
+ This.
+
+01:49:21.120 --> 01:49:22.120
+ Flow.
+
+01:49:22.120 --> 01:49:23.120
+ And then.
+
+01:49:23.120 --> 01:49:26.120
+ Not return to the original ROM.
+
+01:49:26.120 --> 01:49:27.120
+ Return.
+
+01:49:27.120 --> 01:49:29.120
+ You need to return to the compiler.
+
+01:49:29.120 --> 01:49:30.120
+ Program.
+
+01:49:30.120 --> 01:49:31.120
+ That's why.
+
+01:49:31.120 --> 01:49:32.120
+ Some parts of the.
+
+01:49:32.120 --> 01:49:33.120
+ Of the original ROM.
+
+01:49:33.120 --> 01:49:34.120
+ Routine.
+
+01:49:34.120 --> 01:49:35.120
+ Was rewrited.
+
+01:49:35.120 --> 01:49:36.120
+ On the.
+
+01:49:36.120 --> 01:49:37.120
+ On the runtime.
+
+01:49:37.120 --> 01:49:38.120
+ Inside the compiler.
+
+01:49:38.120 --> 01:49:40.120
+ You need to catch.
+
+01:49:40.120 --> 01:49:42.120
+ Before calling to the original.
+
+01:49:42.120 --> 01:49:43.120
+ Address.
+
+01:49:43.120 --> 01:49:44.120
+ As you translate.
+
+01:49:44.120 --> 01:49:45.120
+ In the very good.
+
+01:49:45.120 --> 01:49:46.120
+ Match.
+
+01:49:46.120 --> 01:49:48.120
+ Because you translate only.
+
+01:49:48.120 --> 01:49:49.120
+ The address.
+
+01:49:49.120 --> 01:49:50.120
+ For the spectrum.
+
+01:49:50.120 --> 01:49:51.120
+ To the timex.
+
+01:49:51.120 --> 01:49:52.120
+ But.
+
+01:49:52.120 --> 01:49:53.120
+ These.
+
+01:49:53.120 --> 01:49:54.120
+ Address.
+
+01:49:54.120 --> 01:49:55.120
+ Are not.
+
+01:49:55.120 --> 01:49:56.120
+ In the home.
+
+01:49:56.120 --> 01:49:57.120
+ Are.
+
+01:49:57.120 --> 01:49:58.120
+ In the.
+
+01:49:58.120 --> 01:49:59.120
+ XROM.
+
+01:49:59.120 --> 01:50:00.120
+ And you need to switch.
+
+01:50:00.120 --> 01:50:01.120
+ Before calling.
+
+01:50:01.120 --> 01:50:02.120
+ It's very simple.
+
+01:50:02.120 --> 01:50:03.120
+ I sent to you.
+
+01:50:03.120 --> 01:50:04.120
+ A description.
+
+01:50:04.120 --> 01:50:05.120
+ Don't worry.
+
+01:50:05.120 --> 01:50:06.120
+ About that.
+
+01:50:06.120 --> 01:50:07.120
+ All right.
+
+01:50:07.120 --> 01:50:08.120
+ I actually.
+
+01:50:08.120 --> 01:50:09.120
+ I'll sprawling it.
+
+01:50:09.120 --> 01:50:10.120
+ One quick thing.
+
+01:50:10.120 --> 01:50:11.120
+ Since we're talking about.
+
+01:50:11.120 --> 01:50:12.120
+ Printers earlier.
+
+01:50:12.120 --> 01:50:12.120
+ Uh.
+
+01:50:12.120 --> 01:50:13.120
+ From the build.
+
+01:50:13.120 --> 01:50:14.120
+ Meta collection.
+
+01:50:14.120 --> 01:50:14.120
+ There's still.
+
+01:50:14.120 --> 01:50:15.120
+ Uh.
+
+01:50:15.120 --> 01:50:15.120
+ Two.
+
+01:50:15.120 --> 01:50:16.120
+ Twenty four.
+
+01:50:16.120 --> 01:50:16.120
+ A printers.
+
+01:50:16.120 --> 01:50:17.120
+ With printer paper.
+
+01:50:17.120 --> 01:50:18.120
+ That are looking.
+
+01:50:18.120 --> 01:50:19.120
+ For a home.
+
+01:50:19.120 --> 01:50:20.120
+ So.
+
+01:50:20.120 --> 01:50:20.120
+ Of course.
+
+01:50:20.120 --> 01:50:21.120
+ I still have some.
+
+01:50:21.120 --> 01:50:22.120
+ That software.
+
+01:50:22.120 --> 01:50:22.120
+ And.
+
+01:50:22.120 --> 01:50:23.120
+ Some cassette software.
+
+01:50:23.120 --> 01:50:24.120
+ And some cartridges.
+
+01:50:24.120 --> 01:50:25.120
+ Still.
+
+01:50:25.120 --> 01:50:26.120
+ So.
+
+01:50:26.120 --> 01:50:27.120
+ Since you brought up printers.
+
+01:50:27.120 --> 01:50:28.120
+ I'd like to.
+
+01:50:28.120 --> 01:50:29.120
+ Uh.
+
+01:50:29.120 --> 01:50:30.120
+ Add one more thing.
+
+01:50:30.120 --> 01:50:31.120
+ I heard so many.
+
+01:50:31.120 --> 01:50:32.120
+ Dot matrix printers.
+
+01:50:32.120 --> 01:50:33.120
+ Going yesterday.
+
+01:50:33.120 --> 01:50:34.120
+ Um.
+
+01:50:34.120 --> 01:50:35.120
+ They had a.
+
+01:50:35.120 --> 01:50:36.120
+ An apple computer.
+
+01:50:36.120 --> 01:50:37.120
+ Uh.
+
+01:50:37.120 --> 01:50:38.120
+ Set up.
+
+01:50:38.120 --> 01:50:39.120
+ With print shop.
+
+01:50:39.120 --> 01:50:40.120
+ So people were.
+
+01:50:40.120 --> 01:50:41.120
+ I think there maybe.
+
+01:50:41.120 --> 01:50:42.120
+ Were two of them.
+
+01:50:42.120 --> 01:50:43.120
+ Set up.
+
+01:50:43.120 --> 01:50:44.120
+ And so there's.
+
+01:50:44.120 --> 01:50:45.120
+ Dot matrix printers.
+
+01:50:45.120 --> 01:50:46.120
+ Going.
+
+01:50:46.120 --> 01:50:47.120
+ A lot.
+
+01:50:47.120 --> 01:50:48.120
+ And I was actually worried.
+
+01:50:48.120 --> 01:50:49.120
+ With my 2060.
+
+01:50:49.120 --> 01:50:50.120
+ I had like.
+
+01:50:50.120 --> 01:50:51.120
+ Spectrum conversions.
+
+01:50:51.120 --> 01:50:52.120
+ Of like.
+
+01:50:52.120 --> 01:50:53.120
+ European demos.
+
+01:50:53.120 --> 01:50:54.120
+ And I thought like.
+
+01:50:54.120 --> 01:50:55.120
+ It was going to be so loud.
+
+01:50:55.120 --> 01:50:56.120
+ But you couldn't even hear the music.
+
+01:50:56.120 --> 01:50:57.120
+ Do it like this.
+
+01:50:57.120 --> 01:50:58.120
+ Because it was like.
+
+01:50:58.120 --> 01:50:59.120
+ There was a.
+
+01:50:59.120 --> 01:51:00.120
+ Atari ST set up.
+
+01:51:00.120 --> 01:51:01.120
+ Right next to us.
+
+01:51:01.120 --> 01:51:02.120
+ That was having Euro demos.
+
+01:51:02.120 --> 01:51:03.120
+ As well.
+
+01:51:03.120 --> 01:51:04.120
+ And.
+
+01:51:04.120 --> 01:51:05.120
+ It was.
+
+01:51:05.120 --> 01:51:06.120
+ Well.
+
+01:51:06.120 --> 01:51:07.120
+ Not that loud.
+
+01:51:07.120 --> 01:51:08.120
+ Because we were in a senior center.
+
+01:51:08.120 --> 01:51:09.120
+ But it was.
+
+01:51:09.120 --> 01:51:10.120
+ Much louder than us.
+
+01:51:10.120 --> 01:51:11.120
+ And I was worried like.
+
+01:51:11.120 --> 01:51:11.120
+ I was like.
+
+01:51:11.120 --> 01:51:12.120
+ Oh my gosh.
+
+01:51:12.120 --> 01:51:13.120
+ I can't turn down the sound.
+
+01:51:13.120 --> 01:51:14.120
+ Of my 2068.
+
+01:51:14.120 --> 01:51:15.120
+ People are going to be like.
+
+01:51:15.120 --> 01:51:15.120
+ Oh.
+
+01:51:15.120 --> 01:51:16.120
+ Turn that down.
+
+01:51:16.120 --> 01:51:17.120
+ It sounds so horrible.
+
+01:51:17.120 --> 01:51:18.120
+ But no.
+
+01:51:18.120 --> 01:51:19.120
+ You couldn't even hear it.
+
+01:51:19.120 --> 01:51:20.120
+ I used to use.
+
+01:51:20.120 --> 01:51:21.120
+ A cassette player.
+
+01:51:21.120 --> 01:51:22.120
+ Uh.
+
+01:51:22.120 --> 01:51:23.120
+ External speaker kit.
+
+01:51:23.120 --> 01:51:24.120
+ Mm.
+
+01:51:24.120 --> 01:51:25.120
+ Mm.
+
+01:51:25.120 --> 01:51:26.120
+ More battery powered.
+
+01:51:26.120 --> 01:51:27.120
+ Was it from Radio Shack?
+
+01:51:27.120 --> 01:51:28.120
+ The little.
+
+01:51:28.120 --> 01:51:30.120
+ The little square one from Radio Shack?
+
+01:51:30.120 --> 01:51:31.120
+ Uh.
+
+01:51:31.120 --> 01:51:33.120
+ Actually one half of a stereo set up.
+
+01:51:33.120 --> 01:51:34.120
+ Oh.
+
+01:51:34.120 --> 01:51:35.120
+ Okay.
+
+01:51:35.120 --> 01:51:36.120
+ That'll work.
+
+01:51:36.120 --> 01:51:37.120
+ The beeper sound.
+
+01:51:37.120 --> 01:51:38.120
+ Not the.
+
+01:51:38.120 --> 01:51:39.120
+ Not the sound.
+
+01:51:39.120 --> 01:51:41.120
+ It plugs into the output port.
+
+01:51:41.120 --> 01:51:42.120
+ Jack.
+
+01:51:42.120 --> 01:51:43.120
+ Right.
+
+01:51:43.120 --> 01:51:44.120
+ But that only puts out the speaker.
+
+01:51:44.120 --> 01:51:45.120
+ The beeper sound.
+
+01:51:45.120 --> 01:51:46.120
+ You don't.
+
+01:51:46.120 --> 01:51:47.120
+ You don't get out the sound chips.
+
+01:51:47.120 --> 01:51:48.120
+ Out of that.
+
+01:51:48.120 --> 01:51:49.120
+ I've tried it.
+
+01:51:51.120 --> 01:51:52.120
+ Well.
+
+01:51:52.120 --> 01:51:53.120
+ The sound chip.
+
+01:51:53.120 --> 01:51:55.120
+ The sound chip comes out of the expansion bus.
+
+01:51:55.120 --> 01:51:56.120
+ Right.
+
+01:51:56.120 --> 01:51:57.120
+ And like.
+
+01:51:57.120 --> 01:51:57.120
+ Like I said.
+
+01:51:57.120 --> 01:51:58.120
+ I was kind of mentioning.
+
+01:51:58.120 --> 01:52:00.120
+ And I think one of the forum posts that I think.
+
+01:52:00.120 --> 01:52:01.120
+ You know.
+
+01:52:01.120 --> 01:52:02.120
+ Don.
+
+01:52:02.120 --> 01:52:03.120
+ Superflow.
+
+01:52:03.120 --> 01:52:05.120
+ His original design brought it out.
+
+01:52:05.120 --> 01:52:06.120
+ So.
+
+01:52:06.120 --> 01:52:07.120
+ And I think.
+
+01:52:07.120 --> 01:52:08.120
+ You know.
+
+01:52:08.120 --> 01:52:09.120
+ David.
+
+01:52:09.120 --> 01:52:10.120
+ I know an earlier one of yours didn't touch the sound.
+
+01:52:10.120 --> 01:52:11.120
+ Right.
+
+01:52:11.120 --> 01:52:12.120
+ The one that has the ROM on it.
+
+01:52:12.120 --> 01:52:13.120
+ And everything.
+
+01:52:13.120 --> 01:52:14.120
+ You know.
+
+01:52:14.120 --> 01:52:15.120
+ The twister board.
+
+01:52:15.120 --> 01:52:16.120
+ And it's got this.
+
+01:52:16.120 --> 01:52:17.120
+ The spectrum ROM.
+
+01:52:17.120 --> 01:52:20.120
+ That video board actually takes the audio out.
+
+01:52:20.120 --> 01:52:21.120
+ So.
+
+01:52:21.120 --> 01:52:22.120
+ If you have that board.
+
+01:52:22.120 --> 01:52:23.120
+ And I think you do.
+
+01:52:23.120 --> 01:52:24.120
+ Adam.
+
+01:52:24.120 --> 01:52:25.120
+ You can.
+
+01:52:25.120 --> 01:52:26.120
+ The sound will come out of the HDMI port.
+
+01:52:26.120 --> 01:52:26.120
+ So.
+
+01:52:26.120 --> 01:52:27.120
+ If you plug it into a monitor.
+
+01:52:27.120 --> 01:52:28.120
+ It'll come out of the TV.
+
+01:52:30.120 --> 01:52:31.120
+ The sound chip.
+
+01:52:31.120 --> 01:52:33.120
+ I had the audio jack.
+
+01:52:33.120 --> 01:52:34.120
+ From the.
+
+01:52:34.120 --> 01:52:36.120
+ The VGA card.
+
+01:52:36.120 --> 01:52:37.120
+ Going into my.
+
+01:52:37.120 --> 01:52:38.120
+ My monitor.
+
+01:52:38.120 --> 01:52:39.120
+ But.
+
+01:52:39.120 --> 01:52:40.120
+ I didn't turn it up.
+
+01:52:40.120 --> 01:52:41.120
+ Super loud though.
+
+01:52:41.120 --> 01:52:42.120
+ Yeah.
+
+01:52:42.120 --> 01:52:43.120
+ And also that I guess.
+
+01:52:43.120 --> 01:52:44.120
+ Yeah.
+
+01:52:44.120 --> 01:52:45.120
+ I think the Pico video.
+
+01:52:45.120 --> 01:52:46.120
+ Also takes the.
+
+01:52:46.120 --> 01:52:47.120
+ Takes the sound from the.
+
+01:52:47.120 --> 01:52:49.120
+ The AY chip as well.
+
+01:52:49.120 --> 01:52:50.120
+ It mixes both of them.
+
+01:52:50.120 --> 01:52:51.120
+ If I recall correctly.
+
+01:52:51.120 --> 01:52:52.120
+ Right.
+
+01:52:52.120 --> 01:52:53.120
+ Yeah.
+
+01:52:53.120 --> 01:52:53.120
+ I mean.
+
+01:52:53.120 --> 01:52:54.120
+ It mixes them internally.
+
+01:52:54.120 --> 01:52:55.120
+ In the.
+
+01:52:55.120 --> 01:52:56.120
+ In the 2068.
+
+01:52:56.120 --> 01:52:57.120
+ I think I'm highlighted David.
+
+01:52:57.120 --> 01:52:58.120
+ On the expansion bus.
+
+01:52:58.120 --> 01:52:59.120
+ I don't need to be highlighted.
+
+01:52:59.120 --> 01:53:00.120
+ I'm sorry.
+
+01:53:00.120 --> 01:53:01.120
+ Yeah.
+
+01:53:01.120 --> 01:53:02.120
+ Is it you?
+
+01:53:02.120 --> 01:53:03.120
+ Oh.
+
+01:53:03.120 --> 01:53:04.120
+ Who's.
+
+01:53:04.120 --> 01:53:05.120
+ I don't see anybody highlighted.
+
+01:53:05.120 --> 01:53:06.120
+ Oh.
+
+01:53:06.120 --> 01:53:07.120
+ Okay.
+
+01:53:07.120 --> 01:53:08.120
+ Yeah.
+
+01:53:08.120 --> 01:53:09.120
+ Maybe not.
+
+01:53:09.120 --> 01:53:10.120
+ No.
+
+01:53:10.120 --> 01:53:10.120
+ There's.
+
+01:53:10.120 --> 01:53:11.120
+ It's mixed right on the board.
+
+01:53:11.120 --> 01:53:12.120
+ Two resistors.
+
+01:53:12.120 --> 01:53:13.120
+ In the lower right hand corner.
+
+01:53:13.120 --> 01:53:14.120
+ That do.
+
+01:53:14.120 --> 01:53:15.120
+ Yeah.
+
+01:53:15.120 --> 01:53:16.120
+ Because it goes into the op amp.
+
+01:53:16.120 --> 01:53:18.120
+ Inside the switching regulator.
+
+01:53:18.120 --> 01:53:19.120
+ That's.
+
+01:53:19.120 --> 01:53:20.120
+ How it.
+
+01:53:20.120 --> 01:53:21.120
+ Amplifies the sound chip.
+
+01:53:21.120 --> 01:53:22.120
+ Internally.
+
+01:53:22.120 --> 01:53:23.120
+ So it's already mixed.
+
+01:53:23.120 --> 01:53:24.120
+ You know the beeps.
+
+01:53:24.120 --> 01:53:25.120
+ And the.
+
+01:53:25.120 --> 01:53:26.120
+ AY are mixed internally.
+
+01:53:26.120 --> 01:53:27.120
+ And then it goes like I said.
+
+01:53:27.120 --> 01:53:28.120
+ To the expansion port.
+
+01:53:28.120 --> 01:53:29.120
+ The sound.
+
+01:53:29.120 --> 01:53:30.120
+ Pin.
+
+01:53:30.120 --> 01:53:31.120
+ Whatever pin it is.
+
+01:53:31.120 --> 01:53:32.120
+ But.
+
+01:53:32.120 --> 01:53:33.120
+ They're already.
+
+01:53:33.120 --> 01:53:34.120
+ Mixed.
+
+01:53:34.120 --> 01:53:35.120
+ Cool.
+
+01:53:35.120 --> 01:53:38.120
+ It's just you can't turn the internal speaker off.
+
+01:53:38.120 --> 01:53:39.120
+ Right.
+
+01:53:39.120 --> 01:53:40.120
+ As.
+
+01:53:40.120 --> 01:53:41.120
+ And.
+
+01:53:41.120 --> 01:53:42.120
+ And.
+
+01:53:42.120 --> 01:53:43.120
+ Carl.
+
+01:53:43.120 --> 01:53:44.120
+ I don't know where.
+
+01:53:44.120 --> 01:53:45.120
+ Where.
+
+01:53:45.120 --> 01:53:46.120
+ That came up.
+
+01:53:46.120 --> 01:53:47.120
+ Recently.
+
+01:53:47.120 --> 01:53:48.120
+ But in the.
+
+01:53:48.120 --> 01:53:49.120
+ Documentation.
+
+01:53:49.120 --> 01:53:50.120
+ For the.
+
+01:53:50.120 --> 01:53:52.120
+ The bus expansion unit.
+
+01:53:52.120 --> 01:53:54.120
+ The proposed bus expansion unit.
+
+01:53:54.120 --> 01:53:55.120
+ It does note that.
+
+01:53:55.120 --> 01:53:56.120
+ It says.
+
+01:53:56.120 --> 01:53:57.120
+ Right there on.
+
+01:53:57.120 --> 01:53:59.120
+ One of those drawings that you can't turn.
+
+01:53:59.120 --> 01:54:00.120
+ You can't turn off the internal speaker.
+
+01:54:00.120 --> 01:54:01.120
+ Right.
+
+01:54:01.120 --> 01:54:02.120
+ You plan to have an external.
+
+01:54:02.120 --> 01:54:03.120
+ Audio jack.
+
+01:54:03.120 --> 01:54:04.120
+ You know.
+
+01:54:04.120 --> 01:54:05.120
+ On the bus expansion unit.
+
+01:54:05.120 --> 01:54:06.120
+ Yes.
+
+01:54:06.120 --> 01:54:07.120
+ So David.
+
+01:54:07.120 --> 01:54:09.120
+ We're down to just a couple of minutes.
+
+01:54:09.120 --> 01:54:11.120
+ Why don't you tell us when our next meeting is going to be.
+
+01:54:11.120 --> 01:54:12.120
+ And stuff like that.
+
+01:54:12.120 --> 01:54:13.120
+ Yeah.
+
+01:54:13.120 --> 01:54:14.120
+ So the first.
+
+01:54:14.120 --> 01:54:15.120
+ Monday in January.
+
+01:54:15.120 --> 01:54:16.120
+ Is the.
+
+01:54:16.120 --> 01:54:18.120
+ Is January 6th.
+
+01:54:18.120 --> 01:54:19.120
+ Which is.
+
+01:54:19.120 --> 01:54:20.120
+ You know.
+
+01:54:20.120 --> 01:54:21.120
+ Pretty far away.
+
+01:54:21.120 --> 01:54:23.120
+ 9 p.m.
+
+01:54:23.120 --> 01:54:24.120
+ Eastern.
+
+01:54:24.120 --> 01:54:25.120
+ I'll be sending out the.
+
+01:54:25.120 --> 01:54:26.120
+ You know.
+
+01:54:26.120 --> 01:54:27.120
+ The notice.
+
+01:54:27.120 --> 01:54:29.120
+ You should have recovered from.
+
+01:54:29.120 --> 01:54:30.120
+ New Year's by then.
+
+01:54:30.120 --> 01:54:31.120
+ And if not.
+
+01:54:31.120 --> 01:54:32.120
+ Well.
+
+01:54:34.120 --> 01:54:35.120
+ Take some aspirin.
+
+01:54:38.120 --> 01:54:39.120
+ Yeah.
+
+01:54:39.120 --> 01:54:40.120
+ It'll be a fresh year.
+
+01:54:40.120 --> 01:54:41.120
+ I think.
+
+01:54:41.120 --> 01:54:42.120
+ I can do the math.
+
+01:54:42.120 --> 01:54:43.120
+ But.
+
+01:54:43.120 --> 01:54:45.120
+ This will either be the fourth.
+
+01:54:45.120 --> 01:54:48.120
+ This might be the fourth year that we were doing this.
+
+01:54:49.120 --> 01:54:50.120
+ Next year.
+
+01:54:50.120 --> 01:54:51.120
+ That is.
+
+01:54:53.120 --> 01:54:54.120
+ Craziness.
+
+01:54:55.120 --> 01:54:56.120
+ And we don't have an agenda yet.
+
+01:54:56.120 --> 01:54:57.120
+ Right.
+
+01:54:57.120 --> 01:54:58.120
+ Not yet.
+
+01:54:58.120 --> 01:54:58.120
+ No.
+
+01:54:58.120 --> 01:54:59.120
+ We have.
+
+01:54:59.120 --> 01:55:03.120
+ We have plenty of time for people to step up and say that they would like to talk about various.
+
+01:55:03.120 --> 01:55:04.120
+ Well Jim.
+
+01:55:04.120 --> 01:55:06.120
+ I think maybe it's time for you to make some more art.
+
+01:55:06.120 --> 01:55:07.120
+ Yeah.
+
+01:55:07.120 --> 01:55:08.120
+ What do you think.
+
+01:55:08.120 --> 01:55:09.120
+ Jim.
+
+01:55:09.120 --> 01:55:10.120
+ Yeah.
+
+01:55:10.120 --> 01:55:11.120
+ We could.
+
+01:55:11.120 --> 01:55:15.120
+ We could probably hook you up with a 1000 if you'd like.
+
+01:55:19.120 --> 01:55:20.120
+ Maybe.
+
+01:55:20.120 --> 01:55:21.120
+ Maybe even one of Joe's keyboards.
+
+01:55:21.120 --> 01:55:26.120
+ I don't know if I want to build up my calluses again.
+
+01:55:27.120 --> 01:55:29.120
+ That original membrane keyboard.
+
+01:55:29.120 --> 01:55:30.120
+ Yeah.
+
+01:55:30.120 --> 01:55:33.120
+ You know the calluses weren't so much on the fingers as they were on the soul.
+
+01:55:33.120 --> 01:55:36.120
+ That is very true.
+
+01:55:39.120 --> 01:55:40.120
+ Thank you.
+
+01:55:40.120 --> 01:55:41.120
+ Thank you Jim.
+
+01:55:41.120 --> 01:55:42.120
+ I really enjoyed that.
+
+01:55:42.120 --> 01:55:44.120
+ I hope the rest of you guys enjoyed that.
+
+01:55:45.120 --> 01:55:46.120
+ And we'll.
+
+01:55:47.120 --> 01:55:48.120
+ We'll see you on the internet.
+
+01:55:50.120 --> 01:55:51.120
+ Bye guys.
+
+01:55:51.120 --> 01:55:52.120
+ Bye.
+
+01:55:52.120 --> 01:55:53.120
+ Thanks for the invite.
+

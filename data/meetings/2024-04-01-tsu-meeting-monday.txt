@@ -1,0 +1,3445 @@
+ Okay, it is Monday, April 1st. By the time you see this, it'll be long past Monday, April 1st. I don't know if we have any good jokes except for Joe's t-shirt, which we'll have to spotlight for everybody a little bit later.
+ So, we have a little bit of an agenda today. We have Eduardo, who's been working on a CPM board for the 2068, and Paul sent a tape for a program called Chromasoft a while back to me, and I managed to finally get the recording off of it and convert it into a P file.
+ So, it will run in 81 or any CX81 emulator and on Unreal hardware if you have the right adapter stuff.
+ So, we'll take a look at that in just a little bit, but I want to start with Eduardo because it's even later at night for him.
+ No, don't worry. I will be late in the evening. No problem.
+ I'm going to spotlight you, Eduardo. Okay.
+ Sorry?
+ I said I'm going to spotlight you. So, you're all good to go. Tell us what you've been up to. Talk to us about this CPM thing.
+ Oh, okay. CPM. I always wanted to run CPM on the 2068.
+ I have time before I found the Larkin RAM disk. I thought that it could be a good starting for a CPM board because it has
+ the 244 port to band switching. And I made some enhancement to that board and put 64 case playing RAM instead of 32.
+ And I added an EEPROM 32 case EEPROM to replace the original ROM and to program a boot ROM that can be booted CPM from various
+ DIC systems like Larkin, like GLO, and another system that can be programmed in that ROM.
+ I think I, if I can share my screen.
+ Yep, right ahead.
+ Do you want the GitHub link or no? That's a, or did you want to show us your easy EDA tab up at the top?
+ Yep. Sorry, because I probably, but I'm not a, uh, uh, Mac, uh, user, but here's, is my, the, the thing is it has, uh, port seven to select the, the banks.
+ We can have eight banks of one, uh, 128 K, uh, RAM, and we can select, uh, each bank with a port seven and, uh, select the chunk by 8K using the 244, uh, port.
+ Hmm.
+ Uh, in, in this case, uh, we have, I plan that because the, the ULA displays the, the, um, the video in the internal rhyme only.
+ We can have a plain 64 K for programs.
+ And I think we can make us some kind of bias bias to, uh, display, uh, characters in 32, 64 or 80 columns in, in this case.
+ And use that to create a CPN to put the 2.2, uh, from the, uh, the source code, uh, that is in the CPN site.
+ Uh, I can share the project with you if you want.
+ Uh, I'm open to collaboration.
+ Uh, I think we can, uh, go further.
+ If we have, uh, more hands on it.
+ Uh, I think it's a good idea to, to share the project.
+ Uh, I don't know if, if anyone can, can share or can, uh, follow my, my, my project.
+ Uh, yeah.
+ I don't see why not.
+ Um, I have a question for you.
+ So, um, does your, it sounded like you said it, you can get a, a, an all Ram mode, right?
+ A 64 K Ram mode.
+ Yes.
+ And is that with the, um, the screen, um, you know, memory still in the middle of it, like
+ in chunk three or whatever it is.
+ Um, the thing is the, the, the, the, um, the starting point in the, the, the board will have, um, um, uh,
+ eight flip flops that will, we reset on reset of the machine.
+ Yeah.
+ And that, that will enables the boot run.
+ Okay.
+ The, the, the, the, the Ram and switch to, uh, the banquets system and starting to boot
+ from this go wherever, uh, drive, uh, the, the system is prepared to, uh, the thing is the
+ the, uh, the starting point is one, uh, 128, uh, bank before, uh, well, too much, uh, Ram is not needed for the first time.
+ Okay.
+ Uh, the, the thing is the, the, the, um, the Ram can be enabled or disabled at, at, uh, software level, the same as the banking switcher, the system.
+ Hmm.
+ Hmm.
+ Hmm.
+ It's not very difficult to follow.
+ This is the, this part is the, uh, decoding for the port seven.
+ Yeah.
+ This is the, the flip flop.
+ And this is the, the buffer to read the port is read and write.
+ Uh, the, not like the, uh, Larkin Larkin is read on.
+ Larkin is read only.
+ Hmm.
+ I can read.
+ It is better that we can read what we, uh, set in that port.
+ Uh, and the decoding is very easy because the, we have the, um, the sign signals in the connector to the back connector to, uh, enable the, the switching banks.
+ Uh, the, the same as the, uh, 20 68 is doing for the internal wrong.
+ Okay.
+ The same, the same procedure.
+ Okay.
+ Cool.
+ Yeah.
+ I mean, like, like you said, you know, the internal Ram is tied directly to the SCLD.
+ So it's going to read the video data from there.
+ But, you know, I know Timex kind of didn't want chunk three, uh, you know, that had to kind of be enabled, I think in all of the banks, if you wanted to have a common code base.
+ But I think in this case you can forego that right.
+ And do what you want to do.
+ And I guess you just write the display data back to the home chunk.
+ Right.
+ When you need to update the display.
+ Exactly.
+ This is the idea.
+ Okay.
+ Adam, you have a question.
+ Your mic is off or something.
+ Can you hear me now?
+ Yeah.
+ Okay.
+ I, uh, I, so you were talking about, you could, um, oh, by the way, thanks for talking with us tonight.
+ Um, I appreciate you being here.
+ Uh, I was wondering, you have to have a disc drive or is this to have some way to communicate with other devices that are more modern.
+ The, the, the thing is, uh, we can program any kind of device because we have the source code CPM.
+ Uh, we can make a BIOS for, for that device in, in any way that we want.
+ But those devices don't exist right now.
+ Is that right?
+ Right now?
+ No, because the project is starting, but I understand, but, uh, if the, the solution is needed, we can program that.
+ Uh, we, I don't know if the TSP code can be accessed from, uh, for files in, in, in CPM or something like that.
+ It could be done using the TSP code, but I don't know.
+ Mm-hmm.
+ Yeah.
+ I think, I think, um, I think, um, but I'll have to ask Ricardo, there, there may be a mode that is, turns off, um, the TSP code from taking over both the dock and the, um, ROM banks.
+ Um, ROM banks, in which case, in theory, you know, your ROM should then take priority.
+ Yeah.
+ Cool.
+ Very cool.
+ So right now you're testing it with your own disk drive system.
+ The Larkin.
+ Is that what I'm hearing?
+ Uh, I, um, I take, I, uh, took the Larkin as a, as a model, but I have a GLO.
+ Um, I can test with that.
+ Oh, okay.
+ Cool.
+ All right.
+ Well, and so, yeah, the, do you have a physical disks with the JLO?
+ Like the physical floppies?
+ Okay.
+ Yeah.
+ Yeah.
+ Um, Willie and I had talked about trying to see if a go tech would work with the JLO.
+ I have a go tech.
+ I have the JLO boards.
+ I haven't had the time.
+ The, the, the board that I have, uh, is made by Billy.
+ Oh, very cool.
+ Very cool.
+ David.
+ Hello.
+ Hello.
+ Hello.
+ Congratulations for your design.
+ I see very well.
+ And also it's a good to see an expansion board on the dock.
+ Uh, this is one of the, of the requests for, for the community because we have ROM on the
+ on the dock, but never we see RAM except the, the TSP core board, but this is a, the second
+ board that the community has with the RAM on the dock bank.
+ It's very interesting because open the possibility to, to create a new, new solution and new
+ programs with, with the machine.
+ Uh, related to the, the question of the screen in the middle of the, of the memory.
+ Uh, when you use the rough chief select signal to enable the, the peripheral, you also protect
+ the, for example, the address, uh, 14, uh, 4,000 in X. Okay.
+ The starting of the screen, uh, to the ULA video memory.
+ Okay.
+ Okay.
+ This is automatic.
+ Okay.
+ You, you can run a program in the middle of the RAM without interfering the screen, uh,
+ layout or the screen info.
+ Yeah.
+ This is the idea.
+ Yeah.
+ This is the idea.
+ The idea is when the program needs to write in the, to the screen, the, it will have a, some
+ code to switchbacks, uh, and write to the screen and go back to the original color.
+ Exactly.
+ For example, the ERCO CPM system, I have the ERCO solution and works in this way.
+ the ERCO has, uh, 256 K in the, in the doc and run CPM with the screen in, in this memory.
+ and go back to the original color.
+ - Exactly, for example, the Ergo CPM system,
+ I have the Ergo solution and works in this way.
+ The Ergo has 256K in the dock and run CPM
+ with the screen in this memory.
+ And the video for 80 columns or 64 columns
+ use the home bank or home run bank.
+ - Yep, yep, this is the idea.
+ - Yeah.
+ - Another idea I have is that we can use
+ or put in the bioROM code for using the TS-2050 modem as well.
+ I think if we have in control of the interrupt,
+ we can use the interrupt, modify the modem and use
+ the interrupt to capture the communication instead of polling.
+ But it's an idea.
+ - Eduardo, let me introduce one of the points for the PICO.
+ In case that you try to use CPM, okay, with our PICO,
+ actually the system does not support two calls.
+ But it's interesting if you need, for example,
+ to enable the call for the read and write in a file, okay.
+ The system has the possibility to you send to the PICO,
+ the info to read and write one of the virtual file or virtual disk image, okay.
+ You can send an instruction to the PICO to please read the sector 0, track 0, hit 0.
+ And the PICO get the info for you, okay.
+ That is one of the possibilities to interface your system with the TS-PICO, okay.
+ - Okay.
+ It's very simple.
+ We need to add this functionality at the existing software.
+ Actually, it's not supported because it's not the initial focus, okay,
+ to run CPM on the board.
+ But the standard PICO has the ability because you can disable all the memory layout
+ using the PICO and use only the input-output communication.
+ That could be possible.
+ - It's a good idea because CPM has all the code needed to handle the computer functions
+ and the only way we will need is storage.
+ - Okay.
+ Eduardo, you have my contact.
+ Please call me or send me an email.
+ We can help to you, okay, to prepare the TS-PICO for your board.
+ - Yes, sure.
+ - Very cool.
+ - Okay.
+ - That's hilarious.
+ - I think I stopped sharing my--
+ - Oh, I did.
+ I stopped sharing it.
+ Yeah.
+ And to me, the part that is amazing about this is, you know,
+ that you and Gustavo and Ricardo are in Argentina, you know,
+ and there's a couple of us, you know, here in the States
+ who are doing similar kinds of stuff.
+ This would not have been possible, you know.
+ There's certainly not a--
+ not with this ease, you know, ages and ages ago.
+ - Very cool.
+ Thank you.
+ - Well, the newsletters did allow people to make projects together, right?
+ Back in the '80s?
+ - Well, you know what I mean?
+ - Not like this quite good.
+ - You would have had to have sent letters to each other.
+ - Yeah.
+ - You know?
+ - I mean--
+ - And we don't know how to write letters anymore, so darn it.
+ - Well, and there was email, you know.
+ I don't know how email would have gotten in '84.
+ I don't know how email would have gotten from Argentina to the States
+ unless there was, you know--
+ - CompuServe.
+ - Just mail it.
+ - What I was thinking is if CompuServe had some dial-up access in Argentina, maybe.
+ Yeah.
+ Yeah, very bizarre.
+ - All right, Adam, are you ready?
+ - I saw some content on Usenet, you know, the old ARPANET.
+ - Well, but that was just the United States, ARPANET.
+ - Yeah, but the bulletin board is carrying some of the feeds.
+ - Usenet was pretty much international.
+ - Argentina was nothing in the internet world, the communication.
+ We had modems, 300 modems, very slow to share anything remotely.
+ No.
+ It was--
+ but--
+ and not affordable.
+ No, no.
+ It's crazy in that year.
+ - Yeah.
+ - Did you say it was not affordable?
+ - Unaffordable, yeah.
+ - The other thing, too, is a lot of those newsletters,
+ you know, they would post--
+ - It did go across universities and was available to some people.
+ - Yeah, but most of that was in the States, wasn't it?
+ I mean, in '84-ish?
+ Well, I didn't mean to bog us down in semantics there.
+ I was just wondering, like, how--
+ if there are projects that were created through the newsletters,
+ kind of, but that's another topic altogether.
+ - Yeah.
+ - Well, it's like I was saying, there is--
+ there were, and they would post--
+ some of them would post PC board layouts, right?
+ That you could copy, and you would have
+ to make your own boards back then.
+ It wasn't as easy to make PCBs back then as it is now.
+ - Yeah.
+ Yeah, well, as a matter of fact,
+ somebody in the Toronto user group
+ came up with a design for a circuit that would let you do a capture,
+ black-and-white, one-level, you know, capture from VHS--
+ no, not VHS--
+ from a composite video signal.
+ - And if you had, like, a, you know,
+ one of those, you know,
+ VCR cameras back in the day,
+ you could have hooked it up.
+ That's what folks did.
+ And then that somehow made it through newsletters
+ to the Michigan group,
+ who did a whole bunch more work on it.
+ And it also ended up in the Cleveland newsletter.
+ So the same schematic, you know,
+ sort of made its way around via newsletters and stuff.
+ So, as I said at the start,
+ I don't know how we got on this subject,
+ you know, in a prior meeting,
+ but there was a guy, Bill Russell,
+ who had a company selling little doodads
+ for the 1000 originally and then for the 2068,
+ and the main thing that he was known for
+ was this thing called the Winky board.
+ It was this little tiny circuit board.
+ It had a couple of resistors on it,
+ a couple of capacitors,
+ and a couple of LEDs.
+ And you would plug your tape player
+ into the Winky board
+ and the Winky board into your ZX81 or 1000,
+ you know, and you'd crank the volume up
+ until the LEDs, like, blinked at the right rate
+ or something.
+ And then that would give you
+ a good load, you know,
+ it would guarantee that the,
+ whatever the program was,
+ was going to load into your computer.
+ For those of us who
+ did not have the Winky board back in the day,
+ loading programs on the 1000
+ was,
+ was an experience.
+ It was a very difficult experience.
+ So anyway,
+ Bill started this company selling these Winky boards,
+ first for the 1000.
+ And then there was other stuff that he sold.
+ he sold.
+ And he wrote this program called Chromisoft.
+ And he advertised it as giving you color on the,
+ on the 81/1000.
+ And it used this rapidly flashing images to fool your eye into possibly
+ seeing some color.
+ Also came with a little overlay.
+ And we don't know what color the overlay was because we haven't,
+ we don't have that.
+ But what we do have is the tape that Paul Holmgren found in his massive
+ collection that lives in his home or he lives with in his home.
+ and so Paul sent me the tape and I actually managed to record it on the
+ first pass and I loaded it into,
+ into that,
+ that Java program that Joe demonstrated for us a couple of meetings
+ ago.
+ And it loaded on the first try.
+ I didn't have to do any of the bit manipulation that,
+ that Joe spent months doing.
+ I was,
+ I was a little bit surprised.
+ So this is slowed down.
+ I don't know how much it's slowed down.
+ Let's see.
+ Playback speed half.
+ Okay.
+ So this is in theory,
+ half the,
+ the regular frame rate.
+ And the reason I'm doing this is because there's going to be a
+ lot of flashing.
+ And if flashing is going to be an issue for you,
+ maybe skip ahead five minutes.
+ All right.
+ So I share my screen.
+ There it is.
+ So this is a screen capture of 81,
+ a ZX 81 emulator.
+ It's actually pretty nice.
+ It's my favorite emulator for archiving software.
+ And so I just do a little screen grab here of the loading process.
+ It fakes it out.
+ So you can see what I mean by flashing,
+ right?
+ Right.
+ And it's a little hard to tell.
+ I don't think I'm quite seeing the fake color at this speed.
+ So I'm going to pause it and I'm going to play it at normal speed.
+ Now I'll tell you what I saw is I see the word chroma in.
+ I see red for chroma.
+ You see red.
+ I'm seeing a yellowish,
+ yellow,
+ yellow green.
+ It's like a yellowish red for me.
+ All right.
+ Let me back it up a little bit.
+ This is crazy.
+ Yeah,
+ it's hard to tell.
+ And the,
+ and the,
+ oh,
+ and the,
+ um,
+ the strike on the colors on the color bars are all changing.
+ Yeah.
+ Okay.
+ You see the hell.
+ Isn't that bizarre?
+ How is it doing that?
+ Well,
+ it's,
+ it's not,
+ it's not it doing it.
+ It's us.
+ Uh,
+ cause if I,
+ if I stop here in the middle of a,
+ of a frame,
+ I wonder if I can,
+ oh sweet.
+ I can advance.
+ Uh,
+ right.
+ Okay.
+ So here's what it looks like.
+ Um,
+ not quite a frame at a time,
+ but you can see how it's.
+ It's.
+ Just black and white on every image.
+ It's just black and white,
+ but it's flashing.
+ It's so fast that it looks.
+ Yeah,
+ it's working and it looks like yellow and red and blue and green.
+ And those color bars at the top.
+ Okay.
+ Okay.
+ I see some.
+ Oh yeah.
+ I get the blue.
+ I get the blue now.
+ Okay.
+ Isn't that influencer?
+ You see,
+ you see the blue.
+ Well,
+ I wasn't looking before.
+ It did exactly the same thing.
+ I don't see any color at all.
+ Oh,
+ really?
+ Oh,
+ I'm sorry.
+ What?
+ I said,
+ I must have weird eyes because I don't see any color at all.
+ Thank you,
+ David.
+ That cataracts get operated on like I did.
+ That's coming way too soon for me,
+ Paul.
+ So I,
+ you know,
+ maybe it looks even better with,
+ with some kind of filter.
+ I can't imagine what would.
+ Now I,
+ my question is,
+ is it going to look better on a CRT?
+ I think so.
+ Okay.
+ I think so because of the,
+ the persistence of the phosphor.
+ Sure.
+ You know,
+ on the CRT versus what we experienced with.
+ But there's no way to record it in color then.
+ Right.
+ Unless you record my eyeball.
+ I can't imagine how you would,
+ how you would record it in color.
+ Yeah.
+ Yeah.
+ Cause it just doesn't.
+ Well,
+ Carl's is going to come over sometime soon.
+ And he fixed a 1000 that got messed up with a keyboard.
+ And so I will try it if no one else tries it first on a real CRT,
+ although I'm going out of town.
+ So maybe by the next meeting I'll be a,
+ I can say if I had a seizure or I saw color or,
+ or both.
+ Do you,
+ do you have a black and white?
+ Oh,
+ does.
+ Oh,
+ it has to be on a black and white TV.
+ Doesn't have to be.
+ It just does.
+ It reacts the same way on black and white.
+ Oh,
+ okay.
+ I do actually have a black and white five inch screens.
+ It's from made in 1976.
+ I would try that.
+ I can try it on both.
+ Yeah.
+ Yeah.
+ I have no clue what the filter color should be.
+ I mean,
+ there's no,
+ I seem to recollect the Amber.
+ Oh,
+ an Amber you think?
+ Yeah.
+ I seem to recollect it.
+ It was basically a theater gel.
+ Okay.
+ All right.
+ What does that mean?
+ A theater gel?
+ It's a film.
+ They put over the big spotlights,
+ the lights,
+ to get the color.
+ They call it a gel,
+ but it's really,
+ you know,
+ a thin piece of mylar or something that's colored.
+ Yeah.
+ But they call,
+ they call them gels.
+ I mean,
+ you can get them at,
+ at places that,
+ you know,
+ do that kind of thing.
+ They become in all colors.
+ I guess the same thing would work if you were like an Amber colored glasses.
+ Maybe.
+ Take a shot.
+ Maybe.
+ Maybe they're getting polarized at Amber.
+ Could it also be influenced by the type of connection you've got between your computer and your,
+ your monitor?
+ Like I have,
+ why do I always get this mixed up?
+ HDMI connection.
+ Maybe it requires a YGB connection or something that simulates that.
+ Well,
+ I'm sure most of this was designed for just the,
+ like either the RF that comes out or composite.
+ Yeah.
+ I would imagine.
+ Yeah.
+ So originally it was RF.
+ Yeah.
+ Yeah.
+ Yeah.
+ Well,
+ you know,
+ you had to modify that for composite.
+ Right.
+ That's right.
+ You did have to mod it if you wanted to composite.
+ Right.
+ So,
+ so there you go.
+ You know,
+ you want to do some,
+ and there's,
+ there's instructions.
+ If you can,
+ you know,
+ once you get past that screen,
+ it's not entirely clear to me how you get to the instructions,
+ because I just hit space and ran the program again.
+ And then it gives you,
+ you know,
+ some pretty cryptic instructions about.
+ there's instructions in the program itself.
+ I mean,
+ yeah,
+ not too helpful.
+ Well,
+ that was 1980s,
+ I guess.
+ I mean,
+ I'll,
+ I'll see here.
+ Oh,
+ I do have it.
+ I wonder if I have a,
+ let's see if I have the program loaded.
+ Well,
+ I don't know.
+ I think a lot of documentation back then was actually more,
+ you know,
+ technical stuff we get today is just so watered down.
+ You know,
+ it's really hard.
+ This is true.
+ Oh shoot.
+ Now I just lost my 81 screen.
+ Oh,
+ well,
+ nevermind.
+ Yeah.
+ So that was,
+ you know,
+ read the instructions.
+ Someone can figure out how to make drawings in it or whatever.
+ So that's the point.
+ Like you can make a,
+ like an animation or something.
+ I think.
+ Well,
+ certainly.
+ Yeah.
+ That was animated.
+ So yeah,
+ you should be able to make animations.
+ I guess it was animated.
+ It wasn't a Warner brothers cartoon,
+ but yeah,
+ I guess so.
+ It did like the scintillating dialogue.
+ Yes.
+ Well,
+ thank you for recording that.
+ And I,
+ I'm really surprised it worked with this video here that we're just
+ watching now.
+ So yeah.
+ I'd be curious to see how it comes out on,
+ on YouTube.
+ You know?
+ Yeah.
+ I was kind of like our video for flashing lights or something.
+ I was probably,
+ I was more like with David there where I,
+ I kind of could see something,
+ but it was mostly just,
+ you know,
+ flashing black and white to me.
+ But I mean,
+ the,
+ the chroma was like a,
+ I don't know,
+ like a faint,
+ some kind of faint color.
+ I was getting out of that,
+ but yeah.
+ Yeah.
+ I think it would definitely be better on a CRT.
+ Yeah.
+ Yeah.
+ With the persistence of the,
+ the foster.
+ And is that written in basic or is that written in machine language?
+ There's,
+ there's three REM lines of machine code that are a screen and a half in
+ total long.
+ So like,
+ you know,
+ lines one and two show up.
+ And then if you want to see the rest,
+ you got to start your listing at number three.
+ And then you see the other you know,
+ the rest of the code.
+ It's,
+ it's pretty crazy.
+ Yeah.
+ As fast as it was flashing,
+ I would think it would have to be machine code.
+ I don't think basic could pull that off that fast.
+ All right.
+ Let's see if I can get this up.
+ I'll see if I can bring this up and show you the code.
+ Okay,
+ good.
+ It is loading.
+ Well,
+ we're doing that.
+ Hey,
+ Carl.
+ Oh,
+ I see a bunch of membranes.
+ And they're the real deal.
+ Yes,
+ they are.
+ Are they the original ones from 80?
+ Yes.
+ Nice.
+ Are they the Timex 1000 ones?
+ Yes.
+ Oh,
+ beautiful.
+ Those are,
+ those are kind of rare,
+ I guess,
+ or maybe not.
+ I don't know.
+ Anybody just doesn't seem to really pay attention to that,
+ that,
+ you know,
+ cause I know I had the one from store it.
+ And when you look at it,
+ there's nothing on the,
+ on the keyboard that really makes any,
+ it still says copyright 1980 up on the top.
+ The only difference is right.
+ Is when you look at the inner key and the,
+ and the delete key,
+ that's,
+ that's the only thing that tells you it's for the 1000.
+ There's no part number difference or anything like that.
+ So I think a lot of people,
+ they don't really realize that.
+ And,
+ you know,
+ I,
+ I know Stuart was telling,
+ you know,
+ telling us that he didn't even think about that.
+ And when he did look that he did see that he had a few,
+ but well,
+ I'd certainly be interested in a few of those.
+ Cause I know I had to use one on,
+ like I said,
+ Adam's you know,
+ his keyboard went out and I had to use,
+ I guess Ryan had bought one already and I used that one,
+ but it's for an 80 ZX 81,
+ right?
+ It has the new line and the rub out.
+ Plus it was thicker.
+ It's a thicker keyboard than the original.
+ Oh really?
+ Yeah.
+ So it kind of sticks up a little bit more.
+ I mean,
+ it's not supremely thick,
+ but it's probably,
+ you know,
+ maybe a quarter,
+ maybe a half of the thickness of the original thicker.
+ You don't understand what I'm saying.
+ So,
+ and I think that has to do with the material it's made out of,
+ because,
+ you know,
+ when you look at the tails,
+ the keyboard tails,
+ they're clear.
+ Yeah.
+ Right.
+ They're clear.
+ You can see through them.
+ Whereas on the original material that Sinclair was using,
+ you know,
+ this is opaque.
+ You can't see through it.
+ You know,
+ it's kind of,
+ it's kind of clear,
+ but you can't see through it,
+ you know,
+ right.
+ You know,
+ the one that I got for the Ryan Goddard and the ones I have seen from like
+ R-A-W-P over in the UK,
+ you know,
+ those that they have that the Mylar is totally clear.
+ You can see,
+ you know,
+ perfectly through it.
+ Cool.
+ I'm going to,
+ I'm going to share my screen here.
+ So you guys,
+ you guys can see the menu and whatnot.
+ So you hit this,
+ this,
+ well,
+ I'm going to go to the help.
+ So to answer your question,
+ Adam,
+ multiple color paintings and even paintings is in quotes.
+ Right.
+ The admission here is
+ the strength of the colors depends on the position and this right.
+ Right.
+ And it tells you that you have to have special lighting.
+ I'm going to fully lit room.
+ And it worked for me.
+ Yep.
+ Right.
+ Exactly.
+ All right.
+ So my level of fatigue,
+ how interesting.
+ Right.
+ And then.
+ So I'm going to do B.
+ And then this is where we need a manual because it says,
+ you know,
+ for coded strength method.
+ Yeah.
+ Or for direct screen,
+ direct screen drawing,
+ but it doesn't tell you.
+ how to do the direct screen drawing.
+ It does it.
+ Use the arrow keys.
+ Oh,
+ hit the zero to erase the one to draw enter when finished.
+ All right.
+ All right.
+ Let's see.
+ Let's see.
+ Arrow keys.
+ I wonder if the arrow keys let's.
+ Should get a little.
+ Oh,
+ so it's a paint program.
+ Sort of.
+ Yeah.
+ And I'm trying,
+ but shift.
+ Five,
+ six,
+ seven,
+ eight doesn't do anything.
+ I just did a one.
+ So it drew something,
+ but I can't.
+ We can probably figure this out at a later time.
+ Yeah.
+ Yeah.
+ So anyway,
+ good times.
+ Pretty,
+ pretty.
+ I expect.
+ If only comics had made a later computer that did show color.
+ Right.
+ Right.
+ Without,
+ without inducing seizures.
+ I wonder how that would happen.
+ What technology could be done to do that?
+ Would have been nice that they would have built it with an actual video
+ controller chip in it,
+ but Hey,
+ what can you do?
+ Details.
+ Details.
+ Hey,
+ Jeff K.
+ Yeah.
+ You,
+ you're going to be up here in my neck of the woods.
+ Yes.
+ Buffalo in late August,
+ the 24th specifically.
+ And you had inquired about any kind of vintage computing activity.
+ Yes.
+ Going on.
+ People have,
+ have not,
+ not everybody understands where Buffalo is in,
+ in New York state.
+ We are nowhere near Manhattan.
+ We're at the other end of the state.
+ And I'm not aware of anything,
+ you know,
+ locally going on,
+ but
+ there's a guy
+ who lives
+ about 20 miles from me.
+ And I go hang out with him once in a while.
+ He doesn't join the zoom meetings.
+ Dane Stegman.
+ But I bet I could get Dane to come into town and bring some of his
+ doodads.
+ And I'm thinking,
+ there's,
+ there's a couple folks in
+ Ontario,
+ just over the,
+ just over the border who we might be able to arm wrestle to come to
+ Buffalo.
+ Flights are cheap guys.
+ You know,
+ Buffalo is pretty in the,
+ you know,
+ in the summer.
+ I can show you the falls,
+ you know,
+ I'm sure we can figure something else out to do.
+ We have wings.
+ By the way,
+ they're just wings here.
+ What do you mean?
+ Just wings.
+ Those,
+ those things that come on,
+ you know,
+ attached to chickens.
+ Oh,
+ it's like English muffins.
+ Yeah.
+ Right.
+ They're just muffins here.
+ Yeah.
+ Buffalo,
+ Buffalo wings is sort of redundant.
+ We have Buffalo wings.
+ Chain,
+ whatever that thing,
+ that thing is called.
+ We have them here.
+ Of all things in Buffalo,
+ we have those,
+ those restaurants.
+ So we might be able to shake a few,
+ you know,
+ shake a few people together.
+ Jeff.
+ Yeah,
+ I'd appreciate it.
+ And like I said,
+ I'm trying to meet with Adam next week.
+ It's just,
+ it's kind of a weird time because I'm not sure if I make it over to the
+ Dallas area or not,
+ but I thought it'd be cool if I could make it over to Dallas,
+ kind of meet Adam,
+ kind of talk about some of the retro computing things.
+ And then the fact that the concert's up in your neck of the woods,
+ I've never really been to New York.
+ And that's why I thought kind of tied going to a concert at that local
+ music hall or theater with,
+ you know,
+ the retro computing thing would be kind of nice.
+ Yeah.
+ Yeah.
+ And you're,
+ you're in Louisiana,
+ right?
+ Yes.
+ Okay.
+ Okay.
+ That's a bit of a drive over to Dallas.
+ Yeah.
+ About three and a half hours.
+ Oh,
+ it depends on where in Dallas,
+ but yeah,
+ three,
+ three and a half hours.
+ Tell if I know somewhere it's a big damn city.
+ Hey Paul,
+ don't play around with those too much,
+ man.
+ Just something I've discovered.
+ Anticipation.
+ You know,
+ have you discovered this about your area?
+ Because when we're,
+ we're going to be in Dallas,
+ we can't even rent a car turned out because everything was already
+ prevented because of the eclipse.
+ And I mean,
+ you're not renting a car up there,
+ but like everything is booked.
+ Everything is crazy right now.
+ Yeah.
+ We're,
+ we're,
+ and we're smack in the middle of the path too.
+ Yeah.
+ It's got like three 30 for us.
+ And the Southern Ontario,
+ the portion that I was just talking about has already declared a state of
+ emergency because of the number of folks.
+ Yeah.
+ I don't know.
+ I don't know.
+ I don't know what that means for them,
+ but that's what they've done.
+ Well,
+ right in the middle of a full eclipse.
+ And there's been more kinds of warnings about not looking up in the sky
+ during the full eclipse,
+ unless you're wearing these.
+ Yeah.
+ The glasses that black out everything.
+ I just plan to hide downstairs with my hoop,
+ would you get?
+ I think it's because it's time for a lot of the places where kids are getting
+ out of school.
+ They'd be,
+ might be unsupervised.
+ Yeah.
+ Could be.
+ Well,
+ plus I don't know how often this eclipse per se happens,
+ right?
+ That's usually the draw for these things.
+ Is it's,
+ you know,
+ it's,
+ it's years between times when they happen.
+ So.
+ Yeah.
+ That's going to be like 40 years until the next one,
+ I guess.
+ Yeah.
+ They happen much more often than that,
+ but in 20 years.
+ A lot.
+ It's just where.
+ Right.
+ Exactly.
+ Yeah.
+ Yeah.
+ Yeah.
+ And plus if it's a full,
+ right.
+ If it's a full eclipse,
+ like I,
+ I believe this one is,
+ because there's a bunch of partial eclipses that aren't really as,
+ as interesting,
+ I suppose,
+ as a full eclipse.
+ Yeah.
+ Last full one was in 2017.
+ I flew to Missouri to see it.
+ Oh,
+ did you?
+ I think we had not so full here in Buffalo.
+ I mean,
+ we got the Crescent.
+ Speaking of Tim,
+ I'm glad you spoke up because I was going to just mention that you've been
+ digging up.
+ all sorts of things from Bill's collection and things that we didn't have.
+ And I,
+ I've been putting up on,
+ putting them up on the,
+ on archive.
+ One of the things that you dug up,
+ Tim,
+ was a manual for something called TS count.
+ And that was an accounting package that a guy named Jim Payne wrote for the,
+ the 1000.
+ And I had actually talked to Jim.
+ He found,
+ he found himself on,
+ on my website a number of years ago.
+ And we,
+ we chatted a few years back,
+ I think before the pandemic.
+ And so I,
+ I forwarded the,
+ the manual you sent to him and it,
+ you know,
+ he almost fell out of his chair.
+ That's what it's.
+ He was really pleased to see that.
+ And he's going to try to join us on one of our upcoming meetings,
+ which would be really good because he not only did he write software,
+ but he was one of those mail order guys that,
+ you know,
+ ran a company.
+ He ran a company called Phoenix enterprises,
+ but the Phoenix was misspelled.
+ It was EO or whichever,
+ whichever,
+ whichever I'm guessing,
+ whichever the wrong spelling is the wrong order of the O E E O.
+ I don't have to look it up.
+ And he said,
+ he got a lot of grief for that.
+ Oh,
+ he didn't misspell it on purpose.
+ No,
+ no,
+ he misspelled it because he didn't know how to spell Phoenix.
+ I think.
+ Probably confused EO E.
+ And,
+ and I guess once you've committed to such a thing,
+ Markable.
+ I'm sorry.
+ I'm sorry.
+ What was that,
+ Tim?
+ If you misspell it,
+ that's trademarkable then.
+ Oh,
+ true.
+ It wouldn't trademarkable.
+ Yeah.
+ It was a pH.
+ I remember seeing it on the document.
+ Yeah.
+ And then you came up with a listing of the ROM for the ANJ micro drive 2000.
+ So this would have been the ROM,
+ you know,
+ the unit you plugged into your 2068.
+ And,
+ and then I,
+ I sent that off to Gustavo and Gustavo,
+ you know,
+ wrote me back and said,
+ this is the same way that the Pico works by rewriting that little routine,
+ the tape save routine and the tape load routine.
+ which was pretty cool.
+ But it also answered this question that Gustavo had asked me quite a while
+ ago.
+ And I didn't have an answer at the time,
+ which was did Timex did the folks at ANJ know about,
+ you know,
+ how Timex was doing the micro drive thing.
+ And was there any kind of communication between,
+ you know,
+ ANJ and Timex.
+ And given the fact that,
+ we have the,
+ we now have the source from,
+ from Lon for the Timex solution with the micro drives.
+ And we have the ANJ solution.
+ We can,
+ you know,
+ definitively say no,
+ no such thing.
+ And,
+ and also,
+ and also,
+ I don't know,
+ it's possibility to get the binary of the ROM of this system,
+ because I don't know if exists any interface that has the,
+ the ROM.
+ Well,
+ that leads me to back to Carl.
+ Thank you.
+ Carl didn't,
+ did Tim send you a,
+ a 2000 system?
+ ANJ 2000?
+ I believe so.
+ I mean,
+ I already had one.
+ I had bought one on eBay.
+ Cause like I said,
+ I had used it way back in the day with,
+ with the stuff that Art was doing.
+ You know,
+ he had a,
+ he had an ANJ 2000 that I'm pretty sure is what I was using to save all my
+ diagnostic cartridge stuff too.
+ I don't really recall saving it to tape.
+ And I know I had that thing.
+ And,
+ and I know it was a 2000 cause it looks different,
+ right?
+ It's a different case.
+ The 1000 is kind of like the original in Trepo drives.
+ And that also has an interface,
+ right?
+ So they,
+ they both have interfaces.
+ Obviously they're not compatible with one another,
+ but yeah,
+ there is a ROM on there.
+ And I think there's room for another ROM because it had the printer port on
+ the 2000 version.
+ I think it needed a,
+ a ROM for that.
+ So it didn't necessarily,
+ I don't think mine CAD that,
+ but there was a spot on the board,
+ I believe for it.
+ But yeah,
+ I,
+ I know I do have the interface.
+ I could probably pull the EEPROM off of it and dump it.
+ Yeah.
+ The idea is because we have the source code,
+ the full source code,
+ but it's in the 8080 assembly code.
+ The idea is to not retype all the full source code.
+ Okay.
+ In C80.
+ Mnemonic.
+ That is the idea to see if we have the binary and also create a process,
+ those file and obtain a C80 source code.
+ That is the idea.
+ So you said the source code was originally written in 8088?
+ Well,
+ it's written with an assembler that uses Intel mnemonics.
+ Yeah.
+ It's like a,
+ like a CPM.
+ Exactly.
+ Like a CPM.
+ Oh,
+ it was written in 88,
+ 8080 code,
+ probably 8080 mnemonics.
+ Yeah.
+ Yes.
+ Yes.
+ Yeah.
+ Not the Z80 mnemonics.
+ It's using the 8080 mnemonics.
+ Okay.
+ Exactly.
+ Yep.
+ Yep.
+ Exactly.
+ But that's extremely common back then.
+ I don't know.
+ I mean,
+ I recognized,
+ I recognized the name of the,
+ the compiler.
+ let's see because the CPM had the,
+ had an 8080 compiler with it.
+ Right.
+ Am I?
+ Well,
+ but CPM was written for the 8080.
+ Right.
+ And if you wanted to write software for it,
+ for the CPM systems,
+ that would be most compatible.
+ You had to write it in 8080.
+ So it would run on the Z80 and the 8080s.
+ Yeah.
+ I'm going to show,
+ I'm going to show.
+ Well,
+ the Z80 obviously had a lot of commands,
+ right?
+ I mean,
+ op codes that the Z,
+ the 8080 didn't even have.
+ So,
+ you know,
+ yeah.
+ So here's that.
+ Here's that disassembly or I guess assembly code rather.
+ And this,
+ you know,
+ the upper hand corner,
+ that's Bill Miller's handwriting.
+ I recognize it from his funky little newsletter that he did called sync link,
+ I think.
+ So Bill got this in June.
+ June 21st.
+ Of 85.
+ Yeah.
+ Yeah.
+ From Jim Howell,
+ who was.
+ If I recall correctly,
+ he was the son of the person who started Exetron.
+ And he spun the little stringy floppies off to a company called A&J.
+ And so somebody named Jim Maynard wrote this stuff.
+ But I remember this.
+ I remember this.
+ I remember this.
+ But I remember this.
+ I remember this.
+ I remember this avocet systems assemblers.
+ I remember seeing ads for that a long time ago.
+ What's kind of puzzling to me is it says it's a Z80 assembler.
+ And yet,
+ Gustavo,
+ you're saying that the,
+ let me get ahead to some actual code here.
+ Oh,
+ yeah,
+ you're right.
+ Geez.
+ That is moves and LXIs.
+ LHLDs and SHLDs and moves.
+ Yeah.
+ Like you said,
+ yeah.
+ Moves and whatever Anna is.
+ I don't even know what that is.
+ I understand the 8080 code,
+ but the problem is the compiler.
+ I use a tool.
+ I don't like to use the CPM tools again.
+ It's hard to.
+ So nobody has dumped the A&J ROMs then?
+ Or EPROMs?
+ That's right.
+ Okay.
+ Yeah.
+ Yeah.
+ Carl,
+ it all rests on you.
+ You're our only hope.
+ Well,
+ plus,
+ you know,
+ I'm sure there's,
+ there's obviously different versions of it,
+ you know,
+ so I don't know what versions I have.
+ I think,
+ I think Tim sent me a 2001.
+ And then,
+ like I said,
+ I have,
+ I have another one.
+ So,
+ you know,
+ they'll probably have different versions of ROMs.
+ So that'd be kind of nice.
+ Cool.
+ Carl,
+ since you're,
+ since you're on screen for me,
+ do you want to give us a little update?
+ On your,
+ on your,
+ on your activities?
+ Well,
+ you know,
+ work has kind of been kicking me in the ass these last two weeks,
+ but,
+ you know,
+ in the little downtime I've had,
+ I've got the,
+ let's talk about the Z80 clone thing for a little bit.
+ Right.
+ I did post a thing about that where,
+ you know,
+ I did get it working.
+ There's a document that the guy posted in the GitHub that,
+ you know,
+ it says,
+ well,
+ you know,
+ if you have some video problems,
+ maybe put some pots on these couple of resistors and try to adjust them.
+ And that's kind of what I did.
+ And I get it to display,
+ you know,
+ you can,
+ you can see the pixels start to come in when you start,
+ you know,
+ I guess getting the resistance value lower.
+ And I was like,
+ well,
+ what the hell does that do?
+ You know,
+ you look on the schematic and it actually goes to the clock line of the
+ shift register that,
+ that loads the pixel data.
+ So it's like,
+ uh,
+ you're,
+ I don't know.
+ You're,
+ you're like lowering the level of the clock instead of,
+ you know,
+ I don't know.
+ I had to put an O scope on it to see what it's actually really doing to
+ that line.
+ But I guess the original resistance I had in there,
+ which is what is called for on the board,
+ I think was too high.
+ So it was just white.
+ I would just kind of barely get a little line.
+ little line that I could see,
+ but then once I put the pot on there,
+ so adjusting it around and,
+ Oh yeah,
+ it would start coming in,
+ you know,
+ the lower you would get it,
+ the more,
+ you know,
+ it would get in.
+ Except I noticed on the wise,
+ it's like the very first pixel on the,
+ you know,
+ the Y is still kind of not fully black.
+ Right.
+ And I don't know why it's only on why.
+ Yeah.
+ Well,
+ it's got the jumper on it too,
+ where you can display a white on black or black on white.
+ Right.
+ It just,
+ it's just the,
+ it's the,
+ well,
+ it's coming off of the not or,
+ or,
+ you know,
+ the inverse or the true logic of the shift register.
+ Cause it has two outputs,
+ right?
+ It's got true and it's got invert.
+ And so that's what the,
+ that jumper connects to it.
+ Either connects to true output or it connects to the inverted output.
+ Okay.
+ So,
+ but anyway,
+ so that I got that to work.
+ And then,
+ like I said,
+ I bought the 3d printed cases.
+ And I think Adam made a comment that he couldn't really tell if it was,
+ you know,
+ real or,
+ you know,
+ that's pretty cool.
+ And the pictures,
+ it looks authentic to me.
+ Was it right?
+ Was it filament or resin printed?
+ It was filament.
+ So it kind of,
+ to me,
+ I would rather it be resin because,
+ you know,
+ those seem to turn out much better to me.
+ But they're,
+ you know,
+ the,
+ the filament is cheaper,
+ you know,
+ and I just wanted to see plus,
+ you know,
+ filament or filament kind of can,
+ can warp easier when you're doing the prints.
+ Right.
+ Yeah.
+ So the top cover kind of is a bow on it.
+ So,
+ but you know,
+ I didn't drill the holes to put the little rivets in,
+ you know,
+ to,
+ to hold that thing together.
+ Oh,
+ so not like the bow you get on top of your car.
+ No.
+ I made a joke.
+ In fact,
+ in fact,
+ I printed,
+ I printed two of those.
+ Pico cases out.
+ Oh,
+ the enclosure that John did.
+ Yeah.
+ And the top piece is bowed.
+ The bottom piece.
+ It's like when they printed it,
+ they printed it with the back on the,
+ on the bed.
+ Yes.
+ That one's pretty,
+ that one's pretty stable.
+ That one's pretty rock.
+ So the,
+ the top piece,
+ I don't know.
+ They must've printed it standing up.
+ Okay.
+ You know,
+ so the bottom of it was on the bed,
+ but you know,
+ that's just a sliver of,
+ of material that's on the bed.
+ You know,
+ they should have probably printed it forward,
+ but then it's got the,
+ the Fox vents that are kind of in there on the,
+ you know,
+ like matching the 2068.
+ And maybe that was going to be a problem printing it that way.
+ I don't know.
+ So that it looks like they printed it.
+ And I had just done it,
+ uh,
+ at a,
+ like a print house.
+ I don't know.
+ I don't know.
+ I don't know.
+ I don't know.
+ It's a cloud cloud craft or craft cloud or something like that.
+ And they kind of work with a bunch of different 3d printers in the country.
+ Right.
+ And just get the cheapest price and what material you want it.
+ Anyway,
+ I actually should show that.
+ I don't have any pictures of it because I painted it silver.
+ Uh,
+ and I painted the little buttons,
+ you know,
+ cause he had the little buttons,
+ uh,
+ 3d printed as well.
+ And I printed,
+ uh,
+ uh,
+ I painted those different colors.
+ You know,
+ I think one's red,
+ one's black and one's gray.
+ So it kind of depends on which one.
+ Um,
+ but I,
+ I got two of those one for me and one for Adam.
+ Cause I know he's got one of those things.
+ And of course I have one.
+ Yeah.
+ Uh,
+ of course I still haven't worked on getting mine to work.
+ I need to do that to load the firmware on that thing.
+ But,
+ uh,
+ uh,
+ I do have the case for it,
+ but anyway,
+ going back to the ZX 80 thing,
+ it does work.
+ I haven't hooked the chroma up.
+ I've got to get the cable cause that uses SCART.
+ Yeah.
+ Right.
+ It has a SCART output on it.
+ So it's RGB SCART.
+ Uh,
+ so I'm thinking of getting a,
+ they make an RGB SCART to Sega Genesis two adapter just straight.
+ So I could plug that thing into that Sega.
+ Yeah.
+ By the way,
+ you should just come over and borrow that sucker.
+ Well,
+ I have a couple here cause I was working on that thing to get the,
+ uh,
+ well,
+ I guess it's probably worthless now,
+ but maybe it's still some point to do it,
+ to get the RGB out of the 268 directly into that Commodore monitor or the
+ Amiga monitor that you have.
+ Oh yeah.
+ 1020.
+ Right.
+ Since it does have RGB input on the back.
+ Of course it wouldn't get the intensity bit,
+ but now we've got the Pico video board.
+ So,
+ you know,
+ I don't really know.
+ There's a lot of,
+ uh,
+ energy that really can go back into that.
+ But anyway,
+ so they do make a cable and that's what I originally bought,
+ but I had,
+ I cut it up.
+ I disordered it and everything.
+ So I could just buy another one,
+ but it comes with the other adapter on the end.
+ So I should be able to just plug it right into the,
+ uh,
+ uh,
+ that,
+ uh,
+ hyperkin.
+ And hopefully,
+ hopefully I'll get an RG,
+ you know,
+ I'll get an HDMI output of that ZX 80,
+ which would be kind of cool.
+ Not to put,
+ you know,
+ more,
+ um,
+ things on your,
+ on your potential plate,
+ but I came across this,
+ uh,
+ project,
+ which looks to be,
+ I don't know,
+ at least a year old.
+ Uh,
+ and it implements,
+ uh,
+ the 81 and the 80 on the Raspberry Pi Pico.
+ Hmm.
+ Okay.
+ Um,
+ I'm just going to share screen because it's got some cool pictures.
+ I can make sure I'm on the right screen.
+ There we go.
+ Okay.
+ So,
+ um,
+ like it says,
+ you know,
+ 81,
+ uh,
+ and 80 emulator on the Raspberry Pi Pico.
+ Uh,
+ it supports VGA,
+ HDMI,
+ DVI,
+ LCD,
+ um,
+ uh,
+ pseudo and high-risk graphics,
+ Zonics and Quicksalva soundboards,
+ uh,
+ these various user-defined graphics.
+ Um,
+ Adam,
+ I remember you asked a question about what,
+ we were talking,
+ uh,
+ in,
+ in email about the group side,
+ I'll list rather about,
+ uh,
+ these user-defined graphics,
+ the Quicksalva stuff,
+ uh,
+ does the 80,
+ the chroma 80 and 81,
+ um,
+ loads all the standard file formats,
+ right?
+ It's funny that you say,
+ hey,
+ look,
+ it's showing,
+ uh,
+ a Kong game,
+ but it's funny that you say standard file formats,
+ because when,
+ uh,
+ I was together with Ryan the other day,
+ he was talking about how,
+ like,
+ maybe the dot P standard isn't as standard as we think it is,
+ or,
+ oh,
+ maybe,
+ yeah,
+ good point,
+ but anyway,
+ um,
+ so,
+ right,
+ like you said,
+ Kong,
+ is this,
+ is this one of the Kongs that we identified?
+ No,
+ it is not.
+ Oh,
+ okay,
+ so this one's by,
+ it says it's by Paul Farrow,
+ who's the,
+ um,
+ yeah,
+ he's the creator of the 81 emulator and,
+ and all the chroma stuff.
+ Okay,
+ yeah,
+ yeah,
+ um,
+ so there's a,
+ that looks like a 3D printed case,
+ just,
+ I'm going based on the graininess of the bottom of the case.
+ Yeah,
+ definitely.
+ That looks like a 3D printed case.
+ Definitely.
+ Um,
+ but look,
+ you know,
+ there's a little,
+ little,
+ uh,
+ LCD,
+ uh,
+ screen.
+ There's some high-ish res,
+ uh,
+ and I guess it works with all these different weird adapter boards that will,
+ you know,
+ put out,
+ uh,
+ uh,
+ video signals.
+ There's that,
+ there's that chroma mode.
+ Oh,
+ look,
+ and color,
+ um,
+ whatever gain that is.
+ Galaxian.
+ That is Galaxian.
+ Yeah.
+ It looks like a Galaxian,
+ doesn't it?
+ Yeah.
+ So there you go,
+ Carl,
+ more things to do with your not much free time.
+ Well,
+ it is kind of cool that,
+ you know,
+ like on this,
+ on the thing that I built,
+ you know,
+ he has a big ROM in it,
+ right?
+ The ROM in it is 512k.
+ So basically it has eight different ROMs that you can switch in.
+ It's got a dip switch on the bottom.
+ So you can switch in one of eight different ROMs.
+ And if there's like,
+ I think there's two ZX80 ROMs and then there's a bunch of ZX81 ROMs.
+ Yeah.
+ Uh,
+ I kind of want to put an 80,
+ a 1500 ROM in there so I can see if it'll boot up the,
+ uh,
+ 1510 and run auto run,
+ uh,
+ the cartridge.
+ Uh,
+ so that's kind of one thing I want to put in there.
+ But other than that,
+ you know,
+ the 81 mode seems to work.
+ Oh,
+ I kind of didn't mention about the keyboard.
+ Cause I know I can't remember who it was,
+ but,
+ uh,
+ you know,
+ we've been talking on email.
+ Yeah.
+ That he wanted,
+ uh,
+ well,
+ he's in Canada and it was like,
+ yeah,
+ I bought these little.
+ Yeah.
+ That,
+ well,
+ the adhesive,
+ uh,
+ stickers.
+ Yeah.
+ Right.
+ And it's made out of this 3M 74,
+ 49.
+ I don't know material,
+ but it's what,
+ if you go to these dome manufacturer sites here in the States,
+ that's what they recommend you use as the adhesive to stick down those
+ domes.
+ I don't know how true that is,
+ you know,
+ because the domes flex,
+ right?
+ So if you use like packing tape or scotch tape or something like that,
+ those things aren't really designed to flex a lot.
+ So they may break,
+ you know,
+ over,
+ over usage,
+ they may split or whatever.
+ And Amazon had these domes and they were like,
+ I don't know,
+ six or seven bucks for a hundred.
+ Okay.
+ So it was like,
+ okay.
+ So I got like three packs of them because,
+ you know,
+ I've got five boards.
+ So that's like 200 and 200,
+ 250 domes,
+ or I don't know if I got to stick down,
+ but,
+ um,
+ anyway,
+ that's where the pictures,
+ you know,
+ you see the pictures.
+ I had some pictures that I kind of started putting the domes down and you
+ can kind of see a closeup of it.
+ And,
+ uh,
+ it seems to work pretty well,
+ you know,
+ and I printed out the keyboard layout and stuck some tape over that.
+ So,
+ you know,
+ it's not just paper,
+ uh,
+ and it works pretty good.
+ You know,
+ I have to admit that,
+ uh,
+ uh,
+ you know,
+ that,
+ that,
+ that's a nice little thing.
+ And I just,
+ I just remember that he was mentioning that it would cost a lot more to get
+ those to Canada because of the shipping,
+ you know,
+ then other than us.
+ And he was like,
+ and I hadn't got my domes yet and I thought they were lost in the mail,
+ but they actually eventually showed up here.
+ And so,
+ uh,
+ you know,
+ I,
+ I need to get touch base with him.
+ Uh,
+ and then,
+ you know,
+ I could probably send him some,
+ some of those domes,
+ like in a,
+ like in a letter.
+ Right.
+ I mean,
+ I mean,
+ I don't think they need to have any kind of,
+ uh,
+ customs over a letter.
+ Well,
+ you know,
+ but so,
+ okay.
+ Uh,
+ this is a good segue.
+ Um,
+ if you asked me for a,
+ uh,
+ Oh shoot.
+ I put them away.
+ If you asked me for one of those,
+ uh,
+ uh,
+ reproduction time X computer club cards that I had made up,
+ I put those in envelopes today,
+ except yours,
+ Carl is going in a box directly to you.
+ So I'm sending you three,
+ but the third one's for Brian.
+ Nope.
+ Nope.
+ Nope.
+ They're all mine.
+ They're all yours.
+ Okay.
+ Sorry.
+ Um,
+ anyway,
+ uh,
+ rich had asked for a couple,
+ one for himself and one for his grandson.
+ Now I put everybody else's in,
+ you know,
+ just regular number six style envelope,
+ and it just stuck a stamp on it because it's well under announced.
+ Okay.
+ I don't feel like dealing with,
+ I didn't feel like going to the post office and dealing with,
+ you know,
+ you know,
+ the,
+ um,
+ customs form that you have to fill out and stick on a letter,
+ which you have to move.
+ So I stuck it in an envelope and I purchased a very expensive label from a pirate ship.
+ Um,
+ you're,
+ you're,
+ you're maybe go to the post office and maybe they'll let you send it for under several dollars.
+ I don't know.
+ Shipping to Canada is ridiculous.
+ Utterly ridiculous.
+ Hmm.
+ Yeah.
+ Cause I know that he was like,
+ well,
+ I could send you some domes and you could send me some of those stickers.
+ Uh,
+ you know,
+ I don't really need the domes now,
+ but you know,
+ I certainly don't,
+ you know,
+ I've got extra stickers that I could send them.
+ Yeah.
+ Um,
+ so that he can get his going as well.
+ I think his board is older than mine cause he doesn't have the,
+ cause we were talking about,
+ how'd you hook a keyboard up to it?
+ He says,
+ well,
+ it has the,
+ it has those five and eight connectors that like a 1000 has.
+ So you just populate those and,
+ uh,
+ you can hook a,
+ you know,
+ 1000 keyboard up to it.
+ So,
+ um,
+ Oh,
+ there's rich rich.
+ We were just talking about you.
+ Yeah.
+ Um,
+ you cut in and out and everything.
+ And anyways,
+ I got some done on my ZX 80.
+ That's what I get here too.
+ Maybe you didn't pay the,
+ uh,
+ pay the fees for the,
+ over the,
+ over the border for your internet.
+ Yeah.
+ Well,
+ I,
+ you know,
+ if it's okay,
+ maybe we can move on.
+ Um,
+ I know that,
+ uh,
+ Ryan has been doing some work.
+ If that,
+ is that okay if we move on?
+ Yeah.
+ Yeah.
+ Okay.
+ Well,
+ it was probably a good segue into,
+ cause I didn't really talk about the 1510 too much.
+ Cause you know,
+ I did get some time to build more of those.
+ And,
+ uh,
+ um,
+ you know,
+ and this,
+ I think is what you're kind of getting to,
+ right.
+ Is that,
+ uh,
+ Ryan's working on the program to convert,
+ uh,
+ convert more pro because I sent him the high,
+ the hot Z stuff that,
+ uh,
+ Joe sent me.
+ Um,
+ and I'll probably have to upgrade my internet connection.
+ Cause my upload speed is like maybe two megabits.
+ You know,
+ it's,
+ it's a,
+ it's a dial up thing or not dial up,
+ but it's a DSL.
+ Right.
+ So,
+ um,
+ it,
+ it was going to take a long time and I was doing some other stuff.
+ So I cut it off,
+ but those manuals are big.
+ They're like 50 megs,
+ you know?
+ So I was like,
+ well,
+ I'll upload those later.
+ And,
+ you know,
+ I guess Ryan didn't get the manuals or he needed the manuals and I hadn't
+ uploaded them.
+ So I finally got those uploaded,
+ I think last,
+ last week sometime.
+ So,
+ and,
+ uh,
+ but anyway,
+ why don't you take it from there?
+ Yeah.
+ Yeah.
+ Ryan tell us,
+ well,
+ was there anything else you wanted to say,
+ Carl?
+ Well,
+ other than I,
+ I don't,
+ did you,
+ did you actually convert?
+ You said something about view calc and view file that maybe those are done
+ and they work.
+ Well,
+ why don't we stop there for a second?
+ Cause there'll be some people who aren't familiar with what we're talking
+ about.
+ Yeah.
+ So why don't you give like a 30 second overview of what you're working on,
+ Ryan?
+ Well,
+ um,
+ so I was working on a utility to convert.
+ Uh,
+ six anyone programs in the P file into a wrong image for these cartridges.
+ And of course you always think,
+ Oh,
+ that should be easy.
+ I just got to rearrange the data in this file into this arrangement.
+ And there you're good to go.
+ Plus you had a template of looking at the little assembly loader in the existing ROM
+ cartridges.
+ Um,
+ and that works great for those four,
+ four programs that they had done.
+ And indeed it works great for most normal P files,
+ except of course,
+ I then quickly started getting lots of P files.
+ that were not normal.
+ Which it's not to say that they're invalid.
+ They just seem very unusual.
+ Um,
+ and so,
+ but really what it revealed was,
+ is that there was lots of little,
+ uh,
+ schemes that various programs would use,
+ especially since most of these things are going to be games and commercial software.
+ They'll have various cop.
+ They might have copy protection.
+ I'm not sure what the ones that the view calc and view file programs were doing.
+ If it was a copy protection or what,
+ basically they would check some,
+ the system variables,
+ which would load with the P file.
+ And so the existing loader,
+ these ROM cartridges would just be a fish space efficient.
+ And it just saves the program.
+ If that's all it needed.
+ And if the program needed variables,
+ it would save the variables,
+ but it would dispense with the system variables and the display file that normally load P file.
+ And so programs like view calc would fail because it would do this CRC check.
+ That included the system variables and it would fail because it was home.
+ They were not,
+ most of them were not set as they were from the P file.
+ And then,
+ then others were having some format issues.
+ I still don't,
+ I still don't know why they work.
+ So you remember that game impact it.
+ That you spotlighted last time,
+ I think David,
+ was it for a time before or time before possibly it was a modern game last time.
+ Oh yeah.
+ Yeah.
+ From right.
+ Yes.
+ Yeah.
+ So you load,
+ you load this P file into an emulator or it runs fine.
+ But when you look at it as a P file from how it's supposed to be,
+ it's very strange.
+ It's clearly composed by whatever development tool that he has.
+ So like it's clearly composed and not saved from an emulation or a real machine,
+ obviously.
+ because you know,
+ the save command doesn't have an inverted character at the end.
+ But perhaps most curious is that the line that it's auto starts on.
+ The key has been the address.
+ It's in the system variables that stores the address.
+ And this is what the original loaders,
+ these cartridges would do.
+ They would get that address out of the P file and set,
+ make sure they set that.
+ So that the program would auto start in the same place it was supposed to.
+ But in these,
+ the P file for that game,
+ I found that although the address was correct,
+ for whatever reason,
+ that line number has an extra byte before the line number bites.
+ After the end of the previous line.
+ And it's a byte before the address of the auto start.
+ And so in theory,
+ it shouldn't affect it.
+ And in fact,
+ it seems to not necessarily care.
+ At least the emulators in the middle of the P file work fine.
+ But when I convert that,
+ I cannot figure out why that byte then makes a difference.
+ And so it'll load with an error.
+ Unless I forced the auto run to be this other line that does a go to.
+ And then it works.
+ And so there's,
+ there's,
+ it's uncovering these mysteries about how the program execution works.
+ And then the various ones,
+ like I think,
+ well,
+ even the original chess game is largely machine code in variables.
+ I was only like a few,
+ only like a few lines of basic.
+ And then it calls a machine code routine in the variables area.
+ And so that loader would make sure it loaded the variables block out of the P file as well.
+ And I know the programs would use variables,
+ but you get a lot of these where there must've been some development system that used,
+ that would store things in the variables area as a way of maybe handing over the machine code to the basic system back and forth.
+ I did want to ask people about that when you brought that up too.
+ Like,
+ does anyone know what development system might've been doing that maybe on the 81?
+ I don't know if that's,
+ I don't know if that's how hot Z worked at all or not,
+ but that's another,
+ well,
+ that's another one.
+ Kind of encompass all of this too is,
+ you know,
+ that's probably why Timex never published any kind of,
+ any kind of a document as to how to do cartridges for the fit,
+ for the 1500,
+ right.
+ Or the 1000.
+ Because I think,
+ you know,
+ a lot of ZX 81 stuff,
+ because I know,
+ I know in the past I've actually bought something from Britain.
+ I think it was more for the spectrum,
+ but it was like copyright,
+ you know,
+ how to copyright your programs,
+ how to hide line numbers,
+ how to do all these weird things.
+ Right.
+ And it would explain how to do these things.
+ And so it was kind of mostly kind of for a copy protection,
+ right.
+ Cause it was not normal,
+ right.
+ These were special things that you did.
+ And if somebody didn't understand what you were doing,
+ well then they couldn't copy it,
+ right.
+ They couldn't reverse engineer it.
+ And this,
+ this manual kind of went through,
+ I don't know,
+ nine,
+ 10,
+ 12 different things that you could do to your program that would do this.
+ And I,
+ it kind of seems maybe they were doing,
+ that on the 1000 or the ZX81 as well.
+ And that's why Ryan's running into all these different scenarios,
+ right.
+ Where it's like,
+ it's,
+ I won't say that every program needs its own specific loader,
+ but it seems like there are definitely,
+ you know,
+ more than a few programs that do different things.
+ Right.
+ So they do need a specific loader for,
+ to handle the way that they're loading the program.
+ Anyway,
+ go ahead.
+ So I was,
+ so where I was going with all that was that having the other programs was
+ useful in making the loading more robust.
+ So,
+ you know,
+ first I had a generic loader that said,
+ okay,
+ your program could be big and split across the ROMs or your program needs
+ variables.
+ Let's include that.
+ Some programs have a lot of variables or the variables could be split across the
+ other ROMs.
+ And so it does those things.
+ But also mostly it's been in this auto run handling and,
+ you know,
+ the hot Z stuff is doing crazier things because it's having to hide from the
+ system and,
+ or have parts of it survive a new command or something like that.
+ So like it's loader,
+ they found out that you could actually point that auto start address anywhere.
+ And the computer won't really care.
+ They just go there and start running.
+ Well,
+ I think there's other sensitivities that I've got to figure out,
+ but basically what they would do is they would put,
+ they would poke a basic line into memory.
+ It was just a RAND user call to call them and they would put it in the system
+ variables in the print buffer.
+ So that would be saved with the P file.
+ And I forget exactly why that was put there,
+ but then another one does it and it's stored in the variables area and it points
+ there.
+ So I had all these checks that were supposedly to say,
+ Hey,
+ you know,
+ something might be wrong with your auto start because it's outside the
+ program here.
+ Well,
+ apparently that was going on all the time with these machine code programs.
+ So,
+ so where that wound up was,
+ okay,
+ I think I got a lot of the cases and indeed,
+ but then I would,
+ I would go and make the wrong file.
+ And so what I'd been doing was loading them up in 81 in a TS 1500 mode.
+ I get these,
+ they won't run.
+ And most of them would just sit there and crash.
+ And then finally I just said,
+ well,
+ what's going on?
+ And I test it and it,
+ and I haven't got,
+ I don't have anything conclusive yet.
+ That's where I got to iterate.
+ Carl a bit is
+ I'll put 81 in a ZX81 emulation mode.
+ Load the ROM there and do the RAND user call and it'll work,
+ but you do it in 1500 mode and it'll crash.
+ And so I'm,
+ I'm kind of at a loss at that point.
+ Well,
+ as to what's going on.
+ Well,
+ I think maybe Paul needs to see that kind of information because maybe he needs to update the emulator.
+ Right.
+ Yeah.
+ For the,
+ well,
+ it's not all Paul's,
+ but I mean,
+ he was the one that did the flight simulator,
+ right?
+ They got,
+ they got that to work.
+ So maybe you're,
+ you're uncovering other,
+ you know,
+ like I said,
+ we,
+ we wouldn't know this unless we were actually trying,
+ doing what we're doing,
+ right?
+ Trying to make files into ROM files for the cartridge.
+ We wouldn't even know that this was a problem,
+ but I think maybe his emulator is a problem because I mean,
+ essentially the 1500 does exactly that,
+ right?
+ It goes to 8,192 and starts running that machine code.
+ Right.
+ Loader that's there.
+ And so if it works in,
+ in ZX81 mode,
+ it should work with the 1500.
+ So I think it may be something more wrong with his emulation.
+ What he's doing with the emulation there.
+ That's why I've actually got you and Adam.
+ A 1510 clone set.
+ Right.
+ The problem with you,
+ Ryan is,
+ you know,
+ you don't have the programmer.
+ So we need to maybe get you a programmer or I know Adam's got,
+ I've got an old programmer that might work.
+ I mean,
+ like I said,
+ the new modern programmers like 50,
+ 60 bucks.
+ It's not really that expensive,
+ but it runs window.
+ You know,
+ the,
+ there is a Linux port,
+ I think of the programming software,
+ but it's mainly meant for windows.
+ And I know Ryan really doesn't have a lot of windows machines at his house.
+ So he's not a lover.
+ So that,
+ I mean,
+ that's the other thing.
+ I think you need to get the hardware of the real cartridge so you can program it on a flash chip and then run it on real hardware and see if it works.
+ That's ultimately the goal,
+ right?
+ So,
+ I mean,
+ if it doesn't work in the emulator,
+ that is a problem,
+ but I think that's more an emulator problem than,
+ than a real hardware problem.
+ I bet you if I had your ROM file and programmed it onto a chip and then threw it into my 1500 here or the clone that I'm,
+ you know,
+ the 1000 to 1500 clone that I made that it would probably work.
+ Maybe not,
+ you know,
+ and then we could see from there on real hardware if it works or not.
+ So anyway,
+ I mean,
+ like I said,
+ I,
+ you know,
+ kudos to Ryan for going through this,
+ but again,
+ it's like,
+ I kind of gave him a list of all these programs that I would like to get converted.
+ I think it was like a dozen,
+ programs that I would like to get converted.
+ And so he started looking at those and that's where he started running into these issues that it wasn't as simple as we thought.
+ You know,
+ it wasn't,
+ you know,
+ different programs do different things,
+ right?
+ Like flight simulator really doesn't do anything with variables.
+ Really the,
+ the,
+ the,
+ well,
+ a little bit.
+ I mean,
+ the machine language header code does do some stuff with the variables area,
+ but mostly it just copies the code.
+ Sets it up to run and then runs it.
+ Right.
+ It doesn't really do any of this other special stuff,
+ which I kind of luckily 3d monster maze was that way as well,
+ because Paul Faro,
+ he,
+ he made that wrong file really quickly.
+ And maybe Paul's under the assumption probably is that most of these P piles are similar to like flight simulator where they really don't do any weird stuff like store stuff in the print buffer or in the variables area.
+ You know,
+ I don't know if Paul's aware of that.
+ And so that may be why it doesn't work in his emulator because he's not taking that kind of stuff into consideration as all.
+ It could be very well.
+ Yeah.
+ Yeah.
+ Cool.
+ I,
+ something I'm learning from talking about this with Ryan in person is just how,
+ not about his programming converter exactly,
+ but like this hot Z program,
+ for instance,
+ it takes advantage of the 64 K memory expenses by memex mem tech.
+ Is that what?
+ Memo tech.
+ Yeah.
+ Memo tech.
+ And I was like,
+ I didn't realize there was that many programs that would do that.
+ And it's,
+ it's one of them.
+ Yeah.
+ And then,
+ you know,
+ I,
+ I guess I don't really give,
+ you know,
+ Ray credit,
+ but I know he was,
+ he was a whiz at programming these things.
+ It's probably not,
+ you know,
+ it's probably a reason why art picked him to,
+ to write the software for the milling machine.
+ Right.
+ Cause he knew,
+ you know,
+ all the ins and outs of the 2068 and apparently the 1000 as well.
+ but I know there's a 16 K version that I know that Joe sent right.
+ His 60,
+ cause there is one on the internet and that's what I kind of posted that link
+ to the forum,
+ right on the UK forums.
+ They talk about that.
+ And that's where I guess that corrupt 16 K version came from.
+ Okay.
+ Right.
+ Somebody,
+ somebody had packaged it up from,
+ from that site.
+ And that's the one that's kind of floating around on the internet.
+ It's not Joe's version.
+ Joe actually should have a,
+ a real good version of it.
+ Right.
+ And I think that's what maybe it was confusing Ryan,
+ where he didn't know that Joe had his versions also in there,
+ in addition to what was already available on the internet.
+ Cause I know there's a high Z,
+ what they call a high Z,
+ which is meant to run in high memory.
+ There's the hot Z 64,
+ which is like,
+ like Adam saying runs on the,
+ with the 64 K memory.
+ And then there's a hot Z 16 K,
+ which is supposed to run in,
+ you know,
+ 16 K memory,
+ but apparently it does some trickery to get around hiding itself in there.
+ So if you're programming a big sum of language program,
+ right.
+ I don't know that you want it to,
+ you know,
+ you want to be able to use all the 16 K.
+ So.
+ Well,
+ it is.
+ Someone.
+ Go ahead,
+ Paul.
+ Yeah.
+ That's cartridge board version.
+ Also.
+ That's for the 2068 though.
+ We're talking about for the.
+ 2068 81.
+ Ryan,
+ are you using your.
+ 1000.
+ To do.
+ Any of the.
+ Programming with or testing with a hot Z.
+ No.
+ Okay.
+ The problem with hot Z is that.
+ For a start.
+ Not only the 16 K version is going to be,
+ I think viable.
+ Because.
+ Remember the ROM carts occupy.
+ These are big programs.
+ So they use a second ROM.
+ So that ROM.
+ There's ROM at 32 to 40 K.
+ And so.
+ I was having a real problem with that.
+ These because it would get sideways with where it was wanting to use
+ memory.
+ Okay.
+ And.
+ So I don't know.
+ That many of those hot Z ones are going to work.
+ But.
+ Well.
+ They may not.
+ We may have to make a special cartridge for it.
+ That has RAM on it.
+ RAM up in that area.
+ So.
+ Yeah.
+ And so.
+ Yeah.
+ I thought about that.
+ That.
+ Well.
+ Even still.
+ Even still.
+ Because it talks about.
+ Well.
+ It talks about the M1 not.
+ Right.
+ You have to enable that in the emulator.
+ And what that really does.
+ Is that allows you to run machine code.
+ Right above 32 K.
+ Because it kind of.
+ It kind of.
+ It.
+ Buffers the display.
+ You know.
+ When it goes to display.
+ The.
+ Display file information.
+ It.
+ It.
+ Is relying.
+ You know.
+ That.
+ That in and of itself.
+ Is a whole fucking discussion.
+ To be honest with you.
+ Because.
+ It's relying on the copies.
+ Right.
+ The mirrors.
+ Of the ROM.
+ To be.
+ To be.
+ Well.
+ Especially in the very upper.
+ 8K chunk.
+ That's where it has to be.
+ The other ones.
+ Not necessarily.
+ That's why I think you can have RAM up to.
+ I don't know.
+ E.
+ E.
+ 0.
+ 0.
+ Maybe.
+ But.
+ Yeah.
+ But after that.
+ That last.
+ That high 8K chunk.
+ Has to be a mirror of the ROM.
+ Because it needs to get the.
+ The.
+ Character set.
+ It needs to be able to see the character set.
+ To know what to display.
+ And so.
+ That's why I.
+ You know.
+ The M1 not.
+ Is basically.
+ Faking the system out.
+ To say.
+ Well.
+ If it's below that area.
+ Then you can actually use RAM.
+ And you can run machine code.
+ But you.
+ You know.
+ It's.
+ You have to have something there.
+ Because you couldn't be able to do it.
+ On a normal machine.
+ Because.
+ That mod isn't there.
+ Right.
+ That's why they usually say.
+ You can't.
+ Run machine code.
+ After 32K.
+ You can store stuff.
+ You know.
+ Basic programs.
+ And I think you can run basic there.
+ But you can't.
+ You can't run machine code.
+ Because of that M1 not.
+ Because it uses A15.
+ It uses A15.
+ And the M1 line.
+ And that's how it.
+ And it's kind of neat.
+ If you look at the ZX80.
+ Like I said.
+ The.
+ The clone that I've made.
+ It actually has buffer chips.
+ Or not buffer.
+ They're inverter chips.
+ And they're all tied high.
+ And when.
+ It's trying to display.
+ The file information.
+ It.
+ Or it all.
+ It's all low.
+ So basically.
+ It makes the CPU.
+ Execute knobs.
+ When it's trying to display.
+ The display file.
+ And.
+ It's.
+ It's really convoluted.
+ How they do it.
+ But it works.
+ But you know.
+ There's actually circuitry.
+ That's in the ULA.
+ Right.
+ That forces.
+ Zero zero zeros.
+ Onto the data bus.
+ When it's trying to use.
+ The display file.
+ You don't.
+ You don't see that.
+ In the ULA.
+ Obviously.
+ Because it's all inside.
+ Right.
+ But on the ZX80.
+ Yeah.
+ You see the circuitry.
+ Laid bare.
+ So.
+ That's a good point.
+ I want to check in.
+ With.
+ Tim.
+ Joe.
+ Greg.
+ Atta.
+ In case any of you guys.
+ Want to chat about anything.
+ Tim.
+ Yeah.
+ I wanted to.
+ Talk about the.
+ Oh.
+ Wait.
+ Wait.
+ Wait.
+ Before you start.
+ Joe.
+ Before you start.
+ Let me.
+ Let me just spotlight you.
+ Hang on.
+ All right.
+ All right.
+ Now.
+ Now show your team.
+ There we go.
+ What is this garbage?
+ Well.
+ That's basic.
+ From the best.
+ Computer.
+ 8-bit computer.
+ Of the 80s.
+ Right.
+ And that's my April Fool's joke.
+ For you.
+ But no.
+ That's Commodore basic.
+ So.
+ It's basically just setting a.
+ A black screen.
+ With white text.
+ So.
+ Oh.
+ That's right.
+ I used to know what those numbers meant.
+ That's the.
+ Yeah.
+ It's like the shortcut for print.
+ And then the numbers.
+ Yep.
+ Yep.
+ Is this coming through backwards?
+ It's backwards.
+ No.
+ No.
+ It's.
+ It's.
+ We can read it.
+ Okay.
+ It's fine.
+ Yeah.
+ Unfortunately.
+ We can read it.
+ You sure that's print?
+ Or.
+ I thought that was for like.
+ Peaks and posts.
+ Because there's no.
+ Or posts.
+ Sorry.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ There's no peaks and pokes on the Commodore.
+ You had to do that kind of.
+ No.
+ No.
+ There's peak and poke.
+ Is the joke that that's all that there is peaks and prox?
+ Pretty much.
+ No.
+ Yeah.
+ Joke is I wore a Commodore shirt too.
+ Ah.
+ All right.
+ So.
+ You were going to say jokes.
+ Yeah.
+ So.
+ I bought the.
+ Modify 2068 board from Paul.
+ And.
+ I've been working on that.
+ Trying to reverse engineer.
+ And it has a.
+ Kind of a.
+ Floating.
+ And gate.
+ To remap.
+ Or redo the memory.
+ Or I'm sorry.
+ Or gate.
+ So yeah.
+ I've been.
+ Trying to sketch out exactly what is.
+ Going on.
+ With that.
+ It's kind of.
+ Kind of an interesting mod.
+ So I'm trying to figure out what all the cuts are on the board.
+ And I'm trying to figure out how they're.
+ How it's actually working.
+ So I actually had to dig out my.
+ My big schematic.
+ For the 2016.
+ To see it.
+ So I could see it.
+ But yeah.
+ It's a.
+ It's an interesting board.
+ And it has a custom ROM.
+ That I've already.
+ Dumped.
+ So I need to.
+ Upload that to you Dave.
+ So.
+ Did you.
+ Did you look at the ROM.
+ To see what.
+ If you could see what was special.
+ Yeah.
+ There's quite a few changes in it.
+ Not just the standard stuff.
+ Where you can go in.
+ And change your name.
+ And that kind of stuff.
+ When it.
+ When it comes up.
+ It's.
+ It's.
+ White on black.
+ Oh.
+ Instead of black on white.
+ And it has a custom startup message.
+ Huh.
+ And.
+ But there's.
+ There's a lot of code changes.
+ That I'm not quite sure.
+ What they all are.
+ But I need to go through them one by one.
+ Cool.
+ It looks like some of those.
+ You know.
+ Standard ones.
+ Like in the back of the.
+ The technical manual.
+ Right.
+ You know.
+ For bug fixes.
+ Those are in there.
+ But then.
+ There's some other stuff.
+ That I'm not quite sure.
+ What's going on there.
+ But just for fun.
+ I got it.
+ I got it fixed up.
+ I got it running.
+ Oh.
+ Wow.
+ So it's.
+ It's.
+ It's a working board now.
+ There was just some.
+ I don't know.
+ Glitchy RAM.
+ But that's fixed.
+ One of the things I noticed.
+ Was everything was socketed.
+ So somebody had desoldered everything and socketed everything.
+ And some of the sockets were bad.
+ So I had to desolder the old crusty sockets and put in some new ones that actually worked.
+ So that was another thing.
+ But then once that was done.
+ It seems to be working.
+ And it works with the Pico.
+ With the TS Pico.
+ Okay.
+ So when you plug that in.
+ Of course the Pico ROM takes over.
+ Right away.
+ And it's.
+ It's normal.
+ Black on gray.
+ So.
+ Huh.
+ So yeah.
+ Yeah.
+ That makes sense.
+ But.
+ Do you have.
+ Do you have any idea who.
+ Who made that board or.
+ Was the message that comes up.
+ Give you any idea who.
+ It's just some initials.
+ Paul.
+ Do you.
+ What were the initials.
+ I don't remember.
+ I'd have to look it up again.
+ Okay.
+ Actually if you want to.
+ Go on to another topic.
+ I can go power it up and tell you.
+ Yeah Paul.
+ Do you recall.
+ I have no recollection.
+ Of his origin anymore.
+ Okay.
+ Okay.
+ And I believe when I got it.
+ It was minus the key top.
+ The top.
+ Okay.
+ Okay.
+ So just the bottom.
+ Of the case.
+ That was the bottom.
+ With the board.
+ And the mods.
+ Interesting.
+ Interesting.
+ Okay.
+ Okay.
+ It might have come.
+ From.
+ Some of the stuff.
+ That Basil had.
+ Oh yeah.
+ All right.
+ All right.
+ Well do you think.
+ Maybe you got.
+ Some of the leftover stuff.
+ From Tom Bent.
+ That we didn't get.
+ Oh okay.
+ Okay.
+ Because he took over.
+ Cinquere News.
+ That's right.
+ Yeah.
+ And I've.
+ Yeah.
+ Speaking of Tom.
+ Bent.
+ I tried to reach out to him.
+ Once or twice.
+ To see if he could.
+ Would be interested in joining us.
+ And.
+ I've not heard anything back.
+ Did he tell you get bent?
+ Wow.
+ We're just full of the April Fool's jokes.
+ Aren't we?
+ Yeah.
+ That's not an April Fool's joke.
+ That's a good college joke.
+ It's not.
+ It's a dad joke.
+ Is what it is.
+ Does anybody know.
+ So Tom Bent.
+ Did a.
+ A mod.
+ To the JSU ROM.
+ Thing called the MGU.
+ I think.
+ MGU.
+ Do you know if that's available anywhere at all?
+ I'm sorry.
+ Tim.
+ Okay.
+ We know it's available anywhere.
+ Sounded out there.
+ Go ahead.
+ Tim.
+ So yeah.
+ So Tom Bent did an update to the.
+ QL ROM.
+ I don't know if it's available anywhere.
+ Yes.
+ Just curious.
+ Everybody knows if it's available.
+ Yes.
+ Yes.
+ What Paul?
+ Yes.
+ It's available.
+ Yes.
+ One of the versions that we made a lot of mods and upgrades.
+ With.
+ But.
+ But is the ROM available?
+ I've got some.
+ Okay.
+ Do you have a thing to read the.
+ Read ROMs?
+ Or.
+ The last piece of hardware I had that.
+ Allowed me to do that was Windows 98.
+ Okay.
+ Well.
+ Well that's not that old.
+ I mean it's brand new compared to our TS 2068s.
+ Yeah.
+ Great.
+ Well you know Paul.
+ Like I said I want to get some of those keyboards for me.
+ So maybe you could send me one of the ROMs.
+ Yeah.
+ And I can.
+ I can certainly dump it.
+ Well.
+ I might send you a treasure trove that you'd have to return.
+ Okay.
+ Because I think it's an anti-static box full of ROMs.
+ Of various natures.
+ Including the Tom Bent TS 1000 upgrade.
+ Uh oh.
+ I have no idea what that is.
+ It's a.
+ It's a.
+ I think it was all the bug fixes that were known at the time.
+ Yeah.
+ And it doesn't count.
+ It doesn't do the memory check at the start.
+ So it doesn't take a long time to boot.
+ Well I can certainly dump.
+ You know like I said.
+ I got three or four of these.
+ Cheap programmers around.
+ And I got plenty of Windows machines.
+ Believe me.
+ All righty.
+ I like it.
+ For it.
+ And if you need to send.
+ I'll.
+ You know.
+ If I got to send it back.
+ I'll send it back.
+ Not a problem.
+ I like it a lot.
+ Yeah.
+ Send it.
+ Send it to Carl.
+ All right.
+ Well there'll be some QR roms.
+ And some Timex roms.
+ Okay.
+ As long as I kind of know what they are.
+ I mean I can dump them.
+ And you know.
+ I imagine they have labels on them.
+ Most of them.
+ Yeah.
+ Some of them that don't.
+ I'll just say unknown.
+ Dump.
+ Well if it's bigger than 16k.
+ It's probably QL.
+ Okay.
+ Yeah.
+ That would make sense.
+ And I've got a QL now.
+ I still think I'm going to get another one.
+ So you know.
+ That'll help me later down the road.
+ Once I get that up and running.
+ Well we also were selling some of the Minervas for a while.
+ Well that would be nice.
+ I don't know what's in that QL.
+ I imagine it's a stock ROM.
+ So.
+ Well like I told you before.
+ If there's an extra.
+ It's been through my hands.
+ If there's an extra what?
+ You kind of cut out there.
+ A switch.
+ A slide switch.
+ Oh okay.
+ Usually over by the ROM port.
+ Because we.
+ You know.
+ A lot of the replacement EEPROMs that we did.
+ We left.
+ The top 16k switchable.
+ Okay.
+ Yeah.
+ I can dump them.
+ Okay.
+ Also it'll be nice to get some.
+ Real 1000 keyboards.
+ That would be.
+ I don't know how many you have.
+ Or how much you want for them.
+ Or what we're going to work out there.
+ But yeah.
+ I definitely.
+ Would like to get a hold of some of those.
+ I got some car work.
+ I need to finance.
+ So Joe.
+ You're back.
+ Did you.
+ Did you figure out.
+ We'll get with you privately on it.
+ Okay.
+ Yeah.
+ No problem.
+ Paul.
+ Thanks man.
+ Yeah.
+ The boot up message comes up.
+ The superior machine.
+ Mm-hmm.
+ And W period.
+ J period.
+ That's.
+ That's.
+ Willie Jones.
+ That's Willie Jones.
+ That's Willie.
+ Yeah.
+ Is it Willie's?
+ Yeah.
+ Oh okay.
+ I.
+ You know.
+ I didn't.
+ Suspect it might be him.
+ Because.
+ He probably would have said something about it.
+ But he might not remember.
+ He wasn't on the meeting though.
+ Was he?
+ No.
+ When Paul was talking about it.
+ Okay.
+ So that.
+ Yeah.
+ That's.
+ That's.
+ He did the wrong.
+ So maybe I need to hit him up.
+ And find out what he did.
+ Well I don't remember when he switched over.
+ For a while.
+ He used his name.
+ Rather than his initials.
+ On.
+ On his custom boot message.
+ Yeah.
+ Okay.
+ The superior machine.
+ Hmm.
+ Well.
+ I think I got one in the closet.
+ That says property of.
+ Hmm.
+ Maybe that's a Missouri thing.
+ Isn't.
+ Isn't.
+ Isn't really from Missouri.
+ Uh.
+ Uh.
+ Or Arkansas.
+ Oh.
+ Indiana.
+ Yeah.
+ Hmm.
+ They still have a.
+ Uh.
+ Slightly southern accent.
+ In certain parts of Indiana.
+ Yes.
+ Yeah.
+ Yeah.
+ Cool.
+ Yeah.
+ He lived on the far east side.
+ That was the strange part of town.
+ What does that mean?
+ There's a story there.
+ I can tell.
+ Let's.
+ Let's hear it.
+ Well let's just say it was a long drive to get from my house to his house.
+ And John Oligar lived on past Willie.
+ In Indianapolis.
+ Yes.
+ So Indianapolis is that big?
+ It's sprawled rather.
+ It's sprawled horizontally rather than vertically.
+ Okay.
+ Okay.
+ Interesting.
+ All right.
+ Yeah.
+ And there's another person we need to track down.
+ Is.
+ Is John Oligar.
+ Try to get him in here.
+ Go ahead.
+ Mowgli.
+ Yes.
+ Mowgli.
+ Yes.
+ His parents were Rudyard Kipling fans.
+ Oh.
+ Makes sense.
+ That explains it.
+ Yeah.
+ Okay.
+ So.
+ Yeah.
+ I don't know if.
+ Adam that makes sense to you.
+ I was going to ask but.
+ You know.
+ Yeah.
+ He.
+ This was in the emails today.
+ There was a guy that asked.
+ About a former user group.
+ In Columbus.
+ Ohio.
+ And.
+ I don't have.
+ It's news to me.
+ Because I went looking.
+ You know.
+ At the Ohio list.
+ And I didn't.
+ See the group that he was looking for.
+ But there was another group.
+ From a little bit later in time.
+ That a guy named.
+ Mowgli.
+ Asser.
+ Was involved in.
+ And.
+ Mowgli.
+ Also wrote this program.
+ That I think was like a sector editor.
+ For.
+ For.
+ I think the zebra.
+ Disk system.
+ But I have to double check it.
+ I believe it was zebra.
+ Yeah.
+ Okay.
+ I swear to it.
+ But I believe so.
+ And so.
+ I found his email.
+ And you know.
+ Send him a message.
+ And we'll see if he'll.
+ If he'll join us.
+ That would be interesting.
+ If he does.
+ Don't forget Wes.
+ I went to one of their meetings.
+ What was that Paul?
+ I actually went to one of their meetings.
+ Yeah.
+ I remember going to Bryce Road.
+ The pharmacy.
+ Was the meeting in the pharmacy?
+ Yep.
+ Well that and his house.
+ I'm sorry?
+ That and his house.
+ I think we went both places.
+ Was the pharmacy attached to the house or something?
+ No.
+ Mowgli's house was his house.
+ Oh.
+ Bryce Road was another person.
+ But a pharmacy.
+ Yeah.
+ But it was in a pharmacy.
+ This conversation is getting hard to follow.
+ How do you meet in a pharmacy?
+ What space exists in a pharmacy that you meet in?
+ He had a Timex storefront inside the pharmacy.
+ Oh.
+ Yeah.
+ How interesting.
+ Okay.
+ In one corner of the pharmacy was all the Timex stuff he's selling.
+ So you'd go hang out in the corner of the pharmacy.
+ If I remember correctly.
+ I remember seeing the setup and its display and the whole corner was full of computer stuff instead of drugs.
+ Right.
+ Well it's just a different kind of drug.
+ Yeah.
+ Well I mean that sounds like a Radio Shack.
+ Like there used to be Radio Shack set up like that where part of a store was a Radio Shack.
+ But Radio Shack was full of computers and electronics not drugs and.
+ Yeah.
+ A drugstore.
+ And whatever.
+ Don't question it.
+ Just go with it David.
+ Just go with it.
+ I'm just baffled.
+ You know because I've known about this Bryce Road Pharmacy you know and being a dealer of various you know Timex stuff.
+ And I was just like oh maybe it's just bail order and whatever but no apparently you know it's all storefront and you go hang out in the drugstore with your with your Timex pals.
+ So that's that's how you that's how you get some of the best programming is when you're high.
+ Is that right?
+ Is that how that works?
+ I mean you're forgetting in the 80s drugs played an important role in programming.
+ And then once you came down or you know if you had a long program you hadn't saved and you got the RAMPAC wobble you got the headache well you got a bunch of aspirin.
+ Ready to get.
+ Ready to go.
+ Yeah.
+ Right there.
+ Hmm.
+ Okay.
+ Interesting.
+ Interesting.
+ I was also saying David is Wes Brzezowski or whatever too.
+ I know we talked about that at some point.
+ I'm going to ping Wes.
+ Oops.
+ I'm way off in the future here.
+ I'm going to ping Wes because he's joined us in the past and I think he'd certainly be willing to chat with us again.
+ Maybe, maybe, maybe even for our next meeting, which.
+ How about that segue right there is Sunday, April 21st at 2 p.m. Eastern.
+ And, you know, since we've now I'm only going to say Eastern because I don't know which Eastern we're in now because of the recent time change.
+ What does that mean?
+ What does that mean?
+ What's Eastern?
+ Daylight?
+ Are we in Eastern Daylight?
+ Are we savings?
+ Are we doing what?
+ I don't know.
+ Yeah.
+ I think it's DST or EST.
+ EST.
+ All right.
+ So we're in S time.
+ Savings time.
+ Yeah.
+ Yeah.
+ No, it's standard time.
+ Eastern Standard.
+ EST.
+ Oh, well, then what's the daylight one?
+ D?
+ EST.
+ Where does the savings come in?
+ So you're in the daylight time, which is the same.
+ E-D-T.
+ Okay.
+ So it's D instead of S.
+ D is the daylight time.
+ S is the standard time.
+ There you go.
+ That's how you.
+ So it's either EST or EDT.
+ But not DDT.
+ No.
+ Whatever time it is that we are in, it is at 2 p.m. relative to the Eastern.
+ So this one's three weeks away.
+ Look at that.
+ Oh, yeah, yeah, yeah.
+ It is three weeks.
+ Holy crap.
+ Right.
+ Because it is the third Sunday and Monday.
+ Right.
+ Yeah.
+ And the following day will be Earth Day.
+ So I got nothing for you in terms of connections on that.
+ Because I think, what, just Arizona and Hawaii don't observe Daylight Savings time.
+ So there'll be.
+ There's some weirdos.
+ Yes.
+ And I don't think we have anybody normally comes on from those states.
+ Oh, right.
+ Yeah.
+ No.
+ Well, we had that one guy from Hawaii at one point.
+ So I need to get back in touch with David All.
+ I need to reach out to Wes Brzowski.
+ Maybe we can get some of those other folks on.
+ And maybe we can even do it for next Sunday.
+ So that's probably for the next Sunday meeting.
+ Tim, did you give us a deadline for submitting stuff for the magazine?
+ If we want to get it done this year, what's the deadline?
+ Whenever you guys have material, that's when it's available.
+ Okay.
+ Okay.
+ How about September 1st?
+ That would give us enough production time.
+ Sounds good to me.
+ You guys are now the authors.
+ I'm just going to be the editor.
+ So whenever you guys have stuff ready, you can set your timeline and get it to me.
+ Otherwise, I'll be flying various places.
+ I'm haunting you guys.
+ I did want to bring up one thing.
+ I didn't mention it last time, but I did post it online.
+ There is that ZX-Beta, ZX81 tracker software that Andy Ray wrote a while back, almost like not quite 10 years, quite a number of years back.
+ The documentation was rather horrible.
+ So I actually went through the existing documentation and wrote my own based upon that documentation, my experimentation.
+ So it's now posted on my website.
+ So it's got, it's a more of a, it's a documentation plus tutorial on how to use the tracker.
+ And the tracker requires.
+ If you guys got a question, you know what a tracker is?
+ I do.
+ But what kind of hardware does it require?
+ Zonics or ZX-Span Plus.
+ Okay.
+ Which unlists the Zonics 81.
+ Or also the 81.
+ What the heck is that?
+ Is that a piece of hardware?
+ From back in the day or current?
+ Yeah, it's basically a speaker that plugs on the back with an AY chip.
+ The same chip as in the 2068.
+ Okay.
+ But is it current day or is it from like that?
+ No, I don't.
+ It's old.
+ It's olden days.
+ Oh, years ago.
+ Olden days.
+ But the ZX-Span Plus emulates that chip.
+ I think it actually has a chip in it.
+ And a number of emulators emulate the chip also.
+ So you can, I used SZ81.
+ I think 81 emulates that chip.
+ I'm not sure about ZSarix.
+ But the tracker software should work.
+ And all the other software should work on most of those emulators.
+ And if you have ZX-Span Plus.
+ Okay.
+ And for those who don't know what a tracker is.
+ The player software, I think the player software, if you can get the certain file that was done on a Spectrum, it'll play on the ZX-81.
+ Okay.
+ And Tim, what's a tracker?
+ So, basically, a tracker lets you do 8-bit music.
+ If you listen to the music on the 2068 or 8-bit Nintendo, it's all using an AY chip with three different channels.
+ And it's a way of doing that sort of music.
+ I think the best way is download the player software and just listen to the music or just maybe check on YouTube for, there's a guy named.
+ Mr. Beeper?
+ Yemers or something.
+ He does actually, I'm not sure what his, if he does.
+ Because I know there's a Dr. Beep that does, but he doesn't do music.
+ But there's one guy that does do music for the ZX-81 and the Spectrum, you know, has demos on his website.
+ It's all 8-bit sound like you get from a Nintendo or the 2068.
+ So, I actually know a little bit about this.
+ A tracker, a tracker, I think, originated on the Amiga.
+ And the analogy is like using a spreadsheet to make music because you have to punch in these, you know, numbers and letters instead of like what, you know, we're used to doing, you know, notes on a stave or the piano roll.
+ Is it to get the tracker name maybe from like a track, you know, like a track recorder?
+ No, no, it's, I think it's one of the original packages, one of the original programs was something called, it was called Pro Tracker.
+ Down Tracker.
+ Sound Tracker?
+ Something like that.
+ Yeah, Down Tracker on the Spectrum.
+ So, yeah, so on the Amiga, you know, you were loading samples and whatnot.
+ And as Tim has said, it's very, they're very popular with the chiptune community.
+ Yep.
+ And you can go find this kind of thing.
+ And I'm just going to put in a little plug for the intersection of two of my favorite things, Miles Davis and chiptunes.
+ So, back in, oh, God, I don't know what this is, probably 10 years ago at least, this guy commissioned a bunch of chiptune musicians to cover Miles Davis' Kind of Blue.
+ And it's called Kind of Bloop.
+ I'll put the link in the chat.
+ And it is actually a surprisingly good cover of Kind of Blue.
+ I mean, if you're familiar with the Miles Davis album and you go listen to the, you know, the chiptune.
+ I think you almost have posted that to the group because I think that's where I might have bumped into that before.
+ And there's also a really, really good compilation of Kraftwerk tunes, but there's not a lot of distance between Kraftwerk and it did.
+ That's true.
+ Yeah.
+ So.
+ Did Ada, did you have your hand up earlier?
+ I thought I saw your hand was up.
+ I think it was a thumb.
+ No.
+ Yeah, well, it was a thumbs up.
+ Yeah, that's true.
+ Looked like a hand to me.
+ Is he?
+ Still a hand.
+ Still a hand.
+ Well, yeah, you know, it's either thumbs up on it or all fingers are up on it.
+ All right.
+ Well, gentlemen, on that note, no pun intended.
+ If, if we have no further shouting at each other, we wish to do.
+ We'll call it an evening.
+ And I'll see you in three weeks.
+ Thank you, guys.
+ Yeah.
+ Thank you.
+ Oh, and cheers.
+ Good night. Evening, guys.
+ Here you go.

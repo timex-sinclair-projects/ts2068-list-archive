@@ -1,0 +1,5597 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:29.980
+ All right. It is Sunday, November 19th. And 40 years ago, this month, in theory, you could go into a store and buy a Timex Sinclair 2068. I don't know that they actually landed in stores in November, given some of the documentation we've seen about, about, you know,
+
+00:00:30.000 --> 00:00:58.000
+ the manufacturing process. But certainly, in theory, November 1983 was the month. And so we've got a couple things we can talk about. One of the things that we have been talking about a bunch is what a next, next, air quotes, 2068 might look like. And basically, you know,
+
+00:00:58.000 --> 00:01:07.240
+ you know, our goal here is to give Jeff a design spec. And then he'll come back a week later with a system.
+
+00:01:10.900 --> 00:01:19.940
+ The other thing that they want to talk about, I want to give folks the floor for is Ricardo,
+
+00:01:22.000 --> 00:01:32.480
+ Ricardo Calcagno, no, that's not him, is joining us today. He doesn't usually join us because he's got better things to do on the weekend than most of us.
+
+00:01:34.080 --> 00:01:34.900
+ But Ricardo,
+
+00:01:35.980 --> 00:01:51.280
+ more than a year ago,
+
+00:01:51.280 --> 00:02:07.040
+ Ricardo Calcagno, no, that's a great pie. And some other chips and inspired by a design that somebody had done for the ZX Spectrum. He decided that he was going to make it happen for the 2068.
+
+00:02:08.160 --> 00:02:21.600
+ And I think I think that's a good intro, Ricardo. Yeah, I'm going to spotlight you. And since we've talked about you, a bunch, your ears were probably burning on the weekends.
+
+00:02:23.200 --> 00:02:32.440
+ And we've talked about your project a bunch, but most folks have not heard it directly from you, you know, from the horse's mouth, as it were.
+
+00:02:32.440 --> 00:02:38.920
+ So tell us, tell us, tell us how you got started. What was your inspiration?
+
+00:02:40.240 --> 00:02:53.560
+ Okay, thank you, David, but you summarize it pretty, pretty much in a nutshell. This and the August meeting, I saw it recorded, says pretty much the story. But yeah,
+
+00:02:53.560 --> 00:03:16.280
+ as a small of us, the pandemics brought us a lot of time to develop our interests. And as we were confined, I dusted off my OTS 2068. I bought it online like 10, 15 years ago at that time.
+
+00:03:16.960 --> 00:03:31.840
+ And well, I tried to do some, some games and loading and I got so mad to see that there are no, no native storage solutions for for our load machine.
+
+00:03:32.720 --> 00:03:39.840
+ Alas, the ZX Spectrum with the Divide E or DivMNC or those kind of things.
+
+00:03:40.240 --> 00:03:54.080
+ Actually, I had a spectrum at the time and I had a Divide, which works amazingly. And so I say, why nobody ever developed something like that for our reload machine?
+
+00:03:54.080 --> 00:04:12.120
+ So I started digging around. I was, I had zero knowledge of electronics at that time with more than what is an IC and that kind of stuff, but absolutely no, no experience in, in circuits or whatever that is.
+
+00:04:12.520 --> 00:04:28.640
+ I came across the, the, the work of a guy named Joel Coleman or something like that in the Netherlands, which in the 2000s, he developed a, an interface for the spectrum directly connected to a PC.
+
+00:04:28.640 --> 00:04:38.360
+ And I said, and I said, if this work or worked for a spectrum, should work for a, for a modern environment as well.
+
+00:04:38.360 --> 00:04:56.700
+ I started digging with this. I started playing with this. I had to even install a, a virtual machine or with a PC XT and I emulated the, the, the, the serial, the interface to, in order to, or the parallel interface in order to get some things going.
+
+00:04:56.700 --> 00:05:02.680
+ And eventually I contacted, and eventually I contacted, I reached Johan and he was kind enough to point me to some directions.
+
+00:05:02.680 --> 00:05:15.200
+ I had, I started modifying his, his, uh, circuit and got to communicate eventually to the PC, but I saw the PC was, the PC was not a perfect solution.
+
+00:05:15.200 --> 00:05:26.200
+ At that time I, I was researching about the, the TSP, the, the Raspberry Pi Pico, which was kind of new in the market and had a very,
+
+00:05:26.200 --> 00:05:42.080
+ very appealing feature, which was, uh, the PIOs programmer input outputs, which eventually had, was started being used by many, many, uh, 8-bit enthusiasts to do some amazing things.
+
+00:05:42.080 --> 00:05:56.520
+ So I thought about replacing the, the, the, the, this, the parallel port in the PC with a PIO, program input output on the, on the, on the, on the Raspberry Pico.
+
+00:05:56.520 --> 00:05:58.800
+ So, and that worked, that worked, that worked very well.
+
+00:05:58.800 --> 00:06:09.120
+ So the next was to hijack the, the save and load routines, which, uh, Dr. Bip, which is the nickname of Johan, had done.
+
+00:06:09.520 --> 00:06:15.760
+ I translated those to the TS and it worked, it worked kind of good.
+
+00:06:15.760 --> 00:06:22.360
+ Uh, so I published my work on, uh, at that time on GitHub, I think.
+
+00:06:22.360 --> 00:06:36.360
+ Uh, and I had a post here about just exactly an hour and a year ago in November, I posted my interface, uh, and David reached me and then Gustavo also reached me.
+
+00:06:36.360 --> 00:06:50.120
+ Uh, and at that time also the team, Tim Horner, I was in, in touch with Jeff, like a couple of years before, and then he eventually rolled it onto the group too.
+
+00:06:50.120 --> 00:07:01.560
+ Uh, Gustavo told me about this wonderful, uh, TOS extensions or that he has done like 30 or 40 years ago.
+
+00:07:01.560 --> 00:07:08.600
+ Uh, and he thought they would come up really nicely with the Pico and that was pretty much it.
+
+00:07:08.600 --> 00:07:19.320
+ We started, uh, as suggestion, uh, uh, David, we started meeting on, on February, is that, or March this year.
+
+00:07:20.040 --> 00:07:30.640
+ And he was leading us all the way in the, in the timelines for developing the hardware and, and, and the software that the operating system with the features we needed.
+
+00:07:31.480 --> 00:07:35.440
+ And then our, our work started to grow.
+
+00:07:36.280 --> 00:07:47.320
+ Tim, who is not present today, but gave us a really good hand in, in polishing some of the rough edges of my design, which was very, very primitive.
+
+00:07:47.680 --> 00:07:51.840
+ Uh, Tim gave me some, some more features.
+
+00:07:52.480 --> 00:07:59.440
+ Then Jeff came along and stepping because Tim was kind of overwhelmed at work at those days.
+
+00:07:59.440 --> 00:08:08.800
+ And Jeff took it on him and develop either, even further modification and, and new features.
+
+00:08:09.400 --> 00:08:24.520
+ And then we came with a preliminary design, uh, which was, had a 512 K of SRAM, the same amount of flash memory, which holds, uh, well, different images.
+
+00:08:24.960 --> 00:08:27.920
+ But that was in a nutshell, the process, right?
+
+00:08:27.920 --> 00:08:37.480
+ So what started as an idea, like three years ago, um, I came with a somewhat mature design by November last year.
+
+00:08:38.280 --> 00:08:44.240
+ I published and then, well, the rest is a history that brings us to, to now.
+
+00:08:45.240 --> 00:08:46.560
+ I don't know how that sounds.
+
+00:08:47.760 --> 00:08:48.280
+ Yeah.
+
+00:08:48.280 --> 00:08:48.600
+ Yeah.
+
+00:08:48.600 --> 00:09:02.720
+ Um, well, and Ricardo, you, you know, you would email me, uh, about, I felt like about once every six months or say, to say, to say, you know, has anybody come up with a solution for this kind of problem?
+
+00:09:02.720 --> 00:09:04.720
+ And then I'm like, well, no, but here's some ideas.
+
+00:09:05.240 --> 00:09:05.640
+ Yeah.
+
+00:09:06.080 --> 00:09:06.520
+ Absolutely.
+
+00:09:06.920 --> 00:09:08.540
+ That was the first of my journey.
+
+00:09:08.680 --> 00:09:11.900
+ I said, I cannot believe, uh, actually I have to confess.
+
+00:09:12.020 --> 00:09:19.460
+ I was in the groups even before, I don't know, before you, while he was on group Yahoo, I was there.
+
+00:09:19.780 --> 00:09:28.020
+ I just, I kept reading the emails and stuff, but you know, this was one of those things you say you never have time to do.
+
+00:09:28.160 --> 00:09:39.540
+ And then when the pandemic, I had time, I started digging and I say, Hey, there's, there's gotta be some way of loading a damn game into this computer other than the Arduino or something like that.
+
+00:09:39.580 --> 00:09:45.580
+ So I reach you as the responsible for the group and say, you know, this, there's something, there's gotta be something.
+
+00:09:45.900 --> 00:09:48.820
+ And you say, well, there's gotta be kind of Arduino.
+
+00:09:49.080 --> 00:09:51.460
+ And you point me to, to that direction.
+
+00:09:51.460 --> 00:10:03.200
+ And, but yeah, that was exactly that I was actually, when I saw your introduction on August, I started digging and actually find the real image I sent you is like two years ago.
+
+00:10:03.340 --> 00:10:03.660
+ And yeah.
+
+00:10:03.960 --> 00:10:06.960
+ And when you say, no, all right, there's this and that.
+
+00:10:07.000 --> 00:10:09.660
+ And I start digging and digging and nothing comes up.
+
+00:10:09.740 --> 00:10:14.180
+ I go back to David again and David, are you sure I'm positive?
+
+00:10:14.180 --> 00:10:17.240
+ And you say, well, there's that.
+
+00:10:17.620 --> 00:10:21.680
+ And, and, and, and that was exactly, exactly the way it was.
+
+00:10:22.020 --> 00:10:22.160
+ Yeah.
+
+00:10:22.800 --> 00:10:23.060
+ Yeah.
+
+00:10:23.620 --> 00:10:27.120
+ But this all will, will be possible without the spare time.
+
+00:10:27.240 --> 00:10:33.580
+ You know, I had like 10 or eight, eight hours a day to work on this.
+
+00:10:33.780 --> 00:10:35.940
+ So plenty of things to learn.
+
+00:10:36.220 --> 00:10:40.300
+ I didn't know how to, to draw electronic circuits.
+
+00:10:40.300 --> 00:10:46.500
+ So I, I took a chance on ECEDA and I got my first design from there.
+
+00:10:46.640 --> 00:10:56.700
+ And I could manage to print the PCBs and have them, I, I hand mounted them and try, try and this design doesn't work.
+
+00:10:56.700 --> 00:11:01.300
+ Send back to, for manufacturing and all that during pandemic.
+
+00:11:01.500 --> 00:11:05.280
+ So it was a, a very good year for me.
+
+00:11:05.880 --> 00:11:09.080
+ The pandemic was awkward, but, but was very productive.
+
+00:11:09.240 --> 00:11:11.800
+ I learned things I never thought I could have.
+
+00:11:12.360 --> 00:11:20.620
+ And also I met, I met with this bunch of extraordinary people like Jeff and Gustavo and Tim and, and yourself.
+
+00:11:20.620 --> 00:11:23.300
+ I, I knew you, but not as close.
+
+00:11:23.300 --> 00:11:30.260
+ And they, it was, it was really a very fortunate accident, this pandemic, at least for me in that regard.
+
+00:11:32.300 --> 00:11:42.300
+ Well, and, and Ricardo, you and Gustavo are both in Argentina, Tim's in New Zealand and, you know, Jeff and I are in the upper Midwest.
+
+00:11:42.360 --> 00:11:45.460
+ I'm on the edge of, I'm on the edge of the Midwest, Jeff's in the real Midwest.
+
+00:11:47.400 --> 00:11:47.880
+ Yeah.
+
+00:11:48.300 --> 00:11:50.620
+ Go talk about globalization, right?
+
+00:11:50.960 --> 00:11:51.220
+ Right.
+
+00:11:51.640 --> 00:11:51.900
+ Right.
+
+00:11:52.120 --> 00:12:10.700
+ It's really, it's, it's, it's, it, I can avoid to get sentimental on this because I see myself, as you once told me, that, that teenager in, I, I, even, I live in a part of Argentina, which is somewhat rural, right?
+
+00:12:10.800 --> 00:12:11.760
+ It's not Buenos Aires.
+
+00:12:11.980 --> 00:12:13.020
+ It's not the big cities.
+
+00:12:13.020 --> 00:12:24.300
+ I live up north, and while mine is a rather large city, we are very far from, from all the bus in, in Argentina.
+
+00:12:24.920 --> 00:12:30.860
+ Mostly Buenos Aires had much bigger of a scene at that, at those times, the 80s.
+
+00:12:31.040 --> 00:12:33.880
+ Remember, of course, no, no communication media.
+
+00:12:33.880 --> 00:12:42.100
+ There were no magazines reaching Argentina, my, my city, no, no, only software in cassettes.
+
+00:12:42.800 --> 00:12:52.820
+ And, but, even then, I struggled, and I remember asking myself, how does this program in the cassette goes to the computer, right?
+
+00:12:52.900 --> 00:12:55.940
+ It's, it's kind of not insane to me, insane to me.
+
+00:12:55.940 --> 00:13:07.740
+ And, and all these years later, kind of, I closed my circle, my learning circle, and now, now I get it most of the time, and what's going on under the Google, or below it, yes.
+
+00:13:08.120 --> 00:13:24.120
+ And it's a pleasure to, to be working with enthusiasts and, and, and guys who really appreciate and really, this, this, all these kind of things takes us back to our years where we first interact with computers.
+
+00:13:24.120 --> 00:13:37.920
+ And for most of us, it even led to a, a work career and, and, and so much, and all started with this small little gray intrigue and mystery to me in those years.
+
+00:13:39.320 --> 00:13:54.020
+ And I don't want to say, you know, it's, it's ironic, but, you know, we, I, you know, we, we sort of heard rumors that, you know, Timex dumped a bunch of 2068.
+
+00:13:54.120 --> 00:14:00.100
+ In, you know, in Argentina, I mean, literally, that's what we heard dumped, you know, dumped a bunch of 2068s in Argentina.
+
+00:14:00.960 --> 00:14:11.480
+ And, you know, and so we had, that was, that was the sum total of, of our knowledge about, you know, the folks in Argentina in 2068s.
+
+00:14:11.480 --> 00:14:32.520
+ And, you know, even when I started doing, you know, my documentation and, and reading up and stuff, I just did not have any clue about, you know, how, you know, how you guys were using the computers, how robust the 2068 usage might've been then.
+
+00:14:33.320 --> 00:14:40.260
+ And, you know, we did, we developed our own, you know, we developed disk drives and stuff.
+
+00:14:40.380 --> 00:14:56.180
+ And if Willie would hear, were here, he would talk about the, you know, the John Oligar disk drive system, you know, and a small, hardcore group of folks in the U.S., you know, which are sort of kept going and going and going through,
+
+00:14:56.180 --> 00:15:01.360
+ like you said, like Yahoo groups, and then groups, excuse me, the groups.io list.
+
+00:15:03.800 --> 00:15:04.840
+ But, you know.
+
+00:15:05.260 --> 00:15:07.140
+ Well, well, David, I want to add something there.
+
+00:15:07.340 --> 00:15:07.520
+ Yeah.
+
+00:15:07.800 --> 00:15:12.720
+ I've been looking through some of the newsletters, as has Ryan, and they go for a long time.
+
+00:15:12.800 --> 00:15:19.800
+ I don't know if they go all the way up to, like, the internet time period, but, like, we were looking at some, I think that were from the 93, 94.
+
+00:15:20.140 --> 00:15:23.740
+ Like, they go for a long time, like, longer than I would have suspected.
+
+00:15:23.740 --> 00:15:30.000
+ So, I'm actually, I know we're not trying to concentrate on Ricardo's, like, what was going on down there, but what was going on down there?
+
+00:15:30.200 --> 00:15:36.220
+ Like, how long did you use your Timex 2068, and how many other people in your area were using it?
+
+00:15:37.140 --> 00:15:38.580
+ Yeah, well, thank you, Adam.
+
+00:15:38.680 --> 00:15:48.940
+ That's a very good question, but not so much for me, but as to Gustavo, he's a real expert in TS, in experience in Argentina, mainly twofold.
+
+00:15:49.120 --> 00:16:02.100
+ First, as I just mentioned, I live really, really far away from all the fuss and fuss about the TS with folks in Resistencia, where I live, my city.
+
+00:16:02.940 --> 00:16:25.660
+ We just had a bunch of guys that were on the, on technical schools and gave me a hand, and what we did was mostly folks and trying to figure out, for the very scarce information we had, how this machine worked and how to, mainly what we did was hacking some games and trying to move from spectrum.
+
+00:16:25.900 --> 00:16:33.800
+ And, hey, you know, I did this, and I placed top on the recorder when I say this, and I hit break, and that sort of things.
+
+00:16:33.980 --> 00:16:42.680
+ Pretty much, not much of that, because, again, this was a machine that was kind of dumped here with no main documentation.
+
+00:16:42.840 --> 00:16:49.780
+ But in, in, in, in, in Buenos Aires, there were guys much, much, much, much informed and with much resources in here.
+
+00:16:50.280 --> 00:16:55.920
+ And actually, Gustavo can tell you about the TS being marketed here in, in Buenos Aires.
+
+00:16:56.280 --> 00:16:57.840
+ Actually, I'm in Buenos Aires right now.
+
+00:16:58.320 --> 00:17:07.080
+ And, and there were guys much, much into that, guys that did even the, developed some circuits here for, for some stuff.
+
+00:17:07.080 --> 00:17:14.900
+ I cannot record right now what, but they did a whole bunch of, uh, games transforming.
+
+00:17:14.900 --> 00:17:21.540
+ And, and there were, there were many, many things going on at this time, uh, at that time for this machine.
+
+00:17:21.540 --> 00:17:31.960
+ But here in Buenos Aires, this might seem crazy, but again, in those days, a thousand kilometers, like 600 miles from everything, it was really, really hard.
+
+00:17:32.080 --> 00:17:41.660
+ Again, there were no, no magazines, no, there was very, very small, small base of, of people who you could ask in those days.
+
+00:17:41.660 --> 00:17:53.240
+ Even less people that would pay care, pay attention to a 16 year old that comes bussing and, and bothering the guys that are working and, oh, go away.
+
+00:17:53.340 --> 00:17:55.460
+ I don't know, whatever.
+
+00:17:55.800 --> 00:18:08.060
+ And that, that was my reality at 16 or 15 or whatever, but, but just to, to, just to, to summarize, I had the best memories of this machine.
+
+00:18:08.060 --> 00:18:09.760
+ This was my first machine.
+
+00:18:09.760 --> 00:18:10.540
+ I really loved.
+
+00:18:10.540 --> 00:18:20.100
+ I did amazing things with this and with a very little, uh, things I had at hand, but was a guy of my, a friend of mine.
+
+00:18:20.600 --> 00:18:27.760
+ Even designed, uh, like switching thing, or we were all trying to be DJs at those days.
+
+00:18:28.040 --> 00:18:37.120
+ And this guy managed to not burn the TS and also did a light sequencing something without, uh, whatever.
+
+00:18:37.120 --> 00:18:40.400
+ And, uh, and that guy was my Oracle.
+
+00:18:40.400 --> 00:18:43.720
+ And whenever I could, I asked some things to, to this guy.
+
+00:18:43.720 --> 00:18:49.360
+ Actually, I see him today in Resistencia and, and that was my main source of knowledge.
+
+00:18:49.360 --> 00:18:49.540
+ Right.
+
+00:18:49.540 --> 00:18:54.080
+ But Gustavo can tell you pretty much a whole lot of things that were going on.
+
+00:18:54.080 --> 00:19:01.660
+ This machine was in the scene at least until 88 or 89, Gustavo, is that correct?
+
+00:19:03.000 --> 00:19:04.000
+ Uh, yes.
+
+00:19:04.000 --> 00:19:11.860
+ Approximately, let me respond the, the, the, how many 2068 arrived to Argentina.
+
+00:19:12.040 --> 00:19:21.580
+ The, the count I wrote and I read on, on a newspaper, around 5,000 is the total.
+
+00:19:22.760 --> 00:19:32.480
+ But, uh, remember many, many computers arrive as a passenger when the people travel to U.S.
+
+00:19:32.480 --> 00:19:34.060
+ and buy directly on the store.
+
+00:19:34.180 --> 00:19:42.600
+ I don't have the idea how many of that, but there is a big, big, uh, market of the software
+
+00:19:42.600 --> 00:19:49.700
+ in cassettes and, and that's what really great in, in the, in the main cities in the Argentina.
+
+00:19:50.640 --> 00:19:58.140
+ Uh, remember after the, the first entry of the, of the Timex, then the second source for
+
+00:19:58.140 --> 00:20:00.180
+ the computer was, uh, Cerveni.
+
+00:20:00.900 --> 00:20:07.800
+ Cerveni, uh, resell the, the Timex Portugal machines here in Argentina.
+
+00:20:08.520 --> 00:20:15.960
+ And that was the second phase of the, of the computer, the, the Sinclair Basic in this country.
+
+00:20:16.560 --> 00:20:25.260
+ Uh, I don't know how many machines sell Cerveni in this case was the Spectrum compatible machines.
+
+00:20:25.380 --> 00:20:36.900
+ The, uh, 15,000 and, and Spectrum both model sells Cerveni here in those years.
+
+00:20:37.980 --> 00:20:45.960
+ So only, only like 5,000 2068s were sold or brought to Argentina officially?
+
+00:20:46.560 --> 00:20:47.440
+ Apparently, yes.
+
+00:20:47.440 --> 00:20:52.920
+ But I don't know how many for people that travel or, I don't know, another source.
+
+00:20:53.700 --> 00:21:04.280
+ Uh, actually I do have a, well, one thing to take into account is many, many computers were smuggled into the country, right?
+
+00:21:04.340 --> 00:21:06.020
+ That was what Gustavo was trying to say.
+
+00:21:06.360 --> 00:21:06.540
+ Yeah.
+
+00:21:06.620 --> 00:21:18.800
+ There were, because in those days in Argentina, it was, uh, very much, much more expensive to go to the regular channels than to go like smuggling things.
+
+00:21:19.160 --> 00:21:27.420
+ For instance, I, my own machine was smuggled from a nearby country because it was like one third of the coast.
+
+00:21:28.080 --> 00:21:34.720
+ And so, I don't know, I don't know, maybe we could have easily like 50% more of that.
+
+00:21:34.720 --> 00:21:42.620
+ But I, I think this should be like seven or 8,000 machines at that time because it, there were many, many, many machines.
+
+00:21:42.880 --> 00:21:56.680
+ In my, in my, in my city, um, the, there were, there were two machines at those days, the TI 994A, which was like three times the coast of the TS in Argentina.
+
+00:21:56.680 --> 00:22:04.640
+ And all, and then the TS and then a smuggled TS was a one third of the regular price, so to see.
+
+00:22:04.640 --> 00:22:14.380
+ See, uh, and so in, in my, in my city, it was the guys that were into this, uh, computer thing.
+
+00:22:14.860 --> 00:22:25.340
+ We were split like in halves, half of the guys had a TI and the other half was us who had a, a, a, a timex.
+
+00:22:25.540 --> 00:22:27.800
+ That was, there were no Commodores.
+
+00:22:28.060 --> 00:22:41.900
+ There were no, there were some micro digital as, as Gustavo said, which is a Brazilian, uh, firm that, that manufactured Spectrum clones and also Atari, um, sorry, Apple 2 clones.
+
+00:22:41.900 --> 00:22:45.520
+ But it was kind of later, like two years later.
+
+00:22:46.120 --> 00:22:55.120
+ Also at that time in 88 or 89, Commodores started manufacturing the computers here in Argentina too.
+
+00:22:55.480 --> 00:23:00.000
+ There were Commodore Dream, Dream, which was a brand here in Argentina.
+
+00:23:00.860 --> 00:23:02.160
+ Uh, but that's another story.
+
+00:23:02.300 --> 00:23:10.440
+ At that point, uh, the, the 8-bit, uh, world was almost kind of dead because, you know, they were busy and that, that stuff.
+
+00:23:11.900 --> 00:23:24.460
+ So, Ricardo, um, give us a, give us a brief rundown and also make sure you don't leave out the part about how I had to reprint the manual because of the new features.
+
+00:23:25.460 --> 00:23:27.060
+ Yeah, okay, okay.
+
+00:23:28.180 --> 00:23:41.740
+ So, uh, well, um, as, so far as it is now, the, the TS-Pico can, uh, load and save, uh, programs.
+
+00:23:41.740 --> 00:23:50.000
+ We call it S-L-VM, which is all save, load, verify, and merge operations are supported.
+
+00:23:50.920 --> 00:24:04.380
+ Uh, there is also support for some, uh, files and directory operations, which are there, basically, when you can see the, the, uh, listing.
+
+00:24:04.620 --> 00:24:11.620
+ Uh, you can also change the directory, of course, you can create a new directory, you can move to a different directory.
+
+00:24:11.620 --> 00:24:20.280
+ Um, also, you, we have commands to, um, change the mappings of the ROM.
+
+00:24:20.280 --> 00:24:37.440
+ So, um, the, the, the TS-Pico comes with 500k, both SRAM and dock and flash memory, which can be used to hold either ROM images or whole dock images.
+
+00:24:37.440 --> 00:24:49.820
+ So, in 512k, you can store eight 64k docks or 16 ROM memories or a combination of those two, right?
+
+00:24:50.280 --> 00:24:58.380
+ So, you can change from one, uh, one ROM set to another on the fly, right?
+
+00:24:58.380 --> 00:25:07.120
+ Most of, most of the time, uh, the, the change doesn't affect the TS, but in either case, you can just reset it and get the new setting.
+
+00:25:07.980 --> 00:25:12.040
+ You can also mount those cartridges, uh, on the fly, too.
+
+00:25:12.340 --> 00:25:15.980
+ You can start with no, no cartridge and mount it later.
+
+00:25:17.060 --> 00:25:24.740
+ Uh, but the main goal of the, of the TS-Pico was always, uh, to have an open architecture.
+
+00:25:24.740 --> 00:25:41.740
+ We have so much more in mind, we are expecting, so, actually, we are starting the, the work on the, uh, uh, uploading, sorry, updating the flash memory directly from the CD80.
+
+00:25:41.740 --> 00:25:54.040
+ So, you will have a pro, supposedly, if this works, you will have a program that will, uh, store a new ROM image in a test, in a predefined slot in the flash.
+
+00:25:54.040 --> 00:25:58.460
+ So, you can actually, uh, modify what's in the flash.
+
+00:25:58.860 --> 00:26:07.600
+ You can also load dynamically, uh, uh, ROM image and run it from the S-RAM, from the static RAM also.
+
+00:26:08.040 --> 00:26:12.580
+ There is support for user commands, right?
+
+00:26:12.940 --> 00:26:18.000
+ We can, actually, you will write your own commands on Python this time.
+
+00:26:18.560 --> 00:26:22.980
+ And you can call those commands from the TS and get the results back.
+
+00:26:22.980 --> 00:26:35.400
+ So, for instance, actually, there is a, an example I've worked, we are working with Gustavo, which is, uh, we still have to, to polish the back and forth from and to the TS.
+
+00:26:35.400 --> 00:26:51.080
+ But the idea, for instance, you send to the Pico, uh, unsorted variable, for instance, an array of unsorted values, and have it sorted by the Pico and back to the TS, sort of a coprocessor, for instance.
+
+00:26:51.080 --> 00:26:55.500
+ And these commands will be completely user-accessible.
+
+00:26:55.500 --> 00:27:01.180
+ So, the user will have, will be able to, to create these commands.
+
+00:27:01.180 --> 00:27:09.660
+ So, for instance, we will just provide the means to talk back to the, to the Pico and get the results.
+
+00:27:10.820 --> 00:27:21.180
+ Uh, also, we are planning to, uh, have some of the very good features of the Pico available to the TS.
+
+00:27:21.180 --> 00:27:41.860
+ Yes, for instance, the ADCs, you could read a, a value from the ADC, from the, from the, from the, from the Pico, Raspberry Pico, uh, ADC, uh, analog to digital converter and, and read it back and have all sorts of, of, of, of things to be done by the user.
+
+00:27:41.860 --> 00:27:51.860
+ So, uh, an example of this, for instance, is, uh, one question they asked me in, in, in Argentina is whether the Pico is going to have a Wi-Fi interface, for instance.
+
+00:27:52.860 --> 00:28:08.420
+ Uh, the, the answer is, it doesn't come with that at this point because we didn't want to delay the, the launch too much, but it's going to be kind of simple to add Wi-Fi for the user itself.
+
+00:28:08.420 --> 00:28:24.340
+ For instance, all he has to do is have the SD card available to the, to a different, for instance, you can use a Tinsy or whatever you want and have the Tinsy right on the, on the SD card.
+
+00:28:24.780 --> 00:28:25.380
+ And that's it.
+
+00:28:25.380 --> 00:28:27.140
+ The, the Pico will read it from there.
+
+00:28:27.220 --> 00:28:31.420
+ This is a small example of, of kind of an open architecture.
+
+00:28:31.420 --> 00:28:46.660
+ This is our goal for the people to, with, for interest to modify the hardware in, in any way they wish to add more components or what, whatever they will, they seem, they deem to be, uh, useful.
+
+00:28:47.260 --> 00:28:53.380
+ And also this is the, like, uh, starting from, uh, uh, uh, new features.
+
+00:28:53.380 --> 00:29:03.500
+ We were of course discussing some, some verse, some enhancement for this once it's settled and the people are comfortable using it.
+
+00:29:04.140 --> 00:29:12.020
+ And it's, again, as it's based in, in, in, in Python and, and it's an open architecture.
+
+00:29:12.300 --> 00:29:20.580
+ Our hope is that people will tell us what features can be added or even better to what the features themselves.
+
+00:29:21.260 --> 00:29:35.120
+ Again, we're, we're, we're planning to, to have the, the API open as much as possible for, for people to, to, to, again, uh, try to, to modify, to add comments, to add features for themselves.
+
+00:29:35.720 --> 00:29:37.200
+ And that, that's the main goal.
+
+00:29:41.600 --> 00:29:51.240
+ Um, Jeff, do you want to speak for, for yourself and Tim with, uh, about, I mean, we've, we've heard from you.
+
+00:29:51.260 --> 00:29:56.860
+ You, a fair bit, you know, along the way, in terms of demonstrating the hardware, you've been our, our hardware demo guy.
+
+00:29:58.560 --> 00:30:06.280
+ Um, but you, you also have, uh, suffered mightily, uh, at the, um, at the end of a soldering iron.
+
+00:30:08.760 --> 00:30:16.480
+ Well, um, I don't have much to say about, uh, the hardware design since essentially it's kind of a riff off of what Ricardo did.
+
+00:30:17.040 --> 00:30:26.940
+ Um, however, um, it, uh, it was designed to be expandable and to, um, allow people to build kits if they wish.
+
+00:30:27.140 --> 00:30:37.980
+ Uh, so I'm just basically going to turn it back over to you, David, since I guess people are going to be a lot more interested perhaps in getting a demo of what this thing can actually do.
+
+00:30:38.340 --> 00:30:38.840
+ Oh yeah, yeah.
+
+00:30:38.900 --> 00:30:39.580
+ That's a good point.
+
+00:30:39.580 --> 00:30:40.760
+ Uh, all right.
+
+00:30:41.300 --> 00:30:52.760
+ Sorry, if I can interrupt you, David, I do, I do have a question for, for Jeff, who, because I had a private question from, I'm sorry.
+
+00:30:52.840 --> 00:31:00.780
+ I don't know how to, should say who asked is, I don't know much of the protocol here, but again, yeah.
+
+00:31:01.000 --> 00:31:14.240
+ Uh, somebody asked me, uh, whether, um, let me see, I, I'm reading literally, I am hoping to transfer some program from my Larkin disk to your system.
+
+00:31:14.240 --> 00:31:38.420
+ And I say, um, that this is a better, a better question for Jeff, but I, as I understand Jeff has some prevention because this is also designed for people who has additional hardware and have it interact with it.
+
+00:31:39.420 --> 00:31:55.740
+ Yeah, the, the short answer, Ricardo is yes, it should work, but they have to ensure that the jumpers for, um, for the not B E are, are properly set, but there should not be anything that the Larkin card can do that would damage the TSP code.
+
+00:31:56.300 --> 00:31:56.860
+ Uh huh.
+
+00:31:56.920 --> 00:31:57.620
+ Or the computer.
+
+00:31:57.980 --> 00:31:58.780
+ Or the computer.
+
+00:31:59.360 --> 00:31:59.700
+ Either one.
+
+00:31:59.720 --> 00:31:59.860
+ Okay.
+
+00:31:59.880 --> 00:32:00.100
+ Okay.
+
+00:32:00.600 --> 00:32:02.280
+ Jeff, could you clear up what you said there?
+
+00:32:02.320 --> 00:32:06.160
+ I didn't quite say, you said the jumpers had to be not set to, or what was that?
+
+00:32:06.640 --> 00:32:15.500
+ There's, uh, the Larkin disk drive, uh, card uses a signal that's called not B E on the, on the Timex backplane.
+
+00:32:15.600 --> 00:32:27.820
+ And what it does, what that does is eventually it, it, uh, um, it, uh, in, or it, uh, makes all the, it turns off the memory in the 2068 ROM and RAM.
+
+00:32:28.240 --> 00:32:39.760
+ And so if you have two cards that are trying to do that, for instance, in the, the TSP code, uh, if you have two cards that are trying to pull that low at the same time, it, it'll cause the computer to crash.
+
+00:32:40.020 --> 00:32:52.720
+ We've implemented a method in our hardware so that, uh, if anyone else, if you will, upstream of us attempts to pull the B E line low, the TSP code will get off the bus.
+
+00:32:53.400 --> 00:33:00.120
+ And, uh, we're, um, it's implemented in such a way that, uh, that collision shouldn't happen.
+
+00:33:00.120 --> 00:33:05.060
+ And also it will not cause any damage to either the Timex or to any of the other cards.
+
+00:33:05.060 --> 00:33:06.060
+ If it does happen.
+
+00:33:07.620 --> 00:33:08.760
+ And pardon my.
+
+00:33:08.760 --> 00:33:22.420
+ Yes, the, the, the, the idea to avoid this conflict is, uh, all if that the peripherals support the bank switching system created by Timex, but, uh, I not see many, many peripherals that support that.
+
+00:33:22.980 --> 00:33:24.060
+ That is the problem.
+
+00:33:24.720 --> 00:33:32.620
+ All, all the peripherals normally use the B E signal in a more simplest, uh, version.
+
+00:33:32.620 --> 00:33:33.120
+ Okay.
+
+00:33:33.120 --> 00:33:36.120
+ Shots only put the signal and that's it.
+
+00:33:36.120 --> 00:33:41.960
+ And the real, you need a, a big, big logic to, to handle the signal in the real life.
+
+00:33:43.280 --> 00:33:43.840
+ Okay.
+
+00:33:43.980 --> 00:33:44.820
+ Similar case.
+
+00:33:44.820 --> 00:33:48.220
+ If you put two Larkin system in the same machine.
+
+00:33:49.000 --> 00:33:49.560
+ Okay.
+
+00:33:49.880 --> 00:33:54.600
+ In theory, you can plug, uh, any bank system in the Timex.
+
+00:33:55.200 --> 00:34:01.620
+ You can put one, two, three, or four runs banks, one and piggyback another.
+
+00:34:01.620 --> 00:34:14.580
+ And you add memory, but with the 2060 schema, not with the normal schema made by the, the manufacturer of the, of the peripheral in the 80s.
+
+00:34:17.380 --> 00:34:22.360
+ Um, so is that to say that the Larkin disk system leverages the B E signal?
+
+00:34:22.560 --> 00:34:22.720
+ Yeah.
+
+00:34:22.760 --> 00:34:23.720
+ Larkin does use B E.
+
+00:34:24.120 --> 00:34:24.420
+ Okay.
+
+00:34:24.720 --> 00:34:24.920
+ Yeah.
+
+00:34:25.280 --> 00:34:25.500
+ Yeah.
+
+00:34:25.540 --> 00:34:27.260
+ And so does, uh, Oligar.
+
+00:34:27.760 --> 00:34:32.280
+ With any logic, you need a more, more complex logic to handle the B E.
+
+00:34:32.660 --> 00:34:34.280
+ B E is not simple to handle.
+
+00:34:35.420 --> 00:34:35.860
+ Right.
+
+00:34:35.980 --> 00:34:51.680
+ And the, and the, the mechanism, as Jeff was saying that we've implemented is if something else asserts B E on the expansion bus, that these things are all plugged into, um, the PICO will, will get out of the way.
+
+00:34:51.680 --> 00:35:04.140
+ Another, um, thing that just occurred to me, Jeff, is if you pulled the jumper off of the card and put a switch on that jumper, uh, you could physically control B E.
+
+00:35:04.140 --> 00:35:14.560
+ So you could just like turn off the PICO while you're doing Larkin things and then turn on the PICO in order to save to the SD card.
+
+00:35:15.380 --> 00:35:32.620
+ For example, if you use the ARCO, uh, DIC system, the ARCO use the ROS chip select to, to map the operating system and works perfectly because when you disable the internal memory with the B E, the PICO disable also the, the DIC system.
+
+00:35:33.420 --> 00:35:35.360
+ But it's a problem with the Larkin.
+
+00:35:35.720 --> 00:35:39.860
+ It's not the, the problem with the, any, the system.
+
+00:35:40.800 --> 00:35:44.260
+ And to address your point, David, yeah, we could put a switch on there.
+
+00:35:44.260 --> 00:35:53.500
+ I decided to put jumpers on it because the use case with either an ARCO or a Larkin is, is not very common.
+
+00:35:53.500 --> 00:35:57.080
+ And the, you know, switch would cost a bit more.
+
+00:35:57.080 --> 00:36:02.480
+ I was thinking like a switch with, you know, those, all electronics used to sell this kind of thing.
+
+00:36:02.600 --> 00:36:09.600
+ A switch on a set of wires with a, the header that would plug in, of course, all electronics doesn't exist anymore.
+
+00:36:09.880 --> 00:36:12.920
+ So maybe, maybe James Cole will sell such a thing.
+
+00:36:14.840 --> 00:36:17.200
+ You're talking like a toggle switch.
+
+00:36:17.320 --> 00:36:20.580
+ I mean, yeah, just a little slide switch.
+
+00:36:20.920 --> 00:36:21.100
+ Yeah.
+
+00:36:21.340 --> 00:36:25.540
+ I thought, I thought, I thought the, maybe you had built in logic to handle that.
+
+00:36:25.600 --> 00:36:29.480
+ So it would look at the BE line upstream and say, oh, if I'm, somebody's trying to.
+
+00:36:30.000 --> 00:36:30.640
+ Oh, it does.
+
+00:36:30.920 --> 00:36:31.080
+ Yes.
+
+00:36:31.200 --> 00:36:31.720
+ Oh, it does.
+
+00:36:31.780 --> 00:36:31.960
+ Okay.
+
+00:36:31.980 --> 00:36:33.760
+ If you wanted to force it off, Carl.
+
+00:36:33.820 --> 00:36:34.140
+ Okay.
+
+00:36:34.340 --> 00:36:34.620
+ Okay.
+
+00:36:34.620 --> 00:36:37.960
+ And just like, you know, physically control it yourself.
+
+00:36:38.580 --> 00:36:51.560
+ There is, there's a jumper on there that is, you know, it's currently jumper, which looks at that and, you know, will determine, you know, whether to assert or not.
+
+00:36:52.200 --> 00:36:58.840
+ That's very interesting with the BE because, you know, like I said, that shuts off all the memory in the 2060s.
+
+00:36:58.840 --> 00:37:02.640
+ So whatever asserts that line has to basically take over, right?
+
+00:37:02.700 --> 00:37:04.860
+ So that maybe some people don't understand that.
+
+00:37:05.060 --> 00:37:07.560
+ So bank enable, which is what we're talking about here.
+
+00:37:07.620 --> 00:37:07.760
+ Yeah.
+
+00:37:07.760 --> 00:37:20.460
+ That totally shuts the ROM, the RAM, you know, that's, I, you know, obviously it was intended for Timex to use that at some point in time, you know, for their, you know, bank switching.
+
+00:37:21.520 --> 00:37:24.480
+ But that never, right, never happened.
+
+00:37:24.980 --> 00:37:25.320
+ Right.
+
+00:37:25.320 --> 00:37:30.860
+ So here we have people that are taking advantage of that in their own ways, which is kind of neat.
+
+00:37:31.700 --> 00:37:31.800
+ Yeah.
+
+00:37:32.380 --> 00:37:32.520
+ Yeah.
+
+00:37:34.360 --> 00:37:37.180
+ It's nice that Timex is forward looking like that.
+
+00:37:37.780 --> 00:37:38.160
+ Mm-hmm.
+
+00:37:39.460 --> 00:37:45.200
+ For example, in my case, I use the FDD3 system created in Portugal.
+
+00:37:46.020 --> 00:37:51.400
+ And the FDD3 also used the BE to disable the internal memory.
+
+00:37:52.200 --> 00:37:58.640
+ And I put there the ARCO controller plus the FDD3 and works perfectly.
+
+00:37:58.820 --> 00:38:06.820
+ Because when the FDD3 gained the machine to put the operating system, disable the ARCO.
+
+00:38:07.120 --> 00:38:15.240
+ Because when assert the BE signal, the ARCO disappeared because it's put in the dock.
+
+00:38:16.160 --> 00:38:16.780
+ It's very simple.
+
+00:38:16.980 --> 00:38:21.040
+ The problem is the LARCN does not arm up it into the dock.
+
+00:38:22.300 --> 00:38:29.080
+ Well, you know, and a question that comes to my mind is, you know, if you assert BE, you're taking the video memory away.
+
+00:38:29.960 --> 00:38:30.860
+ No, it actually does not.
+
+00:38:31.260 --> 00:38:32.940
+ Oh, it doesn't disable the video memory.
+
+00:38:33.020 --> 00:38:33.340
+ No.
+
+00:38:33.560 --> 00:38:36.400
+ So the SCLD continues to talk to the video memory.
+
+00:38:36.900 --> 00:38:37.220
+ Right.
+
+00:38:37.400 --> 00:38:38.540
+ It's on its own.
+
+00:38:38.820 --> 00:38:39.200
+ Right.
+
+00:38:39.440 --> 00:38:40.640
+ That's on the other side of the SCLD.
+
+00:38:41.260 --> 00:38:41.400
+ Yeah.
+
+00:38:41.440 --> 00:38:41.660
+ Right.
+
+00:38:42.160 --> 00:38:44.640
+ Carl, your point is a little more subtle.
+
+00:38:44.640 --> 00:38:52.400
+ If you assert BE, the processor can't access the video memory, but the SCLD happily outputs a video.
+
+00:38:52.400 --> 00:38:52.640
+ Okay.
+
+00:38:53.060 --> 00:38:53.320
+ Yeah.
+
+00:38:53.820 --> 00:38:54.160
+ Yeah.
+
+00:38:54.160 --> 00:38:58.920
+ Because I know it's connected directly to the video memory, obviously, because it needs to read it.
+
+00:38:59.820 --> 00:39:00.060
+ Okay.
+
+00:39:00.060 --> 00:39:00.540
+ I see.
+
+00:39:01.080 --> 00:39:05.100
+ You have a local bus in the video memory and the SCLD.
+
+00:39:05.640 --> 00:39:06.240
+ Right.
+
+00:39:06.640 --> 00:39:06.840
+ Yeah.
+
+00:39:06.840 --> 00:39:11.820
+ When you disable the memory, disable for the CAD and also the peripheral.
+
+00:39:11.820 --> 00:39:18.340
+ But the SCLD has a priority to gain access to the video memory.
+
+00:39:19.060 --> 00:39:20.620
+ You never lost the video.
+
+00:39:20.900 --> 00:39:31.060
+ In the same way, when you access to the cartridge on the same address that the screen, you can gain access to the cartridge in the same area.
+
+00:39:31.700 --> 00:39:35.740
+ And you not write the data into the screen.
+
+00:39:36.120 --> 00:39:36.960
+ You not have a barcode.
+
+00:39:37.640 --> 00:39:37.900
+ Right.
+
+00:39:38.200 --> 00:39:38.460
+ Right.
+
+00:39:38.460 --> 00:39:40.880
+ Well, I guess that never really occurred to me.
+
+00:39:40.980 --> 00:39:46.380
+ But, yeah, that's – I do know the SCLD, obviously, is connected directly because it has all the refresh circuitry.
+
+00:39:46.620 --> 00:39:52.020
+ And because, you know, we kind of mentioned that on the list here, talking about the 1500 SCLD, right?
+
+00:39:52.100 --> 00:39:55.020
+ Because they went to dynamic RAM in that one as well.
+
+00:39:55.420 --> 00:40:02.120
+ So, I'm sure they leveraged what they were doing with the 2068 in the 1500 design.
+
+00:40:02.640 --> 00:40:03.360
+ I mean, why not?
+
+00:40:03.440 --> 00:40:04.820
+ It's basically the same thing.
+
+00:40:04.820 --> 00:40:08.620
+ And it's connected directly as well.
+
+00:40:08.820 --> 00:40:19.240
+ So, that's kind of how the RAM RM line – I don't know what RM means in that case, but – or maybe it's relocate memory.
+
+00:40:19.340 --> 00:40:19.940
+ I don't know.
+
+00:40:19.940 --> 00:40:26.740
+ It moves the built-in RAM up to the 8000 to, you know, BFFF range.
+
+00:40:27.340 --> 00:40:34.500
+ So, when you plug in a RAM pack, you know, the RAM pack 16K actually moves back, you know,
+
+00:40:34.540 --> 00:40:40.140
+ it takes over the normal place that the built-in memory on the 1500 would reside.
+
+00:40:40.740 --> 00:40:45.220
+ So, that's just, you know, that kind of design – hardware design there is interesting
+
+00:40:45.220 --> 00:40:51.440
+ because in the 1000 architecture, you can't really run machine code up that high
+
+00:40:51.440 --> 00:40:57.520
+ because the way, you know, on the 1000, it uses the CPU to generate the video.
+
+00:40:57.800 --> 00:41:01.540
+ It needs a certain memory space that it's looking at, right, for that.
+
+00:41:01.720 --> 00:41:02.640
+ So, anyway.
+
+00:41:03.400 --> 00:41:03.880
+ Interesting.
+
+00:41:04.340 --> 00:41:04.540
+ Cool.
+
+00:41:05.080 --> 00:41:05.240
+ Yeah.
+
+00:41:05.980 --> 00:41:11.820
+ So, here's the extra – shoot, how do I spot like?
+
+00:41:11.840 --> 00:41:12.180
+ There we go.
+
+00:41:13.660 --> 00:41:15.440
+ Here's what you see when you turn the thing on.
+
+00:41:15.880 --> 00:41:20.960
+ Actually, what you see when you turn the thing on is there's a delay of, what is it,
+
+00:41:21.020 --> 00:41:29.240
+ two-ish seconds because it takes – the 2068 boots faster than the Pico.
+
+00:41:29.840 --> 00:41:36.160
+ So, what happens is the Pico holds reset down until it finishes booting,
+
+00:41:36.380 --> 00:41:41.760
+ and then you get this display, the copyright messages with the new message.
+
+00:41:42.580 --> 00:41:47.460
+ And I will just – I'll make a typo first.
+
+00:41:51.580 --> 00:42:00.520
+ So, what Gustavo did in terms of, you know, how this thing talks to the Pico chip
+
+00:42:00.520 --> 00:42:09.800
+ is he leveraged the existing save and load commands and built a little command set within there.
+
+00:42:10.480 --> 00:42:16.020
+ So, everything is – everything that is a Pico command is prefixed by this TPI colon.
+
+00:42:17.020 --> 00:42:23.660
+ And so, what this is going to do is tell us what files are on the SD card.
+
+00:42:25.120 --> 00:42:29.140
+ And you can see that there's four TAP files.
+
+00:42:30.280 --> 00:42:34.940
+ And, you know, as with all things computers, array counting starts at zero.
+
+00:42:37.200 --> 00:42:39.020
+ There's two subdirectories.
+
+00:42:39.880 --> 00:42:42.760
+ I've not actually – oh, yeah, I did put things in these subdirectories,
+
+00:42:42.860 --> 00:42:44.180
+ but we'll worry about that later.
+
+00:42:44.960 --> 00:42:55.960
+ So, this – you have to imagine this as a very sophisticated cassette player, okay?
+
+00:42:56.380 --> 00:43:03.100
+ So, the very first thing that you have to do is mount the TAP file that you want to actually run.
+
+00:43:03.620 --> 00:43:11.700
+ So, in this case, I'm going to tell it that I want – I hope I can spell this right –
+
+00:43:11.700 --> 00:43:21.040
+ OK, cool.
+
+00:43:21.500 --> 00:43:27.220
+ And it's, you know, this zero OK tells you that it has mounted the file.
+
+00:43:27.740 --> 00:43:30.840
+ And if I press return, you'll see that there's nothing in memory yet.
+
+00:43:31.840 --> 00:43:43.380
+ And at this point, you can use the regular load, save, verify, merge commands to actually load whatever's in that TAP file.
+
+00:43:44.580 --> 00:43:46.840
+ But what I'm going to do first –
+
+00:43:46.840 --> 00:43:54.580
+ Before you do that, David, is there a way to, from right here, know what's in the mounted?
+
+00:43:55.960 --> 00:44:00.500
+ You know, is there a command to type here that tells you, hey, this is mounted, so you know.
+
+00:44:00.660 --> 00:44:03.420
+ Say you walked away and you're like, you know, we're all getting older.
+
+00:44:04.000 --> 00:44:08.160
+ But, you know, sometimes I'll walk into the other room and I can't even remember why I walked in there.
+
+00:44:08.340 --> 00:44:11.740
+ I'll come back and I'll be like, well, shit, what did I mount?
+
+00:44:11.880 --> 00:44:12.720
+ What state am I in?
+
+00:44:12.800 --> 00:44:15.300
+ That's a very – see, Carl, see, that's awesome, OK?
+
+00:44:15.400 --> 00:44:18.400
+ Because, no, I don't know that we thought of that.
+
+00:44:18.480 --> 00:44:20.080
+ Did we think of that, Ricardo?
+
+00:44:20.260 --> 00:44:23.460
+ Is that a thing that – we don't have a way of reporting that right now.
+
+00:44:25.460 --> 00:44:45.260
+ Actually, David, if you will turn verbose on, verbose true, this is not – sorry, this is a sideline, but in the configuration file, if you put verbose true, it will show the message.
+
+00:44:45.260 --> 00:44:54.360
+ It doesn't show the – it just shows OK, but in the verbose message, it shows whether the file was mounted correctly or not.
+
+00:44:55.260 --> 00:44:57.100
+ On the 2016?
+
+00:44:57.100 --> 00:45:00.960
+ On the – no, it's on the config file, config.ini.
+
+00:45:01.380 --> 00:45:03.220
+ Right, but I'm not connected with a USB.
+
+00:45:03.220 --> 00:45:06.440
+ No, no, no, you cannot change it in there.
+
+00:45:06.740 --> 00:45:06.840
+ Right.
+
+00:45:08.060 --> 00:45:19.740
+ But anyway, you can create, for example, an output when you enter the mounting command that the command response message, OK, mounting, blah, blah, blah.
+
+00:45:20.120 --> 00:45:21.340
+ That could be possible.
+
+00:45:21.540 --> 00:45:22.720
+ The system can support that.
+
+00:45:23.220 --> 00:45:25.500
+ You can get a feedback for each command.
+
+00:45:26.500 --> 00:45:27.520
+ And you know what, Carl?
+
+00:45:27.640 --> 00:45:39.300
+ You could probably use the command that I just used, the tap der command, to do this, because it'll tell you if you don't have – if you don't have a file mounted.
+
+00:45:40.060 --> 00:45:54.940
+ The other thing, kind of just because I'm looking at your directory, I don't know that you have Evie's byteback or whatever the heck she calls it.
+
+00:45:55.060 --> 00:45:55.920
+ I can't even remember now.
+
+00:45:56.100 --> 00:45:56.380
+ Backbit.
+
+00:45:56.580 --> 00:45:57.140
+ No, the Backbit.
+
+00:45:57.340 --> 00:45:57.660
+ Backbit.
+
+00:45:57.840 --> 00:46:01.360
+ Yeah, because her menu system, I think you can cursor around in, right?
+
+00:46:01.460 --> 00:46:02.220
+ Isn't that right, Adam?
+
+00:46:02.780 --> 00:46:04.020
+ Because you can move to the –
+
+00:46:04.020 --> 00:46:04.500
+ Yeah, you can do that.
+
+00:46:04.880 --> 00:46:12.460
+ Yeah, you can cursor around in the – but anyway, I mean, that's just maybe for the future, but it's just that way you can pick a file to load, perhaps.
+
+00:46:13.120 --> 00:46:15.640
+ Maybe I'm not really getting this, but anyway, go ahead.
+
+00:46:15.920 --> 00:46:27.680
+ No, no, you're absolutely correct, Carl, because that's the beauty of this is that, you know, of it being an open source, you know, system is that if you're a person that wants that, you know, you can write that.
+
+00:46:28.120 --> 00:46:31.700
+ And have it do the, you know, do all the things like that.
+
+00:46:34.280 --> 00:46:44.080
+ For me, I prefer, you know, the cryptic command line and not knowing what I'm looking at and, you know, is there anything actually there, right?
+
+00:46:44.500 --> 00:46:47.140
+ Yeah, this gives it a classic DOS feel, you think.
+
+00:46:47.200 --> 00:46:48.900
+ There you go, the classic DOS feel.
+
+00:46:49.020 --> 00:47:05.820
+ And I'm not surprised by this because this file is – so that first row there, that first block should be a header file, and a header file should only be 19 bytes.
+
+00:47:06.140 --> 00:47:10.260
+ But you can see that this one's 54, and I've not even tried to test this.
+
+00:47:10.260 --> 00:47:19.560
+ So I will – I will, off the top of my head, try to remember that it is a save.
+
+00:47:19.580 --> 00:47:19.820
+ Correct.
+
+00:47:20.120 --> 00:47:20.800
+ That's correct.
+
+00:47:21.140 --> 00:47:21.720
+ Thank you.
+
+00:47:23.440 --> 00:47:35.420
+ Now, it's – now, you probably had to reboot it because it's now pointing – the because send, what it thinks is the header, and it's waiting for sending you the rest.
+
+00:47:35.420 --> 00:47:37.040
+ It's waiting for the computer to –
+
+00:47:37.040 --> 00:47:40.120
+ Sorry, you have to –
+
+00:47:40.120 --> 00:47:43.900
+ So I think exactly the right file to bollocks up the demo.
+
+00:47:44.040 --> 00:47:44.400
+ That's cool.
+
+00:47:45.840 --> 00:47:48.920
+ Is there a reset switch on the Pico?
+
+00:47:49.040 --> 00:47:49.280
+ Yeah.
+
+00:47:49.520 --> 00:47:50.000
+ Yes.
+
+00:47:51.100 --> 00:47:54.140
+ And there's also one of these.
+
+00:47:55.920 --> 00:47:56.680
+ And –
+
+00:47:56.680 --> 00:47:59.420
+ Biggate did exactly the same thing, so –
+
+00:47:59.420 --> 00:48:04.960
+ No, the Pico's still taking a dirt nap.
+
+00:48:05.500 --> 00:48:05.780
+ Yes.
+
+00:48:06.620 --> 00:48:09.520
+ The reset switch, in this case, is going to be –
+
+00:48:09.520 --> 00:48:11.800
+ Yeah, you have to reboot the whole system.
+
+00:48:12.360 --> 00:48:15.680
+ It's interesting that you guys chose colors for the –
+
+00:48:15.680 --> 00:48:18.360
+ Oh, no, that's my converter.
+
+00:48:19.240 --> 00:48:20.020
+ Oh, okay.
+
+00:48:20.220 --> 00:48:20.380
+ Yeah.
+
+00:48:20.580 --> 00:48:34.060
+ So Jeff designed a board that uses FPGA to output VGA, which I'm feeding to a VGA to HDMI converter,
+
+00:48:34.280 --> 00:48:39.680
+ which then feeds to an HDMI to USB converter, and onto my screen.
+
+00:48:40.780 --> 00:48:41.420
+ Sounds simple.
+
+00:48:42.380 --> 00:48:43.040
+ So simple.
+
+00:48:43.660 --> 00:48:46.820
+ Pico – the Pico doesn't have the HDMI output, right?
+
+00:48:46.900 --> 00:48:50.360
+ That's only on the – on like the bigger –
+
+00:48:50.360 --> 00:48:51.340
+ Right.
+
+00:48:53.300 --> 00:48:54.260
+ Yes, you're correct.
+
+00:48:54.640 --> 00:48:58.260
+ It does not have by its own.
+
+00:48:59.340 --> 00:49:02.400
+ I'm pretty sure that this one will work because this is a basic file.
+
+00:49:05.100 --> 00:49:13.700
+ So maybe at some time – at some point, maybe this could be ported over to maybe the Pi Zero, right, which does have HDMI out.
+
+00:49:13.700 --> 00:49:18.380
+ And I know that's what they use in the Spectrum Next, right, to get an HDMI output.
+
+00:49:18.580 --> 00:49:22.260
+ That way they don't have to deal with all the licensing issues, right?
+
+00:49:23.800 --> 00:49:26.700
+ So what they do is – oh, the Pi Zero.
+
+00:49:27.400 --> 00:49:27.640
+ Yeah.
+
+00:49:27.940 --> 00:49:29.200
+ I guess it has a –
+
+00:49:29.200 --> 00:49:31.700
+ It's got an HDMI – a mini.
+
+00:49:31.900 --> 00:49:33.720
+ It's a – you know, or a micro, whatever.
+
+00:49:33.900 --> 00:49:35.080
+ It's a mini HDMI output.
+
+00:49:35.540 --> 00:49:41.520
+ Because I know in my Spectrum Next, I put that in there, and you get an – that's how you get an HDMI video out of it.
+
+00:49:42.300 --> 00:49:44.900
+ Because it has all the HDMI stuff in it.
+
+00:49:44.900 --> 00:49:50.760
+ So you don't have to worry about paying somebody, you know, the HDMI consortium to get a license and all that crap.
+
+00:49:51.660 --> 00:49:54.220
+ But anyway, that's – that's just –
+
+00:49:54.220 --> 00:49:56.880
+ Actually, the – sorry.
+
+00:49:57.240 --> 00:50:06.060
+ Jeff is working on a – on a video solution, I guess, that is – is addressing exactly those – those features, if I'm correct.
+
+00:50:06.780 --> 00:50:07.780
+ Yeah, Jeff.
+
+00:50:09.380 --> 00:50:09.820
+ Yeah.
+
+00:50:10.940 --> 00:50:12.600
+ And Jeff will have that ready next week.
+
+00:50:15.820 --> 00:50:16.740
+ It's going to have an –
+
+00:50:16.740 --> 00:50:24.600
+ Well, you know, I'm just – I'm just kind of thinking ahead a little bit of, you know, how we can get an HDMI out directly so we don't have to start using all these converters.
+
+00:50:26.400 --> 00:50:27.680
+ Well, I'd like to see it load a tape.
+
+00:50:27.960 --> 00:50:29.080
+ Let's get that far.
+
+00:50:29.860 --> 00:50:31.860
+ Did you calculate the power load yet?
+
+00:50:33.980 --> 00:50:35.060
+ The converters?
+
+00:50:37.180 --> 00:50:37.960
+ There we go.
+
+00:50:37.960 --> 00:50:41.280
+ Oh, I wonder what I did wrong with the QED file then.
+
+00:50:41.640 --> 00:50:42.340
+ I'll have to look at that.
+
+00:50:42.540 --> 00:50:42.680
+ Okay.
+
+00:50:42.900 --> 00:50:44.760
+ Well, you're not sharing your screen.
+
+00:50:44.760 --> 00:50:45.440
+ No, I'm just going to check it.
+
+00:50:45.500 --> 00:50:45.680
+ Okay.
+
+00:50:48.880 --> 00:50:51.460
+ Hang on, I've got to stop my – I've got to stop my background.
+
+00:50:52.180 --> 00:50:52.860
+ It's nonsense.
+
+00:50:53.260 --> 00:50:53.460
+ Okay.
+
+00:50:56.260 --> 00:51:00.340
+ Let me close this first.
+
+00:51:02.260 --> 00:51:03.680
+ You may want to highlight yourself again.
+
+00:51:04.460 --> 00:51:05.400
+ Oh, thank you.
+
+00:51:09.480 --> 00:51:10.160
+ There we go.
+
+00:51:10.360 --> 00:51:10.640
+ Okay.
+
+00:51:11.580 --> 00:51:11.940
+ All right.
+
+00:51:12.940 --> 00:51:20.180
+ So, this is the SD card that I've been using for all of my tests.
+
+00:51:20.600 --> 00:51:32.460
+ And actually, this is a good example because if there are more than 20-ish files in the directory, you'll get this little prompt here.
+
+00:51:32.720 --> 00:51:34.700
+ And if you press N, it will stop.
+
+00:51:34.760 --> 00:51:35.500
+ It will not go on.
+
+00:51:35.560 --> 00:51:38.460
+ But if you press something else, it'll just keep scrolling.
+
+00:51:39.080 --> 00:51:43.780
+ And then at the very end of the list, you do have to say that you want to end that.
+
+00:51:44.520 --> 00:51:44.780
+ Okay.
+
+00:51:45.320 --> 00:51:53.760
+ So, I am going to load this program, SpaceWar, that Mark Fisher wrote.
+
+00:51:55.040 --> 00:52:02.340
+ And Mark Fisher was active in the Capital Area Timex Sinclair user group.
+
+00:52:03.200 --> 00:52:03.380
+ All right.
+
+00:52:03.440 --> 00:52:06.220
+ So, the 0 OK tells me that it loaded OK.
+
+00:52:06.960 --> 00:52:14.400
+ And then if I do this, and if I just press Enter, there's that listing.
+
+00:52:15.240 --> 00:52:18.940
+ And I don't have joysticks plugged in.
+
+00:52:19.180 --> 00:52:25.060
+ It's going to try to do something that involves joysticks and shooting and whatever.
+
+00:52:29.800 --> 00:52:34.300
+ At this point, this is where my demo stops because of no joysticks.
+
+00:52:37.240 --> 00:52:40.620
+ But we have Star Trek as well, which doesn't involve joysticks.
+
+00:52:44.000 --> 00:52:44.480
+ Shift.
+
+00:52:44.700 --> 00:52:45.160
+ There we go.
+
+00:52:45.160 --> 00:52:50.940
+ And list the list.
+
+00:52:51.380 --> 00:52:52.400
+ I don't have my keys labeled.
+
+00:52:55.180 --> 00:52:55.460
+ Nope.
+
+00:52:56.180 --> 00:52:56.560
+ Stop.
+
+00:53:01.220 --> 00:53:02.560
+ I think.
+
+00:53:04.140 --> 00:53:04.820
+ Yeah.
+
+00:53:05.060 --> 00:53:05.320
+ Okay.
+
+00:53:05.680 --> 00:53:11.260
+ That's, you know, as the Timex does, it uses the last color that you had.
+
+00:53:14.420 --> 00:53:14.820
+ Musician.
+
+00:53:14.820 --> 00:53:16.160
+ I think Musician is...
+
+00:53:16.160 --> 00:53:22.280
+ Can I ask you a question about that Tomahawk program that you tried to load?
+
+00:53:22.280 --> 00:53:22.560
+ Yeah.
+
+00:53:23.340 --> 00:53:25.160
+ So, I understand why it didn't load.
+
+00:53:25.260 --> 00:53:27.980
+ But let's say you'd known the name of the program that was...
+
+00:53:27.980 --> 00:53:29.980
+ Like, let's say the program was called Tomahawk.
+
+00:53:30.040 --> 00:53:30.780
+ I don't know if it is.
+
+00:53:31.120 --> 00:53:34.720
+ But if you called it Tomahawk, like, would it have loaded it properly?
+
+00:53:34.840 --> 00:53:37.620
+ Or it just, you can't load that program for some reason because of the header?
+
+00:53:37.620 --> 00:53:44.060
+ I think it, well, it's a converted from Spectrum program.
+
+00:53:44.060 --> 00:53:55.220
+ So, I think that it has something magic going on.
+
+00:53:55.220 --> 00:54:04.780
+ I believe that non-standard header tells us it's...
+
+00:54:04.780 --> 00:54:08.920
+ We should look at it, what kind of program it is.
+
+00:54:09.260 --> 00:54:12.580
+ Maybe it has a special loader or something like that.
+
+00:54:12.580 --> 00:54:27.620
+ Because, again, we just focus on the standard TAP files, which are files that, you know, are like the standard 19 bytes of headers and then the rest.
+
+00:54:28.040 --> 00:54:32.360
+ And this, as David pointed out, has 53 bytes.
+
+00:54:32.580 --> 00:54:37.180
+ So, it's clearly a non-standard header and a non-standard TAP.
+
+00:54:38.120 --> 00:54:38.760
+ So...
+
+00:54:38.760 --> 00:54:41.580
+ Is there a way to choose the second?
+
+00:54:41.880 --> 00:54:42.880
+ Like the 01?
+
+00:54:43.420 --> 00:54:44.220
+ Yeah, of course.
+
+00:54:45.120 --> 00:54:45.600
+ Okay.
+
+00:54:46.340 --> 00:54:51.900
+ But, again, maybe you won't have the header for that, right?
+
+00:54:51.900 --> 00:55:00.740
+ You saw on David's listing on the TAP tier that had kind of a header, which was...
+
+00:55:00.740 --> 00:55:02.940
+ Yeah, it had the 00 and it had the 01.
+
+00:55:03.620 --> 00:55:09.340
+ But, yes, the DS loading routine won't know how to deal with the block, right?
+
+00:55:09.920 --> 00:55:11.700
+ So, it doesn't know what it is.
+
+00:55:11.800 --> 00:55:18.080
+ It still looks for 19 byte header and it's not going to find it in that TAP file.
+
+00:55:18.740 --> 00:55:18.860
+ Yeah.
+
+00:55:19.600 --> 00:55:20.380
+ Of course.
+
+00:55:21.420 --> 00:55:30.560
+ Remember that the image, if you have the image of the game or the program inside the TAP, you can load it.
+
+00:55:30.860 --> 00:55:40.420
+ The problem is when the image is not on the TAP file and then you need a special routine to load.
+
+00:55:41.320 --> 00:55:45.060
+ If you use the standard routines inside the ROM, it works.
+
+00:55:45.520 --> 00:55:51.160
+ But if you have a proprietary routine, you need to rewrite the routine and adapt to the Pico.
+
+00:55:51.160 --> 00:55:51.500
+ Of course.
+
+00:55:51.500 --> 00:55:55.540
+ If you use the standard system, it works.
+
+00:55:55.680 --> 00:56:00.700
+ If you use any out of the standard, maybe it does not work.
+
+00:56:01.460 --> 00:56:02.560
+ That is the answer.
+
+00:56:03.920 --> 00:56:12.580
+ Yeah, and to Ricardo and Gustavo's point, you know, we've tested this with standard TAP files and not...
+
+00:56:12.580 --> 00:56:13.060
+ We haven't...
+
+00:56:13.060 --> 00:56:26.140
+ And also, David, you can show if you use the TPI column tape and see that it's in parallel, the tape system plus the...
+
+00:56:26.140 --> 00:56:34.280
+ I could if I had a TAP player hooked up to my 2068, but I don't.
+
+00:56:34.280 --> 00:56:39.280
+ But Gustavo's point is valid.
+
+00:56:39.280 --> 00:56:47.460
+ So when you turn this on, by default, it will take over the load, save, verify, merge commands.
+
+00:56:47.700 --> 00:56:54.940
+ But you can issue a command that says, in essence, I want to use the cassette drive, right?
+
+00:56:55.220 --> 00:57:03.100
+ And so you then do a load and it will wait until you actually give it an audio signal, you know, through the cassette ports.
+
+00:57:03.560 --> 00:57:17.900
+ So you can, in theory, if you have some, you know, extremely valuable data hidden away on a cassette somewhere, you know, you can finally preserve this through this means.
+
+00:57:19.560 --> 00:57:25.280
+ Yes, you can load the program into the memory and then save to the Pico.
+
+00:57:26.060 --> 00:57:26.800
+ It's very simple.
+
+00:57:27.160 --> 00:57:35.840
+ You switch the input output to the tape, load the program, and then switch to the SD card and the Pico and save it.
+
+00:57:36.440 --> 00:57:38.860
+ And conversely, you could save to tape.
+
+00:57:40.020 --> 00:57:40.840
+ Yes, exactly.
+
+00:57:44.120 --> 00:57:47.380
+ So we have a bunch of these built.
+
+00:57:48.580 --> 00:57:56.560
+ Like I said, Jeff and I have been holding the proper end of the soldering iron for a bunch of days.
+
+00:57:57.220 --> 00:58:06.080
+ And Jeff, I don't think you ever want to solder an expansion board again in your life.
+
+00:58:07.220 --> 00:58:09.360
+ And I'm starting a couple of new projects.
+
+00:58:09.720 --> 00:58:11.700
+ So let's just not talk about it.
+
+00:58:12.120 --> 00:58:14.660
+ So an expansion board is this.
+
+00:58:15.060 --> 00:58:16.640
+ I don't have one handy.
+
+00:58:16.800 --> 00:58:18.860
+ They're all, they're all downstairs right now, but, oh, Jeff.
+
+00:58:18.980 --> 00:58:19.280
+ Yeah.
+
+00:58:19.800 --> 00:58:25.940
+ It has, it has an edge, you know, it has a little, a card edge connector for plugging into the back of the 2068.
+
+00:58:26.080 --> 00:58:26.680
+ I like him.
+
+00:58:27.860 --> 00:58:28.220
+ Yeah.
+
+00:58:28.400 --> 00:58:29.020
+ Thank you.
+
+00:58:30.420 --> 00:58:30.780
+ Okay.
+
+00:58:30.800 --> 00:58:31.320
+ Go ahead, Jeff.
+
+00:58:32.860 --> 00:58:34.080
+ Put it in front of your shirt.
+
+00:58:34.140 --> 00:58:34.560
+ There you go.
+
+00:58:35.060 --> 00:58:39.660
+ Plus it has four, you know, card slots in it.
+
+00:58:39.660 --> 00:58:43.620
+ Each of which is 62 pins.
+
+00:58:43.680 --> 00:58:44.200
+ Is that right?
+
+00:58:44.480 --> 00:58:45.680
+ Is it 62 or 64?
+
+00:58:45.680 --> 00:58:46.160
+ 64.
+
+00:58:46.440 --> 00:58:46.840
+ 64.
+
+00:58:47.740 --> 00:58:52.140
+ So four times 64 is a lot of pins to solder.
+
+00:58:53.500 --> 00:58:53.980
+ Now.
+
+00:58:56.400 --> 00:58:56.840
+ Yeah.
+
+00:58:58.680 --> 00:59:05.500
+ That's when you might want to look into, like, I used it on a board I had made for, I got a newest O-scope.
+
+00:59:06.120 --> 00:59:12.920
+ Rygo just came out with their 10-bit scopes anyway, and it has a logic analyzer, right, that's built into the scope.
+
+00:59:13.340 --> 00:59:13.460
+ Yeah.
+
+00:59:13.560 --> 00:59:17.900
+ And some guy came up with a, you know, Rygo wants 400 bucks for their probe.
+
+00:59:18.340 --> 00:59:18.560
+ Oh.
+
+00:59:18.760 --> 00:59:23.840
+ And it's a little, that's a little, I mean, the O-scope costs more than that.
+
+00:59:24.200 --> 00:59:26.160
+ I mean, just barely more than that, you know.
+
+00:59:26.160 --> 00:59:31.620
+ So it's like, here's a little probe for 200, you know, for 400 bucks, and the O-scope costs 400 bucks.
+
+00:59:31.960 --> 00:59:33.260
+ It kind of doesn't make sense.
+
+00:59:33.540 --> 00:59:41.900
+ Anyway, they made a bomb for JLCPCB, and, you know, they can make it for you.
+
+00:59:42.060 --> 00:59:44.860
+ They assemble it for you, and it was freaking cheap.
+
+00:59:45.620 --> 00:59:54.080
+ I mean, you know, the board's like two or four bucks for five of them, and I think to assemble them was like nine bucks or something like that.
+
+00:59:54.160 --> 00:59:56.480
+ It was crazy, and that was with all the parts.
+
+00:59:57.060 --> 00:59:57.180
+ Wow.
+
+00:59:57.180 --> 00:59:59.480
+ I mean, there wasn't any active part.
+
+00:59:59.580 --> 01:00:05.920
+ It was all, you know, resistors and capacitors, but, you know, surface mount, surface mount stuff.
+
+01:00:06.240 --> 01:00:10.500
+ Now, there was an IDC connector, right, a 50-pin IDC connector.
+
+01:00:11.060 --> 01:00:13.160
+ They soldered that on there, too.
+
+01:00:13.420 --> 01:00:17.760
+ So that may be something you might want to look at, because they could do that, I'm sure.
+
+01:00:18.200 --> 01:00:18.480
+ Okay.
+
+01:00:18.980 --> 01:00:19.580
+ Okay, cool.
+
+01:00:19.780 --> 01:00:20.500
+ Yeah, I'll check that out.
+
+01:00:21.660 --> 01:00:32.800
+ So, anyway, Jeff, I cannot thank you enough for burning your fingertips 64 times.
+
+01:00:32.800 --> 01:00:37.080
+ Hey, I know I pre-ordered the kit, so I saved you guys from that.
+
+01:00:41.480 --> 01:00:52.840
+ Yeah, okay, and so then, you know, the other piece of news is we want this thing to be, you know, reasonably affordable, right?
+
+01:00:52.840 --> 01:00:58.060
+ And because what's the point of making something like this if you can't buy it?
+
+01:00:59.360 --> 01:01:11.920
+ And so the price point that we're thinking about right now is $79 for the Pico and the expansion board.
+
+01:01:12.020 --> 01:01:15.880
+ So it's, you know, the two pieces you need if you want to go that way.
+
+01:01:17.480 --> 01:01:32.360
+ The reason that you want to consider the expansion board is because, you know, Jeff is looking at building a solution that will output video, for instance.
+
+01:01:32.720 --> 01:01:51.060
+ And I have a little circuit board that I'm working on that would let you plug that old general instruments, the SPO256 speech synthesizer chip into one of those slots, right?
+
+01:01:51.200 --> 01:01:52.380
+ Is that the one from the Speak and Spell?
+
+01:01:53.040 --> 01:01:54.300
+ No, that's TI.
+
+01:01:54.840 --> 01:01:55.360
+ Oh, okay.
+
+01:01:55.360 --> 01:02:01.120
+ The version of it was used in the Intellivision voice thing.
+
+01:02:02.860 --> 01:02:04.080
+ I know what you're talking about.
+
+01:02:04.340 --> 01:02:04.560
+ Yeah.
+
+01:02:05.660 --> 01:02:14.820
+ And, you know, and other things, because it's basically an expansion slot bus for the 2068.
+
+01:02:15.080 --> 01:02:22.000
+ It's very similar to the John Oligar system, which also was a four-slot design.
+
+01:02:23.360 --> 01:02:35.600
+ But what Jeff did with this is he put a power connector on it so that whatever you plug in here doesn't necessarily have to be powered by your 2068.
+
+01:02:35.820 --> 01:02:40.460
+ You can plug a little five-volt power thing into the barrel connector.
+
+01:02:41.080 --> 01:02:49.820
+ And on a per-slot basis, you can decide where that card gets its voltage from, gets its power from, which is really, really cool.
+
+01:02:50.780 --> 01:03:01.080
+ And there's some other things it can do, like whether or not it's going to pass that BE signal forward to the slot in front of it if you need that feature.
+
+01:03:02.320 --> 01:03:09.780
+ So $79 for the PICO board and the expansion board.
+
+01:03:10.200 --> 01:03:20.680
+ If you want to just plug the PICO directly into the back of your computer, you can do that, and it would be horizontal instead of vertical.
+
+01:03:21.040 --> 01:03:23.120
+ So it would project out from the back of your computer.
+
+01:03:23.980 --> 01:03:28.920
+ And that'll be less, obviously, because you're not getting the expansion slot.
+
+01:03:29.540 --> 01:03:33.340
+ And you'll be able to get the expansion board separately as well.
+
+01:03:34.280 --> 01:03:50.500
+ And if you purchase the PICO that plugs directly into the 2068, and later you decide you want an expansion board, we're already thinking about how to handle that.
+
+01:03:50.800 --> 01:04:02.100
+ Whether it's just a swap or whether we make a little circuit board that plugs into the expansion board and the PICO plugs into the, you know, it's just a set of fingers.
+
+01:04:02.220 --> 01:04:03.080
+ It's kind of like a riser.
+
+01:04:04.460 --> 01:04:06.420
+ One of those two solutions will be available.
+
+01:04:09.300 --> 01:04:14.780
+ So I think that's all the stuff that we wanted to cover about this.
+
+01:04:15.980 --> 01:04:18.080
+ And David, I'm sorry.
+
+01:04:18.260 --> 01:04:18.540
+ Go ahead.
+
+01:04:21.220 --> 01:04:21.920
+ Please go ahead.
+
+01:04:22.040 --> 01:04:22.460
+ Please go ahead.
+
+01:04:22.700 --> 01:04:23.200
+ Please go ahead.
+
+01:04:24.480 --> 01:04:32.140
+ Oh, well, I was just, maybe a question was about upgrading the firmware or whatever you want to call it.
+
+01:04:32.620 --> 01:04:32.880
+ Okay.
+
+01:04:33.100 --> 01:04:33.780
+ So, yeah, good.
+
+01:04:33.980 --> 01:04:34.460
+ Yeah, awesome.
+
+01:04:34.460 --> 01:04:41.620
+ So, um, it's a PICO, uh, it has a USB-C connector on it.
+
+01:04:42.280 --> 01:04:56.800
+ And, um, Ricardo has figured out how to combine both the MicroPython and the software that, that, uh, you know, does all this magic into one image.
+
+01:04:57.020 --> 01:05:04.080
+ And so when an upgrade is available, it'll be up on a, there's a GitHub website that we've set up for this.
+
+01:05:04.460 --> 01:05:07.260
+ Um, it'll be available on the GitHub website.
+
+01:05:07.940 --> 01:05:15.720
+ And, um, if you're on the, the PICO mailing list, um, we'll send out a message through there.
+
+01:05:15.780 --> 01:05:18.340
+ We'll send out a message through, you know, multiple channels.
+
+01:05:18.340 --> 01:05:27.320
+ But basically what you'll do is, uh, take a USB connector, plug it into the PICO chip itself.
+
+01:05:27.400 --> 01:05:28.000
+ Okay.
+
+01:05:28.820 --> 01:05:31.580
+ Um, press, oh, sorry.
+
+01:05:31.620 --> 01:05:35.020
+ You have to press the, there's a button on the PICO chip that says, it's called boot select.
+
+01:05:35.160 --> 01:05:42.320
+ You press that button, you plug in the USB connector, and this thing shows up as if it's a thumb drive on your computer.
+
+01:05:42.560 --> 01:05:52.240
+ And you just drag that new file onto that thumb drive and it automagically fixes itself and unmounts itself.
+
+01:05:52.580 --> 01:05:59.460
+ My Mac complains every time it does this because it says, you know, it, uh, mounted without, you know, doing it properly or whatever.
+
+01:06:00.220 --> 01:06:01.900
+ Um, yeah.
+
+01:06:02.000 --> 01:06:06.380
+ So it's, it's just, uh, it's just really, um, an easy thing to do.
+
+01:06:06.940 --> 01:06:19.960
+ And as Ricardo mentioned, um, one of the things that he's working on and has successfully tested is being able to write to the flash chip.
+
+01:06:20.480 --> 01:06:37.640
+ And so if, uh, if there's like a future upgrade to the, the 2068 operating system, the stuff that Gustavo has done, um, that's the thing that potentially could go on the SD card.
+
+01:06:37.860 --> 01:06:55.140
+ You can load it and ha and program it directly from your 2068 or, you know, um, I'll just have a swap service where, you know, you, you send me, you, you send me a $2 and I send you a new, uh, flash chip.
+
+01:06:56.660 --> 01:06:57.420
+ That's correct.
+
+01:06:57.760 --> 01:06:58.780
+ David, just one point.
+
+01:06:58.780 --> 01:07:01.960
+ Uh, the connector on the Pico is a micro USB.
+
+01:07:02.440 --> 01:07:03.260
+ It's very minimal.
+
+01:07:03.260 --> 01:07:04.020
+ Oh, is it micro?
+
+01:07:04.200 --> 01:07:04.540
+ I'm sorry.
+
+01:07:04.660 --> 01:07:05.020
+ That's right.
+
+01:07:05.080 --> 01:07:05.540
+ It's not C.
+
+01:07:05.980 --> 01:07:16.740
+ We were, we were, we were discussing the other Pico that has a USB-C and remember, but this, this particular edition is, has a micro USB.
+
+01:07:17.500 --> 01:07:20.860
+ And the other thing I wanted to, to tell you is right.
+
+01:07:21.020 --> 01:07:32.500
+ We were, while we were, we were talking, I tried both, um, QED and also I tried Tomahawk in the emulator, in the Cesarus, and it doesn't load.
+
+01:07:32.840 --> 01:07:34.000
+ So these are.
+
+01:07:34.180 --> 01:07:36.400
+ Oh, there must be something wrong with that QED image.
+
+01:07:36.400 --> 01:07:36.600
+ Yeah.
+
+01:07:36.600 --> 01:07:37.460
+ No, no, no, no, no.
+
+01:07:37.460 --> 01:07:43.340
+ It, I think they are, they are non-standard loaders that even Cesar UX doesn't recognize.
+
+01:07:43.340 --> 01:07:44.020
+ So yeah.
+
+01:07:44.020 --> 01:07:44.220
+ Yeah.
+
+01:07:44.220 --> 01:07:44.700
+ That's what I'm saying.
+
+01:07:44.700 --> 01:07:46.160
+ There must be something wrong with that image.
+
+01:07:46.560 --> 01:07:47.000
+ Okay.
+
+01:07:47.000 --> 01:07:47.000
+ Okay.
+
+01:07:47.000 --> 01:07:47.000
+ Okay.
+
+01:07:47.000 --> 01:07:49.720
+ See, no matter the files are okay, but they don't know.
+
+01:07:49.720 --> 01:08:00.460
+ And also, uh, again, uh, this won't work with any kind of non-standard loader and neither does any emulator.
+
+01:08:00.460 --> 01:08:14.580
+ As far as I know, there are very few emulators that do customize load and save routine because as you might recall, many were anti-piracy and had special saving and loading stuff going on there.
+
+01:08:14.580 --> 01:08:19.360
+ So basically, I have a, I have a question kind of related to that.
+
+01:08:19.360 --> 01:08:25.900
+ And that's, I know some systems, not to, you know, this, this thing, this is kind of maybe another feature at some point.
+
+01:08:26.000 --> 01:08:31.100
+ Once you load something into its memory, you know, the Timex memory, you can just capture that.
+
+01:08:31.640 --> 01:08:33.900
+ And that way you can create a file from that.
+
+01:08:33.960 --> 01:08:36.620
+ And then you don't have to load, you don't have to load it like a tape anymore.
+
+01:08:37.020 --> 01:08:39.860
+ You can just, you already have the program in memory, right?
+
+01:08:39.940 --> 01:08:40.540
+ There it is.
+
+01:08:40.920 --> 01:08:47.280
+ You just have to capture all the variables and whatever else it's using, but then you could just load that, right?
+
+01:08:47.360 --> 01:08:50.040
+ And then that way you don't have to deal with these special loaders.
+
+01:08:50.700 --> 01:08:53.960
+ That's, that's, that's the other, that's the other, the other way to do it.
+
+01:08:54.040 --> 01:08:57.180
+ I didn't want to break it because that is still very green.
+
+01:08:57.540 --> 01:08:58.020
+ We are still.
+
+01:08:58.080 --> 01:08:58.320
+ Right.
+
+01:08:58.520 --> 01:09:06.380
+ A lot of things to go, but if you look, the, the Pico itself has an NMI button that will do just that.
+
+01:09:06.900 --> 01:09:11.940
+ The NMI, as you may recall, is called non-maskable interruption.
+
+01:09:11.940 --> 01:09:23.120
+ Sorry, my English, you probably guessed I'm not native in English, but this, what this button does is programmable into the ROM.
+
+01:09:23.920 --> 01:09:45.120
+ And in a stock TS, it doesn't do anything, but we, we are, we are in the pursuit of one way of, as you say, capture the image of the TS at that particular moment, even including the registers and all that stuff, and saving it to a snapshot, to be precise.
+
+01:09:45.560 --> 01:09:48.740
+ And that snapshot to be loaded again.
+
+01:09:49.460 --> 01:09:56.780
+ We didn't want to mention that, but in, in the, in the team, we have been having these discussions.
+
+01:09:57.160 --> 01:10:11.560
+ Actually, I do have a couple of Spectrum ROMs that do precisely this from, from, from Spectrum that capture the, the status and save it to, to tap, to tape in those days.
+
+01:10:11.820 --> 01:10:18.960
+ And my, my plan is to start digging a little more there and, and try to come up with some function.
+
+01:10:19.080 --> 01:10:28.960
+ Actually, David, I think we, we inter, interchanged sometime, a, a saving NMI routine in, in one of the conversations of the group.
+
+01:10:28.960 --> 01:10:29.640
+ Do you recall?
+
+01:10:30.100 --> 01:10:30.640
+ Bigly, yes.
+
+01:10:30.640 --> 01:10:36.420
+ So, that, that's something that we still have to work on, but it's on, on, on a to-do list.
+
+01:10:37.000 --> 01:10:37.140
+ Yes.
+
+01:10:37.200 --> 01:10:37.460
+ Okay.
+
+01:10:37.800 --> 01:10:43.700
+ Well, at least you guys have talked about it, because I know, I know some of these gaming systems, they kind of, you can do that to save a game.
+
+01:10:44.040 --> 01:10:44.200
+ Yeah.
+
+01:10:44.200 --> 01:10:52.640
+ And then, you know, you can go and play it and you, you die too early, and then you can just go back to where you were and try it, you know, that way you don't have to start all over from scratch.
+
+01:10:52.640 --> 01:10:53.300
+ That's exactly.
+
+01:10:53.820 --> 01:10:54.120
+ Right.
+
+01:10:54.220 --> 01:10:55.640
+ You kind of have the game saves.
+
+01:10:55.820 --> 01:10:55.900
+ Yeah.
+
+01:10:55.900 --> 01:10:56.220
+ Yes.
+
+01:10:56.600 --> 01:10:59.420
+ And in the spectrum world, there's a format, there's a snapshot format.
+
+01:10:59.600 --> 01:11:00.160
+ Yes, absolutely.
+
+01:11:00.160 --> 01:11:00.640
+ For that.
+
+01:11:00.740 --> 01:11:00.920
+ Yes.
+
+01:11:01.300 --> 01:11:01.740
+ Oh, okay.
+
+01:11:02.100 --> 01:11:02.300
+ Yeah.
+
+01:11:02.360 --> 01:11:08.280
+ We are trying to, to do that too, but not, not this, not, not in this release, but it's on our to-do list.
+
+01:11:08.960 --> 01:11:09.400
+ Yeah.
+
+01:11:09.480 --> 01:11:16.480
+ And, and Carl, Gustavo has a long list of really cool commands that he wants us to implement.
+
+01:11:16.520 --> 01:11:17.320
+ Right, right.
+
+01:11:17.320 --> 01:11:25.920
+ And, and, and so I should say, you know, one of the ones, one of the ones that I'm kind of interested in is capturing printer output, right?
+
+01:11:26.200 --> 01:11:35.740
+ Gustavo has told us, has talked to us about this and has some really, really cool ideas about not just, you know, emulating a, say a 2040, right?
+
+01:11:35.860 --> 01:11:44.600
+ But, but, you know, getting a full, full color screen saved as a, as a bitmap file or, or something like that.
+
+01:11:44.680 --> 01:11:45.320
+ Yes, absolutely.
+
+01:11:45.680 --> 01:11:45.860
+ Yeah.
+
+01:11:45.940 --> 01:11:46.320
+ So.
+
+01:11:47.680 --> 01:11:52.260
+ The other thing too, just kind of, you know, you're going to, guy's going to hate me, but let's say,
+
+01:11:52.260 --> 01:12:05.620
+ say like you put a cartridge into the 2068 is, you know, that would be kind of cool to be able to capture that image straight from the cartridge and put it into, you know, into the flash.
+
+01:12:05.740 --> 01:12:13.780
+ That way you have, you know, I know, I know you can get a doc file, but this would be just, you know, Hey, I have this cartridge.
+
+01:12:13.920 --> 01:12:18.540
+ I just want to copy it onto the TSP go and be done with it.
+
+01:12:18.540 --> 01:12:18.760
+ Right.
+
+01:12:18.800 --> 01:12:27.280
+ I don't have to go find the, you know, they're not that hard to find, but I'm just saying that might be a kind of an interesting feature since, you know, you guys are kind of already.
+
+01:12:28.760 --> 01:12:29.120
+ Right.
+
+01:12:29.180 --> 01:12:32.600
+ Otherwise you'd have to dig out your Stasen Capitals cartridge every single time.
+
+01:12:32.740 --> 01:12:33.000
+ I know.
+
+01:12:33.700 --> 01:12:34.300
+ I know.
+
+01:12:34.520 --> 01:12:35.580
+ And you know how hard that is?
+
+01:12:35.620 --> 01:12:37.220
+ I have to follow into the basement to get that cartridge.
+
+01:12:37.380 --> 01:12:47.520
+ Is that, as far as doc files, was there any support for that or?
+
+01:12:49.720 --> 01:12:56.020
+ Well, regarding to car, this question is better answered to Gustavo.
+
+01:12:56.020 --> 01:12:58.800
+ No, I guess I'm not qualified to answer that.
+
+01:12:59.160 --> 01:13:04.620
+ And the doc files in this, in this particular release are not supported as per se.
+
+01:13:05.680 --> 01:13:13.580
+ The TS Pico comes with two, four cartridge images for you just to try the functionality of that.
+
+01:13:13.780 --> 01:13:14.220
+ That's it.
+
+01:13:14.640 --> 01:13:24.700
+ But as, as David mentioned, there is every plan to, in order to support DCK, we have to support writing to the flash.
+
+01:13:24.700 --> 01:13:25.040
+ Right.
+
+01:13:25.100 --> 01:13:32.180
+ And that part is, we have some advances, but so far it's not mature yet as to release it on this version.
+
+01:13:32.680 --> 01:13:32.900
+ Okay.
+
+01:13:33.200 --> 01:13:36.220
+ As, as far as we can, we can nail that down.
+
+01:13:36.380 --> 01:13:41.120
+ We will be able to support DCKs and save them right into the Pico.
+
+01:13:41.120 --> 01:13:56.680
+ So I was working on this, like Friday, I guess, and I managed to successfully erase all the, the, the, the, the flash and go back safely to the TS, which was a very fair, necessary first step.
+
+01:13:56.680 --> 01:14:01.900
+ And since this involved timings.
+
+01:14:01.900 --> 01:14:10.020
+ For instance, I had to wait 18 mili seconds, 18 mili seconds between each, each sector to be erased.
+
+01:14:10.020 --> 01:14:14.360
+ I managed to do that successfully and it worked.
+
+01:14:14.360 --> 01:14:18.120
+ So right now what we can do is erase the flash.
+
+01:14:18.880 --> 01:14:22.840
+ And then we have to start putting the bytes on it.
+
+01:14:22.840 --> 01:14:28.720
+ But it's encouraging because we already done this bytes recording onto the flash.
+
+01:14:28.720 --> 01:14:30.220
+ It works last time.
+
+01:14:30.220 --> 01:14:32.940
+ So I think we're not so far.
+
+01:14:33.080 --> 01:14:41.940
+ I don't want to scold the devil and this, but I don't want to jinx it, but we've been some, we've been having some progress in that area.
+
+01:14:43.160 --> 01:14:50.660
+ So what's the SRAM for on the, is it just to simulate the Timex memory since you're using bank and able to.
+
+01:14:51.200 --> 01:14:52.500
+ Very, very good question.
+
+01:14:52.500 --> 01:15:04.600
+ The SRAM is there for two reasons, once to support like temporary ROM files, suppose you are, you're developing something on, on the ROM and you want to try it.
+
+01:15:04.600 --> 01:15:07.260
+ Just don't want to save it to the flash yet.
+
+01:15:07.260 --> 01:15:11.620
+ The idea is you can write it on the SRAM and boot it from the SRAM.
+
+01:15:11.620 --> 01:15:13.260
+ You can boot from the SRAM.
+
+01:15:13.260 --> 01:15:18.120
+ And the other, of course, you could mount there a dock, dock cartridge too.
+
+01:15:18.560 --> 01:15:27.040
+ And your idea of, of mapping a real dock into the SRAM will, will be something we had to, to look into.
+
+01:15:27.700 --> 01:15:41.940
+ Uh, but the, and the other, the other idea is to have that as a full RAM, RAM in the dock that could allow you to in potentially, for instance, you could run around, for instance, CPM there.
+
+01:15:42.460 --> 01:15:47.840
+ If you, if you, if we can develop the routines, Gustavo had made some progress there.
+
+01:15:48.020 --> 01:15:57.860
+ But basically you can map that SRAM both as a ROM or X ROM, and also you can map it as a dock.
+
+01:15:57.860 --> 01:16:01.780
+ Actually, you could map both things at the same time.
+
+01:16:01.900 --> 01:16:09.220
+ You can move, map one block of the SRAM to be a ROM and the other block arbitrary to be a dock.
+
+01:16:09.700 --> 01:16:13.420
+ And you can go from there to whatever you, to whatever you want to do.
+
+01:16:13.420 --> 01:16:29.640
+ Uh, one idea was to use that ROM, that dock SRAM mapping feature for, again, storing data or, or even trying to, to run, uh, CPM from there.
+
+01:16:29.640 --> 01:16:30.140
+ Yeah.
+
+01:16:30.140 --> 01:16:34.100
+ But again, this is all, uh, work in progress is, is too green.
+
+01:16:34.100 --> 01:16:43.940
+ Carl, the, um, Larkin, uh, RAM disk used, um, it mapped its RAM into the dock space.
+
+01:16:43.940 --> 01:16:51.780
+ And so a lot of, a lot of the reason that there's SRAM on there is because I want a RAM disk.
+
+01:16:51.780 --> 01:16:51.780
+ Okay.
+
+01:16:51.780 --> 01:16:53.780
+ That's, that's a short answer.
+
+01:16:53.780 --> 01:16:53.780
+ Yes.
+
+01:16:53.780 --> 01:17:05.780
+ The other thing too, is you could build a cartridge that used flash or whatever, and you could program your own crap into it and, you know, not even use the Pico.
+
+01:17:05.780 --> 01:17:09.900
+ You could just boot it straight from the, yeah, from the cartridge port.
+
+01:17:09.900 --> 01:17:10.180
+ Right.
+
+01:17:10.180 --> 01:17:11.180
+ Very true.
+
+01:17:11.180 --> 01:17:11.940
+ Yeah.
+
+01:17:11.940 --> 01:17:12.620
+ Mm-hmm.
+
+01:17:12.620 --> 01:17:13.620
+ Yeah.
+
+01:17:13.620 --> 01:17:14.620
+ Yeah.
+
+01:17:14.620 --> 01:17:15.620
+ Really flexible.
+
+01:17:15.620 --> 01:17:29.620
+ Like you, you're not, and you're not even, you're not even required to use, um, you know, to put, uh, uh, a Timex operating system into the flash, right?
+
+01:17:29.620 --> 01:17:33.720
+ You can talk directly to the Pico using out, uh, and in commands.
+
+01:17:33.720 --> 01:17:37.040
+ So, and you know, you can use that.
+
+01:17:37.040 --> 01:17:51.600
+ I mean, it's, it's sort of what's happening under the hood is, uh, you know, the, the, um, the load and save and et cetera, that all uses the out and in to talk to the, talk to the Pico and back.
+
+01:17:52.600 --> 01:17:55.920
+ So does the horizontal, what do they call it?
+
+01:17:55.920 --> 01:18:05.920
+ The horizontal register for, you know, which chunks are on, is that still in effect when you pull bank enable, when you activate bank enable?
+
+01:18:05.920 --> 01:18:06.480
+ Yeah.
+
+01:18:06.480 --> 01:18:06.920
+ Yeah.
+
+01:18:06.920 --> 01:18:07.440
+ Okay.
+
+01:18:07.440 --> 01:18:22.960
+ The thing is, for instance, assume, assume you want an address, I don't know, suppose you use the, sorry if I'm, I'm, I'm, I'm, may I explain, explain it, David?
+
+01:18:22.960 --> 01:18:23.960
+ Yeah.
+
+01:18:23.960 --> 01:18:23.960
+ Go ahead.
+
+01:18:23.960 --> 01:18:24.960
+ Yeah.
+
+01:18:24.960 --> 01:18:34.280
+ Assume you want to use the full SRAM 512K for, for doc, a RAM doc, for instance.
+
+01:18:34.280 --> 01:18:50.960
+ So you say, I want to map chunk five of the fifth, uh, doc ROM, doc SRAM, and I want to map a chunk six from the third block.
+
+01:18:50.960 --> 01:18:57.920
+ You can do that, just that, and you can map whatever you want from, from whatever doc you, you want to do.
+
+01:18:57.920 --> 01:19:09.640
+ All you have to do is tell the pickle to map which, which one of the eight SRAM, uh, docs you want to be active at, at, at, at the point.
+
+01:19:09.640 --> 01:19:15.560
+ And then you use the horizontal seller register to use the chunk you want to use.
+
+01:19:15.560 --> 01:19:24.920
+ You, I, I actually, Jeff and I were trying this and you can move from, from block to block and in different chunks.
+
+01:19:24.920 --> 01:19:32.680
+ And you have this, a different value store in there and the TS shows the same information each time.
+
+01:19:32.680 --> 01:19:46.520
+ But for, for a test, when we were trying with Jeff, I think Jeff, we, we, we spoke, I don't know, 32, 33,000 with a hundred, a value of a hundred in, in one doc.
+
+01:19:46.520 --> 01:20:00.960
+ And then we moved to the other doc and we put 200, uh, and we could read the hundred and do 200, uh, coming back and forth between those two doc, doc SRAM.
+
+01:20:00.960 --> 01:20:02.960
+ Am I making any sense to you guys?
+
+01:20:02.960 --> 01:20:03.960
+ Yeah.
+
+01:20:03.960 --> 01:20:04.480
+ Yeah.
+
+01:20:04.480 --> 01:20:07.960
+ And as a bonus, they were in the docs that you intended them to be.
+
+01:20:07.960 --> 01:20:22.960
+ So the Pico basically handles the, the, the IO ports there to handle the, not only the horizontal shift register, but probably bit seven, right.
+
+01:20:22.960 --> 01:20:26.600
+ And, and, and FE or whatever it is for the doc for the, no, for the XROM.
+
+01:20:26.600 --> 01:20:34.160
+ No, no, no, actually what, no, no, the Pico what does, the Pico, the Pico doesn't, doesn't mess with the horizontal shift register.
+
+01:20:34.160 --> 01:20:48.360
+ All the Pico does is you tell the Pico what bank in which memory you want to map when there is a home or XROM access or either when there is a doc access.
+
+01:20:48.360 --> 01:20:57.360
+ And the Pico is constantly moving and mapping and monitoring the bus and the Pico doesn't know anything about ports or anything.
+
+01:20:57.360 --> 01:21:18.320
+ When he sees, when he sees a low, a low address access for 16 K, it goes and see what bank is, is it is mapped to that, uh, access and goes and, and presents that block from the SRAM or the, or from the flash to the bus.
+
+01:21:18.320 --> 01:21:23.200
+ And in the next access, the Pico sees a doc access.
+
+01:21:23.200 --> 01:21:33.440
+ It presents the whole 64 K for the block use set on the flash or the SRAM and presents that to the bus, right.
+
+01:21:33.440 --> 01:21:40.920
+ So basically that's all the people know you have to tell from the TS, uh, what to use.
+
+01:21:40.920 --> 01:21:46.360
+ Actually, there is a, there is a command that says TPI memdoc or memboot.
+
+01:21:46.360 --> 01:21:52.440
+ And you say, use this block from this memory, either SRAM or flash.
+
+01:21:52.440 --> 01:21:55.240
+ And the Pico keeps doing that until you change it.
+
+01:21:55.240 --> 01:21:55.640
+ Right.
+
+01:21:56.760 --> 01:21:57.160
+ Yeah.
+
+01:21:57.160 --> 01:22:04.440
+ And Carl, just to let you know, the, the Pico does monitor XROM and, uh, ROS chip select.
+
+01:22:04.440 --> 01:22:09.240
+ So it knows, uh, it knows if you're trying to look at doc or at the XROM.
+
+01:22:10.280 --> 01:22:10.680
+ Okay.
+
+01:22:11.080 --> 01:22:12.920
+ So it does use HSR.
+
+01:22:13.320 --> 01:22:21.160
+ Uh, well, actually it does use HSR and bit seven at FF, um, by monitoring the, the two bus signals.
+
+01:22:21.320 --> 01:22:21.960
+ Gotcha.
+
+01:22:21.960 --> 01:22:22.520
+ Okay.
+
+01:22:22.520 --> 01:22:31.560
+ The idea is you plug in the Pico into the 2068 and you need more peripheral or more or extra
+
+01:22:31.560 --> 01:22:38.120
+ hardware with the Pico you have doc, you have XROM, you have all the resources in a single board.
+
+01:22:38.920 --> 01:22:43.800
+ And also with the old command building into the memory, that is the most important part.
+
+01:22:44.600 --> 01:22:48.760
+ You will not need to load any drivers or any program or nothing.
+
+01:22:48.760 --> 01:22:51.720
+ You just only use a keyboard and that's it.
+
+01:22:52.440 --> 01:22:52.680
+ Right.
+
+01:22:53.480 --> 01:22:57.640
+ Well, hopefully you guys make a, uh, a technical manual for this thing, obviously.
+
+01:22:58.280 --> 01:22:59.320
+ Yeah, absolutely.
+
+01:22:59.320 --> 01:22:59.320
+ Absolutely.
+
+01:23:00.200 --> 01:23:04.600
+ Because, uh, but again, uh, what we wanted to do as Gustavo say is to keep it
+
+01:23:05.240 --> 01:23:07.000
+ at the lowest possible level.
+
+01:23:07.000 --> 01:23:09.400
+ You don't have to use a special program.
+
+01:23:09.400 --> 01:23:13.560
+ You can develop those programs later in basic, in, in, in machine language.
+
+01:23:13.560 --> 01:23:17.560
+ Actually, Gustavo, what I'm sorry, Gustavo, I'm going to spoil your, your story.
+
+01:23:17.560 --> 01:23:25.160
+ But what Gustavo is working so far, again, may aim at what you, you, you mentioned car,
+
+01:23:25.160 --> 01:23:28.120
+ which is a technical advanced user.
+
+01:23:28.120 --> 01:23:36.120
+ Gustavo is working in an API API, uh, application programming interface, which basically you will,
+
+01:23:36.360 --> 01:23:40.040
+ you can, you can type the commands on the TS.
+
+01:23:40.040 --> 01:23:45.640
+ You can say save TPI or whatever, or you can call Gustavo's API, right?
+
+01:23:45.640 --> 01:23:53.080
+ In order to do the block switching or even calling the, the, the low level routines, right?
+
+01:23:53.080 --> 01:23:59.320
+ Gustavo is working interfacing those routines to machine language or, or basic.
+
+01:23:59.320 --> 01:24:06.920
+ So basically what you will have is the plain hardware, a couple of function calls and API to,
+
+01:24:06.920 --> 01:24:08.600
+ to access the more advanced function.
+
+01:24:08.600 --> 01:24:16.200
+ But it's up to you there, whatever you, you can actually, uh, replace as, as, as David was
+
+01:24:16.200 --> 01:24:20.520
+ uh, telling you can actually replace all of the load and say routines.
+
+01:24:20.520 --> 01:24:24.760
+ You can do whatever you wish with the, with the, with the, with the system.
+
+01:24:24.760 --> 01:24:26.760
+ That's our, that's our goal.
+
+01:24:26.760 --> 01:24:29.800
+ We don't want to tie people to, to our solutions.
+
+01:24:29.800 --> 01:24:34.920
+ We want these to be exploring and, and, and, and adding new functions as, as you wish.
+
+01:24:36.120 --> 01:24:44.280
+ Let me introduce you, uh, on, on 85, when I, a very new user of the machine,
+
+01:24:45.240 --> 01:24:49.400
+ I create those extension, the TPI extension for the basic.
+
+01:24:50.120 --> 01:24:55.880
+ I rewrote the ROM operating system and create my own version of, of those commands.
+
+01:24:56.680 --> 01:25:01.000
+ And I use this interface for many, many years.
+
+01:25:02.040 --> 01:25:10.920
+ And according to this event for the 40 anniversary of, of the, of the launch of the Timex,
+
+01:25:12.760 --> 01:25:18.440
+ I decided to, to introduce my TPI commands to the firmware at the Pico.
+
+01:25:19.640 --> 01:25:24.040
+ That's why you have a ton of, of expansions commands.
+
+01:25:24.760 --> 01:25:28.520
+ Actually, the most important command is save, load, verify, and merge.
+
+01:25:28.520 --> 01:25:36.600
+ But you can, for example, run the directory, the change directory, or many, many commands
+
+01:25:36.600 --> 01:25:43.400
+ that at the moment is supported, but it's not right on the, on the Pico, inside the Pico.
+
+01:25:43.400 --> 01:25:48.120
+ But it's supported by the ROM, but it's not supported inside the firmware of the Pico.
+
+01:25:48.120 --> 01:25:49.240
+ Right. Hey, Gustavo.
+
+01:25:49.240 --> 01:25:49.720
+ Gustavo.
+
+01:25:49.720 --> 01:25:49.960
+ Yeah.
+
+01:25:50.680 --> 01:25:52.680
+ Um, we only have about half an hour left.
+
+01:25:52.680 --> 01:25:53.560
+ And I want to.
+
+01:25:53.560 --> 01:25:54.360
+ Oh, okay.
+
+01:25:54.360 --> 01:25:55.880
+ Jump to other topics.
+
+01:25:55.880 --> 01:26:01.560
+ I, I, I, I didn't expect it to take this, you know, to be this in-depth.
+
+01:26:01.560 --> 01:26:03.320
+ Well, it's been a little enjoyable, so.
+
+01:26:04.040 --> 01:26:07.320
+ Um, hey, Tim, are you there?
+
+01:26:09.160 --> 01:26:09.480
+ Tim?
+
+01:26:10.760 --> 01:26:12.600
+ Tim, let's see if Tim is still there.
+
+01:26:13.000 --> 01:26:14.000
+ I mean, it's Tim.
+
+01:26:14.880 --> 01:26:15.560
+ Yes, Tim.
+
+01:26:16.680 --> 01:26:17.440
+ Tim Swenson?
+
+01:26:17.660 --> 01:26:18.200
+ Tim Swenson.
+
+01:26:18.200 --> 01:26:19.040
+ Yeah, I'm, I'm here.
+
+01:26:19.360 --> 01:26:19.640
+ Okay.
+
+01:26:20.520 --> 01:26:21.000
+ Um.
+
+01:26:21.100 --> 01:26:21.340
+ Yeah.
+
+01:26:23.180 --> 01:26:28.720
+ Tim, you, you managed to unload most of that stuff, and it's not taking up room in your
+
+01:26:28.720 --> 01:26:31.040
+ house anymore from the bill.
+
+01:26:31.940 --> 01:26:32.380
+ It's.
+
+01:26:33.260 --> 01:26:33.660
+ Yep.
+
+01:26:33.940 --> 01:26:34.660
+ Millimary collection.
+
+01:26:34.760 --> 01:26:34.840
+ Yeah.
+
+01:26:34.840 --> 01:26:35.940
+ Most of it is now gone.
+
+01:26:36.180 --> 01:26:36.480
+ Okay.
+
+01:26:36.640 --> 01:26:38.280
+ Uh, especially computer systems.
+
+01:26:38.820 --> 01:26:40.380
+ So, I mean, there's a few things left.
+
+01:26:40.720 --> 01:26:43.000
+ I'd send out an email last night with an update.
+
+01:26:44.000 --> 01:26:51.080
+ Um, but the main thing you may want to know is what the current balance is for the fund
+
+01:26:51.080 --> 01:26:52.360
+ for, uh, the group.
+
+01:26:53.460 --> 01:26:54.380
+ You guys ready?
+
+01:26:56.060 --> 01:26:56.720
+ Lay it on us.
+
+01:26:56.720 --> 01:26:57.100
+ Or drum.
+
+01:26:57.620 --> 01:26:58.020
+ Okay.
+
+01:26:58.380 --> 01:26:58.940
+ Dumb rule.
+
+01:27:00.280 --> 01:27:01.820
+ $2,321.
+
+01:27:02.360 --> 01:27:03.200
+ Jesus Christ.
+
+01:27:04.080 --> 01:27:07.480
+ So, that can be used, I think, however the group wants to use it.
+
+01:27:07.480 --> 01:27:12.840
+ Uh, it's either to help with the archiving or to pay for any of these new, you know, if
+
+01:27:12.840 --> 01:27:18.460
+ someone, say, proposes a new project and needed some, uh, initial funding to buy parts for
+
+01:27:18.460 --> 01:27:21.460
+ testing or whatever, that's, but it could be used for that.
+
+01:27:21.520 --> 01:27:22.780
+ However, the group wants to use it.
+
+01:27:22.820 --> 01:27:25.040
+ That's money for everyone to use.
+
+01:27:26.160 --> 01:27:26.520
+ So.
+
+01:27:26.880 --> 01:27:29.260
+ So, you're officially the, uh, treasurer then, right?
+
+01:27:30.580 --> 01:27:32.400
+ Actually, I'm going to send the money to you, probably.
+
+01:27:34.300 --> 01:27:36.060
+ Bail out as fast as you can.
+
+01:27:36.740 --> 01:27:38.120
+ But I've got the funds.
+
+01:27:38.460 --> 01:27:42.520
+ Uh, I think there's a few more people pinging me, but it's nothing big dollar items.
+
+01:27:42.680 --> 01:27:46.200
+ But, uh, I got my initial $300 back is easily.
+
+01:27:46.460 --> 01:27:46.860
+ Yeah.
+
+01:27:47.100 --> 01:27:47.360
+ Good.
+
+01:27:47.560 --> 01:27:52.380
+ So, again, I said everything else, uh, goes to the group and however the group wants to
+
+01:27:52.380 --> 01:27:52.900
+ spend it.
+
+01:27:53.840 --> 01:27:56.560
+ But that's a good fair chunk of change to fund something.
+
+01:27:57.060 --> 01:27:57.260
+ So.
+
+01:27:57.900 --> 01:27:58.040
+ Yeah.
+
+01:27:58.780 --> 01:28:02.840
+ In curiosity, how many trips did you have to take to the post office or ETS or whatever?
+
+01:28:05.300 --> 01:28:08.040
+ Uh, I think so far about three.
+
+01:28:08.320 --> 01:28:08.780
+ That's it.
+
+01:28:09.000 --> 01:28:09.680
+ Very good.
+
+01:28:10.560 --> 01:28:17.880
+ Well, I was so, they had a couple of big days where I was dropping off like maybe 15 boxes
+
+01:28:17.880 --> 01:28:20.280
+ or units to, you know, going out.
+
+01:28:21.020 --> 01:28:26.080
+ Um, so maybe a little bit more, but no, there was, I think the, I'll try to do UPS.
+
+01:28:26.780 --> 01:28:31.100
+ Uh, so I found pirate ship, which gave you just looks like it gave you discounted shipping.
+
+01:28:31.200 --> 01:28:32.880
+ They did a lot of UPS stuff.
+
+01:28:33.040 --> 01:28:36.620
+ So a lot of stuff went there, a few boxes to the post office.
+
+01:28:37.560 --> 01:28:44.780
+ Um, I thinking so far, maybe total of 30 boxes shipped out boxes, packages.
+
+01:28:45.180 --> 01:28:49.620
+ I mean, if someone wants a 2040 printer, that's one box because the box, you know, you want
+
+01:28:49.620 --> 01:28:51.260
+ a QL, that's a box QL.
+
+01:28:51.320 --> 01:28:51.860
+ That's another box.
+
+01:28:51.960 --> 01:28:54.780
+ So I didn't combine those things into big boxes.
+
+01:28:55.860 --> 01:28:56.260
+ So.
+
+01:28:57.240 --> 01:28:57.640
+ Okay.
+
+01:28:58.940 --> 01:29:03.880
+ I think somebody had a, like, I just go through a couple of printers and some, you know, that
+
+01:29:03.880 --> 01:29:04.320
+ sort of stuff.
+
+01:29:05.800 --> 01:29:06.900
+ Well, Tim, thanks.
+
+01:29:07.160 --> 01:29:08.540
+ Thanks for doing all of that.
+
+01:29:08.540 --> 01:29:13.380
+ I mean, first of all, going and picking the stuff up and then spending all the time to
+
+01:29:13.380 --> 01:29:14.320
+ get it shipped out.
+
+01:29:15.220 --> 01:29:15.620
+ Yeah.
+
+01:29:16.140 --> 01:29:18.460
+ Luckily, uh, I had the free time.
+
+01:29:18.720 --> 01:29:23.360
+ I think I just heard, but, uh, the day before the two days before I picked the stuff up.
+
+01:29:23.380 --> 01:29:26.260
+ So I, I, we were, I thought I'm going to be picking up on a Thursday.
+
+01:29:26.400 --> 01:29:30.620
+ We actually picked up on a Friday the day before on a Wednesday I got laid off.
+
+01:29:31.160 --> 01:29:36.080
+ Oh, so, uh, I had lots of ample time to do this stuff.
+
+01:29:37.520 --> 01:29:37.920
+ Wow.
+
+01:29:38.160 --> 01:29:39.320
+ I'm sorry to hear that.
+
+01:29:40.100 --> 01:29:41.680
+ Well, I got, I got some severance package.
+
+01:29:41.780 --> 01:29:42.300
+ I'm doing okay.
+
+01:29:42.400 --> 01:29:43.420
+ I got some resumes out.
+
+01:29:43.500 --> 01:29:44.160
+ So we'll see what happens.
+
+01:29:44.260 --> 01:29:51.300
+ But, uh, it's, I've been, and I think I spent, uh, the first day I shipped, I probably spent
+
+01:29:51.300 --> 01:29:57.300
+ about six hours even, you know, going through and packing everything, getting addresses, you
+
+01:29:57.300 --> 01:29:58.500
+ know, boxing things up.
+
+01:29:58.920 --> 01:30:03.780
+ Uh, I didn't want to just put labels on a, on a, I'll say you bought 2400 printer in a
+
+01:30:03.780 --> 01:30:04.160
+ box.
+
+01:30:04.420 --> 01:30:05.980
+ I don't put a label on that box.
+
+01:30:05.980 --> 01:30:10.520
+ So I actually wrapped it in, um, brown paper, you know, shipping stuff.
+
+01:30:11.240 --> 01:30:12.980
+ Uh, and then, yeah, pirate ship was nice.
+
+01:30:12.980 --> 01:30:15.920
+ I print out the label, slap it on.
+
+01:30:15.920 --> 01:30:19.420
+ Um, but first I actually addressed everything then, then did the show.
+
+01:30:19.480 --> 01:30:20.640
+ Oh, look, I didn't need to do that.
+
+01:30:20.680 --> 01:30:22.060
+ Cause this comes up with our own shipping label.
+
+01:30:22.260 --> 01:30:30.480
+ So made it a little easier and then dropped them things off to the, uh, the, uh, UPS store.
+
+01:30:31.360 --> 01:30:37.720
+ So, um, I think the first batch I sent out last week, everyone should have second batch.
+
+01:30:37.720 --> 01:30:40.400
+ Which I think was Thursday or Friday.
+
+01:30:40.400 --> 01:30:43.860
+ I think a few more things went out yesterday.
+
+01:30:44.820 --> 01:30:45.300
+ So.
+
+01:30:46.620 --> 01:30:47.320
+ Oh, yeah.
+
+01:30:47.320 --> 01:30:53.660
+ And I kind of, I kind of note, you know, I got a 2050 from you and I, I've never seen, or
+
+01:30:53.660 --> 01:31:01.020
+ that I can recall, um, you know, uh, the 2050 modem has actually labeled Timex Sinclair
+
+01:31:01.020 --> 01:31:06.720
+ 2050, which this one is, it's like serial number 22, which is kind of, and I didn't even think
+
+01:31:06.720 --> 01:31:11.800
+ Timex sold any of those because, you know, they, they pulled out of the market.
+
+01:31:12.080 --> 01:31:14.180
+ Are you sure it doesn't say Westridge 2050?
+
+01:31:14.600 --> 01:31:16.440
+ It says Timex Sinclair 2050.
+
+01:31:16.440 --> 01:31:17.280
+ Oh, Carl, we're going to need it.
+
+01:31:17.520 --> 01:31:19.040
+ You're going to have to take some pictures.
+
+01:31:20.120 --> 01:31:20.520
+ Seriously.
+
+01:31:21.080 --> 01:31:22.540
+ Yeah, because all, exactly.
+
+01:31:22.660 --> 01:31:26.560
+ All the ones I've ever seen were, you know, they pulled the labels off and put Westridge
+
+01:31:26.560 --> 01:31:27.560
+ 2050 on there.
+
+01:31:28.160 --> 01:31:33.060
+ And this one actually set, you know, the label on it is on the front, Timex Sinclair
+
+01:31:33.060 --> 01:31:33.460
+ 2050.
+
+01:31:34.200 --> 01:31:34.320
+ Whoa.
+
+01:31:34.320 --> 01:31:37.360
+ I still have some more of those that are uncased.
+
+01:31:37.540 --> 01:31:38.440
+ They're just empty.
+
+01:31:38.540 --> 01:31:39.200
+ Yeah, right.
+
+01:31:39.200 --> 01:31:41.400
+ I think like one or two that don't even have the connectors.
+
+01:31:42.040 --> 01:31:43.320
+ So there's bare boards.
+
+01:31:44.160 --> 01:31:48.560
+ Uh, no idea where, uh, Bill got these.
+
+01:31:48.780 --> 01:31:51.840
+ I think he got the Exetron drives because Exetron was local.
+
+01:31:51.960 --> 01:31:53.780
+ And I think I saw him do some work for them.
+
+01:31:54.240 --> 01:31:56.540
+ Where was the rest Westridge modems made?
+
+01:31:56.540 --> 01:31:57.540
+ Were they there?
+
+01:31:58.200 --> 01:32:00.820
+ Anchor Automation was the ultimate maker.
+
+01:32:01.300 --> 01:32:02.520
+ Where were they located?
+
+01:32:02.980 --> 01:32:03.600
+ Oh, gosh.
+
+01:32:03.660 --> 01:32:03.900
+ I don't know.
+
+01:32:03.940 --> 01:32:04.600
+ That's a good question.
+
+01:32:05.040 --> 01:32:05.440
+ Uh, okay.
+
+01:32:05.440 --> 01:32:09.280
+ Cause he might've gotten it through some others, you know, right, right.
+
+01:32:09.480 --> 01:32:14.560
+ Some of the material came from another collector that he got the, uh, their, their, their cast
+
+01:32:14.560 --> 01:32:15.280
+ off basically.
+
+01:32:15.440 --> 01:32:15.660
+ Right.
+
+01:32:16.100 --> 01:32:16.500
+ Somebody.
+
+01:32:17.340 --> 01:32:22.620
+ Um, cause I think you had two 2050s that were in cases, right.
+
+01:32:22.620 --> 01:32:23.300
+ In the case.
+
+01:32:23.620 --> 01:32:23.900
+ Yes.
+
+01:32:23.920 --> 01:32:28.380
+ Obviously I got one of them and I don't know who got the other one, but, um, it'd be interesting
+
+01:32:28.380 --> 01:32:32.160
+ to see if there's says time X and clear 2050 on it.
+
+01:32:32.280 --> 01:32:34.140
+ No, I'm pretty sure it just said Westridge.
+
+01:32:34.340 --> 01:32:35.620
+ Cause I remember looking at that one.
+
+01:32:36.340 --> 01:32:39.160
+ Um, so interesting.
+
+01:32:39.260 --> 01:32:43.040
+ Cause I was like, cause I was like, I've never, I don't think time X ever sold them.
+
+01:32:43.620 --> 01:32:43.980
+ No.
+
+01:32:43.980 --> 01:32:44.480
+ You know what I mean?
+
+01:32:44.500 --> 01:32:44.800
+ I don't know.
+
+01:32:44.800 --> 01:32:48.920
+ I've never seen a box, you know, like a, like a, like a, you know, box that would be
+
+01:32:48.920 --> 01:32:51.520
+ on, on the shelf of the 2050 modem.
+
+01:32:51.780 --> 01:32:52.780
+ I can't even remember.
+
+01:32:53.020 --> 01:32:54.400
+ Um, press releases.
+
+01:32:54.400 --> 01:32:56.060
+ They were promising the modem.
+
+01:32:56.120 --> 01:32:57.120
+ Oh, it'll be out next month.
+
+01:32:57.260 --> 01:32:57.600
+ Right.
+
+01:32:57.680 --> 01:32:57.920
+ Right.
+
+01:32:57.960 --> 01:33:00.560
+ Never actually got it finished to ship.
+
+01:33:00.600 --> 01:33:03.080
+ And then they'd be like, you know, February, they're like, Oh, sorry, we're done.
+
+01:33:03.480 --> 01:33:03.680
+ Yeah.
+
+01:33:04.500 --> 01:33:05.560
+ That's what I remember.
+
+01:33:06.080 --> 01:33:10.740
+ The Westridge folks or whoever was anchor, whoever was actually had a couple pre-labeled ready
+
+01:33:10.740 --> 01:33:12.540
+ to ship out the door and go, you're quitting.
+
+01:33:12.540 --> 01:33:16.320
+ What, and then got rid of them.
+
+01:33:16.500 --> 01:33:16.660
+ Yeah.
+
+01:33:16.660 --> 01:33:18.280
+ Like I said, this serial number is 22.
+
+01:33:18.520 --> 01:33:21.540
+ So it's definitely an early, an early run.
+
+01:33:22.400 --> 01:33:27.400
+ Some of the bare boards were sold as a basis for an RS-232 interface.
+
+01:33:28.560 --> 01:33:28.760
+ Yeah.
+
+01:33:29.080 --> 01:33:32.840
+ My, my, my modem also say Westridge 2050.
+
+01:33:33.500 --> 01:33:40.180
+ But if you read the documentation for Timex, the Westridge use two ports to two IO ports.
+
+01:33:40.400 --> 01:33:48.020
+ And if you see the documentation, the internal technical document for Timex, Timex allocate
+
+01:33:48.020 --> 01:33:50.960
+ four ports for the modem.
+
+01:33:51.360 --> 01:33:56.600
+ I assume that the modem created or thinking by Timex is different than the Westridge cell.
+
+01:33:57.100 --> 01:34:02.720
+ Maybe the Westridge is the thousand model adapted to the 2060-A.
+
+01:34:03.180 --> 01:34:07.260
+ It's not the original thinking for the 2060-A.
+
+01:34:07.700 --> 01:34:08.020
+ Yeah.
+
+01:34:08.020 --> 01:34:08.440
+ I don't know.
+
+01:34:08.560 --> 01:34:10.300
+ Cause I know you can use the modem on both, right?
+
+01:34:10.300 --> 01:34:12.620
+ Cause it has a TS-1000 connector on it.
+
+01:34:12.860 --> 01:34:13.080
+ Yep.
+
+01:34:13.200 --> 01:34:15.300
+ Even, even my, even this 2050.
+
+01:34:16.660 --> 01:34:19.340
+ It's, it's got a TS-1000 connector on it.
+
+01:34:19.340 --> 01:34:23.740
+ So, but yeah, I've just never seen one that just kind of popped up my head.
+
+01:34:23.740 --> 01:34:25.400
+ It's like, I remember I was looking at it.
+
+01:34:25.440 --> 01:34:28.160
+ It's like, damn, it says Timex Sinclair 2050 on it.
+
+01:34:28.380 --> 01:34:29.200
+ I'll be damned.
+
+01:34:29.240 --> 01:34:29.900
+ Get some pictures.
+
+01:34:30.460 --> 01:34:37.000
+ I did scan the covers and back covers of some of the books that David didn't have pictures of.
+
+01:34:37.120 --> 01:34:37.480
+ Yep.
+
+01:34:37.540 --> 01:34:40.840
+ So that he, I sent those to him because I'm like, oh, I've got this.
+
+01:34:40.940 --> 01:34:46.160
+ I might as well, well, you know, you know, scan it, took a pictures of a few pieces of hardware, I think.
+
+01:34:47.760 --> 01:34:48.160
+ Yeah.
+
+01:34:48.300 --> 01:34:48.460
+ Yeah.
+
+01:34:48.460 --> 01:34:56.960
+ There was a, there was a, a real time clock module that was made for the 1000 that you took some pictures of for me.
+
+01:34:57.860 --> 01:34:58.300
+ Okay.
+
+01:34:58.600 --> 01:35:01.900
+ And there was that Damco spectrum ROM.
+
+01:35:02.160 --> 01:35:02.380
+ Yep.
+
+01:35:02.780 --> 01:35:07.500
+ That fits on the back extension that actually got shipped out.
+
+01:35:07.540 --> 01:35:07.860
+ Yep.
+
+01:35:07.860 --> 01:35:14.600
+ That's the twister that goes with the, uh, Damco sold the, um.
+
+01:35:14.740 --> 01:35:15.280
+ Waffle drive.
+
+01:35:15.620 --> 01:35:16.060
+ Thank you.
+
+01:35:16.060 --> 01:35:16.520
+ Yes.
+
+01:35:16.640 --> 01:35:18.240
+ The, the BSR version.
+
+01:35:18.560 --> 01:35:21.960
+ Um, and, and with that twister board.
+
+01:35:22.480 --> 01:35:22.960
+ Yeah.
+
+01:35:24.000 --> 01:35:24.480
+ Cool.
+
+01:35:26.300 --> 01:35:26.740
+ Um.
+
+01:35:27.100 --> 01:35:29.120
+ Twister board or was just, uh, oh, okay.
+
+01:35:29.160 --> 01:35:30.480
+ It's, it's a ROM and a twister.
+
+01:35:30.700 --> 01:35:30.940
+ Yeah.
+
+01:35:31.380 --> 01:35:31.980
+ Oh, okay.
+
+01:35:32.120 --> 01:35:32.320
+ Yeah.
+
+01:35:32.520 --> 01:35:34.280
+ Well, it went to someone who bought a waffle drive.
+
+01:35:34.840 --> 01:35:35.760
+ Which is perfect.
+
+01:35:37.540 --> 01:35:42.040
+ Um, I think that went out just recently.
+
+01:35:42.040 --> 01:35:43.180
+ So I went to Carl.
+
+01:35:43.400 --> 01:35:49.340
+ So he's got, also sent him a bunch of the, uh, Exitron spare drives.
+
+01:35:49.800 --> 01:35:50.200
+ Yeah.
+
+01:35:50.320 --> 01:35:50.660
+ Thanks.
+
+01:35:52.740 --> 01:35:54.680
+ He's got the real marking on this.
+
+01:35:55.440 --> 01:35:59.700
+ Well, I know too, this, I also noticed that, you know, there was supposed to be an A and
+
+01:35:59.700 --> 01:36:05.940
+ J for the 2068 and there is one that's in like a case, uh, and I can't remember what
+
+01:36:05.940 --> 01:36:11.760
+ it says on it, but you know, the, the one I have for the 2068, you know, it uses a later
+
+01:36:11.760 --> 01:36:12.880
+ mechanism.
+
+01:36:12.880 --> 01:36:16.740
+ Like I was talking to you before in the other meeting that uses a different tape, right?
+
+01:36:16.740 --> 01:36:18.000
+ It uses a newer tape.
+
+01:36:18.680 --> 01:36:23.320
+ Um, doesn't use the real thin, you know, the skinny tapes that the original, you know,
+
+01:36:23.540 --> 01:36:23.860
+ right.
+
+01:36:23.880 --> 01:36:28.400
+ It uses, I guess you were saying the waffle drive uses the same thicker, it's a thicker
+
+01:36:28.400 --> 01:36:29.920
+ tape, uh, cassette.
+
+01:36:30.660 --> 01:36:35.840
+ Um, but none of those drives that I got were, were, uh, of that, you know, didn't have that
+
+01:36:35.840 --> 01:36:36.660
+ mechanism in it.
+
+01:36:36.920 --> 01:36:41.900
+ I mean, the casing, um, was similar to the one I have.
+
+01:36:42.000 --> 01:36:43.020
+ It was the same.
+
+01:36:43.100 --> 01:36:43.920
+ It looks like to me.
+
+01:36:44.220 --> 01:36:50.960
+ Uh, but the cassette, you know, the mechanism is obviously for the, the, uh, Exitron, you
+
+01:36:50.960 --> 01:36:52.160
+ know, the original Exitrons.
+
+01:36:52.740 --> 01:36:54.300
+ Carl, didn't you get a waffle drive?
+
+01:36:54.760 --> 01:36:55.600
+ I did not.
+
+01:36:55.700 --> 01:36:57.520
+ No, I didn't get the, that one.
+
+01:36:57.980 --> 01:37:01.840
+ I thought you did cause I shipped you the, uh, the Spectrum, the Damco thing.
+
+01:37:02.320 --> 01:37:02.980
+ All right.
+
+01:37:04.040 --> 01:37:05.380
+ Uh, I still have a waffle drive.
+
+01:37:05.480 --> 01:37:07.600
+ So let me pick my, write, write a note.
+
+01:37:09.060 --> 01:37:11.940
+ Do you have a, well, what does it look like?
+
+01:37:11.940 --> 01:37:15.440
+ I don't, I don't know if I know what the waffle drive looks like.
+
+01:37:16.020 --> 01:37:19.820
+ It's the one that's black with the Spectrum, uh, coloring on it.
+
+01:37:20.060 --> 01:37:20.260
+ Yeah.
+
+01:37:20.320 --> 01:37:22.060
+ It's, it's, it's an all black housing.
+
+01:37:23.780 --> 01:37:25.620
+ Well, go ahead.
+
+01:37:25.620 --> 01:37:29.940
+ I have a question regarding the, the, the, the twisted board with the Spectrum ROM.
+
+01:37:31.620 --> 01:37:40.440
+ If you have this, uh, adapter, when you need to disable the internal, uh, ROM memory, you
+
+01:37:40.440 --> 01:37:49.160
+ disable also the, the card, the, the adapter memory when you receive the ROG chip select signal?
+
+01:37:50.040 --> 01:37:55.480
+ Well, looking at the Damco, um, interface, there was a physical switch on it.
+
+01:37:56.120 --> 01:37:59.080
+ So I'm assuming this would turn on or off the, uh, the Spectrum ROM.
+
+01:38:00.360 --> 01:38:02.040
+ Other than that, I don't know much about it.
+
+01:38:03.000 --> 01:38:03.500
+ Okay.
+
+01:38:03.500 --> 01:38:09.800
+ But maybe replace the internal ROM or change the, the Timex ROM by the external EPROM.
+
+01:38:10.520 --> 01:38:14.520
+ But I don't know if receive the bus, the signal, okay.
+
+01:38:15.160 --> 01:38:16.120
+ Disable the ROM.
+
+01:38:16.920 --> 01:38:22.840
+ Like for example, you need to connect an interface one on those twister and this works or not.
+
+01:38:24.280 --> 01:38:25.800
+ Because you need disabled votes.
+
+01:38:25.800 --> 01:38:29.000
+ You need disabled the EPROM plus the internal ROM.
+
+01:38:29.960 --> 01:38:32.120
+ When the interface one say, okay.
+
+01:38:32.680 --> 01:38:35.560
+ But this, this twister is not for the interface one.
+
+01:38:35.560 --> 01:38:39.960
+ It's only for the, uh, uh, roadtronics wafer drive.
+
+01:38:41.400 --> 01:38:42.520
+ Ah, okay.
+
+01:38:42.520 --> 01:38:50.760
+ And it has no, the, the, the wafer drive has not, I think it's just has a, it has a small ROM chip in it, but it doesn't have very much smarts.
+
+01:38:52.120 --> 01:38:53.920
+ All your stuff just shipped out recently.
+
+01:38:53.920 --> 01:38:54.920
+ So the chip is like me.
+
+01:38:55.480 --> 01:38:56.440
+ Take a look at it.
+
+01:38:58.200 --> 01:38:58.560
+ Yeah.
+
+01:38:58.560 --> 01:39:03.360
+ If nobody got the waffle drive, you know, maybe, maybe I should get that, but I think somebody got it.
+
+01:39:04.120 --> 01:39:05.160
+ There were three of them.
+
+01:39:05.800 --> 01:39:07.000
+ Three waffle drives.
+
+01:39:07.720 --> 01:39:08.360
+ Three of them.
+
+01:39:08.360 --> 01:39:08.960
+ I still have one left.
+
+01:39:09.320 --> 01:39:12.040
+ And yeah, there were three waffle drives.
+
+01:39:12.520 --> 01:39:13.080
+ Okay.
+
+01:39:13.740 --> 01:39:16.700
+ I've never, maybe I just haven't.
+
+01:39:21.080 --> 01:39:23.020
+ I got one spare waffle drive.
+
+01:39:23.120 --> 01:39:25.480
+ I also have another waffle drive in pieces.
+
+01:39:26.720 --> 01:39:30.240
+ Um, which, so we'll talk offline, Carl.
+
+01:39:30.760 --> 01:39:31.180
+ Okay.
+
+01:39:31.460 --> 01:39:35.440
+ Cause I also noticed the 1000, you said the AJ 1000 drive?
+
+01:39:35.640 --> 01:39:35.760
+ Yeah.
+
+01:39:35.840 --> 01:39:36.320
+ And then.
+
+01:39:37.000 --> 01:39:37.560
+ Yeah.
+
+01:39:37.600 --> 01:39:38.660
+ It was in the box.
+
+01:39:38.800 --> 01:39:40.940
+ That one's actually really, really late.
+
+01:39:41.160 --> 01:39:41.600
+ Yeah.
+
+01:39:41.600 --> 01:39:42.600
+ That's a late model.
+
+01:39:42.680 --> 01:39:43.580
+ That's like 1985.
+
+01:39:44.060 --> 01:39:48.240
+ I'm like, wow, that's pretty late for a AJ 1000 drive.
+
+01:39:48.380 --> 01:39:51.620
+ I mean, it's actually in a 2000 case.
+
+01:39:51.780 --> 01:39:55.340
+ You know what the 2000 drive is in and it talks about it.
+
+01:39:55.380 --> 01:40:00.300
+ And then they got a sheet that says, you know, I guess they were using the, the memo tech cases,
+
+01:40:00.300 --> 01:40:03.900
+ uh, for, for the interface and they quit making those.
+
+01:40:04.020 --> 01:40:09.520
+ So it's just a bare interface card and they tell you, you know, Hey, don't, don't spill water
+
+01:40:09.520 --> 01:40:12.520
+ on it or touch metal on it, you know, and stuff like that.
+
+01:40:12.520 --> 01:40:14.860
+ And that, uh, and it does have a ROM on it.
+
+01:40:14.860 --> 01:40:15.000
+ Yeah.
+
+01:40:15.000 --> 01:40:16.480
+ Even the 2000 has a ROM.
+
+01:40:17.080 --> 01:40:32.040
+ Um, but I don't, I don't know exactly what the ROM, you know, interfaces to, um, obviously it probably takes over the, the, you know, the load and save commands and kind of intercepts those.
+
+01:40:32.040 --> 01:40:49.300
+ Well, that's, that's that, that's that code that, that ROM is what, um, um, Clark Hawkins, uh, I don't know if you were here for his, uh, when he was on, but that's the, that's what he worked on.
+
+01:40:49.300 --> 01:40:54.420
+ And, and the guy who, uh, did, um, tiny basic, uh, whose name escapes me right now.
+
+01:40:55.480 --> 01:41:01.600
+ Um, anyway, um, wait, can I ask you if you brought a, so there's a tiny basic.
+
+01:41:01.600 --> 01:41:03.300
+ That's already been ported to the 2068.
+
+01:41:03.520 --> 01:41:04.180
+ No, no, no.
+
+01:41:04.180 --> 01:41:20.840
+ The, the guy, there's a guy who's partially responsible for a tiny basic and his name, excuse me, I think maybe, uh, hang on.
+
+01:41:21.080 --> 01:41:21.820
+ I'm getting, it's okay.
+
+01:41:21.840 --> 01:41:23.620
+ I don't want to, I don't want to take this off topic.
+
+01:41:23.740 --> 01:41:24.980
+ We can come to that later.
+
+01:41:25.180 --> 01:41:27.220
+ Not Dennis Allison, but somebody else.
+
+01:41:27.220 --> 01:41:31.020
+ Anyway, um, he worked with, um,
+
+01:41:31.160 --> 01:41:37.960
+ Exatron to develop that, uh, operating system for the, for the, okay.
+
+01:41:38.500 --> 01:41:39.360
+ Exatron floppies.
+
+01:41:39.660 --> 01:41:41.240
+ And I just want to throw it out there too.
+
+01:41:41.320 --> 01:41:48.780
+ I don't know if anybody, uh, like for the 2000 version of the A&J micro drive, you could actually have a parallel printer port.
+
+01:41:48.860 --> 01:41:57.080
+ There was a parallel printer port also built into that, but you needed to have the ROM, um, plugged into the interface board.
+
+01:41:57.080 --> 01:41:59.620
+ And I don't think mine has the parallel stuff.
+
+01:41:59.620 --> 01:42:07.280
+ So I don't know if there's a, you know, probably not a copy of the ROM that they use for the parallel port stuff.
+
+01:42:07.280 --> 01:42:09.120
+ Cause it's got a separate socket in there.
+
+01:42:09.200 --> 01:42:10.060
+ If I recall, right.
+
+01:42:10.220 --> 01:42:10.420
+ Right.
+
+01:42:10.640 --> 01:42:12.020
+ For the parallel port.
+
+01:42:12.280 --> 01:42:15.860
+ 2000 version had was, uh, had two interface connectors.
+
+01:42:16.280 --> 01:42:17.680
+ So you can have two drives.
+
+01:42:17.680 --> 01:42:20.740
+ I found the parallel cable.
+
+01:42:20.940 --> 01:42:22.540
+ So that's also on your way to you, Carl.
+
+01:42:22.980 --> 01:42:23.380
+ Okay.
+
+01:42:24.360 --> 01:42:28.840
+ So I, a lot, a lot of loose stuff I had running around my guy cause a hardware guy that's throwing his box.
+
+01:42:30.700 --> 01:42:38.380
+ And I know I haven't, I haven't opened up the, the one that I got from you because that is a TS or that AJ 2000 interface.
+
+01:42:38.780 --> 01:42:45.820
+ I just don't have the drives, uh, the 2000 drive unless, you know, I don't know if the, the old ones will work with it.
+
+01:42:45.840 --> 01:42:46.280
+ I don't know.
+
+01:42:46.660 --> 01:42:49.620
+ Um, but the same pin out, I think.
+
+01:42:49.760 --> 01:42:50.040
+ Yeah.
+
+01:42:50.340 --> 01:42:50.580
+ Yeah.
+
+01:42:51.160 --> 01:42:54.060
+ So you can just plug the box into the interface.
+
+01:42:56.200 --> 01:42:58.280
+ Carl, can you see this, uh, picture here?
+
+01:42:58.680 --> 01:42:59.440
+ I see that.
+
+01:42:59.580 --> 01:42:59.680
+ Yeah.
+
+01:42:59.680 --> 01:43:03.880
+ Li Chen Wang, who wrote, who did that tiny basic and worked with Exitron.
+
+01:43:04.080 --> 01:43:06.940
+ This is a picture of his ROM.
+
+01:43:07.200 --> 01:43:12.060
+ This is, I believe for the, uh, for the model one, but you know, the code would have, um,
+
+01:43:12.800 --> 01:43:13.100
+ Yeah.
+
+01:43:13.160 --> 01:43:17.060
+ Cause I know, I know, uh, Tim sent me two bare boards.
+
+01:43:17.060 --> 01:43:19.180
+ I think that's the, what I'm looking at.
+
+01:43:19.180 --> 01:43:20.420
+ I have two bare boards.
+
+01:43:20.520 --> 01:43:21.740
+ There's nothing on them.
+
+01:43:21.840 --> 01:43:22.500
+ They're just bare.
+
+01:43:23.200 --> 01:43:29.520
+ But, um, yeah, I sent a lot of things to a lot of folks, so I can't, but I still have,
+
+01:43:29.520 --> 01:43:33.540
+ uh, one waffle drive and at least one Exitron drive.
+
+01:43:34.280 --> 01:43:38.600
+ And then some, which I thought might've been for the, for the, uh, Tandy.
+
+01:43:38.820 --> 01:43:44.480
+ And then some cable with like a ribbon cable with an Exitron, something in the middle.
+
+01:43:45.260 --> 01:43:47.100
+ So, uh, I can go get it.
+
+01:43:47.100 --> 01:43:50.040
+ If you want me to show it to you, but I, you know, all fails, I may just start shipping
+
+01:43:50.040 --> 01:43:50.660
+ stuff to Carl.
+
+01:43:51.080 --> 01:43:51.700
+ Here we go.
+
+01:43:52.640 --> 01:43:54.520
+ I'm going to get a letter of complaint from his wife.
+
+01:43:54.680 --> 01:43:56.900
+ He's going to be like, where is this Tim fellow?
+
+01:43:57.040 --> 01:43:57.600
+ Where does he live?
+
+01:43:58.280 --> 01:43:58.520
+ Yeah.
+
+01:43:58.640 --> 01:43:59.500
+ I don't know if he gets to Tim's house.
+
+01:43:59.500 --> 01:44:00.280
+ Far enough away.
+
+01:44:00.800 --> 01:44:03.360
+ Well, I, I, you know, I've used the A and J.
+
+01:44:03.360 --> 01:44:09.480
+ I think, uh, art must've got some from them because I know I, I used them, you know, when
+
+01:44:09.480 --> 01:44:11.860
+ I was developing that diagnostics ROM, right.
+
+01:44:11.860 --> 01:44:13.200
+ Or diagnostics cartridge.
+
+01:44:13.920 --> 01:44:15.800
+ Um, cause I certainly didn't use tape.
+
+01:44:16.100 --> 01:44:16.540
+ Okay.
+
+01:44:16.840 --> 01:44:19.560
+ It was all, that's why I don't have the tapes for that.
+
+01:44:19.560 --> 01:44:22.180
+ Cause I don't think they were ever on tape.
+
+01:44:22.280 --> 01:44:26.260
+ It was all on the, it was all on the A and J 2000 version.
+
+01:44:26.480 --> 01:44:26.920
+ Okay.
+
+01:44:26.960 --> 01:44:28.200
+ That's the drive I was using.
+
+01:44:28.200 --> 01:44:32.900
+ So, um, you know, and I, I had to give all that back, um, when I was done.
+
+01:44:33.000 --> 01:44:36.720
+ So, but I know I saw the 1000 version too, that he had.
+
+01:44:36.820 --> 01:44:41.560
+ So that's why when I got that box from Tim, it's like, wow, this is really similar, but
+
+01:44:41.560 --> 01:44:43.180
+ it's the drive is newer.
+
+01:44:43.440 --> 01:44:47.720
+ You know, that physical drive is in, is in the 2000 versions box.
+
+01:44:47.860 --> 01:44:48.260
+ Yeah.
+
+01:44:48.340 --> 01:44:48.620
+ Right.
+
+01:44:49.260 --> 01:44:53.960
+ And, um, you know, the interface is there and, you know, you put, I guess maybe those
+
+01:44:53.960 --> 01:44:58.180
+ tapes came with it because it was like, you know, Bill had some stuff in there where
+
+01:44:58.180 --> 01:45:00.980
+ he was, you know, prices for it and stuff like that.
+
+01:45:00.980 --> 01:45:07.060
+ And I guess they got it through a, uh, a user group by, um, so it was cheaper.
+
+01:45:07.340 --> 01:45:10.960
+ I mean, I think he bought like five of them or something like that.
+
+01:45:10.960 --> 01:45:14.640
+ And he got a cheaper price, but anyway, yeah, the A and J stuff, I kind of, I just, it's
+
+01:45:14.640 --> 01:45:16.460
+ a little nostalgic for me because I used them.
+
+01:45:16.880 --> 01:45:22.500
+ And so, um, yeah, I mean, if you want to send that stuff, that's fine.
+
+01:45:22.660 --> 01:45:24.860
+ You know, I, I certainly don't mind it.
+
+01:45:26.220 --> 01:45:31.660
+ Hey, uh, real quick, Tim, you're going to work on a, you're going to try to work on
+
+01:45:31.660 --> 01:45:33.840
+ a timeline for the, for Timex.
+
+01:45:35.060 --> 01:45:36.140
+ Uh, more than that.
+
+01:45:36.320 --> 01:45:40.040
+ So I don't like to announce things before I get them mostly done, but we'll talk about
+
+01:45:40.040 --> 01:45:40.200
+ it.
+
+01:45:40.460 --> 01:45:40.620
+ Okay.
+
+01:45:41.680 --> 01:45:45.160
+ So basically you mentioned, you mentioned, you mentioned time and I'm recently in the
+
+01:45:45.160 --> 01:45:47.200
+ spark interest in me.
+
+01:45:47.280 --> 01:45:48.460
+ I like doing research.
+
+01:45:48.460 --> 01:45:49.260
+ I like doing history.
+
+01:45:49.260 --> 01:45:49.980
+ I like computers.
+
+01:45:49.980 --> 01:45:55.480
+ So I want to work on a document that covers the entire timeline of Timex computer corporation.
+
+01:45:55.860 --> 01:45:56.300
+ Cool.
+
+01:45:56.460 --> 01:46:01.600
+ Um, not too, too detailed where it's like, Oh, this is kind of boring, but detailed enough.
+
+01:46:01.600 --> 01:46:06.880
+ And, and, and, you know, uh, I work with David cause he's got all of the material, uh, he
+
+01:46:06.880 --> 01:46:08.080
+ knows what's available.
+
+01:46:08.300 --> 01:46:16.360
+ I just spent yesterday going through, uh, sync magazine timelines, Timex user, uh, you know,
+
+01:46:16.360 --> 01:46:21.980
+ much as they in there, uh, there's a lot of documents in online that have that was, they
+
+01:46:21.980 --> 01:46:23.580
+ were stuff that we're planning to do.
+
+01:46:23.580 --> 01:46:31.900
+ So I can be part of it, um, George, I read, uh, the two Sinclair books, uh, Sinclair story
+
+01:46:31.900 --> 01:46:38.120
+ and Sinclair and the sunrise technology to talk about how, uh, so I think it's really document
+
+01:46:38.120 --> 01:46:43.200
+ well is that, uh, Timex actually was the second source for the ZX 80, not just the ZX 81.
+
+01:46:43.380 --> 01:46:44.220
+ There's the ZX 80.
+
+01:46:45.520 --> 01:46:51.900
+ So, uh, so eventually it'll be a, I'm thinking it's probably like 20, 30 pages or about Smith
+
+01:46:51.900 --> 01:46:52.900
+ more if there's pictures.
+
+01:46:52.900 --> 01:46:57.180
+ And so, uh, it'll take a bit of time to work on, but I think it'll be interesting to do
+
+01:46:57.180 --> 01:46:57.320
+ it.
+
+01:46:57.320 --> 01:47:00.940
+ And again, I'll ping David on it, uh, to help me on this.
+
+01:47:00.940 --> 01:47:04.760
+ Cause he's got all the, knows where things are as a couple of questions.
+
+01:47:04.760 --> 01:47:09.980
+ Maybe I'll generally put questions out, try and find sources of our, uh, information and
+
+01:47:09.980 --> 01:47:13.600
+ try and get, you know, original, uh, some, Oh yeah, this happened.
+
+01:47:13.660 --> 01:47:13.900
+ Well, okay.
+
+01:47:13.900 --> 01:47:14.800
+ Where's that documented?
+
+01:47:15.420 --> 01:47:20.580
+ So, and this would eventually go on to David's site or this would be our actual paper doc or
+
+01:47:20.580 --> 01:47:21.120
+ not a paper.
+
+01:47:21.120 --> 01:47:22.600
+ It'll be a published document.
+
+01:47:22.860 --> 01:47:23.400
+ Uh, yeah.
+
+01:47:23.480 --> 01:47:24.160
+ Go on David's site.
+
+01:47:24.180 --> 01:47:24.940
+ It'll go on my site.
+
+01:47:25.040 --> 01:47:26.800
+ It'll be, you know, creative commas license.
+
+01:47:27.360 --> 01:47:31.660
+ If anybody's been on my website and looked at the ogre document, it's something like that.
+
+01:47:31.880 --> 01:47:37.120
+ That was a, Hey, wouldn't it be, wouldn't it be nice to have this nice history document
+
+01:47:37.120 --> 01:47:37.380
+ on this?
+
+01:47:37.420 --> 01:47:41.660
+ So I went and did it and that turned out to about 90 pages and took about a year to do.
+
+01:47:42.120 --> 01:47:42.240
+ Yeah.
+
+01:47:42.560 --> 01:47:45.960
+ So this might take about less time, but it'll take, you know, I'll take my time.
+
+01:47:45.960 --> 01:47:48.600
+ I can just rush it out and get it done.
+
+01:47:49.120 --> 01:47:56.980
+ I know Ryan, I know Ryan's kind of into the, you know, when did the 2072 to 2068 name change
+
+01:47:56.980 --> 01:48:00.380
+ happen and, you know, when did they cancel the 2048?
+
+01:48:00.720 --> 01:48:00.920
+ Right.
+
+01:48:00.960 --> 01:48:03.620
+ Because that was obviously in the, in the works.
+
+01:48:03.620 --> 01:48:06.660
+ And of course, all the TS 2000 stuff, right?
+
+01:48:06.700 --> 01:48:12.600
+ Because I think the name change came so late that, you know, most of those books and things
+
+01:48:12.600 --> 01:48:13.900
+ were already kind of written and done.
+
+01:48:14.280 --> 01:48:15.960
+ And so they just called it.
+
+01:48:17.040 --> 01:48:19.320
+ What, uh, what I was fine.
+
+01:48:19.500 --> 01:48:23.160
+ I find and remember too, was just, I think sure.
+
+01:48:23.160 --> 01:48:30.000
+ Lots of those things got started early, probably before they were had nailed down the exact product
+
+01:48:30.000 --> 01:48:32.940
+ numbers, but also there was lots of talk.
+
+01:48:33.040 --> 01:48:38.000
+ And I was seeing in some of the newsletters of mention of the 2000 series, like it was
+
+01:48:38.000 --> 01:48:41.260
+ known that there was planned for multiple things.
+
+01:48:41.260 --> 01:48:46.740
+ And so it always just felt like, okay, well, that's just a generic term for all the computers.
+
+01:48:46.740 --> 01:48:50.940
+ And as obviously later at some point they dropped 2048.
+
+01:48:50.940 --> 01:48:57.820
+ What I noted in things I read was that they were talking about the 2048 and the 2068 together.
+
+01:48:58.060 --> 01:49:03.000
+ So the 72 had already been renamed at that point, but the 48 not dropped, obviously.
+
+01:49:03.040 --> 01:49:05.320
+ And so obviously that came later.
+
+01:49:06.040 --> 01:49:12.340
+ So up until probably late when the 48 was dropped, it was known there was going to be a multi-machine
+
+01:49:12.340 --> 01:49:13.740
+ group.
+
+01:49:14.740 --> 01:49:26.980
+ Um, and certainly before the proper 2000 reworking into the 2068, 2048, um, those references are
+
+01:49:26.980 --> 01:49:30.200
+ probably to the actual 2000 machine itself.
+
+01:49:30.700 --> 01:49:36.720
+ But that was, you know, very early and just prototype, uh, thing.
+
+01:49:37.160 --> 01:49:44.800
+ So I was just noticing these, these things and, uh, I've been trying to keep a, uh, a timeline
+
+01:49:44.800 --> 01:49:47.760
+ document that I need to put some more references in.
+
+01:49:47.860 --> 01:49:49.220
+ That's what I was working on actually.
+
+01:49:49.220 --> 01:49:51.900
+ And I was going to send to, uh, Tim.
+
+01:49:52.040 --> 01:49:57.980
+ I didn't know he was going to go off into a, uh, quite an ambitious effort is that.
+
+01:49:58.400 --> 01:50:01.880
+ So I can certainly send that on if it's of any help.
+
+01:50:02.420 --> 01:50:02.820
+ Sure.
+
+01:50:02.960 --> 01:50:03.220
+ Sure.
+
+01:50:03.340 --> 01:50:03.540
+ Yeah.
+
+01:50:03.540 --> 01:50:05.400
+ This would be a group project.
+
+01:50:05.820 --> 01:50:08.180
+ I'll document about, you know, to health help.
+
+01:50:08.540 --> 01:50:13.720
+ Uh, and then the end there'll be creative commas licensed and just, uh, something I think
+
+01:50:13.720 --> 01:50:14.760
+ it'd be fun to do for me.
+
+01:50:15.120 --> 01:50:19.180
+ I probably spent way too much time yesterday on it, but it was raining.
+
+01:50:19.320 --> 01:50:25.100
+ So I had the time, uh, I want to say maybe six or eight hours doing research, going through
+
+01:50:25.100 --> 01:50:29.460
+ and what I decided to do, uh, previously what I would do is I would get an article from some
+
+01:50:29.460 --> 01:50:30.960
+ magazine printed out.
+
+01:50:31.100 --> 01:50:36.000
+ Well, now what I'm doing is actually annotating it into a word document so that will, the end
+
+01:50:36.000 --> 01:50:41.000
+ result can be the research document with all the information, the original information
+
+01:50:41.000 --> 01:50:44.000
+ and the actual document to read.
+
+01:50:44.600 --> 01:50:52.400
+ And I think a lot of that, that finite information, you know, not finite, uh, the granular information
+
+01:50:52.400 --> 01:50:55.860
+ you're probably going to have to find in the, in some of the newsletters, right?
+
+01:50:56.140 --> 01:51:01.180
+ Especially the big, the bigger user groups, the ones closer to Timex, you know, probably
+
+01:51:01.180 --> 01:51:02.320
+ up there in the Northeast.
+
+01:51:03.120 --> 01:51:05.640
+ Uh, and then maybe obviously some of the ones.
+
+01:51:05.800 --> 01:51:06.540
+ Oh, the Boston computer society, yeah.
+
+01:51:06.820 --> 01:51:07.060
+ Yeah.
+
+01:51:07.060 --> 01:51:11.740
+ I noticed I, so I did find David point me to some, uh, press releases.
+
+01:51:12.100 --> 01:51:14.820
+ I know some, I'm reading like, those are awfully familiar.
+
+01:51:14.820 --> 01:51:19.900
+ I think a lot of the, uh, newsletters, news groups, uh, newsletters just basically echoed
+
+01:51:19.900 --> 01:51:21.260
+ from the press release.
+
+01:51:22.700 --> 01:51:28.480
+ Well, you saw that the one that I, that I think I mentioned was that clearly they were having,
+
+01:51:28.480 --> 01:51:35.900
+ uh, being fed something either from Timex reps or just rumor that for example, the 1500 having
+
+01:51:35.900 --> 01:51:40.300
+ bank switching, um, that obviously never happened.
+
+01:51:40.960 --> 01:51:43.140
+ So I don't know where all that was coming from.
+
+01:51:44.460 --> 01:51:45.980
+ Hey, real quick.
+
+01:51:46.100 --> 01:51:52.060
+ Um, since we only have in theory, five minutes left, um, and some people will want to ditch
+
+01:51:52.060 --> 01:51:53.040
+ in the next five minutes.
+
+01:51:53.280 --> 01:51:57.480
+ Our next meeting is Monday, December 4th at 9 PM.
+
+01:51:57.480 --> 01:52:03.420
+ Um, and perhaps we can actually talk about that 2068 next ideas, uh, going forward.
+
+01:52:04.180 --> 01:52:13.700
+ Um, one of the other things that we talked about in the, um, groups is, um, using the 1000
+
+01:52:13.700 --> 01:52:15.920
+ largely for robotics.
+
+01:52:16.200 --> 01:52:23.440
+ Um, and, um, um, you know, I would love to, I would love to hear if anybody ever explored
+
+01:52:23.440 --> 01:52:24.700
+ that, you know, within our group.
+
+01:52:25.420 --> 01:52:33.340
+ Um, and then one of the other things that really, uh, uh, interests me because, and, and, and
+
+01:52:33.340 --> 01:52:42.860
+ Adam as well is, um, role-playing games on the 2068, you know, in terms of what was
+
+01:52:42.860 --> 01:52:50.980
+ available and, um, Adam's question, uh, uh, was kind of fortuitous because I have this
+
+01:52:50.980 --> 01:52:58.580
+ thing, uh, back to Kickstarter a while back for a game called Notorious, which is a solo,
+
+01:52:58.580 --> 01:53:05.540
+ um, sci-fi tabletop role-playing game for one player.
+
+01:53:05.800 --> 01:53:13.040
+ Um, and the way it's designed is it uses all of these, uh, these tables and it's, I think
+
+01:53:13.040 --> 01:53:14.500
+ it's all B6 based.
+
+01:53:15.180 --> 01:53:23.320
+ Um, so it, my, my belief is that they would lend itself well to a conversion to, you know,
+
+01:53:23.320 --> 01:53:24.280
+ program written in basic.
+
+01:53:24.280 --> 01:53:30.420
+ And so I had started sort of sketching that out in, um, um, you know, in a text editor
+
+01:53:30.420 --> 01:53:31.440
+ a while back.
+
+01:53:31.840 --> 01:53:33.660
+ And that was before I brought up the RPG.
+
+01:53:33.700 --> 01:53:35.420
+ It was, it was several months ago, actually.
+
+01:53:35.520 --> 01:53:35.660
+ Yeah.
+
+01:53:37.040 --> 01:53:37.480
+ Yeah.
+
+01:53:38.520 --> 01:53:38.960
+ Yeah.
+
+01:53:39.020 --> 01:53:40.960
+ I'll, uh, I'll, let's see if I can show that.
+
+01:53:41.540 --> 01:53:43.760
+ Uh, let's see this camera.
+
+01:53:44.420 --> 01:53:46.900
+ I'm going to turn off my background, don't I?
+
+01:53:48.580 --> 01:53:50.320
+ Uh, so here's that, here's that book.
+
+01:53:50.600 --> 01:53:57.300
+ Um, and as you can see, you know, sci-fi-ish, you know, guys that look like bounty hunters.
+
+01:53:57.300 --> 01:54:01.120
+ And that's basically what you're doing is, is for my, for my recollection of, of reading
+
+01:54:01.120 --> 01:54:04.220
+ this is that you're, you're given this sort of, you know, bounty hunter ask assignment
+
+01:54:04.220 --> 01:54:15.840
+ and, um, you go through and, you know, uh, somehow, somehow capture, uh, somebody or do
+
+01:54:15.840 --> 01:54:16.080
+ whatever.
+
+01:54:16.840 --> 01:54:18.740
+ Uh, so there's that.
+
+01:54:19.020 --> 01:54:20.560
+ That's the paper RPG solo.
+
+01:54:21.780 --> 01:54:22.220
+ Yes.
+
+01:54:22.360 --> 01:54:22.520
+ Yeah.
+
+01:54:22.520 --> 01:54:23.100
+ It's a solo game.
+
+01:54:23.580 --> 01:54:24.020
+ Yeah.
+
+01:54:24.520 --> 01:54:29.100
+ And there's actually a number of solo ones, the couple of our solo ones for the fantasy
+
+01:54:29.100 --> 01:54:30.260
+ trip back in the eighties.
+
+01:54:31.040 --> 01:54:35.900
+ And I know that, um, God, who's a flying buff.
+
+01:54:36.060 --> 01:54:41.660
+ There was a, uh, flying Buffalo, another role playing game that was aimed a lot of solo work.
+
+01:54:41.740 --> 01:54:43.620
+ I've been from tunnels and trolls.
+
+01:54:44.000 --> 01:54:44.920
+ Oh, was it, was it solo?
+
+01:54:45.120 --> 01:54:45.360
+ Okay.
+
+01:54:46.220 --> 01:54:46.400
+ Okay.
+
+01:54:48.800 --> 01:54:49.200
+ Yeah.
+
+01:54:49.300 --> 01:54:50.480
+ Tunnels and trolls had problems.
+
+01:54:50.660 --> 01:54:53.100
+ Their spells were like the control spell is called.
+
+01:54:53.380 --> 01:54:55.800
+ That's a massive, you know, you read this ago.
+
+01:54:56.500 --> 01:54:56.820
+ Okay.
+
+01:54:56.820 --> 01:54:57.200
+ I'm done.
+
+01:54:57.460 --> 01:54:57.780
+ Okay.
+
+01:54:59.040 --> 01:54:59.460
+ All right.
+
+01:54:59.520 --> 01:55:00.980
+ You had, you had me for a second there, Tim.
+
+01:55:02.180 --> 01:55:04.940
+ So I actually had a copy of tunnels and trolls and handed it up.
+
+01:55:05.020 --> 01:55:05.140
+ Nope.
+
+01:55:05.160 --> 01:55:05.660
+ Not for me.
+
+01:55:05.700 --> 01:55:11.240
+ So I was, I was kind of collecting a lot of RPGs for a while cheap, you know, cause I'd
+
+01:55:11.240 --> 01:55:15.320
+ get them discounted or, oh, you know, the, uh, the go to the conventions and go to the
+
+01:55:15.320 --> 01:55:16.940
+ flea market section and buy things there.
+
+01:55:17.680 --> 01:55:18.000
+ Yeah.
+
+01:55:19.100 --> 01:55:19.420
+ Yeah.
+
+01:55:19.500 --> 01:55:23.600
+ So the, you know, I've got, I've got a couple of these sort of solo RPG things, but this
+
+01:55:23.600 --> 01:55:26.240
+ notorious one looked like it would lend itself well.
+
+01:55:26.440 --> 01:55:34.520
+ And that maybe the artwork work could be somehow converted a little bit, um, similar to what Adam
+
+01:55:34.520 --> 01:55:37.860
+ has done in the, um, Valley Alley world.
+
+01:55:39.140 --> 01:55:42.340
+ Oh, so you, yeah, no one will know what you're talking about.
+
+01:55:42.480 --> 01:55:42.740
+ Exactly.
+
+01:55:43.160 --> 01:55:43.320
+ Yeah.
+
+01:55:43.800 --> 01:55:49.100
+ If you get the storage device going, you can basically store the artwork as a JPEGs or whatever
+
+01:55:49.100 --> 01:55:49.780
+ gifts.
+
+01:55:50.120 --> 01:55:50.520
+ Yeah.
+
+01:55:50.720 --> 01:55:54.000
+ And, uh, and just, just load them from storage.
+
+01:55:54.240 --> 01:55:54.500
+ Yeah.
+
+01:55:54.780 --> 01:55:54.980
+ Yeah.
+
+01:55:54.980 --> 01:55:55.160
+ Yeah.
+
+01:55:55.160 --> 01:55:55.180
+ Yeah.
+
+01:55:55.180 --> 01:55:56.000
+ Because it's not tape.
+
+01:55:56.020 --> 01:55:56.900
+ It'll be so much faster.
+
+01:55:58.280 --> 01:55:58.680
+ Yes.
+
+01:55:58.720 --> 01:56:02.240
+ And so you just, it doesn't matter how much it just loaded directly to the screen.
+
+01:56:02.320 --> 01:56:04.000
+ You got infinite amount of storage space.
+
+01:56:04.120 --> 01:56:07.000
+ Well, not infinite, but a lot, a lot to load up images.
+
+01:56:07.140 --> 01:56:07.360
+ Yep.
+
+01:56:08.240 --> 01:56:08.640
+ Yeah.
+
+01:56:08.840 --> 01:56:09.380
+ Yeah, exactly.
+
+01:56:10.400 --> 01:56:15.420
+ Um, so Adam, I don't know, are you interested in programming in basic on the 2068?
+
+01:56:16.560 --> 01:56:17.640
+ Oh, I don't know.
+
+01:56:17.760 --> 01:56:22.220
+ Um, Ryan and I have actually talked about, um, the use cases that are going to be used
+
+01:56:22.220 --> 01:56:27.340
+ for this device that we were talking about with the Pico earlier in the, um, meeting and
+
+01:56:27.340 --> 01:56:32.360
+ how many people will actually be saving to the device rather than loading from it.
+
+01:56:32.800 --> 01:56:37.180
+ Um, and we were wondering what's the percentage of people who actually will use it for that?
+
+01:56:37.340 --> 01:56:42.180
+ I mean, we, we don't know, but I mean, not very many, I suspect, you know?
+
+01:56:42.720 --> 01:56:43.780
+ Well, yeah, right.
+
+01:56:43.940 --> 01:56:48.780
+ I think that the use case for people saving is also the same size as the use case for people
+
+01:56:48.780 --> 01:56:50.360
+ who want a Ram disc.
+
+01:56:53.480 --> 01:56:54.480
+ A hundred percent.
+
+01:56:54.480 --> 01:56:54.480
+ A hundred percent.
+
+01:56:54.480 --> 01:56:58.860
+ It's a very small group of us.
+
+01:56:58.860 --> 01:57:06.360
+ For those who don't have practice, I used my A&J 2000 alongside the Oligar, both the same,
+
+01:57:06.360 --> 01:57:07.540
+ almost the same time.
+
+01:57:07.540 --> 01:57:11.120
+ But back and forth, I could transfer files.
+
+01:57:13.660 --> 01:57:16.220
+ What did you use to switch back and forth, uh, Paul?
+
+01:57:16.220 --> 01:57:20.760
+ Uh, the A&J micro drive, the A&J 2000.
+
+01:57:21.420 --> 01:57:22.080
+ Yeah, how did you switch?
+
+01:57:23.660 --> 01:57:24.860
+ Just used them in parallel.
+
+01:57:25.380 --> 01:57:25.760
+ Yeah.
+
+01:57:26.180 --> 01:57:26.620
+ Oh, okay.
+
+01:57:27.100 --> 01:57:28.060
+ Different commands.
+
+01:57:29.000 --> 01:57:29.700
+ Oh, okay.
+
+01:57:30.080 --> 01:57:30.360
+ Okay.
+
+01:57:31.280 --> 01:57:37.120
+ And so they would kick in their own, um, kick in their own ROM based on their own schemas.
+
+01:57:37.440 --> 01:57:40.720
+ Yeah, on the flags that were sent to it or triggered.
+
+01:57:42.660 --> 01:57:44.000
+ Okay, cool.
+
+01:57:46.000 --> 01:57:46.400
+ Cool.
+
+01:57:46.500 --> 01:57:50.420
+ So, uh, Carl, you'll be ready to do show and tell, right?
+
+01:57:51.360 --> 01:57:54.140
+ Uh, next meeting or the one after?
+
+01:57:55.140 --> 01:57:57.980
+ Thanksgiving's coming up, so there might be some time off there.
+
+01:57:58.120 --> 01:58:00.720
+ I don't, yeah, I got some projects.
+
+01:58:00.720 --> 01:58:04.400
+ Like I said, I wanted to do that 1500 that's silver, right?
+
+01:58:04.460 --> 01:58:11.240
+ And, uh, I wanted to mail, I actually want to make a 2000, uh, in a 1500 case, right?
+
+01:58:11.260 --> 01:58:14.980
+ With the black, cause I had to get a spectrum keyboard and all that kind of thing.
+
+01:58:14.980 --> 01:58:21.660
+ But anyway, just, you know, they're, they're, they're irrelevant as far as reality is concerned,
+
+01:58:21.660 --> 01:58:23.580
+ but it'd be nice to have a physical.
+
+01:58:23.580 --> 01:58:29.240
+ You know, Carl, I find it awfully suspicious, uh, that you have a Timex Sinclair 2050 modem
+
+01:58:29.240 --> 01:58:33.520
+ and you're the person who wants to make all of this hardware that never existed before.
+
+01:58:34.460 --> 01:58:35.660
+ Yeah.
+
+01:58:37.900 --> 01:58:38.340
+ Yeah.
+
+01:58:38.480 --> 01:58:42.560
+ Well, you know, I was surprised when I saw that, uh, that label on there.
+
+01:58:42.560 --> 01:58:48.820
+ I was like, I don't know that they ever made any, you know, that said Timex Sinclair on them.
+
+01:58:49.220 --> 01:58:53.920
+ You know, I'm sure they did, you know, they probably were in the warehouse getting ready
+
+01:58:53.920 --> 01:59:02.020
+ to be shipped out, but, um, yeah, that's, I was actually kind of surprised there, that
+
+01:59:02.020 --> 01:59:06.700
+ there weren't, as you, as you just said, is that surely they must've had some labeled that
+
+01:59:06.700 --> 01:59:08.020
+ way already.
+
+01:59:08.520 --> 01:59:08.920
+ Right.
+
+01:59:09.000 --> 01:59:14.600
+ And all, like I said, all the ones I've seen, even back then, back, you know, in 84, they,
+
+01:59:14.700 --> 01:59:17.460
+ they said Westridge, cause I mean, there was the story on it, right.
+
+01:59:17.460 --> 01:59:24.100
+ That Timex was ready to come out with them and they folded and, uh, anchor automation decided
+
+01:59:24.100 --> 01:59:24.940
+ to sell them anyway.
+
+01:59:26.160 --> 01:59:26.740
+ Oh yeah.
+
+01:59:26.740 --> 01:59:32.320
+ That's another thing, but let me just spotlight this real quick here.
+
+01:59:32.520 --> 01:59:41.380
+ So to your point, um, um, Carl, they made, you know, Timex made a lot of labels, it seems,
+
+01:59:41.380 --> 01:59:42.480
+ you know, for things.
+
+01:59:42.480 --> 01:59:52.700
+ And it's kind of hard to tell, but this one is, um, it's a real thin, um, um, label and
+
+01:59:52.700 --> 01:59:58.300
+ you can, you can, it's got a, a, a sort of puckering to it the way that it's, um, a dome
+
+01:59:58.300 --> 01:59:58.720
+ to it.
+
+01:59:59.360 --> 02:00:06.440
+ Well, no, it's, it's, it has, it's, it's got a convex curve, um, like I said, it's real hard,
+
+02:00:06.500 --> 02:00:12.920
+ but it's because I think, um, you know, whatever the plastic, uh, on top of it has a different,
+
+02:00:13.360 --> 02:00:16.920
+ has shrunk at a different rate than the, maybe the paper underneath.
+
+02:00:16.920 --> 02:00:17.280
+ Right.
+
+02:00:17.340 --> 02:00:18.840
+ So it's curling, right.
+
+02:00:19.340 --> 02:00:22.460
+ Are those actually, but this one,
+
+02:00:22.700 --> 02:00:35.340
+ or for the, the, the 1000 kind of cutout, but the, those were meant for the, the 1000
+
+02:00:35.340 --> 02:00:37.920
+ shaped prototype, right?
+
+02:00:38.020 --> 02:00:43.280
+ That's what, that's what my suspicion is, is that these were, you know, these are clearly,
+
+02:00:43.280 --> 02:00:51.500
+ you know, iterations of labels that they were thinking about using for the, um, um,
+
+02:00:51.500 --> 02:00:57.540
+ and as I mentioned, you know, to you, David, that I would like to get one of the black ones
+
+02:00:57.540 --> 02:00:58.880
+ or maybe two of them.
+
+02:00:58.880 --> 02:01:01.880
+ I don't know if you want to give, you know, take that away.
+
+02:01:02.020 --> 02:01:07.760
+ So many, you only have four of them, but, uh, cause I do want to make at least two of
+
+02:01:07.760 --> 02:01:10.060
+ the 1500s in the 1000 case.
+
+02:01:10.340 --> 02:01:16.080
+ And I think the black on silver instead of the silver on black would be kind of cool, but
+
+02:01:16.080 --> 02:01:20.380
+ anyway, that's why they were, maybe that's why they were black, you know, cause they, but
+
+02:01:20.380 --> 02:01:21.360
+ it's, it's hard to say.
+
+02:01:21.440 --> 02:01:25.280
+ I mean, there's, I don't have any documentation about, about this, you know, at all.
+
+02:01:25.280 --> 02:01:31.340
+ And like I said, I can, you know, I, I had a sheet I made decades ago where I scanned in
+
+02:01:31.340 --> 02:01:37.340
+ a 2068 one or one of the, one of the real labels and I just, I just copied them, you
+
+02:01:37.340 --> 02:01:42.520
+ know, I made them the right size and I copied, you know, there's probably like, I don't know,
+
+02:01:42.560 --> 02:01:48.080
+ 50 labels on that sheet that I have, but I went in there and edited it so that I made
+
+02:01:48.080 --> 02:01:53.020
+ like a 2000, a 2010, 2020, 2030, 2040, 2050.
+
+02:01:53.340 --> 02:01:56.100
+ So, I mean, they're already pre-made.
+
+02:01:56.320 --> 02:02:00.480
+ I just, you know, need to print them out on, on a, you know, adhesive paper.
+
+02:02:00.480 --> 02:02:07.040
+ And then I can, I've got, um, clear, uh, spray that you can spray on the paper, right?
+
+02:02:07.060 --> 02:02:08.520
+ So it's sealed, you know, they won't.
+
+02:02:08.940 --> 02:02:13.980
+ And so I've used that years ago to put labels on different things, but I haven't done that
+
+02:02:13.980 --> 02:02:17.760
+ in recent memory, but that's kind of what I had planned to do with the 1500.
+
+02:02:18.080 --> 02:02:19.080
+ Right.
+
+02:02:19.080 --> 02:02:21.340
+ And, uh, the 2000, right.
+
+02:02:21.360 --> 02:02:25.800
+ When I make, when I make that, um, so I have that, but you know, those aren't original
+
+02:02:25.800 --> 02:02:31.180
+ stickers, you know, like those are, uh, those are, you know, real physical stickers.
+
+02:02:31.420 --> 02:02:31.820
+ Right.
+
+02:02:32.380 --> 02:02:36.760
+ Um, and the other thing too, is kind of since we're on the 1500 thing is the ROM.
+
+02:02:36.920 --> 02:02:39.220
+ I sent some pictures in the list.
+
+02:02:39.400 --> 02:02:39.720
+ Yes.
+
+02:02:40.000 --> 02:02:41.160
+ I don't know if you saw those.
+
+02:02:41.260 --> 02:02:41.480
+ Yep.
+
+02:02:41.800 --> 02:02:41.980
+ Yep.
+
+02:02:42.260 --> 02:02:42.820
+ Yeah.
+
+02:02:43.440 --> 02:02:43.820
+ Cause, uh, yeah.
+
+02:02:43.860 --> 02:02:48.000
+ Cause what's his name had an earlier one, an early 1500 and has a Tachi.
+
+02:02:48.080 --> 02:02:48.640
+ Yeah.
+
+02:02:48.720 --> 02:02:53.280
+ It has a Tachi ROM on it, but the later one part that is the, what is what.
+
+02:02:53.800 --> 02:02:54.240
+ Yeah.
+
+02:02:54.380 --> 02:02:59.940
+ And the, the, the, the six digit after it is the same on both the, the later one, because
+
+02:02:59.940 --> 02:03:03.820
+ it says Timex Sinclair or copyright Sinclair, copyright Timex.
+
+02:03:03.900 --> 02:03:07.080
+ Kind of like they, you like in most of the 2068s.
+
+02:03:07.180 --> 02:03:07.320
+ Yep.
+
+02:03:07.680 --> 02:03:08.000
+ Yeah.
+
+02:03:08.120 --> 02:03:12.580
+ They have, I don't know who made those particular chips, but they don't have the 338.
+
+02:03:13.260 --> 02:03:13.620
+ Right.
+
+02:03:13.700 --> 02:03:18.360
+ The date codes right before it, but the 810, whatever the other digits are that they're
+
+02:03:18.360 --> 02:03:18.800
+ the same.
+
+02:03:19.100 --> 02:03:19.340
+ Okay.
+
+02:03:19.340 --> 02:03:21.580
+ So it's obviously the same ROM, but, um, anyway.
+
+02:03:21.940 --> 02:03:22.300
+ Yeah.
+
+02:03:22.300 --> 02:03:26.100
+ If you can find some, that would be, uh, then I'll have to modify the socket.
+
+02:03:26.100 --> 02:03:29.940
+ Cause I think an EEPROM doesn't have the same pin out as those.
+
+02:03:30.020 --> 02:03:30.160
+ Yeah.
+
+02:03:30.160 --> 02:03:32.580
+ I'm going to have to hack it in there.
+
+02:03:32.740 --> 02:03:37.300
+ But, um, that's a Ryan's point, you know, well, we talked about it on the list that there's
+
+02:03:37.300 --> 02:03:42.620
+ no, there's no real difference between the ROMs, uh, other than the cartridge, you know,
+
+02:03:42.620 --> 02:03:46.500
+ where the Ram check was, they kind of fudged that up and put the cartridge check in there.
+
+02:03:47.240 --> 02:03:52.520
+ Um, and there's no ports or anything on the, on the SCLD that I know of.
+
+02:03:52.520 --> 02:03:53.940
+ I don't think that it's possible.
+
+02:03:53.940 --> 02:03:57.940
+ There might be some ports there that you could talk to it, but I don't really think it changes
+
+02:03:57.940 --> 02:04:04.600
+ anything other than what we already kind of mentioned with the Ram, uh, RM signal line,
+
+02:04:04.600 --> 02:04:05.020
+ right.
+
+02:04:05.020 --> 02:04:07.140
+ Where it would actually move the memory.
+
+02:04:07.140 --> 02:04:07.440
+ Yeah.
+
+02:04:07.540 --> 02:04:10.860
+ It would relocate the built-in Ram higher in memory.
+
+02:04:11.240 --> 02:04:11.720
+ Yeah.
+
+02:04:12.340 --> 02:04:20.100
+ So you could have 32 K cause they, they definitely talk about that in the manual and, and, uh,
+
+02:04:20.100 --> 02:04:28.000
+ in the 15, 10 manual talks about using the, you can use the Ram pack on a 1500.
+
+02:04:28.340 --> 02:04:34.040
+ You have to use it really on a 1000 cause you have to have the 16 K for the cartridges.
+
+02:04:34.320 --> 02:04:38.860
+ You can't just plug the 15, 10 into a 1000 and start loading cartridges.
+
+02:04:39.180 --> 02:04:40.640
+ You don't have enough Ram.
+
+02:04:42.340 --> 02:04:49.660
+ I was just, don't forget the, uh, don't forget the extra bugs, the 1500 ramen ads.
+
+02:04:49.920 --> 02:04:50.320
+ Yes.
+
+02:04:50.440 --> 02:04:50.700
+ Yeah.
+
+02:04:50.780 --> 02:04:52.580
+ And then there's other people that talk about that.
+
+02:04:52.620 --> 02:04:55.280
+ It made its own new bugs because of that.
+
+02:04:55.280 --> 02:05:05.000
+ So, well, we've, uh, wasted another two hours, not wasted.
+
+02:05:05.380 --> 02:05:07.140
+ Adam, are you, do you have your book club?
+
+02:05:07.680 --> 02:05:08.320
+ Oh no.
+
+02:05:08.380 --> 02:05:09.180
+ I've stopped going to that.
+
+02:05:09.360 --> 02:05:13.240
+ Uh, uh, uh, ever since I went to the hospital, I, uh, it's hard for me.
+
+02:05:13.300 --> 02:05:14.020
+ I'm not driving now.
+
+02:05:14.160 --> 02:05:14.740
+ So, okay.
+
+02:05:14.900 --> 02:05:16.440
+ Um, so no.
+
+02:05:16.940 --> 02:05:17.300
+ All right.
+
+02:05:17.520 --> 02:05:17.720
+ Yeah.
+
+02:05:18.120 --> 02:05:24.660
+ Um, well, well, in case, uh, Carl, in case anybody missed it or Carl missed it, I was just
+
+02:05:24.660 --> 02:05:28.840
+ going to say again, my, I was going to hang out in the discord chat.
+
+02:05:28.940 --> 02:05:29.760
+ If anyone's interested.
+
+02:05:30.300 --> 02:05:30.580
+ Yeah.
+
+02:05:30.780 --> 02:05:31.060
+ Yeah.
+
+02:05:31.060 --> 02:05:39.140
+ Um, Lewis set up this awesome discord chat and we'll have to figure out a way to make that
+
+02:05:39.140 --> 02:05:39.640
+ well-known.
+
+02:05:40.920 --> 02:05:41.280
+ Yeah.
+
+02:05:41.320 --> 02:05:43.080
+ And you don't have to install really anything either.
+
+02:05:43.140 --> 02:05:44.440
+ It can run right through the browser.
+
+02:05:44.800 --> 02:05:45.680
+ So that's kind of nice.
+
+02:05:46.000 --> 02:05:46.180
+ Yeah.
+
+02:05:46.860 --> 02:05:47.220
+ Yeah.
+
+02:05:47.620 --> 02:05:47.820
+ Yeah.
+
+02:05:47.820 --> 02:05:52.180
+ So hang out with, hang out with Ryan and, and Adam, are you going to be there?
+
+02:05:53.060 --> 02:05:56.860
+ Uh, I'm, I'm not sure Valerie and my wife and I might do something after this.
+
+02:05:58.200 --> 02:05:58.860
+ I'm not sure.
+
+02:05:59.040 --> 02:05:59.380
+ What?
+
+02:05:59.860 --> 02:06:00.760
+ Oh my God.
+
+02:06:01.080 --> 02:06:02.100
+ It sounds like Jeff will be there though.
+
+02:06:04.620 --> 02:06:07.060
+ You know, I did have a, one, one final question.
+
+02:06:07.060 --> 02:06:13.880
+ Cause we ended up, uh, about half an hour ago, um, kind of skipping to other subjects, but
+
+02:06:13.880 --> 02:06:19.720
+ in the end, when, what, in the next two weeks is the Pico device going to be available
+
+02:06:19.720 --> 02:06:29.300
+ or, um, so, um, we are just building up a, a body of, of, um, Picos and expansion boards.
+
+02:06:30.060 --> 02:06:36.400
+ Um, Jeff, I think you said you were going to send or did send more already.
+
+02:06:36.500 --> 02:06:40.340
+ I can't remember on, on the way, 15 more Pico boards and five more expansion.
+
+02:06:40.460 --> 02:06:40.900
+ Okay.
+
+02:06:40.900 --> 02:06:47.880
+ And I've got, I've got a pile of them, you know, on, on my desk that, uh, are 90% ready.
+
+02:06:48.340 --> 02:06:57.320
+ So, um, there's an email list for this and for folks on the email list who, um, you know,
+
+02:06:57.320 --> 02:07:00.580
+ who helped us out by telling us that they were really interested.
+
+02:07:01.260 --> 02:07:07.300
+ Um, those folks are going to get some emails a little bit later this evening saying, you
+
+02:07:07.300 --> 02:07:09.560
+ know, you can go pick what you want.
+
+02:07:11.120 --> 02:07:21.780
+ Um, and then it'll be, uh, available to, uh, everybody, um, probably this week is my guess.
+
+02:07:22.720 --> 02:07:23.160
+ Yeah.
+
+02:07:23.340 --> 02:07:25.860
+ I'm curious how many pre-orders you got.
+
+02:07:26.000 --> 02:07:29.280
+ I mean, probably not that many, obviously, but, or maybe more than I'm thinking.
+
+02:07:29.780 --> 02:07:45.440
+ I capped it at, um, um, um, 20 board commitments, but, uh, there was at least two people who said,
+
+02:07:45.440 --> 02:07:49.760
+ you know, I want one of this kind and one of that kind.
+
+02:07:50.760 --> 02:07:53.560
+ Um, so the actual number is 18.
+
+02:07:53.880 --> 02:07:58.180
+ So 18 people, but 20 commitments across those 18 folks.
+
+02:07:59.180 --> 02:07:59.580
+ Wow.
+
+02:07:59.680 --> 02:08:00.520
+ That's pretty good then.
+
+02:08:00.980 --> 02:08:01.200
+ Yeah.
+
+02:08:01.620 --> 02:08:01.840
+ Yeah.
+
+02:08:01.900 --> 02:08:05.180
+ Well, it might be all you ever sell.
+
+02:08:05.480 --> 02:08:05.720
+ Yeah.
+
+02:08:05.720 --> 02:08:09.640
+ That might be all you ever sell, but no, no, I think that there's, I think that there's,
+
+02:08:09.660 --> 02:08:15.940
+ you know, enough folks who want, you know, who want something besides tape that, uh, you know,
+
+02:08:15.940 --> 02:08:22.400
+ and it'll be available, uh, Jeff's, Jeff's, uh, spotted some things that he wants to improve
+
+02:08:22.400 --> 02:08:24.260
+ for a next iteration.
+
+02:08:25.140 --> 02:08:32.820
+ Um, so there'll be another re-spin and, uh, depending upon what Ricardo and Gustavo come
+
+02:08:32.820 --> 02:08:37.780
+ up with, um, there could be a further re-spin of the board.
+
+02:08:38.220 --> 02:08:43.760
+ I could definitely see something like that, or, you know, that setup going into the 2060
+
+02:08:43.760 --> 02:08:44.560
+ expansion unit.
+
+02:08:45.240 --> 02:08:45.760
+ Yeah.
+
+02:08:45.900 --> 02:08:49.660
+ Being part of that, because that's basically what that was.
+
+02:08:49.660 --> 02:08:50.460
+ We haven't talked about that yet, this meeting.
+
+02:08:51.120 --> 02:08:51.560
+ There you go.
+
+02:08:56.120 --> 02:08:57.560
+ Yeah, hit me up, Carl.
+
+02:08:59.760 --> 02:09:05.900
+ No, this is a good point, because we support a single board with the old resource there.
+
+02:09:06.240 --> 02:09:09.100
+ We avoid conflicts between different devices.
+
+02:09:09.100 --> 02:09:14.660
+ That would be great with the memory management unit, also storage or communication.
+
+02:09:15.040 --> 02:09:21.560
+ If we can solve the issue in a single board plus an expansion in the back part, will be great.
+
+02:09:21.560 --> 02:09:28.880
+ Like a similar BU, but with, with a, with a new, with a new points, you know, Ethernet connectivity
+
+02:09:28.880 --> 02:09:32.460
+ and another, and other resources.
+
+02:09:32.460 --> 02:09:37.740
+ The problem is the cost, personally, not the imagination.
+
+02:09:37.740 --> 02:09:40.340
+ I don't know what you're talking about, Gustavo.
+
+02:09:40.340 --> 02:09:42.200
+ I can make it as expensive as you want.
+
+02:09:46.980 --> 02:09:54.460
+ But, you know, and I know me and Ryan have talked about it and, you know, the internal, how the internals
+
+02:09:54.460 --> 02:09:55.360
+ would kind of lay out.
+
+02:09:55.500 --> 02:10:02.700
+ And so we've got a bunch of ideas, you know, how the boards would be, you know, we were, you know,
+
+02:10:02.700 --> 02:10:07.800
+ originally I was thinking just one big board would be in there and you would have sockets for, you know,
+
+02:10:07.800 --> 02:10:10.600
+ we had talked about putting another sound chip in there.
+
+02:10:12.020 --> 02:10:17.080
+ But I'm thinking maybe breaking the main board into three sections.
+
+02:10:17.600 --> 02:10:21.280
+ So if you only want a few things, then you only need to buy the first board.
+
+02:10:21.380 --> 02:10:23.240
+ And the second board would plug into that one.
+
+02:10:23.460 --> 02:10:25.520
+ And then the third board would plug into that one.
+
+02:10:25.600 --> 02:10:30.480
+ So if you wanted, like, the full width of the BEU unit to be all PC boards.
+
+02:10:30.640 --> 02:10:35.480
+ And then, you know, but it's, it really, we'll have to iron that out.
+
+02:10:36.000 --> 02:10:37.920
+ The problem with this architecture is the noise.
+
+02:10:38.200 --> 02:10:45.400
+ If you put a board, a board, a board, the last board, receive many noise and maybe have a problem.
+
+02:10:46.360 --> 02:10:51.340
+ It's better if you put all the resources in a single board and connect this board to the computer.
+
+02:10:52.960 --> 02:11:00.120
+ Another interesting question is we can add more sound chips on there, but what software handled that?
+
+02:11:00.880 --> 02:11:04.880
+ Well, it'll be, it'll be in parallel with the one that's already in the 2068.
+
+02:11:05.020 --> 02:11:08.320
+ So we could get, I think the discussion was around stereo sound.
+
+02:11:09.320 --> 02:11:14.240
+ So basically you're not even using the one that's in the 2068, but they're connected together.
+
+02:11:14.420 --> 02:11:18.080
+ So, I mean, you're talking to both of them at the same time, right?
+
+02:11:18.100 --> 02:11:20.340
+ So you're sending the same information to both of them.
+
+02:11:20.580 --> 02:11:24.540
+ But the only problem you're going to have there is the speaker that's in the 2068.
+
+02:11:24.660 --> 02:11:28.560
+ You'd have to be able to disconnect that because then you would hear, well, I don't know.
+
+02:11:28.620 --> 02:11:36.880
+ I mean, you're going to hear the same thing, but you would ultimately be able to do stereo sound on the output of the back of the BEU, right?
+
+02:11:36.980 --> 02:11:37.580
+ Instead of mono.
+
+02:11:37.580 --> 02:11:43.380
+ I think it was, I think it was an alternative to try to do a stereo mod inside the computer.
+
+02:11:44.920 --> 02:11:49.560
+ You just tack on one that was already modded, basically.
+
+02:11:51.160 --> 02:12:00.520
+ But I don't know how difficult, like, it would be to just to go in and at least put a switch or to kill the internal speaker.
+
+02:12:00.640 --> 02:12:02.200
+ That's probably a lot easier to do.
+
+02:12:04.200 --> 02:12:06.560
+ Yeah, but, you know, all the outputs are tied together.
+
+02:12:06.700 --> 02:12:11.520
+ There's three outputs of the chip, and they're all tied together inside on the 2068 board.
+
+02:12:11.860 --> 02:12:20.160
+ Yeah, so the idea was you put one on an expansion that wasn't tied up, and you could configure it to a couple of stereo options.
+
+02:12:20.640 --> 02:12:20.960
+ Right.
+
+02:12:21.060 --> 02:12:23.280
+ And it would talk to the same I.O. ports, right?
+
+02:12:23.320 --> 02:12:25.060
+ So you'd be using them in parallel.
+
+02:12:26.120 --> 02:12:28.240
+ It's kind of a waste of resources, but.
+
+02:12:29.500 --> 02:12:36.460
+ And then that would go feed right into, say, like the display RGB out.
+
+02:12:38.560 --> 02:12:43.880
+ You could run that stereo sound into that connector, too, right?
+
+02:12:44.540 --> 02:13:05.760
+ Yeah, and I hate to keep riding the FPGA hobby horse, but, I mean, you could build a reasonably cost-effective expansion that would have, you know, full video and a sound chip emulator in the FPGA along with, you know, some other goodies.
+
+02:13:05.980 --> 02:13:10.620
+ And that's, you know, essentially twice the size of your thumb.
+
+02:13:11.540 --> 02:13:12.780
+ Right, yeah.
+
+02:13:12.920 --> 02:13:20.420
+ So, yeah, they could all be emulated, and that chip's kind of getting harder to get physically, you know, the real chips nowadays.
+
+02:13:20.700 --> 02:13:22.780
+ So, you know, that may be an option.
+
+02:13:22.860 --> 02:13:24.980
+ That's why we kind of wanted to split the boards inside.
+
+02:13:25.300 --> 02:13:29.820
+ I don't know if the RF noise is going to be a big issue there, because they're all going to be in one chassis.
+
+02:13:31.540 --> 02:13:39.940
+ But it was just kind of a cost-savings thing, because, like I said, maybe you don't need all that, or you want to wait for that later.
+
+02:13:40.380 --> 02:13:48.640
+ So, you know, there would be maybe just two boards, but I was just thinking three for stuff like that.
+
+02:13:48.700 --> 02:13:50.860
+ You could have extra ROMs in there, whatever.
+
+02:13:51.080 --> 02:13:54.440
+ You know, it's kind of up to what we wanted to do.
+
+02:13:54.500 --> 02:13:57.100
+ And there's also, we talked about riser boards, right?
+
+02:13:57.120 --> 02:13:58.800
+ Because, yeah, you have a limited height.
+
+02:13:59.880 --> 02:14:09.860
+ So, there would be riser boards on each end of the BEU that would have at least one slot, so you could put a, you know, a fairly big-sized board on that, right?
+
+02:14:10.200 --> 02:14:11.600
+ But how do you support it?
+
+02:14:12.300 --> 02:14:21.660
+ Then we also talked about maybe making a tall BEU, so that you could, you know, plug the cards in straight into expansion slots.
+
+02:14:21.860 --> 02:14:23.780
+ You know, all you would need to change is the top case.
+
+02:14:24.340 --> 02:14:25.960
+ The top of the case, not the bottom.
+
+02:14:26.180 --> 02:14:27.440
+ You know, the bottom would be the same.
+
+02:14:27.840 --> 02:14:30.100
+ The top case would just be taller.
+
+02:14:30.380 --> 02:14:31.540
+ You'd have a taller version.
+
+02:14:32.160 --> 02:14:36.680
+ And then you would, you know, be able to put cards in standing up.
+
+02:14:36.740 --> 02:14:39.700
+ But, you know, there's no standard for cards for this thing.
+
+02:14:39.980 --> 02:14:44.360
+ So, you know, everybody makes their own cards.
+
+02:14:45.360 --> 02:14:52.840
+ And that's one of the things I thought we should talk about in this is, like, you know, we could kind of call the shots on this, really.
+
+02:14:53.380 --> 02:14:54.460
+ Absolutely, absolutely, yeah.
+
+02:14:54.960 --> 02:14:57.040
+ Well, that would be for new stuff.
+
+02:14:57.040 --> 02:15:07.780
+ You know, we would, I kind of like the riser cards because they would allow, basically, I think any card out there that exists right now would fit inside the BEU.
+
+02:15:08.220 --> 02:15:09.320
+ You know, at least two of them.
+
+02:15:09.960 --> 02:15:15.500
+ So, or maybe we, the tall one uses the same risers.
+
+02:15:15.620 --> 02:15:17.820
+ You just have more slots, right?
+
+02:15:17.840 --> 02:15:23.060
+ You can have four slots on each one instead of just one or two, right?
+
+02:15:23.060 --> 02:15:24.060
+ That way you...
+
+02:15:24.060 --> 02:15:35.780
+ But, for example, one of the new question is, if necessary to support in the, actually, the Centronic port, what do you think?
+
+02:15:38.040 --> 02:15:45.600
+ I don't, we talked about that, but I don't really think that is in today's day and age.
+
+02:15:46.400 --> 02:15:49.620
+ Yeah, because you'd have to have a Centronics printer and most people don't.
+
+02:15:49.740 --> 02:15:53.020
+ I mean, how am I going to hook up my Okimate 20 if I don't have a Centronics?
+
+02:15:53.040 --> 02:15:56.220
+ Well, I mean, in one case, that would be an expansion card.
+
+02:15:56.320 --> 02:15:58.600
+ You know, maybe we could make a Centronics expansion card.
+
+02:15:59.240 --> 02:16:00.960
+ My parallel port chip drive, too.
+
+02:16:01.780 --> 02:16:02.840
+ Right, that's what I figured.
+
+02:16:03.920 --> 02:16:13.220
+ Well, that's part of the decision-making is that, you know, that's not common enough, I think, to build in as one of the intended original features of the BEU.
+
+02:16:14.020 --> 02:16:16.420
+ But, certainly, it could be done with a card.
+
+02:16:18.240 --> 02:16:20.700
+ Somebody made one that ran out of the dock port.
+
+02:16:21.760 --> 02:16:22.120
+ That's true.
+
+02:16:22.200 --> 02:16:22.900
+ There was several.
+
+02:16:23.040 --> 02:16:25.220
+ The footprint and somebody else.
+
+02:16:26.840 --> 02:16:32.940
+ Ryan and Carl, will you be able to make the next meeting on the 4th at 9?
+
+02:16:33.660 --> 02:16:35.080
+ I should be able to, yeah.
+
+02:16:35.140 --> 02:16:37.260
+ I don't foresee any issues for me.
+
+02:16:37.660 --> 02:16:37.960
+ Okay.
+
+02:16:38.580 --> 02:16:38.920
+ All right.
+
+02:16:39.000 --> 02:16:39.780
+ Let's throw down.
+
+02:16:40.760 --> 02:16:41.600
+ Well, it is.
+
+02:16:42.340 --> 02:16:50.580
+ Yeah, and if I can make a request, come up with a feature set first, and then we can talk about form factor.
+
+02:16:51.160 --> 02:16:53.660
+ Because one drives the other.
+
+02:16:55.120 --> 02:16:59.820
+ Well, I kind of had that a little bit in that post I did a while back.
+
+02:17:00.260 --> 02:17:01.420
+ It was an attachment.
+
+02:17:02.600 --> 02:17:03.860
+ It's mostly features.
+
+02:17:04.660 --> 02:17:09.040
+ And I kind of think, you know, the form factor is already kind of given to us.
+
+02:17:09.480 --> 02:17:17.500
+ So, we kind of, you know, we're not designing something from scratch, per se, where I would think that would be more, you know, yeah, that would be more prudent.
+
+02:17:18.180 --> 02:17:27.160
+ But now I think we've got kind of what we need, because, I mean, in that 2060 document that David had, it's got the dimensions of the 2060 in it.
+
+02:17:27.520 --> 02:17:33.340
+ So, we've got time and quality defined, and now it's just money.
+
+02:17:34.340 --> 02:17:50.560
+ No, another idea, maybe it could be possible to expand the VEU, or the new VEU, in 3.3 volts, because all the new microprocessors or devices are 3.3 and never use 5 volts now.
+
+02:17:50.880 --> 02:17:51.000
+ Yeah.
+
+02:17:51.200 --> 02:17:51.440
+ Right.
+
+02:17:52.320 --> 02:17:59.700
+ But you still have to have, you know, some level translation there, because, of course, the 2060 is 5 volts, and that's never going to change.
+
+02:17:59.700 --> 02:18:08.040
+ Yes, but we use a single voltage translation between the Timex and the SCLD, or the FPGA, actually.
+
+02:18:08.580 --> 02:18:12.260
+ And then, back to the FPGA, we continue with the 3.3.
+
+02:18:13.100 --> 02:18:13.820
+ Oh, yeah.
+
+02:18:14.660 --> 02:18:23.280
+ I agree, and I like Carl's idea of bringing out the Timex expansion bus on the back of the VEU.
+
+02:18:23.620 --> 02:18:30.780
+ And, honestly, at my age, and with my neck and back, I'd like to have something tall enough to raise the monitor up, so.
+
+02:18:35.220 --> 02:18:35.660
+ Okay.
+
+02:18:36.560 --> 02:18:38.660
+ Listen, gentlemen, it's been good.
+
+02:18:39.840 --> 02:18:40.660
+ December 4th.
+
+02:18:41.620 --> 02:19:00.380
+ And, Ryan, I'm going to dig up your document and send it out as part of the invite for the meeting on Monday, so that we all have some, you know, some feature set to at least start arguing from.
+
+02:19:02.560 --> 02:19:03.960
+ Everyone's going to play politely.
+
+02:19:04.680 --> 02:19:05.780
+ You know, right.
+
+02:19:06.440 --> 02:19:06.920
+ Exactly.
+
+02:19:07.920 --> 02:19:08.480
+ All right.
+
+02:19:09.400 --> 02:19:10.380
+ Go do something else.
+
+02:19:11.060 --> 02:19:11.760
+ All right, guys.
+
+02:19:11.920 --> 02:19:12.740
+ Thank you all, guys.
+
+02:19:12.860 --> 02:19:13.300
+ See you all.
+
+02:19:13.780 --> 02:19:14.260
+ Bye-bye.
+

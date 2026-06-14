@@ -1,0 +1,2093 @@
+ Okay, it's Monday, February 5th. Most places in North America are not as cold as they should be. And, frankly, I'm not complaining about the lack of snow in Buffalo. We have a lot of things that we can talk about today. We're going to start with Jeff, who's going to ask some questions of us about what we're going to do.
+ What we would like in terms of 2068 next, whether it would be emulation or physical hardware. Adam sent out a very nice email a couple days ago that has a long list of things that we can cover. Hopefully we'll get to all of these things. Oh, and Tim has some photos that he shared that we'll take a look at. But let's start with Jeff.
+ Spotlight you, Spotlight you, and you should be able to share your screen.
+ Okie dokie. So we've been talking about a follow-on to the 2068. And basically, I have a question for the community to see what they think would be the best way to go. There are actually two ways to deal with this.
+ And first of all, I want to give my profoundest apologies for putting up a PowerPoint slide. So please, please forgive me.
+ So there are two ways to go with this. One would be to do software emulation of a next-gen 2068 using a Raspberry Pi or something else. And the other would be to use hardware.
+ And David and I were talking about this today. And basically, I put together a list of the various advantages and disadvantages to both.
+ And in the spirit of full disclosure, I'm a hardware guy. So this is going to seem kind of strange.
+ So first, for software emulation, the advantages are essentially relatively low cost.
+ You can basically do everything that I think you need to do on a 2-gig Raspberry Pi 4B for about $45.
+ You'd have to add a keyboard and a power supply, but it's relatively cheap.
+ You can use USB peripherals.
+ You get HDMI video out, which everyone is really basically asking for.
+ It has good audio capabilities. So you can do stereo, AY sound, or any number of different things.
+ You can emulate a lot of different machines using the same hardware platform.
+ RetroPie can emulate a bunch of computers.
+ They actually have the Sinclair 48K emulated, the ZX81, and then a bunch of other various computers.
+ So that's kind of a bonus.
+ It's easy to update the software.
+ The machine development can be done in C or C++, or I think if you are into major self-abuse,
+ you could probably do it in Python as well.
+ And there's a well-developed ecosystem for doing software emulation using RetroArch and the Libretro tool set.
+ So it would be fairly straightforward to come up with a next-gen 2068.
+ The disadvantages...
+ Somebody have a question or comment?
+ The disadvantage for software emulation is that I was looking into it.
+ You can emulate or you can implement an IO bus, but it would be relatively slow, like five IO ops per second.
+ So, you know, it's still not too bad.
+ What that would allow you to do is to design your own hardware and be able to, you know, have a card extender or something like that.
+ And the other disadvantage is that you don't get a true hardware experience out of it.
+ So for a hardware solution, the advantages are, you know, cycle-accurate emulation of existing machines.
+ It can be made compatible with legacy peripherals, floppies, etc.
+ And it does provide a true hardware experience.
+ The disadvantages for the hardware solution, at least in terms of the community in general, is the cost is higher and the cost depends on the feature set.
+ The hardware high-level development languages are somewhat arcane and development is more difficult versus a standard programming language.
+ Access to USB peripherals is more difficult, but it's not crazy hard.
+ And there's no common ecosystem for development.
+ I mean, there are fewer pre-written interfaces for games controllers and such.
+ And then if I can just bring something up here.
+ This is, you know, this is a first shot at a hardware implementation for the 2068E that basically has all of the functions that we've been talking about.
+ So you can see it's, from a hardware standpoint, I don't find that particularly troublesome.
+ That's actually a little on the simpler side of some ports that I've done in my professional life.
+ But you can see, you know, it's not a small thing.
+ So basically, those are just some things to think about in terms of where we want to go with the 2068E.
+ We could either do software emulation or we could do a hardware solution.
+ And I really don't have a major dog in this fight, other than to say that, like I said before, I'm a hardware guy.
+ But, you know, if it looks like from a cost versus desirability standpoint, software emulation is the way to go.
+ Then, you know, I think the team would certainly be willing to head off in that direction.
+ So what I will do is throw it back to you, David.
+ And if you want, you can go ahead and handle the discussion.
+ Yeah.
+ Okay.
+ Well, let me remove my spot.
+ Go ahead, Ryan.
+ Well, a couple of questions.
+ One, what does software development mean?
+ And two, what is next about this?
+ This would be a 2068 evolution, if you will.
+ Something that you would expect to see Timex put out, say, in the late 80s.
+ After the 2068, it had time to get acceptance and mature.
+ So, for instance, you know, we're talking more memory, faster CPU, probably better graphics, those kinds of things.
+ And so, and a lot of that, the feature set is going to depend on what the community would find particularly attractive in something like this.
+ And again, a lot of this is going to be a trade-off between money and capabilities, money and features.
+ Does that answer your question, Carl?
+ Or I'm sorry, Ryan?
+ Well, okay.
+ So, I have been thinking about this, too.
+ And the conclusion that I seem to keep coming to with the sort of next, if I had those three things, the, you know, add-ons for the existing machine.
+ Another thing, which is recreate the machine with new parts so it's not disintegrating.
+ And maybe you get some options like, okay, maybe I could plug in a nice keyboard or whatever, that kind of thing.
+ Then there's this next, which would have, you know, notionally additional capabilities of some sort.
+ And then what I kept coming to with that was that since that machine never existed, there's not any software for that.
+ Correct.
+ And the intent for either the hardware or the software solution would be to have a platform that would allow you to emulate, either in hardware or software, what the 2068 is today.
+ That would always be there as an option.
+ Of course.
+ And then, Jeff, what about, you know, in essence, alternate cores, like a Spectrum 128?
+ Yeah.
+ And, again, either emulation or hardware would be able to do that.
+ For instance, on the hardware side, the FPGA that I expect could do virtually any 8-bit processor.
+ So you could go down as low as Atari 2600 emulation, although that's been done before.
+ Or you could go all the way up through the Spectrum line to, what is it, the 3+, I think.
+ Or you could even branch over to the CPC.
+ So, I mean, there are a lot of things that you could do.
+ Yes, it's more flexible than hardware.
+ Hang on, Gustavo.
+ Greg has the end.
+ Hey, baby, how's it going?
+ Yeah, I have a question.
+ Have you considered a hybrid solution that's part emulation and part hardware?
+ I don't know if people are familiar with PyStorm.
+ It's been used on the Amiga, the Atari ST.
+ Essentially, they use the Py to emulate the CPU, some of the RAM, and video output.
+ But they're using original hardware as well.
+ So it's still running the hardware.
+ But now they have something that's configurable.
+ They can overclock the CPU.
+ You can take an old stock Amiga 1200 and make it run, you know, 20 times faster than it ever did with more memory and give HDMI output and file handling support.
+ But it's still all using the real hardware.
+ So you could do something similar to that.
+ Well, the other alternative with all this is, I don't know if anyone's considered just running a core on the Spectrum next.
+ So it has the capability of doing all that stuff.
+ It's off the, there's the Ngo clone of it as well.
+ That if we were just made new cores for that, that's hardware that already exists.
+ Well, you bring up a good point about the PyStorm.
+ And actually, I had considered that, but let's be honest.
+ The 2068, compared to an Amiga, for instance, the hardware is, shall we say, less than optimal?
+ Oh, yeah.
+ So, yeah, you could, we could do something like that.
+ But at that, at that point, does it make sense, especially since there's, there's not a lot of peripherals or anything for the 2068.
+ Does it make sense to just go ahead and lock that down and emulate it either in hardware or software?
+ So, you know, if we're, if we're already looking at using a Raspberry Pi or something similar to emulate, similar to the PyStorm, then, well, you could just go ahead and emulate the whole computer.
+ Well, I was, I was just thinking mainly just because you, if you want to maintain compatibility with the, with the, the ports, with the accessories, things like that, then you put enough hardware in there so that it still works with the Sinclair accessories as the fingerboard.
+ Well, I, I will tell you right now, just sitting here, the FPGA that I, that I'm looking at using if we, if for a hardware solution, you'd be able to, in that chip, without any extra,
+ extra logic around it, you could put a full, uh, TS 2068 in that, in that device.
+ And you'd have, you know, the bus and the whole smash.
+ So, um, you know, that, that kind of thing is absolutely possible if, if we wanted to stuff 2068 cases, uh, with boards so that, you know, the cases don't go wanting.
+ But, you know, and the, the question here is, is there interest, I guess, in a, in a, uh, enhanced 2068?
+ Would, you know, would people use something like that?
+ That's, that's really the, really the question.
+ That's true.
+ Hang on, Ryan, Gustavo, you had a question or?
+ No, just only to, to, to mention that, uh, the best solution is a mix hardware plus software emulation.
+ Because, for example, you can not, uh, get the possibility to run a C80 in 15 megahertz or, or, or more speed.
+ Because, uh, the, the, the silicon chip does not exist in case, but, uh, using VHDL or, or, or new, new tools, you can run a C80 core more faster.
+ Uh, this is one of the, uh, of the best solution to put in hardware.
+ And also for, for software in case that the ROM or the programs, uh, the best solution is to use the library or the program exists actually on the Timex computer.
+ Uh, and also this is a very good combination because you have a high speed machine, like, uh, for example, when IBM, uh, sell the AT computer with the turbo switch, why put the turbo switch on that?
+ Because to emulate the low speed of the XT in this case, the, the FPCA of a chef can be run faster, but maybe has a compatibility to get the original speed of the machine or full speed.
+ That is the, the best of the, of the worst.
+ Hey, Ryan.
+ Okay.
+ Well, I'm hearing a lot of fancy implementation possibilities, but I'm not hearing a high level specification of what enhanced means.
+ You know, we're going to ask the question of what would there be interest in enhanced 2068, but we've not defined what that is other than saying how we might build something that so far just does what the old, what the original machine does.
+ Right.
+ So is enhanced mean new parts does the same job or does enhanced mean does something else?
+ Now I know there was a mention of more memory and faster speed.
+ No, maybe more peripheral attached to the main board.
+ That is in case.
+ Yeah, the way I look at it, Ryan, is that an enhanced 2068 would have probably, it would have better graphics, it would have more memory, a faster CPU, and access to, you know, more modern peripherals, maybe a USB keyboard, something like that.
+ But it would be, it would be something, you know, a little bit more advanced than the 2068 today with modern parts, obviously.
+ And also maybe storage, no?
+ Oh, yeah.
+ Yeah.
+ Obviously high density, higher speed storage.
+ Right.
+ Yes.
+ This is a native.
+ You don't need to plug in a nothing.
+ This is only just a standard feature.
+ And then ULA plus features, Jeff.
+ Oh, yeah.
+ Yeah.
+ Yeah.
+ Okay.
+ So.
+ Carl?
+ Yeah, I don't know where the hell this hand thing is.
+ I saw it somewhere.
+ I can't fucking find it.
+ So I don't know.
+ Excuse my language.
+ I figure, well, the next best thing is my real hand, right?
+ So.
+ It's under reactions, by the way, Carl.
+ Oh, okay.
+ Well, that's wonderful that they have it somewhere there anyway.
+ Okay.
+ I see.
+ Chef, I have a question.
+ The color is silver?
+ What's that?
+ The color of the computer is silver?
+ Well, I'll leave that up to Carl.
+ Well, my question, well, not question, but just comments are, is, you know, I mean, I, you know, kind of what we're looking at is doing something maybe, you know, similar in my view, I guess,
+ as to what the Spectrum Next is, right?
+ It's an FPGA-based solution where you have cores that you can, you know, apply to the FPGA and get hardware-accurate, you know, cycle-level accurate emulation of the hardware.
+ Plus, the reason they did the Next was, and the way they did it, the way they did is for peripherals, right?
+ So that you really could hook up real hardware to the, you know, to the Spectrum Next, where you can't really do that in a, you know, in an emulated environment, right?
+ You can't really hook up a real piece of hardware to that.
+ And the other thing is, you know, I mean, I, I don't know if there's a 2068 core that was ever, you know, developed for that, for the Next.
+ I know the first Next has a different FPGA, obviously, than the second one, the one they just came out with.
+ So the core wouldn't, you know, they'd have to be developed for both machines, right?
+ Obviously.
+ But the, the, the point is, I guess, is maybe, like, it's kind of sounds like something like that, right, Jeff?
+ Is that kind of what I'm...
+ Yeah, either, either hardware or software implementation.
+ And, and one thing that we have to be aware of that's, that's sort of hiding in the weeds here is that whatever we do, there's not, and I forget who brought this up.
+ There's no software for it.
+ So, you know, we'd have to have our 2068 community write software for it.
+ And I think, you know, I know Ryan has talked about that.
+ That's my doubt.
+ And so, you know, I mean, I kind of, what I would like to see, maybe if this gets off the ground, is something that goes into the 2068 case, right?
+ Because that's already existing and we've got a keyboard.
+ I mean, yeah, we can make a new case, but I don't think we have the, you know, the financial, where to, where we could, you know, make a new designed case, right?
+ And keyboard and the whole thing where they did with the next.
+ Right.
+ There's just not, you know, that would cost, you know, hundreds of thousands of dollars probably to get that off the ground.
+ So, I mean, I'm just saying, you know, just from a cost standpoint, I think it would be easy to just put it into the 2068.
+ At least you have something physical that already exists and has the right keyboard.
+ But if we could make maybe the bottom half of the case change, maybe you could have a Spectrum bus, you know, expansion bus and a 2068 expansion bus on this board.
+ So, we could actually run Sinclair, you know, the Spectrum cores on your 2068 next, right?
+ If you wanted to, because obviously there's much more development, I think, going on for that particular side of the product than there is for the 2068 side, right?
+ So, I mean, but you're just kind of thinking ahead and saying, well, you can plug 2068 peripherals in, which they're, you know, they're growing.
+ There's not a ton of them, but also there's, you know, the multitude of Spectrum, you know, that way you don't need a twister board, right?
+ You just, it's already kind of built into the board.
+ Right.
+ So, you can plug in whatever peripheral for whatever machine you wanted and you can run the core.
+ And actually, you can run a 2068 core, but it would just, you know, the twister would kind of already be built in, right?
+ That way you could hook up 2068 core to Spectrum peripherals.
+ Yes, but I already had such a device, which was put in the same slot as the 2068 ROM and you used a magnetic switch to switch between the Spectrum and the TS26 ROM.
+ But unfortunately, mine got broken and subsequently lost somewhere in the process.
+ But yes, such a thing did exist and it worked well with Tapesave and also with the Larkin disk system.
+ What is it you're talking about?
+ He's talking about the...
+ Just a Spectrum ROM?
+ The ROM switch, yeah.
+ It's ROM, okay.
+ ROM switch.
+ Wow.
+ What do we got there?
+ Yeah, I had one too.
+ Yeah, I mean, my personal 2068, I actually put the ROM in there and I have a switch on the back, a toggle switch.
+ But the ROM switch, it just used to read switch.
+ But yeah, but still on the 2068 physically, you only have a 2068 expansion bus.
+ You know, if we're going to do something with this, we would actually physically have both buses on the device.
+ See what I'm saying?
+ That way you don't have to, you know, get a twister board or something like that.
+ And, and, or, you know, I was thinking developing a 2068 core, maybe there's some benefit to putting some horsepower into doing that for the next, right?
+ Because that already exists, but it doesn't have a 2068 expansion bus.
+ Right, it has, it has a Spectrum, Spectrum bus.
+ Carl, give me an example of the necessary Spectrum bus on back.
+ What, to connect, what periphery?
+ I don't know, anything like, like, well.
+ The printer is compatible between Kovacs.
+ Yeah, the printer is, but it's just, you know, and that was made that way, right, obviously, because it's a 1000 bus.
+ But I mean, it's, the Spectrum didn't change the bus that much as far as peripherals like that were concerned because they wanted them to be compatible.
+ But if you wanted to run, yeah, I kind of see your point is maybe, like, if you're going to run a Div IDE, which is made for the Spectrum,
+ that kind of is irrelevant when you already are talking about a, you know, a fully FPGA hardware design,
+ which you can already have solid-stage storage built into it anyway, right?
+ You wouldn't really need a Div IDE in that case.
+ But I'm just kind of thinking, you know, the bus would be available for whatever peripheral that you would want to connect up to it
+ that would, maybe we can't foresee, you know, or.
+ But the Div IDE is developed before the Spectrum was designed.
+ And one of the problems of the Div IDE is limited because the Spectrum does not have the capacity to get an external bank
+ or external switching for the ROM.
+ Just only replace the ROM with a single pin on the expansion bus.
+ If you need to create a Div IDE for Timex, for example, 2068,
+ you can plug in maybe a cartridge with the operating system of the storage,
+ and that's it.
+ Only use an input-output and also be compatible like a printer.
+ That is a problem.
+ To run any specific hardware deployment for the Spectrum,
+ and the Spectrum has a different hardware inside than the Timex.
+ That is my opinion.
+ Well, don't forget, I did mention making a Spectrum core.
+ So you could actually, yeah.
+ Go ahead.
+ Let's get Ada has a...
+ Oh, okay.
+ Sorry.
+ Yeah, yeah.
+ Go ahead, Ada.
+ It is nice that you guys can design anything within the context of your own knowledge.
+ But my key question is this.
+ I'm not a design engineer, I'm a super engineer.
+ Where is the market?
+ Who is going to buy this new gadget?
+ And why would you spend all the money, time, and when you cannot sell anything?
+ Who is buying?
+ I would buy it just for the hell of it, because I'm curious.
+ But the young kids, are they going to buy it?
+ Hell no.
+ It's a marketing question.
+ Absolutely.
+ Your point is 100% on Ada, and frankly, the market is very, very small.
+ It's, you know, about 50% of the people who are here tonight, just off the top of my head,
+ and another nine people, you know, in North America.
+ Hey, Ryan.
+ Well, I would just ask, then, in terms of, like, so he said, for peripheral connection,
+ I would assume that would be modern devices, because what Gustavo just said of why,
+ what spectrums add-on would you plug into a spectrum bus?
+ Well, what 2068 add-on would you plug into the 2068 bus that we haven't already replaced
+ by something else?
+ So we're talking about connections to other things, like a modern printer and things like
+ that.
+ And there was mention of, you know, high-res graphics and higher amounts of RAM.
+ And so, how would those be used?
+ And I think the answer is that you have to write the software for them.
+ And so, maybe we need to show our hands of how many people are itching for higher-resolution
+ stuff that they have to write software for.
+ No, the higher-resolution is to connect the VCA monitor, for example, or HDMI.
+ No, Gustavo, we're talking about ULS features, not.
+ It's, this is exactly what Timex ran into.
+ They built a pretty decent computer, but they had no software for it.
+ And, Ryan, you bring up a good point.
+ And the whole thing about this project, and like I said before, the dirty little secret,
+ is that we can build gangbuster hardware, either board software emulation, but we need to write
+ applications for it.
+ And how many of us here could possibly do that?
+ Right.
+ I mean, I can write software if I'm backed into a corner like a rat in a trap, but...
+ Well, we know that I wrote software, a lot of software back in the day, because I didn't
+ play the games that everyone else was playing.
+ But if I were to write software today to this enhanced machine, who's going to be there to
+ see it?
+ And will it fall silently in the forest?
+ Well, let me throw this out as just a suggestion.
+ Maybe we should maybe put our, you know, the development efforts into maybe recreating the ULA, not
+ the ULA, the SCLD that's in the 2068.
+ So we have a replacement for that thing.
+ You know, they did that for the spectrum, right?
+ And, you know, maybe that would make more sense because we could add things to it.
+ You know, modern things to it, right?
+ So we could, in essence, be upgrading the 2068 that we have.
+ Granted, you have to take the chip off.
+ And that's a whole nother, you know, that's a whole nother can of worms to deal with that.
+ I mean, it's not that hard, but it's not an easy thing to do, obviously.
+ But that way we could, I'm just saying that that hardware development effort could go into
+ an FPGA that we could put into our existing 2068s.
+ But we could put all kinds of extra, you know, things into that.
+ In fact, it could be, it could be, like you said, Jeff, you're, you know, it could emulate
+ the Z80 and just totally forget about the hardware that's in the 2068 itself, other than to just
+ use it for, you know, physical connections and things like that.
+ But, you know, maybe because, I mean, we don't have a ULA, a SCLD replacement for the
+ American ones, and there may be some more market for that eventually.
+ I don't think there's that much right now either.
+ Right.
+ But, but that would kind of kill two birds with one stone because you would be adding features
+ to the existing 2068, which you would need software to take advantage of.
+ So somebody would have to, you know, obviously write that software to take advantage of it.
+ But it would also give us a replacement 2068 SCLD that would do the things that we needed
+ to do now, but we could have HDMI out, for instance, right?
+ Instead of, you know, it would give us our bright on our RGBs if we wanted to hook it up to an
+ RGB monitor, which I don't, I mean, some people might do that, but I know for me, I would like
+ to see HDMI video, obviously, right?
+ So that would just feel so easy to hook it up to a modern monitor.
+ And, you know, you could add extra sound, you could add, you know, bank switching,
+ you could figure that out and get that kind of, you know, you know how Timex was going
+ to do it.
+ Maybe we could put stuff in the, you know, this FPGA that would, you know, hook into that
+ and make it easier to actually see that realized.
+ But anyway, just, just some thoughts.
+ Tim.
+ Yeah, so one thing I was thinking about was if you do the extensions, let me say this
+ right.
+ If you do an FPGA type of piece of hardware that has the ability for more memory, more features,
+ more higher graphics and so on, you may not be able to do anything with it right now, but
+ there's some potential.
+ In other words, if you build it, get it to emulate the 26 completely, you can, someone
+ can come along and say, well, gee, I feel like modifying the ROM and fixing the bank switching
+ issue.
+ Let me go do that.
+ You can't do that with current hardware, but with new hardware, you possibly could because
+ basically the ROM is essentially software, you know, with something, it's not something
+ it's burned into a chip.
+ So it's one of those things, if you build it, maybe people will come.
+ That's not true, but in this case, it's necessary to create another chip, it's the bank switching
+ controller chip.
+ That is the next point.
+ We have all the resource, but the problem is, what is the peripheral that you need to connect
+ in the machine with this hardware because it's a higher cost to include this chip in each
+ peripheral.
+ For example, you cannot put a printer, a Centronic board with the FPGA as a bank switching controller
+ because you have many, I don't know, 50 US dollars for the FPGA plus $3 for the latch.
+ That is the problem.
+ The cost is the problem to use the bank switching schema that the Timex created originally.
+ Because it's not simple.
+ Yeah.
+ Jeff, do you have enough chaos?
+ Oh, let's get out of.
+ Go ahead.
+ Well, I'm thinking of client-server type of application because everybody has a Windows
+ PC or a Mac attached to a network attached to printers.
+ Well, why don't we have the new development Timex Sync Lake be a client to have Windows that
+ the client, Timex Sync their client, communicates with the Windows machine or Apple machine and
+ use its peripherals.
+ The problem of that is because I think that Microsoft, with the original printer sharing
+ protocol for network, maybe it was discontinued.
+ And maybe in the near future, were discarded in the next operating system.
+ And also when you need a special controller.
+ You're assuming using, you know, whatever's built.
+ You can't, if you're going to have a multi-platform solution, it can't use Microsoft's proprietary
+ sharing solution.
+ It has to be something that works, you know, well across.
+ Yes.
+ Yes.
+ No, okay.
+ But the network sharing protocol, the TCP IP, our TCP IP, maybe it's changed and was discarded.
+ Like, for example, the internet.
+ The internet was discarded on the HTTP, no S was discarded for the worldwide community.
+ It's not used for any browser now.
+ You know, you guys bring up some good points.
+ And like I said, some of this stuff could be built into either, you know, it could be built
+ into this either SCLD replacement, right?
+ We can have Wi-Fi capability, for instance, right?
+ Granted, there'll have to be some software that backs that up.
+ But I mean, the hardware has to be there first, right?
+ I mean, if it's not there, but I think that would be not low-hanging fruit, but it would
+ be a killer app, right?
+ Wi-Fi.
+ I mean, I just turned my 2068 on and I can connect to my Wi-Fi.
+ Yes, Wi-Fi is the connection, but you need to high-level protocol to run under Wi-Fi.
+ And this protocol needs more MIPS to run because it normally uses SSL or another.
+ Again, that could be built into the FPGA.
+ The FPGA can do that.
+ Right.
+ They wouldn't be relying on the Zeddy.
+ There's the WESPY, which is based on the ESP32 processor module, and it runs a web server.
+ You connect to its web server from your PC and you can upload files to it, and then you
+ can load those files directly into an 81 or a 1000 through the, what is it, the microphone
+ or your ear jack, I don't remember exactly, but it also picks off the video signal and turns
+ that into a VGA, or you can hook up a TFT LCD directly to it.
+ And this is all in one little module that's about three inches long.
+ So it's not impossible to attach new hardware and do creative things with it.
+ It doesn't have to be running over Telnet.
+ It doesn't have to, you know, use a specific, you know, manufacturer's printer sharing protocol
+ or whatever, you know, as, you know, Ada said, you build it and they come or not.
+ Well, I think what, I think what some of that was, I think we needed to divide these enhancements
+ into categories of compatible and incompatible, okay?
+ Compatible is like, yeah, you get the file and the thing does all the magic and it puts
+ it in the same input that it always had in a compatible way, right?
+ You're not, you don't have some new driver running to talk TCP IP or whatever the hell to do something
+ the tiniest bit of internet interaction or something like that.
+ An incompatible enhancement is higher res graphics.
+ It's just incompatible.
+ It won't, you won't see it unless you make a compatibility layer like, oh, well, we're
+ going to, we're going to pixel enhance the existing fonts or something.
+ So the underlying system has no idea.
+ You can do stuff like that.
+ Sure.
+ Adding an HDMI output is, is compatible because the hardware has no idea.
+ You just stop converting it.
+ And so it's perfectly compatible, but stuff that's sitting there waiting for all this
+ software to be written, it is still a bit speculative.
+ And yes, you can make the argument that yes, you must have that first before you can have
+ the higher res software.
+ Sure.
+ But I'm not so sure that the higher res software will ever show up because again, since it wasn't
+ in the, it wasn't in an existing system 40 years ago, no software was ever written that
+ we're just going to pop a tap file in and run.
+ Right.
+ Which is what we're doing now.
+ Right.
+ So it makes it easy.
+ Yeah.
+ And, and that there's a handy piece of software already written.
+ Hey, Adam.
+ Hey, hi guys.
+ I wanted to follow up on something that Ryan was saying there.
+ So this weekend when we were using the 300 modem software, I tried to load it up using
+ OS 64 to see if it would quote magically load up in 68 column mode.
+ Now, is there a way that these higher res modes would be compatible with basic?
+ So like it would just, you know, kind of understand and not even care that it's running in a higher
+ res.
+ And then they could be adjusted just a little bit or maybe not even at all to, to work.
+ So, I mean, the short answer is all of this stuff, the beauty of all of this stuff is
+ it does not exist in a fixed burned ROM.
+ You know, the, the, one of the cool things that, that I learned from Jeff is that when
+ you turn on an FPGA, it doesn't actually have any programming in it.
+ There's a little chip that sits next to it that the FPGA go, goes and gets its, you know,
+ programming from.
+ And so that's how you're able to, you know, do all of that kind of switching between cores
+ and stuff with, without any problem.
+ And so, you know, to your point, Adam, yes, the basic could be modified to, you know, talk
+ to the ULA plus and address the ULA pluses extra, uh, uh, features, you know, there's, there's
+ certainly plenty of ROM space for it.
+ Jeff, we can't hear you.
+ Womp, womp, womp, womp, womp.
+ So we have to get out of the mindset of looking back at the 2068 hardware, because now that
+ we have a fast mass storage device, it, it becomes more like a Ram based computer where
+ you can just, you know, load a different basic in, you know?
+ Yeah.
+ Yeah.
+ And that's, that's a good point where just, like I said, still using the 2068 case.
+ So you have someplace to put this.
+ Otherwise, what are we going to put it in?
+ You know, I mean, I don't know that there's anything anymore that's kind of, you know,
+ turnkey designed for something like that.
+ I, you know, like these little keyboards that they used to make back in the day.
+ Yep.
+ Keyboard cases, right?
+ I mean, there was, there was quite a few of them back in the day, but I don't think there's
+ any now, really.
+ Well, yeah.
+ Well, Carl, the, you know, depending on, on the kind of quality you want, you know, you
+ could do a 3D printed case as well.
+ Right.
+ It, you know, wouldn't look like an injection bolted case, but.
+ But, you know, then that kind of, you know, now I can see the point of like building a new
+ board around AFPJ instead of an SCLD replacement, because of that, you're kind of still stuck with
+ the hardware that's in the 2068, right?
+ Right.
+ Whereas a new board, you can, you're emulating all that anyway.
+ We're not emulating kind of your, you are with the FPGA, but so you don't really need
+ it there.
+ So you can get rid of it and create a new board and then kind of, you know, the, the
+ fields wide open to you.
+ It's just what physical interfaces are you going to put on that board?
+ Right.
+ And obviously HDMI, you know it's got to read the cassette recorder if you're going to load
+ stuff.
+ And that kind of brings me to software a little bit is we probably wanted to, you know, look
+ at the evolution of the spectrum, right?
+ It went to the 128, right?
+ And when it went to the 128, now we booted up into the, into the menu system.
+ You know, we don't just come up to a copyright screen anymore.
+ We, we've come up to a menu system so you can pick, you know, I want, I want 48 K spectrum
+ mode.
+ I want 128 K spectrum mode, or, you know, I think there was a calculator and some other
+ crap that was on that menu too.
+ But yeah, but anyway, there's, you know, that's kind of where maybe people would start
+ developing things for it because we could have that kind of backward compatibility.
+ We could make it run 128 code, right?
+ We could make it run spectrum code, you know, so we're kind of, you know, this is kind of
+ a master of none, but, you know, can run everything that we can throw at kind of like a next, but
+ it's a 2068 version of it, I suppose, because the expansion bus would be obviously made for
+ that.
+ Yeah.
+ What I, what I would hope was that we could have something, something like a spectrum next,
+ although not as expensive and not made with unobtainium.
+ Ryan, you have the last word on this.
+ And then we're going to change the last word.
+ Okay.
+ Make it good.
+ Well, yeah, I guess my position so far is don't really care.
+ FPGA, gobble, gobble, gobble, gobble, you know, that's a lot of hardware noodling.
+ And I know you hardware guys like that, but in the end, what is the top level spec of what
+ this needs to actually do?
+ And so if you're talking about, oh, you know, like the evolution, well, you get far, you know,
+ it's not, it's not, it's not just late eighties anymore either.
+ It's further down the road.
+ You know, you could go all the way to what is the essence of the machine?
+ Like if you talk about putting this into an old case, well, we always talk a lot about,
+ you know, Mike, can I have a better keyboard?
+ Well, then why am I putting it in the old case?
+ Why don't I just put it in a new box that maybe it looks like a miniature 2068?
+ And then I plug in a USB keyboard to that.
+ I know my old case probably won't stand to be screwed, unscrewed and screwed back together
+ much anymore.
+ It's getting pretty brittle.
+ Just ask Carl.
+ Yeah, especially those three in the back.
+ Yeah.
+ You know, so I'd rather just like buy one of those reproduction spectrum cases, put it in
+ that.
+ But, you know, it won't look like a 2068, of course.
+ But then we're talking about the evolution.
+ So I don't know why it needs to look like the old thing.
+ So I think we need to have a thing that's the old thing.
+ And then we have a thing that's an upgrade.
+ But I think when you go into much more capability, it's nice to think about and wave lots of
+ hands around.
+ But it may just sit there.
+ I mean, I don't, I suppose Spectrum Next has enough community.
+ I don't know what those guys are programming.
+ Are they really doing anything interesting?
+ Or is it just more demos?
+ I think TJ just reviewed a new game for the new Spectrum Next, the Kickstarter 2 Next.
+ So yeah, imagine it's a lot of games and presumably they're enhanced in some way.
+ I don't know.
+ But again, for us, it would be, well, we have to write some of those games because if we make
+ it too, if we make it anything else, I guess maybe it's more of like, what would this be
+ doing that a Spectrum Next isn't?
+ I suppose there's another way of looking at it.
+ Well, the other, you know, I do see the point of you can't put the cart before the horse.
+ Right.
+ You have, the horse has to be there to draw the cart.
+ If you don't have a horse, then you're dead in the water, no matter what.
+ So if we don't have the hardware to allow people to develop on, nobody's ever going to develop
+ anything on it because there's no hardware to develop it on.
+ Right.
+ So, you know, I mean, I know the community for the Timex side is pretty small, but, you
+ know, I think, you know, you might get some people across the pond interested in it because
+ they're like, hey, look at what these guys are doing over in America.
+ Yeah.
+ That's a more interesting angle, I think.
+ Because, you know, like I said, it's not like we're throwing the Spectrum out with the baby
+ out with the bathwater.
+ We can run Spectrum stuff on it.
+ Right.
+ We'll make a Spectrum core.
+ Right.
+ Or a 128 core or whatever.
+ So we're kind of not, you know, we're still kind of surrounding, you know, it with a lot
+ of support and software.
+ But, you know, that way it may give somebody, you know, somebody else that's developing on
+ the next, you know, a reason to develop for this as well.
+ Anyway.
+ What is the difference between 128 and any regular Spectrum?
+ Why do I need to choose the new?
+ Well, because the 128 added the sound chip, it added the bank switching.
+ I mean, it added, I don't know what they call the basic, but you don't have to type keywords
+ in anymore.
+ You can actually type P-R-I-N-T.
+ Yeah.
+ So it got rid of the keyword stuff.
+ That's why, like, the Spectrum 2s and stuff like that, they don't have any keywords on the
+ keyboard.
+ They're just like a regular keyboard.
+ Okay.
+ Yeah.
+ So there's a big difference, you know, when Amstrad took over and kind of expanded to
+ Spectrum.
+ Right.
+ Good point.
+ In this case, you use a standard keyboard.
+ You don't need any special keys with the NUM names.
+ Right.
+ Just to, there's a, Jack Doheny wrote a very small utility for the existing 2068 Basic that
+ lets you do that.
+ Type in keywords, or type in, you know, programs and converts it into keywords.
+ On real hardware?
+ Yeah.
+ On the, yeah, it was written for the 2068.
+ It's just a little shim of a, you know, bit of code.
+ And if, you know, it'll let you make all the typos you want.
+ Yeah.
+ No, like I said, for the basic perspective, the Spectrum 120 ain't not have more resolution
+ than the regular.
+ No.
+ No, because the hardware didn't have more resolution, but.
+ Exactly.
+ It's better than the 2068 hardware.
+ I would like to see what Jeff has to say, since we have to close this up in just a minute
+ or two with this topic.
+ Jeff, what do you say about what we've talked about?
+ Ah!
+ Sorry, Jeff.
+ My apologies.
+ No, no.
+ What I've come away from this is that if we're going to do this, we need to come up with a
+ a feature set or requirement specification in my parlance to give everyone an idea of what
+ this thing is going to do.
+ And with the understanding that any advanced capabilities are going to require software
+ development on our part.
+ Yeah.
+ Yeah.
+ That's why I also mentioned that, remember, we do have a budget for something like this.
+ We have money we can use, so.
+ That's right.
+ It's not like something to process anything.
+ We already have, you know, $2,000 running around to be used for something.
+ Treasurer Tim.
+ Yep.
+ So, speaking of Tim, Tim sent me an email.
+ Was it this week, Tim?
+ I mean, I've already lost track of time.
+ Just a few days ago, yeah.
+ A few days ago.
+ Okay.
+ All right.
+ Are we moving on to a new topic?
+ We are moving on to a new topic.
+ I would like to thank Jeff, then, for what he had to say and all that, and everyone for
+ contributing to that little talk.
+ Yeah.
+ Appreciate the work.
+ I mean, you know, you showed a, you know, diagram there.
+ Obviously, you put some work into it.
+ So, you know, definitely appreciate it.
+ Yeah.
+ Yeah.
+ That was.
+ Thank you, sir.
+ So, Tim sent me three photos from, would you say this was, 93?
+ Can you tell people what we're going to look at in a second here, Tim?
+ Sure.
+ So, back in 1993, I just moved to Dayton, Ohio.
+ Starting in 1991, the local Time Sinclair folks started using the Dayton Microcomputer
+ Association, the DMA, Computer Fest, as a place to meet.
+ I think they were running out of steam for doing a national U.S. Time Sinclair meeting.
+ So, since there was a lot of folks in the Midwest, they used Dayton as a central point.
+ It was a big computer show.
+ So, there's a lot of people attending anyhow.
+ And I went once in 92.
+ I got there, and I wanted to meet people at the dinner the night before, you know, like
+ on the night of the Saturday or something.
+ But you sit in a restaurant, and there's some people at that table, there's some people at
+ that table, there's some people at that table, and you really couldn't mingle in a restaurant.
+ So, once I started living there, I'm like, screw that.
+ I really want to meet these people.
+ I'm going to host a barbecue at my place.
+ I'm going to go buy some burgers.
+ Somebody brought some sodas.
+ I rented some chairs.
+ I had a picnic table for my neighbor, and for less than $40 to $50, I hosted, what,
+ 20, 25 people over on a Saturday night at the show.
+ And I got a chance to mingle and meet, and everyone got a chance to mingle and meet.
+ And so, these pictures are three from the very first year I did that, based upon where they
+ were in a photo album.
+ I was pretty sure it was 1993.
+ So, Dave wanted to bring them up.
+ We can sit down and see if we can identify who these people are.
+ Right.
+ So, I'm going to bring up the one where we should be able to identify at least one person,
+ almost, with some reasonable confidence.
+ I can identify three.
+ So, I was able to pick out three of the folks in here.
+ Is it the same three, Tim?
+ Are we looking?
+ I know, so, from the far left is Don, excuse me, yeah, Don Walterman.
+ He was, at that time, from Detroit.
+ Okay.
+ He moved to California, and then I think he's now Montana.
+ First in the white Newport shirt, I do not know.
+ Then there's Bob Swoger from Chicago.
+ Yep.
+ And, of course, Keith Watson next to him in the white shirt, red shirt.
+ I'm not too sure.
+ I think that's Willie.
+ Don't know.
+ He's not here.
+ I'm pretty sure that that's Willie.
+ Could be.
+ It looks very much like him.
+ I mean, if, you know, think Willie is younger.
+ Yes, yes.
+ No, I'm not Willie.
+ Think of everybody as younger.
+ That's not Willie.
+ What's that?
+ I don't believe that's Willie.
+ Okay.
+ All right.
+ Well, you would know better than any of us.
+ Yes.
+ Yeah.
+ Well, I'm not going to step on toes.
+ All right.
+ You were there, Paul.
+ So.
+ That's my cooler in the corner.
+ Right.
+ And so, Paul.
+ Let's go to the next one.
+ Did we get.
+ All right.
+ Let me get this.
+ Okay.
+ Kid in the middle is my son.
+ Oh.
+ We were wondering.
+ And there's Paul there with the little white.
+ Yep.
+ Okay.
+ The white shirt with the orange thing on the back, right?
+ That's Carol David.
+ Yeah.
+ That's me with my slightly gray hair.
+ That's Carol next to you, right?
+ Yes.
+ Okay.
+ Okay.
+ I think.
+ Now, the gentleman standing in the yellow, I do not know.
+ But he's from.
+ He's from smug.
+ I believe.
+ Sorry.
+ No, I think he has a smug.
+ I think he has a smug hat on.
+ Yeah.
+ Okay.
+ Milwaukee.
+ Yes.
+ Right.
+ Or Southern Michigan.
+ All right.
+ I'm in the blue.
+ Right by next to the left of the guy in the yellow.
+ Oh.
+ In the far back there with the beard and glasses.
+ That's Paul.
+ Sorry.
+ No.
+ Frank Davis.
+ Yeah.
+ That's Frank looking off to the side.
+ Okay.
+ Okay.
+ Now, just to the right, that's John Impelizieri.
+ And the next one over is Don Walterman.
+ They did Qbox USA.
+ They were from Detroit.
+ Okay.
+ The guy in the shirt, the white shirt with a little pattern.
+ I do not know who that is.
+ Nor the person with glasses next to him.
+ So.
+ That's not Gary Ganger.
+ No.
+ I don't think Gary's in this one.
+ Okay.
+ All right.
+ Go to the third one.
+ Find the other one.
+ Here we go.
+ All right.
+ So, obviously, they're in the blue with the QL hackers shirt.
+ That's you.
+ Okay.
+ All right.
+ Yep.
+ Oh, so the guy in the striped shirt, I think that might be Don Lambert.
+ Yeah.
+ I believe you're right.
+ Oh, wow.
+ Okay.
+ Okay.
+ Now, the guy in the dark blue shirt, I'm pretty sure that is Doug Gillespie from Cleveland.
+ Oh, okay.
+ I'll buy that.
+ The guy in the white shirt, the gray hair, I do not know.
+ Over here on the right?
+ The guy on the right, you're saying you don't know?
+ I don't think it's Gary Ganger because Gary had a full set of hair.
+ Now, the guy in the white shirt in the distance, that possibly could be Mel Laverne.
+ I'm not too sure, though.
+ Mel was a short guy.
+ Okay.
+ I know he came one year, but I don't know if he came the first year.
+ Mel and Doug Laverne came from Oak Ridge, Tennessee, and Doug brought his steel drums one year and play them.
+ That's crazy.
+ Your neighbors must have loved you.
+ Well, actually, the picnic table was from the neighbor.
+ I got the chairs were from MWR on base.
+ I think I rented them for $8 for a day or two.
+ I remember going and buying buns and stuff.
+ This whole thing cost me maybe $40 to do.
+ Well, we can see you bought a watermelon and some Frito-Lays.
+ Yeah.
+ Or someone brought them.
+ Yeah, I can't remember.
+ It's been so long.
+ So who took the pictures, Tim?
+ That was my wife.
+ Okay.
+ Okay.
+ All right.
+ Well, that was very amusing.
+ And again, we did it for a total of four years, but that was the only year I think she took pictures that I found.
+ I haven't looked through the rest of her albums, but I knew I at least had those.
+ I remember seeing them.
+ It was one year I spent part of my time in my driveway, in your driveway.
+ In 1992?
+ The date is 1992?
+ No, 1993.
+ I did it from 93 to 96, four different years.
+ So I moved there in, I'm sure it was 93.
+ Oh.
+ Okay.
+ Pretty nice.
+ So did people bring hardware, or was this just a social hour, basically?
+ Mostly just a social hour.
+ I didn't have a table or anything set up to do hardware.
+ I think, Paul, you might have actually brought a bunch of stuff and sold some stuff there.
+ I can't remember.
+ Yeah, but of course, we were all attending the Computer Fest, so that's where, you know, that was all more buying and selling.
+ So I didn't really have a whole lot of things to set up for people to demonstrate stuff.
+ I don't think we ever really did.
+ But I liked it because, again, everyone got a chance to meet and talk to them, whereas in a restaurant, you really couldn't move from table to table to table.
+ So I remember Gary Ganger bringing over a case or two of soda.
+ That was his contribution.
+ He was the local guy.
+ And I remember buying burgers and buns and just doing, you know, getting the barbecue going.
+ And so a few people brought some stuff, the chips and things.
+ So it was all pretty much on the cheap and it's very sociable.
+ And it was all people that you knew through the newsletters, right?
+ Yeah.
+ And so what I did was since I attended the conference, the computer show, I helped Gary with the computer museum booth.
+ I also would go to the mechanical affinity booth and say, hey, guys, here's some flyers about how to get to my place.
+ I mean, you know, a little map about how to get, you know, it's about 10 miles from the Hera arena.
+ Well, Tim, most people watching this aren't going to know who mechanical affinity was.
+ That was Paul and Frank Davis.
+ Yeah.
+ So, so I basically, they were the locals there who were the big, biggest vendors, Sinclair wise and say, hey, for people you see coming in to, you know, the Sinclair folks, you know, give them this little flyer.
+ We're going to meet at my place this time.
+ You know, I think that thing shut down like six and by seven, I'd have, you know, the grill going.
+ I would think by 93, because that's 10 years pretty much almost since Timex pulled out.
+ You know, I know the, I know the market flourished for a little while.
+ I'd probably say to the late 80s, but I would think probably by that time it was kind of, kind of dead, wasn't it?
+ By 93, 10 years later.
+ We had a fair amount of business at the tables.
+ Really?
+ Yeah.
+ And you still had Update Magazine and some other newsletters still around.
+ The Sinc link out of Toronto was still active.
+ Cats was still active.
+ So, still user groups active and still newsletters.
+ And I think Update was in the 90s.
+ It was really just getting, you're just getting started almost in the early 90s.
+ So, I mean, they ran until 96, 97, I think, for Update.
+ And so, there was still a fair bit of people.
+ I think the majority coming to the group were more 20, 68 folks.
+ Still a few did QLs.
+ I think the QBox USA was run on a QL.
+ That was Don Alterman and John Impelizari did that out of Detroit.
+ Was that a bulletin board system?
+ Yes.
+ So, QBox is written by Jan Breenbeck out of the Netherlands, and they just ran on their QL locally.
+ I'm going to call that one tomorrow.
+ Yeah, right.
+ I think it's long gone.
+ Oh, yeah.
+ I used M-Term 2.
+ You used it back in the day?
+ Yep.
+ Okay.
+ Do you remember if you had to use a phone plugged into the modem to dial, or did it dial touchtone automatically?
+ Do you remember?
+ Oh, God.
+ I can't remember anymore.
+ Okay.
+ Because I was really shocked.
+ The modem can only do pulse dialing.
+ For what, Adam?
+ Oh, I'm talking about – well, if we get to a chance to talk about what we did on Saturday, I'll bring it up there.
+ I don't want to interrupt you guys.
+ I was going to segue into the much smaller Albuquerque user group where they can actually sit around, you know, a table at a pizza joint and, you know, talk to each other.
+ Right.
+ Right.
+ Well, thank you for sharing the pictures, Tim.
+ The modem normally, the old switches, the public switches, normally use pulse.
+ Then AT&T move to use DTMF.
+ And the pen of the central office, if a new switch, maybe not use more dialing for the rotary switches.
+ Well, I'm talking about the modem itself.
+ Yeah, the modem.
+ Oh, okay.
+ What's the green switches used for pulsing the line?
+ Yes.
+ Yeah, there's a one read switch in there, read relay, obviously.
+ But I don't think there's a DTMF, like, encoder or decoder to actually make the tones.
+ I think even with Mterm 2, you're going to have to do it the way we were doing it, Adam.
+ You're going to have to dial it on.
+ The reason I ask is because we first were misunderstanding what was going on.
+ Maybe I'll back up and – is it time for us to talk about our meeting on Saturday?
+ Yes, it is.
+ And I spotlight you, Adam.
+ All right.
+ Hi, everybody.
+ This is Adam Triumphal.
+ I met with Carl and Ryan on Saturday.
+ They came over to my place.
+ And Carl got here first, spent a couple hours.
+ Ryan got here a little bit later.
+ And all together, we spent about eight or nine hours together, I guess.
+ And I took some pictures.
+ And the first thing I'll bring up, since we're talking about it already, is Tim had sent me five modems, I think, all supposedly non-working.
+ And I think two of them had cables that would connect to the 2068, and three of them did not.
+ And so the last time Carl was here around two weeks ago, I gave those to him.
+ And so Carl had this in mind when he came over that we were going to test modems, which I thought was going to be two.
+ But it turned out there were seven we could test.
+ And Carl was like, you have a phone line.
+ I don't.
+ We've got to get this done.
+ And we ran into some trouble because it turns out that the cover of the manual for Mterm 2 just says simply Mterm.
+ And Mterm 2 is not archived except as a cartridge, which where that cartridge came from, I have no idea.
+ Where did it come from, David?
+ I think it's from Zebra.
+ Okay.
+ Yeah, I think you're right.
+ Because I don't, Timex never made, or Anchor never made a cartridge.
+ Yeah, I think Zebra put it on a cartridge.
+ I still have software somewhere.
+ I've got a cassette, and I will archive it.
+ I thought I had archived it.
+ And I actually have a manual, too, and I can do that as well.
+ Well, the manual for Mterm 2 is archived.
+ Okay.
+ It says Mterm on it, but once you start going through it, it talks about certain things, and that's what I want to bring up here.
+ It talks about putting it into touch tone mode, and then it will automatically, from what I understand from the manual anyway, make the tones.
+ But I might be misunderstanding because without having the software, it's not there.
+ Well, the software may be making the tones.
+ The software could generate the tones, but how would it get on the phone line?
+ Well, it would click the relay on and start sending the tones out somehow.
+ I don't know.
+ Because, I mean, it makes, it modulates and demodulates, right?
+ So, modem noises, right?
+ Those are tones.
+ Yeah, but the, that happens in the modem chip.
+ If it picks up the sound output from the backplane, it can use the AY chip to generate the DTMF tones.
+ Yeah, it could.
+ Okay, we'll have to look into that.
+ Well, I don't know.
+ I'll test it out, and I'll confirm or just prove whether that works once the software is going, I guess.
+ You need to put an operational to zoom the audio chip plus the modem signal to drive the line in case you use the AY chip to use as a DTMF encoder.
+ Right, that's what we're wondering.
+ Yeah, the modem, looking at the schematics from the modem, there's no sound thing that goes into it that I've seen.
+ And this is the actual, this is how I was dialing, you know.
+ I bought this to test the voiceover IP line.
+ Didn't think I'd ever use it except to, you know, test it.
+ But it turned out I needed this.
+ What's that?
+ Is that genuine AT&T?
+ It says it's AT&T.
+ I don't know.
+ It's like so cheap, I don't know how it really is.
+ But, yeah, without this phone, I couldn't have done it.
+ That's not Western Electric.
+ We'll stop interrupting you, Adam.
+ Oh, I don't care.
+ It doesn't bother me.
+ You should talk to my wife and I'll just do a stick.
+ So you guys ran through seven modems.
+ Right, in the evening.
+ Well, first I got frustrated.
+ Well, let's, when we first got here, or when Carl first got here, we did set up a CPM system.
+ Because about a month ago, one was donated to us.
+ And Carl got it up and running again.
+ And maybe, I don't know how to share a screen.
+ How do I share a screen?
+ There's a green button on your screen that says share screen.
+ Green button in the middle on mine.
+ Okay.
+ Let's see.
+ Okay.
+ Can you all see a picture of us, or at least two people here?
+ There's, like, you got to click on the thing, and there's a couple steps.
+ I don't know.
+ I thought I clicked on it.
+ Dang it.
+ Is this one of the pictures that you emailed?
+ I did.
+ All of these pictures I've emailed, actually.
+ Okay.
+ Let's see here.
+ Now I've lost my Zoom window.
+ Man.
+ Technology and Atom.
+ This is why I'm using 300-odd modems.
+ This is why you're using 2068.
+ Hey, I used to sell 300-odd modems.
+ Yeah.
+ It says I'm sharing my screen.
+ I don't know.
+ Hmm.
+ Yeah.
+ Is it a picture of the three of you, or just Ryan and Carl?
+ Oh, there we go.
+ Oh, no.
+ Is it working now?
+ No, you're sharing your OBS screen.
+ Well, sorry.
+ Yeah, I'll turn that off.
+ I think I can do that.
+ All right, turn that off for me.
+ David, maybe you can show the pictures, and we'll go through yours.
+ Yeah, I'll find it.
+ Yeah.
+ I'll find it.
+ Why don't you do that?
+ All right.
+ So I'll bring up the picture of Carl.
+ Come on.
+ Open up, damn it.
+ Technical difficulties all around.
+ Oh, you know, just to say, plug in the shirts.
+ All right.
+ I like your choice of color, Carl.
+ Yeah, it's a good color.
+ Uh-huh.
+ Okay, here we go.
+ Carl not wearing a purple shirt.
+ I'm wearing the gray one.
+ That's the 2068 time mix shirt.
+ Yes.
+ Yes.
+ Is that a digital data scrub?
+ Is it a what?
+ On top of the desk underneath the monitor, is it a digital data scrub?
+ No, it's a K-Pro.
+ Yeah, that's a K-Pro2.
+ Suitcase.
+ But they made those kind of things.
+ Yeah, digital did.
+ Digital group?
+ Yeah.
+ Okay, Adam.
+ All right.
+ So I don't know if it's going to be hard with me.
+ The next picture is going to be of the setup in that one.
+ Okay.
+ I'll open that picture.
+ Okay.
+ All right.
+ Sorry I saw my ineptitude here.
+ This one's a little fuzzy.
+ Well, it's because I didn't take pictures of us because I forgot.
+ I was taking pictures of hardware.
+ Don't forget the dog in the back.
+ You can't.
+ Yeah, that's Ellie.
+ That's my dog.
+ Are you seeing?
+ I'm probably waiting outside this dog wondering or door.
+ Did I get the right picture?
+ So, yeah, that's just the one.
+ Now maybe we can show.
+ This is really.
+ Let me see if I can try sharing once more.
+ I'll just.
+ But in the meantime, Carl, why don't you talk about what you did to the CPM system to get it up and running?
+ Well, basically, you know, it probably would have worked.
+ But, you know, anybody that's in the electronics field and does, you know, refurbs or repairs knows about the reefer caps.
+ You know, and, of course, the power supply in that is an Aztec, which is kind of ironic because, you know, Aztec made, you know, I forget how much things they made, right?
+ They obviously make our modulators and our time axis and the Sinclairs, but they also made power supplies.
+ They made a bunch of other things, too.
+ But anyway, so I didn't really want to power that thing on until we, you know, kind of went through it, right?
+ And obviously change the reefer caps out.
+ I actually totally recapped the whole power supply just because, although some people don't believe in that thing.
+ I just, and then, granted, I measured all the caps and most of them were probably fine.
+ They would have been fine.
+ And then I did the same thing with the monitor board, right, the CRT board.
+ I recapped that.
+ There were, there was one cap on there that was definitely bad when I measured it.
+ So caught that one.
+ But I kind of introduced a new problem with that, which I'll talk about maybe later.
+ But, and then there's like two electrolytic caps on the motherboard, the digital board, which just kind of blows my mind.
+ You know, there's only two of them.
+ You know, look at boards these days for a computer and there's probably like 50 of them, you know.
+ But anyway, so changed all the caps out in it.
+ And then, and I think there was a couple in the keyboard too, right?
+ Just, just change them out just because.
+ Am I sharing my screen now?
+ We are seeing two preview images.
+ Okay, great.
+ Here we go.
+ You got it.
+ Okay.
+ That's cool.
+ All right.
+ So I want to show the CPM stuff.
+ Can you see this properly?
+ Sort of?
+ Yeah.
+ Okay.
+ So that's another, a close-up picture of the CPM machine.
+ And we were trying to get on top a composite monitor working.
+ Why don't you talk a little bit about that, Carl?
+ Yeah.
+ So Kevin, I think that's, it's not on the list.
+ Because I think that email's separate from the list, obviously, because this time it's not a K-Pro group.
+ But he mentioned that the Cornucopia magazine or something like Micro Cornucopia or one of the other magazines, they had some composite mod.
+ And so I built that up on a perf board and put it into the K-Pro.
+ And it didn't show anything on my TV, just a blue screen.
+ But my TV's from the early 2000s.
+ So, yeah, then that monitor that's on the top there, Ryan brought that.
+ That's like a, I don't know, it's an amber, little bitty amber composite input monitor.
+ Yeah.
+ And we hooked it up to that.
+ And we got stuff on it, but I could never get it to lock in, you know, get it stable.
+ But you could see words and things on it.
+ So, obviously, the composite mod must be, you know, working.
+ You know, I did scope it out, and at least I saw some signals on there.
+ But, yeah.
+ So, then, anyway, I've ordered a new one from another guy that just recently did it.
+ And he got it to work on a monitor.
+ So, I'm more hopeful for that.
+ But, anyway, that's...
+ And the reason I'm bringing this up, the CPM, is because I have some questions.
+ And here's the disk that we booted, or this is the Basic 80, and this is the CPM version 2.2 disk.
+ But the reason I bring this up, and I'll get to some else of what we did, but the 2068 was going to have a CPM module.
+ And was it going to...
+ If it had been released in America, and not just in Portugal, was it going to be, like, the FDD 3000, or something completely different?
+ What was the deal with that going to be?
+ It was going to use the microdrive cartridges.
+ Okay.
+ So, it would have supported 68 columns and not 80 columns?
+ It would have supported 64 columns.
+ It might have supported 80.
+ I mean, they certainly wrote the software for 80, but the timeline was that originally the thought was for regular floppy disks, but they weren't going to be available remotely on time.
+ And they did have the microdrives.
+ And so, Lon Hildreth went out to digital in California and took a 2068 with him and some microdrives and his manual.
+ And apparently, he left his manual there.
+ Okay.
+ I had to send him a manual a few months back because he didn't have a manual for his 2068.
+ The question, the K-Pro computer has a hard drive?
+ No, not this one.
+ That's it.
+ It does not.
+ No, this K-Pro was designed for two full-height disk drives, but it has two half-heights in it right now.
+ That's correct.
+ Because the tandem hard drive on those ears is the size of the cover.
+ Yes, it is.
+ Yeah, the K-Pro 10 has, but there's, the K-Pro 10 doesn't have, doesn't have those covers.
+ It has one floppy drive, and then the hard drive is in, you know, behind the sheet metal.
+ Hmm, exactly.
+ Okay.
+ Yeah, this, this had a double density upgrade and probably got new slim drives.
+ Yeah, they put, those are Panasonic drives they put in there.
+ Okay.
+ But why don't you talk about this, Carl, and I'll go through the three we have.
+ We have, um...
+ Well, you know, we've, we have seen this before, but I hadn't had the label.
+ You know, I got that label.
+ Those, I got two of those from David.
+ Um, which I think, I guess we think is what they were using on the one that they were going
+ to, the Timex in Portugal was going to actually make.
+ Right.
+ Um, because it's kind of a reverse color scheme, right?
+ Um, and...
+ And also the side we have here, the side labels.
+ Right.
+ So, you know, I mean, I know, I know Paul was mentioning putting wax and stuff.
+ I was like, I don't know how the hell I'm going to get wax into all those little bitty
+ letters.
+ I mean, maybe if I was 30 years younger, I could probably do that.
+ But I, I just, I was like, I'm just going to mask it off.
+ Uh, it doesn't look bad, I don't think.
+ But, um, uh, uh, so at least you can still have the, you know, the embossed lettering
+ that's in there.
+ And then obviously, uh, that is a, a keyboard I got from Stuart.
+ Stuart sent us like, I don't know, three or four keyboards.
+ Uh, and he sent one of them.
+ Uh, one of them was a Timex 1000.
+ Right.
+ Because that's the enter and the delete.
+ Right.
+ And the other ones I have from him are obviously the Zedic 81 ones, the British ones.
+ Um, uh, but so that's a, well, it's not a new keyboard.
+ It's, it is a new keyboard, but it's 40 years old, apparently.
+ It didn't, you know, so.
+ I don't know if you can see the detail here.
+ I wanted to show his paint job, which is really, really good.
+ I mean, I'm sure it does not come through here in this meeting, but it's like fantastic.
+ It looks fantastic.
+ Yeah.
+ And, and so, uh, you know, for the folks, benefit of the folks who are watching this,
+ haven't watched anything else.
+ Um, in, in the, there's a museum in Portugal that has, uh, a ton of, um, Timex Sinclair stuff
+ because it's a museum dedicated to the Portuguese Timex, um, um, enterprise.
+ And one of the things sitting in the display case is a silver, um, Timex, uh, 1000 looking thing,
+ which turns out to be a prototype that Timex Middlebury, the folks in, in Connecticut, uh, built when they, uh, were initially thinking about building a Timex 1500.
+ And then the idea was that it would have 16K of RAM in it, uh, you know, that would get rid of that RAM pack wobble problem.
+ Uh, they decided to, you know, go with the silver color, uh, versus the black.
+ Um, and so what, what, what Carl's doing is, is recreating that thing.
+ Um, and then, uh, so, so this is actually not from Portugal.
+ I mean, it's not a product of Timex Portugal's product of Timex Middlebury and the folks in Portugal are the ones who came up with the idea of, let's put it in this spectrum looking case and give it the rubber keys and, and stuff.
+ Um, and that's what, you know, that's what they ended up going with.
+ Yeah.
+ I like the idea of it.
+ It, uh, it probably would have been faster if they'd been able to do it that way, but, uh, I mean, I don't know.
+ Well, because don't forget they, they had to develop the, uh, the SELD.
+ That they actually ultimately use in the 1500.
+ So, yeah.
+ Right.
+ That's right.
+ They have the 1500.
+ Yeah.
+ Yeah.
+ So don't forget the, the other thing too, is the RAM pack on the 1500 that exists today.
+ You know, the, the rubber keyed one, uh, the SELD actually takes the ROM chip, the, the RAM chip select line kind of off of the bus.
+ It intercepts it.
+ Right.
+ So the 1500 actually will move the existing RAM, the 16K on board actually higher up in the memory map.
+ And then it maps in the RAM pack where the normal 16K would be.
+ So on the 1500s, you can actually get 32K on the 1000s.
+ Uh, they just use the old ULA.
+ So none of that's there.
+ So it, it would just disable the intern.
+ You wouldn't get the 32K.
+ You'd still have 16K, but it would be the RAM pack 16K.
+ Yeah.
+ For those of you that really liked the wobble problem, you could, you could actually emulate that.
+ Yeah.
+ The only thing that this particular design corrected was, was the wobble, not the, not the terrible keyboard.
+ Right.
+ Right.
+ Right.
+ So Carl, I'm going to show the three pictures that we have.
+ I think we have four, but I'm going to show these micro drive pictures.
+ And then I'm going to let you talk about them.
+ I'll start off with, this is Carl in my office right behind me.
+ God, I look, I look so fat there.
+ And, uh, he's holding the two drives, uh, in his little hands.
+ And, uh, these are the two drives next to each other.
+ And why don't you describe what you did to make this look that way?
+ Well, the big thing is, uh, you know, you obviously take it apart, take the guts out of it, unless you want to paint the guts, which probably I wouldn't recommend.
+ But anyway, um, you would, yes, you would.
+ The, the big thing on the case is you noticed on the original, the Sinclair one, you have Sinclair up there embossed in the plastic, right?
+ And ZX micro drive is also embossed.
+ So you have to sand that off, right?
+ You have to, you have to smooth that out.
+ You have to get it out of there, right?
+ Because the Timex ones don't have that, you know, it's smooth up there.
+ Like what, like the one I have, you know, that I made.
+ So, but, but just realize you have to sand that off.
+ Um, and then on this particular one, you know, you see the,
+ the rainbow colors on the, on the, on the metal face plate there.
+ Yeah.
+ Uh, I initially didn't cover that.
+ I just painted over it, but you can kind of still see the lines.
+ You don't see the colors, but you can still see that that was there.
+ So I think I messed up on the paint on that.
+ So I actually sanded this down to metal and, um, I had to put some,
+ I actually used the gray paint that I used for the bottom to,
+ as a base coat to kind of smooth out all the sanding and all that stuff to give the silver,
+ more of a smooth look, but anyway, you can't see the lines on the silver one here.
+ Um, but it kind of brings up a big point that, uh, you're seeing it's so close is if you look
+ at the Timex picture, you know, the, you know, what, what would have been, uh,
+ I think their micro drives are empty because see how the black one, you know,
+ the original one has a red led sticking out of it.
+ I mean, it's pretty, pretty obvious.
+ You look at the Timex picture and you look at those little micro drives that they have on top of the modem.
+ Uh, they don't seem to have red led sticking out of them to me.
+ Uh, they're kind of like mine, you know, I think they're just, I think they're just shells.
+ You know, they weren't really, there weren't really guts inside of them.
+ Um, and this is the ugly modem.
+ Of course, the modems on the bottom, uh, that I got from you, David.
+ And, uh, you know, I painted this as well.
+ And you put a new sticker on it.
+ I put a 2050 sticker on it.
+ Yeah.
+ Okay.
+ And there's a, and there's a, well, the sticker makes it faster too.
+ Now it runs at 2,400, Bob.
+ Yeah.
+ Uh-huh.
+ These are called faster stickers.
+ Hey, man, I, I, I think this sticker came out good.
+ Anyway.
+ It did.
+ So did the 2065 sticker.
+ Yeah.
+ Yeah.
+ Um, and I sent those files out to everybody.
+ So, I mean, if they want, if you guys want to make your own labels like that, it's, you know,
+ it's easy enough to get into a paint editing program and you can just cut and paste the
+ lettering for the numbers around.
+ But anyway, uh, there's, you notice there's a label that I put on the modem red, uh, colon
+ is modem data.
+ So that's, you know, normally when you use the 2050 modem that that'll light up when you
+ get a carrier, any kind of data, it just, it lights up.
+ Right.
+ But since we're converting these to RS-232 as well.
+ That does work, by the way.
+ When we got online to the BBSs, that was one of the ways we realized right away that we
+ were onto something.
+ That you were, right.
+ Yeah.
+ The red light would come on.
+ Yep.
+ Okay.
+ And then if you, uh, I don't know if there's a picture of the back, but, um, there'll be
+ an RS-232 in the back, uh, you know, uh, DB-25 and, um, okay, there you go.
+ Yeah.
+ And so that's kind of a prototype board.
+ That's my perf board that's in there, how I kind of figure it's going to work.
+ Um, and if you notice on the far right there, you see the hole on the board.
+ Uh, you can see the, the, where the board screws in together.
+ You know, there's the standoff there.
+ I can show the inside if you want, like this.
+ Yeah.
+ Yeah.
+ Show that.
+ Cause that's really cool.
+ I can show this one.
+ Well that, yeah, that works too.
+ So the upper left, there's a hole there.
+ I made that.
+ So it lines up to the hole that's on the existing 2050 board.
+ Right.
+ And underneath that on the case, I guess Timex may be intended to screw down the cable.
+ You know, the, the interface cable that comes out, they, uh, all the ones I've opened up,
+ they don't ever use that, but there's a, there's a, some plastic, uh, support.
+ Or yeah, support that's underneath where it looks like you could screw in a screw to it.
+ Right.
+ So they probably had something that would hold the cable down, but they, they've never,
+ they never used it.
+ So anyway, it lines up with that.
+ So I could potentially, you know, screw a standoff into the board and then I could screw
+ this board to that.
+ The other side, you can see the hole, but there's not a corresponding hole on the PCB,
+ but there's nothing, no circuitry under there.
+ So you could just drill a hole through the PCB, put another standoff there.
+ That way when you standoffs basically.
+ Uh, no, because where the, where the INS 8251 is, that's going to be soldered down into
+ the PCB.
+ Oh, okay.
+ Right.
+ So, so that'll kind of be a mechanical support there, but I wanted more mechanical support
+ around the DB25 connector.
+ Cause obviously that's going to be getting some abuse, not abuse necessarily, but you know,
+ it's yeah, it's, it needs to be, uh, you know, securely pass into the PCB somehow.
+ And that case to the back for a second.
+ Yeah.
+ So there's going to be a pointing to my screen, but you can't see what my hands are
+ doing.
+ So next to the, uh, 25 pin serial, uh, there, uh, there's going to be what a switch to go
+ from one mode to another.
+ Is that what will happen?
+ Right.
+ There'll be a toggle switch, a momentary toggle switch.
+ So it's always going to be in the middle, right?
+ But you can push it to the left or the right.
+ And obviously it returns back to the middle, but that's how you switch modes and the led on
+ the front will tell you that's why I like, I'm, I made that little label, uh, to tell you that if
+ it's green, that you're in ours, two 32 mode.
+ And if it's off or red, you know, it's not going to be any color if it's not, you know, doing anything,
+ but, uh, so just to kind of, you know, give the 2050 modem a little extra life, I suppose.
+ That way we talk about that back too, since, uh, this is the only picture we have of the back.
+ Um, so we're looking at the RJ 11 socket here, uh, on the left-hand side, you can see there's a,
+ you can plug in something there and that's where you plug in the phone.
+ And normally the 20, um, 50 has another, um, phone line coming out and it's, you can't unplug it,
+ um, from the back cause it's just permanent.
+ And so you have to use a connector to plug it, either you plug it directly into your wall,
+ or in my case, we had to use a coupler to plug it into another cable so that we could plug it into
+ my voiceover IP line.
+ And that's how we had to do it.
+ Right.
+ Yeah.
+ On this particular board, on the ugly board, uh, the captive phone cable was gone.
+ Yeah.
+ Yeah.
+ Right.
+ And it didn't have the interface cable, but I disordered that and it's, yeah, it's not on here.
+ So what else we got?
+ And then of course the back, yeah, the back was missing, you know, on that, on that ugly case.
+ It didn't have a back, right, David?
+ So I got some plexiglass coming in, black plexiglass, and I'll have to, you know, cut out the stuff on it.
+ So there's a little bit matchup.
+ Yeah.
+ Yeah.
+ Here's a clearer picture of the modem, but also, what's that?
+ I said, that looks great.
+ You did a good job, Carl.
+ Thank you.
+ Yeah.
+ Um, and finally we have these two, it's not finally, we also have to see the QL.
+ Um, but we have these two, um, connectors that go into the back of the 2068 and above, which interesting to me is that looks sort of gray, but really it's yellowed quite a bit.
+ Yeah.
+ Um, so I don't know if retro bright will actually fix that, but I don't think it matters because Carl will paint it like he did the one on the bottom of it.
+ Yeah.
+ It's hard to tell in this picture because I don't think flash was on, but, um, the top, yeah, the top one is the original color.
+ Right.
+ Um, and so I didn't really like that because the top and the bottom are the same color.
+ So I made the top silver as you see in the bottom.
+ And if he goes to the next picture, that's the bottom of the interface cable case and it's gray.
+ So it matches the modem and it looks better.
+ I think is that great.
+ Cause it's much darker.
+ Yeah.
+ If you go to the next picture, Adam, I think, yeah, there you go.
+ Yeah.
+ To me, I don't know if anyone else is familiar with the NES too much.
+ Um, but that looks like the bottom of an NES, the NES game console.
+ That's the bottom picture of the same color.
+ Yeah.
+ So if it was a little larger, I'd plug in my Mario brothers in there and see if it would work.
+ But don't forget to blow on it first.
+ Right.
+ Um, I think the last pictures we have to look at are of the QL.
+ Oh, cool.
+ Oh no, that's not true.
+ We have a better picture of, so this is, I was so excited.
+ So this is our setup to get onto the internet or excuse me, not the internet, a BBS.
+ The BBS.
+ Um, uh, I think I'll talk about what we did a tiny bit more here.
+ So you can see in the middle there, um, between the 2068 and my laptop, you can see a 2050 modem.
+ So you get that a good size.
+ Um, can everyone see that?
+ Okay.
+ Yeah.
+ Yeah.
+ Yeah.
+ It looks good.
+ And then we have my CRT, which is right after we first got on to a BBS successfully.
+ And I'm like, oh my God, where's my camera?
+ Um, this might not last.
+ Oh, but then everything worked perfectly after we finally figured out what to do.
+ Um, and, um, in the background there, you can see a couple of other extras, but, um, basically
+ this was us finally getting online.
+ And then this is what we saw.
+ This is, um, me on the basement BBS, which is an Atari 8-bit BBS.
+ Um, and you can see there, it says Cleveland, uh, League, Atari, Super Systems.
+ Yeah.
+ And, um, I would like to make a video of us online.
+ Um, but I forgot to borrow a working modem from Carl.
+ There are seven of them here, or four of them that were working.
+ And do I have any now?
+ No.
+ Five.
+ There was five working.
+ Five?
+ Okay.
+ Yeah.
+ Two of them didn't work.
+ Uh, they worked, but they, they were, we were getting garbage.
+ Yeah.
+ When we were receiving stuff.
+ So I also chose, this is a good picture to share because it, um, is one of the ones where
+ you don't have to worry so much about the screen wrap because the Atari has this major wide
+ 40 column screen, 40 columns.
+ And in most cases, um, it makes it too difficult to see, um, what's going on.
+ And we found that with all the BBSs, they have large screen wraps.
+ Um, but they, I mean, it worked and it's just, it is what it is.
+ Um, and I did try to load it up in OS 64 and it didn't work when, which I wasn't
+ surprised to see that.
+ Um, but if anyone knows of like other software that will work with this modem, that supports
+ either 68 column mode or something like that, let me know.
+ All right.
+ And now we're finally onto the last thing we did that evening.
+ In fact, by this time, Ryan had already left and that was to look at this computer.
+ If you've all, can you see it pretty good?
+ This is, um,
+ You mentioned a no keyboard.
+ No, there's a keyboard.
+ What do you mean?
+ Working.
+ Oh, no.
+ Well, the key, the computer itself doesn't work.
+ Well, that's what Lewis told me.
+ Yeah.
+ It's not working.
+ Yeah.
+ And so I didn't want to try and plug it in.
+ I, you know, I have to open it up first and see what's going on in there before I throw
+ power onto it.
+ I have a few membranes left.
+ Oh yeah.
+ Okay.
+ That'd be, that might be good.
+ Um, and I'll show you the back because apparently there's two pictures I took of the back.
+ Now.
+ Yeah.
+ But I don't, what, uh, Carl was telling me some differences.
+ Um, maybe Carl, you can share with other people what, what makes this, uh, different.
+ Yeah.
+ Well, you know, I'm not a QL expert.
+ That's kind of why I wanted to get one of these.
+ And I know I'm talking to, uh, I think it's, uh, I want to, I don't want to butcher his
+ name because I did in the emails to him, Andy, I think it is right.
+ Uh, he, he says he has a working one.
+ And so we've negotiated to deal with that.
+ And, um, but he's just a busy guy and we just haven't got, he hasn't got around to shipping
+ it.
+ Uh, but anyway, I don't know if that's an American one.
+ I assume it is, but I just, I was under the impression that the American ones are kind of,
+ kind of rare.
+ Right.
+ Because, uh, I don't know, I was watching a YouTube video or something a few months back
+ and they were talking about that because, uh, you know, I don't think they sold that many
+ here, you know, as many as opposed to what they sold in the UK.
+ Right.
+ And the UK ones have, uh, the British connectors for this, you know, the British phone, uh,
+ connectors instead of the, the DB nines here.
+ Oh, for the cereal, the cereals also, they don't write the cereal and the control.
+ I don't, yeah, I don't know what the controller, what is, I mean, obviously,
+ Tim, Tim would know what seat control one, control two.
+ Oh, okay.
+ Okay.
+ Controller.
+ Okay.
+ Joystick controller.
+ Gotcha.
+ And channel three and four is going to be a U S modulator.
+ Oh, okay.
+ Okay.
+ Right.
+ Yeah.
+ We were, I think there were about 8,000, uh, sold in the U S.
+ Oh, okay.
+ 9,000 manufactured from Samsung, but only 8,000 came to the U S and were sold.
+ Oh, that's not as rare.
+ As I thought then, well, maybe he was in Britain.
+ And so it was like, we're over there.
+ Yeah.
+ Yeah.
+ That's version.
+ Yeah.
+ Um, it was probably like 10 times that sold in, in Britain, right?
+ Pardon?
+ I don't know the numbers myself.
+ Okay.
+ Okay.
+ Yeah.
+ Uh, so, you know, I imagine, go ahead.
+ If you get it running, it helps to have an elevated back of the end of that computer
+ to get the airflow from front to back.
+ Okay.
+ Well, you know, I, I was looking at some stuff and obviously I think I need to get a, you
+ know, an updated ROM for it, you know, that the, you know, cause the basic ROM is that
+ came with it was pretty crap, right?
+ Everybody's the Minerva ROM or something like that, or, or, or even something newer, but,
+ um.
+ So the, basically the JSU ROM is pretty good.
+ One thing you'll notice about, uh, this, this particular machine, uh, the Samsung are quite
+ rock solid.
+ The Thorne EMI built for Britain were kind of flaky, but the Samsung's were built later
+ and rock solid.
+ Mine survived a car crash.
+ Um, so they're pretty good.
+ Uh, the JSU ROM is not as good.
+ You can get a Minerva.
+ There was also an MGUS ROM, but, um, I have no idea if anybody archived it at all.
+ That was Tom Benchman who did that.
+ I may have one.
+ Good.
+ It's good.
+ Cause no one's archived that I can find.
+ Yeah.
+ Dilwin Jones doesn't have it on his site.
+ So no one's archived that.
+ And there are very few around.
+ So we can, we can get it to someone who can burn it, uh, you know, make an image of it.
+ Yeah.
+ Yeah.
+ Read it.
+ So.
+ And I don't have a reader anymore.
+ Uh, well, I certainly do, but yeah.
+ So if you, I mean, if you have the chip, that would probably be cheaper to ship.
+ I mean, I, I don't think you want to ship the whole QL with it in there.
+ No, I have, I have a box of chips.
+ Oh, okay.
+ Yeah.
+ The NGU, NGU, NGU-S came as a separate, uh, um, add on separate, um, just, you know,
+ as a chip.
+ Hey, Carl, do you have micro drive, micro drive cartridges?
+ I think, I think I sent you some.
+ You sent me some.
+ Yeah.
+ And then, so I do, I do have some, but I, I need to talk to some guy in the UK that he
+ makes new felts.
+ Um, he doesn't really sell them, but you have to email them and, uh, I guess, whatever
+ work a deal.
+ But Dave Park from Texas used to make them.
+ Don't know if he still has any more.
+ Um, I don't know if he's on our list at all.
+ Um, it doesn't ring a bell.
+ Dave Park.
+ Yeah.
+ Dave, Dave Park parks.
+ He's actually British.
+ We used worked for Sandy and it's been in the U S now for 15, 20 years, something like
+ that.
+ Uh, he's on the QL board.
+ He actually came and visited.
+ He got, so a lot of my QL stuff went to him when he came from Texas to pick some things
+ up.
+ So, well, the other thing too, is I don't, I don't know what the difference is, but you
+ know, I do have a B drive, but it's not going to be, I'm kind of going to use it for the
+ spectrum, but he also makes the QL drive, you know, the virtual QL micro drives too.
+ The problem is apparently is you can't use them in the QL itself.
+ Uh, you have, they have to be external.
+ They're, I don't know what the circuitry or something inside the QL won't, uh, it won't
+ work.
+ There's also the QL dash SD card done if it's still being made or not.
+ Um, but you can find it online.
+ That one I think was an internal.
+ It replaced them.
+ Uh, the micro drive.
+ Okay.
+ Oh, I mean, I would prefer that, but, uh, I think I read somewhere, I was hearing somewhere
+ that, yeah, you can't use the V drive on the internal ones.
+ Well, maybe you can, cause I know he's, uh, he has some little modification that you got
+ to solder in on the ribbon cables that come off of the headboard because that's the difference.
+ Yeah.
+ That's the difference with the QL and the spectrum ones is the spectrum ones have a baseboard,
+ right?
+ That bolts to the bottom of the micro drive case, right?
+ And then that has the edge connectors on either side where the ones in the QL, that board doesn't
+ exist.
+ The headboard, the ribbon cables bolt straightly, I think directly to the QL's motherboard.
+ Yep.
+ Uh, there's no, yeah, there's no baseboard in existence in the QL.
+ It goes straight to the QL's motherboard.
+ And you had the wires, they weren't pins.
+ Right.
+ Yeah.
+ They're like clear this, you know, the ribbons that they used back in those days.
+ It was just a bare metal wires inside of a plastic sheeting.
+ Can you read them in the QL, the micro drive created in the spectrum?
+ Is it compatible?
+ No.
+ Not compatible.
+ Yeah.
+ They're different formats.
+ I mean, the cartridges are the same, but yeah, they're a different data format or something.
+ Yep.
+ Kind of like a read, well, yeah, there's no way to read a spectrum because, well, I think
+ they're, yeah, the data formats are totally separate.
+ But I think a QL can read an OPD or Turlin Marlin Tonto.
+ That makes sense.
+ Micro drive, but definitely not a spectrum.
+ Yeah.
+ Physical media is the same.
+ The data that goes on is entirely different.
+ I think the micro drives, I think the micro drives themselves actually are the same too.
+ You know, the headboard, the ULA on there, all that's the same.
+ But like I said, there's no baseboard to go out to the separate, it goes right to the
+ motherboard and the QL.
+ What was the path of the computer for Sinclair after, okay, in the beginning is the 1000,
+ then the 1500, then 2068, and the next was the QL in US or not?
+ No.
+ Well, no.
+ For Timex, no.
+ It ended with the 2068.
+ Right.
+ But when Timex left, the rights to the QL to sell in the US reverted back to Sinclair.
+ So by the time they were, Timex closed in 84, the QL was just coming out.
+ And I think they should, so I've actually been doing some, next paper of mine is going
+ to be the QL in North America.
+ The next month or so, I'll have that done.
+ I'm like 90% done with it.
+ So I've been doing some research on this.
+ At the West Coast Computer Fair, March or May of 84, they demonstrated a British QL.
+ But it really didn't hit the market here until 85, $5.99 was the price, and then it dropped
+ down to $2.99 by 86.
+ Wow.
+ That was a good deal.
+ Pretty competitive.
+ Oh.
+ And 99 at 87.
+ Yeah.
+ When Sinclair got sold.
+ So Sinclair got sold to Amstrad A-plus computer response, bought the entire Sinclair warehouse
+ and QLs and everything else they had in Sinclair there in Nashua.
+ And they also bought the rights to the QL in North America, including QDOS, which then
+ went to Tom Bent, then went to...
+ Yes.
+ Oh.
+ What is the manufacturer location of the QL?
+ Thorne EMI did it in the UK, but everything for the US was in a Samsung in Korea.
+ I don't know where the German or the Greeks and others were made.
+ There might have been a Samsung, but I don't know.
+ And the story says that when Samsung wasn't paid for the QLs, they didn't ship the last
+ 1,000.
+ And then Frank Davis, about 1991, 92, contacted Samsung and then wanted way too much for them.
+ So they apparently are still sitting somewhere in Korea.
+ That's crazy.
+ And the Timex 2068 was made in Timex factory or was made in another factory?
+ Samsung.
+ Made in Korea, probably by Samsung, but all we know is made in Korea.
+ Right.
+ The Timex 2068 too?
+ Yeah.
+ Yes.
+ It says on the back, made in Korea.
+ Yep.
+ Made in Korea.
+ Even the PCBs are made in Korea, it says on the PCBs.
+ I'm going to guess Samsung because that's who Sinclair had manufacturing the QL, but I don't
+ know.
+ I couldn't find anything at all on who manufactured the 2068 in Korea.
+ There's nothing documented that I could find.
+ On those years, Samsung made electronics for worldwide source or different brands, right?
+ Does not get their own brand or not?
+ I think like Timex, they're a contract manufacturer.
+ Ah, okay.
+ Oh, Stuart's on.
+ Wow.
+ I was going to say, hey, thanks, Stuart, for the keyboard for my, my, my, what's in a, you
+ know, my, my rare 1500 Timex 1000 conversion.
+ There he is.
+ There's Stuart.
+ Well, thanks, Stuart, for those parts you sent us way back when, you know, one of those
+ Timex 1000 keyboards that you sent me is, has ended up on my little prototype thing.
+ I guess we don't have a picture of it.
+ You weren't there.
+ You weren't here when we were.
+ Oh, I did.
+ It's useful.
+ Yeah.
+ Yeah.
+ Because I know you were going to look at more of those, your keyboards to see how many
+ of the 1000 ones you had, you know, the US ones, because you said, you know, you had probably
+ not that many of those, right, that were in your, in your stash.
+ Well, the actual, are you just talking about the flexible keyboard membrane?
+ Yeah, the membrane itself.
+ But you remember, the US ones had delete and enter.
+ Yeah.
+ No, I have ZX81.
+ I probably have 50 or 80 of the, of the ZX81s.
+ Right.
+ I don't know that I have any US ones.
+ I mean, does it matter that much?
+ It depends, I guess.
+ It depends.
+ Well, it matters to me.
+ Yeah.
+ But I know you were going to look and see how many more you had at some point.
+ But yeah.
+ Yeah.
+ As a matter of fact.
+ Yeah.
+ Jao in Portugal was looking for, for US ones.
+ And I said, sorry, all I have is the ZX81.
+ Yeah.
+ Yeah.
+ Which is a shame because all the reproduction ones,
+ they use the, the UK stuff on it.
+ Nobody.
+ Which makes all kinds of sense.
+ Yeah.
+ Yeah.
+ I mean, but you know, they, it'd be nice if whoever has the plans for that,
+ that makes it, if they could make a batch of the US ones.
+ But anyway, that's neither here nor there.
+ But again, thanks to it for that.
+ Okay.
+ Well, what other parts do you need?
+ Do you have other partially working ZX81s?
+ I mean, the problem, most people's problem is the ULAs, right?
+ Probably.
+ Yeah.
+ I think everything else you can get, right?
+ But yeah, the ULAs, although, like I said, there, there are replacement ULAs that people
+ make.
+ So you can, just because your ULA is bad doesn't mean it's, it's never to be revived again.
+ You can.
+ Yeah.
+ I haven't been doing anything particularly with the computers.
+ I mean, I take orders and I ship stuff on eBay, but really, in terms of playing with them,
+ haven't done much lately.
+ I hope this summer or maybe to start again, I do have a question on, I have this situation
+ where, when I bought the kits, you know, back in the 80s, they came in these big cartons
+ and I opened one carton towards the very end, I opened a carton, I was looking forward to
+ 33 kits.
+ They were assembled.
+ Okay.
+ Only recently have I decided to do something with them.
+ So I checked them out.
+ They are channel two, three.
+ They're new and, you know, the same retail box.
+ They have Spanish language basic manuals, because I guess the original destination was some Spanish
+ speaking country, but, but I guess it wouldn't be Spain, because it's an odd mix.
+ They are channel two, three.
+ So I guess there is a, there's a geography trivia question for somebody.
+ What countries speak Spanish and use channel two, three?
+ It's only Brazil uses Cal.
+ Everyone else is still NTS.
+ Okay.
+ So I guess they were destined for South America.
+ So only recently they decided to try to sell them on eBay, put them to some use.
+ And I pulled out like five of them last week.
+ And I, one of them had like fantastic video to collect the clear.
+ It's the X81 I've ever pulled out on this old, like probably 15 year old Curtis TV that I bought off eBay just for this purpose to try to be tolerant of the signals coming out of the X81s.
+ And then one was okay.
+ I said, if you're just going to upgrade the RAM in the video, you might as well, you can get a ZX81 cheaper than the $200 I sold it for with some books and stuff thrown in.
+ I said, I said, it's more like it's for the condition.
+ It's brand new, you know, the raised red ZX81 on the stamp is perfect.
+ And there's not a scratch on it and et cetera.
+ But I'd love to be able to sell more from that box.
+ But the others had really, even though they're all working, I could press keys and see something on my Curtis TV.
+ But the screens were really dark, super dark.
+ And I'm trying to find, is there any known solution where if somebody bought this thing, they'd be happy with it?
+ I don't want to open them.
+ You know, so is there any solution for video?
+ I usually know, I know when they're really dark like that, that's kind of an indication that you're probably got the ULA in there that doesn't have a back porch.
+ It's not putting the back porch out.
+ Because those are generally kind of have that problem with some TVs.
+ Some TVs, I guess, they must have worked on because they sold a crap ton of them with the 184 ULAs in it.
+ So I guess you could look and see what ULA you have in there on those machines.
+ If it's like a 150 something or the 184, then it doesn't have a back porch.
+ And that's probably why that Curtis TV isn't really happy with it.
+ Yeah.
+ Does anybody have any insight into, I know people who are building modern day tuners get modern day integrated circuits.
+ And there are ones that, you know, they have the RF tuner on a little tiny chip that isn't that expensive.
+ To program the chip, it takes like I squared C signals as to pull a channel and all that kind of stuff and PAL or NTSC or all that.
+ But my dream would be able to find an RF engineer who's played with that chip who could give me a one channel TV, you know, RF in, either channel two or three, maybe jumper selectable.
+ I want to minimize the cost, no tuners or no LED display necessary whatsoever.
+ It's just got a jack in with channel two or three and it's got composite video out or HDMI, whichever is cheaper these days.
+ You never know, you know.
+ But I was thinking of going on, you know, what, you know, I forget what the platforms are where you try to hire an engineer for iWork or something like that or, and see if there, if by some magic, there's like an RF engineer who's worked with that chip and could give me channel two, three, RF in, NVIDIA out, no controls whatsoever.
+ You know, you know, run off, you know, a Bible.
+ The problem is the video ACC, the automatic gain control is, you know, have the correct signal.
+ You, maybe you see more darker the screen because the, the, the medium level of the, of the voltage is not get the amplifier necessary to, to see a good quality of video.
+ Hey guys, I, we have about five minutes left and I know David has some last minute.
+ I know that David has some last minute things he wants to talk about.
+ Well, oh, okay.
+ So Greg wants to know if anybody's going to VS, VCF SoCal in two weeks.
+ So reply to Greg in the chat.
+ Um, I just want to mention that Tim, uh, somehow found some, uh, French Canadian, uh, timex and QL newsletters.
+ Uh, it was a guy, um, Renee, uh, who lives up in Montreal, published some newsletters.
+ Um, and I'll just go to that page.
+ Um, he called it Sinclair information.
+ I can't remember what Nouvelle means news.
+ Maybe, um, I'll try to put this up on waiting for my screen to load here.
+ Um, anyway, so Tim found this and I reached out to, uh, Renee and archived them on, uh, put them up on archive.org.
+ And I'm working my way through, I'm going to share the screen.
+ Um, working my way through indexing these things, but they're all in French.
+ So there might be a headline in English, but the entire article is in French.
+ Um, you know, fortunately Google translate, you can just sort of type stuff in.
+ And also French is not terrible to, you know, transliterate from, um, Adam, I thought you might enjoy this.
+ Um, these, uh, um, mastheads look like they were done in view 3d.
+ Uh, I asked Renee, he said he couldn't remember.
+ Um, but he, he typed these up in, he used TAS word too.
+ He used this, uh, Smith.
+ Oh, this.
+ Go ahead.
+ Oh, Adam, you just, you just, um, your microphone switched off.
+ Oh, sorry.
+ The person you keep naming as the editor.
+ Yeah.
+ His name is Renee.
+ I'm, I'm, I don't want to butcher it.
+ Gagnon.
+ Um, and, and I say they're in French.
+ They're in French, you know, they're, they're in Quebecois French, which is not real French.
+ That's from what I understand.
+ Um, so you'll see lots of things like this, you know,
+ do 2068 and, um, but he also, one of the things that he wrote, uh, you know, sort of going back to our discussion earlier was he wrote a machine language, uh, toolkit for accessing the higher resolution modes that are built into the 2068, which are kind of really difficult to get at.
+ And, you know, he wrote these little, uh, you know, he wrote these little, uh, routines that you can use from basic.
+ They're published in the newsletter.
+ Yep.
+ Yep.
+ And actually, so this article, uh, it's called, the thing was called toolkit ultra resin French, because, you know, that's the way you construct French.
+ Uh, his versions in French, in his, in his newsletter, but it also got published in English in, um, some, which was the newsletter out of, uh, Florida, Gainesville, Florida.
+ Uh, and that's in English.
+ And we have the source code of that.
+ Yeah.
+ Yeah.
+ He's the, the source code is in his French one.
+ Uh, so we go here and you'll see it.
+ Um, just 18 ish.
+ Yep.
+ 18 issues.
+ And, um, there's the source code right there.
+ I thinking that it could be possible to add these routines to the TSP code in, in, in, in a specific slot.
+ Yeah, exactly.
+ You have a free slot.
+ We can add this as a bios calling and also use those routines on the TSP, TSP code platform.
+ Yep.
+ Yep.
+ Yep.
+ Well, this is TSP go speak French.
+ Yes.
+ Yes.
+ He speaks Spanish.
+ Well, I was just going to say, at least the mnemonics aren't in French.
+ How would that work?
+ Um, so there's that, uh, and I'm working through it.
+ It's, it's a lot of fun because I get to transliterate, uh, uh, French, which I took in high school and never again.
+ Um, so kind of a question on that, David, well, uh, question on that.
+ So can we use 64 column mode in basic?
+ Is that kind of what those routines allow?
+ Uh, what does it lets you use?
+ It's the, if I, I think it's the, um, the attribute mode where it's eight pixels wide and one pixel high.
+ So that's like a five 12 by one 92 mode.
+ I think it's not, it's not 64, 64 columns of text.
+ It's for graphics.
+ Oh, okay.
+ Okay.
+ Okay.
+ Gotcha.
+ Yeah.
+ No, the reason to put on the ROM in an, in a slot empty on the TSP go is because you have all the memory RAM free.
+ Exactly.
+ You don't need any special location to put the routines.
+ We put on the ROM side.
+ Yeah.
+ Yeah.
+ And we have a switching capability as a proprietary bank switching, but works, uh, as David use, maybe in his, in his module.
+ Um, this is a very good option to add on the, on the TSP go platform for the, for this year, maybe.
+ All right.
+ So I'll put in a little ticket for us to do that.
+ Yeah.
+ Um, and our next meeting is February 18th, Sunday at 2 PM Eastern workout.
+ What that means for you in your local time.
+ Those are my announcements.
+ That's my birthday.
+ Is it really?
+ Oh, well.
+ Is Ryan still here?
+ Ryan?
+ Virtual cake?
+ Yeah.
+ Well, can, can, can, can, maybe Ryan has a birthday program.
+ Oh, there you go.
+ When, when changed the, the time in U S and what date in March?
+ Which one?
+ Something like that.
+ Oh, changes the time.
+ Yeah.
+ I don't know.
+ When is daylight savings?
+ Yeah.
+ I think it's in March.
+ 21 maybe.
+ And then, and then we'll be very terribly confused about, about time.
+ Yeah.
+ Gustavo brings up a, a, a really interesting point in March 10th.
+ Okay.
+ So what's the, what's the time difference right now, Gustavo?
+ Is it two hours?
+ No, it's two hours.
+ Yes.
+ Correct.
+ Then next, the next year is one hour.
+ Yeah.
+ But I don't know who is the, I think I move closer to you.
+ I think we move closer to, to the Argentine.
+ You guys stay fixed in time and we jump ahead spring forward.
+ Thank you.
+ I think we all stay fixed in time.
+ We just move the clock.
+ And that's right.
+ The fair Arizona.
+ They don't have daylight savings.
+ That's true.
+ Yeah.
+ That's right.
+ David, before we close out, are we going to have the, the guy who wrote Diamond Mike on
+ next time?
+ Is that the idea?
+ I am working, John.
+ I, John, I'm, it's a slow burn.
+ I'm working them.
+ I've been working them for a year and change.
+ So what Adam's bringing up is this, a guy named John Coffey had a program, you know,
+ he had a company back in the eighties and wrote a, he wrote a compiler for the 2068
+ called Compass and he also wrote this game called Diamond Mike, which would you say was
+ Boulder Dash or something like that?
+ Yeah.
+ It's a clone of Boulder Dash.
+ Okay.
+ A really good clone, actually.
+ And somehow, somehow I managed to track John down at one point and I emailed him and
+ I kind of get the sense that John's a little grumpy.
+ And so, you know, he was like less than enthusiastic to talk to me about this kind of stuff.
+ But once we got started talking, you know, he's like, we talked a little bit about, about
+ emulators and, and I said, well, and he asked me, had I ever seen a cassette for, for Diamond
+ Mike?
+ And I said, not yet.
+ And then, I don't know, a few months later, you know, somebody sent me something that had
+ a cassette for Diamond, Diamond Mike in it and I archived it and I sent it off to John.
+ And so now he has, you know, one of these cassettes that he produced back in 85 or something.
+ And then, you know, Adam played it and recorded a video and you, you know, I, I think I'd
+ forgotten that you recorded that video, Adam.
+ And so when you, when you sent a, you know, a new, a new message through the group, I was
+ like, oh, I pop over to Facebook and shared, shared that with John.
+ And John then went and commented like what, three, four paragraphs on your, on your, like
+ just a, like a five minutes later, it seemed like.
+ Yeah.
+ Yeah.
+ So we're trying, we're trying to get him to join us.
+ And I'd like to throw out somebody else maybe to get, I don't know if he's still alive or
+ not, but I've been doing a lot of stuff, you know, or me and Ryan kind of looking at the
+ 2060 things because, and getting micro drives maybe to work because he created, well, you
+ know, he did the article on the missing two 50, two 53, right.
+ For the, yeah, Wes.
+ Yes.
+ That plus he did this interface zero, right.
+ He made it a circuit for the interface zero so it could interface the time X 2068 with
+ the interface one.
+ Yeah.
+ Right.
+ And, uh, but, um, I think, you know, he's, he's, he's, he's got to be a hardware God,
+ you know, with all this stuff that he's written for that sink.
+ I think he was with Sinkus.
+ Yeah.
+ Yeah.
+ And so I don't know if he's still around or, you know, maybe he doesn't give a crap about
+ any of this shit anymore and doesn't want to talk about it, but we had Wes on a few years
+ back and, and he thought, we talked about the, you know, the, the series of articles.
+ Um, but to your point, Carl, uh, you know, we've gotten a bunch more information since then.
+ Right.
+ And, and, and it would be really cool to find out, uh, you know, did get Wes's opinion
+ on that stuff because he spent so much effort sort of reverse engineering how the BEU was
+ supposed to work.
+ Right.
+ Um, yeah.
+ Just the other articles of the hardware thing that he was doing.
+ I mean, he's not just the BEU and the bank.
+ I mean, he knew that machine inside and out, man.
+ He really did.
+ Yep.
+ He did a lot of really cool stuff.
+ Did a lot of really cool stuff.
+ Yeah.
+ Wes, Wes Brzezowski.
+ Yes.
+ Right.
+ Yes.
+ Yeah.
+ So yeah, if we could get, if we get, uh, could get him maybe to, you know, uh, revisit us
+ sometime soon, that would, I think that would be great.
+ Cool.
+ All right.
+ I'll reach out to Wes and we'll, we'll, uh, see if we can get him in.
+ All right.
+ Thank you, David.
+ Well, gentlemen, I think we've covered a lot.
+ They went by pretty fast for me.
+ Um, and we'll see you in two weeks.
+ 18.
+ Bye guys.
+ Just under two weeks.
+ Good night.
+ All.
+ Okay.

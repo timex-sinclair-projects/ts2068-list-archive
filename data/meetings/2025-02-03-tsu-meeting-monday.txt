@@ -1,0 +1,1425 @@
+ can you program that routing to have an easter egg on the board
+ um i could revise the routing um but i don't feel like going back and doing that
+ because if because you know if it works i'm not touching it
+ well it used to be in the old days in the chips they did micro easter eggs on the chip
+ yeah that's right yeah all right uh it's february 3rd uh monday first monday in february
+ and adam has a very full agenda for us i don't have an agenda are you talking about what i posted
+ to the group i was just some ideas yeah no no adam i have your your email you know i've been
+ ready and we're just gonna we're just gonna you know lord march right through sorry
+ i have ideas too you know i'm kidding um anyway and and i've already lost adam's email
+ um but the thing that i was going to ask oh you're it is cool cool um jeff it's been a while
+ uh since we've you know had a show and tell from you um about your about the
+ 2068e whatever we want to call it um so i'm gonna put you on the spot
+ jazz hands yes yes maybe you can highlight him david i did i have them spotlighted okay
+ okay hold on i don't want i don't want to get people seasick here
+ the shaky vision yeah the uh
+ the tim uh trademark shaky shaky cam so okay so um okay well first there's the board as it exists
+ right now okay and well hang on jim what what are we looking at here uh circuit board yeah
+ oh oh everybody's a comedian you want specifics yes okay so all right so what we have here is um
+ and geez i'm sorry about this guys um the fpga is here it's a uh 20 000 gate fpga with a fair
+ amount of memory on board um over here we have a one megabyte static ram um this is a um an audio
+ stereo DAC so that if you're crazy enough um you can have like two AY chips in your in your core
+ um we have a pick or i'm sorry a um uh pico thank you it's been a long day we have one pico
+ that's responsible for talking with the sd card and we have one pico that's uh talking with a usb
+ keyboard okay uh we have two joystick inputs uh and let's see that oh and then uh a vga uh video
+ output okay so that's the that's basically what's on the board there's also room for a uh a pico w
+ over here but i haven't populated it um for anything more than a little bit of testing so
+ So, the intent is that you can load cores from the SD card.
+ And here's an example.
+ Right now, the system is booted up to...
+ Wow, that looks like me without my glasses on.
+ The heck?
+ It's expecting close focus.
+ Yes. Holy moly.
+ Oh, there we go.
+ Sort of.
+ Ah, man.
+ Maybe back.
+ I don't know, back up a little bit.
+ No, that's not open, is it?
+ No, it isn't.
+ It's in 3D.
+ Yeah.
+ 3D House of VGA.
+ Well, crap.
+ So it says press any key to start?
+ Yeah, well, press any key to start.
+ So in this particular case, what it's loading up is a menu of cores.
+ Okay.
+ Oh, there we go.
+ There you go.
+ Let's hope it stays.
+ And then you can just go ahead and select a particular core.
+ I've been working on the 2068 core today, and it's not working yet,
+ but here's an example of loading up a Spectrum core.
+ And then this particular core has two different ROMs,
+ and you can select one of the two.
+ So it loads up the ROM, boots in, and starts the Spectrum core.
+ And so that's, like I said, I've been working on the 2068 core today, and it's been the bane of my existence.
+ I'm still having trouble with my serial port between the FPGA and the SD card Pico, so I'm not sure what the heck's going on there.
+ Now, Jeff, are these cores, are they being shared with like the Mr. Project or are they from the Mr. Project or what?
+ No, actually, they're not.
+ Well, let me rephrase.
+ The Spectrum Core is shared with the Mr. Project, although I have to rewrite some of the core because I'm not using a 110,000 gate FPGA with all this stuff in there.
+ And then the 2068 core is a version that I've used before, but the problem is I'm adding a bunch of stuff on it, some memory mapping to allow you to use the one megabyte static RAM.
+ So that's why it's taking a little longer to get the 2068 core working.
+ Interesting.
+ And you said your FPGA was how many gates?
+ 20 gates?
+ Yeah, it's like 19,000-something gates.
+ Okay.
+ So right now I'm using about a little less than half of the logic elements in there.
+ Oh.
+ Oh.
+ So, and then one of the other things I've done is, and you guys saw this on Wednesday.
+ I'm just going to grab the screen, if you don't mind, David.
+ Yeah.
+ Yeah.
+ So you should see, oh, you probably don't need to see my VHDL.
+ So this is a Python front panel that I've coded up quickly to allow you to look at what's on the SD card in the Pico.
+ So it communicates via the USB serial, and it allows you to inspect, you know, what's on the SD card.
+ You can delete files and directories.
+ You can transfer files from the PC to the Pico or from the Pico back to the PC.
+ So, you know, if you want to download TAP files or whatever, you don't have to necessarily pull the SD card out.
+ Although if you're, you know, if you're moving a lot of files around, it's probably faster to do that.
+ The main reason I put that in there is so that when you're constructing cores,
+ you can upload and download the FPGA files as well as any ROM files.
+ The way this currently works is that the core, the way I'm doing it right now,
+ the core has a little 8K ROM on board.
+ It's actually 8K of RAM, and it runs a little program.
+ all of that stuff that you saw on the screen when it was actually in focus,
+ that's all on the little 8K RAM in the FPGA,
+ and it goes out and reads the ROMs from the SD card into the static RAM on the board
+ so that you can download a bunch of stuff.
+ So, for instance, in the case of the 2068,
+ it would go out and read in that 24K of data from the SD card
+ and load it into the static RAM and then run it from there rather than onboard memory.
+ However, having said that, the FPGA itself has more than enough memory to run a full 2068 just inside the chip.
+ but i wanted to have yeah so i wanted to have some uh options to uh allow you to use some bigger
+ uh some bigger core with more memory neat
+ and let's see how to stop this i think i can do that oh yeah thanks there we go uh let's see
+ And as I said, right now, I've got almost everything working.
+ I think I'm getting ready to completely rip out the UART that I'm using
+ and find out what the problem is, because it works on some cores and not on others,
+ and I'm not sure what to do.
+ I've also been playing with Z88DK, which is a C compiler for,
+ um, uh, for, well, primarily the, the Sinclair, uh, computers, but, uh, after a little bit of
+ futzing around, I'm able to write, uh, small, uh, sections of program for the FPGA as well.
+ And you can also write, uh, you know, large programs. And I've done that as well in ZDK.
+ Um, all of that menuing stuff I wrote in C, um, I have a version in assembly and a version in C,
+ and i just wanted to see if it could be done as it turns out it's it's pretty fast both to write
+ and to run and see oh that's what well yeah there's that
+ that's a minor minor uh uh technicality yes cool awesome uh so so this will be ready what next week
+ I was, I was, if I can get this, um, rats and frazen UART thing figured out, um, a couple of
+ weeks, I should be, I should be able to have all this wrapped up and ready to ship out to the beta
+ testers. Cool. Very cool. An American, not quite next. Um, not even close, but it doesn't cost as
+ much as the next does either indeed indeed and it runs the right core yes yes very cool awesome
+ thank you jeff uh i don't think francois is with us today i don't see him no but adam had asked
+ there's this high color hero game.
+ And Adam, did you say in the group
+ that you had run it in an end?
+ Yeah, I ran it.
+ Yeah, I ran it on real hardware.
+ I ran it under emulation as a TS-2068 emulation,
+ and it worked fine.
+ But when I ran it on real hardware,
+ and remember my system is a NTSC,
+ it ran fine,
+ But the colors were a little janky.
+ And also, it specifically says it's not supposed to have bright black used in the game.
+ Bright black is definitely used on the same exact program.
+ Like when I run it under emulation, it doesn't show bright black, but on real hardware it does.
+ I'm not sure why.
+ And like if you play the game on the top and the bottom, it's showing off some of its effects.
+ And while these work under emulation and they kind of work on real hardware, they don't look quite right.
+ So I was wondering if anyone else has tried it on real hardware on an NTSC machine.
+ And by the way, I didn't load it from my Pico.
+ I loaded it from a WAV file.
+ Okay, okay.
+ Yeah, Francois, I don't know what he loaded it from, but he has a Pico video board.
+ I wonder if he noticed the bright black issue or not.
+ Well, I was using it through composite.
+ Oh, composite?
+ Yeah, which is what I'm assuming most people would use it through.
+ Yeah, true, most people.
+ So it shouldn't, like, of course, composite can show, you know, bright black.
+ And, yeah, even when you don't want it.
+ Even when you don't want it, right.
+ Well, who programmed that?
+ Is it somebody in Europe?
+ You know, I don't know.
+ Okay.
+ Okay.
+ All right.
+ Yeah, I believe that I'm in Europe.
+ Yeah.
+ I was just going to ask, could you try running that using whatever video board you have from me, either the FPGA or the Pico video?
+ I mean, I can.
+ The thing is, mine, and I think you have upgraded, so it shows 16 colors, right?
+ It should, yeah.
+ Yeah.
+ Mine hasn't been updated to that yet, so you and I need to talk outside of this group, and maybe we can work that out, because you sent me the programmer for it, but I never got to it.
+ Oh, yeah, don't worry about that.
+ Yeah, I can definitely test it up with that, and if it works with yours in 16 color mode, then that would be awesome.
+ But maybe I should give some feedback to the programmer.
+ Yeah.
+ Well, if it's someone in Europe and they were programming using an emulator, then, you know.
+ Right, they get what they get in an emulator.
+ Like I said, it works okay in an emulator.
+ Right, right.
+ It still looks awesome.
+ I don't know who's tried it even under emulation.
+ It's pretty dang cool that there's that mode finally being used.
+ which brings us into has there any progress been made on the uh high color paint program being uh
+ tape sent to you well i i emailed david after our last meeting and i haven't heard back from him yet
+ so i'm gonna assume that david's busy yeah all right he's probably got other things to do with
+ his life um and that you know in in good time it will come sure um and and you know for people just
+ joining who have no idea what what we're talking about david franson wrote a program back in
+ oh 86 87 i think he said 86 87 yeah takes advantage of the um high color mode in the uh
+ in the 2068 and off the top of my head uh if i recall correctly this is a this is a mode
+ where you can set colors in a weird pattern.
+ It's like 8 pixels wide by 1 pixel high
+ versus sort of the standard, which is one giant block.
+ Usually the background, the color attributes are 32 columns by 24 rows.
+ uh and you can you know in the in the standard uh um resolution modes which is 256 by 192 like
+ most other 8-bit computers at the time um you were limited in terms of the number of colors
+ uh obviously the resolution was lower timex you know decided that they were going to add
+ these modes that were not in the spectrum so uh i'm looking forward to it i'm hoping because
+ i love you know paint programs for 8-bit computers yeah it would also be a shame uh if it slipped
+ through this opportunity slipped through our fingers to try to get it digitally archived too
+ yeah yeah it seems rather rare yeah so uh next on adam's agenda oh gosh
+ which i really appreciate that one oh okay
+ Um, so, uh, uh, Adam asked for a TSPCO update and the update is, um, there are, let me think
+ about this. There are three steps, things that need to be updated as part of the next
+ version of the TSPCO software. And so the first thing is what we sort of informally
+ call the firmware and it's this compiled file that contains um the micropython interpreter
+ and the micropython uh much of the micropython code that makes up the magic of the tsp code
+ and it's usually called a uf2 file because that's the file extension
+ so in in the upgrade process you're going to plug your um your Pico board into a cable that's
+ connected to your computer you press a button on the Pico itself the Pico chip itself when you do
+ this and the the Pico chip shows up as like a thumb drive storage little little storage thing
+ and you drag the uf2 file into that and then you'll disconnect this and stick it back into
+ the the slot on the computer and turn the computer on and type in a command that says
+ upgrade and what that command will do is copy some additional files that you've put on your sd card
+ into the pico which finishes step two of the upgrade process and then the third step is
+ upgrading the uh the rom that has gustavo's uh customizations in it and that will be
+ done through another program that you run on the 2068 and literally the 2068 will program
+ the flash chip with this update to the rom nifty nifty little feature that you can do
+ and at that point you will be fully up to date um if you've used the ts pico
+ any a lot whatever uh and done um a directory for instance you'll notice that when the when the
+ if the files uh you know if there's like two pages of listings to show
+ when it hits the bottom of the screen it asks you do you want to continue yes or no
+ and you can type wire in and then it does it again at the very end and there's a little bug
+ in that so that has been resolved um ricardo's introduced a lot of nifty new features and we've
+ fixed some um we ricardo fixed some um bugs with uh things like the change directory
+ routine which would work most of the time almost all the time depended upon some some um
+ odd problems it would it would kind of flake out so it's much more robust robust much more reliable
+ um we just have another round of testing to do and that's with that rom upgrade uh process
+ and then once we get that done um i think we'll be happy with it and we'll start reaching out to
+ people about uh upgrading their their picos and um this is a process that you know i don't expect
+ everybody is going to want to do right because you'll you'll need to plug in your pico to your
+ computer and do this file copy and then run this thing on the computer and then run the third step
+ which upgrades the flash and you know for some folks that might be like uh that sounds a little
+ bit too much uh so we're going to reach out to people in batches and say how do you want to do
+ this you know do you want to do it yourself or do you want you know to send it back to me and i'll
+ run the upgrade or something we'll figure out we'll figure out a solution for people who don't
+ want to do it themselves well david to save a lot of that headache you can uh if you make a quality
+ video or maybe i can make a good video of it uh being done that can like maybe cut that to a
+ fraction of the amount of people who might not do it otherwise right exactly so that's one of the
+ things that we're going to need to do is make yeah like a training video a little yeah because
+ otherwise you might have everyone saying yeah i don't know what to do with it why don't you take
+ this david yeah right um but that was that ran that rom upgrade portion that was like our last
+ sort of stumbling block and um you know until uh ricardo had figured out that you know he could do
+ it in place uh you know i was prepared to just say well we'll just send out everybody a new chip
+ new flash chip with the thing in it and that'll just solve that problem
+ um so fingers crossed uh but yeah adam i'm going to take you up on your offer
+ and um we'll make a we'll make a little video okay yeah make it available for folks
+ although i don't know how good i would be at that like on this past saturday one of the reasons we
+ got together was to make some videos and did we make even one video did we record anything at all
+ no no well you know the the albuquerque uh user group maybe isn't as efficient uh probably not
+ we like to bs there you go um yeah hey john are you there
+ i saw john earlier i am here can you hear me yeah so john
+ john you went to a robot show in the 80s that's right yeah that was that was definitely crazy and
+ it it uh set my expectations really high and and they really haven't been met since
+ so but yeah that was that was definitely a a crazy crazy time with all of these
+ all of these uh personal robots i guess and i kind of refreshed my memory from
+ some of the pictorials that were on the web but uh there were uh you know i i remember quite a
+ bit from that but but definitely some of the some of the specifics were a little vague definitely
+ but uh why don't you back up and tell us what the show was and where it was
+ yes so it was at the albuquerque convention center and it was this you know as i now know
+ the title the international personal robot congress and exposition so but basically it was
+ from my point of view it was uh you know it was kind of a trade show for personal robots
+ and which was a crazy thing um it uh these things started to show up but i think the
+ the uh what the the one that i was most familiar with at that time was the heathkit hero one which
+ had been starting to show up in a lot of places in the news and so on as well as in the heathkit
+ catalog which i was familiar with um but uh the you know that i i remember lots of you know tables
+ and aisles very you know if you've if you've been to a trade show recently it was you know not not
+ much different in that sense but uh there were lots of these robots moving around on the floor
+ and a lot of them just kind of stationary at the booth on display.
+ And, you know, I'm not really sure who the target audience was for this
+ other than experimenters at this point and maybe, you know,
+ some kind of a, you know, trying to get some kind of industry started
+ to sell these things and look for, you know, places that would sell it.
+ So I'm not really sure what happened with that after that.
+ But I do remember seeing a couple of robots with ZX-81 inside, which I was familiar with since I'd been a Timex 1000 user for a couple of years at that point.
+ And I remember spotting them inside, a couple of them.
+ And I do remember seeing the Henry robot when I kind of refreshed my memory, what that looked like.
+ Let me just pause you there.
+ John, I just want to say during the last meeting, the reason this is getting brought up is because David, I think it was David who brought up a book that was written about someone who used in like 86, it was published,
+ but had used the timex 1000 or 81 maybe inside of his robot which he called henry and that got me
+ going down looking into it so you saw it and then you said oh i was there so yes yes yeah so you know
+ and i i don't think it was doing much at the time that i passed by so i just kind of remember it in
+ the booth and but i remember spotting the timex 1000 and finding that pretty entertaining uh you
+ know kind of in inside the the dome there right but uh and then i remember i do remember a couple
+ of others and i i uh i did see uh that there were some others mentioned in that in that pictorial
+ uh that that also used the zxaguan but uh uh the you know from my point of view the
+ you know there there were a couple of interesting things there and i was certainly very interested
+ in electronics and that my interest was growing at that point. So I, you know, I had been thinking
+ about this for a while and kind of directions that I might want to go with interfacing and that kind
+ of thing. And that probably did start off some of that in my, you know, in my personal pursuits
+ at that point. So, but, and I, as I mentioned, I have a, somewhere I have an interfacing board that
+ i uh that i built around that time um at about about the age of 12 or 13 so so that uh that's
+ cool definitely you know to control some motors and that kind of thing i think it was like a
+ four-channel bi-directional motor controller or something like that from probably some uh probably
+ a book or uh which i i you know again probably is still around somewhere right but uh the uh
+ But then, you know, the coolest thing I remember, I think, I mean, there were a couple of cool things there as well, which were the Androbot Topo, which is kind of one of the coolest looking robots from that era, definitely.
+ That was Nolan Bushnell's Endeavor, right?
+ That seems familiar, yeah.
+ It's been a while since I've read up on that, but I do remember that.
+ I don't want to say that without looking that up, because I think it is.
+ and then of course uh definitely the heathkit hero ones which were probably the most accessible
+ robot i think of that time period unless you were doing it entirely from scratch i guess
+ but uh those yeah i just i just looked it up and uh it was nolan bushnell's companies uh
+ and speaking of which nolan bushnell was one of the keynote speeches at that and so was isaac
+ asimov yeah i yeah and i do remember um you know i do remember hearing that isaac asimov was uh
+ was going to be part of that but i just wasn't able to go that day unfortunately so but yeah
+ he was definitely one of my uh kind of all-time uh heroes as far as uh science communicator it's
+ an incredibly prolific author i think the most prolific author wrote over like 510 books or
+ something so and his non-fiction is just fascinating but uh so anyhow uh and then the
+ the show robot was the other kind of key key attraction which was this this uh pretty much
+ almost human-sized robot with a uh you know i remember it had some kind of arms and it could
+ it was fully mobile it could move around on the floor and and then it had a voice and it was
+ essentially being remote controlled by a guy who was kind of standing off to the side and
+ nobody really seemed to notice that he was he was doing it I kind of looked around and
+ and he was doing a pretty good job of kind of being off to himself and speaking in a very low
+ voice into this microphone I think that was in and kind of hidden and then had his hand in his
+ his pocket and controlling the robot with uh with a hidden controller so it was it was really
+ entertaining kind of effective uh demo and you know kind of kind of set the bar pretty high for
+ uh for trade shows and again i don't i don't think i've really seen much like it until you know the
+ the the recent uh humanoid robot demos that have started to show up but yeah that's interesting to
+ here so um yeah i don't know if adam i don't know if you remember this but certainly there was an
+ explosion of robot stuff in the early 80s i think it sort of peaked around 84 85 i do remember like
+ some there were lots of like so many toy wrote like i remember i used to get the heathkit catalog
+ too even though i couldn't build a damn thing and i remember that i wanted the hero robot which is
+ i think it was like two grand yeah you know and i was like 12 or 13 and so that wasn't going to
+ happen and if i had gotten it i'm glad i didn't because i couldn't have built it and then i would
+ have been really screwed so um here's an interesting connection joe didn't you tell me
+ that you used to work for Heathkit?
+ Yeah, I did.
+ I worked in a small repair facility
+ for Heathzina back after they merged.
+ Joe, somehow you got all fuzzy.
+ You're super, super out of focus.
+ Oh, it's this new camera.
+ There we go.
+ Yeah, there you are.
+ It's so automatic.
+ It never worked.
+ so yeah that was back in the days of the uh 286 and i don't know if you remember the super sport
+ laptops and z248s which were very unique oddball machines uh they had an empty back plane
+ are these the ones that everything was on the flight and zenith did together or something like
+ that yeah so zenith uh zenith and heathkit merged and then group bull merged and then
+ packard bellbottom and yeah it was it it got handed around and uh basically they're completely
+ shut down they're just a name now they gets the the zenith name is still stamped on stuff but i
+ think it's a foreign company of some kind you mentioned the z248 that was a very common
+ computer in the air force oh yeah tons of them yeah i would get a lot of them and they would
+ come back with sand in them you know we would actually i'd have actually had to take everything
+ out of them and just dump the sand out of them yeah that's but it was warranty repair so yeah
+ uh did you work on any um um of the the robot no um i did work at a company called print tech
+ before that and shortly after i left print tech they uh they got a contract to refurbish a bunch
+ of those robots and i really missed out there so it's kind of sad about that but yeah
+ uh i still had friends there uh from when i worked there and they said they had them
+ running all over the shop floor just bumping into things and uh they programmed to say
+ uh unacceptable words for a for a uh business environment but yeah
+ i i missed out on that one
+ cool i did go to a couple of the uh employee auctions where heath would
+ would put out an auction of like engineering samples and product returns that were not
+ deemed worth fixing and that kind of stuff but uh i was never able to buy one of the robots they
+ always went for a lot oh wow yeah even then even then yeah yeah yeah yeah that's cool um hey carl
+ i saw your name carl yeah oh perfect your background is exactly the thing that we want
+ to hear about which one of the things that's uh yeah well both of them actually yeah yeah uh so
+ tell us tell us about where where you are with the 1510 and then of course with your your super
+ cartridge well i kind of wanted to talk to you about something because i'm ready to i want to
+ burn not burn you know flash some roms on uh for the rom replacement cartridge thing and i was
+ going to reach out to you and see which fourth or which programs maybe you'd be interested in
+ seeing if they worked okay uh i mean so we need to like explain what we're talking about here first
+ no we don't everybody knows what's going on
+ but uh uh so what we're talking about here is so there's there's uh three kind of cartridge
+ things right there's the original one that everybody's known about since probably about
+ this time last year right is when it kind of blew up this is for the timex 1000 right this is for
+ the for the zx81 ts1500 you know it's basically a clone of the the ts1510 cartridge adapter that
+ timex you know came out with it i'm sure they sold a million of those things obviously not but
+ anyway um you know it wasn't really too popular back then because there's only four software
+ uh cartridges that they came out with it and those weren't particularly compelling
+ titles in my opinion but maybe timex had other ideas i'm gonna put that on the screen carl
+ but you keep going okay and so at some point uh i think don right don dindang or something like
+ that uh or also known as superflow he uh i guess reverse engineered it he's got some stuff up on
+ the web that uh you know he tore it apart and reversed engineered it made a board uh i guess
+ the interface board you know which is the part that plugs into the computer and then he made a
+ cartridge and uh so you could actually um that's a good picture there this one here david yeah
+ well because if you ever look at the 2068's cartridge slot inside the 2068 you see where
+ that kind of notch is right there see one divider or connector in right on the 2068 it's it's only
+ one two so it's it's right next to the second and third pin yeah right so that allow that
+ prevent you from plugging in the um you know the 1510 cartridges into the 2068 and vice versa
+ right so that you won't do any damage there um anyway that uh so once uh superflow came up with
+ these designs he made a cartridge for it but the cartridge is really really tall because he meant
+ it to fit into that uh the 1510 itself and you kind of see how it's got a riser there after the
+ board and then the cartridge kind of sticks out and uh i guess in his design he couldn't really
+ put too much in where the riser portion is so you know he had made it pretty tall uh but the reason
+ he did that was so you could actually put it into the actual real 1510 but come to find out you know
+ how many people really have that um it's pretty it's a pretty rare piece of equipment um using
+ ebay's favorite word rare but um you know exclamation exclamation exclamation well you
+ know and i and i did look for one for a long time and you know i couldn't really get one and you
+ know then i found one actually two the guy had two of them and i didn't pay exactly uh you know
+ 1984 prices on it but um uh i think i paid 300 bucks for the one that i that he had in the box
+ you know it was in the box and everything was in there uh which to me was okay that's that's
+ reasonable to me but i don't know most people be like forget that it's just a cartridge adapter
+ right it's pretty worthless to anybody else uh then you know once i got that or he got my order
+ on ebay it was like hey you know i got another one it's not in the box uh and i think it might
+ be more used i was like uh okay well i'll take that one too and then so i think i think i gave
+ 150 bucks for that one so you know between two of them that's almost half a grand uh so i've got
+ them now you don't have to load tapes and capitals or states and capitals from tape anymore exactly i
+ mean that's that's worth no that's worth 100 bucks right there uh but uh so anyway that i think kind
+ of that that design that he had floundered around on the web since i think around 2009 maybe he came
+ out with that or somewhere in that area and then claudius i think in 2020 uh he had some kind of
+ um i don't know that the suspect epl thing uh it's a kind of i'm not sure what that is over
+ there in europe um but it's i guess some kind of uh they had some kind of contest
+ uh and he entered this thing into the contest uh and so he redesigned i think he redesigned the
+ interface board and he redesigned the cartridges to make them pretty small you know so he's a you
+ were gonna plug them into the interface board and not into the 1510 right because like i said how
+ many people have that so um he made the cartridges pretty small uh anybody that's got one of these
+ from me obviously knows they are pretty, pretty tiny. I don't know. They're probably about the
+ size of the original cartridges. Right. Um, but, um, anyway, so he made a design, a PCB board design
+ for both of those interface and the, and the cartridge. And, uh, he entered it in this contest
+ and, uh, I don't know how he got it to work because when I got it, uh, you know, I got the
+ gerbers for his boards and i sent him off had him made and when i got him back um you know he had
+ left off some things on the pcb design such as some silk screening he or extra silk screening
+ on the fingers that had to be i had to uh sand off and he had no keys right he had no key cutouts
+ so you wouldn't have been able to plug it in or at least an accessory into it right because of the
+ notch that needs to be there so i had to cut those notches in the board so you know not entirely you
+ know a huge labor process there but it's just extra work that you know should have should not
+ have had been had to have been done if the pcb design was right and you know i talked to claudius
+ about it's like yeah i noticed i missed those things and someday i'll go back and fix it and
+ uh so i think uh you know i talked to david a little bit about it and then there was like hey
+ you know i really haven't messed with pcb design for you know probably like two decades at that
+ point and i know that david had come up with some boards and he's like you you know i use eda easy
+ eda and uh you know i was looking into keycat or kycat or whatever people call it and so
+ i don't know i think it was probably in septemberish august september i kind of sat down i know i
+ talked to some people some people here that hey you know we need to redesign these or fix the
+ problems right because um in addition to him making the board you know once i got it and built
+ it up they didn't work um and so i had to figure out you know troubleshoot what was going on there
+ and uh there was some you know he had he had him miss inadvertently i'm sure uh you know the a12
+ or the a14 and a15 lines where they go carl maybe you can talk more about uh where the state of your
+ board is now um okay well i mean so i guess we'll kind of go and just suffice to say that he had some
+ problems with the board that i had to fix yeah i don't mean to cut you off but yeah right i know
+ i know so i fixed those um and then like i said in the august time frame i got into the pcb design
+ software and then i went ahead and designed my own board for the cartridge and the interface and
+ and had those built, and those worked out, you know, worked better.
+ So I integrated all the stuff that he missed out, right?
+ The fingers have no extra silkscreen on them.
+ I made everything gold-plated, right?
+ ENIG is what they call it in the PCB houses.
+ So it's gold-plated fingers.
+ I had the angle cut on them so they would plug in and out of the connectors better.
+ And then, so that's the second design, I guess.
+ That's kind of what we kind of have now for the regular cartridges.
+ And the regular cartridges of his original design were designed to run four programs.
+ Originally, the four original Timex programs, right?
+ So it was meant with a 32K chip on there.
+ But my design, I said, well, I had an envisionment.
+ What envisionment?
+ I had a vision, you know, if you've ever heard of Thunderheart, that, hey, that this would, you know, people would be eventually able to make their own ROM cartridge, you know, ROMs and be able to flash them on there and be able to turn basically any key file that was made for the ZX81 into a ROM cartridge, right?
+ That was kind of my vision, and so Ryan kind of helped with that part of it, getting a software thing that could actually take a p-file and ROMify it, I guess, is kind of what we're using now, and I know that Kevin has actually done that, and he helped Ryan make Windows executable of his utilities so that he can, you know, Windows people can actually use it because, you know, Ryan's not, not that he doesn't like Windows,
+ but uh you know i guess he prefers his uh raspberry pi you know the the linux stuff so
+ and nothing nothing wrong with that but anyway so big hats off to ryan for coming up with that part
+ of it because other if that didn't exist then we'd still be stuck pretty much with the uh
+ just the four cartridges that timex had um and so so once that happened i was like well i four
+ cartridges four i mean four games or programs that to me just wasn't enough you know i wanted to see
+ more you know 8 16 32 eventually we settled out on 32 and you know there is a point where it's too
+ much right and i think i think 32 uh programs on on a cartridge is more than enough and so you know
+ we had talked about and i think in those meetings about you know the little hexadecimal rotary
+ switches that uh you know you can find out there and so i looked at that and said okay well let's
+ design a board or a cartridge that would use that and and so that was pretty much easy but it's just
+ you know okay well how would you know with that many programs where you know which one you selected
+ and so that's kind of where I came up with the okay well we need some segment seven segment
+ displays to tell you you know which program you're on and then I started looking into that
+ and found out that you know well hey some guy came up with this you know chip that actually
+ it mimicked a chip from the 70s that's a bcd to seven segment decoder uh but the old chip doesn't
+ do hexadecimal so he made this it's like a it's like a pal chip or a gal chip uh that he just made
+ the logic for it so that it would actually display the you know the hexadecimal numbers so i bought a
+ bunch of those chips and burned his little you know his cpl file or whatever they call them on
+ those things and uh you know designed up a board got them in and uh they worked and so you know it
+ has two seven segment displays um one the first one is tells you if you're in the upper lower bank
+ so to speak so the 16 programs in the lower bank and 16 programs in the upper bank and then as you
+ dial the the hexadecimal switch around it goes from zero to f right all 16 in hexadecimal so
+ What's amusing about this to me, Carl, is I'll back up for just a second.
+ Carl showed this to me on Saturday and we went through all 32 programs, but we did not have a list of anything that was on the cartridge.
+ So we were going through the 32 programs going, I wonder what's going to be next.
+ I do have a list.
+ Yeah, I do have a list.
+ So when people buy those, a couple of people have bought them and I send them the list of what's on my EEPROM.
+ I'm just not good enough for you.
+ I understand.
+ Well, I did bring it, but it was for the old one that I had shown at the computer show that we went to.
+ in december i see um but then ryan went back because i talked to him at that at that event
+ and said hey you know there's some problems with some of these programs and he went back and fixed
+ them all uh so i you know put all the fixed ones back on there now we're up to 31 programs so we're
+ right one slot from 32 but uh i know kevin like i said he bought one of the ones for me and he
+ bought some flash chips right because like i mentioned uh when i bought when i bought these
+ boards i got a real good deal on the on the toshiba e-proms i think they were like i don't
+ know 60 70 cents each so i bought like 20 or 30 of them i don't know but anyway so you know that's
+ i think of the flash chips that i designed this thing for is about um
+ uh you know two or three bucks that's not expensive but it's you know 70 cents is better
+ than three dollars so anyway i um designed that up got that done so that's kind of i think going
+ to be the extent of the cartridge based software right and then what i kind of wanted to do was
+ make a rom replacement cartridge that would actually replace the rom so carl before you
+ continue on to this other project so do you consider it done now like the only thing that's
+ not done is like maybe codifying more or ramifying not codifying uh ramifying more programs right
+ okay i think we're at the end of the uh road for that one you know i mean there's been some talk
+ between ryan and myself and you know doing doing some other things with it like maybe putting ram
+ on it because not everybody has gone inside and done a 16k ram upgrade right so um you know there
+ is a possibility that we go back and visit you know and that stuff would kind of be more on the
+ interface board than on a cartridge because uh you know as soon as you plug the interface board in
+ you know it's basically going to be a 16k ram pack right so a question for you carl about that
+ so if you put ram on the interface board um how will you um support ram pack wobble
+ well the whole point of that is to eliminate it so we won't support it oh
+ so you don't get that you don't get that 70s vibe what's going on here
+ you can always put some blue tack on it don't worry it's fine yeah maybe we could put like a
+ little uh see if we can find some mercury switches around somewhere there we go those
+ are those band and so if you shake it a little bit maybe we can have it do a reset
+ okay perfect or maybe it'll short some data lines together or some address lines together
+ and crash the computer thank you for the question david
+ but obviously to you know it'll have an expansion slot you know because the thing with ram pack is
+ that's it right there's there was never an expansion uh port on the ram pack uh so you
+ know if i design this interface board it would obviously still have an expansion because if you
+ wanted to plug a printer in or you know something else maybe even a memo pack so we would have to
+ obviously uh respect if there's another ram pack right we would disable the one that's on this
+ interface board so um anyway so there's talk about doing something like that and we can include stuff
+ like high high res support because um uh i kind of found out that um with this rom replacement
+ cartridge that like i said i'm talking about here uh there's a thing called sponzie uh which
+ somebody made a spectrum rom and kind of um zx81ified it so it basically runs the spectrum
+ code but of course there's no color or sound or anything like that but uh you can run you know
+ apparently i haven't tried it yet but you can run you know spectrum um at least basic software
+ Very slowly, it seems like, because when we messed around with it, it was slow.
+ Well, I think that's just scrolling.
+ When it was scrolling, you saw that it was slow.
+ Yeah, because this is doing the high res, so it has to move everything up a line at a time.
+ But I think if it was, you know, the screen wasn't scrolling, it might be faster.
+ I don't know.
+ Like I said, we might have to try, I had to try some software on it.
+ But, you know, that was kind of one of the things that I wanted to do with the ROM cartridge,
+ because that's a 16K cartridge, right?
+ Because the Spectrum ROM is 16K.
+ It's not an 8K ROM like the ZX81.
+ So, you know, I'm kind of taking this from another design, from another person that kind of did this.
+ So, you know, he explains a lot of the things about the 16K ROM.
+ And so that's kind of what you see behind me is the ROM cartridge.
+ And you can kind of see the big dip switch thing in the upper left.
+ And you've got an 8K and a 16K switch.
+ So you can put 8K images on there.
+ And so it's a 64K chip, just like the, you know, the original cartridge that I made for the software.
+ And so you can put eight 8K ROM images on it or four 16K ROM images.
+ As far as I know, there's only one 16K ROM image, and that is the Sponsi ROM.
+ So, but, you know, it's a pretty compelling ROM, to be honest.
+ It's kind of weird to see copyright 1982, you know, Sinclair Computer Corp come up on your ZX81 when you turn it on.
+ But Sponzie needs high-res support.
+ So, you know, that's kind of where we got into this RAMPAC thing where, you know, a lot of people, again, don't want to go in and mod their machines.
+ So maybe we could put those kind of mods externally and, you know, give you those features without you having to open up the machine.
+ Other than that, you know, this ROM replacement board needs a special, needs its own interface, right?
+ It can't use the cartridge, the 1510 cartridge interface, because that's a totally different design.
+ And so I had to come up with a new interface board, and I came up with a cartridge behind you and, you know, tried it out, and it didn't work.
+ And so I had to troubleshoot, and I did some wrong things, like Claudius did, you know, routing things to the wrong place.
+ And so I spun up a revision board and got that back, and that actually worked.
+ So, I mean, you know, Adam actually, well, like you said, he saw the Sponzi ROM working.
+ Yeah. Well, magically, it also worked on my Timex 1000, which has not been modified, we don't think, for Hi-Res.
+ So why it was working, I'm not sure.
+ Yeah, that's a, you know, I kind of wanted to forget about that because I want to sleep at night.
+ So, yeah, I have no idea why.
+ So, basically, you know, I have my 1510 prototype, which is a TS-1000 with a 1500 ROM in it, right, and it's silver.
+ Kind of got that idea from the ZX-Lode Museum because they've got a couple of those over there on display.
+ So I tried it out on mine, and I get a bunch of artifacting, right?
+ You can still see Sinclair, you know, the key cursor and all that stuff,
+ but it's all obfuscated by this crap that's on the screen.
+ Which is normal. It's not supposed to work.
+ Yeah, I think that's normal because it needs high res.
+ So if you don't have the mod, you get all this artifacting.
+ And so I was like, okay, I need to do the mod.
+ So Ryan had his ZX81 in my shop here for some repair, anyway, because his keyboard was bad.
+ So we put a new keyboard on his ZX81, and that's an actual real spectrum or real ZX81 for the U.S. market.
+ He bought it from Sinclair when they were selling those things back in the 80s.
+ So, anyway, I modified his with the WRX Hi-Res mod, right?
+ And I didn't try it before.
+ I probably should have.
+ I just assumed it's not going to work, just like my 1500.
+ But I put the mod in, put my cartridge on, tried Sponzie on his, and it works beautifully, right?
+ Like it's supposed to.
+ We went over to Ryan's house Saturday.
+ Adam's house.
+ Adam's house, sorry.
+ And, wow, don't bite my hand off.
+ the other ryan the other ryan right went to adam's house and uh he has a ts 1000 from ryan
+ that he's uh borrowing quote-unquote it's really kind of his i guess but you know he always
+ wants to remind us that it's not his you know these things are getting expensive anyhow yeah
+ right anyhow so uh we tried it on his and uh god dang it it freaking worked like it's supposed to
+ and i you know i put the mod ram in there you know the 16k internal ram and we put the
+ one of the stewart's uh you know he's got that composite module thing we put that in there but i
+ never i never modded his with high res that i can recall and but i'm pretty sure i didn't
+ right there carl yeah well i you know i mean that's some extra components you know that you
+ got to solder in on some of the lines there and i i never did that and so unless somebody else
+ went in there after me uh maybe a gremlin or a little wizard or something went in there and did
+ that but i don't know why his machine works without a wr without a high res mod but it does
+ yeah we were able to uh run some plot commands and stuff and watch it uh plot across the screen
+ in high res it was pretty pretty interesting to see yeah yeah and so uh you know i i i'm just
+ gonna let let dog let lying dogs lie or what's the phrase there sleeping dogs lie right and so
+ sinclair's lie right i'm not gonna i don't want to open it up and kind of you know
+ uh try and figure out why it works on his as opposed to uh you know i guess any other machines
+ i try it on maybe i'll just try it first before i actually you know try and put the high-res mod
+ in there so that's kind of an interesting you know again i like i said i don't know why his works
+ and mine didn't i mean for all intents and purposes it shouldn't work it shouldn't have
+ done you know it shouldn't work and be fine um but anyway so the other thing that kind of comes
+ So like I was saying, David, is what kind of ROMs do you want me to try?
+ Just so you guys can understand, there are some ROMs that use their own character set.
+ And the way the ZX81's video works, those kind of ROMs may not work this way without some extra circuitry
+ because it's kind of technical, but, you know, there's resistors that are between the ROM inside the machine
+ and the bus so that basically the the ULA can access the ROM directly but be isolated from the
+ bus and because that's why you have to have the mirrors right so the the ROM actually has a
+ character send in it obviously but the way the ULA is set up and the video system is set up are you
+ talking about ROM mirroring just to make sure exactly right well it's just you know it's just
+ the fact that since they didn't decode it, you know, when you look at certain areas in
+ the memory space, it's going to be a mirror, quote unquote, of something that's really
+ there, right?
+ Since the ROMs from zero to eight, every 8K, you have a mirror of it, unless something
+ else is there, right?
+ Like the memory, the memory from, you know, from 4,000 to 8,000 obviously is not going
+ to be mirrored because it's actually decoded, right?
+ But anything above 32K on the ZX81, you know, is kind of triggering the ULA to do a video refresh, right, to do a video.
+ And so it's kind of relying on the fact that there's a mirror of the ROM up in the upper 8K, the last 8K chunk on the top of the memory space.
+ And if that's not there, it goes and, you know, gets the character set.
+ and that's kind of how some of these replacement ROMs worked
+ because they came with their own, right?
+ So they would replace that.
+ But I think that's kind of few and far between to kind of speed this up.
+ There's only a few ROMs that do that.
+ There's a lot of other ROMs that didn't.
+ For instance, like the Sponzi ROM, we did – what other ROM did we do?
+ We did the Time Explorer Demonstrator ROM.
+ Right, yeah.
+ The Time Explorer Demonstrator ROM, did that work?
+ that doesn't basically lets you type in your name and it talks back to you and you're like
+ yeah we didn't go through it what's that i said don't forget the recipe
+ i don't remember the recipe maybe we didn't last that long the recipe what's that uh there in that
+ demonstrator is um there's a recipe for something oh oh yeah it asks you for like how many people
+ you're going to have right and uh how many things you need to buy to to make it for that many people
+ right yeah i didn't use it that long yeah yeah that's right we didn't go through the whole thing
+ so um he didn't get the full you know store demonstrator thing but you know that that's
+ kind of cool because the store demonstrator came on its own board right guys if you remember back
+ in the day that you plugged into the 20 the 26 you plugged into the 1000 and so i guess there's
+ some changes that need to be done on the rom and the guy that kind of did this already that i'm
+ kind of, you know, leveraging his design, he kind of explains that in his
+ GitHub site. So I changed a couple of bytes that needed to be changed. I don't know
+ why they need to be changed. But, you know, suffice to say
+ it works, right? And then there's a Memotech
+ there's a Memotech ROM. I can't remember. I think it's Memowriter
+ or Memo, one of the, one of their
+ application software cartridges that they had that
+ you could plug into the 1000 one of those roms i got on there and that worked and then i had a german
+ assembler disassembler rom on there and uh i remember adam kind of giving a weird i was like
+ how are we going to use this like we don't like the on-screen instructions are not in english this
+ is not very yeah all the all the commands were in german right but uh so it's like unless you're
+ bilingual or so then we started using hot z after ford like the oh yeah yeah yeah but hot z is a
+ the software it's not a rom replacement but i mean i think there is one maybe that that ray came up
+ with eventually but anyway suffice it to say that i think another cartridge program that i had for
+ the rom was you can actually put a ts1500 rom in there right and since that's only an 8k rom
+ well you have this 8k left right because you can do a 16k rom and the 8k just happens to
+ correspond where where the cartridge 8 the lower 8k of a cartridge would be so you could actually
+ put an 8k cartridge image along with the ts1510 rom right and use my rom replacement board and you
+ can actually boot up an 8k cartridge with a 1500 rom in your zx81 so kind of cool little
+ things like that you know kind of can be done um carl if somebody wanted to get the 1510
+ board and a cartridge how do they go about doing that well currently i guess it's through the
+ groups i owe uh you know send a request over there um or you know maybe put something in the
+ chat here and we can you know exchange stuff but basically it's kind of been that way i'm looking
+ at starting up like a tindy store maybe an etsy store uh i don't know i've kind of looked in that
+ a little bit and you know i've heard people are on tindy they're like well there's no the back end
+ is horrible on it i mean it's you know presents everything nicely but when somebody buys something
+ you know and you got to go ship it well it doesn't really integrate with any kind of shipping thing
+ and uh so you got to kind of have to do that all manually which is you know not horrible probably
+ for something like this because i'm not going to be getting hundreds of thousands of orders you
+ know so it's not like it's going to be uh probably a big deal but again i i'm thinking maybe setting
+ something like that up for the future, because I know, obviously, Tim has published a ZXZene,
+ and I really haven't gotten anything back from anybody overseas about that.
+ But, and my intent with this wasn't per se to really commercialize it to the point where,
+ you know, I guess I wanted to sell it to, you know, make money off of it per se, but,
+ you know, I definitely wanted to sell some to, you know, to the group and people that
+ are interested in it at least to get you know get get my money out of it not necessarily to make
+ make myself a millionaire uh which i don't know maybe there's a maybe there's a huge
+ 15 10 cartridge uh you know bubble out there somewhere millions of you know zx-81s and
+ kiss 1000s were sold that's true that's true and especially like i said since my vision was to
+ encompass the fact that anybody could make their own cartridges out of their own software uh that
+ way you get rid of the biggest problem that we all had back then which is loading from tape
+ and you know it starts instantly so you know we went through 30 you know we kind of joked about
+ it at adam's house we went through 31 programs we probably we saved ourselves probably at least
+ two hours you have loading time yeah and then all the frustration of you know especially these
+ bigger ones you know get it and it's done it's a tape load error yeah and we probably save some
+ equipment because something might have got thrown around uh so you know um but so that's kind of
+ another thing you know that uh uh i'm happy to see some of these people using it especially you
+ know i think i don't know that kevin ever comes on these but um you know he's the one like i said
+ that helped ryan uh make the windows binaries for his uh converging utility um and he's also bought
+ you know i mean a number of you have bought the cartridge stuff for me but um you know i've only
+ sold two of the uh 512k carts and i know there's a couple more in the in the queue here that won
+ want it so i need to get those out to them but um uh you know that's the whole i'm glad to see that
+ kevin it was kevin since he helped ryan make the windows binaries he's actually used the program
+ to make his own ramified versions of some software i don't know what he's done with it but
+ and he's talked to me and says well you know he's bought the flash chips so he can use them on the
+ 512k cart because of course the new problem you need a you need an eraser yeah of course you could
+ just probably stick it out in the sun for an hour or two i don't know that might work but
+ anyway uh so he's bought the flash chips and i was like you know hey when you get those
+ and you try them out let me know if they work because i haven't actually put one of those
+ so you know there's some pin differences on there and that's what the jumpers do right they
+ redirects the pins to the right places for the flash chip uh but and i know there's some 512k
+ flash chips out there that have a way different pinout so i kind of mentioned that to him too
+ that you know i designed this for those sst you know four megabit eprom chips so and that's exactly
+ what he got so it shouldn't run into that problem but you know just kind of throwing it out there
+ there are some big you know flash chips in there and dip 32 packages that the pinout is just i don't
+ know why they did it that way because it doesn't really follow the standard uh flash eprom you
+ know that we've had since the 80s the jadex standard yeah right with the certain pins or
+ certain things right and uh i don't know why they changed it but anyway so so that's kind of where
+ we are with all these cartridge things and uh you know well i think we're like i said winding up
+ winding up on these winding down i think right yeah exactly winding down on these things
+ but yeah so if you can get me some rom programs you want me to try and maybe where to get them
+ uh that would be good and i'll give it a shot and see because that's kind of uh kind of was
+ compelling to me too because now we can load um you know some fourth in there yeah and some uh
+ you know disassembler assemblers or some of these other cool roms that you know most people don't
+ want to take their machine apart to try them right so they're going to be kind of lost so at least
+ with this thing we can try them and you still have an expansion slot on it so i was kind of joking
+ with adam again that you could actually you know put the 510 cartridge expansion that i just built
+ on on the back of that and uh you know so if you wanted to run you know a cartridge
+ on your zx81 rom uh you know you could do you could do that but um uh but we were gonna you
+ know then it's going to get really long you know we were joking about it's gonna you know go over
+ to david's house like the science cars on uh on the ti-99 exactly yeah i think we brought that up
+ actually that day yeah that's what that is so you know um but you know like i said i've gotten
+ some experience with the pcb software which is good you know i've gotten a lot of extra stuff
+ out of this other than just making these cartridges for folks um so i've used you know the
+ my pcb not that i'm an expert or anything at it i've built some other pcbs for other
+ projects um that i'm kind of into that uh you know so now i can do that so that kind of helped
+ me with that you know so it was that's kind of way i looked at it when i was like i gotta get
+ into this pcb software thing because i you know i have some other ideas for other projects that i
+ need to make pcbs for and so it kind of really you know there's always a carrot that you want to do
+ something right and there's more there's a you know bigger fields that that that will lead to
+ so anyway so anybody have any questions on the cartridges or
+ everybody's sleeping at this point no i've got you i've got
+ um yeah thank you carl uh i'm gonna i'm gonna oh larry has a question oh okay wonderful
+ yes can you hear me yeah yep okay with all playing the games like adam was talking about
+ he played rocket man this past weekend i tried playing that on the emulator and you need a
+ joystick well you kind of seems like you do like you should i mentioned in the when i was talking
+ about playing unreal hardware it is a it's a true pain to play i mean it we all know how great that
+ the Tom X 1000 keyboard is and it just comes forward and just blossoms you know when you're
+ playing the game using the keys all over the keyboard to like kind of to make it work yeah
+ it doesn't really work very well I mean has anybody I know Will Rifter I guess back in the
+ 90s had made a programmable Atari joystick you know add-on that would you know it was programmable
+ so it made it nice but i could of course he since he's recently passed away here um
+ anybody's i mean i can't play these things on a keyboard i don't have i don't use that
+ original keyboard i got a zx81 plus 38 keyboard i use on my actual machine
+ and uh without any buttons or anything i just just the switches themselves so it makes it fine but
+ So I'm glad you brought that up, Larry, because I know me and Ryan had kind of talked about that.
+ And that's maybe another thing we might look at putting on this interface board.
+ I thought that was going to be a little not talked about yet, but there you are.
+ Well, you know, I mean, I totally forgotten about that.
+ But, you know, in addition to the RAM being on the interface board, you know, like a RAM pack, you know, we were thinking, well, we need to put a joystick port on there, right?
+ because, like you said, Larry, exactly, some of these things.
+ Yeah, I mean, that's why I'm trying to play games.
+ It's like, what a pain.
+ Because I'm not coordinated enough to try to go this way
+ and then a different game, use a different set of combos.
+ Even the 5, 6, 7, 8 combo is like, I can't do it.
+ I just, you know, can't do it.
+ And we were kind of joking because we were saying,
+ well, maybe let's get a TSP go, right,
+ The interfaces between the keyboard and the Netflix 81, yeah, it's kind of overkill, right?
+ Yeah, exactly.
+ Yeah, we could use it and write a little utility that you would run on the 1000 that would tell the Pico what kind of keys you wanted to interface things to.
+ Because making it programmable like that, that's kind of a tall ask, right?
+ I mean, it's not a tall ask, but especially in this day and age.
+ But it's much more difficult, I guess, than, you know, you would think it to be, right?
+ Because now you're going to, okay, well, what keys do I want to use?
+ A lot of software out there is hard-coded, right, to only use certain keys and you can't reprogram them.
+ You can't reassign them, right?
+ So the reassignable ones wouldn't be a big deal because you could just make a keyboard, I mean, make a joystick thing that went to 5, 6, 7, and 8 and maybe some other, you know, 0 for fire.
+ And you could redefine the keys on those programs that allowed you to run that way, right?
+ But a lot of other ones that are hard-coded to different keys, you know, you're going to have to tell the joystick thing,
+ well, I want you to, you know, for up, I need you to push the B button, for instance, right?
+ So I think there may be something out there that somebody made, if I recall, that kind of did that, you know, made it more programmable or user-definable.
+ But, you know, that may be something, you know, we need to look at.
+ Because I know there's, I think the ZXPAND has a joystick port on it, right?
+ And maybe it's...
+ Yeah, it does.
+ I just looked it up.
+ There's two available from a, again, it's a Tindy site from somebody selling two of them for $89 a piece.
+ There's two in stock.
+ Oh, the ZXPAND?
+ Yep.
+ That's a good thing to have, too.
+ You know, and that's kind of another thing we were looking at.
+ Maybe we need to get a CPLD in there and allow it to be able to, you know, but you kind of see where I'm going with this.
+ It's not really simple.
+ It's not something, you know, oh, it's just, you know, there has to be some kind of, yeah, I think there has to kind of be, unless you come up with something, if you want it to be simple, it would have a million jumpers on it.
+ Yeah, I saw a picture of somebody who had made something like that.
+ It's like, nah, it gets kind of complicated for a lot of, you know.
+ Right.
+ And then you mess up and say, why does this work?
+ And you set it back like a number one.
+ It's like when you make stuff on breadboards.
+ So much fun.
+ Right.
+ So that's a good point that you brought that up because I had kind of forgotten about the joystick thing.
+ But that's something else that we could kind of think about putting onto the interface board or even making a, you know, a separate board.
+ I mean, I hate to do that, but, you know, that kind of would would actually be a good idea, I guess, actually, because the people that have already bought this don't want to maybe buy a whole nother interface board.
+ Yeah, just rather buy, you know, and then a cartridge interface thing.
+ And I know that's been done, obviously, even back in the 80s, they had cartridge or cartridge.
+ They had joystick stuff for the ZX81, but I don't think a lot of those or any of those are really programmable to, you know, to speak of.
+ So that's a good point.
+ I'll have to kind of put that in my head
+ and, you know, we'll see what we can do.
+ Because you're right.
+ I think if they had some joysticks,
+ now that we're kind of opened up
+ the world of software to this thing.
+ Yeah, it would be easier to play then.
+ You know, because most of us
+ ain't that coordinated trying to,
+ you know, if you ever use a joystick,
+ it's hard to, you know, to, yeah.
+ Yeah.
+ Part of the beauty of playing
+ on the ZX81 or the 1000
+ is that keyboard, right?
+ That's what makes the game so good.
+ Well, that's what Jeff was alluding to, and David, too, with the RAM pack wobble, you know.
+ Right, right.
+ That's fair enough.
+ You know, you sat down for two and a half hours, typed in this cool program, and then you went to get up to get a drink, bumped the computer, and, oh, well, there it is.
+ It's gone.
+ The thing about having a joystick, though, is, like, then you start having, like, so much on there.
+ It's like, what else aren't you going to add?
+ You know, might as well have to say stop at some point.
+ Well, I mean, the joystick's reasonable.
+ I mean, I don't think putting like an HDMI interface on it would be really, I mean, it'd be cool, but, you know, I don't really think it would be, you know, that's kind of out of the scope.
+ Yeah, and nobody's proposed the LaserDisc controller.
+ You know, or maybe a key, go ahead.
+ You could do an expansion bus for the ZX81, couldn't you?
+ Yep.
+ Yeah, sure.
+ We could make the ZX81 control a 2068.
+ oh my gosh all right i guess we're getting silly now aren't we the power
+ what was the slogan something about the power and the price i don't remember exactly
+ simple affordable technology that one yeah i appreciate uh yeah i appreciate the uh
+ i don't know if you have one of my cartridges but um yeah i want to get one from you one is
+ you know you know i don't want the big fancy one was like the one behind you would would suffice
+ but i don't need like joe um ask you know i don't need one with any chips or anything on i got all
+ that stuff already well the one behind them wouldn't isn't for cartridges though that one is
+ for replacing the rom right and kind of the reason i you know i mean that's fine i mean i i can program
+ i have a programmer i've got a racer from the 1980s it still works uh uh i mean i i stick with
+ the e-proms i do have some erasable uh e-proms but um which well what i mean is the cartridge
+ pcb behind them is it's to replace like the ins the rom inside the system so like that's how we
+ run sponzie oh that's all that's for that one behind you well yeah well that's not all yeah
+ that's that's what that that's a lot of games because i've used i've used raspberry pi that
+ to do the same thing that ryan does you know i can make my own rom files and stuff right and
+ then i test them on the uh on emulators see if it you know if they work or not
+ yeah and larry i've got a bunch that i built up that are just the old style right they just have
+ the four um yeah that's fine yeah yeah i know you i i know you you know you just want the boards
+ but uh you know like i said i built those up and i don't think a lot of more people are going to buy
+ those so um i mean i you know i mean i think the regular cartridge is only 25 you know i'm only
+ asking 25 bucks for the four game cartridge it costs more than enough yeah and that's populated
+ right so 15 is what i was doing for the kit and i would even still give you all the parts
+ right because as you know you know you may have parts that's fine but they may not be the right
+ footprint hey i don't care about pretty i care about functional right right so you know pictures
+ of stuff i made um you know hand-wired you know boards and you know yeah right and so yeah 25 bucks
+ for the older cartridge like i said i can pick i think i built about 10 of those i maybe sold one
+ or two of them so you know i've got quite a few of those left where do we stand on uh how much
+ longer we've got here uh what else to talk about 40-ish minutes um thank you carl tim i just wanted
+ to check in with you about the zx zine and where that is um i think all of them have been sent out
+ that are people that we know have either were part of our team or requested them i did a bit
+ of posting yesterday on um the zx forum saying hey i'm satisfied eight for me overseas and want
+ some and no one's responded so okay it was you know it was basically uh for the price of shipping
+ which is going to be about nine dollars but no one's responded so far so okay no problem i guess
+ i just want to download it but so far there's i believe six in europe two to portugal one to
+ scotland two england and one to wales oh wow so mine have survived
+ oh yours are right john
+ oh
+ i have mine awesome nice nice cool i'll start to read it but i still don't have much time to read
+ this
+ while you've got me on actually can you i found that there's anything more stuff
+ this particular AJ
+ Wafer Drives, I don't
+ know whether they're for the 1000 or 2000
+ or whatever model, but I've
+ got six of them that I'm looking to pass on to
+ somebody. So if someone knows which ones
+ these are for,
+ again, I got six.
+ That looks like that.
+ Show those again.
+ Show those again, Tim.
+ Those look
+ like the
+ second ones.
+ Oh, no.
+ Because it's got the cover on the top.
+ Yeah, single drives.
+ Well, there was two revs, right?
+ There's the older revs, the original.
+ And the newer.
+ The wiper grays, right?
+ That's the newer one.
+ It kind of looks like the newer one, yeah.
+ It does.
+ All right.
+ So if someone has the newer one and needs some of these, I got six.
+ I was consulting some boxes.
+ I was getting rid of stuff.
+ And then I'm suddenly.
+ So Billy used to keep these in business card.
+ You know, those little folders you put business cards in.
+ and this thing fell like oh look there's another one and if it had six in it's like okay so i got
+ six more of these and i don't need them looking to pass them on so if someone's got a micro drive
+ yeah if anybody doesn't speak up you know shoot to send them to me tim i'll i'll certainly
+ i could use them okay i've got a i got a ton of those things you know
+ is there any data on them that needs to be saved it probably is yeah say again is there any data
+ on them that needs to be saved i have no idea uh knowing bill his tiny writing let me look at one
+ it has some letters numbers 128k and something uh same thing here oh wmb so william m um william
+ miller b something i think he indexed them as far as like put a code on so okay this particular
+ tape is this particular number
+ and just mentions the sides on it
+ so I don't know if there's anything on it at all
+ one does say graphics
+ one says word
+ process
+ so I have no
+ idea what's on them
+ did Bill have a
+ what was the English version of
+ the wafer drive
+ it was called the wafer drive
+ right right
+ do after i i think he might have i have to look at the list of stuff that i got uh but this and
+ these are actually labeled a and j macro drive they have a 62 if you can see that there a and
+ j macro drive 62 that's how long i can't and i don't know what that means maybe length yeah that's
+ how many feet yeah how many feet okay so again i found six of them i'm assuming the little red
+ thing on the side must be a right protection tab i believe so i it doesn't look familiar to me but
+ yeah paul's it is yeah but but those definitely do look like yeah the second rev because the other
+ one the first revs are kind of skinnier and not they don't i don't think have a cover that covers
+ the tape on the top no they don't not too sure but yeah those these definitely have the little
+ retractable you can actually let me see here put it up right and you can see it being retracted
+ right yeah there's a thing on the when you put it into the wafer drive there's some tabs there
+ that push that up and open it and when you put when they would pull it out it pulls them so it
+ closes it yeah so yeah it's not spring bound at all like no you just know yeah right so a couple
+ more open i closed them uh i don't know but yeah all right if no one has anything i'll get them to
+ you carl that'd be cool yeah i know i know i know tim that he had some some of the stuff i did get
+ from you they were in like some business card uh folios right because that's they fit kind of in
+ there so i'm not surprised you might have found some more in a business card folio yeah do you
+ have the drive for that yeah yeah we need to check it out sometime i think some of the wallets were
+ imprinted also i think all the spare ones i had because i had some loose ones that were just drives
+ about the whole unit.
+ I sent it to Carl. He's a
+ hardware guy. Send them to him. He can do something
+ more than I can with it.
+ The only thing I have left really of any
+ significance is the
+ TimeWorks.
+ It's where you put the little
+ ZX-81 in. It had room for cartridges.
+ It's like a plastic.
+ It's big. It's like
+ three, two and a half feet long.
+ You put a TV there and the whole
+ bits.
+ If you ever look at that TimeWorks
+ um device or plastic thing dave you can look look it up real quick and show up i'm just
+ trying to get my browser three feet yeah you need something that big for the 81 you have to
+ it is yeah well it's like i can go get it i'm sure dave can bring it david can bring it up yeah
+ i'm sure what the thing was called time works console or something like that yeah was it with
+ an x time works w yeah we're the next because that was the they made software and made hardware
+ design the idea was you put the tv all in one unit uh to kind of you know make it look like
+ sort of like an apple in a way yeah yeah had spots for some cartridges and why is it not showing up
+ but it is like i think i recall what you're talking about it was a big black plastic piece
+ it. Yeah. It had room for the TV set
+ on top. Yeah. Yep.
+ Cute.
+ Just kind of held.
+ Let me go to the control center. Here we go.
+ Okay. Oh, I'll
+ get the flyer. Here we go.
+ You have a picture of it?
+ Getting there. Getting there.
+ A little slow. Okay.
+ I got to bring Zoom back.
+ We're testing him as Google
+ foo here. Well,
+ it's the multi-screen
+ sharing thing this this black yeah yeah yeah so it's good it's more like two feet but it's
+ it's pretty good size it's not going to so it's not an expansion though it's just like a holder
+ no it's just plastic tray it's a plastic that lets you basically hold everything
+ i guess the monitor sits on top of it the zx anyone sits there you've got room for some cassettes
+ it's just i don't know why someone bought it really is that the spark printer to the right of
+ that like what the hell is that doing there uh they you know some folks brought the imported
+ them they purchased them i had one myself until i loaned it to somebody so yeah kind of ironic
+ because adam saw one yeah just the other day two days ago so tim it says that this thing is 20
+ inches deep and 14 inches
+ wide
+ yep okay it's good size
+ yeah it's light
+ you know
+ used cassette tapes right there
+ if anybody's close by
+ wants to pick it up looking to get rid of it
+ it's sitting outside so
+ protected but outside
+ okay
+ and then Dave you got some zines
+ and some software to go to the
+ of chicago with you pile of of tapes yes as a matter of fact and so when you sent those i didn't
+ it didn't i didn't put two and two together uh but when they showed up i was like oh yeah okay
+ boxes of cassette tapes and i have more of those in my basement so i'm going to put them all in a
+ box and take them to uh you know take them to chicago and unload them on unsuspecting people
+ When I went to the West Coast computer for, I found two guys there that had some Timex stuff, and I actually brought some with me just to unload.
+ So I think I gave each guy four cassette tapes.
+ Yeah, that's perfect.
+ That's absolutely perfect.
+ Because the box, so Bill had a box that was like two feet long, just full of those.
+ And they're like, you know, oh, you want 11 of the magic, what is it, magic math works or something like that?
+ And then 12 of that one, and then like, wow.
+ Yeah.
+ Have them out like AOL discs.
+ Yeah, exactly.
+ Exactly, exactly.
+ Well, you know, you could always put a piece of tape over the erasure tab
+ and use them as mixtapes, record over them.
+ You could get one song per side, depending upon the length of the song.
+ Yeah, exactly, see?
+ But the whole thing would be you'd look inside the cassette tape,
+ or the cassette deck, and you'd see a Timex
+ Sinclair computer program
+ cassette in there. It's like, what the hell?
+ Just play music.
+ Yeah. Okay.
+ Just put a Ska label on it, and you
+ wouldn't have to do anything.
+ Well,
+ in that case, we could send it back to Tim.
+ And my large collection, yes.
+ Ska tapes, yeah.
+ Well, CDs. I bought
+ a bunch. I bragged once. I had a good
+ collection, but I had like 12.
+ So I went out and bought a bunch.
+ I think 200 CDs of Ska.
+ Oh, my gosh.
+ I tried buying most of them.
+ About half, well, not quite half, but a bunch of them were bought from the bands as I saw them.
+ Yeah, yeah, yeah.
+ That's cool.
+ Well, I was going to mention, you know, that Ada kind of mentioned earlier in the chat that, you know,
+ the hurricane flooded some of this basement and he had some Timex boxes that got wet.
+ And so he was kind of looking to...
+ Oh, Carl, garage.
+ There are no basements in Florida.
+ Well, yeah, that's true.
+ Because if you had a basement, it'd be flooded.
+ I think that's called an indoor swimming pool.
+ Yeah, yeah, that's true.
+ So I just didn't want that to get lost in all of this.
+ Because, you know, I mean, if he's looking to get rid of it,
+ then this is probably the place to try and get rid of it at.
+ And, Adda, do you want people to reach out to you through the email list?
+ What if he's still there?
+ Yeah, it looks like it's really laggy.
+ Oh, he's – okay, yeah, his video is not even shot.
+ Yes.
+ Yes? Okay.
+ Yes.
+ Okay.
+ Yeah, because I know he mentioned the microdrive stuff,
+ and I'm like, ah, my hand went up.
+ I mean, just I hear microdrive in my hand just for whatever reason.
+ is wired to go up.
+ Yes, they can reach me
+ via email.
+ So looking at
+ the mailing list I
+ have basically curated recently,
+ Ricardo seems to be the closest
+ person. He's in the same state.
+ Next closest in North Carolina.
+ I may have
+ No, no, Ricardo's not.
+ That's just a mailing list.
+ And probably
+ I thought he was looking
+ for someone to come by physically.
+ That's just a mailing address for Ricardo.
+ He's actually in Argentina.
+ Oh, okay. Well, the next would be North Carolina.
+ Charlie.
+ That would be
+ Charlie Day, North Carolina.
+ Hickory. That's a bit of a drive.
+ That is a bit of a drive.
+ I think everyone else is
+ north of there.
+ yeah so i guess like i said i kind of told you know uh out of it i'll take a couple of things
+ and he seemed to be willing to ship that but you know i mean i'm sure he doesn't want to ship
+ you know break everything out kind of like tim did i i don't know that he wants to do that but um
+ you know it'd be a shame for it to just
+ not to say he would throw it away but yeah i don't i don't know
+ all i can say is if you ship pirate ship is your friend it's a website you can actually get
+ fairly inexpensive shipping compared to the standard price at post office or ups yeah so
+ yeah true very true oh now he's back hey adam uh yeah um you mentioned that uh the
+ single largest in-person sinclair user group in the contiguous 48 states met over the weekend
+ At least in Albuquerque, yes.
+ At least in Albuquerque.
+ Yeah, yeah.
+ Yeah.
+ Would you...
+ We did, yeah.
+ Were you here to report on that a little bit?
+ Well, yeah.
+ I guess I...
+ For those who haven't heard, there's a group of us who met during this group.
+ Not magically, I don't know how.
+ We live in Albuquerque.
+ We get together every once in a while, do some things.
+ And we got together two days ago.
+ My wife had some things to do during the afternoon.
+ And I said, I think I'm going to see if Carl and Ryan want to come over.
+ And behind me, which you can't see, thankfully, is my office.
+ And so we hung out in here.
+ We chatted.
+ We used some time as computers.
+ We looked at a lot of cool stuff that Carl was working on.
+ Went out to lunch and hung out.
+ I think Ryan was here for about nine hours.
+ Carl was here for like 10 hours.
+ And I don't think we managed to drive each other crazy,
+ Um, unless you count, uh, some, Carl did not understand, uh, some stuff about doc files
+ over lunch.
+ And he's like, no, I don't get it.
+ And I was like, oh, this is such a typical, like a thing that people in our mindset do.
+ We're like, no, I don't know if that's correct, but you know, uh, we worked it out.
+ So, um, but yeah, a lot of what we did was, uh, uh, go over what Carl was just talking
+ about his, um, system.
+ We played some pretty cool games I had not seen before on that ROM, cartridge ROM system, although they've all been released on tape.
+ Well, that's the point, Adam, is you take the tape and you make a cartridge out of it.
+ Yes, I understand that.
+ But what I'm saying is I could have tried them before because now that they're available as a ROM and they've been, what do you call it, ROMified, I could try them.
+ So, yeah, we had a good time.
+ Is there anything in particular you want to talk about?
+ I actually would like to hear what Ryan and Carl want to talk about from what we did that
+ day, because I just chatted about just a few things.
+ And I think my favorite part of the entire afternoon and evening was something I haven't
+ really done in person before, was Carl talks often about this disassembler that he likes,
+ that is his friend in the 80s named Ray, someone he worked for, wrote for the 1000.
+ And it was ROMified recently.
+ And we used it to look at the 1500 and the 1000s ROM,
+ just on real hardware, just for the hell of it,
+ because why not?
+ And so, yeah, we kind of stepped through the code by hand.
+ Carl, why don't you and Ryan talk about that a bit?
+ So give you guys a chance to chat,
+ or give Ryan a chance to chat.
+ He hasn't said anything this entire meeting.
+ Ryan, are you there?
+ Ryan said he was going to be auditing this meeting, so he might not be live.
+ Well, you know, the whole thing is, yeah, I mean, I didn't work for Ray Kingsley.
+ He's the guy that came up with Hot Z, is what we're talking about here.
+ But Ray Kingsley did live up in Santa Fe, right?
+ And I worked with Art Colgate with S-Tech Automation.
+ And he was the one that was, he bought a bunch of 2068s from Timex when they closed out.
+ and uh you know i worked for him uh you know basically that's who i made the that diagnostic
+ cartridge for right back in the 80s and uh so we could test the 2068s because that was what was
+ running the three-axis milling machine and ray also developed the software that was running the
+ three-axis milling machine so he did you know he had a lot of other software too not just hot c i
+ mean he made a bunch of things but uh but i never met ray unfortunately like i said he was in santa
+ they and oh i thought you guys worked together no i i mean i've worked with him he's the one that
+ you know made my e-proms i didn't have an e-prom burner or e-proms or anything like that so
+ you know he's the one that made all that and i think he made some cartridge boards and things
+ like that um so you know i know he made the circuit boards that went into the milling machine
+ that the 268 interface to right so that it could control all the motors and everything and the
+ solid state relays and whatever but yeah I never met Ray unfortunately so I guess maybe you didn't
+ know that but you know obviously I said I worked with Art I know I obviously went to Art's house
+ and I know Art but but in Art maybe have met Ray but I think Ray kind of to me at that time I got
+ the gist that he kind of didn't want to be bothered you know he was kind of more of a you know not
+ it's very social that doesn't sound like a computer person well yeah that's kind of just
+ thinking back at that time that's kind of what i got out of it was he didn't really want you know
+ because he had a po box right i think he had a real address at one point early on but then he
+ had a po box so you know he really kind of wanted to isolate himself from uh i see uh the whole
+ thing i think but and i don't know what he did as a real job but he was a very articulate uh
+ you know electronics guy i think and programmer from what i would have from what i my feeling was
+ because i mean he made the pcb designs so i mean come on you got to be pretty good with that so
+ maybe his real job was you know maybe he worked for one of the labs or for the government or
+ something like that maybe i don't know but i mean what else what what else would you do in santa fe
+ well yeah but um but the whole point of that was is yeah so we use the 16k version of hot z
+ which fits into the regular ram there's some other versions that we that we have but they're
+ made for like if you have a memo tech uh ram pack right 32k ram pack or a 64k and it moves hot z
+ into the upper memory so that you have more code space right in the regular ram but um
+ we were looking at the rom but i was kind of we kind of got onto a thing where i was showing them
+ how the 1500 looks for the cartridge right so we it's because it's really really early in the code
+ you know so it's basically uh you know we saw zero zero you know and we saw the restarts you
+ restart eight and we've been of course adam found out that there's restart like 20 restart well i
+ knew there were other restarts yeah i knew there were two but i didn't know exactly how many of
+ them so we were kind of seeing where those were there because i brought out you know i went to
+ my other room and i brought out my programming books but what was i think the most interesting
+ part of this and what i was how it kind of affected me because the three of us were just chatting
+ in like mnemonics almost we were just blah blah blah and we knew what we were talking about and i
+ was like what if my wife walked into the room what would she be like what the hell is happening here
+ i think you had a stroke or something but i've never had a conversation that in depth
+ about that kind of um technical subject in person like through emails and like forums and stuff
+ many many many times um but not in person you know well i think if you worked or went to school
+ because i know i went to school like i said my my my junior year was doing a semi-language on the
+ ibm so i i kind of put myself back in that classroom and i'm sure we were talking about
+ you know mnemonic obviously oh i i take i guess i should emphasize i went to school and got
+ programming degree and we talked about that kind of stuff but not about a hobby kind of thing like
+ we weren't talking about the zx81 i mean we were sitting in front of a zx81 on a crt tv looking at
+ the screen pointing at it you're pointing at it ryan's chipping in pointing we're talking we're
+ kind of going getting all hyped up and excited about like what like you know about a jump we're
+ like whoa what is it where's it going let's go look at that piece of code and i was like you know
+ i think i can just look this up on my ipad and just find this already commented as a file and
+ oh yeah who cares you know so yeah it was a fun thing to do yeah we did do that and
+ And, of course, another thing I guess maybe you didn't – well, you did mention it in your thing was I took the joysticks apart.
+ We kind of saw what they looked like inside, and we cleaned up the Timex one as good as we could because, yeah, like you said, that foam disintegrated.
+ Yeah, and it had a broken piece too.
+ Yeah.
+ Did we ever figure what the foam's function was?
+ Well, I know on mine, because when I had one back in the 70s – or 70s, the 80s, it just helped center it.
+ Right, because it's very loose and kind of sloppy.
+ Yeah, it kind of helps center it and also kind of gives you some more resistance, I think, when you push it to the sides.
+ Keeps the cookie crumbs out.
+ Yeah, probably that too, cookie crumbs.
+ Oh.
+ Because, you know, I think maybe the Zircon ones or the Fairchild ones had something in there too similar to that,
+ some kind of round disc that had to be compliant enough for you to be able to go to the edges of the joystick,
+ but not so hardware it stopped you from doing that right so and it was a piece of black foam
+ yeah not you know i just i'm just kind of thinking back then you never thought well
+ that's going to disintegrate someday uh yeah and um but anyway yeah so in the 90s i had some ti
+ controllers um and they were the ones that were for the ti 99 and they they had a whole bunch of
+ foam in them and even by the mid 90s they were yeah disintegrated it's kind of ironic because
+ sometimes people sell stuff or talk to me and it's what's new it's in the package and i'm like
+ yeah i understand that but it's you know it's from 1984 and there's certain things that just
+ disintegrate over time so yes it is new in the package but it doesn't mean that it's
+ going to be like it was in 1984 yeah yeah ryan is there anything you wanted to add about what
+ we did on saturday are you there again no i don't know i mean yeah we did a lot of stuff mostly a lot
+ of cartridge gaming yeah it's funny yeah carl ryan showed off he had his uh new retro not retro
+ pi his new pi computer um which is this big you know and it's pretty cool ryan why don't you tell
+ us about that just for a minute because you use it to do all of your your stuff for your well i
+ just anyone who remembers i had that pi 400 that i had bought um i guess three years ago
+ and uh i upgraded to just the regular pi 5 since i have the external keyboard i'm using anyway
+ and i'm very happy with that it's pretty cool um it's quite a quite a bit of quite a bit faster
+ but i didn't get the 500 because you know that keyboard's not really that great so i just went
+ with the i mean in relation to the to the to what we had discussed like you said adam when we went
+ to lunch yeah ryan brought up the doc file oh here we are oh no oh no listen guys we only have 15
+ minutes left right and and and you're and you're right from the standpoint that i went to the
+ emulator thing right but but i just want to point out hold on i just wanted to point out that ryan
+ has a good point where uh a doc file is basically right it's a virtual cartridge so anything anything
+ that uses a cartridge virtually would be interested in a doc file so when you're talking
+ about you know it's not just an emulator right so i just wanted to bring up the fact that we're
+ talking about the ts pico well the ts pico works with virtual cartridges so a doc file is important
+ in the ts pico realm because it's it's working with doc files it's working with virtual cartridges
+ It needs to know where to put the cartridge in the memory space, right?
+ You don't get that information on just the AROS or the LROS header files.
+ That doesn't exist there, right?
+ The doc file tells whatever thing you're hooking this up to where to put the cartridge information as far as the memory space.
+ So I just kind of want to point out that, you know, don't just go to the emulator thing like I did.
+ That's a very good point where, you know, it's just, yes, you're right.
+ It is a doc file, but it's a virtual,
+ it's for any type of thing that's going to be working with this cartridge in a
+ virtual type of environment.
+ Yes. And let's leave it at that.
+ Yeah, let's do that.
+ We should go 45 minutes on this. We have.
+ I don't want to go that long on it, but I just wanted to, you know,
+ just to put that out there that, you know,
+ don't think of a doc file is just for emulation.
+ because it's not yes well i know we're down to like 10 minutes is there anything we need to wrap
+ up uh before um we wrap up i want to show you but i'm going to turn off my um i'm going to turn
+ off my background here none cool there we go all right so this is a project i've been working on
+ for a few weeks come on focus there we go okay so this is not um a full textbook on how to do
+ z80 programming instead it is um articles and mostly articles from newsletters and a couple
+ chapters from uh some books that folks in the community have published back in the 80s and 90s
+ on how to um you know how to do something in terms of machine language program programming
+ specific to the 2068. like how to program in those multi in those high res modes in that dual
+ um that dual screen mode um well actually let me just look at the
+ right so and then and examples uh so for instance there's there's um a couple articles that talk
+ about interrupts and in particular this interrupt mode uh interrupt mode 2 and one uh one of the
+ examples is a little bit of machine code that will auto generate line numbers while you're
+ you know typing in a in a program um and another one will put a little clock in the upper corner
+ of your screen uh hey david you just made me think of another thing to put on my interface
+ port is an rtc so now your timex can actually know the time and date right right yes those
+ while you're at it uh could you put a countdown timer so that you'll know when your wife is going
+ to come in and smack you upside the head i could have used that back in the day yeah yeah it's
+ dinner dinner i told you an hour and a half ago now it's cold just five more minutes please
+ so anyway uh that's my sorry uh that's my that's my um what i got proof uh copy i've
+ got to make a couple of adjustments and then it'll be uh available and it's called what again i'm
+ sorry oh so this is machine language programming for the timex sinclair 2068 okay um and like i
+ said it's not it's not a zed it's not a book that teaches you you know how to do zed programming
+ it's not um going to teach you uh the things that are shared with the spectrum because there's so
+ many spectrum books right uh it's just by and large just the stuff that's specific to the 2068
+ so there's a 64 column 80 column mode uh code examples that sort of thing make it more to make
+ it more 80s centric you could put it uh programming for the timex 2000 series oh yeah instead of the
+ 2068 because so many of those publishers didn't know what the hell the machine was going to be
+ called yes it's true that's true well and then that would make it applicable to to uh jeff's uh
+ 2060d wow seeing as how that's the no pressure um and so uh and and the other question was you
+ know what are we doing next week and or next meeting uh one of the things that i thought we
+ might talk about today but we didn't get to which is cool is the um vintage computer
+ west midwest um so you know a number of us are going and we need to start coordinating you know
+ what kind of stuff uh we're going to be bringing and uh so we need to put together a little list of
+ you know who's going someplace we'll maybe build a google sheets or something we can talk about
+ that yeah that's probably better done off this meeting anyway really yeah um well it's good to
+ bring it up at the meeting because it keeps it in you know it keeps people know it's even happening
+ it keeps it fresh yeah so we'll uh we'll talk about that on our sunday meeting so if you want
+ to meet me or you don't want to meet me don't go you know there you go it's exactly right it's
+ really about adam and whether you want to meet the famous internet you know uh uh personality
+ that is known as adam or what did somebody call him keanu reeves oh gosh i got that the other day
+ too yeah maybe sad i'll just say it'd also be an opportunity you know for uh any sort of uh
+ exchange
+ since we'll all be together
+ with hardware.
+ Oh, that's true.
+ We might book a session.
+ I know they have workshops or sessions
+ there. We could put a
+ doc file session in there. Oh, sorry.
+ You just can't
+ leave it alone.
+ Everyone else here is like,
+ what is going on?
+ I have the salt shaker, and I'm just tapping it on the top.
+ Oh, my God.
+ And I've been reaching out to folks from the past,
+ Timex folks and other community folks to come in and talk to us.
+ I haven't had a lot of success yet.
+ I might have to resort to actually getting on the phone and calling people.
+ You know, it could be interesting to try to contact the person who wrote Hi-Rez Hero.
+ Yeah, yeah.
+ If he'll want to join us.
+ Yeah.
+ I thought you did say you had a line on one of the women that were in town.
+ I can't remember her name.
+ So, yeah, there was Sue Mahoney.
+ Yeah.
+ Yep.
+ I've reached out to her through Facebook, and Facebook's terrible for that kind of thing.
+ So I'm going to probably have to find the phone number and call her.
+ What about contacting the guy who did Partial Pascal?
+ He might still be around.
+ i have been trying to dig him up for a long time okay he's he's in chicago if i recall his name
+ is michael ambling he also wrote a modula for the mac okay yeah i i can't remember where where
+ that stalled out but i'll try i'll try him as well yeah because because that to your point tim
+ that would be fascinating partial pascal is an absolutely bizarre environment for
+ the 81 slash 1000 it's like this three part world of strangeness how did he do it
+ how why what was he thinking all those questions is that exciting no oh no it's software it's
+ It's an emulator.
+ Sorry, it is a word processor.
+ It is a compiler built into one.
+ And it runs on the ZX81 software.
+ Yep, ZX81.
+ Okay.
+ I think it's got to run in 16K.
+ Yeah.
+ So I think it would compile.
+ You know, you would do editing, save it to tape,
+ then read it to tape, compile it,
+ and then send the result to compile it to tape.
+ And you can load it.
+ I'm guessing with emulators, it's a pain in the butt to do that.
+ but yeah uh it's got to be easier on our emulation than on real hardware
+ not particularly no no i mean and and and so actually we'll talk about that more another time
+ but the manual for it nobody knew where it was and somebody on uh sinclair's enix world
+ turned up a copy of it and i had i hired somebody on fiverr to to retype it and then
+ you know it's it's available but it doesn't really help the system is so strange
+ okay this sounds exciting if we get the guy on maybe you can probably figure out how it works
+ yeah well you know as anybody that develops and builds things you know i mean if you're a one guy
+ shop sometimes you're not good at some of those other things like making the development the
+ documentation for your invention so we have just like two minutes left why don't we figure out when
+ the next meeting is and uh uh let's be that calendar here i think we know when it is third
+ sunday of the month right i'd like to make sure it doesn't get put off by or whatever that would
+ be in the 16th the 16th that's correct february 16th 2 p.m i got a calendar on the wall i just
+ look at that same that channel same that time you know you can print you know you can print
+ one of those out ryan has a program for that oh yes yeah i've got a local realtor that every year
+ for the last 25 gives me a free calendar see i i file those away immediately tim i use them i got
+ it sitting i always have it up here so next to my desk so friday is valentine's day sunday is
+ the meeting to monday is president's day oh yeah look at that and uh tuesday is my birthday really
+ oh so maybe we should incorporate that into this too because i know i know at work
+ somebody coordinates everybody's birthday so yeah and when in the birthday that month they kind of
+ hey happy birthday to these people blah blah blah was it christian who said uh it was the other day
+ yeah happy birthday christian happy birthday christian oh believe we're gonna wear hats
+ maybe with someone on the 2040 uh with the 2040 printer can print them out a sideways thing that
+ says happy birthday i have a banner program for that that's what i'm saying ryan has a banner
+ program for just just be a waste i gave him all that paper on saturday so he's got to use it
+ somehow yeah it's just a waste hardware just a waste of very expensive thermal paper man you
+ don't want to do that oh no no that stuff you can get 114 millimeter paper on amazon now no i know
+ i was just kidding but you know there's probably better things to thermally print than than a
+ banner i well i mean the only better thing it could be is a calendar right i don't know i could
+ A basic program would be good?
+ I suppose. Maybe some
+ drawings of an AT-AT done in
+ Vue 32. Vue 3D, rather.
+ That was
+ pretty cool. That was really cool.
+ Christian was going to say something?
+ I think that's the end of the meeting. Or is Christian trying to say something?
+ Christian, you there?
+ I was just saying if I had
+ the right cable, I would have
+ printed something up like that.
+ You just need more electricity.
+ Yeah, that power supply I have actually belongs to the computer here.
+ Yeah.
+ At least I have it there.
+ Did you get the new power supply?
+ I shipped it out.
+ No, it hasn't come yet.
+ Okay.
+ It's going.
+ So, I can't remember where else I threw in that box, but the printer, power supply, some paper, I can't remember where else I threw in.
+ probably thank you again oh yeah i threw some micro drives in there for you
+ cool i actually have a set of mic i actually have a set of micro drive cartridges i'm not
+ sure what to do with because it says apparently they came from andy radusky and that bill got
+ a hold of them and apparently they were dipped in motor oil oh gross so uh there's like about six of
+ them then you pull them out there's still a little bit of oil left in there so i don't know if i
+ I'd give them to everybody because someone may then
+ throw them into a system and who knows what
+ motor oil does. I don't even know
+ what weight. So I don't know if it's
+ 1040, if you've got one to winterize
+ because your cartridges are.
+ Yeah, those might be
+ a candidate for the trash.
+ Well, keep around because they're
+ a good candidate for just to show off.
+ Yeah, true. Clean them up a bit.
+ Don't use them. Just show them off.
+ I remember working with a guy
+ a few years back, and I mentioned about
+ software and cassette. He goes,
+ what? Yeah, software and cassette.
+ He goes, that existed?
+ The guy was in his early 30s.
+ I'm like, you never heard of that before?
+ No. So I brought in 1,000
+ tapes to show him. Look, see?
+ Software and cassette.
+ Did he even know what
+ a cassette was?
+ I think he did, because of the music, but he had no idea
+ that computers used it for storing software.
+ Very funny.
+ All right, gentlemen.
+ Thank you. See you in two weeks.

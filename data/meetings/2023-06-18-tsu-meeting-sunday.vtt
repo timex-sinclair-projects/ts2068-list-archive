@@ -1,0 +1,3629 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.240
+ for it on this computer cool okay so uh today we have with us richard booth who wrote a really
+
+00:00:09.240 --> 00:00:17.520
+ interesting book about doing advanced math on uh the timex sinclair computers um and with that
+
+00:00:17.520 --> 00:00:22.440
+ richard i'm just going to hand it over to you and let you run the show for a bit and tell us about
+
+00:00:22.440 --> 00:00:28.120
+ yourself and your book and what you know what caused you to to do such a crazy thing
+
+00:00:28.120 --> 00:00:40.260
+ okay um so uh yeah so i promise this won't be very technical at all oh darn and i'm
+
+00:00:40.260 --> 00:00:46.820
+ um i'm honestly i'm just getting back to uh you know i went through the book
+
+00:00:46.820 --> 00:00:53.720
+ uh again and thinking okay what was i thinking when i did that so there's something that going
+
+00:00:53.720 --> 00:01:01.800
+ on what i can do is i'm going to share some kind of random slides here and and let's see it's in
+
+00:01:01.800 --> 00:01:10.520
+ the powerpoint so let me know if it comes out okay on your screens yeah i can see it fine okay
+
+00:01:13.160 --> 00:01:14.680
+ all right you can't prepare it i'll tell you
+
+00:01:16.840 --> 00:01:23.880
+ so uh what i did is i i stole uh kind of the format of these slides from my um employment
+
+00:01:24.520 --> 00:01:33.720
+ presentation so um so that's why it kind of looks the way it does so the book is uh as i think
+
+00:01:33.720 --> 00:01:37.560
+ people know the applied sinclair subroutines and programs for the mathematically minded
+
+00:01:38.680 --> 00:01:44.760
+ i hesitated in calling it a retrospective because it had a very limited run
+
+00:01:45.720 --> 00:01:52.760
+ so i'm just going to say yeah this is a perspective from years later um and again i i was amazed that
+
+00:01:53.480 --> 00:02:00.680
+ again that this activity is still kind of going on um which indicates that this is a very strong
+
+00:02:00.680 --> 00:02:08.760
+ kind of beginning of the home computer era and i don't know if sinclair could claim that fame or
+
+00:02:08.760 --> 00:02:16.440
+ not but it was kind of a it really happened very suddenly um it got me involved because uh and i
+
+00:02:16.440 --> 00:02:21.560
+ think they did it deliberately they made these things ultra cheap and just so affordable you
+
+00:02:21.560 --> 00:02:29.560
+ could just you couldn't resist buying things so that's what i did uh i was uh kind of involved
+
+00:02:29.560 --> 00:02:37.240
+ in computers uh in college um so it wasn't like the first time i'd you know even touched anything
+
+00:02:37.240 --> 00:02:43.960
+ like that but um it was the punch card era and you know these tapes you ran through uh tape readers
+
+00:02:45.960 --> 00:02:51.720
+ so these home computers i think were just like the best idea ever because you know a lot of people
+
+00:02:52.440 --> 00:03:02.120
+ kind of thinking um they could do it too so um okay what the book is um it's a book of routines
+
+00:03:02.120 --> 00:03:09.640
+ really for engineers and applied mathematics people and it came really uh this is kind of
+
+00:03:09.640 --> 00:03:18.840
+ the profile of what it is it's a subroutine oriented so the idea is that you can have a set
+
+00:03:18.840 --> 00:03:23.560
+ of subroutines that can get called by the the programs which would turn out to be like these
+
+00:03:23.560 --> 00:03:34.120
+ demo routines and in this kind of basic if you're going to do that you need to have the subroutines
+
+00:03:34.120 --> 00:03:40.440
+ play together in terms of the variables that they need so you can't overlap you have to be very
+
+00:03:40.440 --> 00:03:47.240
+ careful about how your math it's a global namespace but that's fine you know and it makes it sort of
+
+00:03:47.240 --> 00:03:53.080
+ like you can use any subroutine in any other subroutine and that's the way it was oriented
+
+00:03:53.080 --> 00:04:00.260
+ is that you can put them all into memory at the same time and run them and run the demos.
+
+00:04:01.080 --> 00:04:05.820
+ And your book is very actually good about explaining which subroutines require which variables.
+
+00:04:06.180 --> 00:04:09.480
+ And so it's not like you're working in a blind.
+
+00:04:10.380 --> 00:04:12.600
+ Yeah. I'll explain later.
+
+00:04:12.940 --> 00:04:16.960
+ One thing that really got me, and that was one of David's questions,
+
+00:04:17.180 --> 00:04:20.500
+ is what kind of made me put this together?
+
+00:04:21.500 --> 00:04:25.980
+ yeah i don't know i mean i'll i have a slide on that so uh basically i saw somebody else's
+
+00:04:25.980 --> 00:04:29.260
+ approach and i didn't think it was very good so i thought maybe i'd give it a try
+
+00:04:30.700 --> 00:04:37.900
+ um so the demos uh they do give an explanation of what the sort of idea of the mathematics is
+
+00:04:37.900 --> 00:04:42.460
+ and then suggestions for doing more so the kind of idea there i guess it's sort of like an
+
+00:04:42.460 --> 00:04:48.380
+ educational thing or so somebody just wants to play around with this stuff was really my intention
+
+00:04:48.380 --> 00:04:52.860
+ not for like you know any computer course or anything like that it was more or less um
+
+00:04:52.860 --> 00:04:57.340
+ yeah you can do this stuff and and you can learn this stuff and it's kind of fun to do that
+
+00:04:58.860 --> 00:05:02.700
+ um what i did and this is one reason why i think this is a much better
+
+00:05:03.500 --> 00:05:09.660
+ first approach is it had this val function and anybody that's you know used that said oh yeah
+
+00:05:09.660 --> 00:05:16.220
+ that's how you um can do much more complicated things which you could not do on all the other uh
+
+00:05:16.220 --> 00:05:24.300
+ you know like the commodore or the other kind of basic figures so val more or less allows you to
+
+00:05:24.300 --> 00:05:29.340
+ write a string which is going to do some calculation and then have it evaluated
+
+00:05:32.220 --> 00:05:37.660
+ another thing that i kind of realized i was looking over the book just just now and or you
+
+00:05:37.660 --> 00:05:45.500
+ know just recently it really does assume that the reader has some knowledge maybe not extensive
+
+00:05:45.500 --> 00:05:51.900
+ knowledge but some knowledge of what what the subject matter is so it's um i guess you could
+
+00:05:51.900 --> 00:05:56.540
+ say it's not trying to talk down to you it's more or less trying to get you involved and get you to
+
+00:05:56.540 --> 00:06:05.180
+ play with this stuff even though you know some of the material already um and i did make a deliberate
+
+00:06:05.180 --> 00:06:11.900
+ effort to uh do more than might be expected so for example in the differentiation routine
+
+00:06:12.940 --> 00:06:19.180
+ i did a general order as opposed to just like a single differentiation kind of routine so you can
+
+00:06:19.180 --> 00:06:28.060
+ do you know second order third order or in order of differentiation in the non-linear regression
+
+00:06:29.020 --> 00:06:36.060
+ most books would probably stop at just linear regression but non-linear regression is is much
+
+00:06:36.060 --> 00:06:42.780
+ more challenging and probably much more useful in some cases because most things are non-linear
+
+00:06:42.780 --> 00:06:49.420
+ so you know it's kind of an interesting thing to get into and then this multiple precision
+
+00:06:49.420 --> 00:06:56.620
+ calculator where you can just keep you know as many digits as you want which i don't see any big
+
+00:06:56.620 --> 00:07:00.700
+ practical use for that but it's kind of fun to do that i mean it's make a calculator that
+
+00:07:01.260 --> 00:07:09.340
+ goes out to lots of precision points um so i mean the comment here is that this was a very
+
+00:07:09.340 --> 00:07:16.940
+ early home computer with basic basic so many other kinds of basic that i worked with for example on
+
+00:07:16.940 --> 00:07:24.380
+ the hp calculators uh had a little bit more structure uh if then else and if and things like
+
+00:07:24.380 --> 00:07:36.940
+ that and um but this was really a very innovative basic in my opinion very um very well put together
+
+00:07:36.940 --> 00:07:42.140
+ i really thought it was very good and in the 1980s when things were just starting up
+
+00:07:43.900 --> 00:07:50.220
+ um what happened with publishing the book is uh i did approach a couple of publishers and it took
+
+00:07:50.220 --> 00:07:55.660
+ a long time this is with just like a a little bit of writing and saying okay what do you think about
+
+00:07:55.660 --> 00:08:02.140
+ doing this kind of thing so of course they took a long time and eventually said no um
+
+00:08:03.180 --> 00:08:07.660
+ and i forget exactly what the reasons were but they said well um you know their books
+
+00:08:07.660 --> 00:08:13.260
+ already and things like that which there were there were some books that were out there um
+
+00:08:14.780 --> 00:08:19.100
+ or you know it could be that the market just wasn't ready for this kind of thing maybe it was uh
+
+00:08:20.460 --> 00:08:25.340
+ again at this point it wasn't really terribly uh figured out so it could have been anything
+
+00:08:25.340 --> 00:08:30.940
+ that they wanted it to be you know uh however you know what happened is it had really no
+
+00:08:30.940 --> 00:08:37.420
+ extensive editing which really goes into any publishing effort uh maybe it shows i don't know
+
+00:08:38.060 --> 00:08:46.460
+ so a lot of it yeah going back a little bit clumsy sometimes but there it is
+
+00:08:47.740 --> 00:08:53.020
+ um anyway so i published it myself it was a self-publishing effort and there was a university
+
+00:08:55.020 --> 00:09:01.580
+ publications that are used and um i forget what the original i think it's maybe 100 copies or
+
+00:09:01.580 --> 00:09:06.300
+ maybe even less than them and i put some advertisements in the time as sinclair
+
+00:09:07.660 --> 00:09:16.780
+ uh got a review or two and uh so i sold you know not too few but not too many books about 120 and
+
+00:09:18.380 --> 00:09:23.820
+ and eventually kind of pretty much broke even in the boss that's that so like i said it was
+
+00:09:23.820 --> 00:09:32.940
+ pretty short run um and kind of fun to do i mean i didn't think that it really turned in anything
+
+00:09:33.740 --> 00:09:39.900
+ that exciting in terms of like a big publishing effort but um it was a fun exercise to go through
+
+00:09:39.900 --> 00:09:46.300
+ so hey richard adam has a question i don't know if you can see when oh i'm sorry yeah yeah yeah
+
+00:09:46.300 --> 00:09:51.660
+ i didn't want to interrupt you if you're go ahead if you're uh no please anybody uh i was going to
+
+00:09:51.660 --> 00:09:57.500
+ say this anybody just please interrupt oh okay um well my question is uh you're saying um the
+
+00:09:57.500 --> 00:10:02.960
+ publishers they said um they weren't ready for it but i know that um you know once timex pulled
+
+00:10:02.960 --> 00:10:08.440
+ out of the market here in america um i'm guessing that they were because your book came out in 85
+
+00:10:08.440 --> 00:10:14.040
+ like is that when it was was it were you sending it off to publishers before timex went out like
+
+00:10:14.040 --> 00:10:19.840
+ or probably not right oh no this is uh i'm trying to remember um the time frame was like a year
+
+00:10:19.840 --> 00:10:29.580
+ before maybe a year and a half before i was like saying i could do this and so i i guess i don't
+
+00:10:29.580 --> 00:10:33.920
+ exactly remember what i sent to them but i maybe like a chapter or something so what do you think
+
+00:10:33.920 --> 00:10:40.520
+ i guess my my big question is like if if timex wasn't around anymore i could see why any publishers
+
+00:10:40.520 --> 00:10:45.740
+ was would have hesitated yeah to publish it yeah and also like were you part of a local user group
+
+00:10:45.740 --> 00:10:49.220
+ where you were sharing this information maybe bouncing ideas back and forth between users
+
+00:10:49.220 --> 00:10:53.760
+ not a bit there was no really that's interesting i know that i was aware of okay yeah that might
+
+00:10:53.760 --> 00:10:59.080
+ have been helpful yeah yeah well i i wasn't really impressed by actually the um the writing style
+
+00:10:59.080 --> 00:11:03.540
+ um because you you talk about in the beginning of the book how you start off each chapter with
+
+00:11:03.540 --> 00:11:07.660
+ something corny um and i don't really think your jokes are corny at all i think there's there's
+
+00:11:07.660 --> 00:11:12.940
+ i think nowadays they might sound like dad jokes or something but that's the jokes i say so i think
+
+00:11:12.940 --> 00:11:17.280
+ that's okay um like for instance one of the things you say is uh something along the lines of
+
+00:11:17.280 --> 00:11:22.600
+ because some of them take a long time to run some of the plots and um like you said well
+
+00:11:22.600 --> 00:11:26.400
+ in your free time while you're waiting for your computer to plot maybe you can write a letter to
+
+00:11:26.400 --> 00:11:31.360
+ your congressman or something like that you know which is pretty amusing and so i'm glad you have
+
+00:11:31.360 --> 00:11:36.840
+ a good sense of humor because otherwise the subject could be pretty dry yeah yeah in fact
+
+00:11:36.840 --> 00:11:43.540
+ it is quite dry yeah but i i like i don't think i've come across and i'm a stickler for like um
+
+00:11:43.540 --> 00:11:49.300
+ good grammar and stuff so i your grammar and everything is fantastic um and i read a lot of
+
+00:11:49.300 --> 00:11:56.720
+ self-published books um and um that is not normally the case so um yeah if if the market had been a
+
+00:11:56.720 --> 00:12:01.760
+ little bigger i'm sure you could have gotten this book published pretty easily yeah yeah i was yeah
+
+00:12:01.760 --> 00:12:07.860
+ i mean i don't i didn't have any big expectations but it was kind of disappointing because i had
+
+00:12:07.860 --> 00:12:12.660
+ seen a couple of books already and it's like okay why don't you publish another one anyway
+
+00:12:12.660 --> 00:12:17.340
+ but i didn't try that hard admittedly and i was like okay i'll just do it myself
+
+00:12:17.340 --> 00:12:24.620
+ and you enjoyed writing it i assume because that's yeah you know and i wrote it on i didn't
+
+00:12:24.620 --> 00:12:31.340
+ write on a word processor i had a a typewriter so all that's like on the um trying to remember
+
+00:12:31.340 --> 00:12:37.660
+ the brand type it was like um it wasn't edited so in other words it just came out the way it was
+
+00:12:37.660 --> 00:12:39.940
+ oh good job then good typing skills
+
+00:12:39.940 --> 00:12:42.260
+ I just had these
+
+00:12:42.260 --> 00:12:42.800
+ copied
+
+00:12:42.800 --> 00:12:46.160
+ and that's why you know a lot of it you know it's like
+
+00:12:46.160 --> 00:12:47.140
+ handwritten stuff
+
+00:12:47.140 --> 00:12:49.820
+ but anyway
+
+00:12:49.820 --> 00:12:52.160
+ so
+
+00:12:52.160 --> 00:12:54.320
+ and were these Xerox copies
+
+00:12:54.320 --> 00:12:56.220
+ by the way like all the copies
+
+00:12:56.220 --> 00:12:58.300
+ you sold yeah in the publishing
+
+00:12:58.300 --> 00:12:59.900
+ center they put it through a massive
+
+00:12:59.900 --> 00:13:02.060
+ you know Xerox copy
+
+00:13:02.060 --> 00:13:03.440
+ and bounded
+
+00:13:03.440 --> 00:13:14.240
+ um i have a question about so were you in school because the you know the address um
+
+00:13:15.520 --> 00:13:23.680
+ was it was was it you know at the university when it was a specific uh lab yes yes it was a uh
+
+00:13:23.680 --> 00:13:31.360
+ yeah graduate school okay university okay did did you get any you know
+
+00:13:33.040 --> 00:13:39.200
+ people must have sent the orders to you at the lab um
+
+00:13:41.280 --> 00:13:46.480
+ i think yes i remember yeah so we had a you know at the office downstairs i think i got
+
+00:13:46.480 --> 00:13:53.200
+ the orders right there yeah okay interesting if you have the copy david you have the copy in the
+
+00:13:53.200 --> 00:14:01.120
+ back there's a yeah the the red card yeah the red card for uh if you find any mistakes i never got
+
+00:14:02.240 --> 00:14:06.720
+ but i'm sure should i send them there
+
+00:14:08.320 --> 00:14:13.040
+ um yeah please um if i'm not answering questions it's probably not because i'm
+
+00:14:13.040 --> 00:14:17.280
+ seeing hands go up but um yeah uh please just interrupt any time
+
+00:14:17.280 --> 00:14:23.040
+ please uh so these are kind of the questions uh
+
+00:14:23.040 --> 00:14:30.000
+ david had sent uh some of them um what led me to write the book well i think
+
+00:14:30.000 --> 00:14:34.400
+ i've already gone into a little bit this i uh at the time i was taking this course in numerical
+
+00:14:34.400 --> 00:14:44.080
+ methods and it was um it was a really intensively hard of course but in a sense um it kind of really
+
+00:14:44.080 --> 00:14:48.960
+ turned me on to kind of some of the aspects that are very interesting in these kind of um
+
+00:14:50.160 --> 00:14:55.280
+ you know it wasn't really in computing but it was in numerical methods and some of those were
+
+00:14:55.280 --> 00:15:02.720
+ you know i applied in the book um the second thing is i saw that you know there was this kind of uh
+
+00:15:02.720 --> 00:15:09.200
+ i forget where i first saw it i have the book a book on numerical software and basic for the apple
+
+00:15:09.200 --> 00:15:18.240
+ too and in my opinion it really wasn't very good at all it you know it had some very technical
+
+00:15:18.240 --> 00:15:25.840
+ programs uh regression um but a lot of them were just not very general it was i had to do with
+
+00:15:25.840 --> 00:15:30.640
+ like specific fields in engineering you know nobody's going to just use those in a general
+
+00:15:31.760 --> 00:15:36.640
+ uh and what's more is it didn't really hold together you know one chapter had nothing to do
+
+00:15:36.640 --> 00:15:43.840
+ with the next one uh and they i was they did they didn't have like any adequate explanation of what's
+
+00:15:43.840 --> 00:15:49.360
+ going on in the program they just give you the program so i thought okay well i could do better
+
+00:15:49.360 --> 00:15:56.960
+ i think that that would be a good thing to do um before that i um any hands um
+
+00:15:58.240 --> 00:16:04.160
+ i had written a couple of mag uh articles for the sync magazine one was uh of the game of life and
+
+00:16:04.160 --> 00:16:09.440
+ assembly code and then the next one was the curve plotting graphics which i thought okay well that
+
+00:16:09.440 --> 00:16:16.240
+ would be a good start for a book and it and it has the aspect of not being too dry and you know
+
+00:16:16.240 --> 00:16:23.040
+ uninterested for the average person so a lot of the book does revolve around that that second
+
+00:16:23.040 --> 00:16:28.240
+ chapter on right it also gives you immediate feedback like you have step-by-step directions
+
+00:16:28.240 --> 00:16:34.080
+ in a table um and you enter that the information and bam seconds later you start getting a little
+
+00:16:34.080 --> 00:16:38.400
+ plot and the first ones you plot take like 30 seconds so it's not so bad at all
+
+00:16:39.440 --> 00:16:50.140
+ Yeah, so sort of structure-wise, I mean, in fact, that second chapter used the sort of very simple vector routines in the first chapter.
+
+00:16:50.840 --> 00:16:57.320
+ So I don't know, that kind of fit together in a sense, you know, doing it in that way.
+
+00:16:59.520 --> 00:17:08.860
+ And I guess I could say I wasn't really, I was trying to remember exactly, but I thought educational software for teaching mathematics would sort of catch on.
+
+00:17:09.440 --> 00:17:15.680
+ Because of all these home computers, especially the graphics aspect, which I thought was pretty cool.
+
+00:17:17.960 --> 00:17:24.680
+ I don't think I could be wrong. I don't think that's exactly how they're being used in schools now. I'm not sure that's the best way.
+
+00:17:26.420 --> 00:17:39.320
+ On the other hand, if you had kids learning stuff and taking control of it and just doing it the way nobody was telling them to do it, then I think that would really turn them on to Matthew.
+
+00:17:39.440 --> 00:17:45.080
+ um anyway it's kind of interesting in my mind to compare it today with back then
+
+00:17:45.080 --> 00:17:48.400
+ uh in the sense that you know i've been watching these things on youtube
+
+00:17:48.400 --> 00:17:56.980
+ there are lots of mathematical uh things that people getting um with graphics and it's just
+
+00:17:56.980 --> 00:18:08.860
+ amazing and there's a just numerical youtube channel that just talks about strange things
+
+00:18:08.860 --> 00:18:14.380
+ in mathematics alone and i think that's really cool and i understand that a lot of teachers do
+
+00:18:14.380 --> 00:18:21.900
+ use that stuff so i i think it's it's in a in a sort of roundabout way this sort of thing has
+
+00:18:21.900 --> 00:18:29.580
+ caught on a little bit um what was challenging to implement uh i think the multiple precision
+
+00:18:29.580 --> 00:18:33.660
+ operations thing was pretty challenging that's probably i think it's the longest routine
+
+00:18:35.580 --> 00:18:41.660
+ um but you know i think that's one of the coolest ones because you know you can take
+
+00:18:49.980 --> 00:18:55.900
+ and also the non-linear regression which um there are lots of variants of that in
+
+00:18:56.540 --> 00:18:59.740
+ you know really numerical analysis
+
+00:19:01.980 --> 00:19:03.420
+ so just choosing one of those
+
+00:19:05.020 --> 00:19:15.900
+ um did i have interactions not many um i had a i met i met this guy um at a local event i
+
+00:19:15.900 --> 00:19:19.900
+ became friends with him and i learned that he had actually bought my book he's a machinist
+
+00:19:20.700 --> 00:19:25.580
+ so he was interesting you know building cnc kind of things oh richard
+
+00:19:29.180 --> 00:19:41.100
+ hello my name is gustavo i am in buenos aires argentina i i read your book on 86
+
+00:19:41.100 --> 00:19:49.100
+ approach when i started at the university the first degrees of engineering in electronics and
+
+00:19:49.100 --> 00:19:59.420
+ I remember I used your book as a base to create a polar plot diagram used for Smith,
+
+00:19:59.420 --> 00:20:09.180
+ for match impedance. And also your book is really very clear and has a very good
+
+00:20:11.100 --> 00:20:18.220
+ application with the BASIC because on those years it's one of the most useful
+
+00:20:19.020 --> 00:20:28.380
+ language in the computer. It's not Pascal or whatever. So BASIC at the university or at the
+
+00:20:28.380 --> 00:20:39.660
+ school is the main language for those days. And I remember to use your book as a reference for my
+
+00:20:39.660 --> 00:20:47.020
+ plot in high resolution using the Sinclair because I need to to create the
+
+00:20:49.580 --> 00:20:56.780
+ the school problems or or whatever different solution and use your book as a reference for
+
+00:20:56.780 --> 00:21:03.820
+ Matrix and also for Lisa Shoes and other applications. I really appreciate it you see
+
+00:21:04.460 --> 00:21:07.260
+ here at the meeting after 40 years.
+
+00:21:07.300 --> 00:21:08.300
+ Yeah.
+
+00:21:10.340 --> 00:21:12.100
+ Richard, this is what I'm talking about.
+
+00:21:12.100 --> 00:21:15.820
+ You know, this Gustavo is not exactly new to the meetings.
+
+00:21:15.820 --> 00:21:18.700
+ He's been he's been coming for a while and,
+
+00:21:20.260 --> 00:21:22.940
+ you know, he's in Argentina.
+
+00:21:23.180 --> 00:21:25.140
+ He's been in Argentina his entire life.
+
+00:21:25.140 --> 00:21:30.420
+ So this is how this is how widespread the community is.
+
+00:21:31.340 --> 00:21:31.660
+ Yeah.
+
+00:21:31.660 --> 00:21:33.180
+ And enthusiastic.
+
+00:21:33.180 --> 00:21:34.260
+ Yeah.
+
+00:21:34.460 --> 00:21:36.460
+ Well, thank you.
+
+00:21:36.460 --> 00:21:41.020
+ Gustavo, did I hear you say you had this book in 1986?
+
+00:21:41.020 --> 00:21:53.740
+ Approximately, yeah, because I have a friend of mine that he lives in UK and also sent
+
+00:21:53.740 --> 00:21:55.740
+ to me a copy.
+
+00:21:55.740 --> 00:22:03.960
+ I don't have the copy now, but I read the book mainly in '86, '87, no more than this.
+
+00:22:04.460 --> 00:22:10.300
+ and richard did every copy of the book come with the tape
+
+00:22:12.300 --> 00:22:17.980
+ i think you there were i think probably most of them i sent with the tape but you could all
+
+00:22:17.980 --> 00:22:23.580
+ you know order it without the tape okay i think there probably were a couple that didn't buy the
+
+00:22:23.580 --> 00:22:32.460
+ tape like and also one of another my resources for the computer on those time is because i'm
+
+00:22:32.460 --> 00:22:40.940
+ amateur radio and i have a connect with different people worldwide on on those years and also i have
+
+00:22:40.940 --> 00:22:49.980
+ a long distance communication with the us uk and different places that's why i i got the information
+
+00:22:49.980 --> 00:22:59.020
+ maybe and sometimes i transmit in argentina one of the first computer communication made with
+
+00:22:59.020 --> 00:23:07.660
+ Sinclair. I created a specific protocol for audio protocol. Before that, the Timex created the modem
+
+00:23:07.660 --> 00:23:13.980
+ because I used a radio to send and receive programs by an RF transmitter.
+
+00:23:14.860 --> 00:23:16.220
+ Oh, that's incredible.
+
+00:23:16.220 --> 00:23:19.100
+ Yeah, 84, 85 maybe.
+
+00:23:19.740 --> 00:23:22.860
+ Wow. Thank you. That's really cool. Thank you, Gustavo.
+
+00:23:22.860 --> 00:23:23.820
+ Oh, same to you.
+
+00:23:26.540 --> 00:23:33.180
+ thanks it's uh it's great to hear when somebody actually does use these things and um like i said
+
+00:23:33.180 --> 00:23:36.540
+ i mean i didn't hear many people come back and say anything like that but um
+
+00:23:37.180 --> 00:23:43.580
+ what i did get one review in the sync magazine that's uh you know it was pretty complimentary
+
+00:23:43.580 --> 00:23:51.100
+ it was um didn't say they had put it to use but it's said that they liked it so forth so that was
+
+00:23:51.100 --> 00:23:54.740
+ That's nice.
+
+00:23:54.740 --> 00:23:56.500
+ What's more is--
+
+00:23:56.500 --> 00:23:57.740
+ I guess I would make that point.
+
+00:23:57.740 --> 00:24:04.780
+ I have used these routines when I work today.
+
+00:24:04.780 --> 00:24:10.260
+ So some of them are quite useful, like the changing base
+
+00:24:10.260 --> 00:24:14.500
+ routine, the regression you can use anywhere.
+
+00:24:14.500 --> 00:24:17.840
+ But some of these have been somewhat useful in other
+
+00:24:17.840 --> 00:24:20.480
+ projects.
+
+00:24:21.100 --> 00:24:30.220
+ yeah i thought i i would just put it like a little bit of a blurb on the uh timax declare basic which
+
+00:24:30.220 --> 00:24:39.500
+ was again very early um uh basic intended for uh home computer use i don't know what they thought
+
+00:24:39.500 --> 00:24:47.340
+ about how people would use these things um i just don't know because they were they were so uh so
+
+00:24:47.340 --> 00:24:54.380
+ new. So I don't know if they had an idea that people, I don't know, I mean, do some graphics
+
+00:24:54.380 --> 00:25:00.380
+ on the screen or something. I really don't know what they were thinking. Other than, you know,
+
+00:25:00.420 --> 00:25:05.400
+ here's the first thing that you can, you know, type in things and have a response.
+
+00:25:08.000 --> 00:25:14.580
+ So anyway, from today's perspectives, here are some strengths, very small list, maybe,
+
+00:25:14.580 --> 00:25:23.920
+ strengths and weaknesses. Again, I was very tuned into this evaluation of string expressions
+
+00:25:23.920 --> 00:25:31.400
+ and the eval function. So that's a very elegant thing to do. And it's sort of,
+
+00:25:31.960 --> 00:25:36.900
+ it's an idea of a program generated code, and it can be very elegant. In other words,
+
+00:25:37.900 --> 00:25:44.420
+ I even do this, you know, in other programs today. If you're going to write some data out to
+
+00:25:44.420 --> 00:25:51.620
+ disk. It's kind of interesting to write it out in the same language as the program that's
+
+00:25:51.620 --> 00:25:57.900
+ writing. Because then you can say, just execute that code that you wrote out. And then it's
+
+00:25:57.900 --> 00:26:03.620
+ no effort to write parsing routines or anything. So I think that's a very elegant thing to do.
+
+00:26:05.560 --> 00:26:09.920
+ I understand that. I think I've written it like Python. I use Python a lot.
+
+00:26:10.700 --> 00:26:14.780
+ that maybe you shouldn't be doing these things for maybe security reasons.
+
+00:26:14.780 --> 00:26:19.100
+ But I don't know if it's a bad coding practice,
+
+00:26:19.260 --> 00:26:23.500
+ but a lot of people get very opinionated about this kind of thing.
+
+00:26:23.500 --> 00:26:26.940
+ So but I disagree, I think it's actually kind of a good thing.
+
+00:26:29.220 --> 00:26:31.900
+ Other basics that I discovered, I don't know about today,
+
+00:26:31.900 --> 00:26:36.860
+ but I don't know how popular basic itself is today.
+
+00:26:39.420 --> 00:26:43.200
+ But at least at that time, they didn't support that string
+
+00:26:43.200 --> 00:26:44.340
+ evaluation.
+
+00:26:44.340 --> 00:26:47.220
+ And it was a big shame.
+
+00:26:47.220 --> 00:26:50.960
+ This basic has one giant namespace,
+
+00:26:50.960 --> 00:26:57.600
+ so you have to force naming conventions on variables.
+
+00:26:57.600 --> 00:26:59.880
+ And you could view that as like, OK, that's just
+
+00:26:59.880 --> 00:27:03.020
+ like a little hurdle you've got to get through.
+
+00:27:03.020 --> 00:27:07.300
+ But it's kind of a pain sometimes.
+
+00:27:07.300 --> 00:27:18.760
+ I thought the single keystroke and command entry was really great because you could rapidly enter these routines and you didn't have to have a typing experience.
+
+00:27:18.900 --> 00:27:34.840
+ I mean, I could type, but single keystroke was a wonderful idea because if they're thinking of their first users of these computers and the fact that you just have to type one key to get a whole entire word out, brilliant, really good idea.
+
+00:27:36.500 --> 00:27:45.500
+ In terms of understandability, basic has, of course, the advantage of being very simple, simple English keywords.
+
+00:27:47.480 --> 00:27:55.940
+ However, you know, it sort of invoked these go-to's and no structure like else or end if.
+
+00:27:56.620 --> 00:28:05.300
+ So you tend to naturally get basic spaghetti code if you don't try to avoid it.
+
+00:28:05.300 --> 00:28:11.780
+ So, I mean, you can pretty much avoid it if you don't do too much of it, and then it's still readable.
+
+00:28:13.700 --> 00:28:21.060
+ For branch labels or names of subroutines, you have to use variables to do them, which wasn't a big deal.
+
+00:28:22.680 --> 00:28:26.400
+ And again, I use these routines in other languages.
+
+00:28:27.080 --> 00:28:30.780
+ Of course, I did that because they're really not hard to translate.
+
+00:28:33.100 --> 00:28:47.020
+ Well, before you continue, I did want to mention something. I don't know how recently you read your book or if you reread it in preparation for this or anything, but one of the first things you mentioned, and maybe even one of the first paragraphs, is that your program isn't written for speed.
+
+00:28:48.320 --> 00:28:58.680
+ You've mentioned it's written for readability and usefulness, and if you want something to be faster, you have some ideas at the end of the book, which I haven't gotten to yet, so I guess they're there, I hope.
+
+00:28:59.600 --> 00:29:07.760
+ But I did think it was interesting that you told the reader right away that, like, this is to help you learn and make it useful to you.
+
+00:29:08.040 --> 00:29:15.600
+ And if you're looking for something to be very fast, you want to go to something else, maybe machine language or such, or just rewrite it in basic in a different way.
+
+00:29:16.380 --> 00:29:17.020
+ That's true.
+
+00:29:17.020 --> 00:29:29.360
+ I mean, if a lot of times these kind of programs where people are really trying to optimize a lot of it, it tends to become non-understandable.
+
+00:29:29.600 --> 00:29:38.960
+ So it's better to be understandable and then modify later, and especially if you're trying to give it as somebody to try to understand.
+
+00:29:39.160 --> 00:29:45.920
+ That's much more. Looking at it again, like you said, I did read it recently and I said, what is this doing?
+
+00:29:46.980 --> 00:29:50.260
+ But I mean, it's, you know, you can figure it. It's not that hard.
+
+00:29:55.940 --> 00:30:06.660
+ So this is what I, this is what, another reason why I got into this stuff is that these are the Timex or Sinclair and Timex products that I got into.
+
+00:30:07.200 --> 00:30:11.100
+ And honestly, this is the one that really got into the Sinclair products.
+
+00:30:11.960 --> 00:30:15.240
+ This programmable calculator, I spent hours with this guy.
+
+00:30:15.840 --> 00:30:18.560
+ And you could put in small programs.
+
+00:30:18.560 --> 00:30:25.580
+ And the challenge was getting it to fit into the number of lines of code that you could put into.
+
+00:30:25.940 --> 00:30:27.500
+ And it was just so much fun.
+
+00:30:28.240 --> 00:30:33.280
+ And then when I saw this guy, I said, I don't know.
+
+00:30:34.360 --> 00:30:36.040
+ I think I have to do this, too.
+
+00:30:37.960 --> 00:30:47.180
+ So, I mean, looking at this guy from today's perspective, I think this went for about $100, you know, back then.
+
+00:30:48.100 --> 00:30:51.360
+ And it was just, okay, what can you do with this thing?
+
+00:30:51.420 --> 00:30:52.740
+ So I just had to try this thing.
+
+00:30:53.460 --> 00:30:55.840
+ And once you got this thing, you had to get this thing.
+
+00:30:55.940 --> 00:31:03.240
+ because uh it's just so much uh you know it looks much better i think and then of course you get
+
+00:31:03.240 --> 00:31:12.240
+ into this okay in the u.s we have a 2068 and this is uh this is where i stopped but um this is where
+
+00:31:12.240 --> 00:31:15.760
+ i think that most of the book was kind of based on the stuff that came out of this company
+
+00:31:15.760 --> 00:31:22.780
+ richard did you uh build your own computers or did you uh buy it already pre-assembled
+
+00:31:22.780 --> 00:31:30.400
+ uh i bought this pre-assembled then i i went into a pc and um that was a kid so i put that together
+
+00:31:30.400 --> 00:31:39.620
+ that was uh just a um dos and i guess you know that's kind of one breaking point i guess i got
+
+00:31:39.620 --> 00:31:50.360
+ into that a little bit more but that was kind of fun too um so just a little bit about the book
+
+00:31:50.360 --> 00:31:54.440
+ itself in the content that was one of david's questions you know just give a little bit of
+
+00:31:54.440 --> 00:32:01.000
+ overview of what's in the book this is the uh the title and i should say thanks to uh
+
+00:32:02.200 --> 00:32:09.480
+ edwin and david for uh putting this uh uh online so you could just download it now
+
+00:32:11.000 --> 00:32:16.520
+ so no need to uh order the book it's uh it's in pdf format
+
+00:32:18.200 --> 00:32:23.080
+ and this is what's in it just very briefly i started out with this chapter one on vector
+
+00:32:23.080 --> 00:32:31.400
+ operations and again this is sort of going over a couple of things that you find in engineering
+
+00:32:31.400 --> 00:32:41.160
+ which are discrete convolution maybe and then finding the basis functions using gram schmidt
+
+00:32:41.160 --> 00:32:47.880
+ birth and normalization but some of these routines were used in the second chapter which i thought
+
+00:32:47.880 --> 00:32:58.120
+ was kind of a good these are the vector norm ones are very simple and so it's maybe very simple and
+
+00:32:58.120 --> 00:33:07.480
+ kind of dry but at least a small introduction but then you get into the plotting functions plotting
+
+00:33:07.480 --> 00:33:16.680
+ polar cartesian parametric and then some special plane functions that are presented there's a list
+
+00:33:16.680 --> 00:33:26.920
+ of those uh and uh yeah the last one is like plotting contours like so uh not quite 3d but
+
+00:33:26.920 --> 00:33:33.400
+ plotting the contours functions yeah in fact i believe it was david who pointed this book out
+
+00:33:33.400 --> 00:33:39.880
+ to me um specifically because the of the really cool way that those uh contours look i haven't
+
+00:33:39.880 --> 00:33:45.480
+ actually got those to plot yet i've been running into some errors but my own fault probably um and
+
+00:33:46.120 --> 00:33:51.000
+ i'm into video art from that era like uh the cool pictures and stuff like that and even though it
+
+00:33:51.000 --> 00:33:54.920
+ takes a long time to plot i think one of your plots i think says it takes six and a half minutes
+
+00:33:54.920 --> 00:34:00.520
+ or something um but nowadays you can run it under emulation it's you can have it be done instantly
+
+00:34:00.520 --> 00:34:05.080
+ if you want um and uh i just like the way they look and you have pictures maybe you'll get to
+
+00:34:05.080 --> 00:34:10.040
+ them in the book that show what you can expect in both the 81 and the 2068 which is a great
+
+00:34:11.480 --> 00:34:17.240
+ yeah that's probably all i'm going to present from the internal part of the book um yeah the
+
+00:34:17.240 --> 00:34:25.480
+ plots are kind of like the the big feature of the book i guess um so the rest of these um i don't
+
+00:34:25.480 --> 00:34:30.760
+ know how well they exactly play together but they kind of have a sort of a flow you know the special
+
+00:34:30.760 --> 00:34:36.920
+ functions are also plots and then um then the calculus which i think a lot of people would want
+
+00:34:36.920 --> 00:34:41.800
+ to if they're taking a course in calculus they might want to try some of these things out
+
+00:34:43.400 --> 00:34:47.640
+ and then matrices roots and regression
+
+00:34:50.840 --> 00:34:57.880
+ and then differential equations using the these kind of routines for solving differential equations
+
+00:34:58.680 --> 00:35:05.000
+ and then finally the the other sort of chapter i'm kind of proud of is this number representation
+
+00:35:05.000 --> 00:35:09.480
+ where you have this multiple precision thing which which actually worked out pretty well
+
+00:35:10.360 --> 00:35:17.640
+ and the other one was the base conversion so it does both the integer part and the fractional part
+
+00:35:20.680 --> 00:35:29.560
+ unless i put some down at the end here some one-liners mathematical constants and so forth
+
+00:35:31.000 --> 00:35:37.400
+ so uh so here are the plots uh one from the zx81 and the other from the 2068.
+
+00:35:38.520 --> 00:35:43.720
+ these are the plane curves and i think one of these actually got on the title
+
+00:35:46.440 --> 00:35:54.200
+ maybe not the lazy joe as the reviewer called these uh these plots uh plots of the lazy joe
+
+00:35:54.200 --> 00:36:03.840
+ figures i was like what's he talking about oh yeah so yeah this was again sort of the highlight of
+
+00:36:03.840 --> 00:36:15.020
+ the book that um and then the uh let's see the contour plots or yes the uh not quite as exciting
+
+00:36:15.020 --> 00:36:21.180
+ on the zx81 but the the 2068 which take more time but uh they're kind of neat i mean they're
+
+00:36:21.180 --> 00:36:25.900
+ intrinsic yeah i'm going to try them out some more this week uh hopefully i've got them to run and
+
+00:36:25.900 --> 00:36:31.900
+ i'll post some pictures of them on the to our to our groups.io okay excellent yeah
+
+00:36:35.660 --> 00:36:42.540
+ uh what else about it here's a bio in case anybody's interested again this is sort of a
+
+00:36:45.100 --> 00:36:53.500
+ just a very brief covering so um started out university-wise at carnegie mellon
+
+00:36:54.780 --> 00:37:04.220
+ and i spent two years there in mathematics um loved it but decided um it's probably not
+
+00:37:04.220 --> 00:37:08.220
+ it wasn't the area that i thought i would probably go into like applied mathematics so
+
+00:37:09.900 --> 00:37:13.660
+ it was a good lead-in to go into engineering which i did at the university of maryland
+
+00:37:14.620 --> 00:37:20.940
+ electrical engineering did internship at terry diamond labs in delphi maryland
+
+00:37:22.060 --> 00:37:30.060
+ and then went to work at westinghouse in baltimore from there i went to lehigh university in
+
+00:37:30.780 --> 00:37:40.700
+ electrical engineering i focused on a device semiconductor device characterization and
+
+00:37:42.700 --> 00:37:45.740
+ stayed there for a good long time and wrote this book so that's where that
+
+00:37:48.060 --> 00:37:54.460
+ then i went to uh belgium worked at imec and there i worked in a group that was
+
+00:37:54.460 --> 00:37:58.380
+ involved in the process and device simulation and optimization
+
+00:38:00.700 --> 00:38:06.860
+ that was very interesting but i i found that um i i kind of found that it was limiting they were
+
+00:38:06.860 --> 00:38:14.940
+ putting together things that weren't exactly being used that much in the company itself so
+
+00:38:15.900 --> 00:38:21.820
+ i thought i would move on from there and i came back to america to work for at&t bell labs in
+
+00:38:21.820 --> 00:38:30.300
+ uh allentown pa uh and i don't know if anybody here has had the experience but um at&t uh became
+
+00:38:30.300 --> 00:38:39.900
+ many other things it broke up and right now it's uh i think the bell labs is uh alcatel and uh
+
+00:38:41.100 --> 00:38:48.700
+ lucent i think is uh it's still in existence the gear is no longer in existence anyway so i i sort
+
+00:38:48.700 --> 00:38:55.260
+ of without changing seats i was in multiple companies well that was enforced by the government
+
+00:38:55.260 --> 00:39:01.200
+ right that breakup right well that was prior to my coming there they broke the the into the baby
+
+00:39:01.200 --> 00:39:10.460
+ bells these these other kind of mixtures of companies um they were trying to uh i don't
+
+00:39:10.460 --> 00:39:14.500
+ know what they're trying to do they're they had parts of the company that seemed like they were
+
+00:39:14.500 --> 00:39:24.240
+ biological separate company um so for example the uh at&t uh microelectrons um i guess they just
+
+00:39:24.240 --> 00:39:27.600
+ wanted to like separate and go into their own smaller company,
+
+00:39:27.600 --> 00:39:31.280
+ at that time, I think they broke up into three entities.
+
+00:39:34.160 --> 00:39:36.160
+ And then the same thing with the gear. I think that
+
+00:39:38.160 --> 00:39:44.400
+ a gear lasted for a few years and I think it had its issues in terms of like
+
+00:39:45.600 --> 00:39:48.720
+ they had many brilliant people working there, Bell Labs people.
+
+00:39:51.360 --> 00:39:57.040
+ but they just really couldn't finish a product in my mind a lot of times they would start projects
+
+00:39:57.040 --> 00:40:02.240
+ and a lot of them just stopped for some you know they couldn't get it you know marketed correctly
+
+00:40:02.240 --> 00:40:08.560
+ or something gear sounded mighty familiar so i did a quick look up uh gear got bought by lsi
+
+00:40:08.560 --> 00:40:16.080
+ about two years before the company i was working for got bought by lsi bought by avago yeah avago
+
+00:40:16.080 --> 00:40:21.780
+ and now it's Broadcom I think yep but I think I left there just after they got bought by Avago
+
+00:40:21.780 --> 00:40:30.020
+ about a year after okay yeah Avago is really they took the name of the Broadcom Broadcom is actually
+
+00:40:30.020 --> 00:40:34.060
+ better known but Avago wanted their names I guess they bought them in particular
+
+00:40:34.060 --> 00:40:41.240
+ the fun part was I remember when the uh Hocktan the CEO of Avago made a comment about how
+
+00:40:41.240 --> 00:40:47.780
+ lsi employees were a bit overpaid and you have to bring up the employees of avago to the same level
+
+00:40:47.780 --> 00:40:53.560
+ and in the trust the rest of us go oh great so no pay rates for a couple years wow
+
+00:40:53.560 --> 00:41:03.040
+ he had a way of putting his foot in his mouth yeah well it sounds like some people
+
+00:41:03.040 --> 00:41:10.980
+ those through the same experience. These big companies, sometimes I think they're too big in
+
+00:41:10.980 --> 00:41:18.520
+ the sense that they, at least our problem at AT&T is that different aspects of the very same company
+
+00:41:18.520 --> 00:41:23.940
+ didn't even know that other parts of the company existed for one thing. But if they did know,
+
+00:41:23.940 --> 00:41:29.980
+ they would start competing with them. So, which, okay, doesn't sound like one company to me.
+
+00:41:30.520 --> 00:41:36.200
+ i had the same experience at the very next one which was lattice um lattice is really based in
+
+00:41:36.200 --> 00:41:43.480
+ oregon and they had again different parts of the company sort of just competing with each other
+
+00:41:44.120 --> 00:41:48.840
+ and that's not productive i mean it's you know really you want parts of the company to work
+
+00:41:48.840 --> 00:41:54.040
+ together um anyway so um
+
+00:41:56.840 --> 00:42:04.120
+ yeah so at lattice it was kind of interesting it was more it was a spin-off from at&t it was one of
+
+00:42:04.120 --> 00:42:11.160
+ the parts that did fpga design and but i got to work on the parts that do go on these fpgas which
+
+00:42:11.160 --> 00:42:25.560
+ are plls and and and what we call them for the channel like if you're doing some human
+
+00:42:25.560 --> 00:42:34.360
+ communication equalizer so decision feedback equalizer which is the dmv thing
+
+00:42:36.360 --> 00:42:42.680
+ fascinating and i got to use a lot of kind of programming to do that kind of things
+
+00:42:46.760 --> 00:42:50.920
+ then i moved from there the lattice decided that they were going to roll up the sidewalks
+
+00:42:50.920 --> 00:42:56.920
+ in the Allentown area. And so we were all kind of forced to look for another job. So I went to
+
+00:42:56.920 --> 00:43:04.040
+ Empyrean, which does DC to DC converter design. But then it's not purely doing those kinds of
+
+00:43:04.040 --> 00:43:11.960
+ designs. I got to do a SAR ADC and do a lot of converter characterization, which is very
+
+00:43:11.960 --> 00:43:17.720
+ interesting. Just kind of different stuff and kind of nice to do different stuff,
+
+00:43:20.040 --> 00:43:25.160
+ which actually happened when i went to cisco and now we're doing silicon photonics ic design
+
+00:43:25.160 --> 00:43:32.200
+ characterization and i've done a lot of the design like i think it's like third generation i've been
+
+00:43:32.200 --> 00:43:38.120
+ there for a while a couple of products they didn't or the sort of design didn't get into a product
+
+00:43:39.960 --> 00:43:45.640
+ but we're currently supporting one product that did go out and then another one that has sort of
+
+00:43:45.640 --> 00:43:52.040
+ had it's done one re-spin and they may have another re-spin and so i've gotten into the
+
+00:43:52.040 --> 00:43:57.800
+ firmware aspect of that which is a lot of fun that's c coding uh embedded design and you get
+
+00:43:57.800 --> 00:44:05.880
+ to see the stuff actually doing something which is really neat which is when we look at data eyes
+
+00:44:06.920 --> 00:44:13.160
+ and you can see them actually change and get better and worse so that's uh that's the uh
+
+00:44:13.960 --> 00:44:22.340
+ Richard, I have a question that since you're doing firmware stuff now, is it as important nowadays to keep software small, like even in firmware, or is it now size just doesn't matter?
+
+00:44:23.580 --> 00:44:27.800
+ Well, up to a point, we haven't had that issue.
+
+00:44:27.800 --> 00:44:31.320
+ We have, like, I think it's four CPUs on this current application.
+
+00:44:33.480 --> 00:44:39.020
+ Two of the CPUs kind of share the same firmware, even though they're doing ultra different things.
+
+00:44:39.080 --> 00:44:43.140
+ So in that sense, it's a little bit wasteful, maybe.
+
+00:44:43.960 --> 00:44:55.860
+ On the other hand, you can't go too far, and we're kind of running up to the edge on some of the, you know, the compiled firmware.
+
+00:44:57.200 --> 00:45:00.860
+ But I've, you know, the stuff that I'm doing is kind of sprawling.
+
+00:45:00.860 --> 00:45:13.860
+ It's got a lot of stuff to do, and the other CPU, actually both CPUs are, what they do is, what these CPUs do is they organize the controls that go into the CPUs.
+
+00:45:13.960 --> 00:45:21.400
+ photonics so there's a separate ship that does uh light wave kind of stuff so they kind of
+
+00:45:21.400 --> 00:45:28.200
+ organize the uh the tuning of the light wave stuff they do it sort of real time so it tracks
+
+00:45:28.200 --> 00:45:36.760
+ temperature and things like that um so they use um oh but the main thing that is they need to
+
+00:45:36.760 --> 00:45:45.400
+ actually send the data signal out to the optics so it actually does the the change in phase on the
+
+00:45:45.400 --> 00:45:55.480
+ light responsibility of the the electrical cpus uh if you could uh what are they using to uh
+
+00:45:55.480 --> 00:46:03.000
+ modify the light going through there something like a cur cell or um our they call it uh what
+
+00:46:03.000 --> 00:46:10.560
+ do they call it? It's more or less a capacitor that changes the optical index. So it changes
+
+00:46:10.560 --> 00:46:20.220
+ the phase of the light. And they split the light path so that one gets modulated in the
+
+00:46:20.220 --> 00:46:24.640
+ opposite sense. So they can make it either constructive or destructive. So it makes a
+
+00:46:24.640 --> 00:46:28.720
+ - Interesting.
+
+00:46:28.720 --> 00:46:31.160
+ - And also Cisco use SFP.
+
+00:46:31.160 --> 00:46:36.160
+ I don't know if it's a fiber optic adapter on the routers.
+
+00:46:36.340 --> 00:46:40.120
+ I don't know if yours say that the photonic
+
+00:46:40.120 --> 00:46:43.920
+ are application of this specific model for interface,
+
+00:46:43.920 --> 00:46:46.460
+ the switches, SFP.
+
+00:46:47.560 --> 00:46:49.100
+ - Yeah, I'm not familiar with it.
+
+00:46:51.000 --> 00:46:54.620
+ - It's an interface for electric to optic.
+
+00:46:54.640 --> 00:47:01.820
+ When you connect a fiber optic to the switch, the carrier switch, you use an adapter.
+
+00:47:02.020 --> 00:47:03.200
+ A very, very small adapter.
+
+00:47:03.780 --> 00:47:11.240
+ You plug on the switch and also continue with the fiber optic and transmit for long distance.
+
+00:47:12.460 --> 00:47:16.020
+ This is one of the applications, especially the modulation.
+
+00:47:16.020 --> 00:47:19.660
+ when you pass the electrical to optical,
+
+00:47:19.660 --> 00:47:23.680
+ you create the different phase
+
+00:47:23.680 --> 00:47:27.360
+ or different on and off the carrier,
+
+00:47:27.360 --> 00:47:32.120
+ different methods are using for transmit the data.
+
+00:47:33.060 --> 00:47:34.760
+ - Yeah, so like you said, yeah,
+
+00:47:34.760 --> 00:47:37.240
+ so our method again is modulating the light
+
+00:47:37.240 --> 00:47:39.860
+ by changing the phase in the light path.
+
+00:47:41.180 --> 00:47:42.020
+ - Correct.
+
+00:47:42.020 --> 00:47:45.920
+ - And there is what they call these ring,
+
+00:47:46.020 --> 00:47:52.680
+ ring resonators they can also do that but those are it's another technology that's a little bit
+
+00:47:52.680 --> 00:48:00.600
+ more tricky and we haven't gotten into that um yes a ring and two outputs and also you select
+
+00:48:00.600 --> 00:48:10.220
+ the face yeah when you're selected right yeah richard do you think um having a 2068 would
+
+00:48:10.220 --> 00:48:16.840
+ help you with the math on those uh of course it would i'll have the 2068 maybe i'll take the
+
+00:48:16.840 --> 00:48:21.660
+ door or something exactly i mean you know just just bring it in as a professional computer and
+
+00:48:21.660 --> 00:48:30.680
+ say look i'm bringing in the heavy hardware well i i was going to ask um if you had done any
+
+00:48:30.680 --> 00:48:36.660
+ looking at the uh slightly extra increased precision that the sinclair
+
+00:48:36.660 --> 00:48:40.180
+ floating point had
+
+00:48:40.180 --> 00:48:44.620
+ versus other machines?
+
+00:48:46.200 --> 00:48:48.020
+ No, I can't say no.
+
+00:48:52.020 --> 00:48:52.940
+ Because
+
+00:48:52.940 --> 00:48:57.660
+ most machines used a single precision
+
+00:48:57.660 --> 00:49:01.460
+ floating point value and the Sinclair
+
+00:49:01.460 --> 00:49:05.880
+ BASIC implemented, which was a four-byte
+
+00:49:05.880 --> 00:49:13.800
+ um value and Sinclair basic implemented a five byte floating point and so instead of like seven
+
+00:49:14.920 --> 00:49:17.560
+ digits of precision you got like nine to ten
+
+00:49:20.840 --> 00:49:25.880
+ yeah I mean I could see that maybe in graphics that might be a useful thing because
+
+00:49:27.720 --> 00:49:31.960
+ like like you're saying these round especially single precision that's way too little for a lot of
+
+00:49:33.800 --> 00:49:41.080
+ yeah well i i in my experience back in the day that uh it allowed like some matrix routines to work
+
+00:49:42.040 --> 00:49:47.240
+ whereas they wouldn't normally work um on the single precision
+
+00:49:50.200 --> 00:49:57.480
+ yeah sinclair's sinclair's single precision is a lot like uh turbo pascal's uh single precision
+
+00:49:57.480 --> 00:50:05.480
+ as well. It didn't use IEEE 754. It used its own homebrew five-byte single precision and had the
+
+00:50:05.480 --> 00:50:17.100
+ same advantage in terms of significant digits. Richard, that was really cool. I didn't think
+
+00:50:17.100 --> 00:50:22.960
+ that we would go from topics that I couldn't wrap my head around when I was 14 to topics that I
+
+00:50:22.960 --> 00:50:29.560
+ still can't wrap my head around even more but there it is i had one question for you richard
+
+00:50:29.560 --> 00:50:35.380
+ um you have some really fantastic routines in here one thing i never expected to see on
+
+00:50:35.380 --> 00:50:43.220
+ a 2068 is uh is evaluation of the gamma function but one thing i did notice is that you didn't put
+
+00:50:43.220 --> 00:50:48.520
+ much in oh you didn't put anything in here technically for complex numbers uh were you
+
+00:50:48.520 --> 00:50:53.700
+ thinking about that or was that just something that you didn't you didn't think fit in this
+
+00:50:53.700 --> 00:51:01.580
+ software yeah that's a good question i didn't really know where um i may have had an inkling
+
+00:51:01.580 --> 00:51:09.980
+ of that but i don't think i really explained that okay actually i want to uh express thank you to
+
+00:51:09.980 --> 00:51:15.280
+ both uh jeff who's just talking and to richard because jeff is the one who uh typed in the
+
+00:51:15.280 --> 00:51:20.120
+ program this past week so that i could actually well so all of us could use it but i happen to
+
+00:51:20.120 --> 00:51:25.880
+ use it as well so without jeff having typed it in i would have been uh like what maybe next time
+
+00:51:25.880 --> 00:51:32.960
+ and one caveat uh adam is any errors in there are transcription errors of mine yeah
+
+00:51:32.960 --> 00:51:39.360
+ we'll work i will work them out because i still want to uh continue uh working on the program
+
+00:51:39.360 --> 00:51:43.520
+ and using it this week so if i come across anything i'll i'll bring it to the group's
+
+00:51:43.520 --> 00:51:50.720
+ attention okay excellent well and and jeff now you know i'm tempted you know to figure out how to
+
+00:51:50.720 --> 00:51:58.520
+ take richard's uh especially things like you know the contour plots and plot them using your hardware
+
+00:51:58.520 --> 00:52:07.980
+ with with color you know with greater color than than um you know the 2068 could do so richard you
+
+00:52:07.980 --> 00:52:13.140
+ were expressing surprise at what folks are doing,
+
+00:52:13.140 --> 00:52:19.720
+ Jeff has been working on a FPGA device
+
+00:52:19.720 --> 00:52:23.420
+ that attaches to the backside of the 2068
+
+00:52:23.420 --> 00:52:31.940
+ and outputs VGA video by watching the data that's
+
+00:52:31.940 --> 00:52:34.680
+ being written to the video memory block.
+
+00:52:34.680 --> 00:52:36.200
+ And then he added a bunch of other features.
+
+00:52:40.840 --> 00:52:45.060
+ And Jeff is apparently doing this because he enjoys it.
+
+00:52:46.700 --> 00:52:52.180
+ Well, and I wanted an increase in the computational horsepower available to me here.
+
+00:52:52.180 --> 00:53:06.680
+ so so one of the things i want to mention is um i get things from all over the place uh so for
+
+00:53:06.680 --> 00:53:13.660
+ instance you know ed ed crampett's uh found you richard and um you know got a copy of your book
+
+00:53:13.660 --> 00:53:22.940
+ and scanned it and you know sent me an email and the and the pdf um and i had i had indexed
+
+00:53:22.940 --> 00:53:27.620
+ two articles that you had written for sync one on curve plotting graphics and the other
+
+00:53:27.620 --> 00:53:35.080
+ is um the game of life in assembly language so at some point you you learned z80 assembly right
+
+00:53:35.080 --> 00:53:42.820
+ yes yeah um here's the thing to me that i mean aside from ed you know going out and finding you
+
+00:53:42.820 --> 00:53:51.120
+ uh that was left field is uh somebody reached out to me i want to say a year 18 months ago
+
+00:53:51.120 --> 00:53:59.580
+ um to say you know i've got these documents from the westinghouse timex sinclair user group
+
+00:53:59.580 --> 00:54:05.080
+ do you want them and i said sure you know i i whenever somebody says you know do you want
+
+00:54:05.080 --> 00:54:08.900
+ you know print materials i'm like yes i don't care what it is i'm going to scan it and put it
+
+00:54:08.900 --> 00:54:15.220
+ the internet right because it to me it's part of preserving the the our community history um so
+
+00:54:15.860 --> 00:54:21.140
+ they sent me the they sent me the westinghouse timex sinclair user group uh
+
+00:54:23.060 --> 00:54:30.420
+ document and i'm gonna just try to bring this up and so i plugged in everybody whose name was on
+
+00:54:30.420 --> 00:54:37.860
+ there and i didn't really think you know too much about it right i just typed the names in
+
+00:54:37.860 --> 00:54:46.200
+ and um and and plug them in but as it turns out fifth from the top is you
+
+00:54:46.200 --> 00:54:55.120
+ oh you know there are many richard booths in here oh well okay but you did say westinghouse
+
+00:54:55.120 --> 00:55:02.280
+ right yeah westinghouse in baltimore uh this is uh where is this two and five is a is near
+
+00:55:02.280 --> 00:55:07.580
+ philadelphia i think okay okay so maybe it's a different richard booth yeah in fact i think
+
+00:55:07.580 --> 00:55:14.740
+ another guy at uh where i used to work his name was richard booth also i'm i'm refusing to accept
+
+00:55:14.740 --> 00:55:25.660
+ that information there can't be two richards real quick i wanted to point out uh so there's
+
+00:55:25.660 --> 00:55:32.420
+ a similar book let's see if i can see this one uh 1884 it's numerical analysis and it's for the
+
+00:55:32.420 --> 00:55:40.760
+ ti 99 commodore apple so on so they did i mean this was 1984 a year before your book so they
+
+00:55:40.760 --> 00:55:46.980
+ were doing these sort of things i found this in the last year and got it yeah so they were available
+
+00:55:46.980 --> 00:55:51.600
+ i don't know if they i don't know i didn't really see like this in the stores much but the only
+
+00:55:51.600 --> 00:55:58.040
+ scientific book i saw in the stores was celestial basic that was really it so that book is interesting
+
+00:55:58.040 --> 00:56:04.600
+ I see, Tim, because it shows on the, can you show us the cover once more? Sure. Yeah. Like I see it
+
+00:56:04.600 --> 00:56:09.180
+ says the Commodore, the Apple and the TRS-80, which all used Microsoft basic, but the TI didn't
+
+00:56:09.180 --> 00:56:13.840
+ use Microsoft basic, right? It had some weird variant. That's right. Yeah. So I'm curious how
+
+00:56:13.840 --> 00:56:18.840
+ the book would have addressed. I mean, I'm getting into the weeds here properly, but you know, it's
+
+00:56:18.840 --> 00:56:25.120
+ fairly generic basic. What I looked, just looking at something, I'm noticing that it doesn't use
+
+00:56:25.120 --> 00:56:30.680
+ let like Sinclair Basic requires it just had you know variable equals such and such so I think the
+
+00:56:30.680 --> 00:56:37.320
+ idea was to be fairly generic I don't know enough about Timex TI Basic to know how far it was from
+
+00:56:37.320 --> 00:56:43.220
+ Microsoft how far off I've got a couple books on basic history I have to go look and see if it
+
+00:56:43.220 --> 00:56:51.360
+ talks about that but a lot of the American computers manufacturers did actually subcontract
+
+00:56:51.360 --> 00:56:56.700
+ with microsoft i mean apple their first version was the round and then went with microsoft for
+
+00:56:56.700 --> 00:57:02.340
+ their uh integer uh non their floating point basic so applesoft basic and microsoft basic
+
+00:57:02.340 --> 00:57:06.840
+ really wasn't very good compared to some of the others um that's why they went out of business
+
+00:57:06.840 --> 00:57:14.300
+ yeah if you look at like i think that one of the best ones early was bbc basic because it was
+
+00:57:14.300 --> 00:57:21.300
+ influenced by comal comal was basically basic in denmark but this we got to make this better
+
+00:57:21.300 --> 00:57:24.260
+ that actually made it to include structured programming.
+
+00:57:24.780 --> 00:57:26.640
+ And BBC Basic was influenced by that.
+
+00:57:27.000 --> 00:57:29.160
+ And Super Basic for the Kill was influenced by that.
+
+00:57:29.260 --> 00:57:32.320
+ But all the U.S. ones, even like the Amigas,
+
+00:57:32.920 --> 00:57:34.060
+ the Basic was all Microsoft
+
+00:57:34.060 --> 00:57:35.560
+ and just really wasn't very good.
+
+00:57:35.660 --> 00:57:37.240
+ And Quick Basic wasn't all that great.
+
+00:57:37.580 --> 00:57:39.560
+ And then it gets structured programming to much later.
+
+00:57:40.620 --> 00:57:43.540
+ So I see we have another guest.
+
+00:57:44.500 --> 00:57:47.200
+ I got to spotlight you, Richard,
+
+00:57:47.320 --> 00:57:49.240
+ because we're a dog-friendly place here.
+
+00:57:51.300 --> 00:57:52.580
+ Oh, my God, that's a beauty.
+
+00:57:54.240 --> 00:57:55.320
+ It's her playtime.
+
+00:57:55.820 --> 00:57:56.800
+ Yeah, yeah.
+
+00:57:58.040 --> 00:57:58.740
+ That's awesome.
+
+00:57:59.140 --> 00:58:09.960
+ So one of the things that you mentioned at the beginning was how the VAL function, you know, could do all this interpretation for you.
+
+00:58:11.080 --> 00:58:17.360
+ And, you know, you're correct about that being really unique with, you know, Sinclair Basic.
+
+00:58:18.220 --> 00:58:29.020
+ And Ian Logan did a really nice disassembly of the ZX81 ROM.
+
+00:58:29.860 --> 00:58:39.840
+ And if you read through that, it's really clear how the valve function just uses the built-in interpreter to run whatever you put into it.
+
+00:58:39.840 --> 00:58:47.560
+ And one of the things that facilitated was there was a program called ViewCalc.
+
+00:58:48.220 --> 00:58:52.160
+ which was a spreadsheet for the CX81.
+
+00:58:53.160 --> 00:58:58.240
+ And early spreadsheets for any of the computers
+
+00:58:58.240 --> 00:59:04.420
+ depended upon the functions that whoever wrote that spreadsheet
+
+00:59:04.420 --> 00:59:06.260
+ put into the spreadsheet itself,
+
+00:59:06.260 --> 00:59:11.760
+ not the functions that were available within the BASIC ROM
+
+00:59:11.760 --> 00:59:14.600
+ and with the Sinclair.
+
+00:59:15.340 --> 00:59:20.480
+ anything that was available to you as a you know as a function in Sinclair basic was available to
+
+00:59:20.480 --> 00:59:26.420
+ you in view calc you know just because it used that same expression uh evaluator to to do all
+
+00:59:26.420 --> 00:59:34.460
+ the hard work which is a really neat feature and I've seen it used in all kinds of creative ways
+
+00:59:34.460 --> 00:59:35.940
+ in programs.
+
+00:59:36.500 --> 00:59:37.140
+ For instance,
+
+00:59:40.020 --> 00:59:42.220
+ we've talked about how
+
+00:59:42.220 --> 00:59:44.460
+ a number requires
+
+00:59:44.460 --> 00:59:45.440
+ five bytes
+
+00:59:45.440 --> 00:59:48.200
+ of RAM
+
+00:59:48.200 --> 00:59:49.140
+ for storage.
+
+00:59:49.680 --> 00:59:51.820
+ And that's even in like a go-to statement.
+
+00:59:51.960 --> 00:59:54.280
+ So if you have a line that says
+
+00:59:54.280 --> 00:59:56.460
+ go to 2000,
+
+00:59:56.960 --> 00:59:58.280
+ that 2000 is stored
+
+00:59:58.280 --> 00:59:59.040
+ as five bytes
+
+00:59:59.040 --> 01:00:02.340
+ in RAM.
+
+01:00:02.760 --> 01:00:04.400
+ But if you use
+
+01:00:04.400 --> 01:00:14.580
+ val to evaluate a string that's 2000 it can actually you know use less uh ram than the number
+
+01:00:14.580 --> 01:00:21.080
+ and so that's what folks did was that they you know in order to save um you know save memory in
+
+01:00:21.080 --> 01:00:25.560
+ their programs to be full of all these val statements you know and if they wanted one
+
+01:00:25.560 --> 01:00:31.820
+ for instance you know it would be the val of pi divided by pi which was slow but it would get you
+
+01:00:31.820 --> 01:00:45.260
+ The reason of this is because on the basic program area, the basic lines are stored
+
+01:00:45.260 --> 01:00:50.820
+ first with the ASCII value, like you print.
+
+01:00:50.820 --> 01:01:00.720
+ And after that, you have a 0A is the token as a number, and then the five bytes in binary.
+
+01:01:01.820 --> 01:01:06.580
+ That is the format that the number is stored on the basic line.
+
+01:01:07.040 --> 01:01:13.080
+ And also, when you use the val, use only the token and the ASCII part, not the binary part.
+
+01:01:13.620 --> 01:01:13.780
+ Yeah.
+
+01:01:13.920 --> 01:01:15.180
+ You need to X the map.
+
+01:01:15.640 --> 01:01:19.500
+ Yeah, but of course, you gain many, many bytes in the memory.
+
+01:01:19.980 --> 01:01:20.200
+ Mm-hmm.
+
+01:01:20.780 --> 01:01:21.040
+ Mm-hmm.
+
+01:01:22.300 --> 01:01:22.780
+ Yeah.
+
+01:01:23.520 --> 01:01:29.280
+ So there's a lot of cool stuff about Sinclair Basic that's just not in other basics.
+
+01:01:30.540 --> 01:01:31.940
+ So you picked the right machine, Richard.
+
+01:01:34.900 --> 01:01:55.100
+ Richard, I think maybe my final question for you is, so after you wrote this book and you were done with it and you said you moved on to other machines, and obviously you talked also about where you worked later, do you feel like the process of writing this book helped you just in your employment later and just in your general use of math and things like that?
+
+01:02:00.180 --> 01:02:07.460
+ it may have i you know i um i just could say i uh i've always thought it's and i actually tell
+
+01:02:07.460 --> 01:02:14.180
+ people this i it's always uh good to have side projects because when you're at work a lot of
+
+01:02:14.180 --> 01:02:20.500
+ times um things aren't going quite right or your management is not being very good with you
+
+01:02:21.780 --> 01:02:26.900
+ there's always good to have a side project that gives you kind of strength and so that's what it
+
+01:02:26.900 --> 01:02:35.160
+ it did for me I I had a couple more other side projects always but this was one that and I guess
+
+01:02:35.160 --> 01:02:43.780
+ it is true that I I did use a lot of these in you know just knowing what to do with you know
+
+01:02:43.780 --> 01:02:50.460
+ what kind of calculations you can do and like I said I still do have routines that kind of are
+
+01:02:50.460 --> 01:02:57.580
+ based uh on some of this stuff that i do use uh you know today in what i do
+
+01:02:57.580 --> 01:03:05.080
+ i found when i was teaching you never understand anything quite so well as when you have to teach
+
+01:03:05.080 --> 01:03:11.700
+ someone and this book is as much tutorial as it is a tool which i find uh very useful
+
+01:03:11.700 --> 01:03:21.480
+ yeah yeah in that sense uh writing the book is is uh exercise you know in teaching yourself i guess
+
+01:03:21.480 --> 01:03:30.120
+ you know it's a good thing to do so you showed um a sinclair calculator and i am terribly curious
+
+01:03:30.120 --> 01:03:37.800
+ about you said it was a challenge to program um and so i'm i'm really really curious about that
+
+01:03:37.800 --> 01:03:46.120
+ about what was it like to program can you do you remember much about that yeah not too much i i
+
+01:03:46.120 --> 01:03:52.600
+ just remember just uh i must have spent hours with it uh um i was trying to calculate the error
+
+01:03:52.600 --> 01:03:57.400
+ function and things like that and just how many lines of code are necessary to do that
+
+01:03:57.960 --> 01:04:01.160
+ i really don't have a lot of recollection about doing that but
+
+01:04:01.160 --> 01:04:03.400
+ i do remember it was just a lot of fun to do that
+
+01:04:06.280 --> 01:04:12.360
+ i remember there was a book for the ti uh i think maybe the ti 59 it's really thick but about an
+
+01:04:12.360 --> 01:04:20.040
+ inch and a quarter thick on programming it and uh i i you know i i read it when i was 13 and
+
+01:04:20.040 --> 01:04:28.200
+ did not make a lot of sense to me right when ryan was over here uh yesterday he when he pulls out
+
+01:04:28.200 --> 01:04:34.200
+ his phone to use the calculator it's got a ti 59 that's what his calculator is and tim's got a
+
+01:04:34.200 --> 01:04:39.860
+ a calculator shot that's the exact one it's kind of hard to see it's the oh is that the one yep
+
+01:04:39.860 --> 01:04:46.640
+ were those for sale in the u.s uh no actually i knew somebody in the uk i bought something for
+
+01:04:46.640 --> 01:04:51.240
+ them to owe me some money so they sent me this and they also sent me the uh flat screen tv
+
+01:04:51.240 --> 01:04:58.220
+ oh look at that so i think this still works i've actually i don't have a battery in it now
+
+01:04:58.220 --> 01:05:01.640
+ but i think i put a battery in a while back and it actually did work
+
+01:05:01.640 --> 01:05:07.740
+ yeah no battery but it did work the keys are a little on the like you know they've been wiped
+
+01:05:07.740 --> 01:05:14.760
+ out from people touching it so is that nine volt is that what that uses yeah yeah nine volt
+
+01:05:14.760 --> 01:05:22.480
+ i hate to put it this way tim but from clive's early uh device reliability i'm surprised it still
+
+01:05:22.480 --> 01:05:29.780
+ works yes i do know that i that some of his stuff was even the zix that he wouldn't had reliability
+
+01:05:29.780 --> 01:05:31.740
+ issues but
+
+01:05:31.740 --> 01:05:36.080
+ oh I want that
+
+01:05:36.080 --> 01:05:38.020
+ I just got an AC port I want that
+
+01:05:38.020 --> 01:05:39.600
+ power on the top
+
+01:05:39.600 --> 01:05:41.080
+ but anyhow
+
+01:05:41.080 --> 01:05:44.020
+ so that's what it looks like that's how big it was
+
+01:05:44.020 --> 01:05:46.100
+ I'm assuming Richard that's
+
+01:05:46.100 --> 01:05:46.700
+ what you had
+
+01:05:46.700 --> 01:05:50.140
+ yeah I think it's yeah programmable
+
+01:05:50.140 --> 01:05:51.760
+ yeah
+
+01:05:51.760 --> 01:05:53.920
+ so it says
+
+01:05:53.920 --> 01:05:54.320
+ Cambridge
+
+01:05:54.320 --> 01:05:55.940
+ says Cambridge
+
+01:05:55.940 --> 01:05:59.760
+ programmable
+
+01:05:59.760 --> 01:06:01.800
+ it's hard to read because it kind of faded away
+
+01:06:01.800 --> 01:06:02.120
+ a bit
+
+01:06:02.120 --> 01:06:05.660
+ so I think there's still
+
+01:06:05.660 --> 01:06:07.840
+ a document out there on how to use it the user guide
+
+01:06:07.840 --> 01:06:08.720
+ oh boy
+
+01:06:08.720 --> 01:06:13.020
+ well Richard
+
+01:06:13.020 --> 01:06:15.340
+ that was so cool and
+
+01:06:15.340 --> 01:06:17.260
+ you know I did not expect
+
+01:06:17.260 --> 01:06:19.580
+ that you had an actual
+
+01:06:19.580 --> 01:06:21.440
+ user of your book
+
+01:06:21.440 --> 01:06:22.880
+ amongst us
+
+01:06:22.880 --> 01:06:27.780
+ that was really neat
+
+01:06:27.780 --> 01:06:29.240
+ to hear about and
+
+01:06:29.240 --> 01:06:36.360
+ you know adam adam and i are video art lovers so we're going to be exploring you know abusing
+
+01:06:36.360 --> 01:06:41.940
+ abusing your code in order to generate video art oh please do it part of the thing in the book is
+
+01:06:41.940 --> 01:06:50.240
+ you know please take it further or something cool very cool does anybody else have any questions for
+
+01:06:50.240 --> 01:06:56.380
+ for richard i'm curious is anyone else planning to take a look at the book
+
+01:06:56.380 --> 01:07:03.620
+ putting you on the spot here but everyone should say yes yeah right yeah i've been looking at it
+
+01:07:03.620 --> 01:07:08.840
+ i like i've been kind of trying to collect any sinclair books that are scientific based
+
+01:07:08.840 --> 01:07:13.280
+ there's a couple for the spectrum that are really difficult to find that's why i found
+
+01:07:13.280 --> 01:07:21.900
+ the numerical analysis book i also have science teaching for the zx81 a uk-based book of course
+
+01:07:21.900 --> 01:07:26.700
+ i've got the uh 1000 astronomy book so really there's a few out there but not many
+
+01:07:26.700 --> 01:07:32.060
+ so i'm surprised i didn't i'm surprised i didn't hear about that this particular one
+
+01:07:32.060 --> 01:07:37.800
+ so tim hold that one up again i'm curious to see the the bottom portion
+
+01:07:37.800 --> 01:07:44.460
+ does it see who the author is firth and sparks how is that book do you know have you read it
+
+01:07:44.460 --> 01:07:51.740
+ a lot of interfacing okay they spent some time talking about machine code there's one chapter
+
+01:07:51.740 --> 01:07:58.840
+ on um computation of mathematical modeling i think they aim it most for people that want to
+
+01:07:58.840 --> 01:08:06.400
+ use it with with uh digital analog type of you know instead of having a specialty hardware for
+
+01:08:06.400 --> 01:08:13.020
+ your science lab or maybe a compute you know teaching you can get a 1000 a little bit extra
+
+01:08:13.020 --> 01:08:17.200
+ hardware instead of spending a you know a thousand dollars you've got for a couple hundred the same
+
+01:08:17.200 --> 01:08:24.120
+ type of device because they do have a picture in her somewhere of uh like add converter uh in the
+
+01:08:24.120 --> 01:08:32.040
+ back is a number of programs like uh let's see our logic gate logic test a reaction timer some
+
+01:08:32.040 --> 01:08:37.980
+ stuff in assembly something that i've ran across the picture the other day where they show like
+
+01:08:37.980 --> 01:08:45.880
+ 80 a to d converter so maybe not anyhow so and i actually had to order this from the uk because
+
+01:08:45.880 --> 01:08:52.960
+ this is a british book but there's one gentleman who wrote a couple for the spectrum on science it
+
+01:08:52.960 --> 01:08:57.900
+ was uh i want to say one was on aeronautics or something or one was on something else
+
+01:08:57.900 --> 01:09:02.840
+ but the hard i can't even find even just they're mentioned but i can't find anything online about
+
+01:09:02.840 --> 01:09:08.800
+ them so they may not have been professionally published maybe you know minimally published
+
+01:09:08.800 --> 01:09:15.680
+ published so there is another book that i know about that's sort of in this realm
+
+01:09:15.680 --> 01:09:23.840
+ also i believe self-published by alan wallock maybe and maureen mikhail came out in 1983 it's
+
+01:09:23.840 --> 01:09:32.960
+ called uh sinclair cxd1 timex sinclair 1000 statistics 12 16k programs including multi-factor
+
+01:09:32.960 --> 01:09:41.280
+ analysis of variance, and then it goes into, I'm sorry? Sounds fun. Yeah, right, exactly, and it
+
+01:09:41.280 --> 01:09:49.120
+ includes things like independent groups t-test, correlated measures t-test. Don't know what that
+
+01:09:49.120 --> 01:09:55.520
+ is, wasn't covered in my intro statistics course. Yeah, you know, this brings up a question I have
+
+01:09:55.520 --> 01:10:01.760
+ for everyone, Richard included, so I don't think Richard knows about this, but probably other people
+
+01:10:01.760 --> 01:10:06.160
+ here do you know in in england there's the big spectrum scene and they make demonstrations of
+
+01:10:06.160 --> 01:10:10.880
+ how to use the graphics and they move the graphics around really quickly and it made me think when i
+
+01:10:10.880 --> 01:10:15.280
+ was looking at some of these plots which you know get plotted quite slowly that some of the demos
+
+01:10:15.280 --> 01:10:21.200
+ nowadays they move things around like in real time like that seem to be these plots so i'm guessing
+
+01:10:21.200 --> 01:10:26.720
+ they're pre pre-recorded or have the like everything in tables do you know what i'm talking
+
+01:10:26.720 --> 01:10:31.120
+ about these like demo scene demos that will show graphics moving around whizzing around the screen
+
+01:10:31.760 --> 01:10:33.100
+ Well, a lot are done in assembly.
+
+01:10:33.840 --> 01:10:34.800
+ Right, I understand that.
+
+01:10:34.800 --> 01:10:43.580
+ But still, they're so fast, and they're moving around graphics like, I wouldn't say like a modern computer, but quickly.
+
+01:10:44.500 --> 01:10:57.160
+ And it made me think of and comparing it to the plotting that was being done and wondering how far things have come in the tricks that people use to get the graphics moving around so quickly over the last 40 years.
+
+01:10:57.320 --> 01:11:00.820
+ Because people have been programming these systems for 40 years now, which is incredible.
+
+01:11:01.760 --> 01:11:03.420
+ There's some ZX81 demos out there.
+
+01:11:03.480 --> 01:11:05.580
+ They're quite nice, but I think they come with a source code.
+
+01:11:05.640 --> 01:11:07.900
+ You can get the source code to look and see how they do it.
+
+01:11:08.160 --> 01:11:08.320
+ Yeah.
+
+01:11:08.460 --> 01:11:10.460
+ Well, you do that and let us know in the next meeting.
+
+01:11:10.960 --> 01:11:12.280
+ You're the last in the question.
+
+01:11:13.420 --> 01:11:17.620
+ I'm just trying to help you learn how to feed you.
+
+01:11:17.740 --> 01:11:19.420
+ I don't want to, you know, give you the answer.
+
+01:11:20.420 --> 01:11:24.460
+ As my professor once said, a professor, the proof is trivial.
+
+01:11:26.460 --> 01:11:38.240
+ The thing is, Adam, if you don't have pre-canned graphics, if you want to go to the trouble of using scaled fixed point, you can speed a lot of that up quite a bit.
+
+01:11:38.460 --> 01:11:44.400
+ But that's something that I've never really gotten into because I just don't like trying to keep track of decimals.
+
+01:11:45.420 --> 01:11:47.040
+ What is scaled fixed point?
+
+01:11:48.980 --> 01:11:58.260
+ that's using integer arithmetic but assigning um say in a 16-bit number you can assign four bits
+
+01:11:58.260 --> 01:12:06.780
+ uh for your your uh uh decimal or for your um uh what am i thinking of fraction uh yeah well
+
+01:12:06.780 --> 01:12:12.320
+ maybe four or five for your fraction and then the remainder of it for you know everything to the
+
+01:12:12.320 --> 01:12:18.540
+ left of the decimal point and then if you keep track of all that stuff you can do all of the
+
+01:12:18.540 --> 01:12:25.580
+ computations using uh well in the case of the z80 not so much but uh using multiplicate the integer
+
+01:12:25.580 --> 01:12:34.780
+ multiplication and division we use that um we for a to d converter uh delta sigma so yeah the fixed
+
+01:12:34.780 --> 01:12:43.580
+ point is sometimes you don't even have a floating point um operations so you have to use integer
+
+01:12:43.580 --> 01:12:48.780
+ operations yeah so that's but you're right you keep track of where that decimal point is and
+
+01:12:48.780 --> 01:12:52.940
+ um when you do one operation i think you have to move it
+
+01:12:52.940 --> 01:13:05.900
+ you have to be much more careful it's not like just a times b is uh a times b shift shift uh
+
+01:13:05.900 --> 01:13:13.140
+ decimal point yeah the the apollo guidance computer did that uh for a lot of its computations
+
+01:13:13.140 --> 01:13:16.580
+ and takes a lot more patience than I have.
+
+01:13:18.800 --> 01:13:21.980
+ But I think it probably is much faster
+
+01:13:21.980 --> 01:13:27.580
+ being integer operations this time.
+
+01:13:29.160 --> 01:13:33.740
+ Richard, you mentioned that you worked on a SAR ADC.
+
+01:13:34.220 --> 01:13:36.280
+ I know what ADC stands for.
+
+01:13:36.920 --> 01:13:40.780
+ I believe the SAR is successive approximation.
+
+01:13:41.680 --> 01:13:42.780
+ What's the R stand for?
+
+01:13:43.140 --> 01:13:50.800
+ I mean, I could also use Google.
+
+01:13:51.800 --> 01:13:54.960
+ I think it's successive approximation register.
+
+01:13:55.360 --> 01:14:06.880
+ Register? Okay. All right. Interesting. I know there's a wide variety of analog to digital conversion methods.
+
+01:14:09.200 --> 01:14:13.720
+ if I recall correctly, that the SAR method is fast-ish?
+
+01:14:15.400 --> 01:14:20.960
+ Well, I mean, it's not as fast as a flash, of course,
+
+01:14:21.100 --> 01:14:23.940
+ but flash is much more hardware-intensive.
+
+01:14:25.880 --> 01:14:30.100
+ SAR generally, you know, divides things up into, like, you know,
+
+01:14:30.540 --> 01:14:34.700
+ it gradually reduces the conversion,
+
+01:14:34.700 --> 01:14:38.160
+ and then you get a final result after you figure out
+
+01:14:38.160 --> 01:14:47.320
+ where the uh the level is yeah the big problem with SAR if that if it's a problem is that the
+
+01:14:47.320 --> 01:14:52.620
+ greater the bit depth the more difficult it gets to to design which is why a lot of place
+
+01:14:52.620 --> 01:15:02.560
+ most of my stuff now uses delta sigma so yeah delta sigma is tends would be much slower in the
+
+01:15:02.560 --> 01:15:10.360
+ if it if it matters if you're just doing a like a near dc conversion and that makes a lot of sense
+
+01:15:10.360 --> 01:15:16.400
+ yeah most of my designs were dealing with conversions on the order of 50 to 100 kilo
+
+01:15:16.400 --> 01:15:19.860
+ samples per second i wasn't doing anything like software design radio so
+
+01:15:19.860 --> 01:15:26.800
+ i think the SAR uh it also can tend to go wrong because it's making decision
+
+01:15:26.800 --> 01:15:35.480
+ uh and if you have noise it may make the wrong decision so but in the application that we did
+
+01:15:35.480 --> 01:15:41.000
+ uh it was actually uh it actually worked quite well and there must mean it didn't have a lot
+
+01:15:41.000 --> 01:15:53.800
+ noise that would kind of ruin a conversion wow i you know it'll take me a while to to process all
+
+01:15:53.800 --> 01:16:00.840
+ us you know if we don't mind um like we have about 45 minutes left and i was wondering we have a
+
+01:16:00.840 --> 01:16:04.460
+ smaller group than we normally do because like i think it's father's day kind of expected that to
+
+01:16:04.460 --> 01:16:09.780
+ happen yeah um but i did uh wonder if there's anyone here who wanted to talk about anything
+
+01:16:09.780 --> 01:16:14.460
+ that's been posted to the group lately uh and some of the topics like david um you posted that
+
+01:16:14.460 --> 01:16:19.080
+ you had um you made a mailing list for like selling the items that you have that are extra
+
+01:16:19.080 --> 01:16:24.220
+ So you posted that since the last meeting that I don't know if anyone, if you want to
+
+01:16:24.220 --> 01:16:26.780
+ bring up anything about that, like, what else did I note here?
+
+01:16:27.880 --> 01:16:29.100
+ Well, Willie's not here.
+
+01:16:29.180 --> 01:16:30.600
+ So I guess I don't think, Willie, are you here?
+
+01:16:30.700 --> 01:16:31.180
+ You're not here, right?
+
+01:16:31.180 --> 01:16:31.560
+ Willie's not here.
+
+01:16:31.780 --> 01:16:31.920
+ Yeah.
+
+01:16:32.360 --> 01:16:35.760
+ So I guess I won't mention, but he, maybe I can ask you, David.
+
+01:16:36.180 --> 01:16:40.020
+ He asked about the time machine compiler, the basic for the 2068.
+
+01:16:40.020 --> 01:16:43.100
+ Does that compile the basic tokens for the 2068 too?
+
+01:16:43.740 --> 01:16:46.940
+ Or is it only for the syntax of the spectrum?
+
+01:16:48.640 --> 01:16:50.300
+ Oh, yeah, there's a version for the 2068.
+
+01:16:51.180 --> 01:16:51.400
+ Yeah.
+
+01:16:53.340 --> 01:16:55.540
+ Novasoft imported it and did it.
+
+01:16:55.740 --> 01:16:57.040
+ But unfortunately, I can't get it to work.
+
+01:16:58.020 --> 01:16:58.460
+ Oh, okay.
+
+01:16:59.100 --> 01:17:02.940
+ Well, Tim, which version are you using?
+
+01:17:05.000 --> 01:17:06.480
+ The Novasoft one.
+
+01:17:07.240 --> 01:17:08.400
+ But where did you get it?
+
+01:17:09.620 --> 01:17:10.540
+ Somewhere online.
+
+01:17:10.540 --> 01:17:20.400
+ okay so and the reason i ask is because um i just did that tape within the last week
+
+01:17:20.400 --> 01:17:27.620
+ oh okay or so and it's interesting with the nova soft it says time machine but you look
+
+01:17:27.620 --> 01:17:33.900
+ at the screen it's tim machine they let's tim machine yes i've always wanted for you tim
+
+01:17:33.900 --> 01:17:45.060
+ yes exactly um i think it's a version of the high soft basic um and so there was also the zip
+
+01:17:45.060 --> 01:17:54.780
+ compiler zip yep that was a uh version of uh let me second here simon goodwin did a compiler for
+
+01:17:54.780 --> 01:18:00.980
+ spectrum basic i can't remember the name of it that became the zip compiler i think at one point
+
+01:18:00.980 --> 01:18:05.980
+ had a copy of that but never really tried it uh okay i see the link i have to try that sometime
+
+01:18:05.980 --> 01:18:10.940
+ we'll also figure out how to save stuff in uh zxaurus properly so
+
+01:18:10.940 --> 01:18:21.400
+ you can't save the tape you actually yeah so i've had i've played with it a bit i've got to sit down
+
+01:18:21.400 --> 01:18:29.420
+ i've had some tough things i was trying to treat a .tap file or .tzx file to have more than one
+
+01:18:29.420 --> 01:18:35.220
+ program yeah and sometimes it works sometimes it wouldn't sometimes it'd save it and then i'd try
+
+01:18:35.220 --> 01:18:41.760
+ and load it and wouldn't and then i'll restart the emulator hey suddenly that tape has multiple files
+
+01:18:41.760 --> 01:18:48.340
+ so it could be a problem also with the emulator that's definitely the weirdest one to use if you
+
+01:18:48.340 --> 01:18:55.500
+ have a way to use fuse or something like that try to i can't get fuse to run as a 2068 so i've got
+
+01:18:55.500 --> 01:19:03.280
+ to dig into that also a bit more too well so tim uh did you try and i kind of worked through this
+
+01:19:03.280 --> 01:19:13.480
+ a little bit a week or two ago um you can effectively load two tape recorders in sysorix
+
+01:19:13.480 --> 01:19:20.580
+ there's like one input output input and output yeah i've actually pointed to the same tape file
+
+01:19:20.580 --> 01:19:26.400
+ that should work i think oh i think that that would create a conflict yeah i think that would
+
+01:19:26.400 --> 01:19:33.760
+ cause it to get upset but you want to load your program from one tape and then save it to the
+
+01:19:33.760 --> 01:19:37.880
+ same tape in order to save to a different tape i don't know it should be able to save to a different
+
+01:19:37.880 --> 01:19:42.420
+ tape so you have to have one source file and like that's going to be your input and one output file
+
+01:19:42.420 --> 01:19:47.460
+ which will be your output tape and they have to have different names we should you know what we
+
+01:19:47.460 --> 01:19:52.660
+ should do we should get caesar on here to explain it to us because he ain't got no manual
+
+01:19:52.660 --> 01:19:57.260
+ no no one needs a manual why would you ever need a manual
+
+01:19:57.260 --> 01:20:01.100
+ everyone i've talked to says god i wish i had a manual for this
+
+01:20:01.100 --> 01:20:10.620
+ oh i can also try uh warrievo that one that one's a good one to try also yeah then you're
+
+01:20:10.620 --> 01:20:15.580
+ going back to dos so yeah which runs fine in dos box i've never heard of dos before
+
+01:20:15.580 --> 01:20:25.460
+ actually there's a particular game video well board game slash computer game i play
+
+01:20:25.460 --> 01:20:32.360
+ runs fine in dos box so i'm happy with that and a little netbook that i have problems browsing the
+
+01:20:32.360 --> 01:20:37.480
+ web these days but everything emulation wise it just everything was whiz bang it's not as fast
+
+01:20:37.480 --> 01:20:44.540
+ as my desktop but it's fast enough yeah i actually use dos box for just one thing and i've back in
+
+01:20:44.540 --> 01:20:51.140
+ 1986 there was a version of uh risk the board game released for dos and if you play it now um
+
+01:20:51.140 --> 01:20:56.880
+ like you can have dos boss doc dos box run as fast as possible so when your turn is over even
+
+01:20:56.880 --> 01:20:59.940
+ if i have and i have friends will use dos and they don't know anything of what i'm talking about
+
+01:20:59.940 --> 01:21:05.440
+ but we'll play together in person and so when my turn is over all of a sudden the other computer
+
+01:21:05.440 --> 01:21:11.240
+ players have finished and back in 1986 it would take about 10 or 15 minutes for the computer
+
+01:21:11.240 --> 01:21:18.040
+ players to run but now it's instant so i also used it for uh there's a program called c robots
+
+01:21:18.040 --> 01:21:23.080
+ where you write little robots in c and then have them fight each other and you have to slow down
+
+01:21:23.080 --> 01:21:31.420
+ dos box otherwise it's done you know it runs too fast i even ported that to the ql um that reminds
+
+01:21:31.420 --> 01:21:39.760
+ me of what was that program called where you wrote you wrote programs that battled with each
+
+01:21:39.760 --> 01:21:47.260
+ other uh core wars thank you core wars yes yeah that was that was genius and people are still
+
+01:21:47.260 --> 01:21:56.580
+ doing that this was for us no core wars was a was an article in scientific american um you know it's
+
+01:21:56.580 --> 01:22:05.920
+ the description of a virtual uh system with a limited instruction set and it was a ring memory
+
+01:22:05.920 --> 01:22:11.100
+ right tim yeah it went it went around and around the language was called red code
+
+01:22:11.100 --> 01:22:16.940
+ two versions for the ql the one version not mine was much better
+
+01:22:16.940 --> 01:22:23.580
+ so yeah yeah core wars was fun little fun little system
+
+01:22:23.580 --> 01:22:29.680
+ another thing i thought we should bring up during this is um it was brought to our attention that
+
+01:22:29.680 --> 01:22:31.980
+ we're reaching like capacity for storage
+
+01:22:31.980 --> 01:22:33.360
+ on the groups.io
+
+01:22:33.360 --> 01:22:35.920
+ and I was trying to go through
+
+01:22:35.920 --> 01:22:37.780
+ that and delete some files and stuff
+
+01:22:37.780 --> 01:22:39.400
+ and I can't even delete my own files
+
+01:22:39.400 --> 01:22:41.820
+ when I'm logged in. Do you know what I'm
+
+01:22:41.820 --> 01:22:43.760
+ talking about? Yeah, exactly what you're talking about
+
+01:22:43.760 --> 01:22:45.740
+ because I did the exact same thing. I tried to go
+
+01:22:45.740 --> 01:22:47.540
+ and see if I could delete anything and
+
+01:22:47.540 --> 01:22:49.700
+ you know, I thought, uh-oh, I better go download
+
+01:22:49.700 --> 01:22:50.820
+ the things that have been mailed.
+
+01:22:52.840 --> 01:22:53.800
+ So what
+
+01:22:53.800 --> 01:22:55.480
+ is the deal? Do we have to be granted
+
+01:22:55.480 --> 01:22:57.700
+ like permissions or something
+
+01:22:57.700 --> 01:23:06.640
+ like that yeah it's another david that um is the um whatever you call it the manager the system
+
+01:23:06.640 --> 01:23:15.040
+ whatever um and maybe maybe he can do deletions i don't know i don't know but yeah we can i'm not
+
+01:23:15.040 --> 01:23:24.140
+ able to delete my own stuff yeah okay yeah um to answer your earlier question adam uh always full
+
+01:23:24.140 --> 01:23:34.940
+ questions always full of questions so i have that i i did set up a email list on my undertone
+
+01:23:34.940 --> 01:23:42.940
+ website and a few folks have signed up um if if and i'm gonna actually start putting stuff up
+
+01:23:43.900 --> 01:23:50.380
+ after this meeting um and if you have a you know if it's your heart's desire to own
+
+01:23:51.900 --> 01:24:02.700
+ what i would politely call old junk uh uh sign up so that i'm not i'm not spamming all over the
+
+01:24:02.700 --> 01:24:07.580
+ place i just want to spam the right people who want to want to have things in their hands when
+
+01:24:07.580 --> 01:24:21.660
+ you said all junk referring to the computers or us yes um well yes okay so yesterday i dug out
+
+01:24:21.900 --> 01:24:27.720
+ uh you know jim remember remember that jim march sent uh showed us a bunch of stuff he sent me a
+
+01:24:27.720 --> 01:24:32.840
+ bunch of stuff he sent uh steward a bunch of stuff one of the things that jim sent me was this
+
+01:24:32.840 --> 01:24:44.720
+ floppy disk system that um somebody in um in in the uk uh developed for the zx81 this little
+
+01:24:44.720 --> 01:24:50.540
+ circuit board about literally about six by six this is back in the day or now oh no this is back
+
+01:24:50.540 --> 01:25:03.340
+ of the day it's like 1981 i would say um and it uses a standard sugar sa400 disc and uh so this
+
+01:25:03.340 --> 01:25:09.520
+ came with um jim bought this thing and he sent some discs with it too it's clear that he used
+
+01:25:09.520 --> 01:25:18.960
+ it to do his you know write stuff and store it on a disc with his tx81 um it's a really weird
+
+01:25:18.960 --> 01:25:26.240
+ interface in the sense that it has an edge connector that is the mirror image of the
+
+01:25:27.040 --> 01:25:34.880
+ edge connector on the zx81 uh and you're supposed to use an edge connector to edge
+
+01:25:34.880 --> 01:25:39.280
+ connector mechanism according to the diagram to connect it but it came with a ribbon cable which
+
+01:25:40.000 --> 01:25:45.280
+ i think does the same thing um and i went and read the instructions and i followed the
+
+01:25:45.280 --> 01:25:53.280
+ instructions to the letter and all i get is a black screen when i turn on my uh my 81 so
+
+01:25:54.400 --> 01:26:00.080
+ i have spent as much time as i care to spend on trying to see if this thing is work if this thing
+
+01:26:00.080 --> 01:26:06.880
+ works and now i wish to put it in give somebody else the opportunity to enjoy it
+
+01:26:10.400 --> 01:26:18.720
+ um five and a quarter inch heavy like 10 pounds i mean you know it's it i can tell it has not just
+
+01:26:18.720 --> 01:26:24.240
+ one of those original full height five and a quarter inch heavy floppy disk drive but it has
+
+01:26:24.240 --> 01:26:32.800
+ a heavy linear uh power supply inside giant transformer you can just feel this is a boat
+
+01:26:32.800 --> 01:26:42.800
+ anchor in the making so that's going to go up and and so um it'll be available and as i said before
+
+01:26:43.520 --> 01:26:46.160
+ in our prior meeting i don't want to put this stuff on ebay because
+
+01:26:48.560 --> 01:26:54.640
+ i don't particularly care to deal with ebay um and i feel like um
+
+01:26:56.400 --> 01:26:59.600
+ i feel like it would be more likely to end up in the hands of a speculator
+
+01:26:59.600 --> 01:27:01.640
+ than on somebody who has a genuine interest
+
+01:27:01.640 --> 01:27:03.620
+ in playing with it.
+
+01:27:04.740 --> 01:27:07.780
+ Well, I would like to see someone here to get it
+
+01:27:07.780 --> 01:27:10.420
+ so they could see if they can put more time into it
+
+01:27:10.420 --> 01:27:10.920
+ and get it to work.
+
+01:27:11.020 --> 01:27:12.840
+ I don't know if Carl would be interested in that,
+
+01:27:13.060 --> 01:27:15.860
+ but that seems like it would be up his alley, Carl Myers.
+
+01:27:15.860 --> 01:27:17.660
+ Right, right, exactly.
+
+01:27:18.200 --> 01:27:19.540
+ Yes, somebody else.
+
+01:27:19.540 --> 01:27:20.800
+ Because he's local, so then I can see it.
+
+01:27:22.580 --> 01:27:24.380
+ You're here by a volunteer, Carl.
+
+01:27:25.140 --> 01:27:25.920
+ All in favor.
+
+01:27:29.600 --> 01:27:33.160
+ yeah poor carl he's gonna watch this and go what
+
+01:27:33.160 --> 01:27:44.220
+ um yeah so and then um i have extra books so you know if you want dusty old books
+
+01:27:44.220 --> 01:27:50.660
+ um i'm gonna have those none of them are particularly unusual i don't think
+
+01:27:50.660 --> 01:28:00.740
+ um um i'll tell you what i have that that i think that everybody deserves to have a copy of
+
+01:28:00.740 --> 01:28:07.780
+ and that is frogger for the zx81 and the reason that i think that everybody deserves to have a
+
+01:28:07.780 --> 01:28:13.840
+ copy of it is because i have 38 copies shrink-wrapped they didn't even get opened that's
+
+01:28:13.840 --> 01:28:23.640
+ who sent those to you uh those came from um um paul just fall uh that's not a very good version
+
+01:28:23.640 --> 01:28:29.960
+ of the game either actually but let's not let's not speak of of you know the shortcomings of
+
+01:28:29.960 --> 01:28:31.780
+ frogger running on the 81
+
+01:28:31.780 --> 01:28:40.300
+ let's just talk about instead your desire to own a shrink wrapped copy
+
+01:28:40.300 --> 01:28:45.740
+ yeah i'll open it up on air let the 81 air out
+
+01:28:45.740 --> 01:28:55.980
+ yeah yeah yeah well you know paul was a um paul and frank davis were um a company called
+
+01:28:55.980 --> 01:29:03.940
+ mechanical affinity and they sold all kinds of stuff and i think that they must have bought
+
+01:29:03.940 --> 01:29:08.720
+ you know some surplus from from timex at some point or one of the other vendors who
+
+01:29:08.720 --> 01:29:15.120
+ you know bought a bunch of stuff i was actually playing um just like two days ago playing a game
+
+01:29:15.120 --> 01:29:20.380
+ on the 81 under emulation called fortress of narzad narzad something like that something that
+
+01:29:20.380 --> 01:29:26.520
+ timex put out okay and and i was playing it because um there's a guy up in i think canada
+
+01:29:26.520 --> 01:29:33.320
+ who's uh taking it and putting it on to uh is it the aquarius the mattel aquarius okay i guess i'm
+
+01:29:33.320 --> 01:29:37.740
+ not supposed to say that out loud but um i hadn't actually played it on the 81 and i was i was like
+
+01:29:37.740 --> 01:29:42.900
+ well i guess if i'm going to play his version i should know what it's based on and so i was
+
+01:29:42.900 --> 01:29:46.440
+ playing it and i'm like this game is not it looks really good actually and it runs really fast so
+
+01:29:46.440 --> 01:29:49.920
+ it's obviously written in machine language and when you list it it's all just gobbledygook so
+
+01:29:49.920 --> 01:29:55.280
+ you know it's okay it's machine language but it's not a very fun game and it's um surprised that
+
+01:29:55.280 --> 01:30:02.340
+ someone wants to port it to another system is it um is it a graphic game like a where you have a
+
+01:30:02.340 --> 01:30:08.060
+ map and stuff no no it's it's um i'm sorry i thought maybe you would know what it was um
+
+01:30:08.060 --> 01:30:13.040
+ it's a um space you're you're like a ufo oh i know you're talking about yes there's a maddie
+
+01:30:13.040 --> 01:30:16.680
+ on the right side and he's like supposed to be an alien but you know it's 81 graphics so
+
+01:30:16.680 --> 01:30:22.780
+ it looks like i don't know what that is it's something something interesting um but it's like
+
+01:30:22.780 --> 01:30:28.320
+ all you do is move up and down and fire at it and i was i guess it's no i don't know it's not
+
+01:30:28.320 --> 01:30:33.000
+ very exciting to me but it's uh it's i don't really play 80 games on the 81 i play them on the
+
+01:30:33.000 --> 01:30:39.320
+ usually on the 2068 or spectrum with the spectrum emulator well so the reason i ask uh adam is
+
+01:30:39.320 --> 01:30:50.160
+ because uh fred mackbauer wrote um and i gotta think about where where he put it uh he wrote a
+
+01:30:50.160 --> 01:31:02.940
+ a game called dungeons of emir uh y-m-i-r and it looks like it looks like a roguelike
+
+01:31:02.940 --> 01:31:12.280
+ to me is that is that right tim kind of like something like that yeah it's a top view of uh
+
+01:31:12.280 --> 01:31:19.240
+ rooms sort of like um wolf 3d no i mean original wolfenstein castle wolfenstein
+
+01:31:19.240 --> 01:31:25.000
+ is it like temple of absai like that if anyone knows that one isn't that isn't that i haven't
+
+01:31:25.000 --> 01:31:30.340
+ seen that one in a long time so it might be like that oh yeah it's just a top down look where you
+
+01:31:30.340 --> 01:31:36.820
+ can see the walls uh if you're above the thing uh there was uh there was another video game that's
+
+01:31:36.820 --> 01:31:43.100
+ really popular i can't remember the name of it in the early 80s arcade game that was very similar
+
+01:31:43.100 --> 01:31:48.000
+ i want to say berserk but may not be it yeah berserk had like a wall is that you and it was
+
+01:31:48.000 --> 01:31:52.680
+ kind of like this weird view your guy was front but like berserk was the one that would sit and
+
+01:31:52.680 --> 01:31:58.760
+ if you was idle he would say help me so you'd sit like 10 minutes and then you're in the arcade all
+
+01:31:58.760 --> 01:32:02.820
+ by yourself there's a couple people and he goes help me oh i don't know i don't know they would
+
+01:32:02.820 --> 01:32:07.600
+ say fight like a robot and things like that chicken fight like a robot oh yeah i'm not
+
+01:32:07.600 --> 01:32:13.000
+ familiar with that so look at i mean this is from the ad right and i've run it in the uh in an
+
+01:32:13.000 --> 01:32:19.800
+ emulator um it does high res yeah yeah it does high res it's really really quite impressive
+
+01:32:19.800 --> 01:32:27.700
+ knockboard did a lot of high res and you can design your own mazes oh that's neat yeah yeah
+
+01:32:27.700 --> 01:32:34.240
+ i mean it's it's and it's not just that it's high res but it's also got a lot of a lot of features
+
+01:32:34.240 --> 01:32:41.260
+ in terms of you know you can have spells you can have uh you know shields and healing potions and
+
+01:32:41.260 --> 01:32:48.060
+ etc and this is archived like i could download it or not yeah right there oh okay yeah and it looks
+
+01:32:48.060 --> 01:32:53.640
+ cool running on a on an 81 so i guess it obviously has to require 16k there might still be his
+
+01:32:53.640 --> 01:32:59.000
+ website someone to think archives his website some time back with all of his programs i think so
+
+01:32:59.000 --> 01:33:06.680
+ yeah oh it was written in 1986 it said huh yeah he was he was active really late um relative you
+
+01:33:06.680 --> 01:33:12.480
+ know he was a lot of work on the 1500 that was like his primary machine to the 16k built in
+
+01:33:12.480 --> 01:33:17.800
+ yeah uh 10 years ago so he passed away maybe a little bit more i think it was more than that but
+
+01:33:17.800 --> 01:33:28.300
+ yeah yeah yeah he was so he was um syncware news he started that that was his thing um wrote a lot
+
+01:33:28.300 --> 01:33:34.720
+ of write a lot of cool software um he remind me what syncware news is i think we've talked about
+
+01:33:34.720 --> 01:33:43.460
+ it but so it was a magazine that tended to be more uh technical um in terms of the stuff that
+
+01:33:43.460 --> 01:33:53.420
+ it published um there was a lot of of hardware articles that were written by uh john oliger
+
+01:33:53.420 --> 01:34:03.520
+ or oliger or eliger or any of those variations that we don't know um and then uh one of the big
+
+01:34:03.520 --> 01:34:12.520
+ was that 9918, attaching the TI-9918 to the back of the 81.
+
+01:34:12.520 --> 01:34:17.520
+ John did the hardware, and Fred did the software,
+
+01:34:17.520 --> 01:34:24.520
+ the edits to the ZX81 ROM and stuff to make it happen.
+
+01:34:24.520 --> 01:34:28.520
+ Richard, did you ever have any of your hardware upgraded?
+
+01:34:28.520 --> 01:34:32.520
+ Did you ever do any upgrades besides extra RAM?
+
+01:34:32.520 --> 01:34:34.320
+ Because there was so much weird stuff out there.
+
+01:34:35.220 --> 01:34:37.200
+ No, I really did not do anything.
+
+01:34:40.340 --> 01:34:42.900
+ And did you get rid of your 81 as soon as you got a DOS machine?
+
+01:34:43.040 --> 01:34:44.620
+ Or did you hold on to any of that stuff?
+
+01:34:45.920 --> 01:34:47.700
+ What are you laughing for?
+
+01:34:48.520 --> 01:34:50.400
+ No, I don't tend to throw stuff away.
+
+01:34:50.560 --> 01:34:54.260
+ Except I did throw a massive amount when I moved overseas.
+
+01:34:54.420 --> 01:34:55.980
+ So I had to get rid of a whole bunch of stuff.
+
+01:34:56.060 --> 01:34:57.720
+ I probably did get rid of the ZX81.
+
+01:34:59.720 --> 01:35:01.480
+ The smallest machine you got rid of.
+
+01:35:01.480 --> 01:35:01.920
+ Right.
+
+01:35:02.520 --> 01:35:08.020
+ well the calculator was smaller oh that's true yeah i'm trying to think of what happened to that
+
+01:35:08.020 --> 01:35:14.740
+ i think it broke so i just had to get you know get rid of it it's probably tim has it now
+
+01:35:14.740 --> 01:35:19.400
+ mine came from the uk
+
+01:35:19.400 --> 01:35:26.020
+ so let's see some of the other things i wrote down here um we talked about the tv pal but
+
+01:35:26.020 --> 01:35:31.220
+ carl's not here so i guess we won't bring that up um i guess michael michael's not on is he no
+
+01:35:31.220 --> 01:35:36.700
+ no but he did the serial port and he got the boards for it yeah i would love to hear from
+
+01:35:36.700 --> 01:35:43.480
+ him about that yeah and um yeah i guess that's basically what i wrote down so okay yeah that so
+
+01:35:43.480 --> 01:35:50.660
+ that was interesting um that he there's there's a couple chips that you know contemporary with
+
+01:35:50.660 --> 01:35:59.580
+ with the computers that you could choose to do serial with and he used the motorola 6850 which
+
+01:35:59.580 --> 01:36:07.840
+ was you know i mean in theory you can use it with any cpu because you know all you got to do is
+
+01:36:07.840 --> 01:36:16.680
+ accommodate for whatever it needs um and really the the biggest weirdness usually tended to be
+
+01:36:16.680 --> 01:36:24.860
+ how you generate the clock for these things um and so he used the 6850 uh
+
+01:36:24.860 --> 01:36:47.180
+ The Tasman parallel printer interfaces used an equivalent Motorola chip that did parallel out to give you a Centronix printer connector from your Spectrum or Timex.
+
+01:36:47.900 --> 01:37:03.920
+ The Timex modem used the Intel version, which was the 8251, I think, and they put it on a couple different ports than the ones that Mike chose.
+
+01:37:03.920 --> 01:37:18.280
+ And because those things were so plentiful at a certain point in time, you could buy a bare board of the modem.
+
+01:37:18.400 --> 01:37:20.420
+ There was a glut of them.
+
+01:37:21.260 --> 01:37:27.460
+ Some folks designed a serial board using that chip from that.
+
+01:37:27.460 --> 01:37:34.180
+ or or you know there was also plans to turn just uh the modem itself into a serial
+
+01:37:34.820 --> 01:37:42.020
+ uh connector so yeah as i was intrigued that he selected that that motorola chip it must
+
+01:37:42.020 --> 01:37:48.660
+ be one he's familiar with more so than the intel um because my inclination would be just you know
+
+01:37:48.660 --> 01:37:55.540
+ build the intel put it on the same ports that that timex used so that existing software existing
+
+01:37:55.540 --> 01:38:00.760
+ terminal software would work with it you know that well i don't he's the one to ask but maybe
+
+01:38:00.760 --> 01:38:06.700
+ other people here can will know um so what is in his his end goal he's going to have a serial port
+
+01:38:06.700 --> 01:38:12.080
+ yeah what is he going to do with it i mean i think i asked him that and i don't think i got a clear
+
+01:38:12.080 --> 01:38:20.200
+ answer okay okay just wondering well the answer that i got was that he had built it a long time
+
+01:38:20.200 --> 01:38:26.420
+ ago uh and that he was sort of you know interested in recreating it i see because i like the only
+
+01:38:26.420 --> 01:38:32.500
+ time i've really ever used true serial ports on any of my 8-bit computers was uh in the 90s and
+
+01:38:32.500 --> 01:38:38.900
+ um i would i had an atari 850 which was like it would plug into the serial port well the atari
+
+01:38:38.900 --> 01:38:43.500
+ serial port and give you parallel port and a few serial ports and i would use a no modem cable with
+
+01:38:43.500 --> 01:38:49.140
+ my um pc and that was when i was first getting back into the 8-bit computers and i would um use
+
+01:38:49.140 --> 01:38:54.840
+ a modem on both sides and use xmodem to transfer files i was downloading off the internet in 1997
+
+01:38:54.840 --> 01:38:59.640
+ so like there were some ftp sites that i found that had like software i was like oh my gosh
+
+01:38:59.640 --> 01:39:06.740
+ there must be 100 floppies here it's incredible and so i was transferring some of them over
+
+01:39:06.740 --> 01:39:10.840
+ and trying them out and you know it was just i could do it at a fast speed because i wasn't
+
+01:39:10.840 --> 01:39:16.760
+ using an actual modem i think i still wasn't that fast because i think that 9600 baud was as fast
+
+01:39:16.760 --> 01:39:21.060
+ the serial port could go on the atari without getting like additional hardware but it was fast
+
+01:39:21.060 --> 01:39:24.580
+ enough and that was so i was wondering if he was going to do something like that not that you need
+
+01:39:24.580 --> 01:39:29.640
+ to do that anymore you know yeah back in the day it was mostly modems and printers that people use
+
+01:39:29.640 --> 01:39:36.720
+ the serial port for right yeah some transfer cables uh but mostly modem and uh printers yeah
+
+01:39:36.720 --> 01:39:44.120
+ yeah i remember about a year and a half ago sorry go ahead jeff oh i was going to say about a year
+
+01:39:44.120 --> 01:39:51.120
+ and a half ago i i hooked up a usb serial port to my 2068 and was using it to transfer files between
+
+01:39:51.120 --> 01:40:02.560
+ my pc and uh my 2068 so so what did you use what's that mike what did you use uh in to
+
+01:40:02.560 --> 01:40:13.340
+ do you use one of those those um you know ft 232 chips yeah okay okay but those are those are
+
+01:40:13.340 --> 01:40:22.580
+ uh usb to ttl serial and then what were you using were you just bit banging it no i uh i dropped a
+
+01:40:22.580 --> 01:40:29.400
+ you are in my fpga so oh oh okay then it was it was operating at like three megabauds so you can
+
+01:40:29.400 --> 01:40:35.720
+ you can save and load programs pretty quickly i have to ask what the hell does three megabaud
+
+01:40:35.720 --> 01:40:42.920
+ mean three megabits per second oh okay for the for those of us who are uh pedantic about these
+
+01:40:42.920 --> 01:40:50.920
+ things baud are signals per second and in the old teletype days stop bits were longer than data bits
+
+01:40:50.920 --> 01:41:00.700
+ so instead of having to just figure out what it all is just said baud yeah yeah and divide by eight
+
+01:41:00.700 --> 01:41:09.780
+ to get the actual you know bytes or five if you're using baudo code yeah right or and and
+
+01:41:09.780 --> 01:41:18.760
+ and stick was uh what six the the ibm one started out as six and then they then they moved it to
+
+01:41:18.760 --> 01:41:26.560
+ eight okay okay but you know what adam um to your point i never have a point what are you talking
+
+01:41:26.560 --> 01:41:32.000
+ about no you have a point and that is you know what did you use these things for uh and um
+
+01:41:32.000 --> 01:41:39.500
+ i didn't have one for my uh for my sinclair but i i did for a variety of computers have
+
+01:41:39.500 --> 01:41:47.420
+ you know a 300 baud modem some of which used a hand cradle oh really you had one acoustic
+
+01:41:47.420 --> 01:41:51.100
+ coupler you had to have the the original at&t telephone right that's not the only one that
+
+01:41:51.100 --> 01:41:55.840
+ worked with that well you you say it like it's a surprising thing everybody had i know i had a
+
+01:41:55.840 --> 01:42:00.420
+ bell phone back then yeah yeah what is it an acoustic coupler right or something like that
+
+01:42:00.420 --> 01:42:07.240
+ yeah an acoustic coupler yeah i used the acoustic coupler on my ql with a princess handset which
+
+01:42:07.240 --> 01:42:15.460
+ should not fit so it'd be real quiet when i was doing data transfers uh-huh remember the princess
+
+01:42:15.460 --> 01:42:21.640
+ is the one that you pick up and you can do that inside so it did not fit the couple properly but
+
+01:42:21.640 --> 01:42:30.320
+ it worked yeah just don't sneeze you're right or your bar your dog bark or yes yes or somebody
+
+01:42:30.320 --> 01:42:32.200
+ They'll work for someone to pick up the line.
+
+01:42:32.460 --> 01:42:33.280
+ What's all that noise?
+
+01:42:34.780 --> 01:42:35.980
+ I'm using the phone.
+
+01:42:36.680 --> 01:42:36.880
+ Yeah.
+
+01:42:37.700 --> 01:42:38.920
+ It was a good way to get dropped.
+
+01:42:40.440 --> 01:42:51.660
+ I think I mentioned this on the board, but back in the 80s, I had a 300-baud modem for my Commodore 64, which I was never allowed to hook up because my father, my stepfather, thought it would break the telephone line.
+
+01:42:52.340 --> 01:42:54.180
+ And I was like, I can use it.
+
+01:42:54.200 --> 01:42:55.700
+ And he's like, no, it'll break the line.
+
+01:42:56.000 --> 01:42:56.660
+ You can't use it.
+
+01:42:56.740 --> 01:42:57.840
+ So I had a modem.
+
+01:42:58.080 --> 01:42:58.620
+ He was right.
+
+01:42:58.620 --> 01:43:02.400
+ as far as you know bell was concerned it was going to break the line
+
+01:43:02.400 --> 01:43:09.040
+ yeah a friend of mine he first got his modem and did the thing that most people i knew about
+
+01:43:09.040 --> 01:43:14.980
+ their first modem was oh all these bbs's and then his dad a month ago gee doug why did that
+
+01:43:14.980 --> 01:43:23.680
+ such a huge phone bill oh oh there's like okay the next month he was real low on his modem usage
+
+01:43:23.680 --> 01:43:27.720
+ for the first month though yeah until the phone bill came in
+
+01:43:27.720 --> 01:43:43.120
+ but you know uh now you could take uh take your pick of us art and hook it up to you know the the
+
+01:43:43.120 --> 01:43:49.900
+ 2068 and take that thing that that jeff was talking about the ttl to usb device and you
+
+01:43:49.900 --> 01:43:58.180
+ could tell net from your 2068 to any of the eight bbss that are available on tell net
+
+01:43:58.180 --> 01:44:05.700
+ if there's anyone here who actually ends up doing that like with this new like i would like to see
+
+01:44:05.700 --> 01:44:11.920
+ a video of that because i know that like you said there are some that you can tell net to and um i
+
+01:44:11.920 --> 01:44:16.120
+ uh i would like to see an old computer do that like someone using a timex computer i'm sure
+
+01:44:16.120 --> 01:44:21.860
+ there's other people doing it and in the 90s i got a 56k like cartridge that let me use my 56k
+
+01:44:21.860 --> 01:44:27.200
+ modem with a slip account on my commodore 64 the cartridge and was there a point to doing that i
+
+01:44:27.200 --> 01:44:31.700
+ could use links to surf the internet no there's no point to that but it was kind of fun yeah
+
+01:44:31.700 --> 01:44:43.400
+ well um one of the things that i archived within the past week or so was um z term 64
+
+01:44:43.400 --> 01:44:53.900
+ which is a 64 column version i think of mterm and it works with you know requires the os64
+
+01:44:53.900 --> 01:45:04.220
+ cartridge so you know building a little serial port based on the um based on the modem wouldn't
+
+01:45:04.220 --> 01:45:11.360
+ be too difficult and then i've got i've got about five of the things that jeff was talking about you
+
+01:45:11.360 --> 01:45:16.780
+ you somehow acquire these if you buy two arduinos you know they send you three programming cables
+
+01:45:16.780 --> 01:45:27.080
+ with it yeah yeah level 29 i don't know if you guys have ever heard of it but level 29 is probably
+
+01:45:27.080 --> 01:45:31.020
+ the best known yeah you posted a link to that and i did log in because you can log in just through
+
+01:45:31.020 --> 01:45:37.060
+ their website yeah yeah yeah write it out and i wanted to leave a um message in their bulletin
+
+01:45:37.060 --> 01:45:41.400
+ board section but i had to create an account and i'm like i'm never going to actually log in into
+
+01:45:41.400 --> 01:45:47.480
+ this thing again so i didn't create an account so that's quitter talking adam so we have like
+
+01:45:47.480 --> 01:45:52.940
+ about 10 minutes left or so um maybe uh what do we do we have any uh special guests coming up uh
+
+01:45:52.940 --> 01:45:59.560
+ next time or does anyone we should try to look for or anything like that well so um i tried all
+
+01:45:59.560 --> 01:46:06.200
+ of john oliger's phone numbers and all of them are not working according to the internets um
+
+01:46:06.200 --> 01:46:13.400
+ um however i have been able to get a hold of jeff street and jeff street was a programmer that worked
+
+01:46:13.400 --> 01:46:23.240
+ for um zebra systems he's the person that wrote os64 the 64 column cartridge for the for the
+
+01:46:23.240 --> 01:46:37.960
+ 2068. So I need to re-ping Jeff to see if he's available. I am tempted to see if we
+
+01:46:37.960 --> 01:46:50.360
+ can get Caesar, the person who wrote Zsorex, to come join us. Because he did post a comment
+
+01:46:50.360 --> 01:46:55.360
+ on one of our videos where we had used his emulator
+
+01:46:55.760 --> 01:46:56.600
+ for the first day.
+
+01:46:56.600 --> 01:46:58.040
+ - What did he really, what did he say?
+
+01:46:58.040 --> 01:47:00.780
+ - Oh, just that he liked our choice of emulator.
+
+01:47:03.340 --> 01:47:04.720
+ - David?
+
+01:47:04.720 --> 01:47:06.740
+ - Yeah, yeah, go ahead Gustavo.
+
+01:47:06.740 --> 01:47:11.040
+ - Hi, can you ask these people for Zebra
+
+01:47:11.040 --> 01:47:14.120
+ if they work with the operating system
+
+01:47:14.120 --> 01:47:17.760
+ to adapt the Timex FDD interface
+
+01:47:17.760 --> 01:47:20.700
+ for the Timex version, the Silver,
+
+01:47:22.220 --> 01:47:27.220
+ because they have used one variable internal,
+
+01:47:27.520 --> 01:47:29.820
+ such as different with the Spectrum version.
+
+01:47:31.500 --> 01:47:33.740
+ - I wonder, I have no idea, but you know.
+
+01:47:33.740 --> 01:47:34.740
+ - I don't follow that question.
+
+01:47:34.740 --> 01:47:37.020
+ What do you mean, Gustavo?
+
+01:47:37.020 --> 01:47:39.020
+ - Yes, the version of the Silver
+
+01:47:39.020 --> 01:47:43.140
+ just not only translate the address of the ROM,
+
+01:47:43.140 --> 01:47:45.340
+ use a different variable internal.
+
+01:47:46.180 --> 01:47:48.400
+ I don't know why, but it's different.
+
+01:47:48.400 --> 01:47:51.060
+ The silver FDD3 version for Timex
+
+01:47:51.060 --> 01:47:52.760
+ to the FDD3 version for .
+
+01:47:52.760 --> 01:47:53.600
+ - Oh, I see.
+
+01:47:53.600 --> 01:47:54.600
+ You're talking about the disk drive.
+
+01:47:54.600 --> 01:47:55.440
+ - Yeah.
+
+01:47:55.440 --> 01:47:56.600
+ - I see, okay.
+
+01:47:56.600 --> 01:47:59.400
+ - Yes, the reason is because I have the system
+
+01:47:59.400 --> 01:48:02.340
+ since '86, '87, since the beginning.
+
+01:48:03.540 --> 01:48:05.900
+ I have all the peripheral for Timex
+
+01:48:05.900 --> 01:48:08.260
+ include the joysticks in my home.
+
+01:48:09.160 --> 01:48:11.800
+ That's why I have the book.
+
+01:48:11.800 --> 01:48:14.060
+ I have contact worldwide.
+
+01:48:14.060 --> 01:48:18.900
+ and thus I wrote the book for mathematics
+
+01:48:18.900 --> 01:48:21.140
+ and also for the high school.
+
+01:48:21.140 --> 01:48:24.420
+ It was very, very great support for use the computer
+
+01:48:24.420 --> 01:48:27.500
+ because in Argentina is the new,
+
+01:48:27.500 --> 01:48:31.060
+ the new that you say computer as a home.
+
+01:48:31.060 --> 01:48:35.520
+ Normally use computer for work, but not for home,
+
+01:48:36.580 --> 01:48:39.480
+ especially in the student area, okay?
+
+01:48:41.220 --> 01:48:46.220
+ But in this case, that's why I ask if it was involved
+
+01:48:48.020 --> 01:48:52.220
+ on the development of the ADAPT, the system,
+
+01:48:52.220 --> 01:48:54.160
+ the FDD system to the Timex.
+
+01:48:54.160 --> 01:48:56.800
+ I don't know why use this different variable.
+
+01:48:58.640 --> 01:49:03.640
+ I never see any reference of that in any document or whatever.
+
+01:49:04.560 --> 01:49:08.800
+ I don't know, it's because all the people use FDD3
+
+01:49:08.800 --> 01:49:13.800
+ or FDD 3000 for Xpectrum or for another platform.
+
+01:49:14.100 --> 01:49:19.040
+ That's why never does not see these differences.
+
+01:49:20.000 --> 01:49:22.360
+ - Well, for one thing, it's like super, super rare,
+
+01:49:22.360 --> 01:49:23.360
+ that hardware, so.
+
+01:49:23.360 --> 01:49:25.080
+ - Yeah. - Yeah.
+
+01:49:25.080 --> 01:49:27.520
+ - For US, yes, but not for Europe.
+
+01:49:28.580 --> 01:49:30.180
+ - Well, in there, I think it was rare, I think.
+
+01:49:30.180 --> 01:49:35.120
+ - Well, so actually the Portuguese 2068
+
+01:49:37.880 --> 01:49:48.760
+ the floppy disk systems were one way that timex sort of recouped their losses a little bit um when
+
+01:49:50.760 --> 01:49:59.240
+ when sinclair sold when when clive sold sinclair to amstrad amstrad thought they were getting
+
+01:49:59.240 --> 01:50:05.160
+ all of these rights to you know sinclair everywhere and as it turns out they did not
+
+01:50:05.160 --> 01:50:13.880
+ and one of the places was poland and so um a deal was worked out to supply
+
+01:50:15.960 --> 01:50:24.360
+ the 2068 like hundreds of thousands of 2068s and a smaller number of the fdd
+
+01:50:25.240 --> 01:50:35.240
+ 3 000 systems to uh to poland and so there's just a huge quantity of these things in the deal was
+
+01:50:35.240 --> 01:50:39.240
+ worked out and it followed through or it was followed through yes they made a wow they made
+
+01:50:39.240 --> 01:50:42.760
+ actually made some money on it right well i don't know how much money they made but they certainly
+
+01:50:42.760 --> 01:50:49.880
+ recruited you know a little bit of the loss um and this is the american timex or timex portugal
+
+01:50:49.880 --> 01:50:56.040
+ that part is not clear to me i mean i think ultimately the american timex um you know
+
+01:50:57.800 --> 01:51:05.480
+ corporate you know got got the money right it's all time had a museum about timex portugal or
+
+01:51:05.480 --> 01:51:10.280
+ something like that who might know some of that right exactly and and and you know what i'm sorry
+
+01:51:10.280 --> 01:51:20.280
+ that's a good point um uh joao and i did another uh session of our timex connection and i'll i'll
+
+01:51:20.280 --> 01:51:26.440
+ post i'll send that to the to the list and stuff um it's still about the 1500 because as it turns
+
+01:51:26.440 --> 01:51:32.280
+ out there is just so much interesting material about the 1500 and i'll give you a little spoiler
+
+01:51:32.280 --> 01:51:42.680
+ here when timex the folks in middlebury were thinking about designing the 1500 their initial
+
+01:51:42.680 --> 01:51:51.300
+ thoughts were along the lines of we're going to repaint the 1000 box we're going to put 16k of ram
+
+01:51:51.300 --> 01:51:56.700
+ we're just going to bump out the circuit board and put the 16k ram basically under the keyboard
+
+01:51:56.700 --> 01:52:07.500
+ um you know and we'll fix some other stuff and the idea to use the spectrum case and the spectrum
+
+01:52:07.500 --> 01:52:14.860
+ keyboard came from portugal as we went we you know uh joao pulled up these memos and there's
+
+01:52:14.860 --> 01:52:19.740
+ this really cool memo from um um i can't remember the name of the person but there's a really cool
+
+01:52:19.740 --> 01:52:26.460
+ memo from one of the folks uh talking about how they have received this unit from portugal
+
+01:52:26.700 --> 01:52:31.080
+ and you know it has this alternative keyboard and it's got this other stuff going on going on
+
+01:52:31.080 --> 01:52:39.580
+ except it doesn't solve the tape loading problem um and it was just fascinating to see you know
+
+01:52:39.580 --> 01:52:47.780
+ you can read in the memo the shift from you know we're just going to reskin this thing to
+
+01:52:47.780 --> 01:52:54.020
+ we're going to make this actually a physically different box it's very cool very cool stuff
+
+01:52:55.540 --> 01:53:02.620
+ Okay, but I don't know if Timex created or factory the Spectrum 2.
+
+01:53:02.940 --> 01:53:03.740
+ Do you know that?
+
+01:53:03.840 --> 01:53:10.160
+ Because I never see any product of Timex with the new case, not with the rubber keyboard.
+
+01:53:11.760 --> 01:53:16.960
+ Remember the next Sinclair machine, the Spectrum 2?
+
+01:53:17.560 --> 01:53:23.140
+ No, the two came out after Timex and Spectrum weren't working together anymore.
+
+01:53:23.880 --> 01:53:26.960
+ But not know what's manufactured by Timex.
+
+01:53:27.400 --> 01:53:30.960
+ What is the factory of the Spectrum 2 or 120A?
+
+01:53:31.440 --> 01:53:31.720
+ Don't know.
+
+01:53:32.120 --> 01:53:33.700
+ Somebody else in Vestronica, maybe?
+
+01:53:35.000 --> 01:53:36.140
+ So that's only in Spain?
+
+01:53:36.740 --> 01:53:37.960
+ I don't know.
+
+01:53:38.420 --> 01:53:43.640
+ I mean, frankly, my interest in Sinclair's operations with the Spectrum
+
+01:53:43.640 --> 01:53:46.760
+ drops off dramatically after 1982.
+
+01:53:49.760 --> 01:53:50.320
+ Okay.
+
+01:53:51.640 --> 01:54:03.440
+ Yes, it's strange because Timex only created a single version of the ROM and the operating system, never patched the OS, and never used a different version.
+
+01:54:03.440 --> 01:54:16.200
+ It's very strange that in Portugal does not ship the new Timex computer in Nepal or to Poland with a patch or ROM patched.
+
+01:54:17.680 --> 01:54:20.200
+ I think they were trying to do it on the cheap, you know, like.
+
+01:54:20.420 --> 01:54:20.580
+ Yeah.
+
+01:54:20.980 --> 01:54:24.540
+ i was going to say if it ain't broke don't fix it but i guess it was kind of broke but they still
+
+01:54:24.540 --> 01:54:30.780
+ didn't fix it so well i suspect that eventually we will get there but there's just the vein of
+
+01:54:30.780 --> 01:54:35.420
+ of stuff about the 1500 is pretty rich and we're so we're going down that and then i think we'll
+
+01:54:35.420 --> 01:54:40.300
+ start going down the 2068 path yeah maybe you can post the link to that in the show notes not
+
+01:54:40.300 --> 01:54:43.780
+ the show notes yeah show notes this is not a podcast but you know what i mean yeah
+
+01:54:43.780 --> 01:54:53.020
+ in the notes underneath the yes absolutely yes yeah okay thank you yeah yeah so is there anything
+
+01:54:53.020 --> 01:54:58.380
+ else uh anyone wanted to bring up we've got three four more minutes left here um we've got uh
+
+01:54:58.380 --> 01:55:03.180
+ obviously we don't have as many people as normal but uh if anyone wants to get into something before
+
+01:55:03.180 --> 01:55:10.340
+ we uh log off here now's a couple quick things um thank you richard for um yeah presenting that
+
+01:55:10.340 --> 01:55:14.280
+ especially with powerpoint and everything and then uh even though david put you on the spot
+
+01:55:14.280 --> 01:55:21.000
+ what does that three-letter uh acronym mean but um but yeah thank you for that and then um adam i
+
+01:55:21.000 --> 01:55:25.520
+ do like when i first saw the frogger for the zx81 i was blown away i thought it was the greatest
+
+01:55:25.520 --> 01:55:32.080
+ thing ever oh really i thought i saw it 40 years ago i guess oh it blew me away i thought this is
+
+01:55:32.080 --> 01:55:38.420
+ great all my friends okay my friend came over inside i thought this is great um so anyway but
+
+01:55:38.420 --> 01:55:42.960
+ yeah this has been good i appreciate it yeah it's also yeah maybe i'll take another look at it just
+
+01:55:42.960 --> 01:55:49.480
+ for you jeff k okay thank you and then the last thing the rs-232 the beauty of it is it's um
+
+01:55:49.480 --> 01:55:55.180
+ you know in the 80s it was used so much so even the metall aquarius that has the serial port on
+
+01:55:55.180 --> 01:56:01.680
+ the back for the printer you know that's how some of the emulator writers got the rom contents out
+
+01:56:01.680 --> 01:56:07.440
+ you know they hooked up rs-232 to i think a pc you know dumped the rom and then that's how some
+
+01:56:07.440 --> 01:56:09.620
+ of the early Aquarius simulators
+
+01:56:09.620 --> 01:56:11.440
+ were written. So there's tons
+
+01:56:11.440 --> 01:56:13.400
+ of information on RS-232
+
+01:56:13.400 --> 01:56:15.220
+ and it's just kind of neat to see this
+
+01:56:15.220 --> 01:56:16.680
+ project come to fruition.
+
+01:56:18.440 --> 01:56:19.420
+ Yeah, it's really cool.
+
+01:56:20.320 --> 01:56:21.420
+ So the next meeting
+
+01:56:21.420 --> 01:56:23.480
+ I'm going to play Frogger for 10-15
+
+01:56:23.480 --> 01:56:24.960
+ minutes live on air. Sweet!
+
+01:56:25.980 --> 01:56:27.000
+ Well, okay.
+
+01:56:27.860 --> 01:56:29.420
+ Well, you may have
+
+01:56:29.420 --> 01:56:31.360
+ misread, and I have this problem a lot of times
+
+01:56:31.360 --> 01:56:33.440
+ when I talk. That's why I try to talk too much
+
+01:56:33.440 --> 01:56:35.340
+ is I say stuff I'm not sure
+
+01:56:35.340 --> 01:56:36.540
+ if I was heard correctly.
+
+01:56:36.800 --> 01:56:43.020
+ I just wrote it on the record that I thought it was cool at the time, but wow, okay, I'll stop talking.
+
+01:56:43.520 --> 01:56:47.080
+ Oh, okay, so what you're saying is.
+
+01:56:48.420 --> 01:56:56.920
+ Well, you know, Richard, I have one final question, speaking of games, did you ever use your comics computers for games, or your Sinclair computers for games, or were you, you know, I'm writing this book.
+
+01:56:57.560 --> 01:56:58.780
+ No, I can't say I did, no.
+
+01:56:58.780 --> 01:56:59.620
+ - Okay.
+
+01:57:03.140 --> 01:57:08.140
+ - All right, so our next meeting is Monday, July 3rd,
+
+01:57:08.900 --> 01:57:13.660
+ I believe, 9:00 PM Eastern.
+
+01:57:13.660 --> 01:57:15.020
+ Yep, July 3rd.
+
+01:57:15.020 --> 01:57:18.980
+ So I'm guessing it's gonna be a four-day holiday
+
+01:57:18.980 --> 01:57:21.260
+ for a lot of folks.
+
+01:57:22.560 --> 01:57:24.640
+ So you'll have plenty of time, Adam,
+
+01:57:24.640 --> 01:57:28.060
+ to get that, you know,
+
+01:57:28.120 --> 01:57:31.220
+ your 1000 all set up with Frogger
+
+01:57:31.220 --> 01:57:32.900
+ and actually get it loaded, you know.
+
+01:57:32.960 --> 01:57:34.300
+ Oh yeah, I'll start loading it today.
+
+01:57:34.620 --> 01:57:36.240
+ Yep, right.
+
+01:57:39.480 --> 01:57:42.000
+ Yeah, and you can practice making that one jump
+
+01:57:42.000 --> 01:57:43.580
+ that'll take you five.
+
+01:57:43.580 --> 01:57:44.280
+ I forget that game.
+
+01:57:44.420 --> 01:57:45.640
+ I mean, I love that game.
+
+01:57:47.660 --> 01:57:48.860
+ All right, it's been good, guys.
+
+01:57:49.120 --> 01:57:50.320
+ I'm going to go to my book club
+
+01:57:50.320 --> 01:57:52.240
+ and chat up about my sci-fi book.
+
+01:57:52.440 --> 01:57:56.820
+ um yeah so it was a good time with you guys and especially thank you uh richard for
+
+01:57:56.820 --> 01:58:00.600
+ thank you great presentation it was awesome that was wonderful time for me
+
+01:58:00.600 --> 01:58:06.400
+ that was wonderful you have any follow-up you said you're typing in these things so
+
+01:58:06.400 --> 01:58:10.380
+ let me know how that goes yeah yeah yeah we're gonna play with them we're gonna play with them
+
+01:58:10.380 --> 01:58:15.960
+ in fact uh richard maybe david uh because i have been posting um to we have a group on groups.io i
+
+01:58:15.960 --> 01:58:20.040
+ don't know if there's a way for you to log in you don't even have to log into that right david
+
+01:58:20.040 --> 01:58:26.460
+ yeah you can just I think it's publicly viewable yeah yeah maybe David can send you a link to the
+
+01:58:26.460 --> 01:58:30.180
+ thread that I've been posting some stuff in yeah it's nothing special you've seen it all you ran
+
+01:58:30.180 --> 01:58:37.500
+ it all nothing you haven't seen before but it's being used again 40 years later so yeah
+
+01:58:37.500 --> 01:58:44.900
+ well right thanks guys it's been wonderful yeah thank you see you guys in two weeks bye guys
+

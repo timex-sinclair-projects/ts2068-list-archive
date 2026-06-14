@@ -1,0 +1,5234 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.040
+ on this computer. Here we go. So, um, Adam, you wanted to talk about, you wanted to talk about that ROM disassembly that I've been working on?
+
+00:00:12.400 --> 00:00:24.040
+ Oh, well, I wanted you to talk about it. I haven't had a chance to look at it. I, uh, I know that behind the scenes, you were saying you were talking with some people who are going to be looking at it or have looked at it.
+
+00:00:24.240 --> 00:00:46.640
+ Well, Jeff looked at it, uh, and, and spent some, some quality time with it. So I'll, I'll tell you, you know, how that sort of came about. Um, there's a ROM disassembly that Ian Logan and somebody else, whose name escapes me, did for the spectrum. And, uh, that was probably done in, um,
+
+00:00:47.600 --> 00:01:11.980
+ 83-ish or so. And at some point between the publication of that and the present, a whole bunch of folks, um, retyped it and, and you can go, you know, get a much prettier version, uh, you know, on, on the internet in places. Uh, and I think I'm, I'm almost positive that it's also available as,
+
+00:01:12.600 --> 00:01:25.280
+ uh, you know, straight text file. So, uh, coincidentally with that, um, uh, I want to say Alvin Albright, um,
+
+00:01:25.500 --> 00:01:51.580
+ did a revised version of the technical manual and took out a bunch of stuff and put in, uh, a disassembly of the 2068 ROMs in the end of it. And he did this in word and that's available on, on archive. Um, I'll put a link in the, in the, um, in the comments. Um, but it's not a very,
+
+00:01:51.580 --> 00:01:54.500
+ is that, uh, is that, is that based on the one that I first pointed out?
+
+00:01:54.840 --> 00:01:55.720
+ I think so.
+
+00:01:55.880 --> 00:01:56.640
+ Is it? Okay.
+
+00:01:56.920 --> 00:02:19.340
+ Yeah. Um, it used to be available in the Yahoo groups as text files. And so I took those two things and brought them into pages on the Mac and started to do some cleanup and trying to get the format, um, you know, reasonable. Right. Um, and then one of the things, and you, you made a comment about how, uh,
+
+00:02:19.340 --> 00:02:37.160
+ it would not be easy to reassemble the ROMs from this. And yeah, I realized that because one of the things that I, I wanted was all of the jumps and the calls, you know, all of the things that usually point to a machine address.
+
+00:02:37.160 --> 00:02:48.200
+ I wanted it to point to the label. So I didn't have to constantly go back and forth trying to figure out what, you know, what is this? I wanted it to say, you know, jump to this routine. Right. Um, and you could,
+
+00:02:48.200 --> 00:03:13.100
+ you know, do some magic and reassemble from, from that. Um, but there are just whole, uh, you know, as, as they say in, in the Holy grail, huge tracts of land that are undocumented in the X-ROM. Right. Uh, and the, it's, it's all that bank switching stuff. And,
+
+00:03:13.100 --> 00:03:21.840
+ uh, and, you know, all of this sort of mystery code and some, some folks did some work on it a little bit. Uh, and there was a guy named Wes
+
+00:03:21.840 --> 00:03:50.840
+ Brzezowski, I believe, um, who wrote a five part article, uh, series for a, I think it was for time designs, um, where he sort of tried to reverse engineer what the bank expansion unit, uh, would look like in terms of hardware, uh, by reverse engineering,
+
+00:03:50.840 --> 00:04:05.480
+ the software in the expansion Rob. And so he did this really nice detailed walkthrough of sections of the expansion on his flow charts that he did that are really, really tiny, um, and, and kind of hard to see. Uh,
+
+00:04:05.560 --> 00:04:30.560
+ um, and, um, it's, it's, it's, it's a re did a really great job. I mean, there's all sorts of interesting things in there, like the communication to whatever chip would have lived in the B EU was done a nibble at a time, four bits at a time, instead of a whole word at a time. And, you know, why that was, was a mystery. Right. Um,
+
+00:04:30.560 --> 00:04:45.280
+ Um, so I took Wes's work and extracted as much as I could and use that to document the, the expansion ROM. Um, I took other, there was some other folks. Oh, uh, Bob Orfelt,
+
+00:04:45.280 --> 00:05:03.280
+ who you had found and Lloyd Drager from the, um, Michigan smug. It was the, uh, maybe Southern Michigan user group. Oh no, Sinclair, Michigan user group. Anyway, uh, Lloyd Drager did a disassembly,
+
+00:05:03.280 --> 00:05:32.160
+ but his is all in decimal, which is a pain. Um, and Bob Orfelt did a, did a disassembly and it's just, um, it's just a straight uncommented disassembly where he just marked out sections. Um, but I use the two of those as a kind of check and balance against what I already had. Right. Uh, because there's a couple errors, uh, that have crept into various places. Um,
+
+00:05:32.160 --> 00:05:49.280
+ Um, so I think I have corrected, I would say 99% of the errors. Uh, and as I did more work on documenting it, I understood better what was happening. I was able to contribute new knowledge to this thing.
+
+00:05:49.840 --> 00:05:59.280
+ And then Jeff major sent me this time X, uh, programmers, super secret document.
+
+00:05:59.740 --> 00:06:08.980
+ That thing is amazing. I, what I don't understand is how it's been hidden quote, you know, for all these years and how no one else has come forward with it. It seems like, where is it? Where is it?
+
+00:06:09.660 --> 00:06:19.680
+ It's I'll, I'll, I'll, I'll include a link. It's, um, it's on archive now. Um, and I do believe that I, oops, I'm using the wrong mouse. I got two computers going.
+
+00:06:21.900 --> 00:06:30.300
+ Um, um, um, um, I do believe it's listed on the websites. Let me go to the T's in the documents. Um,
+
+00:06:32.700 --> 00:06:49.700
+ I'll have to double check, but I'll include the link in the, in the, um, in the comments. Um, so this was, uh, this was a document that was written for, you know, programmers that wanted to convert, um,
+
+00:06:49.700 --> 00:06:58.800
+ um, stuff written for the spectrum for the 2068 or to know how to write something for 2068 using some of its magic features.
+
+00:06:58.800 --> 00:07:03.160
+ Right. Like it talks about, um, like using the cartridge port, I think.
+
+00:07:03.420 --> 00:07:11.540
+ Right. Right. Oh. And so one of the interesting things that I loved about that, about that was there's a, there's a, a bite in the, um,
+
+00:07:12.560 --> 00:07:19.400
+ in the, in the, uh, the beginning of every cartridge, there's, there's like, you know, eight bites that does that define what kind of cartridge it is.
+
+00:07:19.400 --> 00:07:25.920
+ And, and, you know, the starting memory location and stuff like that. And there's one bite that tells you, or tells the computer rather,
+
+00:07:27.060 --> 00:07:33.100
+ whether this is, um, an A-ROS or an L-ROS and whether it's a basic or machine language thing.
+
+00:07:33.260 --> 00:07:41.480
+ And then two of the options are, one of them is Pascal. And what was the other option? I can't remember, but, but that was, that's totally new knowledge.
+
+00:07:41.480 --> 00:07:48.000
+ I've never seen that piece of information before about how these, um, you know, the, these, the,
+
+00:07:48.000 --> 00:07:52.940
+ one of the intended language options was, was Pascal. I don't know how that.
+
+00:07:52.940 --> 00:07:58.320
+ What would that have meant? Like it wouldn't have been compiled Pascal. What is, what is that?
+
+00:07:58.320 --> 00:08:03.600
+ Right. Exactly. So that's the thing. So that's the problem is that, you know, if you wanted to implement another language,
+
+00:08:03.600 --> 00:08:14.520
+ you have to do it yourself, you have to, you know, do the ROM, you know, yourself. And I, you can make calls back to, you know, the basic ROM.
+
+00:08:14.520 --> 00:08:17.080
+ It's going to be a little tricky and you're going to have to do a lot of switching.
+
+00:08:17.340 --> 00:08:22.980
+ And actually a lot of that kind of switching takes place in the X-ROM. There's, there's, there's a,
+
+00:08:23.020 --> 00:08:30.160
+ there's a piece of code in the X-ROM that is used all the time. Uh, literally at least a dozen times
+
+00:08:30.160 --> 00:08:37.520
+ that sets up a switch to the home ROM to do something and then come back and complete, you know, steps.
+
+00:08:38.620 --> 00:08:41.700
+ We, David, we definitely need to link to that, that document.
+
+00:08:41.700 --> 00:08:46.880
+ Oh God, it's wonderful. You'll, and it's only 90 pages, but it's just, it's just fascinating reading.
+
+00:08:47.240 --> 00:08:56.900
+ And I think Wes alluded to this in like his, the fifth, um, article in his series, because he said,
+
+00:08:56.980 --> 00:09:01.040
+ you know, that somebody leaked a document and he called that, you know, I remember, I don't remember
+
+00:09:01.040 --> 00:09:06.740
+ exactly what he called that person, but he, someone leaked a document that sounded very similar to what
+
+00:09:06.740 --> 00:09:11.640
+ this was and described, um, you know, how, how the bank switching would work and stuff.
+
+00:09:11.800 --> 00:09:16.060
+ Well, it doesn't seem like it even needed to be leaked. I mean, it seems like at the time,
+
+00:09:16.060 --> 00:09:19.280
+ if you wanted to be a third party developer, they would have just sent it to you. Like that's,
+
+00:09:19.340 --> 00:09:22.020
+ I mean, from my overview of the document, it looked like it just.
+
+00:09:22.640 --> 00:09:26.860
+ Yeah, I agree. I agree. I think it would have been a little harder to, um, you know, sort of get a
+
+00:09:26.860 --> 00:09:28.620
+ hold of though. You know what I'm saying?
+
+00:09:29.180 --> 00:09:34.240
+ I do. I do. At the end of it too, there's besides just talking about how to, um, program the system.
+
+00:09:34.240 --> 00:09:39.080
+ And they talk about how to like their rules on how to, for third party software.
+
+00:09:39.600 --> 00:09:43.480
+ Yeah. Yeah. Like how, like what they accept and what they won't accept and things like that.
+
+00:09:43.480 --> 00:09:47.000
+ And I was like, wow, they, they really wanted to press you almost like Nintendo did later on,
+
+00:09:47.000 --> 00:09:48.580
+ but that was pre Nintendo.
+
+00:09:49.240 --> 00:09:53.520
+ Yeah. Yeah. Yeah. It's fascinating. Um, when, when somebody else is talking,
+
+00:09:53.520 --> 00:09:58.000
+ I will go dig that thing up and put it in our, our chat for, you know, for immediacy.
+
+00:10:02.040 --> 00:10:07.180
+ So, um, and I don't know, I don't know who prompted me to put this thing up on,
+
+00:10:07.180 --> 00:10:11.760
+ on Google docs, but you know, somebody asked, maybe, maybe it was Jeff, uh,
+
+00:10:11.760 --> 00:10:18.600
+ asked a question or something. And I, um, I stuck it up there and, uh, Jeff,
+
+00:10:18.840 --> 00:10:21.520
+ you said you found it immediately helpful.
+
+00:10:23.520 --> 00:10:26.280
+ Yeah. I don't know if Jeff.
+
+00:10:28.440 --> 00:10:30.000
+ Your mic might be off, Jeff.
+
+00:10:32.180 --> 00:10:33.020
+ Am I on?
+
+00:10:33.280 --> 00:10:33.980
+ You're on now.
+
+00:10:37.560 --> 00:10:45.380
+ Yeah, I, I did find, I did find it very helpful. Uh, it's nice to see something more like the Ian Logan,
+
+00:10:45.380 --> 00:10:52.700
+ um, ZX81 documentation where you can get some detailed information on what's going on because I've
+
+00:10:52.700 --> 00:10:58.120
+ gone through some of the X-ROM routines, specifically the tape routines and that bank switching code is
+
+00:10:58.120 --> 00:11:00.600
+ such a convoluted mess.
+
+00:11:00.760 --> 00:11:07.400
+ Isn't it bizarre that, you know, stacking things and, and, you know, to just to call into home ROM,
+
+00:11:07.680 --> 00:11:09.380
+ but it's slick.
+
+00:11:10.080 --> 00:11:14.520
+ Yeah. Yeah. Yeah. It's really amazing. Um, but yeah, like you said, it's a, it's a mess.
+
+00:11:15.880 --> 00:11:21.300
+ Do you mean it's a mess, like as disassembling it or, um, after you look at the code, is it like, oh, no,
+
+00:11:21.300 --> 00:11:23.860
+ no wonder they did it that way. I mean, cause I haven't looked at it like that.
+
+00:11:25.640 --> 00:11:33.300
+ Well, uh, like I said, there's, there's, there's a, uh, a standard piece of, of code that gets used again and
+
+00:11:33.300 --> 00:11:39.860
+ again and again and again. And really the only thing that changes in it is, um, there's some setup in
+
+00:11:39.860 --> 00:11:48.080
+ terms of what, um, what routine you're going to call in the, the home ROM. Um, but you know,
+
+00:11:48.140 --> 00:11:53.120
+ you need to go to the home ROM and do some kind of manipulation and then come back. So you have to
+
+00:11:53.120 --> 00:11:58.220
+ push all kinds of stuff up onto the stack and then you have to push stuff onto the stack for whatever
+
+00:11:58.220 --> 00:12:02.820
+ the routine is. And then when you come back, you know, you've got to roll all those things back.
+
+00:12:03.340 --> 00:12:11.200
+ And so there are all of these things that could be, uh, you know, 20 bytes worth of machine code
+
+00:12:11.200 --> 00:12:18.420
+ that are a hundred or, you know, 110 because it's wrapped with this, you know, this call back to
+
+00:12:18.420 --> 00:12:25.680
+ the home ROM. And, and then there's just the whole messed up bank switching thing, uh, because
+
+00:12:25.680 --> 00:12:34.900
+ Timex defined, you know, a couple of registers that would exist somewhere. Um, and the registers
+
+00:12:34.900 --> 00:12:45.300
+ actually exist. Exactly. The registers exist at, at four, uh, locations in memory, um, um, at,
+
+00:12:45.300 --> 00:12:53.680
+ at 4,000, this is an in hexadecimal, 4,000, 8,000, a triple zero and C triple zero, but they're
+
+00:12:53.680 --> 00:13:04.600
+ only referred to as 40, 80, a zero and C zero. Uh, and in order to talk to whatever this potential
+
+00:13:04.600 --> 00:13:10.560
+ external hardware was, you sort of had to suspend operations for a bit. So whatever was there,
+
+00:13:10.560 --> 00:13:16.360
+ right? Because some of those addresses are, uh, uh, in the middle of program memory. So whatever's
+
+00:13:16.360 --> 00:13:22.100
+ there, you have to save it and put your values in and then shift them out to this, you know,
+
+00:13:22.220 --> 00:13:29.240
+ fantasy hardware and then restore it all back into place. It's very complicated, but, you know,
+
+00:13:29.300 --> 00:13:33.720
+ it would have worked had, had they had, you know, time and money.
+
+00:13:35.260 --> 00:13:40.760
+ So, so obviously I get, maybe not obviously. So nothing was able to take advantage of that kind
+
+00:13:40.760 --> 00:13:41.120
+ of stuff.
+
+00:13:41.220 --> 00:13:49.440
+ No, no, no, unfortunately. And then there are, um, nothing ever actually calls it. And the,
+
+00:13:49.440 --> 00:13:56.180
+ and the, the, some of the, uh, pieces of code are actually incomplete. Um, there's, there's some,
+
+00:13:56.300 --> 00:14:00.620
+ some obvious sections where, you know, it goes two, three bytes, and then there's a jump right out of
+
+00:14:00.620 --> 00:14:06.720
+ the routine. And there's more stuff after that, that meant to work, but you know, it just jumps right
+
+00:14:06.720 --> 00:14:11.000
+ out. And there's only one ROM for the 2068, right? I mean, there was never an update.
+
+00:14:11.320 --> 00:14:18.320
+ There was never an update to that. Right. Although the technical manual alluded to that and, uh,
+
+00:14:18.320 --> 00:14:25.580
+ that you could, you know, something would be forthcoming and there was a byte in the, um,
+
+00:14:26.220 --> 00:14:32.480
+ I think it's in the home ROM. There's a byte that is meant to be a, uh, uh, a version counter
+
+00:14:32.480 --> 00:14:38.980
+ and it starts out 255 and that would have, you know, been changed as, as new ROMs could have been
+
+00:14:38.980 --> 00:14:47.980
+ added. Um, and that little, um, a little bit of, of X, uh, right in the middle of the 2068
+
+00:14:47.980 --> 00:14:57.600
+ motherboard. I'll show you. Um, so there's a, there's a little, a little thing right here.
+
+00:14:58.080 --> 00:15:04.440
+ And this, you mean a literal X, I literally literal X. Yes. I'm not kidding. Uh, depending
+
+00:15:04.440 --> 00:15:13.340
+ upon how you jumper this, you are selecting for a mask ROM or an EEPROM. Hmm. Yeah. You
+
+00:15:13.340 --> 00:15:18.400
+ have to do a little rework for an EEPROM, but, but basically, yeah, they, they, they at least
+
+00:15:18.400 --> 00:15:26.100
+ had some planning for that. So timing just needs to get back on the horn and make us a new ROM.
+
+00:15:26.760 --> 00:15:30.560
+ Uh, before we get too far into that, if we continue with that, I know that there was, uh,
+
+00:15:30.560 --> 00:15:35.900
+ Tim H over here. Um, you joined us because you wanted to talk about your keyboard. And I know we
+
+00:15:35.900 --> 00:15:40.220
+ also have Ingo who probably has more update on his keyboard. I don't know if he's done more in the
+
+00:15:40.220 --> 00:15:45.600
+ last couple of weeks, but so we have two people working on keyboards here. So, um, I don't know if
+
+00:15:45.600 --> 00:15:50.320
+ there's other agenda going on David. Uh, no, I actually, I wanted to, I wanted to jump,
+
+00:15:50.460 --> 00:15:55.060
+ I wanted to hand it off to, to both Tim and, and Ingo because Ingo and I talked yesterday
+
+00:15:55.060 --> 00:16:02.740
+ about his, uh, his keyboard adventures as it were. Um, and I mentioned that Tim, you know,
+
+00:16:02.740 --> 00:16:07.040
+ wanted to join us as well. Maybe we can have Tim introduce himself because I don't think
+
+00:16:07.040 --> 00:16:11.060
+ he's joined us. Right. Or maybe he has, I haven't been on all the meetings, but, uh, Tim,
+
+00:16:11.600 --> 00:16:16.460
+ yeah, you want to, you want to give us a shout out and tell us a little bit about
+
+00:16:16.460 --> 00:16:25.320
+ yourself. Yeah. Hey, um, I've been working on YouTube for quite a while. So, um, um, my
+
+00:16:25.320 --> 00:16:31.320
+ partner told me to stop bothering her and join the group. So here I am. Um, um, yeah,
+
+00:16:31.320 --> 00:16:36.180
+ Hey, I'm down in New Zealand, um, other side of the world. Awesome. And, um, yeah, yeah.
+
+00:16:36.180 --> 00:16:40.640
+ So, um, yeah, you know, we all got locked down a couple of years ago and, um, I mean,
+
+00:16:40.640 --> 00:16:44.520
+ my backstory is the same as a lot of everyone. We sort of saved up a bit of pocket money back
+
+00:16:44.520 --> 00:16:51.360
+ as a teenager and bought that state. And then 40 years later, rediscovered it when we got
+
+00:16:51.360 --> 00:16:57.500
+ locked down and it was sitting in the garage. So, um, to, um, revive it and upgrade it. And
+
+00:16:57.500 --> 00:17:02.180
+ now I've just got, um, overly obsessed. So, um, yeah, well, we'll talk more about myself. I'll
+
+00:17:02.180 --> 00:17:07.520
+ let Ingo chat about, um, his update before I, um, I sort of steal the, steal the shirt.
+
+00:17:09.100 --> 00:17:16.300
+ So Ingo, it's all you. Yeah. I, I don't mind, uh, having Tim tell us about his, cause you guys
+
+00:17:16.300 --> 00:17:20.200
+ have been listening to me for several meetings. Now you might, you guys might be sick of looking
+
+00:17:20.200 --> 00:17:30.620
+ at my face. Get out of here. You're out of here. Either way. Um, I, I, uh, I really love this
+
+00:17:30.620 --> 00:17:39.080
+ t-shirt. Thank you. Um, yeah. Uh, so I guess,
+
+00:17:39.100 --> 00:17:49.840
+ uh, I, I really, I've been working on something a bit different. Uh, I just, uh, posted, uh,
+
+00:17:49.840 --> 00:17:58.420
+ a new, uh, blog article about, uh, a breakout board that I built and, uh, that kind of leads
+
+00:17:58.420 --> 00:18:04.620
+ into what I've been working on. And that's, uh, a, a way to interface the keyboard through
+
+00:18:04.620 --> 00:18:11.240
+ the expansion port instead of modifying the, uh, Ingo, uh, do you mind if I just ask a quick
+
+00:18:11.240 --> 00:18:14.240
+ question? Could you give some background for the people who are here who don't know what
+
+00:18:14.240 --> 00:18:18.000
+ you're working on? And cause you're working on a system, not for the 2068 or something.
+
+00:18:18.000 --> 00:18:25.420
+ It's for why don't you go ahead and just maybe give it one. Sure. Um, all right. So, uh, I, I
+
+00:18:25.420 --> 00:18:33.960
+ have, uh, I have a TS 1000 and my brother has a ZX 81 and, uh, I took on, took on a project
+
+00:18:33.960 --> 00:18:42.540
+ to build a prototype, uh, mechanical keyboard using mechanical key switches. Um, and, uh,
+
+00:18:42.540 --> 00:18:53.860
+ that keyboard is right here. And, uh, I used, uh, water slide decals that I designed and made
+
+00:18:53.860 --> 00:19:05.020
+ in, uh, inkscape and, uh, put them onto plain black key caps using, uh, uh, Gator on blue, uh,
+
+00:19:05.020 --> 00:19:14.480
+ mechanical key switches, uh, laser cut a panel, uh, mounting plate from a three millimeter acrylic,
+
+00:19:14.480 --> 00:19:22.760
+ uh, using a laser cutter at my, uh, maker space here in Troy, New York and wired it all up, hand
+
+00:19:22.760 --> 00:19:30.080
+ wired all the, uh, uh, all the key switches using rainbow ribbon cable. One of my favorite things
+
+00:19:30.080 --> 00:19:39.640
+ in the world. Um, and, uh, put, uh, put some, uh, Dupont connectors on the end of the ribbon cable
+
+00:19:39.640 --> 00:19:48.020
+ so I can plug it straight into the, uh, ZX 81 or the TS 1000, uh, main board. But I thought there's
+
+00:19:48.020 --> 00:19:53.760
+ probably a lot of people that don't want to desolder those original headers off of their, uh,
+
+00:19:54.320 --> 00:20:02.980
+ their boards like I did and leave them original. And, uh, a few meetings ago, David shared, uh, a schematic
+
+00:20:02.980 --> 00:20:15.240
+ that he redrew in, uh, easy EDA. And, um, it was from an article in the sum magazine from September
+
+00:20:15.240 --> 00:20:27.680
+ of what was it? 85, I think. Um, that's on archive.org. I'll put the link. And, uh, and, and, uh, by the
+
+00:20:27.680 --> 00:20:34.100
+ way, uh, David, since we spoke, I, uh, I put all that information plus a link to that in, in my blog
+
+00:20:34.100 --> 00:20:39.800
+ post. So once, once I published that, that'll also be there too. Um, but a really cool article,
+
+00:20:39.800 --> 00:20:47.200
+ uh, and it basically shows how easy it is to interface an external keyboard. Uh, the only thing
+
+00:20:47.200 --> 00:20:55.520
+ was I didn't have one of the 74 series chips, uh, 74, 365, uh, in my inventory. So, uh, I've been
+
+00:20:55.520 --> 00:21:07.340
+ playing with programming, uh, gals and, uh, actually I have the test circuit here, um, on a breadboard.
+
+00:21:08.020 --> 00:21:16.880
+ So, uh, rather than trying to dig up that specific, uh, 74 series chip, I just went ahead and figured
+
+00:21:16.880 --> 00:21:25.380
+ out. What is the 365? Uh, so it's a, uh, it's a hex bus driver. Uh, so it's basically six buffers
+
+00:21:25.380 --> 00:21:32.140
+ that, uh, you can, you can, that are tri-state. So you can decide, disable them all so that they go
+
+00:21:32.140 --> 00:21:38.120
+ high impedance on their outputs, uh, or you can enable them. And then of course, whatever's on the
+
+00:21:38.120 --> 00:21:44.080
+ inputs, if you've got a low or a high signal on the input of each buffer, it will put the same on its
+
+00:21:44.080 --> 00:21:52.580
+ output. And so, you know, that way you can, uh, the way I understand it is you can prevent having bus
+
+00:21:52.580 --> 00:22:01.280
+ contention on the data bus by only enabling the, uh, the key switch signals onto the data bus when,
+
+00:22:01.280 --> 00:22:11.020
+ first of all, uh, the zero bit on the address bus has to be low. Uh, the read signal from the, uh,
+
+00:22:11.320 --> 00:22:17.380
+ Z80 processor has to be low and your IO request has to be low. So with all three of those signals low,
+
+00:22:17.380 --> 00:22:25.480
+ it's safe for the keyboard to deposit its, uh, switch information onto the, uh, data bus.
+
+00:22:25.880 --> 00:22:32.380
+ And, uh, and that's what that 365 does. But since I didn't have one, I just had to program the gal to
+
+00:22:32.380 --> 00:22:37.880
+ duplicate that. And you're really only using five bits for the keyboard anyway. So you, you don't need
+
+00:22:37.880 --> 00:22:47.380
+ all six. Um, so I just wrote five, uh, tri-state outputs and I use those three input pins. So your A0,
+
+00:22:47.380 --> 00:22:59.440
+ read and IO request and, uh, and it worked, I, uh, I, uh, I hooked it up to this little interface board
+
+00:22:59.440 --> 00:23:04.840
+ or breakout board that I made. Um, I can show you guys more about this if you're interested.
+
+00:23:05.840 --> 00:23:12.800
+ Um, cause I actually did post this, my most, my most recent, uh, post that I published was on that
+
+00:23:12.800 --> 00:23:21.300
+ breakout board. Um, and, uh, and so, yeah, I, I, I hooked up my keyboard to the expansion port and it
+
+00:23:21.300 --> 00:23:23.660
+ worked right out of the gate. I was tickled.
+
+00:23:26.000 --> 00:23:33.400
+ So one of the other advantages of that buffer is that you can, um, um, use this almost as long, uh, uh,
+
+00:23:33.400 --> 00:23:37.700
+ ribbon cable to connect the keyboard as you want without loading down the Z80 bus.
+
+00:23:43.200 --> 00:23:47.900
+ So Tim, we're, we're curious about how you got your keycaps done.
+
+00:23:51.000 --> 00:23:56.500
+ Yeah. Um, yeah, we'll start, we'll go backwards because this is sort of like a side project
+
+00:23:56.500 --> 00:24:02.640
+ of a side project. So, um, um, um, yeah, it, it, um, there's been a few people that done keyboards.
+
+00:24:02.640 --> 00:24:09.420
+ Um, and I think David, you've got, uh, David Stevenson one from the ZXP. Um, and, uh, there's a,
+
+00:24:09.420 --> 00:24:15.060
+ there's a massive group in, uh, Germany called the ZX team that, um, that built their own custom
+
+00:24:15.060 --> 00:24:23.500
+ keyboard as well. Um, and so, um, when I went to do it, the, um, I had a look around and it turns
+
+00:24:23.500 --> 00:24:27.560
+ out there's like a keyboard subculture that's created over about the last 10 years, especially
+
+00:24:27.560 --> 00:24:34.880
+ in the last few years. And it's a, um, it's a whole thing. So the making a board and putting
+
+00:24:34.880 --> 00:24:38.780
+ keys on it and then trying to manufacture a case, it's all sort of a, it's actually an industry
+
+00:24:38.780 --> 00:24:44.020
+ now. You can buy the cases, you can buy, um, um, pre-made boards, you can, you can get
+
+00:24:44.020 --> 00:24:49.640
+ all this stuff. So, and it's a, and, and indeed Amazon. So, um, it was a sort of smaller form
+
+00:24:49.640 --> 00:24:57.480
+ back to the 60%. So, um, I got a 60% keyboard, which sort of has 63 keys, which fits the ZXP
+
+00:24:57.480 --> 00:25:06.060
+ 40 key, um, um, layout quite well. Um, and then I managed to move all the, um, all the punctuation
+
+00:25:06.060 --> 00:25:11.260
+ characters onto their own keys. So they're not tied up with a, um, they're not tied up with
+
+00:25:11.260 --> 00:25:17.640
+ a, um, with a, with a sort of a, a function key in a letter or a thing. So, um, yeah, where do I get
+
+00:25:17.640 --> 00:25:23.160
+ the keys? Uh, there's a company called WASD keyboards, W-A-S-D keyboards, and, um, they let you
+
+00:25:23.160 --> 00:25:27.880
+ do custom keycaps. In fact, um, quite a week to the particular one I did, um, was...
+
+00:25:27.880 --> 00:25:38.340
+ And Tim, I assume they do like custom cherry and other keycaps? Yeah, they're all, um, the
+
+00:25:38.340 --> 00:25:42.720
+ cherry and the cater on and all various other keys, um, all have the same stem. Yeah. And
+
+00:25:42.720 --> 00:25:54.100
+ so they do, it's like a little plus stem. And so, um, I'll just drop it in the chair.
+
+00:25:54.100 --> 00:26:04.100
+ That's awesome. So, um, so that's the particular one I, um, um, that I, um, that I got a copy.
+
+00:26:04.100 --> 00:26:09.100
+ So this is an 84, there's a thing called a Keychron. There's a whole pile of people and, and custom keyboards
+
+00:26:09.100 --> 00:26:13.720
+ and you can get it on group buys for them. And they do sort of, um, specific, um, sort of
+
+00:26:13.720 --> 00:26:17.880
+ small runs of them. And then the Keychron's one of them and it's 84 keys. And I just ended
+
+00:26:17.880 --> 00:26:24.700
+ up only using 63 of them. And so you design the keyboard with, um, you download a, uh, uh,
+
+00:26:24.700 --> 00:26:31.700
+ a SVG, a file, a template, um, edit it with Inkscape. Interesting. As, um, as I said, um, draw
+
+00:26:31.700 --> 00:26:35.720
+ it the way you want and then, um, and then send them the file and now, um, and they, they,
+
+00:26:35.720 --> 00:26:42.940
+ um, they print it with like a UV mechanism. So it's sort of, um, I'll drop it. Can I drop
+
+00:26:42.940 --> 00:26:52.160
+ into the chat? Or you can share your screen if you want. Yeah. Well, uh, yeah, let's do
+
+00:26:52.160 --> 00:27:00.060
+ that. Let's do that. Um, um, um, screens of the screen. Because then the, then the folks
+
+00:27:00.060 --> 00:27:06.380
+ who watch the recording will get to see it. Yeah. Good call. Good call. David, you're
+
+00:27:06.380 --> 00:27:14.600
+ so smart. Yeah. So, um, this is the, um, the keyboard sort of just close up because the
+
+00:27:14.600 --> 00:27:18.600
+ video sort of doesn't give it justice. And my intention here wasn't to sort of replicate
+
+00:27:18.600 --> 00:27:23.500
+ all the input. Uh, I mean, Ingo's done a wonderful job of replicating the ZX keyboard. My intention
+
+00:27:23.500 --> 00:27:29.600
+ was to do a wonderful take on it. And, um, can you see my screen? Oh yeah. Yeah. That's
+
+00:27:29.600 --> 00:27:33.940
+ beautiful. It looks really good. Yeah. And so they, it's a really nice job. The, there's,
+
+00:27:33.940 --> 00:27:38.860
+ the keyboard community is a bit anti-UV, um, and, of course, if you're using it as a
+
+00:27:38.860 --> 00:27:44.440
+ daily driver, you're sort of really involved. Um, but you know, the idea of decals or, um,
+
+00:27:44.440 --> 00:27:49.940
+ um, uh, the, the David Stevenson keyboard, the ZXP user stickers, but I mean, they're in
+
+00:27:49.940 --> 00:27:54.940
+ a worse situation when you go ahead to sort of put some coat of paint on it. Um, David Stevenson
+
+00:27:54.940 --> 00:27:58.940
+ stickers, they sort of slowly come off and give a look at some old memo text that's got stickers
+
+00:27:58.940 --> 00:28:03.500
+ on them. They, there's sort of like often a massive one or two stickers. So, I mean, if you're not using this as a daily driver,
+
+00:28:03.940 --> 00:28:12.820
+ um, I mean, the keyboard enthusiast double shot, um, keys, where, um, they injection mold the lettering and then they
+
+00:28:12.820 --> 00:28:17.380
+ injection mold the, uh, the case of granite. So it's actually, uh, the colored plastic, but the writing is actually
+
+00:28:17.380 --> 00:28:22.940
+ plastic. You have to wear it through the top coating of plastic to wear them out. So they last a lot longer, but this
+
+00:28:22.940 --> 00:28:31.660
+ sort of thing. Well, I do want to say, uh, Tim, that you're, you mentioned the memo tech, uh, stickers wearing off, well, those are like 40 years old now. So if they're, if they've only lost one or two keys,
+
+00:28:31.660 --> 00:28:40.540
+ I think they're okay. Yeah. Good point. Yeah. Yeah. So yeah, this isn't a must, but it's quite a nice effect. I mean, it looks like a regular keyboard and, um, quite high res.
+
+00:28:40.540 --> 00:29:08.540
+ Yeah. So yeah. So where's this fit into the bigger thing? Um, I, um, when I got my res record, which was like a process, um, interesting enough, the ULA that was broken on it is actually made by another guy in New Zealand. There's a replacement for the VLA 81. It's made by a guy like a couple of hours away from here. Um, so when I, when I fixed all that, I thought, what does it need? And I thought it needs a
+
+00:29:08.540 --> 00:29:23.540
+ what does it need? And I thought it needs a USB keyboard and it needs a HDMI, um, screen on it. So I've done a little separate project for that, um, which put an internal, um, USB port on the, on the ZX and an internal HDMI port. Um,
+
+00:29:23.540 --> 00:29:52.540
+ And then I thought, um, the worst thing about that is that you're still using a regular USB keyboard. So I'm supporting the key map to figure out what to do. So I'll build my own keycaps. Um, and, uh, and then I, I, I sold a, um, a, um, an entire keyboard, a 60% keyboard with aluminium mills, um, and an advertised aluminium case and, and all the flash keys. And I quite liked it so much that I, I couldn't bear to switch the keycaps on it for the, for just this purpose. So I put a cheap Amazon keyboard to, to keep my USB keyboard. Um,
+
+00:29:52.540 --> 00:30:03.540
+ Um, and so that's this one. Um, the, um, the, um, the interesting thing is that some of these characters here, I put the, this, they don't need to feel the greater than equal on some of the, um, some of the keys.
+
+00:30:03.540 --> 00:30:21.540
+ Um, and so then, then you need some way of making the, the emulator aware of that because you hit, um, you know, the shift on, on the, this here, it's a, the brace character and the emulators. And so, um, I bought a, a little device that, um, you put the keyboard on one side of the computer on the other.
+
+00:30:21.540 --> 00:30:28.540
+ So, um, it then presses the keystrokes emulators expecting for, for those, for those bits of keys.
+
+00:30:28.540 --> 00:30:29.540
+ And I can do it.
+
+00:30:29.540 --> 00:30:39.540
+ Tim, Tim, I'm having a little bit of difficulty hearing you, but you're talking, you're talking about using an, uh, an emulator as well. So what do you, what are you referring to there? So you're using emulator and hardware?
+
+00:30:39.540 --> 00:30:57.540
+ Yeah. Yeah. So, uh, the, um, the USB keyboard can plug straight into the ZX81, um, via my little interface. Um, and it can also just work on the PC. It's just, uh, plugged into the PC as a, on the emulation. So, um, I could put headset on if you want a better audio.
+
+00:30:57.540 --> 00:31:09.540
+ So, Tim, um, what interface, what are you using to do the USB to, you know, ZX81, uh, mapping?
+
+00:31:09.540 --> 00:31:19.540
+ Yeah. Yeah. So, um, um, maybe I'll flip screens. Um, um, um,
+
+00:31:19.540 --> 00:31:23.540
+ Could you, um, would you swap this thing?
+
+00:31:23.540 --> 00:31:25.540
+ Maybe I'd like to stop sharing.
+
+00:31:33.540 --> 00:31:35.540
+ Struggling to drive the software.
+
+00:31:37.540 --> 00:31:39.540
+ Did you want to stop sharing?
+
+00:31:39.540 --> 00:31:40.540
+ Yeah.
+
+00:31:40.540 --> 00:31:41.540
+ Okay.
+
+00:31:41.540 --> 00:31:45.540
+ I will see if I can figure out how, there we go.
+
+00:31:45.540 --> 00:31:46.540
+ Right. There you go.
+
+00:31:46.540 --> 00:31:47.540
+ Okay.
+
+00:31:47.540 --> 00:31:54.540
+ So if I flip over to another webcam, so, um, um, um, there's the, the keyboard itself, shaky cam.
+
+00:31:54.540 --> 00:32:02.540
+ Um, and, um, it plugs into that, which is a device that I got, I built.
+
+00:32:02.540 --> 00:32:10.540
+ It's, um, it's off a, um, I bought a custom circuit board and there's a couple of off the shelf, uh, USB, um, microprocessors.
+
+00:32:10.540 --> 00:32:13.540
+ Um, so on the white keyboard on the left.
+
+00:32:13.540 --> 00:32:17.540
+ I noticed it says it's called the Babble key as in Babble fish.
+
+00:32:17.540 --> 00:32:18.540
+ Yeah.
+
+00:32:18.540 --> 00:32:19.540
+ Right. Yeah.
+
+00:32:19.540 --> 00:32:20.540
+ That's awesome.
+
+00:32:20.540 --> 00:32:22.540
+ It's a, it's an ode to a hitchhiker's guide.
+
+00:32:22.540 --> 00:32:23.540
+ Yeah.
+
+00:32:23.540 --> 00:32:25.540
+ Cause it converts from one USB to another.
+
+00:32:25.540 --> 00:32:29.540
+ Um, you're, you're, you're sort of cutting out Tim.
+
+00:32:29.540 --> 00:32:30.540
+ Oh, sorry.
+
+00:32:30.540 --> 00:32:31.540
+ I'll put on a headset.
+
+00:32:31.540 --> 00:32:32.540
+ There we go.
+
+00:32:32.540 --> 00:32:36.540
+ Um, so, so Ingo, you guys need to talk.
+
+00:32:36.540 --> 00:32:37.540
+ Yeah.
+
+00:32:37.540 --> 00:32:48.540
+ I, I already, uh, I already sent Tim a message in the chat, uh, with my email address so that
+
+00:32:48.540 --> 00:32:50.540
+ he and I can hook up and share some ideas.
+
+00:32:50.540 --> 00:32:53.540
+ Cause, uh, I, I love what he's got going on there.
+
+00:32:53.540 --> 00:32:58.540
+ And I just want to say for a second, Don had to leave us.
+
+00:32:58.540 --> 00:33:08.540
+ One of the reasons, um, I asked Don to join us is cause he's working on a, uh, PCB replacement
+
+00:33:08.540 --> 00:33:14.540
+ for the membrane keyboard on the, um, ZX spectrum, right.
+
+00:33:14.540 --> 00:33:19.540
+ Which is the exact same thing as the 1500.
+
+00:33:19.540 --> 00:33:24.540
+ And, and so I asked him on, on Facebook, I said, you know, do you plan on making this available
+
+00:33:24.540 --> 00:33:29.540
+ to folks, especially because, you know, there's people with 1500s here that, that are going
+
+00:33:29.540 --> 00:33:30.540
+ to need that.
+
+00:33:30.540 --> 00:33:34.540
+ Um, and his little circuit board, it looks like it's going to support little, um, mini
+
+00:33:34.540 --> 00:33:35.540
+ push buttons.
+
+00:33:35.540 --> 00:33:41.540
+ And I think it might go underneath the membrane, which would be really awesome, but I don't
+
+00:33:41.540 --> 00:33:46.540
+ know that it's going to fit underneath the little metal plaque or whatever you call it.
+
+00:33:46.540 --> 00:33:50.540
+ So Tim, are you, are you back with us?
+
+00:33:50.540 --> 00:33:53.540
+ I bet he's working out.
+
+00:33:53.540 --> 00:33:54.540
+ Yeah.
+
+00:33:54.540 --> 00:33:57.540
+ It looks like he's getting his, uh, headphones set up.
+
+00:33:57.540 --> 00:33:58.540
+ Okay.
+
+00:33:58.540 --> 00:33:59.540
+ Uh, yeah.
+
+00:33:59.540 --> 00:34:01.540
+ I love the babble fish thing.
+
+00:34:01.540 --> 00:34:02.540
+ That's really cool.
+
+00:34:02.540 --> 00:34:03.540
+ Yeah.
+
+00:34:03.540 --> 00:34:04.540
+ I like it too.
+
+00:34:04.540 --> 00:34:05.540
+ Yeah.
+
+00:34:05.540 --> 00:34:06.540
+ Yeah.
+
+00:34:06.540 --> 00:34:12.540
+ I'm really curious to see, I'm really curious to see how he maps that to the, to the eight
+
+00:34:12.540 --> 00:34:15.540
+ and five, uh, uh, you know, can you hear me now?
+
+00:34:15.540 --> 00:34:16.540
+ Yeah.
+
+00:34:16.540 --> 00:34:17.540
+ Yeah.
+
+00:34:17.540 --> 00:34:18.540
+ Yeah.
+
+00:34:18.540 --> 00:34:19.540
+ Sorry.
+
+00:34:19.540 --> 00:34:20.540
+ I'll be back on the PC speaker.
+
+00:34:20.540 --> 00:34:21.540
+ Sorry if it's choppy.
+
+00:34:21.540 --> 00:34:26.540
+ Um, so it's in the PC so I can run emulation with it.
+
+00:34:26.540 --> 00:34:28.540
+ Um, I mean, I can, I'll do it again.
+
+00:34:28.540 --> 00:34:29.540
+ I bet.
+
+00:34:29.540 --> 00:34:32.540
+ Um, I've got a couple of things.
+
+00:34:32.540 --> 00:34:36.540
+ So the control thing that's on the, uh, 81 emulation.
+
+00:34:36.540 --> 00:34:51.540
+ Um, you can see the screen share, the screen share.
+
+00:34:51.540 --> 00:34:52.540
+ Um, right.
+
+00:34:52.540 --> 00:34:53.540
+ Are we sharing?
+
+00:34:53.540 --> 00:34:54.540
+ There you go.
+
+00:34:54.540 --> 00:34:55.540
+ Cool.
+
+00:34:55.540 --> 00:34:59.540
+ Um, so, um, um, so yeah.
+
+00:34:59.540 --> 00:35:15.540
+ Um, so yeah, so, um, um, now I, um, um, um, so that's pretty quick.
+
+00:35:15.540 --> 00:35:16.540
+ Yeah.
+
+00:35:16.540 --> 00:35:22.540
+ So, um, um, um, because the, um, the, um, the emulation emulates real hardware and it'll
+
+00:35:22.540 --> 00:35:24.540
+ only read a character every hundred milliseconds.
+
+00:35:24.540 --> 00:35:29.540
+ So if you've ever played the actual mechanical keyboard into either hardware or the real thing,
+
+00:35:29.540 --> 00:35:30.540
+ it's quite frustrating.
+
+00:35:30.540 --> 00:35:32.540
+ So I did the keyboard buffer.
+
+00:35:32.540 --> 00:35:36.540
+ Um, and so you can sort of type ahead of it and you can disable the keyboard button buff
+
+00:35:36.540 --> 00:35:39.540
+ with a few buttons because you don't want a keyboard buffer in our games.
+
+00:35:39.540 --> 00:35:43.540
+ Um, you want to, because the games quite often directly read from the keys.
+
+00:35:43.540 --> 00:35:46.540
+ And, um, so you can hit a few keys to flip off the buffer.
+
+00:35:46.540 --> 00:35:51.540
+ And, um, and so what it does is it keyboard buffers and then it feeds it through at a hundred
+
+00:35:51.540 --> 00:35:54.540
+ milliseconds keystroke down and a hundred milliseconds keystroke up.
+
+00:35:54.540 --> 00:35:55.540
+ Interesting.
+
+00:35:55.540 --> 00:35:56.540
+ Um, yeah.
+
+00:35:56.540 --> 00:36:02.540
+ So, um, um, that's that, you know, question David is the next one.
+
+00:36:02.540 --> 00:36:03.540
+ So this is emulation.
+
+00:36:03.540 --> 00:36:06.540
+ And I know the team here really just, they're not emulating the people.
+
+00:36:06.540 --> 00:36:09.540
+ Maybe one or two people are people who are into real hardware.
+
+00:36:09.540 --> 00:36:13.540
+ Um, and so this week, I thought, what the, Hey, I'll maybe give her a quick circuit.
+
+00:36:13.540 --> 00:36:15.540
+ So I can plug this into the expansion circuit.
+
+00:36:15.540 --> 00:36:24.540
+ And if we follow the wire, there's a big mess of wires there, which is a, um, which is a little, um, interface circuit.
+
+00:36:24.540 --> 00:36:29.540
+ Um, uh, the Canadian guy will writer, writer, um, did wonderful.
+
+00:36:29.540 --> 00:36:31.540
+ He managed to do it in two chips.
+
+00:36:31.540 --> 00:36:32.540
+ Wonderful design.
+
+00:36:32.540 --> 00:36:33.540
+ Um, and what.
+
+00:36:33.540 --> 00:36:41.540
+ He's reading from my stable key over here, um, through a wire, um, into a little microcontroller.
+
+00:36:41.540 --> 00:36:52.540
+ And then it's, um, it's, um, uh, talk with the keyboard interface and to, to make the, the keyboard is made up of rows of, um, and columns.
+
+00:36:52.540 --> 00:36:55.540
+ And so what there is between that is a, uh, is a, a matrix.
+
+00:36:55.540 --> 00:36:56.540
+ It's a matrix.
+
+00:36:56.540 --> 00:36:56.540
+ It's a matrix.
+
+00:36:56.540 --> 00:36:57.540
+ It's a matrix.
+
+00:36:57.540 --> 00:36:58.540
+ There's a matrix.
+
+00:36:58.540 --> 00:36:59.540
+ They, they called the cross case.
+
+00:36:59.540 --> 00:37:00.540
+ Okay.
+
+00:37:00.540 --> 00:37:04.540
+ Can I, can I request that you show us the mess of wires and, uh, take off the screen sharing?
+
+00:37:04.540 --> 00:37:05.540
+ There we go.
+
+00:37:05.540 --> 00:37:06.540
+ Excellent.
+
+00:37:06.540 --> 00:37:07.540
+ I can see it.
+
+00:37:07.540 --> 00:37:08.540
+ Thank you.
+
+00:37:08.540 --> 00:37:09.540
+ Yeah.
+
+00:37:09.540 --> 00:37:10.540
+ Yeah.
+
+00:37:10.540 --> 00:37:11.540
+ Sorry.
+
+00:37:11.540 --> 00:37:12.540
+ Um, so yeah, that's the big.
+
+00:37:12.540 --> 00:37:16.540
+ Um, I mean, I should have made it onto a board, but it just did this week.
+
+00:37:16.540 --> 00:37:22.540
+ Um, and so there's a cross connect switch in there that the microcontroller tested and it's basically pressing rows and columns.
+
+00:37:22.540 --> 00:37:29.540
+ And then there's a little interface that goes backwards through the expansion and onto the actual medics.
+
+00:37:29.540 --> 00:37:34.540
+ And then that is up there.
+
+00:37:34.540 --> 00:37:35.540
+ Okay.
+
+00:37:35.540 --> 00:37:36.540
+ So I'm going to put it back.
+
+00:37:36.540 --> 00:37:37.540
+ I'm going to put it back.
+
+00:37:37.540 --> 00:37:55.540
+ And I'll print it up the top of the screen.
+
+00:37:55.540 --> 00:38:08.540
+ Um, and, uh, yeah, there's the, um, and so that's the, um, the keyboard.
+
+00:38:08.540 --> 00:38:12.540
+ So it's talking through the Babel key and it can either send the keystrokes to the PC
+
+00:38:12.540 --> 00:38:15.540
+ or wire that little wire to the little interface circuit.
+
+00:38:15.540 --> 00:38:18.540
+ And that then checks, um, not to some of the ingo's thing.
+
+00:38:18.540 --> 00:38:24.540
+ It, uh, listens to the appropriate address and then, uh, and then drops the, um, drops the keystroke onto the ZX.
+
+00:38:24.540 --> 00:38:30.540
+ And all of this, like I said, I, this is just a real killer fish.
+
+00:38:30.540 --> 00:38:36.540
+ That box there at the moment, the red button is, um, is a, is a project from an English guy.
+
+00:38:36.540 --> 00:38:40.540
+ Um, that originally, um, um, want to play HDMI onto his BBC micro.
+
+00:38:40.540 --> 00:38:49.540
+ Um, and so, uh, but that's ballooned out to basically support HDMI on all sorts of, um, of computers, um, all sorts of retro.
+
+00:38:49.540 --> 00:38:52.540
+ And what it does is it samples the video signal.
+
+00:38:52.540 --> 00:38:57.540
+ In this case, the yellow wire coming in the tops, the, uh, composite or composite.
+
+00:38:57.540 --> 00:39:01.540
+ Um, it samples it on a pixel basis.
+
+00:39:01.540 --> 00:39:03.540
+ Um, sort of re digitizes it.
+
+00:39:03.540 --> 00:39:09.540
+ And then, um, and then puts it out as HDMI, an HDMI monitor.
+
+00:39:09.540 --> 00:39:12.540
+ And it's pixel perfect when the screen does.
+
+00:39:12.540 --> 00:39:16.540
+ It's a bit blurry because of the thing, but it's actual perfectly formed pixels.
+
+00:39:16.540 --> 00:39:18.540
+ Cause it's something at exactly the right point.
+
+00:39:18.540 --> 00:39:23.540
+ Um, and if it was a color computer, it supports all the various color computers.
+
+00:39:23.540 --> 00:39:28.540
+ It also repalletizes it and then puts it out as the, um, um, the appropriate colored panel.
+
+00:39:28.540 --> 00:39:32.540
+ I've got it working with my old Amstrad CPC, and, and it works for the whole pilot.
+
+00:39:32.540 --> 00:39:34.540
+ About a dozen or so different machines.
+
+00:39:34.540 --> 00:39:36.540
+ And so that gives me my HDMI out.
+
+00:39:36.540 --> 00:39:39.540
+ Um, the USB converter stuff gives me my USB in.
+
+00:39:39.540 --> 00:39:44.540
+ All of this, I've got it as an internal board, but because the team is sort of more into
+
+00:39:44.540 --> 00:39:46.540
+ plugging things in and then solving things on the board.
+
+00:39:46.540 --> 00:39:52.540
+ I, um, I just banged together the extra interface to sort of show, um, show what it looks like.
+
+00:39:53.540 --> 00:39:57.540
+ Tim, what's the name of that, uh, that circuit?
+
+00:39:57.540 --> 00:40:01.540
+ It's, I, I know it, but I just can't, I can't pull it off.
+
+00:40:01.540 --> 00:40:02.540
+ Which one?
+
+00:40:02.540 --> 00:40:04.540
+ The, the video circuit.
+
+00:40:04.540 --> 00:40:09.540
+ Uh, it's called annoyingly not properly named RGB to HDMI.
+
+00:40:09.540 --> 00:40:11.540
+ Um, I can find the link for it.
+
+00:40:11.540 --> 00:40:12.540
+ Yeah.
+
+00:40:12.540 --> 00:40:17.540
+ And there's a, there's a funny name, um, for the GitHub repository for that.
+
+00:40:17.540 --> 00:40:18.540
+ I'll see if I can find that.
+
+00:40:18.540 --> 00:40:19.540
+ I know where it is.
+
+00:40:19.540 --> 00:40:22.540
+ Well, I'll say the, the box with the red button looks like if you press it,
+
+00:40:22.540 --> 00:40:24.540
+ you're going to destroy something.
+
+00:40:24.540 --> 00:40:25.540
+ No, no, Adam.
+
+00:40:25.540 --> 00:40:28.540
+ That's where the, that's the internet in that box.
+
+00:40:28.540 --> 00:40:29.540
+ Oh, is that right?
+
+00:40:29.540 --> 00:40:30.540
+ Yes.
+
+00:40:30.540 --> 00:40:33.540
+ The, um, yeah, just, um, hunted it down.
+
+00:40:33.540 --> 00:40:35.540
+ We're just looking for this.
+
+00:40:35.540 --> 00:40:36.540
+ Right.
+
+00:40:36.540 --> 00:40:39.540
+ I'll just drop the link into the channel.
+
+00:40:39.540 --> 00:40:43.540
+ Um, uh, uh, chat.
+
+00:40:43.540 --> 00:40:51.540
+ Um, yeah, what it is, is it's a, um, it's, it's, it's a guy who goes by the name of Hoblet.
+
+00:40:51.540 --> 00:40:54.540
+ It's done a chunk of the, uh, a separate guy that's done a chunk of it.
+
+00:40:54.540 --> 00:40:59.540
+ It's a, um, it's a little, um, CPOD, um, the, the Delta sampling.
+
+00:40:59.540 --> 00:41:04.540
+ And there's a, a Raspberry Pi that does the, um, HDMI.
+
+00:41:04.540 --> 00:41:09.540
+ So, um, oh, wrong one.
+
+00:41:09.540 --> 00:41:14.540
+ Sorry, get back to me.
+
+00:41:14.540 --> 00:41:15.540
+ Um, yeah.
+
+00:41:15.540 --> 00:41:20.540
+ So, um, so that gives me actually my, um, um, USB in the, the USB, I did two ways.
+
+00:41:20.540 --> 00:41:25.540
+ Um, the USB I've got, so you can plug a keyboard in, but it also USBs into the PC.
+
+00:41:25.540 --> 00:41:29.540
+ And that allows you to, uh, sort of remote control the ZX from the PC.
+
+00:41:29.540 --> 00:41:33.540
+ And it also lets you download code because, you know, downloading over a tape interface is crazy.
+
+00:41:33.540 --> 00:41:40.540
+ And so, um, it downloads a little, um, that then does the, then chats to do the high-speed download.
+
+00:41:40.540 --> 00:41:44.540
+ Um, and so that's, uh, the sort of USB to the PC side.
+
+00:41:44.540 --> 00:41:46.540
+ And then there's all sort of Python code.
+
+00:41:46.540 --> 00:41:47.540
+ You can run it the same.
+
+00:41:47.540 --> 00:41:52.540
+ We can just sort of send the file, just give it a P file and it'll, um, it'll transfer it down
+
+00:41:52.540 --> 00:41:56.540
+ in the sort of USB serial port to the ZX and, uh, and then run it.
+
+00:41:58.540 --> 00:41:59.540
+ Wow.
+
+00:41:59.540 --> 00:42:00.540
+ That's pretty fantastic.
+
+00:42:00.540 --> 00:42:04.540
+ I have a general question for you, Tim, if you don't mind going back in time, like 40 years.
+
+00:42:04.540 --> 00:42:10.540
+ Um, so I don't know anything about the ZX spectrum or, or the 81 over in New Zealand.
+
+00:42:10.540 --> 00:42:12.540
+ Uh, can you tell us like what it was like over there?
+
+00:42:12.540 --> 00:42:15.540
+ Like, you know, 40 years ago.
+
+00:42:15.540 --> 00:42:16.540
+ Yeah.
+
+00:42:16.540 --> 00:42:17.540
+ Yeah.
+
+00:42:17.540 --> 00:42:22.540
+ I mean, they, we, we were very, we were very English based, so we got all the English computers
+
+00:42:22.540 --> 00:42:23.540
+ large.
+
+00:42:23.540 --> 00:42:24.540
+ Yeah.
+
+00:42:24.540 --> 00:42:27.540
+ I mean, we did, we did get the Atari 400s and 800s at the time.
+
+00:42:27.540 --> 00:42:32.540
+ And I had a friend that, um, um, rather than, um, you know, get his dad to buy him a car,
+
+00:42:32.540 --> 00:42:36.540
+ got him to buy him an Atari at the time because they're quite expensive over here.
+
+00:42:36.540 --> 00:42:44.540
+ And so, um, um, I, I saved up money working sort of after I was at a, at a, at a shop, um, to, um, to,
+
+00:42:44.540 --> 00:42:46.540
+ to save up enough for the little ZX81.
+
+00:42:46.540 --> 00:42:49.540
+ So that, you know, the, the bigger machines were in a thousand dollars.
+
+00:42:49.540 --> 00:42:52.540
+ In fact, then you could buy a car for hundreds of dollars.
+
+00:42:52.540 --> 00:42:59.540
+ So, um, it, um, you know, the, we saw a BBC micro, uh, at a, um, at a, at a show and it was
+
+00:42:59.540 --> 00:43:04.540
+ like, that was two and a half thousand, which was just like, you know, that was what mom
+
+00:43:04.540 --> 00:43:08.540
+ and dad's car was, you know, it was, um, it was, um, it was a very expensive.
+
+00:43:08.540 --> 00:43:13.540
+ And so, um, yeah, the smaller machines, um, were really the anything optional for, for people
+
+00:43:13.540 --> 00:43:14.540
+ like myself.
+
+00:43:14.540 --> 00:43:16.540
+ Were you part of a user group or anything like that?
+
+00:43:16.540 --> 00:43:21.540
+ No, no, this is the first contribution I've done to any group anywhere, anytime.
+
+00:43:21.540 --> 00:43:23.540
+ So, um, it was never too late.
+
+00:43:23.540 --> 00:43:24.540
+ It's never too late.
+
+00:43:24.540 --> 00:43:25.540
+ Yeah.
+
+00:43:25.540 --> 00:43:26.540
+ Yeah.
+
+00:43:26.540 --> 00:43:27.540
+ Yeah.
+
+00:43:27.540 --> 00:43:29.540
+ It's not talking about this contact these people.
+
+00:43:29.540 --> 00:43:35.540
+ So, um, so yeah, I don't normally share either any, any, any form, whether that's just chatting
+
+00:43:35.540 --> 00:43:41.540
+ to people or, or blog posts or reply things or, um, yeah, I just do my own little thing
+
+00:43:41.540 --> 00:43:42.540
+ in my own little world.
+
+00:43:42.540 --> 00:43:45.540
+ And Tim, I'm fun to branch out.
+
+00:43:45.540 --> 00:43:46.540
+ I'm glad you found us.
+
+00:43:46.540 --> 00:43:47.540
+ Yeah.
+
+00:43:47.540 --> 00:43:48.540
+ That was awesome.
+
+00:43:48.540 --> 00:43:50.540
+ That was really cool.
+
+00:43:50.540 --> 00:43:51.540
+ Yeah.
+
+00:43:51.540 --> 00:43:55.540
+ There's, there's actually quite a bit more rabbit hole.
+
+00:43:55.540 --> 00:44:02.540
+ Um, but, but I mean, I just don't want to, there's, there's an entire, like, my, um,
+
+00:44:02.540 --> 00:44:05.540
+ my opinion is to fill the hole and ZX81 from scratch.
+
+00:44:05.540 --> 00:44:12.540
+ So, um, this online, um, um, articles to the 3D printed case, which is the top and the
+
+00:44:12.540 --> 00:44:13.540
+ bottom.
+
+00:44:13.540 --> 00:44:14.540
+ Oh my gosh.
+
+00:44:14.540 --> 00:44:19.540
+ So, um, and that lets me print a case and then I'm just a little, you know, show, but
+
+00:44:19.540 --> 00:44:20.540
+ don't tell thing.
+
+00:44:20.540 --> 00:44:23.540
+ Um, I'm building a ZX from scratch with, uh, like surface ground components.
+
+00:44:23.540 --> 00:44:24.540
+ No UI.
+
+00:44:24.540 --> 00:44:29.540
+ And then, and there's a whole sort of sub project around that as well.
+
+00:44:29.540 --> 00:44:32.540
+ Well, there's, there's a way to, I get obsessed.
+
+00:44:32.540 --> 00:44:33.540
+ Yeah, I guess so.
+
+00:44:33.540 --> 00:44:35.540
+ But that's in a good way, in a good way.
+
+00:44:35.540 --> 00:44:39.540
+ Now you're, so you're rebuilding the ZX81 or not the 80.
+
+00:44:39.540 --> 00:44:42.540
+ Cause the 80, I know that they can do from component parts, right?
+
+00:44:42.540 --> 00:44:43.540
+ Yeah.
+
+00:44:43.540 --> 00:44:44.540
+ Yeah.
+
+00:44:44.540 --> 00:44:45.540
+ Yeah.
+
+00:44:45.540 --> 00:44:46.540
+ Yeah.
+
+00:44:46.540 --> 00:44:47.540
+ Yeah.
+
+00:44:47.540 --> 00:44:48.540
+ There's the schematic.
+
+00:44:48.540 --> 00:44:49.540
+ You can just do that from off the shelf.
+
+00:44:49.540 --> 00:44:51.540
+ Um, sort of so-called jelly bean logic, uh, and chips, you know?
+
+00:44:51.540 --> 00:44:52.540
+ Yeah.
+
+00:44:52.540 --> 00:44:57.540
+ So this is the, the proper ZX81 with, um, it's another of, uh, Wolf's designs.
+
+00:44:57.540 --> 00:45:03.540
+ Um, you know, it's got a bank switching and, um, and, and a pile of extra memory in it.
+
+00:45:03.540 --> 00:45:05.540
+ Um, and it's, it's quite a good design.
+
+00:45:05.540 --> 00:45:12.540
+ Uh, it does the high-res graphics and, um, well, high-res 256 by 192, but you know,
+
+00:45:12.540 --> 00:45:14.540
+ high-res for the ZX.
+
+00:45:14.540 --> 00:45:17.540
+ Is that his ZX97 design?
+
+00:45:17.540 --> 00:45:18.540
+ That's the 97.
+
+00:45:18.540 --> 00:45:19.540
+ Yes.
+
+00:45:19.540 --> 00:45:23.540
+ I've got that as the SMB on a, on a board just behind me.
+
+00:45:23.540 --> 00:45:24.540
+ Nice.
+
+00:45:24.540 --> 00:45:25.540
+ Which works fine.
+
+00:45:25.540 --> 00:45:27.540
+ I just, there's a bit of a bug with the high-res graphics on it.
+
+00:45:27.540 --> 00:45:28.540
+ So I'll just fix that.
+
+00:45:28.540 --> 00:45:29.540
+ Very cool.
+
+00:45:29.540 --> 00:45:31.540
+ And it sort of fits on a 10 by 10 board.
+
+00:45:31.540 --> 00:45:35.540
+ And the original ZX97 was spread across three, um, PCBs.
+
+00:45:35.540 --> 00:45:41.540
+ Um, and as you saw from, um, that, the little board that I made that you can have a PCB
+
+00:45:41.540 --> 00:45:43.540
+ made in China, but these are $2.
+
+00:45:43.540 --> 00:45:48.540
+ Um, and if you want them this week, um, they'll DHL to them for 20 bucks.
+
+00:45:48.540 --> 00:45:50.540
+ So $22 for five of these.
+
+00:45:50.540 --> 00:45:54.540
+ So you can have a, um, a PCB made for quite cheap.
+
+00:45:54.540 --> 00:45:58.540
+ And the PCB on the ZX97 is like a four-layer one, but then they're not that much more expensive.
+
+00:45:58.540 --> 00:46:01.540
+ It's like $8 for five.
+
+00:46:01.540 --> 00:46:07.540
+ Um, so yeah, that's, that's the, I'm guessing you're using JLC PCB.
+
+00:46:07.540 --> 00:46:08.540
+ That is them.
+
+00:46:08.540 --> 00:46:09.540
+ Yeah.
+
+00:46:09.540 --> 00:46:14.540
+ But, um, the other option, um, they're the two big, big players in there.
+
+00:46:14.540 --> 00:46:15.540
+ Yeah.
+
+00:46:15.540 --> 00:46:20.540
+ PCB weighs like $5 or $4 for five boards and JLC is $2 for the first.
+
+00:46:20.540 --> 00:46:21.540
+ Yeah.
+
+00:46:21.540 --> 00:46:23.540
+ David, David, which one do you use?
+
+00:46:23.540 --> 00:46:24.540
+ I use JLC.
+
+00:46:25.540 --> 00:46:31.540
+ And then I, and then I anxiously watch the shipment, you know, leave, uh, China or take forever
+
+00:46:31.540 --> 00:46:32.540
+ to leave China.
+
+00:46:32.540 --> 00:46:33.540
+ Right.
+
+00:46:33.540 --> 00:46:34.540
+ And then finally it hits DHL.
+
+00:46:34.540 --> 00:46:40.540
+ And finally, you know, once, once it hits DHL, it moves a little quicker, but there's,
+
+00:46:40.540 --> 00:46:41.540
+ there's a long delay.
+
+00:46:41.540 --> 00:46:43.540
+ I feel for you.
+
+00:46:43.540 --> 00:46:45.540
+ I use PCB way.
+
+00:46:45.540 --> 00:46:46.540
+ Same thing.
+
+00:46:46.540 --> 00:46:47.540
+ Yeah.
+
+00:46:47.540 --> 00:46:50.540
+ You got to find something else to do for two weeks.
+
+00:46:50.540 --> 00:46:56.540
+ Hey, so I want to ask Ryan gray.
+
+00:46:56.540 --> 00:47:01.540
+ Um, to, to give us a shout out.
+
+00:47:01.540 --> 00:47:03.540
+ Tell us, tell us about yourself, Ryan.
+
+00:47:03.540 --> 00:47:04.540
+ You might have to unmute.
+
+00:47:04.540 --> 00:47:05.540
+ Am I unmuted there?
+
+00:47:05.540 --> 00:47:06.540
+ You are.
+
+00:47:06.540 --> 00:47:07.540
+ Okay.
+
+00:47:07.540 --> 00:47:20.540
+ Well, yeah, I just recently found you guys and, uh, I've been more recently, uh, during
+
+00:47:20.540 --> 00:47:28.540
+ pandemic times, set up more binge and started dragging stuff out of the garage, fixing it
+
+00:47:28.540 --> 00:47:29.540
+ up.
+
+00:47:29.540 --> 00:47:38.540
+ Um, with the idea eventually I get to my, uh, the old computers and, uh, I'd squirreled away
+
+00:47:38.540 --> 00:47:39.540
+ quite a bit of stuff.
+
+00:47:39.540 --> 00:47:40.540
+ It turns out.
+
+00:47:40.540 --> 00:47:48.540
+ And, uh, yeah, I was just trying to plug up some of the, the, uh, the TS-1000
+
+00:47:48.540 --> 00:47:55.540
+ and I got, uh, most of them had a problem with the keyboard.
+
+00:47:55.540 --> 00:48:02.540
+ So, but I bought, found some at state sales, you know, and, uh,
+
+00:48:02.540 --> 00:48:05.540
+ You found those recently and locally.
+
+00:48:05.540 --> 00:48:06.540
+ Yeah.
+
+00:48:06.540 --> 00:48:08.540
+ Just, just nearby.
+
+00:48:08.540 --> 00:48:14.540
+ Um, I was just trying out this, they need some like, uh, yeah, like this one, you know,
+
+00:48:14.540 --> 00:48:17.540
+ one row, one half rows broken on the table.
+
+00:48:17.540 --> 00:48:18.540
+ That sort of thing.
+
+00:48:20.540 --> 00:48:24.540
+ One for parts, a couple of old, you know, books and things.
+
+00:48:24.540 --> 00:48:25.540
+ Oh, cool.
+
+00:48:26.540 --> 00:48:29.540
+ And, uh, David has that one archived?
+
+00:48:29.540 --> 00:48:30.540
+ Come on, David.
+
+00:48:30.540 --> 00:48:31.540
+ Come on.
+
+00:48:31.540 --> 00:48:32.540
+ That's not my head.
+
+00:48:32.540 --> 00:48:33.540
+ Come on.
+
+00:48:33.540 --> 00:48:34.540
+ Come on.
+
+00:48:34.540 --> 00:48:35.540
+ Let us know.
+
+00:48:36.540 --> 00:48:37.540
+ Handbook.
+
+00:48:37.540 --> 00:48:38.540
+ Handbook.
+
+00:48:38.540 --> 00:48:38.540
+ I don't know.
+
+00:48:38.540 --> 00:48:42.540
+ I've got my, I've got, I bought some of those replacement.
+
+00:48:42.540 --> 00:48:47.540
+ Uh, probably just one of those replacement.
+
+00:48:47.540 --> 00:49:03.540
+ Uh, remanufactured, uh, keyboards to hopefully put in, I have my original, original box from the, uh, of my 81.
+
+00:49:03.540 --> 00:49:07.540
+ Um, also have lots of these old, you may remember all these things.
+
+00:49:07.540 --> 00:49:08.540
+ Oh, yes.
+
+00:49:08.540 --> 00:49:10.540
+ Um, actually, I don't know what that is.
+
+00:49:10.540 --> 00:49:11.540
+ What was that?
+
+00:49:11.540 --> 00:49:12.540
+ Oh yeah.
+
+00:49:12.540 --> 00:49:12.540
+ Yeah.
+
+00:49:12.540 --> 00:49:13.540
+ Bring that back on just for a minute, Ryan.
+
+00:49:13.540 --> 00:49:14.540
+ Gladstone.
+
+00:49:14.540 --> 00:49:15.540
+ Yeah.
+
+00:49:15.540 --> 00:49:16.540
+ The Gladstone.
+
+00:49:16.540 --> 00:49:17.540
+ Callouts.
+
+00:49:17.540 --> 00:49:18.540
+ I would send off for.
+
+00:49:18.540 --> 00:49:19.540
+ Yeah.
+
+00:49:19.540 --> 00:49:25.540
+ So Ryan, can you hold it up so that people can see the, the address, the, the street address?
+
+00:49:27.540 --> 00:49:30.540
+ Oh, um, I think it's on the back.
+
+00:49:30.540 --> 00:49:31.540
+ It should be on the back.
+
+00:49:31.540 --> 00:49:32.540
+ Yeah.
+
+00:49:32.540 --> 00:49:33.540
+ There we are.
+
+00:49:33.540 --> 00:49:34.540
+ It should be 1580.
+
+00:49:34.540 --> 00:49:35.540
+ Yeah.
+
+00:49:35.540 --> 00:49:36.540
+ 1585 Kenmore Avenue.
+
+00:49:36.540 --> 00:49:37.540
+ So Ryan.
+
+00:49:37.540 --> 00:49:38.540
+ Yeah.
+
+00:49:38.540 --> 00:49:44.540
+ If, if I went out, if I went out in my front yard and threw a rock really hard, I would hit that building.
+
+00:49:44.540 --> 00:49:45.540
+ Yeah.
+
+00:49:45.540 --> 00:49:46.540
+ Wow.
+
+00:49:46.540 --> 00:49:47.540
+ That's pretty cool.
+
+00:49:47.540 --> 00:49:48.540
+ Yeah.
+
+00:49:48.540 --> 00:49:49.540
+ Original, uh, invoice there.
+
+00:49:49.540 --> 00:49:50.540
+ Oh dear.
+
+00:49:50.540 --> 00:49:51.540
+ Did you pay 49 bucks?
+
+00:49:51.540 --> 00:49:52.540
+ Is that what that was?
+
+00:49:52.540 --> 00:49:53.540
+ $49?
+
+00:49:53.540 --> 00:49:54.540
+ That's the RAM pack.
+
+00:49:54.540 --> 00:49:55.540
+ Oh, the RAM pack.
+
+00:49:55.540 --> 00:50:04.540
+ When the price dropped from 150 to a hundred, we could splurge and get the RAM pack.
+
+00:50:04.540 --> 00:50:07.540
+ And, uh, yeah.
+
+00:50:07.540 --> 00:50:08.540
+ Yeah.
+
+00:50:08.540 --> 00:50:14.540
+ So it's all the, it was all worn off.
+
+00:50:14.540 --> 00:50:22.540
+ I did a composite mod back in the day that I had to redo when I dug it out.
+
+00:50:22.540 --> 00:50:28.540
+ And then that's when I found that the keyboard cable had, had all broken off.
+
+00:50:28.540 --> 00:50:37.540
+ Um, but yeah, I found out online there, there was like a lot of discussion, uh, about that.
+
+00:50:37.540 --> 00:50:43.540
+ Uh, you know, they didn't realize Sinclair sold these and you got us spec one.
+
+00:50:43.540 --> 00:50:44.540
+ Okay.
+
+00:50:44.540 --> 00:50:45.540
+ Back in the day.
+
+00:50:45.540 --> 00:50:46.540
+ I don't know if that's focused.
+
+00:50:46.540 --> 00:50:47.540
+ Um, yeah.
+
+00:50:47.540 --> 00:50:48.540
+ Yeah.
+
+00:50:48.540 --> 00:50:54.540
+ You know, an NTSC, you know, this came out of, what was it?
+
+00:50:54.540 --> 00:50:57.540
+ Nashville, New Hampshire office.
+
+00:50:57.540 --> 00:50:58.540
+ Yeah.
+
+00:50:58.540 --> 00:51:07.540
+ And, uh, not long before Timex started, uh, selling them the one thousands.
+
+00:51:07.540 --> 00:51:14.540
+ Um, what I tore off of the keyboard was this, this old, uh, accessory.
+
+00:51:14.540 --> 00:51:26.540
+ Uh, that, uh, I think at some point after, uh, they, my, uh, my brother was using it.
+
+00:51:26.540 --> 00:51:29.540
+ And my, I think my mom bought this cause he didn't like those little keys.
+
+00:51:29.540 --> 00:51:31.540
+ So it has like a little rubber dome.
+
+00:51:31.540 --> 00:51:32.540
+ So that's a rubbery one.
+
+00:51:33.540 --> 00:51:35.540
+ You just stuck this down on the keyboard.
+
+00:51:35.540 --> 00:51:38.540
+ So it kind of mangled it a bit, trying to take it off.
+
+00:51:38.540 --> 00:51:40.540
+ But cause it'd been on there forever.
+
+00:51:40.540 --> 00:51:43.540
+ Does it actually function better or worse?
+
+00:51:43.540 --> 00:51:44.540
+ It seems.
+
+00:51:44.540 --> 00:51:46.540
+ I, you know, that's debatable.
+
+00:51:46.540 --> 00:51:50.540
+ So Ryan, that one is, but the one you have is rubbery.
+
+00:51:50.540 --> 00:51:53.540
+ And is there a little hard frame that sort of goes around the outside of it?
+
+00:51:55.540 --> 00:51:56.540
+ No, no.
+
+00:51:56.540 --> 00:51:57.540
+ It's just that.
+
+00:51:57.540 --> 00:51:58.540
+ Just that.
+
+00:51:58.540 --> 00:52:02.540
+ And it had adhesive and you stuck it right on it.
+
+00:52:02.540 --> 00:52:03.540
+ It did have this.
+
+00:52:03.540 --> 00:52:10.540
+ Just overly, I guess you, I guess you could write, uh, some game stuff on it.
+
+00:52:10.540 --> 00:52:12.540
+ And, uh,
+
+00:52:12.540 --> 00:52:16.540
+ So that one looks like, I think that that's the second base.
+
+00:52:16.540 --> 00:52:17.540
+ Um, you can stick that over there.
+
+00:52:17.540 --> 00:52:29.540
+ And I guess you could probably manage to put little, make stickers for some games on there, I suppose, or, uh, some, maybe like a word processor or something.
+
+00:52:29.540 --> 00:52:32.540
+ So Ryan, there were two, there were two kinds of varieties of that.
+
+00:52:32.540 --> 00:52:40.540
+ There was one made by a company called file 60 and it was all hard plastic and the little buttons were hard plastic.
+
+00:52:40.540 --> 00:52:45.540
+ And then there was another company called second base, which I think is the one that you have.
+
+00:52:45.540 --> 00:52:47.540
+ I've never actually seen one of those before.
+
+00:52:47.540 --> 00:53:01.540
+ So I, I had thought that it was just a black version of the file 61, but that's really cool to see that there was a rubbery, uh, keyboard instead of, uh, the, the hard plastic keyword version.
+
+00:53:01.540 --> 00:53:12.540
+ Well, I guess, I guess actually this, this, this labeled, this lighter gray label there is actually a little thing that obviously they, they stuck over it.
+
+00:53:12.540 --> 00:53:13.540
+ It's labeled.
+
+00:53:14.540 --> 00:53:22.540
+ I do have to say that seeing, seeing that makes me understand why Ingo and Tim are making their keyboards because that is pretty horrible looking.
+
+00:53:22.540 --> 00:53:24.540
+ I have to admit.
+
+00:53:26.540 --> 00:53:27.540
+ Yes.
+
+00:53:27.540 --> 00:53:28.540
+ Somewhere down here.
+
+00:53:28.540 --> 00:53:30.540
+ I, I did see.
+
+00:53:31.540 --> 00:53:33.540
+ I can get it out.
+
+00:53:37.540 --> 00:53:39.540
+ I sort of made my own back in the day.
+
+00:53:43.540 --> 00:53:44.540
+ Apparently.
+
+00:53:44.540 --> 00:53:45.540
+ Oh, wow.
+
+00:53:45.540 --> 00:53:50.540
+ I just cut it out of some, a little piece of paper.
+
+00:53:50.540 --> 00:53:56.540
+ And, uh, so you had like a little, it gave you something of a little tactile thing.
+
+00:53:56.540 --> 00:54:01.540
+ And then I just stuck that over the, over there.
+
+00:54:01.540 --> 00:54:04.540
+ So that, that was a funny, I'd forgotten about that.
+
+00:54:04.540 --> 00:54:08.540
+ So did you and your brother each have a different, uh, ZX81?
+
+00:54:08.540 --> 00:54:09.540
+ No.
+
+00:54:09.540 --> 00:54:10.540
+ No.
+
+00:54:10.540 --> 00:54:14.540
+ Um, no, he just wanted to, something to play with.
+
+00:54:14.540 --> 00:54:15.540
+ Right.
+
+00:54:15.540 --> 00:54:19.540
+ And so I, I had a 2068 after that.
+
+00:54:19.540 --> 00:54:32.540
+ Um, and like all the rest of us, uh, and eagerly anticipated what was coming in that promised famous photo of all the accessories that were coming.
+
+00:54:32.540 --> 00:54:35.540
+ Um, and I followed the British market quite a bit.
+
+00:54:35.540 --> 00:54:42.540
+ I actually had a friend, uh, who was from England and his dad would back and forth all the time.
+
+00:54:42.540 --> 00:54:44.540
+ Um, and so he would bring us stuff.
+
+00:54:44.540 --> 00:54:48.540
+ We we'd say, okay, we want some, he'd pick up some of the magazines.
+
+00:54:48.540 --> 00:54:51.540
+ So I got a few of the British mags, a few issues.
+
+00:54:51.540 --> 00:54:59.540
+ And, uh, in fact, probably had that here of, uh, I know I've got one.
+
+00:54:59.540 --> 00:55:00.540
+ Yeah.
+
+00:55:00.540 --> 00:55:01.540
+ Here we go.
+
+00:55:01.540 --> 00:55:02.540
+ Oh, here's a couple.
+
+00:55:02.540 --> 00:55:05.540
+ So the old scene player user.
+
+00:55:07.540 --> 00:55:09.540
+ I think this is later.
+
+00:55:13.540 --> 00:55:14.540
+ You know, it was all about the games.
+
+00:55:14.540 --> 00:55:18.540
+ That was the things that, that must be a much later one.
+
+00:55:18.540 --> 00:55:22.540
+ Cause I said, I see on the front cover, it's talking about the Sam coupe or Sam coop or whatever.
+
+00:55:22.540 --> 00:55:23.540
+ Yeah.
+
+00:55:23.540 --> 00:55:24.540
+ Yeah.
+
+00:55:24.540 --> 00:55:25.540
+ That's a weird machine.
+
+00:55:25.540 --> 00:55:26.540
+ Um, this is, uh, yeah.
+
+00:55:26.540 --> 00:55:27.540
+ Oh yeah.
+
+00:55:27.540 --> 00:55:29.540
+ This is January, 1990.
+
+00:55:31.540 --> 00:55:34.540
+ Um, which I think I picked up much later.
+
+00:55:34.540 --> 00:55:38.540
+ Um, yeah.
+
+00:55:38.540 --> 00:55:44.540
+ And then I have a few issues of sink and that.
+
+00:55:44.540 --> 00:55:47.540
+ And then, so I dug out my old box of cassette tapes.
+
+00:55:47.540 --> 00:55:50.540
+ This is maybe one of my questions I was trying to answer.
+
+00:55:50.540 --> 00:55:52.540
+ So there you go.
+
+00:55:52.540 --> 00:55:54.540
+ I had this big box of cassette tapes.
+
+00:55:54.540 --> 00:55:56.540
+ I'd picked up surplus.
+
+00:55:56.540 --> 00:55:57.540
+ Oh my.
+
+00:55:59.540 --> 00:56:01.540
+ Look at all those cassettes, Adam.
+
+00:56:01.540 --> 00:56:03.540
+ That's what I would put my programs on.
+
+00:56:03.540 --> 00:56:05.540
+ So they're kind of crap quality.
+
+00:56:06.540 --> 00:56:11.540
+ Um, I do have a few, uh, commercial ones.
+
+00:56:11.540 --> 00:56:20.540
+ It was a silver soft compiler for the 81.
+
+00:56:20.540 --> 00:56:24.540
+ Oh, that would have been something from England that your friend's dad brought back with them.
+
+00:56:24.540 --> 00:56:28.540
+ Or, uh, yes.
+
+00:56:28.540 --> 00:56:29.540
+ Yeah.
+
+00:56:29.540 --> 00:56:30.540
+ That was one of them.
+
+00:56:30.540 --> 00:56:32.540
+ That's, that's a good friend, you know?
+
+00:56:32.540 --> 00:56:35.540
+ So, uh, yeah, it was kind of funny.
+
+00:56:35.540 --> 00:56:39.540
+ Cause then he wound up having a TS 1000 as the British guy.
+
+00:56:39.540 --> 00:56:40.540
+ Of course.
+
+00:56:40.540 --> 00:56:41.540
+ Funny.
+
+00:56:41.540 --> 00:56:42.540
+ When he lived here.
+
+00:56:42.540 --> 00:56:48.540
+ But, um, yeah, there's, there's the, I didn't, I forgot.
+
+00:56:48.540 --> 00:56:57.540
+ Maybe I picked these up probably at, uh, various sales later, or I'd go some of the thrift shops.
+
+00:56:57.540 --> 00:57:03.540
+ So I've got, uh, flight simulator program and a few couple others.
+
+00:57:03.540 --> 00:57:11.540
+ Um, one that he did bring back that he really anticipated was, uh, uh, Michael Orwin.
+
+00:57:12.540 --> 00:57:18.540
+ This is cassette or a bunch of these games you'd find in that Gladstone catalog.
+
+00:57:18.540 --> 00:57:19.540
+ It's sold for 10 bucks each year.
+
+00:57:19.540 --> 00:57:22.540
+ It was on a cassette for like maybe 15 pounds or something.
+
+00:57:23.540 --> 00:57:24.540
+ Oh, wow.
+
+00:57:24.540 --> 00:57:27.540
+ So there's a bunch on heroes.
+
+00:57:27.540 --> 00:57:32.540
+ You know, I have a question about that software that you're talking about.
+
+00:57:32.540 --> 00:57:37.540
+ And, uh, maybe I sort of brought it up in a group this week after David posted the software
+
+00:57:37.540 --> 00:57:41.540
+ catalog of the, um, early Timex 1000 software.
+
+00:57:41.540 --> 00:57:45.540
+ And there was some weird stuff in there, like how to build your own solar panels and not,
+
+00:57:45.540 --> 00:57:48.540
+ not how to build them, but like how to design your own solar panels.
+
+00:57:48.540 --> 00:57:51.540
+ And it was, this was stuff that was supposed to come out from Timex or at least supposedly
+
+00:57:51.540 --> 00:57:52.540
+ from the catalog.
+
+00:57:52.540 --> 00:57:54.540
+ Like did that kind of stuff come out?
+
+00:57:55.540 --> 00:57:57.540
+ Like how extensive was the catalog?
+
+00:57:57.540 --> 00:57:59.540
+ So there was, there was some vaporware.
+
+00:58:00.540 --> 00:58:01.540
+ Okay.
+
+00:58:01.540 --> 00:58:07.540
+ Um, and especially on the 2068 side, there were things that were announced that did not
+
+00:58:07.540 --> 00:58:10.540
+ get, um, that did not come out.
+
+00:58:10.540 --> 00:58:13.540
+ Uh, and, and, and a couple of those things.
+
+00:58:13.540 --> 00:58:20.540
+ Um, there was a woman, um, Marty Warner Dubay who worked at Timex.
+
+00:58:21.540 --> 00:58:33.540
+ And, uh, when, when, when Timex sort of shut down, um, the, uh, she and her husband and her
+
+00:58:33.540 --> 00:58:42.540
+ dad had a company called games to live by, learn by games to learn by, and they were able to release
+
+00:58:42.540 --> 00:58:55.540
+ some, um, um, some of that software that did not get released, uh, by Timex.
+
+00:58:55.540 --> 00:58:59.540
+ Uh, so Ryan, I want to give Stuart a plug here for a second.
+
+00:58:59.540 --> 00:59:09.540
+ If you want to put a, uh, moderately better keyboard on your, um, your 1000s, I think that
+
+00:59:09.540 --> 00:59:13.540
+ Stuart has, um, his little circuit board.
+
+00:59:13.540 --> 00:59:20.540
+ That's got these little micro switch, uh, uh, buttons on it that might fit, uh, might work well
+
+00:59:20.540 --> 00:59:23.540
+ underneath that rubber, uh, keyboard thing you have.
+
+00:59:24.540 --> 00:59:30.540
+ Um, because it's designed for the, uh, the spectrum.
+
+00:59:30.540 --> 00:59:31.540
+ Is that right, Stuart?
+
+00:59:32.540 --> 00:59:33.540
+ Or is it designed for the 1000?
+
+00:59:34.540 --> 00:59:43.540
+ Um, well, what I'm selling on eBay, uh, all these products come from Ginger Electronics
+
+00:59:43.540 --> 00:59:44.540
+ in Germany.
+
+00:59:44.540 --> 00:59:50.540
+ And basically he's put, um, tactile switches on a printed circuit board.
+
+00:59:51.540 --> 00:59:57.540
+ And, uh, this is a direct replacement for the ZX81 or the TS1000.
+
+00:59:58.540 --> 00:59:58.540
+ Okay.
+
+00:59:58.540 --> 01:00:07.540
+ And it has, it's, it's, it's very, you don't need the rubber because what happens is you have
+
+01:00:07.540 --> 01:00:17.540
+ the keyboard with the tactile switches and, um, you get a great, they're very easy to push.
+
+01:00:17.540 --> 01:00:20.540
+ You get a lot of tactical tile feedback from them.
+
+01:00:20.540 --> 01:00:25.540
+ I guess it's probably got a disc that inverts, you know, a little metal thing or something.
+
+01:00:25.540 --> 01:00:26.540
+ So they're very clicky.
+
+01:00:27.540 --> 01:00:37.540
+ And then he just lays a, um, a membrane on top of that, which gets you the, um, the key labels.
+
+01:00:38.540 --> 01:00:48.540
+ It's very similar to, um, the top layer of the original ZX81 TS1000, uh, keyboards.
+
+01:00:48.540 --> 01:00:54.540
+ The only thing is, I guess the enter key is the ZX81 as opposed to the TS1000.
+
+01:00:54.540 --> 01:01:00.540
+ So other than the key being labeled differently, but functionally the same, I'd say they're not marginally better.
+
+01:01:00.540 --> 01:01:03.540
+ I'd say the keyboards are excellent.
+
+01:01:03.540 --> 01:01:08.540
+ It doesn't change the form factor of the, uh, of, of your computer.
+
+01:01:08.540 --> 01:01:11.540
+ And they're, they're great.
+
+01:01:11.540 --> 01:01:23.540
+ Um, uh, if anybody here, uh, what I forget, I think I, I asked something like $35 for them on eBay.
+
+01:01:23.540 --> 01:01:30.540
+ But if anybody in the group wants one closer to my cost, which is probably about half that, uh, you can let me know.
+
+01:01:30.540 --> 01:01:33.540
+ And I'd be happy to get some out at cost.
+
+01:01:33.540 --> 01:01:43.540
+ Um, uh, just so people within the group get some other pin, some additional opinions other than mine, but I think they're great.
+
+01:01:43.540 --> 01:01:53.540
+ I mean, you can type very comfortably, very quickly and, and you don't have to push hard because, you know, you, you, you know, immediately you've pushed hard enough.
+
+01:01:53.540 --> 01:01:55.540
+ So I think they're a great solution.
+
+01:01:55.540 --> 01:01:57.540
+ Um, yeah.
+
+01:01:57.540 --> 01:01:59.540
+ And they go right into the same connectors.
+
+01:01:59.540 --> 01:02:01.540
+ Um, yeah.
+
+01:02:01.540 --> 01:02:07.540
+ So, uh, uh, now I also, I mean, people mentioned repairing 1500s.
+
+01:02:07.540 --> 01:02:13.540
+ He has made those keyboards and actually actually had that keyboard.
+
+01:02:13.540 --> 01:02:21.540
+ I mean, I don't know anybody with a Z 80 with a bad keyboard, but he actually has the same underlying.
+
+01:02:21.540 --> 01:02:27.540
+ Um, printed circuit board and a, and he has a different cover.
+
+01:02:27.540 --> 01:02:40.540
+ If you have a Z 80 instead of as a, uh, as the X 81 or one, but I don't bother to sell it because for the, I haven't put it up, but I have them, you know, I have them here.
+
+01:02:40.540 --> 01:02:49.540
+ Likewise, he's used the same technology to build keyboards for this spectrum, the original spectrum.
+
+01:02:49.540 --> 01:02:53.540
+ And that layout fits to TS 1000, uh, 1500.
+
+01:02:53.540 --> 01:02:54.540
+ I'm sorry.
+
+01:02:54.540 --> 01:03:06.540
+ So, um, if anybody has spectrums, I mean, uh, TS 1000s in need of, um, replacement keyboards.
+
+01:03:06.540 --> 01:03:08.540
+ I actually have that keyboard.
+
+01:03:08.540 --> 01:03:16.540
+ You have to put that under your, he doesn't, he makes an overlay for the spectrum, but he doesn't make an overlay printed for the.
+
+01:03:16.540 --> 01:03:28.540
+ Um, but if you keep your, um, if you keep your rubber key caps and sit that on the 1500, this board will fit under it and repair your 1500.
+
+01:03:28.540 --> 01:03:40.540
+ And I haven't installed, mostly I haven't put that up on eBay because, um, I don't like to actually sell anything that I haven't installed myself.
+
+01:03:40.540 --> 01:03:44.540
+ I put his keyboards on several DX 81 and they're great.
+
+01:03:44.540 --> 01:03:52.540
+ Um, I do have some 1500s that have bad keyboards, but that's a project for the summer.
+
+01:03:52.540 --> 01:04:06.540
+ Um, my tiny one bedroom Brooklyn apartment has, I've hit the limits, um, uh, uh, of how much stuff I can do here and, and keep my marriage together.
+
+01:04:06.540 --> 01:04:11.540
+ Um, between her line collection, her knitting and my computer stuff, right.
+
+01:04:11.540 --> 01:04:18.540
+ You know, we're kind of balanced, but actually we opened the summer cottage a week ago and we'll start going up regularly.
+
+01:04:18.540 --> 01:04:20.540
+ You know, by the end of the month.
+
+01:04:20.540 --> 01:04:30.540
+ And then I have a lot of, um, this summer I expect to, um, play with stuff that I haven't played with in, you know, like 35 years.
+
+01:04:30.540 --> 01:04:51.540
+ I have a large, uh, dozens of ZX 81s that I'm probably going to wholesale just change the keyboards and put 16 K Rams and, and sell them as working, you know, especially because there's ZX 81, their channel 33 UH, UHF.
+
+01:04:51.540 --> 01:04:56.540
+ I'm just going to convert all, uh, you know, them all to composite video.
+
+01:04:56.540 --> 01:05:13.540
+ I was very interested in that project that was shown with the, um, the, the, the DMI output that actually samples the, the video and, um, you know, reconstructs a perfect signal.
+
+01:05:13.540 --> 01:05:14.540
+ That's a great idea.
+
+01:05:14.540 --> 01:05:16.540
+ Yeah, it's, it's a pretty amazing thing.
+
+01:05:16.540 --> 01:05:21.540
+ Um, but like, like Tim says, it needs a raspberry pie.
+
+01:05:21.540 --> 01:05:30.540
+ It needs there's a, there's a separate, um, sort of interface board for different computers.
+
+01:05:30.540 --> 01:05:33.540
+ There's like a six bit and a 12 bit and a whatever, but yeah.
+
+01:05:33.540 --> 01:05:34.540
+ Yeah.
+
+01:05:34.540 --> 01:05:48.540
+ But there are, um, there are really tiny form factor processors these days, um, that have a high enough clock, you know, to, to do what the raspberry pie is doing.
+
+01:05:48.540 --> 01:05:57.540
+ Um, um, where I imagine, um, you know, where it may not happen right away, but somebody else is going to end up doing the same thing.
+
+01:05:57.540 --> 01:06:01.540
+ I'm sure where they'll actually sample and reconstruct it.
+
+01:06:01.540 --> 01:06:10.540
+ And, um, who knows, they may have a Bluetooth in there and you'll just take your Bluetooth keyboard and regular keyboard and it'll remap everything.
+
+01:06:10.540 --> 01:06:11.540
+ Yeah.
+
+01:06:11.540 --> 01:06:14.540
+ Well, I think that segues into Jeff's project.
+
+01:06:14.540 --> 01:06:15.540
+ Huh?
+
+01:06:15.540 --> 01:06:16.540
+ Yeah.
+
+01:06:16.540 --> 01:06:18.540
+ I think that segues into Jeff's project.
+
+01:06:18.540 --> 01:06:19.540
+ Yeah.
+
+01:06:19.540 --> 01:06:20.540
+ Yeah.
+
+01:06:20.540 --> 01:06:23.540
+ Just, Stuart, I, I'm actually got a side project doing exactly that.
+
+01:06:23.540 --> 01:06:26.540
+ The, um, the raspberry pie runs at like 50 degrees.
+
+01:06:26.540 --> 01:06:28.540
+ It's not the sort of thing you want to put inside as edX.
+
+01:06:28.540 --> 01:06:38.540
+ So I've got a separate project to do that with one of the modern high-speed microprocessors to do exactly what you're saying without a CPLD and without a raspberry pie operating system sort of thing.
+
+01:06:38.540 --> 01:06:39.540
+ Yeah.
+
+01:06:39.540 --> 01:06:40.540
+ Right.
+
+01:06:40.540 --> 01:06:41.540
+ Yeah.
+
+01:06:41.540 --> 01:06:46.540
+ The processes are getting so tiny and fast that they can sample at a sufficient speed to do that.
+
+01:06:46.540 --> 01:06:49.540
+ So, yeah, I'm sure we're going to see some wonderful stuff.
+
+01:06:49.540 --> 01:06:58.540
+ Um, uh, basically I have, if somebody likes to, I don't really support the 2068 very much.
+
+01:06:58.540 --> 01:07:01.540
+ I have a few books left, but I don't have much for it.
+
+01:07:01.540 --> 01:07:05.540
+ Uh, but I still have quantities of things for the ZX81.
+
+01:07:05.540 --> 01:07:18.540
+ And so I picked up these, um, uh, German, uh, products, which I think are really high quality that resolved, uh, at least getting you the composite Visio mod.
+
+01:07:18.540 --> 01:07:21.540
+ And now a decent keyboard.
+
+01:07:21.540 --> 01:07:39.540
+ I think the big thing missing, uh, and I, I'm repeating myself for the people who have been on the previous meetings, but the thing that, uh, I think is really missing is a, um, uh, somebody writing a program for your phone.
+
+01:07:39.540 --> 01:07:51.540
+ Uh, your iPhone or your, uh, uh, uh, Android phone, uh, to replace the tape recorder basically, you know, and load software into ZX81.
+
+01:07:51.540 --> 01:07:53.540
+ And so I'd love to see somebody come up with that.
+
+01:07:53.540 --> 01:08:03.540
+ I mean, there are some, there are some things with, um, Arduinos and little LED displays for, you know, loading, uh, things.
+
+01:08:03.540 --> 01:08:13.540
+ But logically to me, the solutions, almost everybody, everybody who's a techie, I think is like me and has a drawer full of previous version phones.
+
+01:08:13.540 --> 01:08:17.540
+ Their previous iPhone or their previous galaxy or whatever.
+
+01:08:17.540 --> 01:08:22.540
+ And, um, I think, uh, I think it's just a matter of time.
+
+01:08:22.540 --> 01:08:26.540
+ Somebody should, and I have a, I mean, I have a, uh, signal generator.
+
+01:08:26.540 --> 01:08:34.540
+ If I just want square sign and, and, you know, for testing purposes, I have a signal generator program on my iPhone.
+
+01:08:34.540 --> 01:08:42.540
+ So why, you know, should be able to put out if somebody can get low enough, you know, understands, you know, the phone well enough.
+
+01:08:42.540 --> 01:08:50.540
+ There should be a way to, uh, I don't know about D to A coming back in, but certainly, uh, putting programs out.
+
+01:08:50.540 --> 01:08:56.540
+ I think that's, you know, should be, uh, it should be a project somewhere of people working on you.
+
+01:08:56.540 --> 01:09:03.540
+ Have you approached the tape load issue in different ways, or do you have your favorite device for loading software?
+
+01:09:03.540 --> 01:09:11.540
+ And does I have personally, if I'm, if I can answer that question, I just use an old laptop and I just save straight to the laptop.
+
+01:09:11.540 --> 01:09:17.540
+ And, um, it, I don't even usually, you know, really, I don't have to have any issues with it.
+
+01:09:17.540 --> 01:09:27.540
+ I can take old, uh, tapes or not tapes, but stuff that has been, um, already digitized and, um, put it into a wave file and then just play it back from my laptop and it works fine.
+
+01:09:27.540 --> 01:09:33.540
+ And also recording to, I record, uh, programs, not that I've written a long program, but just like to test it.
+
+01:09:33.540 --> 01:09:39.540
+ And, um, it just, I can just save it as a wave file and just bring it right back in without any issues whatsoever.
+
+01:09:39.540 --> 01:09:44.540
+ And I don't know if that would work on the phone, but it might on some phones anyway.
+
+01:09:44.540 --> 01:09:53.540
+ And, and that USB thing that I did, um, it presents a serial port, um, to the, to the PC and you, um, and the little Python code, you can run on the PC.
+
+01:09:53.540 --> 01:09:55.540
+ And it, it just X modems it.
+
+01:09:55.540 --> 01:09:58.540
+ It presents an expert import and you can just send a file with that.
+
+01:09:58.540 --> 01:10:01.540
+ Um, so you can use a term emulator, but I've got a little Python script.
+
+01:10:01.540 --> 01:10:05.540
+ You can just give it a file name and it opens the connection next button down.
+
+01:10:05.540 --> 01:10:07.540
+ And, um, so that's at least much faster.
+
+01:10:07.540 --> 01:10:09.540
+ That's the problem with doing a wave file.
+
+01:10:09.540 --> 01:10:10.540
+ It's like real time.
+
+01:10:11.540 --> 01:10:14.540
+ Well, even, even if it was digital, it wouldn't be the same rate.
+
+01:10:14.540 --> 01:10:16.540
+ It's just that it downloads a little stub program.
+
+01:10:16.540 --> 01:10:20.540
+ And then that stub program listens at a higher rate than the standard tape, um, routines.
+
+01:10:21.540 --> 01:10:22.540
+ Um, so yeah.
+
+01:10:22.540 --> 01:10:29.540
+ And there's a project called a WSPI and the guy who puts a ESP 32, another processor out there inside the thing.
+
+01:10:29.540 --> 01:10:34.540
+ And it does the same sort of process, but it also has a, um, wifi interface.
+
+01:10:34.540 --> 01:10:44.540
+ Um, and, um, and so it drops a program onto the ZX that, um, then presents a menu that you can then go select stuff online to download.
+
+01:10:44.540 --> 01:10:49.540
+ Um, and it's a, and the little ESP 32 boards are like $6 or something.
+
+01:10:49.540 --> 01:10:51.540
+ Um, so yeah, that's another option.
+
+01:10:51.540 --> 01:10:52.540
+ Yeah.
+
+01:10:52.540 --> 01:10:53.540
+ I'd like to check that out.
+
+01:10:53.540 --> 01:10:54.540
+ That sounds great.
+
+01:10:54.540 --> 01:10:56.540
+ I'll find a link to it.
+
+01:10:56.540 --> 01:10:57.540
+ Yeah.
+
+01:10:57.540 --> 01:10:59.540
+ Yeah.
+
+01:10:59.540 --> 01:11:00.540
+ Yeah.
+
+01:11:00.540 --> 01:11:10.540
+ There's a lot of chatter about that said X Westby on, uh, the, the Sinclair, ZX world, uh, forums and, uh, quite a few people are using those.
+
+01:11:10.540 --> 01:11:13.540
+ Uh, it's one of the things I was thinking about checking out too.
+
+01:11:13.540 --> 01:11:18.540
+ I just dropped a link in the, into the chat for that, uh, for the GitHub page for that project.
+
+01:11:18.540 --> 01:11:19.540
+ Um, doing a time check here.
+
+01:11:19.540 --> 01:11:20.540
+ I just want to say we've got about 45 minutes left.
+
+01:11:20.540 --> 01:11:21.540
+ And I think Jeff was going to give us an update, right?
+
+01:11:21.540 --> 01:11:22.540
+ Yeah.
+
+01:11:22.540 --> 01:11:31.540
+ I was going to ask Jeff if he could update us on, on anything that he's done.
+
+01:11:31.540 --> 01:11:49.540
+ Um, basically I had to take a few days off because other things came up life, life came, uh, came in, but, um, right now I'm working on the PCB design for, uh, the interface that I'm planning.
+
+01:11:49.540 --> 01:11:56.540
+ Um, I've been going back up to digi key and even some of these parts that are obsolete are starting to become unavailable.
+
+01:11:56.540 --> 01:12:02.540
+ So I figure I, I'd better get a design down and reduce the practice so I can actually build something.
+
+01:12:02.540 --> 01:12:21.540
+ But essentially I've been, I've been able to communicate with the, uh, uh, using my 2068, I've been able to communicate with the Pico and, and, uh, get files, at least get files, um, opened and things on, on, uh, the SD card.
+
+01:12:21.540 --> 01:12:28.540
+ So, um, it's a really clunky and primitive interface, but at least it's proof of concept.
+
+01:12:28.540 --> 01:12:31.540
+ That's really cool, Jeff.
+
+01:12:31.540 --> 01:12:33.540
+ That's awesome.
+
+01:12:33.540 --> 01:12:53.540
+ Um, I wanted to, uh, so Stuart, Tim and I, uh, Adam and I had a, a separate conversation, um, about, um, this video that, that Adam made with, with another friend of his, and it was about, uh, about some electronic musicians.
+
+01:12:53.540 --> 01:13:01.540
+ And Adam accidentally accidentally sent me the link to the, the wrong podcast.
+
+01:13:01.540 --> 01:13:09.540
+ Um, but as it turns out, it was kind of the right, uh, uh, serendipitously.
+
+01:13:09.540 --> 01:13:11.540
+ What's that serendipitous.
+
+01:13:11.540 --> 01:13:12.540
+ Serendipitous.
+
+01:13:12.540 --> 01:13:13.540
+ Yeah, exactly.
+
+01:13:13.540 --> 01:13:25.540
+ Um, so Stuart, you have talked about these, um, uh, circuit boards that you built prior to zebra.
+
+01:13:25.540 --> 01:13:26.540
+ Right.
+
+01:13:26.540 --> 01:13:27.540
+ Right.
+
+01:13:27.540 --> 01:13:29.540
+ That did some, you know, did some music and stuff.
+
+01:13:29.540 --> 01:13:30.540
+ Right.
+
+01:13:30.540 --> 01:13:33.540
+ Um, and, uh, crap.
+
+01:13:33.540 --> 01:13:34.540
+ They were very, very basic.
+
+01:13:34.540 --> 01:13:35.540
+ Yeah.
+
+01:13:35.540 --> 01:13:38.540
+ Uh, my first company, I, I was a play on my last name.
+
+01:13:38.540 --> 01:13:39.540
+ New felt.
+
+01:13:39.540 --> 01:13:40.540
+ Yeah.
+
+01:13:40.540 --> 01:13:43.540
+ New, new tech, new tech computer systems.
+
+01:13:43.540 --> 01:13:44.540
+ So here we go.
+
+01:13:44.540 --> 01:13:45.540
+ Okay.
+
+01:13:45.540 --> 01:13:46.540
+ Okay.
+
+01:13:46.540 --> 01:13:47.540
+ It took me a second to find it.
+
+01:13:47.540 --> 01:13:48.540
+ So, all right.
+
+01:13:48.540 --> 01:13:49.540
+ Yeah, I did.
+
+01:13:49.540 --> 01:13:50.540
+ I did a couple.
+
+01:13:50.540 --> 01:13:54.540
+ I did, um, I did an S 100 bus board.
+
+01:13:54.540 --> 01:13:55.540
+ Yep.
+
+01:13:55.540 --> 01:13:58.540
+ With a little speaker on it and a D to a.
+
+01:13:58.540 --> 01:13:59.540
+ Yep.
+
+01:13:59.540 --> 01:14:00.540
+ Yeah.
+
+01:14:00.540 --> 01:14:04.540
+ Um, and, um, I did a music box.
+
+01:14:04.540 --> 01:14:08.540
+ I probably have one somewhere in the apartment.
+
+01:14:08.540 --> 01:14:14.540
+ Uh, uh, which, um, I was.
+
+01:14:14.540 --> 01:14:15.540
+ I was.
+
+01:14:15.540 --> 01:14:16.540
+ I don't even remember.
+
+01:14:16.540 --> 01:14:18.540
+ I think that was for a cocoa or something.
+
+01:14:18.540 --> 01:14:19.540
+ Yeah.
+
+01:14:19.540 --> 01:14:20.540
+ Okay.
+
+01:14:20.540 --> 01:14:21.540
+ So, so let me, let me tell you.
+
+01:14:21.540 --> 01:14:22.540
+ Yeah.
+
+01:14:22.540 --> 01:14:26.540
+ Let me, let me tell you what, what, what, um, what Adam serendipitously sent me.
+
+01:14:26.540 --> 01:14:34.540
+ He sent me a link to, um, this, uh, Atari podcast where, um, the person who does the
+
+01:14:34.540 --> 01:14:37.540
+ podcast interviews Dorothy Siegel.
+
+01:14:37.540 --> 01:14:39.540
+ Oh, you're kidding.
+
+01:14:39.540 --> 01:14:40.540
+ I kid you not.
+
+01:14:40.540 --> 01:14:44.540
+ And I start reading this thing and she's, you know, talking about you.
+
+01:14:44.540 --> 01:14:46.540
+ And I'm like, oh my God, that's Stuart.
+
+01:14:46.540 --> 01:14:48.540
+ Yeah.
+
+01:14:48.540 --> 01:14:51.540
+ Dorothy is a very good friend.
+
+01:14:51.540 --> 01:15:07.540
+ Um, uh, I worked briefly with her husband, Michael Abram, he, who, um, I was working for ADT security systems, designing fire alarm systems for high rise buildings.
+
+01:15:07.540 --> 01:15:18.540
+ Uh, uh, um, Dorothy's husband, Michael loved music and electronic music, but he couldn't get a job in that.
+
+01:15:18.540 --> 01:15:32.540
+ So he briefly got a job for ADT and then somebody offered him another job for, to work for, um, but get the name of the company, but he made all these wah-wahs and fuzz boxes and.
+
+01:15:32.540 --> 01:15:33.540
+ Oh, electro harmonics.
+
+01:15:33.540 --> 01:15:33.540
+ Yeah.
+
+01:15:33.540 --> 01:15:34.540
+ Electro harmonics.
+
+01:15:34.540 --> 01:15:46.540
+ So he went to work for a head electro harmonics, you know, but I'm actually the apartment I'm sitting in, um, uh, was actually because Michael and Dorothy lived a floor below in this apartment.
+
+01:15:46.540 --> 01:15:48.540
+ I was looking for an apartment.
+
+01:15:48.540 --> 01:15:50.540
+ So Dorothy, they bought a brownstone.
+
+01:15:50.540 --> 01:15:53.540
+ So Dorothy lives about eight blocks from here.
+
+01:15:53.540 --> 01:15:54.540
+ That's awesome.
+
+01:15:54.540 --> 01:15:58.540
+ At least she's at my summer house, at least once every summer.
+
+01:15:58.540 --> 01:16:03.540
+ And then I see her on the street when we park our cars for alternate side of street parking.
+
+01:16:03.540 --> 01:16:06.540
+ And anyway, Dorothy was a music major.
+
+01:16:06.540 --> 01:16:11.540
+ She majored in clarinet at, uh, Yale, I believe.
+
+01:16:11.540 --> 01:16:16.540
+ And, um, so Michael and I were fooling with electronics.
+
+01:16:16.540 --> 01:16:32.540
+ And, um, and Dorothy, um, was, uh, not working cause she had a young child and, um, but she had enough energy and she helped me get this, uh, these products done.
+
+01:16:32.540 --> 01:16:47.540
+ And we actually, and we had a friend who was a really good arranger who arranged, you know, this, um, this music board was, you know, it was like maybe an eight bit D to a, it wasn't very sophisticated at all.
+
+01:16:47.540 --> 01:16:56.540
+ But he arranged duets for clarinet and these boards and they sounded great.
+
+01:16:56.540 --> 01:17:05.540
+ I mean, when, you know, because the clarinet had a complex waveform and, and wasn't, you know, like metronomic.
+
+01:17:05.540 --> 01:17:21.540
+ And I remember we once did a, um, we did, uh, uh, uh, a show in Philadelphia, a computer show and it ended up, um, yeah, they interviewed us for, for TV.
+
+01:17:21.540 --> 01:17:32.540
+ I had to explain to the TV audience in about whatever, 1978, how a computer made music.
+
+01:17:32.540 --> 01:17:36.540
+ And everything I said was too complicated.
+
+01:17:36.540 --> 01:17:38.540
+ So they dumb it down.
+
+01:17:38.540 --> 01:17:43.540
+ And it made me understand to this day, anytime you see.
+
+01:17:43.540 --> 01:17:51.540
+ Somebody on TV, whether it's a hurricane or it's in Ukraine or anything, you have to understand, they may have talked to five people.
+
+01:17:51.540 --> 01:17:54.540
+ And, and they may have had them repeat what they said.
+
+01:17:54.540 --> 01:18:05.540
+ They said, you're seeing the fourth take or the eighth take half the time, because they want it to be very simple for TV or whatever, you know, like, so it was very interesting.
+
+01:18:05.540 --> 01:18:08.540
+ But yeah, we had, we, you know, I, I sold a few boards.
+
+01:18:08.540 --> 01:18:11.540
+ Um, and, um, it was interesting.
+
+01:18:11.540 --> 01:18:12.540
+ Yeah.
+
+01:18:12.540 --> 01:18:13.540
+ Yeah.
+
+01:18:13.540 --> 01:18:18.540
+ So, so Stuart, I'm going to share my screen and, uh, everybody's going to get to see.
+
+01:18:18.540 --> 01:18:19.540
+ Oh yeah.
+
+01:18:19.540 --> 01:18:20.540
+ Yeah.
+
+01:18:20.540 --> 01:18:21.540
+ More.
+
+01:18:21.540 --> 01:18:22.540
+ Yeah.
+
+01:18:22.540 --> 01:18:23.540
+ More.
+
+01:18:23.540 --> 01:18:23.540
+ Yeah.
+
+01:18:23.540 --> 01:18:26.540
+ Probably have a couple of those under my house in the country.
+
+01:18:26.540 --> 01:18:27.540
+ Yeah.
+
+01:18:27.540 --> 01:18:29.540
+ It was very, very basic.
+
+01:18:29.540 --> 01:18:30.540
+ It just, you know.
+
+01:18:30.540 --> 01:18:31.540
+ Yeah.
+
+01:18:31.540 --> 01:18:32.540
+ It's like a little eight bit.
+
+01:18:32.540 --> 01:18:35.540
+ Um, like you said, D to a, Oh no, six bit, six bit.
+
+01:18:35.540 --> 01:18:36.540
+ Oh my God.
+
+01:18:36.540 --> 01:18:37.540
+ Yeah.
+
+01:18:37.540 --> 01:18:38.540
+ Even worse.
+
+01:18:38.540 --> 01:18:46.540
+ Well, I, I, I think it was literally, I think on the right hand side, I think it literally was an art to our ladder.
+
+01:18:46.540 --> 01:18:47.540
+ Yeah.
+
+01:18:47.540 --> 01:18:48.540
+ Yeah.
+
+01:18:48.540 --> 01:18:49.540
+ Yeah.
+
+01:18:49.540 --> 01:18:50.540
+ So there's a.
+
+01:18:50.540 --> 01:18:52.540
+ Weren't even very high precision resistors.
+
+01:18:52.540 --> 01:18:57.540
+ So I did a six bit or something, but music came out of it.
+
+01:18:57.540 --> 01:19:00.540
+ And, uh, yes.
+
+01:19:00.540 --> 01:19:01.540
+ Six bit latching.
+
+01:19:01.540 --> 01:19:02.540
+ Wow.
+
+01:19:02.540 --> 01:19:03.540
+ Where did you find this?
+
+01:19:03.540 --> 01:19:04.540
+ Well, so, so Dorothy.
+
+01:19:04.540 --> 01:19:07.540
+ It's not, it's not just me.
+
+01:19:07.540 --> 01:19:08.540
+ Right.
+
+01:19:08.540 --> 01:19:21.540
+ It's, um, it's, this came from, um, uh, the, um, podcast page, which I shared in the, uh, in the chat.
+
+01:19:21.540 --> 01:19:36.540
+ So you can go there and you can hear, uh, Dorothy, uh, that you can hear Dorothy's playing along with, this is like a four and a half minute recording of your, your boards and her playing.
+
+01:19:36.540 --> 01:19:44.540
+ And then, uh, you know, he talks to, um, he talks to her about all of this stuff that, you know, you were talking about as well.
+
+01:19:44.540 --> 01:19:45.540
+ It's absolutely fascinating.
+
+01:19:45.540 --> 01:19:56.540
+ So if, if, you know, if you're, if you have the remotest interest in, you know, electronic music, music, uh, you know, or computer based music, computer system music, this is a great, uh, podcast.
+
+01:19:56.540 --> 01:19:59.540
+ This is how Al Hartman actually connected to me.
+
+01:19:59.540 --> 01:20:14.540
+ Um, I was selling these kinds of products at, um, Atlantic city, uh, Trenton computer festival, which they used to, it used to be so exciting because they would take a whole parking lot.
+
+01:20:14.540 --> 01:20:20.540
+ And there'd be people selling, you know, their used equipment and the trunks of their cars and everything.
+
+01:20:20.540 --> 01:20:21.540
+ Yep.
+
+01:20:21.540 --> 01:20:22.540
+ That's I drew that.
+
+01:20:22.540 --> 01:20:23.540
+ Yep.
+
+01:20:23.540 --> 01:20:28.540
+ It was pretty basic.
+
+01:20:28.540 --> 01:20:32.540
+ Uh, just, you know, computer latched out something into this little.
+
+01:20:32.540 --> 01:20:33.540
+ Yeah.
+
+01:20:33.540 --> 01:20:34.540
+ Yeah.
+
+01:20:34.540 --> 01:20:36.540
+ Into the amp, the, the op amp there.
+
+01:20:36.540 --> 01:20:37.540
+ And there's the power supply.
+
+01:20:37.540 --> 01:20:39.540
+ Isn't that crazy?
+
+01:20:39.540 --> 01:20:40.540
+ Yeah.
+
+01:20:40.540 --> 01:20:44.540
+ And then Hal Chamberlain wrote an article about this.
+
+01:20:44.540 --> 01:20:45.540
+ Hal Chamberlain wrote it.
+
+01:20:45.540 --> 01:20:46.540
+ Oh, okay.
+
+01:20:46.540 --> 01:20:47.540
+ So if you're not.
+
+01:20:47.540 --> 01:20:54.540
+ How, how was, uh, I, I mean, I, you could say, I mean, he inspired me to do this.
+
+01:20:54.540 --> 01:21:02.540
+ He had, he, he was, um, I don't remember which computer he did it for, or, or whether it was standalone, but I saw him do it.
+
+01:21:02.540 --> 01:21:04.540
+ And I said, Oh, I could do that for an S 100 bus.
+
+01:21:04.540 --> 01:21:05.540
+ Then that'd be fun.
+
+01:21:05.540 --> 01:21:06.540
+ Yeah.
+
+01:21:06.540 --> 01:21:17.540
+ Well, and he, um, he wrote this thick inch and a half thick book on, you know, how to make, uh, music with computers back in the, back in the day, I have it done on my bookshelf.
+
+01:21:17.540 --> 01:21:22.540
+ It's a great book, um, because it's full of, it's full of schematics, just like the one that, you know, that you did there.
+
+01:21:22.540 --> 01:21:23.540
+ Yeah.
+
+01:21:23.540 --> 01:21:32.540
+ There was, um, uh, well, actually Dorothy and Michael knew Moog personally, Bob Moog.
+
+01:21:32.540 --> 01:21:33.540
+ Yeah.
+
+01:21:33.540 --> 01:21:34.540
+ Yeah.
+
+01:21:34.540 --> 01:21:35.540
+ The synthesizer.
+
+01:21:35.540 --> 01:21:43.540
+ And there was a very active, um, electronics hobbyist, uh, music synthesizer group.
+
+01:21:43.540 --> 01:21:53.540
+ We used to go and people have these unbelievable rats nest of parts and they were doing FM synthesis and it was pretty amazing.
+
+01:21:53.540 --> 01:21:54.540
+ Yeah.
+
+01:21:54.540 --> 01:21:56.540
+ It was pretty exciting in that thing.
+
+01:21:56.540 --> 01:21:57.540
+ So it's, it's funny.
+
+01:21:57.540 --> 01:22:03.540
+ You should mention, uh, um, there's a guy, um, who used to live in Buffalo.
+
+01:22:03.540 --> 01:22:04.540
+ I don't think he lives here anymore.
+
+01:22:04.540 --> 01:22:08.540
+ His name was Gene Zoom check and he worked.
+
+01:22:08.540 --> 01:22:12.540
+ He was one of his very first jobs was working for Moog when they were in Trumansburg.
+
+01:22:12.540 --> 01:22:15.540
+ Uh, which is outside of, uh, Ithaca.
+
+01:22:15.540 --> 01:22:19.540
+ And, um, he worked on, you know, some of that early modular stuff.
+
+01:22:19.540 --> 01:22:35.540
+ And then he left, he ended up designing this synthesizer and working for another guy who ended up buying Moog, uh, and then move, who moved Moog to a suburban Buffalo.
+
+01:22:35.540 --> 01:22:43.540
+ And then that synthesizer was issued as the, uh, Moog Sonic 6.
+
+01:22:43.540 --> 01:22:49.540
+ I think it's this weird sort of built into a plastic case thing that not a lot of folks have.
+
+01:22:49.540 --> 01:22:53.540
+ Uh, but Gene was also very much into microprocessors.
+
+01:22:53.540 --> 01:23:00.540
+ Uh, Al mentions that, that how was using the Kim one and, uh, Gene had a Kim one as well.
+
+01:23:00.540 --> 01:23:13.540
+ And had another business selling add on boards, uh, for, for the, um, um, the Kim one, the 6502 processors, basically.
+
+01:23:13.540 --> 01:23:15.540
+ Uh, so it's a really small world.
+
+01:23:15.540 --> 01:23:20.540
+ And I see Joao joined us.
+
+01:23:20.540 --> 01:23:21.540
+ How you doing Joao?
+
+01:23:21.540 --> 01:23:22.540
+ Okay.
+
+01:23:22.540 --> 01:23:33.540
+ Just arrived from a travel and, um, and we'll be online in a, in a video in 20 minutes or so.
+
+01:23:33.540 --> 01:23:36.540
+ And I got the damn COVID.
+
+01:23:36.540 --> 01:23:40.540
+ So trying to rearrange everything, but all good.
+
+01:23:40.540 --> 01:23:41.540
+ All good for now.
+
+01:23:41.540 --> 01:23:42.540
+ Excellent.
+
+01:23:45.540 --> 01:23:48.540
+ So that was, uh, that was my, my moment I had to share with you.
+
+01:23:48.540 --> 01:23:49.540
+ Uh, thank you.
+
+01:23:49.540 --> 01:23:50.540
+ Thank you.
+
+01:23:50.540 --> 01:23:51.540
+ I loved it.
+
+01:23:51.540 --> 01:23:58.540
+ Well, I see, you know, when you, you know, if you think, uh, Oh, if you think David sounds excited now, like you should have seen the email I got from him.
+
+01:23:58.540 --> 01:24:03.540
+ Like it was like, it wasn't all in caps, but it might as well have then I was like, what, what is he talking about?
+
+01:24:03.540 --> 01:24:04.540
+ Oh, okay.
+
+01:24:04.540 --> 01:24:04.540
+ Okay.
+
+01:24:04.540 --> 01:24:05.540
+ I get it.
+
+01:24:05.540 --> 01:24:06.540
+ It was a couple of exclamation marks.
+
+01:24:09.540 --> 01:24:12.540
+ Well, I should bring up, uh, we started talking about electronic music.
+
+01:24:12.540 --> 01:24:17.540
+ And so it was just the day before yesterday, I went to my friend Brian's house and we went through his record collection a bit.
+
+01:24:17.540 --> 01:24:20.540
+ And we had like a Atari user group meeting with three people.
+
+01:24:20.540 --> 01:24:25.540
+ And we messed around with an ST and an Atari 800 and you know, yeah, it was fun.
+
+01:24:25.540 --> 01:24:26.540
+ Good time.
+
+01:24:26.540 --> 01:24:27.540
+ Good time.
+
+01:24:27.540 --> 01:24:29.540
+ Very cool.
+
+01:24:29.540 --> 01:24:30.540
+ All right.
+
+01:24:30.540 --> 01:24:32.540
+ So I, I think we've run out of our agenda.
+
+01:24:32.540 --> 01:24:33.540
+ Uh, Adam.
+
+01:24:34.540 --> 01:24:35.540
+ I don't have an agenda.
+
+01:24:35.540 --> 01:24:36.540
+ This is all you, man.
+
+01:24:36.540 --> 01:24:37.540
+ Don't look at me.
+
+01:24:40.540 --> 01:24:42.540
+ So, so now we're at the free form moments.
+
+01:24:42.540 --> 01:24:46.540
+ Uh, well, I, I wouldn't mind asking that if that's the case.
+
+01:24:46.540 --> 01:24:48.540
+ I didn't even get a chance to listen to that video.
+
+01:24:48.540 --> 01:24:52.540
+ I posted of the voice synthesizer, uh, for the 2068.
+
+01:24:52.540 --> 01:24:53.540
+ Oh yeah.
+
+01:24:53.540 --> 01:24:54.540
+ A video about it.
+
+01:24:54.540 --> 01:24:55.540
+ Yeah.
+
+01:24:55.540 --> 01:25:03.540
+ It was, it's very, very basic, but, uh, it was, if anyone wants to hear what it sounds like, it's a, that's the way to do it.
+
+01:25:03.540 --> 01:25:04.540
+ And, um, cause you don't want to load it up.
+
+01:25:04.540 --> 01:25:05.540
+ Can you post that link again in the chat?
+
+01:25:05.540 --> 01:25:06.540
+ Yeah.
+
+01:25:06.540 --> 01:25:07.540
+ I'm sorry.
+
+01:25:07.540 --> 01:25:08.540
+ I didn't mean to step on you.
+
+01:25:08.540 --> 01:25:11.540
+ Okay.
+
+01:25:11.540 --> 01:25:12.540
+ Yeah.
+
+01:25:12.540 --> 01:25:14.540
+ Adam, can you post that link to your video?
+
+01:25:14.540 --> 01:25:15.540
+ Yeah, I can do that.
+
+01:25:15.540 --> 01:25:16.540
+ Okay, cool.
+
+01:25:16.540 --> 01:25:17.540
+ I guess.
+
+01:25:17.540 --> 01:25:18.540
+ Let's see.
+
+01:25:18.540 --> 01:25:23.540
+ Well, and I did link to it from, I embedded the video in the page about the program.
+
+01:25:23.540 --> 01:25:25.540
+ Uh, so let's see.
+
+01:25:25.540 --> 01:25:26.540
+ That should be in there.
+
+01:25:26.540 --> 01:25:27.540
+ Yeah.
+
+01:25:27.540 --> 01:25:29.540
+ Hopefully it's linked to the right one.
+
+01:25:29.540 --> 01:25:38.540
+ So, but, um, so, you know, Adam, you asked a question about a piece of hardware that, that Tad sold.
+
+01:25:38.540 --> 01:25:39.540
+ Um, and.
+
+01:25:39.540 --> 01:25:41.540
+ Well, let's back up and say who Tad is.
+
+01:25:41.540 --> 01:25:47.540
+ Tad Painter is a person who wrote the software that, uh, speech synthesizer 2068.
+
+01:25:47.540 --> 01:25:48.540
+ Is that right?
+
+01:25:48.540 --> 01:25:49.540
+ Yes.
+
+01:25:49.540 --> 01:25:50.540
+ That was called.
+
+01:25:50.540 --> 01:25:51.540
+ Yeah.
+
+01:25:51.540 --> 01:25:52.540
+ And he wrote one for the 1000 before that.
+
+01:25:52.540 --> 01:26:02.540
+ Uh, and the, there's, there's a sort of real, uh, kind of, uh, harsh overtone quality to the, to the sound.
+
+01:26:02.540 --> 01:26:12.540
+ And that's a function of both the, um, bit depth that it's an eight bit sample and the sample rate.
+
+01:26:12.540 --> 01:26:17.540
+ Both of those things contribute to, to make that, that weird, you know, sort of awful noise.
+
+01:26:17.540 --> 01:26:23.540
+ What's hilarious to me about those videos is when you said that it sounded like I had a Texas accent.
+
+01:26:23.540 --> 01:26:30.540
+ And then later on, when my wife was looking at the video I made and I was showing, she's like, why does he have a Texas accent?
+
+01:26:30.540 --> 01:26:32.540
+ And I was like, what?
+
+01:26:32.540 --> 01:26:33.540
+ There's no Texas accent.
+
+01:26:33.540 --> 01:26:34.540
+ There is a Texas accent.
+
+01:26:34.540 --> 01:26:35.540
+ It's a North Texas.
+
+01:26:35.540 --> 01:26:36.540
+ I recognize it.
+
+01:26:36.540 --> 01:26:37.540
+ I lived in Dallas.
+
+01:26:37.540 --> 01:26:38.540
+ Yeah.
+
+01:26:38.540 --> 01:26:40.540
+ She's like, my family's from Texas.
+
+01:26:40.540 --> 01:26:41.540
+ Of course I hear it.
+
+01:26:41.540 --> 01:26:42.540
+ I was like, okay.
+
+01:26:42.540 --> 01:26:43.540
+ Okay.
+
+01:26:43.540 --> 01:26:44.540
+ It's real subtle.
+
+01:26:44.540 --> 01:26:49.540
+ I mean, if you're not listening for it, it's, you can't catch it, but, um, it's, it's there.
+
+01:26:49.540 --> 01:26:53.540
+ But it was a fun little video to make.
+
+01:26:53.540 --> 01:26:58.540
+ I got a little frustrated when I was trying to, um, make my own sentence out of the speech.
+
+01:26:58.540 --> 01:27:01.540
+ Um, because it's set up to be used with, um, a tape recorder.
+
+01:27:01.540 --> 01:27:12.540
+ And I mean, while I could change the method that the author used to, um, capture, not capture, to set up the sentences from the, what is it?
+
+01:27:12.540 --> 01:27:14.540
+ 273 different words.
+
+01:27:14.540 --> 01:27:16.540
+ Um, it's pretty clunky.
+
+01:27:16.540 --> 01:27:20.540
+ And I was like, oh, I'll rewrite this to like, make it so I can make a sentence.
+
+01:27:20.540 --> 01:27:21.540
+ Sounds like, do I really want to do that?
+
+01:27:21.540 --> 01:27:22.540
+ I've recorded the speech.
+
+01:27:22.540 --> 01:27:24.540
+ I think I'll leave it at that.
+
+01:27:24.540 --> 01:27:25.540
+ You know?
+
+01:27:25.540 --> 01:27:27.540
+ So, so I did have a question about that, Adam.
+
+01:27:27.540 --> 01:27:35.540
+ So how is it that he tells you, how is it that you assemble words from the different library?
+
+01:27:35.540 --> 01:27:37.540
+ Because the words aren't all in one.
+
+01:27:37.540 --> 01:27:38.540
+ Right.
+
+01:27:38.540 --> 01:27:39.540
+ There's five different libraries.
+
+01:27:39.540 --> 01:27:40.540
+ Okay.
+
+01:27:40.540 --> 01:27:47.540
+ So if you want a word from library one and a word from library three and a word from library five, how do you assemble that?
+
+01:27:47.540 --> 01:27:49.540
+ Uh, well, there's a separate program included on the tape.
+
+01:27:49.540 --> 01:27:52.540
+ Um, and by the way, uh, that tape, I've tried everything on it.
+
+01:27:52.540 --> 01:27:53.540
+ It all works.
+
+01:27:53.540 --> 01:27:54.540
+ So, okay.
+
+01:27:54.540 --> 01:27:58.540
+ I don't know if you still have that little message that says on your page that said it might have bugs or whatever.
+
+01:27:58.540 --> 01:28:00.540
+ No, I don't think you were a miracle worker and you got it to work.
+
+01:28:00.540 --> 01:28:01.540
+ Oh, did you?
+
+01:28:01.540 --> 01:28:02.540
+ Oh, well, that's not true.
+
+01:28:02.540 --> 01:28:04.540
+ But it's, but it does work.
+
+01:28:04.540 --> 01:28:06.540
+ Uh, but there's a program on there called composer.
+
+01:28:06.540 --> 01:28:10.540
+ And what you do is you load that in and then ask you some simple questions.
+
+01:28:10.540 --> 01:28:15.540
+ Like, um, you have to have the list in front of you of all the, um, the words.
+
+01:28:15.540 --> 01:28:20.540
+ And there's a list on, on one page, all the words that are in all of the libraries.
+
+01:28:20.540 --> 01:28:29.540
+ And so let's say you wanted word six from library one and word, you know, 70 from library two or something like that to make your sentence, you know, you have to rearrange it.
+
+01:28:29.540 --> 01:28:36.540
+ And unfortunately, as you said, you can't spell joy division or new order out of there, but, uh, you, you can arrange a sentence.
+
+01:28:36.540 --> 01:28:43.540
+ And I, I tried doing, I made a simple sentence and then you would make it speak after you've arranged your own library and make load up your own library.
+
+01:28:43.540 --> 01:28:47.540
+ Then you can have it load up your custom library that you've created.
+
+01:28:47.540 --> 01:29:01.540
+ The problem is, is the way you, the composer works is it's assuming you can quickly, um, load up a library, switch your tape real quick, like within a second, and then save out to tape.
+
+01:29:01.540 --> 01:29:10.540
+ And while that might work sort of like haphazardly with real hardware, it's not easy to do, uh, under emulation for sure.
+
+01:29:10.540 --> 01:29:17.540
+ And it's, I haven't even been able to do it quick enough, uh, using my, uh, PC, uh, to save to a wave file.
+
+01:29:17.540 --> 01:29:22.540
+ So I could put a pause in there, but then I was like, I don't want to change the original software.
+
+01:29:22.540 --> 01:29:24.540
+ And my sentence is just going to be pretty simple.
+
+01:29:24.540 --> 01:29:26.540
+ It'll say something, but it doesn't matter anyway.
+
+01:29:26.540 --> 01:29:30.540
+ I was like, I'm glad that I was able to put out the word list and have it speak.
+
+01:29:30.540 --> 01:29:33.540
+ And then I was ever interested in listening to it.
+
+01:29:33.540 --> 01:29:40.540
+ Um, uh, it's out there and I would also be, uh, intrigued if anyone looked at how it, um, is actually saved.
+
+01:29:40.540 --> 01:29:49.540
+ And if someone could make it so you could save your own speech too, cause I guess there was a separate program that was sold that you could somehow save your own speech.
+
+01:29:49.540 --> 01:29:53.540
+ I guess maybe you could hook up a spike or a microphone to the microphone port or something.
+
+01:29:53.540 --> 01:29:57.540
+ I don't know how it would have worked, but I don't think that's our style.
+
+01:29:57.540 --> 01:30:09.540
+ Actually, I think that, um, I think that there may be a program somewhere in one of the, you know, newsletters or magazines about doing exactly that.
+
+01:30:09.540 --> 01:30:13.540
+ You know, plugging a microphone into your, I'll have to do some digging around.
+
+01:30:13.540 --> 01:30:19.540
+ Um, Alan, you, you said that he, that he, you thought he was trying to use allophones.
+
+01:30:19.540 --> 01:30:20.540
+ He just recorded a tad.
+
+01:30:20.540 --> 01:30:29.540
+ He is the, he can recorded a whole words and he recorded 273 to 272 words.
+
+01:30:29.540 --> 01:30:30.540
+ Depends on how you look at it.
+
+01:30:30.540 --> 01:30:36.540
+ And, and so there's missing, there's missing words, critical words like new and order and joy and division.
+
+01:30:36.540 --> 01:30:41.540
+ So we can't make it say important things like joy division is the best band ever.
+
+01:30:41.540 --> 01:30:42.540
+ Right.
+
+01:30:42.540 --> 01:30:49.540
+ Um, but we could make it say things, you know, with a slight North Texas accent that are less impressive.
+
+01:30:49.540 --> 01:30:54.540
+ If you can jiggle and make your own library juggle, not jiggle, make your own library.
+
+01:30:54.540 --> 01:30:58.540
+ Um, which, you know, now that I'm saying it, it sounds like I should do that.
+
+01:30:58.540 --> 01:30:59.540
+ I should invest some more time into that.
+
+01:30:59.540 --> 01:31:03.540
+ But I'm like, eh, I've kind of had my fun with that program.
+
+01:31:03.540 --> 01:31:04.540
+ I'm going to move on to something else.
+
+01:31:04.540 --> 01:31:09.540
+ So I'm going to share the page real quick so that you can, everybody can see your, your work
+
+01:31:09.540 --> 01:31:10.540
+ here.
+
+01:31:10.540 --> 01:31:13.540
+ So this is the work is that this is the, Oh, that's right.
+
+01:31:13.540 --> 01:31:17.540
+ You actually added all that to the, uh, your site, which is kind of neat.
+
+01:31:17.540 --> 01:31:18.540
+ So, right.
+
+01:31:18.540 --> 01:31:24.540
+ So this page started out with, uh, with a little bit of information and, um, right.
+
+01:31:24.540 --> 01:31:37.540
+ I mean, there's, so this particular sentence, for instance, uh, suggests that you could record up to, uh, it's actually one number higher than the number that's possible.
+
+01:31:37.540 --> 01:31:40.540
+ Anyway, suggest that you could record 65 K words and phrases.
+
+01:31:40.540 --> 01:31:41.540
+ You didn't have enough.
+
+01:31:41.540 --> 01:31:53.540
+ It was, it would be impossible given the amount of, um, memory, but, um, but you know, Adam posted demos of all this stuff as, as MP3 files, which I uploaded.
+
+01:31:53.540 --> 01:31:54.540
+ To archive.
+
+01:31:54.540 --> 01:31:57.540
+ And then here's Adam's video on the page.
+
+01:31:57.540 --> 01:32:03.540
+ Uh, where you can, you know, it looks kind of ridiculous looking at it in this video now, but it's just a cheesy little thing that whatever.
+
+01:32:04.540 --> 01:32:07.540
+ Well, I mean, the program is, you know, it's kind of corny.
+
+01:32:07.540 --> 01:32:16.540
+ So, um, and then, um, yeah, all these little documents that, that, yeah, it's neat that you were able to put all that together on one page.
+
+01:32:16.540 --> 01:32:17.540
+ You know, I love it.
+
+01:32:17.540 --> 01:32:22.540
+ I love that you did the work and now we have this, you know, this, this bit of amusement.
+
+01:32:22.540 --> 01:32:24.540
+ This bit of amusement in our lives.
+
+01:32:24.540 --> 01:32:25.540
+ Yeah.
+
+01:32:25.540 --> 01:32:29.540
+ David, I want to add that when I worked on the zebra talker.
+
+01:32:29.540 --> 01:32:30.540
+ Yeah.
+
+01:32:30.540 --> 01:32:35.540
+ A phone, uh, for the ZX 81, it used a phone name generating chip.
+
+01:32:35.540 --> 01:32:40.540
+ And I was totally, um, it wasn't an original thought.
+
+01:32:40.540 --> 01:32:45.540
+ Um, uh, it had been done on the radio shack color computer.
+
+01:32:45.540 --> 01:32:48.540
+ Um, so I just had to write the code.
+
+01:32:48.540 --> 01:33:04.540
+ Um, and, um, so it was kind of a knockoff, I guess, but I was amazed the algorithm for converting text to speech was created by the national bureau of standards.
+
+01:33:04.540 --> 01:33:21.540
+ It was public information and it was so amazingly short and efficient that, uh, you know, some words didn't, you know, because English is not, uh, uh, um, doesn't follow rules for pronunciation.
+
+01:33:21.540 --> 01:33:34.540
+ The way Spanish does, you know, consistently, um, so some words don't work out, but it was, I didn't have the right very, I was amazed how little code it took to, to transform the rules.
+
+01:33:34.540 --> 01:33:41.540
+ It's a simple set of rules from the national bureau standards for, to convert English words to phonemes.
+
+01:33:41.540 --> 01:33:43.540
+ It's astonishingly short.
+
+01:33:43.540 --> 01:33:45.540
+ I, I don't remember how many lines of code.
+
+01:33:45.540 --> 01:33:46.540
+ It was very short.
+
+01:33:46.540 --> 01:33:51.540
+ You know, did you use the, the Votrax chip, the SC01?
+
+01:33:51.540 --> 01:33:52.540
+ Yes.
+
+01:33:52.540 --> 01:33:53.540
+ Yeah.
+
+01:33:53.540 --> 01:34:00.540
+ So that chip actually, um, it's, it was one of the very first ones.
+
+01:34:00.540 --> 01:34:10.540
+ Uh, and prior to that, it was, um, uh, you know, it was, it was sort of developed as discrete hardware by this company, by this company called Federal Screwworks.
+
+01:34:11.540 --> 01:34:17.540
+ And that, you know, they worked on that, that NIST standard that you're, you're talking about.
+
+01:34:18.540 --> 01:34:23.540
+ Um, so that's why it worked so well, uh, you know, is because that chip was built for that standard.
+
+01:34:23.540 --> 01:34:29.540
+ Very smart linguists and, you know, people working on it and it was amazingly efficient.
+
+01:34:29.540 --> 01:34:30.540
+ Yeah.
+
+01:34:30.540 --> 01:34:31.540
+ But when was that made?
+
+01:34:31.540 --> 01:34:37.540
+ You know, like, like not the chip, but like, when was this back in the seventies or the sixties or like the, the, the SC01?
+
+01:34:38.540 --> 01:34:39.540
+ Well, no, the actual standard.
+
+01:34:39.540 --> 01:34:40.540
+ When did that come out?
+
+01:34:40.540 --> 01:34:41.540
+ Oh, I don't know.
+
+01:34:41.540 --> 01:34:42.540
+ That's good.
+
+01:34:42.540 --> 01:34:44.540
+ Like before it was done for personal computers.
+
+01:34:44.540 --> 01:34:45.540
+ I imagine.
+
+01:34:45.540 --> 01:34:56.540
+ It's probably not that hard to find, you know, I don't know if they did it having computers, you know, not personal computers in mind, but that's a good question.
+
+01:34:56.540 --> 01:34:58.540
+ I probably could find that document quickly.
+
+01:34:58.540 --> 01:35:17.540
+ And there's a, there's a similar, um, similar formula, uh, called sound X, which you can use to reduce, um, most English words to a single letter and three digits.
+
+01:35:17.540 --> 01:35:36.540
+ Um, and it doesn't, it doesn't turn the, um, um, it doesn't turn the word into anything that, you know, can be pronounced, but what it lets you do is, uh, take a passage of text and convert it into these, these little tokens as it were.
+
+01:35:36.540 --> 01:35:43.540
+ Or, and then it makes it easy to search the, um, the text for those things, like put stuff into a database basically.
+
+01:35:43.540 --> 01:35:49.540
+ Um, and I don't know if that is related to the NIST standard, but it's, it's kind of similar.
+
+01:35:49.540 --> 01:36:05.540
+ Back in the, um, in the eighties, we were selling a little device that plugged in through a serial port that would do the, exactly that the phonums and the, and the whole, um, that, and, um, slightly side tangent, but we meant to sell it to this guy.
+
+01:36:05.540 --> 01:36:13.540
+ He was a blind acupuncturist, um, and he had a, uh, an audio board in his Apple that was done with, uh, WAV files.
+
+01:36:13.540 --> 01:36:14.540
+ And so it was really clear.
+
+01:36:14.540 --> 01:36:20.540
+ And we put the phonum things on and, um, and we played it to him and he goes, close your eyes and see if you can understand what's being said.
+
+01:36:20.540 --> 01:36:22.540
+ Um, cause it was a screen reader on his Apple.
+
+01:36:22.540 --> 01:36:27.540
+ He could actually drive the, drive the whole software from the, um, with this voice thing.
+
+01:36:27.540 --> 01:36:29.540
+ He could select the text and read off the screen.
+
+01:36:29.540 --> 01:36:31.540
+ He did all his accounts and other stuff on it.
+
+01:36:31.540 --> 01:36:33.540
+ Um, but yeah, the phone thing was all right.
+
+01:36:33.540 --> 01:36:34.540
+ He knew what it was saying.
+
+01:36:34.540 --> 01:36:35.540
+ It wasn't great.
+
+01:36:35.540 --> 01:36:37.540
+ If you didn't, if you're just sleeping things.
+
+01:36:37.540 --> 01:36:38.540
+ Yeah.
+
+01:36:38.540 --> 01:36:40.540
+ It was the, the, the, the, it was brutal.
+
+01:36:40.540 --> 01:36:41.540
+ Yeah.
+
+01:36:41.540 --> 01:36:51.540
+ In fact, when I was making that, uh, speech synthesizer 2068 video, I, I came like that close to, to like putting a speech word that was being said underneath it.
+
+01:36:51.540 --> 01:36:54.540
+ Then I was like, wait, that's 200 words.
+
+01:36:54.540 --> 01:36:56.540
+ I have to, you know, put there.
+
+01:36:56.540 --> 01:36:58.540
+ And, uh, if you can understand it, good for you.
+
+01:36:58.540 --> 01:36:59.540
+ Yeah.
+
+01:36:59.540 --> 01:37:00.540
+ Yeah.
+
+01:37:00.540 --> 01:37:01.540
+ Yeah.
+
+01:37:01.540 --> 01:37:11.540
+ So Tim, um, Tim Swenson sent me that speech synthesizer do jigger that he demonstrated for us.
+
+01:37:11.540 --> 01:37:18.540
+ And I cracked it open and it is in terms of its hardware.
+
+01:37:18.540 --> 01:37:26.540
+ It's kind of actually similar to the, um, uh, what's it called?
+
+01:37:26.540 --> 01:37:27.540
+ The speech.
+
+01:37:28.540 --> 01:37:31.540
+ Uh, there was a speech slash.
+
+01:37:31.540 --> 01:37:34.540
+ You know, David, there's probably people here who don't know what you're talking about.
+
+01:37:34.540 --> 01:37:35.540
+ Who were on that.
+
+01:37:35.540 --> 01:37:36.540
+ All right.
+
+01:37:36.540 --> 01:37:39.540
+ So, so, so, so Tim, Tim Swenson demonstrated.
+
+01:37:39.540 --> 01:37:41.540
+ Oh, I mean, okay.
+
+01:37:41.540 --> 01:37:48.540
+ So Tim, Tim demonstrated this, uh, speech synthesizer unit and I've opened it up and you can see the speaker.
+
+01:37:48.540 --> 01:37:55.540
+ It's got some credit in it and what you can't see very easily, uh, because it's a little obscured.
+
+01:37:55.540 --> 01:37:57.540
+ And this is the speech synthesizer chip itself.
+
+01:37:57.540 --> 01:38:03.540
+ Um, I think that this is a, this may be a ROM or RAM.
+
+01:38:03.540 --> 01:38:05.540
+ I haven't had a chance to look at it.
+
+01:38:05.540 --> 01:38:06.540
+ It's glued.
+
+01:38:06.540 --> 01:38:10.540
+ The speaker is glued to a microprocessor chip.
+
+01:38:10.540 --> 01:38:13.540
+ It's a general instruments, uh, microprocessor chip.
+
+01:38:13.540 --> 01:38:30.540
+ And in terms of this design, it's very similar to a radio shack product for the color computer that had, um, uh, the same, the same chip, same microprocessor, but also had the same audio chip.
+
+01:38:30.540 --> 01:38:35.540
+ That's in the 20 68, the A Y three 89 10.
+
+01:38:35.540 --> 01:38:50.540
+ Um, and so my guess is this may have been a standard design that, uh, general instruments put out, uh, because the cocoa is a standard design that, uh, Motorola put out.
+
+01:38:50.540 --> 01:38:51.540
+ Right.
+
+01:38:51.540 --> 01:38:53.540
+ That's kind of like how the dragon is like similar.
+
+01:38:53.540 --> 01:38:54.540
+ Yes.
+
+01:38:54.540 --> 01:38:55.540
+ It's exactly the same.
+
+01:38:55.540 --> 01:38:56.540
+ Yes.
+
+01:38:56.540 --> 01:38:57.540
+ Right.
+
+01:38:57.540 --> 01:39:08.540
+ Plus this has a little serial port on it, but that's, that's just some, um, excellent, you know, excellent addition to make it easy to use with all sorts of our sorts of other devices.
+
+01:39:08.540 --> 01:39:13.540
+ I don't know that I'm going to be able to hook it up to my 2068 until I build a serial port.
+
+01:39:13.540 --> 01:39:14.540
+ For the 2068.
+
+01:39:14.540 --> 01:39:15.540
+ Yes.
+
+01:39:15.540 --> 01:39:16.540
+ It makes sense.
+
+01:39:16.540 --> 01:39:28.540
+ I was just going to say, just an FYI, the, uh, a Y, um, um, 89 10, the, um, there's a, uh, an emulator for that.
+
+01:39:28.540 --> 01:39:29.540
+ It runs on a microcontroller.
+
+01:39:29.540 --> 01:39:31.540
+ Um, and I've built that up.
+
+01:39:31.540 --> 01:39:32.540
+ It actually works quite well.
+
+01:39:32.540 --> 01:39:37.540
+ It runs on a little AVR processor so that you don't have to use the old chips.
+
+01:39:37.540 --> 01:39:38.540
+ Oh, that's right.
+
+01:39:38.540 --> 01:39:39.540
+ The sound gin.
+
+01:39:39.540 --> 01:39:40.540
+ Yeah.
+
+01:39:40.540 --> 01:39:41.540
+ Yeah.
+
+01:39:41.540 --> 01:39:42.540
+ Yeah.
+
+01:39:42.540 --> 01:39:44.540
+ It's, it's, it's, it's, it's, it's done by a Russian.
+
+01:39:44.540 --> 01:39:46.540
+ That's called a AVR or a Y.
+
+01:39:46.540 --> 01:39:47.540
+ Oh, oh, oh.
+
+01:39:47.540 --> 01:39:53.540
+ Drop onto a, um, drop onto an AVR chip and it'll emulate the, uh, the 8910, the 8912.
+
+01:39:53.540 --> 01:39:56.540
+ Um, it just saves you having to have all the hardware.
+
+01:39:56.540 --> 01:39:57.540
+ Yeah.
+
+01:39:57.540 --> 01:39:58.540
+ We were talking about that.
+
+01:39:58.540 --> 01:40:03.540
+ Uh, we were talking about a different version, uh, a similar product.
+
+01:40:03.540 --> 01:40:09.540
+ Um, I dunno, uh, uh, when one of the prior meetings, there's a thing called the sound gin.
+
+01:40:09.540 --> 01:40:11.540
+ And it's also available.
+
+01:40:11.540 --> 01:40:14.540
+ Uh, I can't remember the name of the other version.
+
+01:40:14.540 --> 01:40:23.540
+ That is a pick emulation of the SPO 256, which is in the, the thing that I was just showing.
+
+01:40:23.540 --> 01:40:26.540
+ Um, and, and Alan, I don't know if you guys caught that.
+
+01:40:26.540 --> 01:40:29.540
+ Alan was showing the color computer.
+
+01:40:29.540 --> 01:40:34.540
+ Um, uh, do your candy speech sound pack.
+
+01:40:34.540 --> 01:40:35.540
+ Thank you.
+
+01:40:35.540 --> 01:40:37.540
+ That I was, I was talking about.
+
+01:40:37.540 --> 01:40:38.540
+ I used to have one of those.
+
+01:40:40.540 --> 01:40:41.540
+ Yeah.
+
+01:40:41.540 --> 01:40:49.540
+ I remember, uh, hearing, I don't know, last year or year before on the Coco show, a podcast for the Coco, obviously, I guess, um, they were talking about that device.
+
+01:40:49.540 --> 01:40:51.540
+ And they were saying mostly it's all just software that does it.
+
+01:40:51.540 --> 01:40:57.540
+ And the, the hardware in there, you can almost make it basically without that device.
+
+01:40:57.540 --> 01:40:58.540
+ I remember something like that.
+
+01:40:58.540 --> 01:41:02.540
+ And it, cause I used to have one too, like back in the nineties when I had a little bit of everything from Goodwill.
+
+01:41:02.540 --> 01:41:04.540
+ And, um, you know, that's how it was.
+
+01:41:04.540 --> 01:41:06.540
+ Everything was practically free back then.
+
+01:41:06.540 --> 01:41:11.540
+ And, um, but I never used it because, you know, I had so much stuff.
+
+01:41:11.540 --> 01:41:22.540
+ So the, the, the nice thing about the, uh, the two 56 is that it did not, um, require any real hardware experience to hook it up.
+
+01:41:22.540 --> 01:41:34.540
+ There was an article in, I want to say in analog magazine back in the eighties that, uh, you know, described how to hook it up to an Atari 800 through the joystick ports.
+
+01:41:34.540 --> 01:41:36.540
+ And I built it and it worked fantastic.
+
+01:41:36.540 --> 01:41:37.540
+ It was wonderful.
+
+01:41:37.540 --> 01:41:48.540
+ Um, and, and there was no, there was no, you know, need for a pick sitting in between the, you know, the Atari and the, uh, speech synthesis chip.
+
+01:41:48.540 --> 01:41:51.540
+ And you could do that because the Atari supported paddles, right?
+
+01:41:51.540 --> 01:41:52.540
+ I guess.
+
+01:41:52.540 --> 01:41:53.540
+ You could do that.
+
+01:41:53.540 --> 01:41:55.540
+ Well, so you had analog.
+
+01:41:55.540 --> 01:42:05.540
+ No, no, the, the reason that it worked is because you use the, the joystick ports as a, as a byte wide, uh, data port.
+
+01:42:05.540 --> 01:42:06.540
+ Oh, okay.
+
+01:42:06.540 --> 01:42:11.540
+ So the, the joysticks were, were hooked up to the, to the pokey maybe.
+
+01:42:11.540 --> 01:42:12.540
+ Yep.
+
+01:42:12.540 --> 01:42:12.540
+ Yeah.
+
+01:42:12.540 --> 01:42:13.540
+ The IO chip.
+
+01:42:13.540 --> 01:42:14.540
+ Okay.
+
+01:42:14.540 --> 01:42:20.540
+ And then you would, you would just write to, um, write to a memory address in order to set them as outputs.
+
+01:42:20.540 --> 01:42:30.540
+ And then you would, um, you know, you'd send out your, your, allophones and wait for the SPO 256 to say, okay, I've spoken that thing.
+
+01:42:30.540 --> 01:42:33.540
+ You know, send me another, uh, another allophone.
+
+01:42:33.540 --> 01:42:34.540
+ Oh, so it was bi-directional.
+
+01:42:34.540 --> 01:42:37.540
+ Like they would communicate back and forth.
+
+01:42:37.540 --> 01:42:37.540
+ Yeah.
+
+01:42:37.540 --> 01:42:40.540
+ You had to monitor, you have to monitor the SPO 256.
+
+01:42:40.540 --> 01:42:42.540
+ You have to wait for it to tell it.
+
+01:42:42.540 --> 01:42:43.540
+ Yeah.
+
+01:42:43.540 --> 01:42:44.540
+ That's cool.
+
+01:42:44.540 --> 01:42:45.540
+ Alan is saying you have to pull the ready bit.
+
+01:42:45.540 --> 01:42:46.540
+ It's a pain.
+
+01:42:46.540 --> 01:42:51.540
+ I can't believe I'm pulling this stuff out of the, out of my head from.
+
+01:42:51.540 --> 01:42:53.540
+ It is so slow.
+
+01:42:53.540 --> 01:42:54.540
+ It is so slow.
+
+01:42:54.540 --> 01:42:55.540
+ Yes.
+
+01:42:55.540 --> 01:42:56.540
+ Yes.
+
+01:42:56.540 --> 01:42:57.540
+ You're absolutely correct.
+
+01:42:57.540 --> 01:43:00.540
+ But we liked it that way.
+
+01:43:00.540 --> 01:43:01.540
+ We liked it that way.
+
+01:43:01.540 --> 01:43:05.540
+ I'm getting for video games.
+
+01:43:05.540 --> 01:43:13.540
+ Um, it's terrible because you can't wait for like a frame or a field interrupt or anything like that.
+
+01:43:13.540 --> 01:43:27.540
+ You just have to kind of fire the sound event off into space and you have no idea when you're going to be able to get back to it because the pick takes forever to finish what it's doing and bring that ready bit back.
+
+01:43:27.540 --> 01:43:40.540
+ And so if you're trying to play like background music or generate other sound effect events, you really need a whole separate setup because that pick is just going to sit there waiting on that speech chip forever.
+
+01:43:40.540 --> 01:43:50.540
+ And, uh, on the Tandy design, this cart, that's one of the things people hate about it so much is that they put the a Y three behind the pick as well.
+
+01:43:50.540 --> 01:43:51.540
+ It's not memory mapped.
+
+01:43:51.540 --> 01:44:00.540
+ So you have to wait for everything and you can't use it for like any kind of effective sound effects or anything like that.
+
+01:44:00.540 --> 01:44:01.540
+ Yeah.
+
+01:44:01.540 --> 01:44:02.540
+ If you're doing speech.
+
+01:44:02.540 --> 01:44:03.540
+ Yeah.
+
+01:44:03.540 --> 01:44:04.540
+ Yeah.
+
+01:44:04.540 --> 01:44:08.540
+ The orchestra 90, uh, cartridge, which was just DDA converters was much nicer.
+
+01:44:08.540 --> 01:44:09.540
+ That's the one I'm thinking about.
+
+01:44:09.540 --> 01:44:10.540
+ I had the orchestra 91.
+
+01:44:10.540 --> 01:44:12.540
+ They look exactly the same in the picture.
+
+01:44:12.540 --> 01:44:13.540
+ Geez.
+
+01:44:13.540 --> 01:44:15.540
+ But the orchestra 90 played the William tell overture.
+
+01:44:15.540 --> 01:44:17.540
+ I never used it.
+
+01:44:17.540 --> 01:44:18.540
+ I'd have to hear that.
+
+01:44:18.540 --> 01:44:19.540
+ That'd be cool.
+
+01:44:19.540 --> 01:44:20.540
+ Yeah.
+
+01:44:20.540 --> 01:44:21.540
+ Yeah.
+
+01:44:21.540 --> 01:44:23.540
+ That was the demo built into it was the, the William tell overture.
+
+01:44:23.540 --> 01:44:26.540
+ And you could, you know, sit there and that's right.
+
+01:44:26.540 --> 01:44:31.540
+ You said you've got a, you had a cocoa back in the eighties, the commoner 64, apparently an Atari as well.
+
+01:44:31.540 --> 01:44:32.540
+ I didn't know that.
+
+01:44:32.540 --> 01:44:37.540
+ And the time X 1000, the 20, 2068, man, you couldn't make a decision.
+
+01:44:41.540 --> 01:44:45.540
+ Here are still like that because I know I've, I see your cocoa.
+
+01:44:45.540 --> 01:44:51.540
+ I've got cocoa MC 10 time X, Atari 1040 couple of Amigas.
+
+01:44:51.540 --> 01:44:52.540
+ Yeah.
+
+01:44:52.540 --> 01:44:53.540
+ Who wants to pick?
+
+01:44:53.540 --> 01:44:55.540
+ It's too much fun to be had.
+
+01:44:56.540 --> 01:45:00.540
+ I dig your 2001, uh, space odyssey poster in the background, by the way.
+
+01:45:00.540 --> 01:45:01.540
+ Very cool.
+
+01:45:01.540 --> 01:45:02.540
+ Very cool.
+
+01:45:02.540 --> 01:45:04.540
+ Very nice.
+
+01:45:04.540 --> 01:45:05.540
+ All right.
+
+01:45:05.540 --> 01:45:06.540
+ Was there anything else?
+
+01:45:06.540 --> 01:45:07.540
+ Anybody wanted to chat about?
+
+01:45:09.540 --> 01:45:11.540
+ Um, something that we never get a chance to.
+
+01:45:11.540 --> 01:45:14.540
+ Now we have a few minutes to talk about it is that maybe we can actually, uh,
+
+01:45:14.540 --> 01:45:17.540
+ say how like, um, the tape archiving can work.
+
+01:45:17.540 --> 01:45:19.540
+ Cause like, you know, there are a couple of people.
+
+01:45:19.540 --> 01:45:21.540
+ Well, at least one person who said they had some tapes.
+
+01:45:21.540 --> 01:45:25.540
+ Although it seemed like maybe those tapes were, um, his own here in the chat.
+
+01:45:25.540 --> 01:45:28.540
+ Um, how, how, how can we start putting that together?
+
+01:45:28.540 --> 01:45:30.540
+ That's, that's a very good question.
+
+01:45:30.540 --> 01:45:38.540
+ And then actually, um, you guys remember, uh, uh, Jacob Bullock who wrote the, uh, CX 81 paint program.
+
+01:45:38.540 --> 01:45:41.540
+ He, he is now one of us.
+
+01:45:41.540 --> 01:45:44.540
+ He bought a 20 68 and it came with a whole bunch of tapes.
+
+01:45:45.540 --> 01:45:48.540
+ And I said to him, uh, you know, he posted the picture on, on Facebook.
+
+01:45:48.540 --> 01:45:51.540
+ I was like, Oh, I recognize things that are not archived Jacob.
+
+01:45:51.540 --> 01:45:53.540
+ So you need to get busy.
+
+01:45:54.540 --> 01:45:55.540
+ Yeah.
+
+01:45:55.540 --> 01:46:00.540
+ You know, you say you can't think, think of things off the top of your head that aren't archived, but I think you can.
+
+01:46:00.540 --> 01:46:05.540
+ Well, I mean, I do recognize one, one title that, you know, did not look familiar.
+
+01:46:05.540 --> 01:46:17.540
+ Uh, but actually he has, um, both the Zeus, uh, assembler and the other tape, the disassembler, whatever.
+
+01:46:17.540 --> 01:46:23.540
+ Oh, the, um, and I can't remember who was asking about that, but, but he, he has those.
+
+01:46:23.540 --> 01:46:26.540
+ So hopefully, uh, we can get them to, to record those.
+
+01:46:26.540 --> 01:46:27.540
+ So, right.
+
+01:46:27.540 --> 01:46:36.540
+ Uh, I think the easiest thing for folks to do is to what record it just directly into the computer from a tape player.
+
+01:46:36.540 --> 01:46:38.540
+ Adam, I mean, you guys.
+
+01:46:38.540 --> 01:46:42.540
+ Uh, well, how many people leave, like they get these tapes for instance, does he have?
+
+01:46:42.540 --> 01:46:45.540
+ Well, he does because he, he demoed his program and he's been selling his program on tape.
+
+01:46:45.540 --> 01:46:50.540
+ So I know he has the tape player, but, uh, most people who get these tapes don't anymore.
+
+01:46:50.540 --> 01:46:58.540
+ Like they, they have, they get this collection of tapes and they're either using software from a wave file or they're using emulation.
+
+01:46:58.540 --> 01:47:05.540
+ So the question is if they want to, um, archive it themselves, I guess they'd have to pick up, um, a player and hopefully.
+
+01:47:05.540 --> 01:47:06.540
+ Crap.
+
+01:47:06.540 --> 01:47:07.540
+ Sorry.
+
+01:47:07.540 --> 01:47:08.540
+ Whoopsie.
+
+01:47:08.540 --> 01:47:09.540
+ You don't want me to talk anymore.
+
+01:47:09.540 --> 01:47:10.540
+ I get it.
+
+01:47:10.540 --> 01:47:11.540
+ I don't know.
+
+01:47:11.540 --> 01:47:12.540
+ I hit the wrong button.
+
+01:47:12.540 --> 01:47:17.540
+ I was trying to hit the stupid participants button and it was in the wrong place.
+
+01:47:17.540 --> 01:47:22.540
+ Uh, but I guess the question comes down to the easiest method for someone who has a bunch of tapes.
+
+01:47:22.540 --> 01:47:24.540
+ Should they send them off to someone?
+
+01:47:24.540 --> 01:47:25.540
+ Do they trust the mail system?
+
+01:47:25.540 --> 01:47:28.540
+ Do they, you know, like, what is that?
+
+01:47:28.540 --> 01:47:30.540
+ That's, that's the decision that has to be made.
+
+01:47:30.540 --> 01:47:36.540
+ And if they do, if they do have a tape themselves, for me, the best way to do it is to try recording it to wave file.
+
+01:47:36.540 --> 01:47:41.540
+ And then there's a whole bunch of software out there that lets you try to make a TZX files out of it or tap files.
+
+01:47:41.540 --> 01:47:47.540
+ And I mean, depending on your experience using command line interfaces, um, you can get it to work pretty good.
+
+01:47:47.540 --> 01:47:54.540
+ Uh, but not everyone is willing to put the time into it and you can also preprocess it and hopefully get it to work that way.
+
+01:47:54.540 --> 01:48:00.540
+ But so David, uh, uh, Sully has sent me some wave files.
+
+01:48:00.540 --> 01:48:10.540
+ Um, but right, the base, the core problem that you, you get to is tape player.
+
+01:48:10.540 --> 01:48:11.540
+ Right.
+
+01:48:11.540 --> 01:48:27.540
+ And, um, and the fact that the tapes themselves kind of disintegrate and you lose what you, what seems to happen most often is you, that little pad, uh, that goes, you know, behind the playhead gets, gets old or falls out or whatever.
+
+01:48:27.540 --> 01:48:37.540
+ Um, so maybe we can talk about this, uh, you know, at the Monday meeting, we'll like, we can start off, uh, talking about this on the, on the Monday meeting.
+
+01:48:37.540 --> 01:48:40.540
+ Oh, we should also talk about that Monday meeting is put off by a week.
+
+01:48:40.540 --> 01:48:41.540
+ Right.
+
+01:48:41.540 --> 01:48:41.540
+ Is that correct?
+
+01:48:41.540 --> 01:48:42.540
+ That's correct.
+
+01:48:42.540 --> 01:48:43.540
+ Well, it's, it's not put off by the week.
+
+01:48:43.540 --> 01:48:48.540
+ It's the first Monday of the month, which it's always the first Monday of the month.
+
+01:48:48.540 --> 01:48:49.540
+ Let's see.
+
+01:48:49.540 --> 01:48:49.540
+ All right.
+
+01:48:49.540 --> 01:48:51.540
+ Checking real calendar.
+
+01:48:51.540 --> 01:48:52.540
+ Check your calendars.
+
+01:48:52.540 --> 01:48:53.540
+ Uh huh.
+
+01:48:53.540 --> 01:48:54.540
+ Take your calendars.
+
+01:48:54.540 --> 01:48:54.540
+ Okay.
+
+01:48:54.540 --> 01:48:55.540
+ So it's the sixth.
+
+01:48:55.540 --> 01:48:56.540
+ So it's the sixth.
+
+01:48:56.540 --> 01:48:57.540
+ There you go.
+
+01:48:57.540 --> 01:48:58.540
+ Okay.
+
+01:48:58.540 --> 01:48:59.540
+ Okay.
+
+01:48:59.540 --> 01:48:59.540
+ Right.
+
+01:48:59.540 --> 01:49:02.540
+ Because you know, the, this month has, uh, like five weeks in it or something.
+
+01:49:02.540 --> 01:49:03.540
+ I see.
+
+01:49:03.540 --> 01:49:04.540
+ Okay.
+
+01:49:04.540 --> 01:49:05.540
+ Yeah.
+
+01:49:05.540 --> 01:49:06.540
+ I mean, I'll learn that one one year.
+
+01:49:06.540 --> 01:49:07.540
+ I'm going to be 50 this year.
+
+01:49:07.540 --> 01:49:09.540
+ By, by the time I'm 50, I'll know.
+
+01:49:09.540 --> 01:49:10.540
+ There you go.
+
+01:49:10.540 --> 01:49:15.540
+ We're, we're on the, we're on the third week of, of May and it's only the 15th, which struck
+
+01:49:15.540 --> 01:49:16.540
+ me as.
+
+01:49:16.540 --> 01:49:16.540
+ Okay.
+
+01:49:16.540 --> 01:49:17.540
+ Yeah.
+
+01:49:17.540 --> 01:49:18.540
+ Started on a, on a Sunday.
+
+01:49:18.540 --> 01:49:19.540
+ On a first.
+
+01:49:19.540 --> 01:49:20.540
+ Right.
+
+01:49:20.540 --> 01:49:21.540
+ Exactly.
+
+01:49:21.540 --> 01:49:22.540
+ So, right.
+
+01:49:22.540 --> 01:49:25.540
+ So we'll be, we'll be, uh, um, we'll have a break of what?
+
+01:49:25.540 --> 01:49:29.540
+ Like three ish weeks as opposed to usually two weeks.
+
+01:49:29.540 --> 01:49:31.540
+ Um, okay.
+
+01:49:31.540 --> 01:49:38.540
+ So Alan says that in the cocoa community, people with super high end studio tape decks, disassemble
+
+01:49:38.540 --> 01:49:41.540
+ the shells, bake the tape to reconstitute the binder.
+
+01:49:41.540 --> 01:49:41.540
+ Yeah.
+
+01:49:41.540 --> 01:49:49.540
+ I've heard about the baking, uh, the tape when it comes to, you know, um, master tapes of
+
+01:49:49.540 --> 01:49:51.540
+ audio, you know, multi-track.
+
+01:49:51.540 --> 01:49:52.540
+ We're talking the big tapes though.
+
+01:49:52.540 --> 01:49:53.540
+ We're yeah.
+
+01:49:53.540 --> 01:49:55.540
+ We didn't do that with a regular cassette, right?
+
+01:49:55.540 --> 01:49:58.540
+ Well, I mean, it's the same, it's the same thing.
+
+01:49:58.540 --> 01:50:03.540
+ I mean, it's, it is the same physical medium actually, you know, they, they cut it from the
+
+01:50:03.540 --> 01:50:04.540
+ same plastic.
+
+01:50:04.540 --> 01:50:05.540
+ It's all built the same.
+
+01:50:05.540 --> 01:50:06.540
+ So it's.
+
+01:50:06.540 --> 01:50:07.540
+ Well, I have the recipe.
+
+01:50:07.540 --> 01:50:08.540
+ I have the recipe.
+
+01:50:08.540 --> 01:50:10.540
+ It's the oven for five 50 for two hours.
+
+01:50:10.540 --> 01:50:13.540
+ And, uh, you're, you're good.
+
+01:50:13.540 --> 01:50:16.540
+ Oh, I don't see it at five 50.
+
+01:50:16.540 --> 01:50:17.540
+ That's the.
+
+01:50:17.540 --> 01:50:18.540
+ I'm kidding.
+
+01:50:18.540 --> 01:50:19.540
+ Of course.
+
+01:50:19.540 --> 01:50:25.540
+ That's toaster oven at one 60 for several hours or something.
+
+01:50:25.540 --> 01:50:26.540
+ But hours.
+
+01:50:26.540 --> 01:50:32.540
+ But that, that, that know, uh, that, that know that process really well though.
+
+01:50:32.540 --> 01:50:37.540
+ When you get those kinds of tapes, it's worth sending them to an expert who's baked their
+
+01:50:37.540 --> 01:50:40.540
+ own tapes and burnt them far too often.
+
+01:50:40.540 --> 01:50:43.540
+ And so that they have figured out how to do it.
+
+01:50:43.540 --> 01:50:48.540
+ A lot of tapes that you've stored, as long as they've been stored in a cool, dry place.
+
+01:50:48.540 --> 01:50:54.540
+ If you, uh, if you take a pencil and stick it in the capstan and just turn it for a while
+
+01:50:54.540 --> 01:50:56.540
+ and see if the tape drags or seems sticky.
+
+01:50:56.540 --> 01:50:57.540
+ Yeah.
+
+01:50:57.540 --> 01:51:03.540
+ If it doesn't, then the binder may not have, um, unset and stuck the whole tape together.
+
+01:51:03.540 --> 01:51:08.540
+ You know, then it might be worth just trying to play it in your own own recorder.
+
+01:51:08.540 --> 01:51:15.540
+ And then that you just have to clean the, uh, record playback head every single pass because
+
+01:51:15.540 --> 01:51:20.540
+ the binder is shedding generally when, when you do a 30, 35 year old tape.
+
+01:51:20.540 --> 01:51:21.540
+ Okay.
+
+01:51:21.540 --> 01:51:22.540
+ Okay.
+
+01:51:22.540 --> 01:51:23.540
+ Good point.
+
+01:51:23.540 --> 01:51:24.540
+ All right.
+
+01:51:24.540 --> 01:51:25.540
+ So.
+
+01:51:25.540 --> 01:51:28.540
+ But just roll it slow with a pencil.
+
+01:51:28.540 --> 01:51:32.540
+ You know, don't like put it in the tape deck and do a fast forward rewind.
+
+01:51:32.540 --> 01:51:36.540
+ That's going to put way too much stress on, on the medium when you're trying to test it.
+
+01:51:36.540 --> 01:51:43.540
+ But if you can turn it freely with a pencil, then you might be able to get away.
+
+01:51:43.540 --> 01:51:49.540
+ Um, I know I haven't done it since the nineties, but we used to also just fast forward the whole
+
+01:51:49.540 --> 01:51:55.540
+ tape all the way through, then rewind it all the way back to retention the tape before
+
+01:51:55.540 --> 01:52:00.540
+ trying to, um, before trying to get a good record pass off of it.
+
+01:52:00.540 --> 01:52:01.540
+ Okay.
+
+01:52:01.540 --> 01:52:02.540
+ That's good.
+
+01:52:02.540 --> 01:52:07.540
+ I actually have, uh, a couple old cassettes, old cassette tapes.
+
+01:52:07.540 --> 01:52:11.540
+ Um, and one is an accounting program, which probably would not be, you know, a huge loss
+
+01:52:11.540 --> 01:52:13.540
+ if I was not able to record it.
+
+01:52:13.540 --> 01:52:20.540
+ Um, so, um, and I have a little, you know, cassette deck that I bought from Walmart.
+
+01:52:20.540 --> 01:52:24.540
+ Walmart was selling cassette decks at one point, uh, in the past few years.
+
+01:52:24.540 --> 01:52:25.540
+ It's quality.
+
+01:52:25.540 --> 01:52:26.540
+ We know it's quality.
+
+01:52:26.540 --> 01:52:27.540
+ We know it's high quality.
+
+01:52:27.540 --> 01:52:28.540
+ Yes.
+
+01:52:28.540 --> 01:52:32.540
+ Um, I mean, you know, I'd go to the goodwill and get myself a nice, nice deck from there.
+
+01:52:32.540 --> 01:52:39.540
+ Um, maybe I should, maybe I should go looking at the, the local, um, you know, hardware repositories.
+
+01:52:39.540 --> 01:52:43.540
+ Uh, the trouble with the old tapes, the tape players, I mean, is you got to rebuild them.
+
+01:52:43.540 --> 01:52:46.540
+ We have to replace the bands and all that stuff in them.
+
+01:52:46.540 --> 01:52:47.540
+ And that's true.
+
+01:52:47.540 --> 01:52:47.540
+ That's true.
+
+01:52:47.540 --> 01:52:48.540
+ All right.
+
+01:52:48.540 --> 01:52:53.540
+ So I'll try my, I'll try my, my Walmart special, uh, with, with this tape and I'm going to do
+
+01:52:53.540 --> 01:52:58.540
+ what, what, um, what Alan just said, which is, you know, gently, uh, uh, you know, wind
+
+01:52:58.540 --> 01:53:01.540
+ it forward and backward and, and see how it does.
+
+01:53:02.540 --> 01:53:05.540
+ I know that the, um, the pad needs to be replaced.
+
+01:53:05.540 --> 01:53:09.540
+ So I got to figure out how to replace it because of this particular tape is not screwed.
+
+01:53:09.540 --> 01:53:14.540
+ It's, it's sonically, um, bound, whatever the, you know, the.
+
+01:53:15.540 --> 01:53:19.540
+ I think normally the easiest way to do that, David is just to get a new case.
+
+01:53:19.540 --> 01:53:20.540
+ The donor body case.
+
+01:53:20.540 --> 01:53:21.540
+ Yeah.
+
+01:53:21.540 --> 01:53:22.540
+ And just throw it in there if you can.
+
+01:53:22.540 --> 01:53:23.540
+ I got some of those.
+
+01:53:23.540 --> 01:53:24.540
+ Also Walmart specials.
+
+01:53:24.540 --> 01:53:26.540
+ I want to bring up, we have about five minutes left.
+
+01:53:26.540 --> 01:53:29.540
+ I don't know what, if there's any, uh, an old business, new business.
+
+01:53:29.540 --> 01:53:30.540
+ I don't know.
+
+01:53:30.540 --> 01:53:31.540
+ I don't need to talk about it.
+
+01:53:31.540 --> 01:53:33.540
+ I can't think of any old business.
+
+01:53:33.540 --> 01:53:39.540
+ Um, um, anybody else have any thing they want to tell?
+
+01:53:39.540 --> 01:53:42.540
+ David, you're saying about the sonic, um, welded cases.
+
+01:53:42.540 --> 01:53:43.540
+ Yeah.
+
+01:53:43.540 --> 01:53:45.540
+ Um, I've had a few things with that.
+
+01:53:45.540 --> 01:53:50.540
+ And if you get a, a heavy, heavy handle screwdriver and hold it by the screwdriver, the metal end
+
+01:53:50.540 --> 01:53:55.540
+ and wrap it around, it'll actually, um, it'll break the, the sonic weld and I've opened
+
+01:53:55.540 --> 01:53:56.540
+ and I've opened the transformers.
+
+01:53:56.540 --> 01:53:58.540
+ It's been some of the world and all sorts of things.
+
+01:53:58.540 --> 01:54:04.540
+ It's a great way of, you then don't have to dremel around or whatever technique you want
+
+01:54:04.540 --> 01:54:05.540
+ to use that damages it.
+
+01:54:05.540 --> 01:54:07.540
+ You can then glue it back together when you finish.
+
+01:54:07.540 --> 01:54:08.540
+ Oh, perfect.
+
+01:54:08.540 --> 01:54:09.540
+ Perfect.
+
+01:54:09.540 --> 01:54:10.540
+ Okay.
+
+01:54:10.540 --> 01:54:11.540
+ Great.
+
+01:54:11.540 --> 01:54:12.540
+ Great.
+
+01:54:12.540 --> 01:54:15.540
+ 2068 to just hit it with a screwdriver real hard and the composite looks great.
+
+01:54:15.540 --> 01:54:16.540
+ That's how you fix that.
+
+01:54:16.540 --> 01:54:20.540
+ That's how you fix that picture signal.
+
+01:54:20.540 --> 01:54:22.540
+ Yes, exactly.
+
+01:54:22.540 --> 01:54:25.540
+ Thanks for that tip.
+
+01:54:25.540 --> 01:54:27.540
+ That'll cure everything.
+
+01:54:27.540 --> 01:54:28.540
+ All right.
+
+01:54:28.540 --> 01:54:32.540
+ I'd like to throw one little new business and that's to say, howdy, hello to everybody.
+
+01:54:32.540 --> 01:54:39.540
+ And, uh, to say a quick, thank you to everyone here for, uh, everything y'all are doing to
+
+01:54:39.540 --> 01:54:41.540
+ preserve the 2068.
+
+01:54:41.540 --> 01:54:42.540
+ Yeah.
+
+01:54:42.540 --> 01:54:45.540
+ And Alan, come back, come back and join us next time.
+
+01:54:45.540 --> 01:54:46.540
+ Okay.
+
+01:54:46.540 --> 01:54:47.540
+ Oh, I will.
+
+01:54:47.540 --> 01:54:48.540
+ Okay.
+
+01:54:48.540 --> 01:54:49.540
+ All right.
+
+01:54:49.540 --> 01:54:54.540
+ I've been trying to do, and my work projects have been just utterly horrible the past seven
+
+01:54:54.540 --> 01:54:55.540
+ months.
+
+01:54:55.540 --> 01:54:58.540
+ And, uh, that hopefully is ending tomorrow.
+
+01:54:58.540 --> 01:54:59.540
+ Awesome.
+
+01:54:59.540 --> 01:55:00.540
+ Awesome.
+
+01:55:00.540 --> 01:55:01.540
+ Yeah.
+
+01:55:01.540 --> 01:55:02.540
+ Hopefully around more.
+
+01:55:02.540 --> 01:55:07.540
+ And, and Ryan, you're going to, you're going to join us, uh, going forward.
+
+01:55:07.540 --> 01:55:12.540
+ You're going to make time in your life for us.
+
+01:55:12.540 --> 01:55:19.540
+ Looks like you might have your local microphone turned off.
+
+01:55:19.540 --> 01:55:26.540
+ Ryan, you've got to come back.
+
+01:55:26.540 --> 01:55:27.540
+ He's begging.
+
+01:55:27.540 --> 01:55:28.540
+ Yeah.
+
+01:55:28.540 --> 01:55:29.540
+ Yeah.
+
+01:55:29.540 --> 01:55:30.540
+ We're begging.
+
+01:55:30.540 --> 01:55:31.540
+ We're begging you, Ryan.
+
+01:55:31.540 --> 01:55:32.540
+ Just give us a thumbs up.
+
+01:55:32.540 --> 01:55:33.540
+ Yeah.
+
+01:55:33.540 --> 01:55:34.540
+ Yeah.
+
+01:55:34.540 --> 01:55:35.540
+ Okay.
+
+01:55:35.540 --> 01:55:36.540
+ Sorry.
+
+01:55:36.540 --> 01:55:38.540
+ The, the earbud, uh, mic wasn't working.
+
+01:55:38.540 --> 01:55:39.540
+ Yeah, I would.
+
+01:55:39.540 --> 01:55:40.540
+ Yeah.
+
+01:55:40.540 --> 01:55:42.540
+ I'm going to try to make as many as I can.
+
+01:55:42.540 --> 01:55:44.540
+ Uh, and it would be cool.
+
+01:55:44.540 --> 01:55:53.540
+ I, it's kind of funny here that, uh, uh, we got a couple of several in the Mexico representatives.
+
+01:55:53.540 --> 01:55:54.540
+ Yeah.
+
+01:55:54.540 --> 01:55:57.540
+ There's a density of you guys.
+
+01:55:57.540 --> 01:55:58.540
+ Yeah.
+
+01:55:58.540 --> 01:56:09.540
+ And, uh, yeah, I was just trying to, uh, find a way to get, uh, see if I, how many of these old programs I could load.
+
+01:56:09.540 --> 01:56:10.540
+ Off of these tapes.
+
+01:56:10.540 --> 01:56:18.540
+ And it sounds like that might be quite a, quite a job, uh, to trying to get that to happen.
+
+01:56:18.540 --> 01:56:21.540
+ So yeah, that'd be really interested in that topic.
+
+01:56:21.540 --> 01:56:22.540
+ Uh, going forward.
+
+01:56:22.540 --> 01:56:27.540
+ Something that wasn't mentioned that we'll just take a second is usually get one, one chance or two chances.
+
+01:56:27.540 --> 01:56:28.540
+ Or two chances.
+
+01:56:28.540 --> 01:56:31.540
+ And then you, you can, uh, ruin the tape this year.
+
+01:56:31.540 --> 01:56:32.540
+ Yeah.
+
+01:56:32.540 --> 01:56:33.540
+ Not this year.
+
+01:56:33.540 --> 01:56:34.540
+ That's after that.
+
+01:56:34.540 --> 01:56:36.540
+ And that's, they're so old after all these years.
+
+01:56:36.540 --> 01:56:37.540
+ Right.
+
+01:56:37.540 --> 01:56:38.540
+ Right.
+
+01:56:38.540 --> 01:56:41.540
+ And, and Tim, um, how does this time work for you?
+
+01:56:41.540 --> 01:56:44.540
+ Cause you're, you're a bunch of hours different from us, right?
+
+01:56:44.540 --> 01:56:45.540
+ Yeah.
+
+01:56:45.540 --> 01:56:46.540
+ Yeah.
+
+01:56:46.540 --> 01:56:47.540
+ We start at 6:00 AM.
+
+01:56:47.540 --> 01:56:48.540
+ So, um.
+
+01:56:48.540 --> 01:56:49.540
+ Okay.
+
+01:56:49.540 --> 01:56:50.540
+ Yeah.
+
+01:56:50.540 --> 01:56:51.540
+ Okay.
+
+01:56:51.540 --> 01:56:52.540
+ Wow.
+
+01:56:52.540 --> 01:56:53.540
+ Okay.
+
+01:56:53.540 --> 01:56:58.540
+ So, uh, we, um, on Mondays we meet at 9:00 PM.
+
+01:56:58.540 --> 01:57:03.540
+ Um, Pacific time or Eastern time.
+
+01:57:03.540 --> 01:57:04.540
+ Eastern time.
+
+01:57:04.540 --> 01:57:05.540
+ Eastern time.
+
+01:57:05.540 --> 01:57:06.540
+ What would that be for you, Tim?
+
+01:57:06.540 --> 01:57:07.540
+ Do you have any idea?
+
+01:57:07.540 --> 01:57:09.540
+ Um, about two in the afternoon.
+
+01:57:09.540 --> 01:57:10.540
+ Two in the afternoon.
+
+01:57:10.540 --> 01:57:11.540
+ Okay.
+
+01:57:11.540 --> 01:57:14.540
+ Tim, you're actually a day ahead of us, right?
+
+01:57:14.540 --> 01:57:16.540
+ You're on the other side of the date line, aren't you?
+
+01:57:16.540 --> 01:57:17.540
+ Okay.
+
+01:57:17.540 --> 01:57:18.540
+ Okay.
+
+01:57:18.540 --> 01:57:19.540
+ All right.
+
+01:57:19.540 --> 01:57:20.540
+ It's Monday.
+
+01:57:20.540 --> 01:57:21.540
+ It's Monday there.
+
+01:57:21.540 --> 01:57:22.540
+ Oh, all right.
+
+01:57:22.540 --> 01:57:23.540
+ So, so living in the future.
+
+01:57:23.540 --> 01:57:24.540
+ All right.
+
+01:57:24.540 --> 01:57:25.540
+ Cool.
+
+01:57:25.540 --> 01:57:26.540
+ It's time.
+
+01:57:26.540 --> 01:57:27.540
+ It's time.
+
+01:57:27.540 --> 01:57:28.540
+ I'm traveling on zoom.
+
+01:57:28.540 --> 01:57:33.540
+ You don't have to, uh, of course do this around me, but this time for me, because from here,
+
+01:57:33.540 --> 01:57:38.540
+ I, uh, I have a quick lunch and I go to the library and I have a sci-fi book club meeting
+
+01:57:38.540 --> 01:57:39.540
+ right after this.
+
+01:57:39.540 --> 01:57:40.540
+ So, um, awesome.
+
+01:57:40.540 --> 01:57:41.540
+ Yeah.
+
+01:57:41.540 --> 01:57:42.540
+ We're going to be talking, uh, Philip K. Dick's Valis today.
+
+01:57:42.540 --> 01:57:43.540
+ So.
+
+01:57:43.540 --> 01:57:44.540
+ Oh, I love that book.
+
+01:57:44.540 --> 01:57:45.540
+ Yeah.
+
+01:57:45.540 --> 01:57:46.540
+ It's great.
+
+01:57:46.540 --> 01:57:47.540
+ Yeah.
+
+01:57:47.540 --> 01:57:48.540
+ I just finished it this morning.
+
+01:57:48.540 --> 01:57:49.540
+ I'm like, gotta finish the book.
+
+01:57:49.540 --> 01:57:50.540
+ Awesome.
+
+01:57:50.540 --> 01:57:51.540
+ All right.
+
+01:57:51.540 --> 01:57:56.540
+ I'm going to work on, on, um, uh, Alan's suggestions, uh, with the tape and see if I
+
+01:57:56.540 --> 01:57:59.540
+ can't get that accounting program so that everybody can, you know, do their accounting,
+
+01:57:59.540 --> 01:58:01.540
+ um, on the 2068.
+
+01:58:01.540 --> 01:58:03.540
+ I think it was a, I think it was a tax return program.
+
+01:58:03.540 --> 01:58:06.540
+ Uh, you know, I went through that trouble with the speed synthesizer.
+
+01:58:06.540 --> 01:58:10.540
+ Maybe I'll use an accounting program, you know, just, just, you know, I'll be like, yeah,
+
+01:58:10.540 --> 01:58:11.540
+ this is, this is how it was in the eighties.
+
+01:58:11.540 --> 01:58:12.540
+ Yeah, baby.
+
+01:58:12.540 --> 01:58:13.540
+ Yeah.
+
+01:58:13.540 --> 01:58:14.540
+ This is how you do it.
+
+01:58:14.540 --> 01:58:15.540
+ Uh huh.
+
+01:58:15.540 --> 01:58:16.540
+ Yes.
+
+01:58:16.540 --> 01:58:20.540
+ Um, so I'll, I'll, I'll work on that and, and hopefully be able to report back on
+
+01:58:20.540 --> 01:58:23.540
+ that, uh, on the, on the sixth.
+
+01:58:23.540 --> 01:58:24.540
+ Is that right?
+
+01:58:24.540 --> 01:58:25.540
+ Adam.
+
+01:58:25.540 --> 01:58:27.540
+ Look at your, look at your calendar.
+
+01:58:27.540 --> 01:58:28.540
+ Yeah.
+
+01:58:28.540 --> 01:58:29.540
+ Sixth.
+
+01:58:29.540 --> 01:58:30.540
+ Yeah.
+
+01:58:30.540 --> 01:58:31.540
+ Sixth.
+
+01:58:31.540 --> 01:58:32.540
+ Thank you.
+
+01:58:32.540 --> 01:58:33.540
+ Yeah.
+
+01:58:33.540 --> 01:58:34.540
+ Okay.
+
+01:58:34.540 --> 01:58:35.540
+ All right.
+
+01:58:35.540 --> 01:58:36.540
+ Thank you guys.
+
+01:58:36.540 --> 01:58:37.540
+ All right.
+
+01:58:37.540 --> 01:58:38.540
+ Bye-bye.
+

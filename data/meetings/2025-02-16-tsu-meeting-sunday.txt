@@ -1,0 +1,1456 @@
+ well uh we're in the middle of winter right especially in buffalo it's snowing we're
+ supposed to be getting a lot of snow today um tim swenson who lives nowhere near snow
+ never experiences this um but i can hear my neighbor's snowblowers going at this moment
+ we got two inches oh in in in um ohio yeah in columbus yeah yeah we're supposed to get
+ a bit more than that this is on top of of it rained and now it's frozen and so it's you know
+ a real special kind of mess anyway uh it's the perfect day to stay indoors and play with your
+ PyMix computer, if you are so inclined.
+ I know I said, I know I said in the email that there were things that we could talk about,
+ one of which was doing some planning for the VCF Midwest meeting, attendance rather.
+ But I actually want to jump to Carl.
+ Carl?
+ yep i'm here you're there so carl you sent uh you sent a very tantalizing email to the groups.io
+ list about a thing that um you if you started working on it or are you going to work on it
+ this was like a massive expansion for the for the oh yeah so i guess i'm kind of coining it the
+ the 1560 uh in in you know relation to the 2060 that never happened but um hopefully this happens
+ um but yeah it's more a uh uh conglomeration i guess or a you know of a lot of different mods
+ for the 1000 that uh you know i think a lot of people would
+ you know appreciate having you know especially those that don't want to open their machine up
+ or do an internal composite mod.
+ I mean, that would be my first choice.
+ But, you know, a lot of people don't want to or don't have the capability to do that, right?
+ So this doesn't help on the video side, but it certainly helps with, you know, the RAM expansion.
+ So you don't have to worry about a RAM pack anymore.
+ Plus, it's 64K.
+ That's the intention, anyways, to have full 64K RAM capability.
+ So that way you could actually put in, you know, on the lower 8K, you could put in another ROM image, right, and switch that in if you wanted to.
+ Then from 2,000 to 4,000, you know, a lot of different high-res graphics use that area for RAM so they can store their UDGs, right?
+ And there's also other mods that use that area for one thing or another.
+ So, you know, I want to make that kind of switchable.
+ So I think I'm going to go down to 2K chunks on that.
+ So you can tell me four switches to select which chunk that you want down there as RAM or not.
+ And then, of course, from 4,000 to 8,000 is our wonderful 16K expansion area system RAM.
+ And then 8K to BFFF is the next 16K chunk, right?
+ where you can actually run machine code and i guess the basic programs can actually spill over
+ there's a few basic programs i guess that go over 16k i think there's super star trek or
+ there's a couple of them out there you can find them but they actually need 32k
+ of ram for these basic programs to work yeah which is kind of crazy to me how does that work
+ Do they have machine language portions?
+ So, you know, as Carl brings this up, and your question is perfectly apt,
+ I remember archiving a program.
+ I feel like it was an accounting program or something.
+ Actually, Joe did the archiving of it, and it required either 32K or, you know, like a full 64K.
+ and you had to do a couple pokes before you even loaded the program i mean you could load the
+ program and sort of immediately crash but if you did the if you did the you know the poke to set
+ ram top uh and then load it it would work out just fine right you're right that was for um
+ to allow basic to store variable data yeah up in that area not machine code though right so yeah
+ the actual program or the display file couldn't cross that 32k barrier right right at 32k um
+ so it kept that low but it used all that upper space for for data wasn't that an accounting
+ program or something something like that yeah yeah yeah but there's a like like carl said
+ super star trek anyway sorry carl yep that's all right so there's that there's some and and
+ so just like joe kind of mentioned you know spilling the display file over the 32k boundary
+ can cause problems but you know there's some workarounds to allow that to happen and not have
+ so you know I'm planning to include those mods in this obviously so you can you know
+ choose to use that or not because you know once you get into the upper 32k area you know then
+ things get interesting because that's when you know a15 is active and that goes to the ula
+ and that basically tells the ula along with the m1 line right that hey we're we want to do some
+ video generation and so you kind of have to intercept or not necessarily intercept but you
+ have to look at m1 to see if it's active or not right and so if it's not active then okay
+ will let you access the RAM, right?
+ Can you guys hear me?
+ Yeah, yeah.
+ Okay.
+ And then the upper 16K is kind of tricky
+ because that, I don't think you can really,
+ or at least the top 8K,
+ you can't really put anything there.
+ I think you can put data there, but that's about it.
+ You can't run any basic, obviously.
+ You can't run any machine code because that's where the mirror for the, you know, the character set has to be for the video generation routines to work properly.
+ So that's I mean, you can use it for storage, like I said, when the M1 line is not active, but you can't run any machine code and you can't run any basic up there.
+ It's just just basically for data storage.
+ So but anyway, integrate all that stuff in there.
+ We'll see how the M1 thing works.
+ I've just built or just got the boards in for my internal mod.
+ I know I was talking with Joe about this a little bit, but this internal mod, Derek's
+ 81 kind of came up with it, but it actually ties into the A14 and A15 line on the ULA
+ inside the 81.
+ So it actually controls them, right?
+ So instead of, you know, the Z80 having control of that, this logic that he put on this board
+ controls it so he can he basically controls uh i ran it through some logic simulator to see what's
+ going on there and uh he basically controls the uh the a15 line you know he can make it active or
+ not he can make a14 active or not too but um you know the main thing is for a15 um so that's
+ unfortunately an internal only mod right because you can't lift the pins on the ula without
+ opening the machine up so uh uh i can't do that on this 1560 thing so there's some extra logic there
+ to kind of help um uh you know hopefully fix that so we can actually do that on the ram
+ so ram's one thing obviously uh so another thing on there was you know we talked about the joystick
+ since we were doing all these games on the clone cartridge thing.
+ And so I found a project that somebody did that uses a couple of gal chips or pal chips.
+ I mean, they're kind of getting discontinued now, but you can still get them.
+ Anyway, that allow you to fully program, right, which keys you want the joystick to do.
+ It comes with a little program that he wrote, so you've got to run that.
+ You can tell it what keys that you want it to do.
+ And so basically, you know, that's kind of the big limitation with the joystick, right,
+ was how do we give it other keys, you know, because some programs you can't change the keys.
+ If, oh, Carl, your mic cut off.
+ If part of this, then, you know, I kind of, like you said, I threw that.
+ Carl, you cut out again.
+ Came back with some suggestions and, you know, one of them was kind of like I looked at maybe putting an RS-232 port on there.
+ That may or may not happen because that's a little bit more involved than, you know, one might think.
+ Because, yeah, you can put an I.O. port on there, make it a serial I.O. port, but what is that going to do for you, right?
+ I mean, what can you control with that?
+ Sure, you can control a few things, but you're probably going to want to.
+ Yeah, I kind of hear my headset cooking up, so I don't know what's going on with that.
+ But anyway, maybe I'll get closer to the receiver over here.
+ So anyway, I was thinking an RS-232 port, but then you've got to start talking about getting a USART or something like that in there, right, that can control that.
+ And I was thinking, well, I got a bunch of 2050 modem boards around, so I could probably mimic, you know, the IO logic that they have there to control the ports and, of course, the USAR chip that's on there.
+ And maybe I'm going to have to throw some kind of clock in there because it needs, you know, it runs on four megahertz and then it divides that down to one megahertz and then down to.
+ What it needs for 300 bond.
+ yeah i think 19 something kilohertz or something like that but um uh so i might have to put all
+ that stuff on this board right so allow you to at least have an rs232 port so that's why i don't
+ know if we're going to get there yet i mean how big is this thing going to really be with all this
+ logic i've kind of decided that i'm going to make a a double decker board you know there's going to
+ be a lower board that actually plugs into the system and has probably the ram on it and maybe
+ some maybe the joystick stuff and then there'll be an upper board that obviously kind of plugs
+ into that board and that'll have the joystick I mean the cartridge ports because it's also going
+ to have the cartridge you know the 1510 stuff will be part of this and the ROM replacement
+ cartridge will be part of this as well so you'll kind of have the smorgasbord as they say in this
+ one machine or with one
+ expansion.
+ And I know somebody
+ brought up the ZX-WESPY
+ and things like that, but...
+ Right. I mean, you could probably run
+ some ear and microns to this.
+ What did you say it requires?
+ You have to open up the
+ ZX-81
+ to hook up the WESPY.
+ It needs to attach to a specific
+ point on the
+ circuit board. I see.
+ yeah so that kind of throws that out of the picture and then i think there was uh you know
+ some other more networky kind of things um i don't think that's really going to work out the
+ only thing was uh the other thing was sound so that's kind of i think the final thing that
+ probably is going to get into this is actually we're going to use the same sound chip that the
+ 2068 has right the ay38912 yeah and that obviously has a gpi port on it because that's what the 268
+ uses for the joysticks and so this one guy that came up with that another you know i'm leveraging
+ all these designs from other people so it just kind of makes this thing faster to design um he
+ actually makes that so that you can
+ go to it goes to
+ a SD card reader
+ and some other guy
+ in Germany that you know
+ kind of teamed up with him or kind of got on board
+ with his project wrote some software to
+ read and write to the SD card
+ so it'll
+ be interesting to see you know
+ how that works
+ because then potentially you know
+ we'll have a we'll have
+ the capability to for sure read
+ you know p files from the from the sd card and i think he's gotten to the point where you can
+ actually write to it as well so um you know that'll kind of be you know that's kind of uncharted
+ territory we'll see how that pans out but um you know i'd like to include that as well i mean the
+ sound for sure but since that kind of comes with it uh we might as well throw it in there and see
+ what what sticks so carl this sounds like a lot of work um and we know that you're going to just
+ take time off from your job to do this right uh you're gonna take like two three week vacation
+ and focus entirely on this right it's probably gonna take you a while yeah it'll probably take
+ a few months but you know like i said i've you know usually now that i've gotten into this you
+ You know, this PCB, you know, the PCB program, it's just been, I've just been making boards left and right, you know, not just for time mixed up, but for other things as well.
+ And, you know, that kind of brings up the fact that, you know, I threw something up on the forums, too, with, you know, about a year ago, we were doing the 2050 modem to serial, you know, RS-232 conversion.
+ And when I started doing that, I couldn't build the boards, right?
+ I didn't really, wasn't familiar enough with EZEDA or any of that stuff to really make my own board.
+ So I was doing it on breadboarding or on a perf board.
+ And, oh, my God, I started wiring that thing up.
+ And, man, I was just starting to pull my hair out on it.
+ So it kind of fell off, you know, my priority list there.
+ So I've made a board for that.
+ that's already been finished it's actually going to be shipped so uh you know i'll have that here
+ in a few i didn't rush that one really but um you know so i can kind of continue on with that
+ project but and have a board which will make it much much easier to build although now looking at
+ it after it's built i think you know because i kind of piggyback on where the usart chip is right
+ that's where most of these things do and i think i might have the sockets offset you know the socket
+ that goes to the PCB, the 2050, may be too far over to the left
+ because I want to use some of the holes that are on the PCBs.
+ I think I have to drill one over here on the right side
+ to hold the board in place.
+ I mean, the socket, you know, that'll be sockets are soldered down,
+ so that'll be some mechanical, you know, support.
+ Let me interrupt you just for a second, Carl.
+ So you're, in order to do this, somebody would have to have a 2050, you know, modem board with a working connection, you know, the fire hose cable as it were to the, to the ZX80.
+ I just want to pose a potential idea to you with your, you know, 1560 thing, perhaps an expansion bus, and then just take the essence of the 2050 modem and make it a card that would fit in the expansion bus.
+ It's possible. That's kind of the other thing when I was talking about the RS-232 port.
+ yeah you know kind of just taking the selection logic or the io logic right so where it talks to
+ the chip on ports what 73 and 77 i think it is uh and then like i said i might have to bring over
+ some of the crystal you know the clock circuitry and uh you know basically you wouldn't have a
+ modem because i mean don't really need that these days right i mean that's kind of unless you're at
+ them and you have a voip line or somebody's still on i'm limited to 300 bod on that thing well yeah
+ but you know unless somebody still has a landline that's you know uh i guess even real true landlines
+ are limited now because they're digitally equipped somewhere down the line and but there
+ there are other devices like there's this um uh doodad that you know somebody designed that
+ has rs-232 on one side and talks wi-fi on the other right you know and and you know
+ it may be more accessible if if you don't have a dependency of a there's also the the fujinet too
+ which has been i think it's been brought up here yeah i don't know that anybody started working on
+ the fujinet for the the 1000 no not nothing but that doesn't mean it hasn't happened yeah it's
+ pretty active well i did look at that too because somebody brought that up as well right and i'm
+ like well fujinet is kind of its own thing right i mean if you look at the you know the ones that
+ are done which is basically i think the one i was looked at is the uh on the atari right the 800 and
+ the 600 you know that plugs into the the parallel bus that's on the back of those machines you know
+ it's kind of a self-contained unit right and so for me to incorporate that into the 1560 design
+ is just uh i don't think that's gonna you know i think eventually if that ever gets off the road
+ gets off you know the ground it'll be something you plug into the expansion bus anyway right so
+ at least the 1560 will have an expansion you know so you can connect something to it
+ go ahead so the fuji nets do have the advantage that they basically are are designed to work with
+ serial and plug in the devices that they've created essentially so far they pretty much
+ either work with serial or work with the floppy controller if there was one in the apple 2 it
+ You need a particular version of the floppy controller to use it.
+ And the Apple II one is, last I played with it last year, is sort of half-baked.
+ It's not a fully ready-to-go product.
+ The Atari one is done, and the Coleco Atom one, I think, was the first one that they did.
+ And both of those, I think, use the serial port in some form or another to do their stuff,
+ to talk to the computer and the FujiNet.
+ Right. That at least has the advantage that it's in the same direction that you're heading with the modem. But of course, as you say, the Fuji net is a different ballpark entirely. It's whatever that FSP 32 processor is, and it's kind of designed now they are.
+ So again, the Fujinet is cool because what they're trying to do and what they're heading in the direction of is true interoperability between the different platforms through the Fujinet method.
+ They're actually developing games that you would be able to play on an Atari and on a Coleco Atom, both with Fujinets, through the Fujinet protocol stack.
+ And you'd basically all be playing the same game as a multiplayer game through that kind of device.
+ And, I mean, the idea is that you'd be playing it with other people on the Internet who are also connected through their Fujinet to whatever the server is that you're on.
+ So that's kind of the cool part of the Fujinet.
+ You know, certainly for this kind of project, what you're trying to do is a little bit in a different direction than where Fujinet is going.
+ But it'd be cool to keep an eye on it because the capabilities and the ideas that the Fujinet has are still a really cool thing.
+ Well, you know, then kind of what I'm getting from all of this is, you know, the interest in an RS-232 port on this thing is probably fairly high, right?
+ So we probably should, or I should probably, you know, put some more effort into actually, like I said, basically pulling the guts of some of the stuff off the 2050 and putting it onto this expansion unit, you know, just at least source to get an RS-232 port, not just a serial port, but a true RS-232 port.
+ And, Carl, we do have, as absurd as it sounds, we do have an 80-column terminal program for the 1,000.
+ Okay.
+ You know, with your hardware, it will require your hardware.
+ It will require RAM in the second 8K chunk.
+ Okay.
+ It does 80 columns.
+ It's written by Fred Nachbauer.
+ so basically you know um yeah it looks like we're going to uh you know the reason i kind of want to
+ do the 2050s because we have a terminal software for that it's already written for that port and
+ it works so we'll have something that we can interface with right we won't have to develop
+ the software for this rs232 port it'll we'll have something already at least and uh you know it'll
+ be interoperable with uh you know the 2068 but you know because it has this terminal software too
+ that uses the same you know the 2050 works on either one um so uh okay so i guess basically i'll
+ you know kind of plan on putting the rs-232 port i know i had a big old list of things
+ in the forum post that i wanted this thing to kind of do and uh you know i kind of think i
+ the only thing i'm really going to add to that i guess is this rs-232 port we'll try and get
+ that on there so carl i i wish you luck i fully understand you know having a nice long dev list
+ like that uh versus you know uh the time in one's schedule yeah well a lot luckily a lot of this is
+ leveraged so it's not like i'm coming up with it from scratch so uh that's that's that's going to
+ be helpful it's just board layout right see what we can fit in there you know how big is this thing
+ going to be i'm trying to make it about five inches long and like i said a double stacker
+ cool right so uh it won't be any you know something you know horrendous off the back
+ and another project was you know i don't know that you know just so we can kind of cover this all
+ in one shot here is uh you know adam had his you know we were over there last time to his house
+ all three of us you know we had some joystick issues and uh so i started you know one thing
+ with that was port issues that we thought well right right i i you know i wrote up a little test
+ program and uh uh i tried both of those joysticks that we were using and it seems to work fine so i
+ don't know you know even measured with the bolt you know with the uh dmf you know to see if there
+ was a short yeah on on the up line or the it was left it was left line and you know everything
+ measured everything measured okay you know there was no short or anything so i mean i'm not surprised
+ it worked because of that but you know i don't know why it didn't work uh over at adam's place
+ maybe he's got some gremlins over there but uh you know so i think something up with capacitors
+ came up right so you know i yeah i was talking about but you can't see what i'm pointing at but
+ i have my other 2068 hooked up and i was wondering if maybe i'd have to check the oh that's right
+ yeah and so you you check the capacitors on that one and said that all of them were good and you
+ suspected mine should all be good too so i've been using it has like the worst picture quality
+ out of composite of all the 2068s i've had um and that's saying quite a bit actually right there's
+ probably something in there because there is a big cap inside the modulator area uh it's a you
+ know 1 000 micro thread that's right on the composite line uh so if that's kind of you know
+ failing or you know something like that then that could be causing some video issues but amongst
+ other things maybe your 12 volts is kind of messed up on that machine who knows you know it could be
+ any you know usually when those capacitors start to fail they they will get higher esr right
+ equivalent series resistance and that'll start to pull down the power supply right because now
+ you're you're just basically heating up the cap right because it's a resistor and then that kind
+ of that kind of snowballs into the effect of it getting worse and worse and worse because now that
+ it's heating up you know that's not good for an electrolytic cap you know you don't want those
+ things to heat because then they'll start to you know they're just going to keep going or getting
+ worse right so anyway like i said i've never really seen too many bad ones because that's way
+ you know we're talking early 80s here most of the caps back then were made pretty well you know i'm
+ not saying that they don't fail sure they do you know but it's as a general course i haven't really
+ seen a lot of bad caps uh at least on the 2068 now when you talk to zx spectrum
+ yeah yeah those those guys use the jellic caps and uh you know they certainly have problems uh
+ you know with those caps on the spectrum and maybe even in you know because the zx81 use the same
+ company right so but it all has far fewer caps in it than the irony carl the 81 and the spectrum
+ were both assembled by timex but designed designed uh by by sinclair right respect
+ you know let's clearly expect the parts that they wanted uh but when timex you know came to
+ came time to design and build their own they they spec to different uh capacitors yeah it was made
+ in korea right so these these caps that are in these that i've seen the black ones uh they they
+ say sam young on them right and i was kind of thinking to myself well that's probably a some
+ third-party cheap brand but come to look come to do a little research on it it looks like it's
+ uh a korean version of the united nippon chemicon uh which is a you know very highly
+ you know it's pretty highly regarded you know good capacitor the united or the nippon chemicon
+ united chemicon because it has the same chemicon symbol that sam young is inside so i was kind of
+ like that looks like a you know a nippon chemicon symbol and that's come to find out that they were
+ a korean subsidiary that made those capacitors for basically nippon chemicon in korea oh wow
+ right so it was a korean version of nippon chemicon that's why they used the same outside symbol but
+ they just put sam young inside so that those should be pretty good you know i've never really
+ seen those go bad and uh anyway so you can see all the esr readings the delta t's and
+ you know that's kind of what i do a lot of times when i'm recapping things because i need to see
+ well are they really bad you know and uh or are we good enough where we could uh oh he put them
+ in there i put yes suggestion this this is hung off of the um you have to remember that they were
+ built to different budgets what was that yeah the budgets the timex had make money making them for
+ spectrum so budget was different than timex for timex right exactly yeah yeah so basically you
+ know there's all the raw data which you know i'm kind of big guy on you know we need data right i
+ can't just say well these capacitors look good that's fine they can look fine on the outside but
+ they can be horrible on the inside just like a lot of people these days but anyway um
+ uh what so the capacitor thing kind of came out of that and uh then i went ahead and like i said
+ tested the joysticks and i can't see anything wrong with that and i'm going to uh you know
+ like i said put in a 12 volt and 5 volt you know outboard switching mode power spot kind of similar
+ thing you you know you wrote up an article on that david yeah yeah and you said you're going
+ to isolate the uh right amp in the 78s40 and see if it will still be staticky so i'm going to socket
+ both of those chips you're going to do you're going what are you going to do okay so here's
+ the interesting thing there's a um a ti texas instruments uh switching power supply controller
+ chip in the uh the 2068 it's the part number is 78s 40 if i recall correctly and uh you know 90
+ percent of the chip is supporting the switching power supply design but there's a little op amp
+ in there uh a little thing that you know will amplify a signal and the audio from the 8912
+ chip uh is fed through that and then goes into that little tiny speaker that's on the bottom of
+ the the 2068 um and many 2068s have an audible hiss when you are using them now uh i disconnected
+ to mine a long time ago but actually pulled actually pulled one off the shelf a couple weeks
+ ago uh that somebody else had sent me and it doesn't hiss so this is the weird thing is not
+ everybody has the hiss and i think i think i remember who somebody on the list said you know
+ well i don't i don't hear that maybe it's ryan um but the theory because you know the audio signal
+ goes from the 8912 through that op amp to the speaker so there's not a lot of opportunity the
+ 8912 itself is not hissy the speaker itself is not going to generate hiss so that leaves us with
+ the op amp for where that noise comes from and so carl wants to what he said he was going to do in
+ his email was um disconnect all the portions of the 78 uh the chip that does the power um
+ have the switching power supply but just leave the op-amp portion connected and powered and see
+ what happens yeah because it's really the design you know i think the op-amp is there for you know
+ feedback loop or something like that for the switching power spot it wasn't timex kind of
+ got creative there and said well hey we got this op amp in this chip let's use it i agree totally
+ with you on this carl like you know oh hey let's use this op yeah right and and it's kind of strange
+ because the op amp is totally isolated from the uh the switching regulator portion now granted you
+ know you have to realize they're on the same die that's exactly right that's what i was right yep
+ right they're on the same die so any kind of noise is going to be really really easy for it
+ to bleed over to the op amp because they're on it's on the same die um the other thing is like
+ i said the the op amp power supply and ground and everything is totally isolated from the from the
+ switching regulator portion so that's kind of how we can do this right because i can i'm going to
+ socket his regulator chip i'm going to socket the sound chip so that i can pull the abc lines so
+ that's kind of the other thing we're getting to is a stereo mod right uh and so once i socket the
+ power chip i can just basically splay the pins out from the socket for all of the regulator stuff
+ so none of the regulator stuff will actually touch the chip anymore right just leave the op amp stuff
+ in there. Carl? Yeah. Hi, this is Gustavo. One of the solution is if you use LM386 with a center
+ diode and big capacitor to avoid the noise over the VCC, you can clear audio and not use the
+ power amp you said on the regulator. The regulator, maybe Texas, think that this as a comparator or
+ whatever during the the power supply environment not for using a different uh part of the circuit
+ okay right yeah and i'm sure that's you know that's the design of that op amp was made for
+ something to do with the switching regulator not not not to be used as an audio amp
+ you know timex just decided they were going to do that but like i said it's kind of ironic
+ that like a you know that that op amp is totally separate you can power it's got its own power it's
+ It's got its own ground, and, of course, it's got the non-inverting input, the inverting input, and, of course, it's output.
+ That's basically it.
+ And so by totally disabling the switching regulator, you're not going to have the switching noise, right,
+ the frequency that the switcher's working at, which I think contributes to the hiss.
+ That's my thinking.
+ And so I'm going to hook it up to my capture device before I do anything.
+ This machine that I have from Ryan doesn't – I don't particularly hear the hiss very much.
+ So it's one of those machines that luckily doesn't have a lot of hiss.
+ Are you talking about my machine?
+ Right, the one I have here.
+ Now, I've heard machines that –
+ Don't say it's Ryan's.
+ Don't say it's Ryan's.
+ It's my machine.
+ It's Adam's machine, right, right.
+ But I have heard machines that, you know, you turn them on and it's just night and day different.
+ You can hear the, you know, it's a hiss in there.
+ And I, you know, some machines have it and some machines don't, but I think on a, you know, even the ones that don't audibly have it, they, it's still there.
+ Right.
+ And so if you start putting this signal into outboard equipment, uh, kind of way we're going to do with the stereo mod, uh, then that's just gonna, you know, you're going to amplify that, that noise on your outboard equipment.
+ So that's kind of why I wanted to try to knock two birds with one stone and see if this is going to actually help.
+ So Gustavo mentioning, you know, the LM386, you know, that's a little amplifier chip that they've used for years.
+ And, you know, I mean, I don't know if everybody remembers those little Radio Shack, you know, the little Radio Shack amplifiers that they used to make.
+ They're a little rectangular thing.
+ I think the later ones were kind of more square, but it was just a little amplifier, right?
+ 9-volt battery it had an input and you know a little volume control on a button on it as well
+ so I mean they use that LM386 and a lot of things so I mean if this doesn't really help that then
+ that's that could be an option but that would require you know another another PCB I don't
+ want to just kind of attach that in there with fly leads or something like that but you know so
+ we want to have a PCB to mount it on and and all that kind of thing but we're going to try this
+ first and see I I'm I'm fairly confident that it'll take the hiss away because you know it won't
+ be using the switching regulator uh part of it anymore so there's no switching frequency you
+ know turning the the pass transistor on and off um hey Carl I'm gonna cut you off uh okay because
+ um Joao from the Load CX Museum and Johnny Redd and Hugo are all here today oh okay I would love
+ for them to talk to us
+ about
+ the
+ documentary that
+ was made and recently shown
+ on
+ Portuguese TV
+ and also it is game
+ of the year time.
+ So, Joao?
+ Hi, David.
+ How are you doing? All good.
+ Awesome. I'm going to
+ spotlight you.
+ If Johnny or Hugo want to
+ jump in um i'll spotlight them i'll try to do my best to switch yeah yeah so i yeah i saw your
+ invitation as usual uh i noticed you had there the thing about the the timex documentary and so
+ i thought i should i should try to make myself available in case there were some questions or
+ curiosities things let's say behind the scenes or something like that uh but so perhaps before
+ that one we can address the GOTY because the GOTY, I think it's simpler. So some years ago,
+ we were challenged to pick up a project that started from a Portuguese blog called Planeta
+ Sinclair. It's a blog written in Portuguese, but with millions of views. So nowadays with
+ automated translation, things work more or less okay. And so my friend André Leão is the guy
+ behind the the project and they write all about spectrum games and and things related to that
+ and since 2016 that they came up with this idea of choosing the game of the year and then came up
+ with different categories and all that more or less in 2020 they approached us and asked if we
+ so we were already collaborating a lot andre is the guy that does software preservation in the
+ museum um like who is the guy behind the hardware preservation so they're part of the team and so
+ andre challenged us to try to pick this to a new level and being a fan of some glamorous galas and
+ stuff like that immediately i said this has to be the oscars of the of the zx spectrum um i have to
+ say i i don't play much i don't honestly i don't care that much about games but i do like to um to
+ set up a nice show so we started we had to do it in the first two years we had to do it online
+ because of the pandemic uh and my my first thing that i said from the very beginning was i won't
+ rest until i have in cantaneda which is the city where the museum is located until i have in
+ continue the red carpet that was my my first goal and the fact is that two years ago uh or three
+ years ago we had the red carpet there for the first time with some places to take some nice
+ pictures of course it's not yet an event where all the game creators are coming from around the world
+ but i think yesterday's edition is is changing that so uh two years ago we started doing this
+ live we broadcast it over the youtube so you can find it in our in the live section of our youtube
+ channel uh normally it's a it's a ceremony with around two hours and a half something like that
+ so it takes some time there are normally let's say 12 categories one being the main one game of the
+ year then we have three technical ones best graphics best loading screen and best sound
+ and then you have games according to the categories puzzles arcade adventure whatever
+ there's an international jury that's fundamental to us so it's not something that a bunch of two
+ or three friends got together over a weekend and decided no you have something like 12 people or
+ more in the jury. You have people from Russia, from Spain, from UK, from Portugal. I might be
+ forgetting some, but from all people from the community. And so after the year ends, they have
+ three weeks, more or less, to vote on the games. And they will identify the finalists, the nominees
+ of each category and then in the galleys when we find out who won and all of that so that's what we
+ did yesterday uh so i'm a bit tired i have to say um for the first time it was not something we
+ started thinking in january no we were already working on this uh by the end of the year um
+ because we wanted to take this to another level and there were a couple of things we did that i
+ believe um show that first thing now the ceremony is spoken in english that was the the thing we
+ changed this year uh and we saw the because you have i don't know 100 people or a little bit less
+ in in the in the museum on the day but you have some hundreds of people following and interacting
+ in the chat so i i haven't seen it now but yesterday when i went to bed there were already
+ not to i don't know 700 views on the on the video or something like that which is interesting uh
+ very interesting to this um so well i have a you you make it seem like you how many did you expect
+ far less far less views in previous years we have okay remember we're talking about so
+ we are all passionate about the timex or the spectrum computers but this is a niche we know
+ we're we're a niche um and so and when you're doing this from portugal uh when um some game
+ creators some time ago they didn't even knew that the games were were nominated and all sorts of
+ things but then they start getting excited then in the end they get a diploma saying the they were
+ finalists or whatever and they they start showing it so it's creating a wave of interest around this
+ And now that we switched it to English, it was very important.
+ The best thing we see is the interaction between the game creators and their supporters in the chat.
+ And yesterday went perfectly.
+ We didn't need to moderate anything special.
+ People were nice.
+ People incentivized each other.
+ So it's very nice.
+ We did other things.
+ We had a professional, so the hosts on the stage were myself and a friend of mine, she's a reporter working with video games in one of the national TV channels in Portugal.
+ All the categories are presented by digital creators, people related to the spectrum, to games that we invite.
+ So just like in the Oscars, you have one or two people coming to the stage and presenting the category.
+ We started doing one thing that I believe is also very, very important.
+ And I have to say, we copied it from the Game Awards, from the ceremony, the real, let's say, GOTY,
+ which was the fact that now we also announce some new things
+ that are going to happen in the year in the ceremony.
+ So we had four games from 2025.
+ Three of them, three out of four, haven't been launched yet.
+ Still, we had some teasers or some gameplay to show.
+ And you'd be surprised, if you see the transmission, you'll see it,
+ but you'd be surprised with the quality of teasers for trailers of ZX Spectrum games.
+ It's crazy.
+ Same way that in the 80s, we would have some amazing drawings or paintings,
+ illustrations that were, they exaggerated the quality of the game.
+ When you look at the game, well, probably you thought about Barbarian.
+ You imagine Maria or Whittaker or whoever it was.
+ And then you saw the game and things were a little bit different.
+ The same is happening with these trailers.
+ I got surprised.
+ I got excited with them.
+ They create all the context for the game.
+ So it's very, very nice.
+ And so that's a very good thing because then people will start looking at the Gotti ceremony
+ has what is happening this year what are the major things being launched and so i think we're
+ honestly i think it was a big step this year in terms of the further internationalization of the
+ event um i i'm just i just saw that david already shared the the video thank you david uh it's a
+ three-hour thing but um you're up to a thousand views two thousand already a thousand a thousand
+ Yeah, it will be 2,500, something like that, at least, I expect in a few days.
+ So I think that's more or less it.
+ So unless someone has questions, I didn't prepare anything more about it.
+ Okay, so, Joao, we'll let people ask questions in a second.
+ But when it comes to the documentary part, the vast majority of people who are going to see this, you know, the recording of this meeting are going to have no idea about that.
+ So, well, let's see if anybody has any questions first about the game of the year thing.
+ Okay.
+ Adam, you always have questions.
+ I guess I do always have questions.
+ So, how many people actually showed up that were local?
+ Did anyone come from out of the country?
+ So, out of the country, for the first time, we had a game creator coming from Spain to be in the session.
+ It was the first time it happened.
+ So, in the two previous sessions, it never happened.
+ Also, remember, we don't have that many games from Portugal, which means you don't have that many game developers in Portugal that could join us.
+ And so for the first time yesterday, you had one game developer locally there.
+ Did he have to win because of that? He showed up. So he's like, I made an award.
+ No, and we didn't even knew that he was going to be there.
+ Of course, I can make some jokes about that because I'm not part of the jury.
+ So if I say, oh, I could have persuaded the jury,
+ then you know I'm joking because I'm not part of the jury.
+ But yes, I think you should have won, but jokes apart.
+ I think he got third place on the puzzle category,
+ a game called Blonde.
+ And he came from Toledo in Spain with some other friends.
+ So it was nice to see some international visitors there for the event.
+ But remember, we're talking about games for the spectrum.
+ We're talking about the niche thing, a thing that people do on their free time.
+ So we're on the right track, but we need to grow much more for what we want to do at least.
+ Great.
+ Any other questions?
+ If not, we can move to the other thing.
+ Yeah, so talk to us about the documentary.
+ How did this come together?
+ I know it took quite a while to make it.
+ you know and then you know post-production and scheduling and etc you know so more time to get
+ on tv yeah uh more than the time it took to make it um it was the time it took for it to go live
+ because we don't control that part um so the documentary was i i i don't know if i can say
+ one year but uh many months uh waiting to be aired in the actually no one has said what the
+ documentary you're talking about really is sorry adam uh why don't you describe what the documentary
+ okay okay and then yeah absolutely yeah yeah uh you uh so the documentary is basically a thing
+ called uh timex portugal an untold revolution something along this line translating it literally
+ so it's the story of what happened in timex portugal not only about the computers also about
+ the watches, the work for IBM is referred slightly, Minolta, Ugin Swida, which was a
+ POS, a Swedish POS manufacturer to whom they worked also. And so we came up, and by we
+ I will clarify that, but we came up with a professional documentary made for the national
+ tv that hired us and i will clarify that us hired us to do this work um to show to tell the story
+ about some portuguese engineering that many people in this country don't know that it happened
+ back in the 70s and in the 80s the documentary is is spoken in by the former employees that worked
+ there so there was a selection of seven or eight nine um former employees that worked there in the
+ several phases of the the factory um and they were invited to go into the old premises and give
+ interviews about all of this there was a professional crew a company called galgo uh that
+ they were the ones challenging us to to do this and i'll explain that later but so they were the
+ responsible for uh coming up with the well putting the story together and basically and this this has
+ to be said here because if you go and see the documentary well probably some of you will come
+ after and say come afterwards and say oh i was expecting to know more details about this computer
+ so i would expect you to enter in detail on why what is the tenet uh they mentioned the tenet why
+ didn't you explain that more this is not a documentary made for people like us that are
+ here today on a sunday talking about timex computers um from so long ago assuming they
+ they stopped in the 80s which is not true as we know but so this is something done for mainstream
+ audience for people to know for people in portugal mostly to know okay something special happened in
+ a part of portugal in the 70s first with mechanical watches and then digital quartz watches uh
+ electronic watches also and then in there was a second life in that factory in the 80s where they
+ were doing stuff for this very important zx spectrum computer and they also developed their
+ own models called the timex computers 2068 2048 um blah blah blah not to mix up as we know with
+ timex sinclair 2068 that like car was saying was assembled in in korea um so um this is the
+ what to expect mainstream story of what happened in that unit um aired uh two weeks ago on national
+ tv how did we get involved in this so um a guy called me um i don't know two years ago he we had
+ some mutual friends and he told me and they he asked this mutual mutual mutual friend sorry if
+ they could share my phone number which of course I said yes no problem at all so we had some friends
+ in common we start talking and he says look my father-in-law told me that there's a museum about
+ the ZX Spectrum in Portugal that sounds like a very strange story how the hell can you tell me
+ more about that and so I start talking with him and he says oh there must be a good story there
+ look we're talking about companies that are always trying to chase a good story to tell and to create
+ content about it and to sell that content to tvs to netflix to amazon prime and those kind of things
+ and so i started talking with him and i told him uh yeah i think the story of the museum is nice
+ and there's this story and that story you could do a documentary about the zx spectrum for example
+ But I knew that there were things like that being done in the UK.
+ I think it was Carl that bought the Rubber Key Wonder.
+ I saw some of the messages.
+ We are part of the Rubber Key Wonder also.
+ So I knew that was being done in the UK.
+ You cannot expect to do a documentary on the ZX Spectrum from Portugal
+ if you are trying to reach Clive Sinclair, Chris Curry, Rick Diggs,
+ all the guys that were in the UK.
+ So if our British friends are doing it, they are better qualified or prepared to do it.
+ So let's leave that part to our British friends.
+ And then let's focus on what we have that is special in Portugal, which was the story of Timex Portugal.
+ Because technology went to Argentina, to Poland, to USA, to Portugal and many other places.
+ And so I asked him, have you heard about the story of Timex?
+ And he said, no.
+ And then the guy realized, and this is the funny part, he said this in an interview on the TV.
+ The guy realized he lives five minutes from the former facilities of Timex in Portugal.
+ And, you know, it's like when everything starts aligning, aligning together and you know,
+ OK, there's a good story.
+ I live just next door to where this happened some years ago.
+ Probably there's something here that I should explore.
+ And so, after trying several things, he was able to get a contract with the Portuguese public TV channel
+ to get some budget to do this documentary.
+ Obviously, this was only possible. Why?
+ Because I had done the work, when I mean I, the museum, so João Encarnado also,
+ even before me, João Encarnado started doing that work, just like David does there,
+ identifying the key individuals and start creating the network that then allows you to
+ pick up the phone and say, I need you guys to tell your story. We need to do something about this.
+ And so because of this network, because of this opportunity, we invited some key individuals that
+ were good storytellers, that had the marketing director, the former production director. So they
+ had roles that justify their presence there. One of the individuals that was interviewed,
+ the oldest one that is there, Luis Moisão, he passed away in the meantime. So he saw
+ the documentary because we had two premieres before going live, private events. So we went
+ to the former Timex facilities with 200 former employees or 150 former employees and all of them
+ had the opportunity to see it there. And then we went to a cinema in Lisbon for another private
+ event where we invited several people from the industry to tell them about this. So this is more
+ or less the story of how it it came true came a reality i have to say it's a dream come true
+ it's if someone told me in four years you're going to have this museum you are going to have
+ people like ugo joining you i i didn't knew ugo two years ago or i met him two years ago
+ and i only say ugo because it's one person that is here and that i didn't knew two years ago i
+ I knew João Encarnado, but not Hugo.
+ And so you get people coming together to the museum.
+ We start doing things.
+ We have the opportunity to tell this story to the entire country.
+ And it's a dream come true.
+ What I told to the guys was, it's on my bucket list,
+ but I know we need to get sponsors, we need to get funds to do this.
+ So if you can get it, I said this to the company,
+ then we are willing to do that.
+ And they could get it.
+ And so we did our part.
+ We walked the talk.
+ So having said this,
+ we immediately decided to subtitle the work in English.
+ The TV channel was not expecting that.
+ We did it in the museum.
+ It may not be perfect,
+ but I think it should be pretty acceptable.
+ We convinced the documentary.
+ It's on a player, an app, a web app that the TV channel has.
+ I've checked with David Anderson and others that you can access from anywhere.
+ So they didn't restrict it or else you would need a VPN, but it wouldn't be a problem.
+ Of course, we couldn't put it on YouTube.
+ I think it's there already, but we have nothing to do with that.
+ And what we did was to convince the TV channel to put the English subtitles there.
+ And this happened one week ago, I think.
+ And this is basically now a new baseline.
+ So everyone that wants can look at it.
+ David just put the link there.
+ So it's one hour.
+ It's less than one hour documentary.
+ I'm the, I didn't say.
+ I'm somehow, well, they used me as kind of the,
+ how do you say it in English?
+ The narrator.
+ The?
+ Yeah.
+ Okay.
+ So I think it was greater of the story.
+ Some people make jokes because I'm wearing shorts there
+ and I'm very informal on those things.
+ But there is one thing I would like to say
+ that I believe it's interesting
+ because when I saw it the first time,
+ I think there's a lot of emotions going up and down
+ when you see it.
+ There's hype, then you get frustrated
+ because things are torn apart.
+ then there's something exciting happening and blah blah blah uh and when i hear myself talking
+ there i my first feeling was i didn't knew that i i didn't use i didn't knew that i knew so much
+ about this what i mean is this there are things there that i say that if you ask me out of the
+ context probably i i wouldn't remember and in the merit of that it's not mine it's totally from the
+ company that did this so how did they do this and i think this is a nice touch to tell of the behind
+ the scenes so we were there for two days recording and they did one thing which was they recorded
+ all the interviews except mine i i was left for the end which means that when they made me the
+ interview i have been two days almost two days hearing stories hearing details people telling me
+ that I started working with 14 years old,
+ but I was working already for two years before, blah, blah, blah.
+ So all of that made that information to be very alive in my mind,
+ fresh, yes, precisely, in my mind.
+ And so it became much more easier to make the connections
+ between all the things they did.
+ And I think the merit of that is from the company, Galgo, that did this.
+ And yes, I think I can try to answer any questions.
+ João Encarnado was there also.
+ In parallel, we did some other interviews
+ that are not on the documentary,
+ but for the museum.
+ That's a different thing.
+ We will release them eventually.
+ We were waiting for this on the national TV
+ to go live before,
+ because it's more important.
+ But this is it.
+ So, questions, comments?
+ Can I add something, João?
+ Yes, please.
+ Hi, guys.
+ It's a pleasure to be here again.
+ Let me just add something that adds to the modesty of what Joao had said,
+ but also trying to enrich the experience of looking at the documentary
+ and trying to get you guys to look at it and to showcase it to your friends
+ without spoiling the contents.
+ So one of the things that does come easily when you look at it,
+ and while I do love hearing Joao talk about the museum
+ and talk about the whole Timex experience
+ and giving you a guideline throughout the whole story,
+ I don't think he would mind me saying
+ that the real stars are the ex-employees,
+ the former employees of the documentary.
+ And what makes it magical?
+ What makes it magical is that they're telling it
+ in the first person.
+ So they're actually guiding you through many years.
+ And these were very complicated years in Portuguese history
+ because the factory went through the Carnation Revolution
+ in 1974 and through a revolution that basically halted its production and uh they they they tell
+ these stories which are heartfelt stories on the first person and you were actually looking at the
+ at the few people that experienced it firsthand uh and so i believe the for me uh what really got me
+ and i wasn't there in the day of shooting i my kid uh it was my kid's birthday and uh i actually
+ went being a father on that day which well i still believe you regret i still believe it was
+ the the correct choice though i do regret not being there uh and uh so i wasn't there on the
+ day of shooting so i didn't i didn't go through the the process where i was going through and
+ when i looked at it i of it's very heartfelt i there were there were moments which well they're
+ not tearful in the sense that it's not your tears but you feel the the weight the gravitas of the
+ thing so it's really well told it's it goes through the two lives of the of the factory the
+ first life the room regarding the watches and the watch the watch spirit and then the computers and
+ the electronics and it's if you if you're if you're able to look at it and to watch it with
+ your family i would seriously advise you to do so because it's a family story mostly
+ my wife and i will watch it tonight ha ha ha nice let us know what you think afterwards
+ so joe we've talked a bunch and you know you um you know you mention a lot of people whenever we
+ whenever we talk you mention a lot of people who who worked at timex and for me that you know
+ watching watching the video the part that sort of gave me the chills were like oh my god there's
+ that person that joe told me about oh my god there's the other person that he told me about
+ yeah you know this is the engineer yeah the all the all the three names from engineering that are
+ there like Rui Morgado I mentioned but mostly I we spoke a lot about Pedro Esteves and Luis Bandeira
+ they were there yeah Luis Bandeira talks with a Brazilian accent because he moved to Brazil many
+ years ago but he's Portuguese um so yeah yeah it's what Hugo was saying it's it's on the first person
+ story um there were others that could be there um they are for example they are not there but
+ for those that well most of you saw the the tenet mini documentary amateur uh that we did so nothing
+ compared to this one but still an amazing story um and uh many others are there abilio is there
+ uh there's a few a few others there so yeah that that's that's what makes this so special i what
+ tugo said is totally correct they are the stars this is their story uh we weren't there we we were
+ kids back then most of us but you know and sometimes i tell this to people i i never went
+ to timex in in those days so first time i went to timex location timex factory in portugal former
+ timex factory was three years ago more or less when i met rosalina and pedro steves
+ and Rosalina is one of the
+ interviews and the person that has the name
+ in our museum because she helped us to
+ connect with everyone
+ and you know what? I don't like
+ to go there
+ I feel her pain when I go there
+ because she's the one that lived there
+ that the house is no longer there
+ and even though it's not
+ my story, it affects me
+ so I'm always, I have
+ mixed feelings when I go there, so it's very
+ strange, so the fact is
+ what I felt in the last years now Hugo is feeling because he's much much more involved
+ João Encarnado also but so Hugo has been talking a lot with Rosalina and all the others
+ so we we won hundreds 100 200 friends with the age of our parents and they treat us like we were
+ there working with them side by side back in those days and that's very strange for us it's like you
+ it's the same when we had the opportunity David to talk with Danny Ross or I had the opportunity
+ to interview and Gustavo is here so I can announce this we haven't said it yet but when I had the
+ interview to when I had the opportunity to interview Hugo Mazar who was the one of the
+ founders of the company in Argentina that sold the time as a Sarbeni computers he's coming to
+ the museum this 28th of March for the first time also. So the fact is what you're doing in U.S.,
+ what we are doing here in Portugal, other people in Spain, other people in Britain, Uruguay is also
+ very active on this. The fact that we are all, because of the internet, getting together is
+ bridging all these kind of things. And eventually, I'm lucky enough to say that they will all
+ appear in the museum that's that's a funny thing so it justifies everything that we're doing it
+ justifies to be here on top of having some friends here it justifies that we are bridging all these
+ communities around the world around these tiny micro computers that we love so much yeah yeah
+ and as you both you you and hugo said you know that first person the person telling their lived
+ experience is just absolutely powerful um you know you talked about the house and that's that's early
+ in the documentary about you know the land that was used to build the factory and that you know
+ the house that this you know that rosalie and the lived in it just it's very powerful to see
+ the the the other thing so who mentioned the the the impact and the fact that these were very
+ complicated periods in portugal due to the carnation revolution i don't know if you have
+ this idea not the revolution itself but the impact on timex was this first period of the mechanical
+ watches so the the the factory was formally um it opened formally on 10th of december 1970 but it
+ was operating since beginning of the year and um and it reached almost 3 000 employees in four years
+ So after four years, it was with more or less, more or less, 3,000 employees, 2,000 to 3,000 employees.
+ The revolution happens, and with several strikes and other things and requests for better wages, which, according to the people that work there, is a mis-idea.
+ so the conditions were above what you would expect um the fact is they ended up with less
+ than 100 people and then they survived for two years or three and then they start getting back
+ to life and there comes the second phase with the with the computers so all of this affected a lot
+ the people that work there.
+ And so, yeah, one thing I was told,
+ and I do, I remember they left this in the documentary.
+ I was told by them that during all the problems there were,
+ because there was a hijack.
+ Yeah, hijack is the word in English, I think.
+ There was an hijack of the administration
+ when they were claiming they needed better salaries
+ and things like that.
+ So it's a very complicated thing.
+ And the fact is that during those months, after all that mess, the Timex Corporation, so Timex USA, let's say it like this, kept paying everything.
+ So they never stopped paying to the employees or anything like that.
+ But imagine, put yourself in their shoes.
+ If you're an administrator, you have a factory in another country, you're having strikes, you're having problems everywhere.
+ People saying they want to, I don't know, nationalize the company or something like that.
+ Of course, eventually you'll have to do something.
+ And it's a miracle that they survived, let's say it like that.
+ And then they got a second life with electronics, which is not, let's say, unexpected, knowing what was happening in Timex in other parts.
+ So Timex was working on electronics, on the medical devices, and all of that makes sense.
+ And then they just thought, OK, we have this unit in Portugal.
+ It is said that the general manager, Antonio Gomes, was kind of, let's say, a proteger or someone that was pretty much liked by Fred Olsen and the team in the US.
+ And he was also very ambitious and very entrepreneur, which means he tried to get to Portugal everything he could.
+ And that's a little bit how the computers start coming to Portugal first to work, as you and I know, David, with the team in USA to assemble the TS1000 and more, the 1500.
+ And so things happen, as we know, in this documentary.
+ Formalize that story, probably we will all, I think, like it,
+ but more than to ourselves, is to our families, is to anyone,
+ even if they don't like computers as much as we do.
+ I do have one question, Yao.
+ So, you know, I had to look at this because this is pretty exciting.
+ I haven't seen this documentary, but so it's definitely going to be on my list.
+ But I did I did mention that, yes, I got this, you know, the rubber key wonder and I was kind of going through some of it.
+ And I noticed that I saw you on one of the featurettes. Right.
+ So it must be an interview or the museum. So I kind of wanted to see if you could just talk a little bit about what that featurette is so that because I didn't watch it.
+ You know, I was just kind of skipping through the DVD, but I just noticed that you were on there and I was like, hey.
+ Yes, of course.
+ So and that's one thing that puzzles me on the evolution of the of the project, of the museum project, which is there were many things that we did that I did not foresee.
+ And that's a good thing, in my opinion.
+ So it's not like we've been planning with a business plan to reach this, this and that.
+ No, we take all the opportunities we can.
+ Regarding that one, I remember when it started.
+ So there was a crowdfunding starting.
+ This guy is doing it, the Gracious Films company, which is basically Nicola Coffield.
+ Is this just a tour of the museum?
+ Is that what you're referring to?
+ No, no, no, no, no, no, no.
+ I'll explain what the role there.
+ Sorry, Adam.
+ So these guys from the UK, Gracious Films, Anthony and Nicola Coffield, they're a couple.
+ they created some other documentaries before.
+ They made one that was important
+ called From Bedrooms to Billions
+ about the bedroom coder phenomenon.
+ And so they thought about,
+ so we had the 40th anniversary of the ZX Spectrum
+ and they thought we should do something
+ to honor the story of it and tell the story of it.
+ And they did the crowdfunding.
+ And one thing that started happening,
+ I remember I sent them an email saying,
+ so who am I?
+ I have the museum and blah, blah, blah.
+ but i noticed that i was told that several friends of mine i don't think mark is here today
+ but mark kusterman i i haven't checked if he's here or not but mark is a good friend of mine
+ and i know sometimes he participates and mark was one of those doing what i'm about to say which is
+ people start sending messages to them saying guys the zx spectrum is a british computer but it's not
+ a computer that stayed in britain so you need if you want to know the story of the zx spectrum and
+ its impact in the world you need to look at what happened in in the timex factory in portugal
+ in usa with timex in brazil with all the clones in eastern europe in poland blah blah so
+ at least a couple of friends of mine without me asking start sending messages and they start
+ being told that they should pay attention to some other things and one easy way for them to get some
+ of this information was to visit us or to interview us try to get that information for example about
+ brazil there are only two individuals that speak about it me and erico olifier who is a brazilian
+ who is the guy behind the spectrum next team um so he was also interviewed um so in the end what
+ happened they sent um a recording team uh and this is a very funny story they sent a
+ filming crew to the museum to interview me the guys were with an ipad there and we had a skype
+ meeting going on so i was answering questions in a skype call and they were filming now the funny
+ thing is this and if someone told me this i wouldn't believe it the filming crew was basically
+ the son of pedro steves who is the former production director of timex portugal so the guy
+ was with me in a lunch this former employee of timex portugal and he tells me something like this
+ you're going to be interviewed for a thing in uk aren't you and i said yes how do you know that
+ my son was hired to film that interview he works on the field and i was like what okay come with
+ so he came and so i always remember that i was talking about all this stuff having a guy from
+ timex portugal listening to what i said and in the end he told me oh this is more like this or
+ more like that so so it was a funny experience lots of pressure but uh but he's a nice friend
+ now uh but it was one of the first times i was with him so that's the behind the scenes thing
+ Now, what is our role there? The hardest part for me to answer about that is this. There were several versions of the film because we received the digital one. They burned one in the Blu-ray and DVDs, which I haven't checked yet.
+ I went to the premiere in London to see it in the biggest cinema of the UK, which is in Waterloo in London, which is the BFI IMAX.
+ So when I heard this was about to happen, I said, I'm going to get a flight and go to the UK to see it for sure.
+ So I was there with the son of Clive Sinclair, with his cousin that I know, with Clive Towson from Saboteur, Sandy White from Ant Attack.
+ But Phil Candy, which was the colleague of Rick Dickinson, the designer of the computers that passed away.
+ I was with Steve Vickers, the guy that wrote the manual and the ROM.
+ I was with Richard Altwasser, the guy that created the hardware.
+ So I met all of them.
+ So if you follow the museum, you'll see the pictures from that moment.
+ It was an amazing moment.
+ I went with my wife there.
+ It was very, very good.
+ So in the end, I know that in the version in the cinema, we had less participation than in the first version that I saw.
+ I do know that there's an extra in the Blu-ray or whatever,
+ which is a visit to the museum.
+ And I have to say that Anthony Caulfield, the director,
+ is always very enthusiastic about the museum.
+ And I haven't, well, I was with him in an event in UK,
+ but it's really something that he does because he likes the museum.
+ So I have to thank him for that.
+ But in the end, our role there is pretty much the role of someone
+ that runs a museum and talks a little bit about so i think i'm referred yes i'm i'm quoted let's
+ say it like that or filmed talking about the fact that the zx 80 flickers when you press a key that's
+ one thing that they use my my footage um i i speak about the clones in in brazil so i make they use
+ me to make that connection with clones in other parts of the world i don't think they give much
+ detail to timex um i don't of course they filmed about it but i don't think in the end they gave
+ that much detail about it from what i remember um i don't know if hugo or joan incarnato saw the
+ movie and can comment but i don't think there was much so in the end i don't know i i appear in
+ five minutes in the in the 90 minutes or or something uh documentary but again
+ it could be one minute could be none it whatever it is but it's a very positive because remember
+ we are a museum in portugal we are not a museum in britain and this is a british documentary the
+ fact that they gave us some attention and they used us to tell the story is very very very positive
+ very positive yeah because i know the the featurette that's in there i think it's about
+ It's almost 20 minutes long.
+ That's about the visit to the museum.
+ Yeah, the tour of the museum is kind of what it looked like to me.
+ Yeah.
+ So I'm looking forward to watching these things when I get some time.
+ You know, I got a lot of other things going on.
+ But, you know, obviously I'll appreciate, you know, everything, you know, you're doing down there.
+ I kind of wish we had something here in the U.S. that was similar to that.
+ But unfortunately, we don't.
+ look it's i spoke this with david sometimes and it's something um we are here and of course we
+ will always be here but we just need to find the right partners to try to do something international
+ i have the ambition of doing an exhibition in uk or could be in us the problem is of course
+ the logistics is a nightmare um so how can we do such a thing we wouldn't need to get i don't know
+ the foundation of one of these big companies to it companies to to have some interest on this
+ one thing i've been thinking to explore in the museum now more and more is to try to do something
+ with the companies that are still producing games nowadays companies that started back in those days
+ and uh still exist like i know there's been a lot of layoffs and things like that but
+ activision rare rare belongs to microsoft now rare was ultimate back in those days in uk so
+ there's a couple of them that still exist so perhaps we can explore the fact is it's not easy
+ it's not easy to go to a microsoft or apple and say oh sponsor something about the spectrum yeah
+ strange i know but if we find the context look we we don't want to stay only within our premises
+ um yesterday let me bring another subject to the table but i think it helps so in the gotti i didn't
+ give highlight to that before because i don't think that was the most relevant but we had a
+ very important visit yesterday here and i'm going to have lunch with him tomorrow again so we have
+ the one of the sons of clive sinclair visiting the museum and visiting portugal so and the fact is
+ Of course, he has the personal family tie with his family.
+ But when you have people like this flying from the UK, visiting the museum,
+ telling that it's an amazing opportunity for their kids to know more about their family,
+ seeing objects they never saw before.
+ The guy said again, so his cousin Grant Sinclair already said that two years,
+ ago, they never saw such a collection. And look, I'm not saying this because I want to brag and say
+ we have the biggest collection in the world. I don't care about that. But we have a collection
+ that is doing something that I believe makes a lot of sense, which is to tell the story to others
+ and, and influence others and incentivize others to go into IT and electronics and all of that.
+ So it shows that people look at us as something special, something different.
+ And when they visit, normally they recognize it is even better than what they probably thought.
+ So I think the question is, when is David organizing a travel to Portugal from some of you?
+ And yeah, I do appreciate, like you said, the software side of the thing, right?
+ A lot of this is all hardware.
+ And, you know, we don't really, you know, I appreciate the fact that you're thinking about the software people, because I know when I think of my childhood, you know, in the games that I played, you know, companies like Scion, right?
+ Companies like Ocean, companies like Quicksilva, you know, what happened to these guys?
+ You know, I mean, there should be some, you know, homage paid to these people because, you know, they made some really, really awesome products for this computer that we talk about.
+ And, you know, I don't think, you know, like you said, I don't think we really spotlight, you know, that side of the industry that much.
+ And, you know, what happened to those people?
+ And if some of them are still active, then we have a window of opportunity to try to involve them.
+ We're just closing the right area soon, right?
+ Yeah.
+ Or, you know, kind of what happened to them, you know, where did they go from there?
+ You know, because I'm sure Quicksilva and, you know, a lot of these weren't kids.
+ I'm sure some of them probably were fairly young at the time.
+ But, you know, these are, you know, middle-aged adults, so they'd be, you know, our parents' age at this time, right?
+ You know, where did they end up going?
+ You know, what did this do for their career?
+ You know, how did this, what's the stepping stone for them for, you know, some of these companies?
+ One of the questions for these companies is how they can develop the games because the Sinclair is a proprietary video.
+ structure is not
+ an open format, and maybe
+ they need a special hardware
+ debugger or hardware
+ tool
+ to implement the games, because
+ some games use full
+ memory. You don't have space to
+ put a compiler there.
+ This is an open
+ question for me, for these guys.
+ I will leave that one to
+ if he wants to comment, because I can't
+ comment much.
+ Well, I know how many people did
+ develop games for these platforms but i was actually picking on gustavo's question and i
+ was raising the bar a bit which was how did the software guys at timex and in the timex portugal
+ team for example on the engineering team how were they developing stuff like the shadow rom or the
+ poppy system and so on and i was looking into that story because i like gustavo i i'm i'm originally
+ a software guy and these are the things that uh caught my heart and one of the things that i that
+ i found amazing is that well i'll take the i'll take the the question twofold one regarding the
+ games most of these guys were doing cross development so most of these guys were well
+ you would start in your bedroom and you would go doing the pokes and doing a small basic program
+ that would create the first the the first set of machine code onto the ram then you'd build from
+ that and create from there a program that would allow you to do a larger section of an editor or
+ some of some routines that you then save onto tape and then you'd get those from tape and you'd
+ build this like like tapestry right like uh like a rug patch in which you just join things one
+ onto the other and this was well the the original amateurish like bedroom coder style of doing this
+ but once you you went to a company or doing some more serious work most people you already had the
+ money from a previous launch most probably and then you'd probably get some either some low
+ a low-level entry, IBM clone or an Amstrad or something in which most of these guys,
+ they would patch up a serial interface towards the edge connector
+ and they would put out some circuitry in which they would be able to download
+ from the other machine where you already have a compiler and assembler
+ in which you'd be able to make the binaries there
+ and then dump them onto the Spectrum memory for debugging,
+ which was amazing.
+ There are amazing pictures of all these cross-development systems.
+ Now for the Timex folks, they graduated as well.
+ And they were using these, at least in Portugal,
+ they were using this Tektronix 8500 series network developer stations.
+ This is really cool.
+ And I cannot for the life of me get a hold of one of these on eBay
+ or anything around.
+ They vanished.
+ Which are, well, network stations, you'd have a central machine plus up to four or five stations, plus some kind of in-circuit emulator, like one of these chips in which you'd replace...
+ Are these CPM systems then? Is that what they were called?
+ I believe they are derived. They're not CPM. This was running some kind of self-made operating system, probably based off CPM.
+ I'm not sure. I never saw one running, but it looks like from the few screenshots I've seen.
+ and you could get that you you you'd be able to run on your station and then append to your station
+ a an in-circuit emulator a nice system in which you'd replace the processor on and and you'd be
+ able to run rom from it artificially you'd not have to burn uh a problem to do that and you'd be able
+ to run and iterate rather fast and this was the rolls rolls rolls they say because sorry yeah is
+ that the thing we have in the museum right not at all you have you have a downgraded version of
+ this we have a nice we have a nice series yeah which which is we have one of these that rui
+ margado used uh they used it at timex but it's a smaller station it's not the networked version
+ they use the techtronics uh techtronics went on and that the techtronics was coming from oscilloscopes
+ right and went on doing uh more developed oscilloscopes but they had this this this thing
+ into development stations and i was trying to get hold of one of these because this should
+ have been amazing and also the source code would be stored on a central server i would die to give
+ my hands on one of those servers for the the original timex code uh that they built in these
+ years but there you go these are the development practices back then as far as i know okay thank
+ you go for the clarification thanks um i'm just looking up so i think let me see if i can share
+ a picture here uh you've got one of those tectronic stations it's it's in my it's in my garage
+ where where do you live what's your dress
+ yeah i have your address for sure well i have a lot of something yeah i have a lot of tektronic
+ stuff but i i that's kind of a new one to me google textronics 8000 series or 8800 8500 there's
+ there's a couple of versions they had uh the central thing and then they had different it
+ was modular the fun thing is that it was modular and it was um they had versions for the z80 they
+ The Z80, I'm talking to Americans here.
+ So they had versions for the Z80.
+ They had versions.
+ We can translate.
+ They had versions for the 8080.
+ They had versions for the 6502.
+ They had a series of modules that then you could plug in the ICE circuit
+ and replace the processor and then do all of the fancy stuff.
+ It's really, really cool.
+ And you don't get it anywhere.
+ The manuals themselves on eBay are 80 bucks a piece.
+ It's crazy.
+ Wow.
+ Yeah.
+ Yeah, because I know I've got several of their logic analyzers, you know, that they made logic analyzers back in, and some of them had modules where you could put a processor in, right?
+ And, yeah, I think you could actually, like, run code, and you could see, you know, how the logic was going out on them, yeah.
+ So it probably is a derivative of that.
+ Absolutely, yeah.
+ With these, what do you call them, a network?
+ Well, they called it the development station, something along these lines.
+ I'll send you guys to the mailing list, the information I have on those, if you'll add.
+ Yeah, the tech wiki appears to be down right now,
+ but looking at the picture, there's...
+ I'll just shoot it at the moment.
+ It's two 8-inch floppies for one of the example units.
+ It's two 8-inch floppies, and then this, like Google was saying,
+ this giant box that sits on top with all the CPUs and stuff.
+ I think probably kind of similar to,
+ except Tektronix made amazing equipment,
+ but somewhat similar to the Zilog.
+ mds uh development systems that they used at timix in um middlebury another brand in this year
+ was the hp hp has yeah they made some amazing development systems yeah yeah yeah yeah the hp
+ ones i think probably were uh were unix based the tech may have been their own custom os i don't
+ Yeah. And the Zilog was its own custom OS.
+ Yeah, I know back in, you know, when they were kind of doing their own OSs, yeah, I don't know what OS they put on the tech stuff, but eventually they kind of went to Windows.
+ You know, they were, you know, they put hard drives in those things and they booted up Windows and ran on top of Windows.
+ Yeah, yeah. If there's a place that archives electronic design news from the late 70s and early 80s, that'll have ads from Tektronix for this stuff.
+ I found some.
+ Okay, yeah. Yeah, that stuff was, it was amazing to look at back then.
+ Yeah, it was the only dream. I mean, even their scopes and stuff, you know, I mean, scopes back in the 80s weren't cheap, right? I mean, you know, a cheap scope back then would be $500, $600, $700, you know, and it wouldn't really be that good. You know, maybe be a single channel 20 megahertz deal for 600 bucks, you know, now, gosh, you know, crazy what you can get now for, you know, 150, 200 bucks.
+ I got mine for 200 bucks.
+ It's a 200 megahertz two-channel thing.
+ It's crazy.
+ We always saw all these custom chips,
+ the Chinese chips, absolutely.
+ Yep, the Chinese came in,
+ you got Rigol, and you got Signlint.
+ You know, all those guys came in
+ and just kind of turned the industry on its head.
+ Joao, Hugo, thank you so much for showing up,
+ taking time out of your schedule.
+ Well, I had a whole bunch of questions,
+ but most of them got answered.
+ I'm curious, since the documentary has aired, have people come into the museum and said,
+ hey, I'm here because I saw this documentary, and something like that happened?
+ Anybody?
+ It's a good question.
+ I'm not there every day, so if it happened, I probably don't know, but not in a quantity
+ that that allows me to say that there's a cause reaction from that we do get lots of comments
+ online and things like that well now that you say that i did see a bunch of people saying now i will
+ go to the museum i saw people saying that if they really did already or not i can't i can't confirm
+ remember another thing um portugal is not a big country but we are located in a small city we are
+ not in lisbon or port which are the biggest city so it's like it's like opening a museum i don't
+ know in new york and being in the east coast so you don't go the next day immediately um
+ in the west coast i mean you don't go immediately um um to take that out from your bucket list so
+ sometimes it's something they say okay now i want to go more and more but let's see when i can do it
+ but it's it's it's it's um it's like even what we did yesterday with the gothi it's there's
+ there's always two worlds there's the physical world the physical visitors and there's the online
+ and both of them are very very important to the to the visibility of the museum uh for example
+ if we look at the museum only
+ in terms of number of visitors
+ because of where we are located
+ of course we are not
+ a big museum
+ if we look at the projection
+ international projection it gives to the city
+ then we are probably
+ the only project that could do such a thing
+ so there are
+ several factors to consider
+ thank you
+ how far are you from
+ you know a big city well we have coimbra which is 20 minutes from here but we don't have airport
+ in coimbra so really big cities in portugal you have two port and lisbon port with the
+ 3 million inhabitants and lisbon with 4 millions in the in the greater lisbon area we are located
+ from port one hour and 15 we are located from lisbon two hours on os okay okay so it's not
+ complicated to to come here uh but again it's not like being in i'll give the example of the uk or
+ france or what any other country in europe pick a plane you arrive you take a taxi and you're there
+ No, there's some more logistics in between.
+ If I may suggest one thing, which is a different team,
+ and I will have to go soon.
+ My wife, I think, is already having dinner.
+ But it's more to Hugo.
+ So, Hugo, perhaps you could proactively give some feedback
+ on how things are going with the board version of the Tenet.
+ Gustavo is asking and other people.
+ Well, unashamedly, I had been exchanging private messages
+ with Gustavo all of this time while we were talking.
+ Guilty as charged.
+ No, but perhaps you can share what's the status
+ because things take time and I think it's clear.
+ Absolutely.
+ So this is what are we doing right now?
+ So we took the design, the first design that we discussed
+ when we did the documentary.
+ And we basically took a smaller footprint board.
+ I had shown the board without any components when we had the first discussion.
+ And we basically shrunk it down to SMD, to SMD level components, except for two things,
+ the ROMs, in such a way that our idea is that people can order the thing
+ and people can take a very functionally equivalent
+ wire-by-wire version of the Tenet board
+ as it was designed by the original Timex engineers
+ and still maintaining the dual-in-line sockets for the APROMs.
+ Our idea is that you are able to take them out,
+ to program it in an APROM programmer
+ and tweak the software yourself.
+ So you're still running Tenet,
+ but you're able to evolve the system and you're able to improve on it and we actually have a list
+ of wishfuls that the original timex engineers wanted to put in so after we release the stuff
+ you guys are more than welcome to take your assembly skills for your z80 code and improve
+ on it because uh we will be releasing it in some kind of lgpl license so you're able to use it
+ improve on it we only ask that you contribute back whatever you do uh so uh the the idea here
+ is that the current status thing is well hardware and software wise it's pretty much done what we're
+ basically doing is in sourcing materials and fine tuning one we went one component which is the
+ tricky one we took the pals i don't like to remember we had two pal components which had
+ custom logic uh that we had the reverse engineer by force route by brute force sorry uh by brute
+ force and we took it and we put it on a single scld chip uh which combined the logic for all of
+ in such a way that we use rather modern components.
+ It really is becoming hard to source those PAL components.
+ We originally had a design in which we maintain the PALs bit by bit.
+ We don't maintain the physical form of the PALs, we maintain the logic.
+ So we have a programmable chip in which the same formulas are there.
+ They are just connected onto a different piece of silicon instead of the other two
+ because you wouldn't be able to source it in quantity nor use it in a modern environment.
+ Even for programming, it's hard these days.
+ So what we are expecting now
+ is to have a few boards completed over the next weeks.
+ We should have functional validation of the prototypes.
+ If these go well,
+ we will be basically putting them onto a nice case
+ and then showcasing them onto the museum's website
+ and announcing it as something that early adopters can pick.
+ On this moment, we will be also, on this first release,
+ we will be releasing the artifacts themselves
+ and our lessons learned, basically.
+ So the ROMs,
+ basically the stuff that we found
+ regarding software related to it.
+ And inclusively, I guess,
+ I don't have this specifically arranged with Joel,
+ but I don't see anything against
+ releasing the Gerber files for the boards themselves.
+ We are not aiming to make money out of this.
+ We're aiming to give two things.
+ One, enthusiasts like you guys and us,
+ easy access to pre-built components
+ so that you don't have to tinker and solder with an iron board,
+ with an iron, with soldering iron.
+ But if that's what triggers your buttons, man,
+ you can take the Gerber files,
+ make the whole thing on a PCB way or whatever,
+ and, well, iron away, solder away.
+ So both options are valid.
+ I don't see anything valid happening over the next four weeks,
+ but after that, I believe you're starting to see something more popping up more often.
+ From my experience and because of all the different things happening at the same time in the museum,
+ because remember, this is basically a volunteer-based project, so time is very limited, family gets in the way,
+ other competitive objectives get in the way, and we do have some very big ones for this year, as Hugo knows,
+ related to timex stuff also um so the fact is we we don't want to we don't like to move to new
+ projects before closing the others the fact is that this is taking more time than we wanted or
+ planned uh but okay it will take a few more weeks or a couple of months eventually what will be done
+ is what Hugo said, and I agree with you.
+ We don't do anything with the aim of making money.
+ That's not the main purpose.
+ We want to document it, share it,
+ and then see where the community takes it
+ and allow us to focus in some other nice projects
+ we still have to address.
+ Let me add something.
+ We also want to do it right.
+ Let me give you a very clear example.
+ We were all pumped up saying,
+ we have the whole 10 thing on the first documentary you you saw the the one in which we showcase the
+ the timex employees uh reacting to it uh we we were convinced that we had the whole thing uh
+ a few weeks after uh a new unit pops up uh one guy on who goes on a facebook and puts out the
+ picture stating hey do you know yeah yeah yeah there was one guy with one and another guy absolutely
+ yeah and and and they they put a picture saying do you know what this time x extension thing is
+ these are ticker computers i don't know what and i'm looking at the picture crap that's a tenant
+ thing uh so we were we immediately called the called the guy he actually donated this to the
+ museum really nice guy uh paul quay uh and uh we we were taking the the roms out for dumping the
+ the content, of course, and we ended up finding a newer version of the Z8 ROM with some stuff
+ corrected. So all of our confidence stating, yeah, we got the whole thing and then it crumbles
+ in the state that it was not the latest. And we also think that that one is not even the
+ latest. There's another one which is trapped on a ship that we have at the museum. So we
+ want to do the release right and not state any lies in place of the former employees to
+ honor their work basically yeah that's fantastic that's the bizarre thing about the internet you
+ know you put something up and then somebody comes along says oh hey look at this thing i've had for
+ 25 years absolutely this guy the other guy he was running um the drone had mentioned that there was
+ one guy with one and the other guy not not with three with four uh and he he was running uh 30
+ years ago a supermarket a mini market uh back in the 80s that were for on his in-laws and he's
+ he actually uh he knew a guy that knew louis bandana uh and louis bandana had heard about
+ his experiments with spectrum and he gave him the four or five units that he had and he actually
+ developed a supermarket managing system that would do the point of sale over the tenant system over
+ the tenant network we are uh we are trying to absolutely crazy stuff with networked printers
+ and i will the guy promised us to give us the discs for duplication uh he's a very handy guy
+ so he wants to do the extraction himself i'm kind of worried about it but you know it's his discs
+ uh so uh he was running a supermarket on tenant in the 80s which is crazy i mean where was this
+ In Portugal, absolutely. Very close, very close, very close to the factory, actually.
+ How bizarre.
+ Absolutely.
+ There's the music.
+ Wow.
+ Well, you know, it just boils down to the community there, right?
+ People know people and things like that.
+ So, you know, TimeMix is doing a lot of development there.
+ So, hey, you know, this is the perfect use case for this thing we're making.
+ You know, hey, here, have a few of them.
+ See what you can do with it, you know.
+ But it only happens in that kind of environment, right?
+ where, you know, Portugal's like, like Gael says is a small, I mean,
+ it's not small, but worldwide wise, it's pretty small, right?
+ It's the size of a county. I mean, come on. Right.
+ Absolutely. So it's like, you know, you're going to,
+ you're going to have a lot of people that know a lot of people, you know,
+ in that kind of environment. So that's, that's cool.
+ I don't know if Hugo knows this,
+ but there are similar stories not so advanced in terms of using something like
+ the tenant for that but we have another friend uh and he was yesterday with us in the gotti
+ paul zagal from seo seo was a big distributor in the north so they acted more or less like
+ timex in the north uh in terms of distribution and even their conventions were held together
+ with the people from timex so they were the biggest distributor in this country of timex
+ stuff in the north of portugal and that guy got his job because he developed the software for a
+ supermarket where he used to go and they were trying to put something in the not in the balcony
+ in the in the window to announce something and he saw something he saw an opportunity and he liked
+ computers and so he made the software to make some kind of announcements there and he offered it to
+ the to the guys um he offered it to the to the supermarket it was a supermarket also
+ and eventually the guy from the the computer company goes sees that and asks who did this
+ and they call him he was a kid he worked as a um security guard in a in a bank or something like
+ that and they hired him and he got a job working with computers because of that so funny stories
+ that happen when you show initiative
+ and you have some skills for technology
+ of course
+ wow that's amazing
+ the stuff that comes out
+ you know just by virtue of the fact that we're able to
+ you know have these kinds of talks
+ you know this is a step
+ yeah
+ email is one thing and social media is one thing
+ but you know being able to sit and chat
+ with each other just informally
+ is really fantastic
+ For your reference, Joao, in Argentina, I see two cell systems over the Timex computer
+ using the FDD. One is for parking control. Yes, exactly, because it's a limited quantity
+ of cars. You have less than 100. It's perfect for the disk storage in Timex. And also because
+ you have a rtc or the frame counting very precise because you're parking for one hour two hours
+ that is the shift of the real time clock is not a problem for this specific situation and
+ they are working very fine very good nice nice i didn't know that gustavo you're not you're not
+ mentioning, you know, a little shop that had a 2068 running its, you know, inventory and sales
+ system that you're familiar with. Yes. No, I create a familiar for pharmas, for
+ medicine, the medicine store. They use the FDD3 system with two drives.
+ In one drive, they have customers, and in another drive, they have the products.
+ Okay, because it's necessary to remove and post the correct disk.
+ And at the end of the day, they close the sales and then get the list for the repository of the medicine
+ to ask a laboratory to buy again for the next day.
+ This is a real, the real case of use and they are using during two years.
+ And the reason of using the Timex was the big characters because the operator on the
+ sale is really love this character.
+ They don't love the PC or the IBM because the character is very, very slow.
+ It's difficult to read.
+ That is the reason that use Timex on this.
+ Wow.
+ A scholar, of course.
+ Guys, let me just
+ interrupt to say that I'll need to go and have
+ some dinner. My family is right
+ by my side.
+ Terini
+ is complaining already.
+ Thank you for
+ sharing.
+ Thank you for sharing. Thank you for showing out.
+ It's fantastic.
+ Thank you so much, guys.
+ Always a pleasure.
+ We stay in touch.
+ We didn't get upset and stop the Timex connection because of anything,
+ just because we didn't have time to go on.
+ So what I mean is we keep open, both David, both myself,
+ to do stuff together.
+ So whenever the opportunity comes and it's the right time,
+ we make it happen.
+ So we may not be in all the calls, at least me,
+ but we are paying attention in close and everything relevant.
+ give us a shout and we'll try to be yeah cool thank you guys bye-bye okay bye-bye
+ well in theory we have five minutes left
+ um so i guess we'll talk about you know coordinating the vcf stuff well before we is
+ there anyone who's new here who hasn't spoken or who hasn't spoken about themselves or told
+ about themselves let's see i don't think so but uh i always like to ask i all the names all the
+ names are the usual suspects okay some of these suspects are newer but it's but it's our it's you
+ know it's the the those of us who are really into it you know um but yeah so so to your point adam
+ what i was going to say was is there anything that anybody here wanted to talk about i mean we can
+ we can certainly keep going um and i wasn't expecting you know the the joelle and and you
+ going to go so long well i didn't feel like it was long i felt it went very fast oh yeah i know
+ so much information yeah huge huge info dump and i did want to mention that you know we're we're
+ we're getting ready to put this thing into adams 2068 too right the the stereo sound right and this
+ so this applies to you know just more than the timex 2068 right that i mean it also would work
+ on the timex computer because that uses the same uh a white chip and you know the design for this
+ really kind of came from the spectrum uh you know the the 128 and the plus two and you know when
+ they started to put the sound chip in there uh because i guess in europe they have two different
+ standards right for how the output goes so that's why i have jumpers on this you know because they
+ have like a what they call it a abc so channel a goes to left channel b goes to center channel c
+ goes to right or you can put the jumpers in what they call acb right which is a still goes to left
+ c channel c goes to the center and channel b goes to the right so different software was written
+ for different methods for for these jumpers so you know so the left and right and center
+ well i guess the left doesn't matter but the right and the center can be different uh where
+ they coded the sound the music yeah you're talking about the outputs of the the ay chip
+ Right, because, you know, they would code the music to, you know, say, have the C channel be, you know, the right.
+ And then other European software would have the C channel be the center.
+ So it would kind of sound a little weird, but they made it so that you could change the jumpers.
+ And I kind of just kind of, you know, put that on this design so it's available.
+ But, you know, I don't really think, you know, I don't know how Timex software is written.
+ We'll have to see, you know, how the Timex sound.
+ But, I mean, I don't think they really made stereo Timex software, right?
+ Because that just wasn't a possibility.
+ So this would kind of be more for, like, people that, you know, I mean, there is software out there that obviously does do stereo.
+ Yeah, you can run some Spectrum demos.
+ Right, exactly.
+ So, you know, it really kind of depends on, you know, how that works.
+ It also just, even if it's not designed for stereo, it just gives you kind of a spatial effect.
+ Right.
+ And the other thing, too, is I didn't want to kind of drill another hole.
+ That's kind of another part of this.
+ So it still has the composite.
+ It goes where the composite video out will be.
+ Right?
+ That's where this is intended to go.
+ So there's no new hole that needs to be drilled.
+ you're taking the composite rca jack out and i kind of bought some extra ones so i could cut
+ them up but there's you know there's there's on the side here there's a solder place so i can cut
+ it up use the metal that's still there solder this to it and you can solder this to the board
+ right and you got to line it up so that the whole because this is a big uh you know this is a ring
+ tip tip sleeve right so it's got three three things on it well it's eight cents still though
+ right it's not right it's 3.5 millimeter but you know it's got a it's got a big thing here and it
+ does fit into the hole that it's already on there so you just got to center it enough where it'll
+ fit in there because you don't want it to hit you know if it's too high or too low or to the left or
+ to the right you know uh but anyway that's kind of where it's not snug it's not it doesn't fit
+ very snugly is that what you mean yeah yeah it does but it's just like if if it's too low then
+ this this this round part here will hit the case and it won't fully seat in see so you have to get
+ it right so that this thing will actually clear the hole and go all the way and seat into this
+ because yeah um you have to run jumper wires from the ay to that thing correct right right okay so
+ to answer paul's question oh he had a question oh i if i recall correctly the ay is socketed
+ on the z expand oh the expand jumper wires as well
+ yeah yeah so yeah it would work with that it would it would work with any anything that uses
+ an ay 8912 or 8910 right or 13 any of those all the the ones that have the abc outputs even
+ the yamaha uh variants have right the three outputs so it'll work with that yeah so it's
+ not something that we ever really talked about here for the u.s ones i know they obviously they
+ make this thing in in the uk right because some people do modify their uh you know their 128s or
+ their plus twos and plus threes to have stereo output but um it's just kind of you know this
+ adam will have the first one and i don't know what to find a use for it what am i going to do
+ with it anyone want to open a market with me i don't know what he would hook it up to he doesn't
+ have like a like a stereo receiver in his room there so i don't know he's got stereo headphones
+ well that's true theoretically drive the headphones well i mean my television is stereo i mean what
+ are you talking about well that's true that's true too but the whole point was i didn't want
+ to you know i kind of thought well i'll just drill another hole right and then i'll have this audio
+ jack but i'm like thinking well what could i do to make it so i didn't have to mod the case
+ and so that's why i said well let me design the composite video as part of one of the signals
+ that comes out of this jack so we don't lose that right but we gain the stereo audio output in
+ addition to the composite video out so that's kind of where this this design is different than
+ anything else out there right because it's just all the other designs out there just for the audio
+ and you drill a hole and all that
+ kind of thing. This one kind of
+ combines it into one thing so we don't have
+ to mod, we don't have to drill a hole
+ into the case. Hey, Johnny,
+ can you send a link to
+ that AY player that you mentioned?
+ Can you send that to the groups.io
+ list?
+ One of the problems,
+ I think it's on a
+ disk for the FDD.
+ Oh, so it's
+ not okay so you can you can you can put it on a tape but you also have to put the music on the
+ tape sure we can make that we could put yeah we can we can do that uh one of the problems i was
+ writing but since i'm now talking um the the spectrum have a different frequency on the ie
+ ship i think the 2068 plays the music a bit slowly that's correct then the spectrum yeah
+ but it plays is that due to the refresh rate of the like the no no no the the ie ship have a
+ frequency you have to feed it the frequency and it's different on the two machines
+ so it plays a bit slowly yeah because uh well you only notice if you if you have
+ The two machines playing side by side.
+ I see.
+ You'd hear it.
+ Because the Spectrum main clock is slower than the 2068s,
+ but they may have divided the frequency higher.
+ So if the frequency going into the sound chip is higher slightly
+ than the one that's in the USA one.
+ Are they both in tune?
+ Was that to keep it in tune?
+ I don't think it's enough to really...
+ Like Johnny Red said, if you had them two together,
+ and you played them to get you probably tell the difference but if you if you're just playing it
+ from the one you you wouldn't notice uh christian asked if it's possible to put recorded audio on a
+ cartridge and i mean the short answer is yes you could um you can record audio and you could
+ And there's this method for manipulating the AY chip
+ and using its volume control register to do audio output.
+ It's pretty esoteric.
+ I don't know if you could do something.
+ You could like bit bang the ear output port, maybe.
+ i think that i think that that would be except it would be really really low bandwidth um actually
+ adam that that um that uh speech synthesis software i was going to talk about that but
+ you brought it up first so yeah yeah that that used the ear output yeah so oh and one other
+ thing too before i forget on this on this ay thing it also cuts the speaker out right because
+ we talked about that there's no way to turn the internal speaker on the 2068 off well if you plug
+ something into this it shuts the internal speaker off oh so that's kind of another feature right
+ so that say like you didn't even want to use the audio out you just wanted to shut the speaker off
+ where you could just plug uh your cable into it right and not hook anything to the audio outs but
+ so it would shut the internal speaker off entirely so you're using a switched uh right it's a switch
+ jack right interesting and it also combines the stereo signals back into a mono signal
+ uh to send it to the op amp right so i'm kind of making it stereo and then when you unplug the
+ jacket combined combines it all into mono again and sends it back to the op amp sends it back yeah
+ there's a three eighths inch output on the pico like the on the pico video
+ paul there's a uh eighth inch out audio jack yes um okay our next meeting is i can't tell you how
+ many weeks it is for now but it is monday the third seems like this one came up quick for some
+ reason it did it didn't it yeah yeah it was like you know two weeks yeah it was two weeks um
+ yeah i don't know how far under the third is it's in the future
+ well i mean pulling up the calendar here real quick that's uh that's basically two weeks from
+ tomorrow two weeks okay yeah okay cool cool all right thank you and we before we uh it's no agenda
+ it for it right it's just to perform again that's correct unless you know unless you guys come up
+ with something that you want to talk about in which case send a message to the to the list and
+ we'll pick up on that hopefully adam will have some experience with this new ay sound thing so
+ i'm kind of curious to see how it works maybe yeah yeah i don't know we'll see you know because
+ like i said there's a lot more going because the power supply has got to go in you know the
+ the uh the switching regulator's got to get to say you know there's a lot more than that just
+ going on with this audio jack thing it's kind of all in conjunction together with it i was like i
+ made this for you use it now that's right now that's right i only made i only got five boards
+ you know but you know hey if it turns out to work pretty good you know and other people might want
+ to do it because again this is an internal modification thing so you know i think it's
+ going to be limited not a lot of people are going to want to unsolder their 28 pin ay chip in there
+ and there and you know stuff like that so you'll you'll have uh probably one of the few that thank
+ you probably ever get made so i'm kind of curious because you know i know you like to do sound
+ things so i'd be kind of curious to see how you know you find some software probably even in the
+ spectrum realm uh that uses the ay chip but then i think the ports are different so that probably
+ well you and i can collaborate that on that yeah yeah i just i'm just trying to you know
+ think of things that you could try with because i know you like to do that so there's a program
+ called musicola which i believe uses called what music musical m-u-s oh i've heard of that yeah
+ yeah i've even used it you can download it off the yeah off the website um i'm pretty sure that
+ uses the ui chip and i'm i think that's the only one i can think of off the top of my head
+ it was yeah i remember that software from back in the day musicola right yeah it was a cola at the
+ end yeah yep yep yeah yeah okay on that note gentlemen it's nice everybody see you thank you
+ gentlemen have fun with your snow david oh yeah yeah i gotta go snowball in a minute no for real
+ for real yeah they're getting hammered up there man storm after storm after storm
+ yeah cleveland's getting hit too yeah yeah all right gentlemen hi all right have a

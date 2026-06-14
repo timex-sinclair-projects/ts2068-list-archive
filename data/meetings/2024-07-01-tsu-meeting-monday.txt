@@ -1,0 +1,871 @@
+ okay uh hi it's uh monday july 1st it's the first monday in july so and it's 9 p.m eastern so that
+ means that we're hanging out um i don't think we have much of an agenda um ryan brought up a really
+ cool idea in one of our prior meetings of what if there was a 16k spectrum-ish rom for the cx81
+ slash ts1000 and not 10 minutes after we were done with our meeting it turned out that there
+ is such a thing so we'll talk about that in a minute um i'm going to give you just a brief update
+ on the tspco because ricardo who is the main man behind this especially in terms of the programming
+ has wrapped up um wrapped up all the changes that he wanted to make for sort of the next
+ version um and we're going to be testing that with a couple folks some of whom are actually on the
+ meeting today um we're testing that for a couple weeks and trying to find bugs and iron them out
+ and once we get past that point um hopefully it will be a reasonably easy update for folks with
+ their existing picos the way that ricardo has done it just add a couple files to the sd card stick them
+ in the in the pico uh and turn the pico on without the 2068 power if i recall correctly so it's powered
+ from a little usb cord or something um but it's pretty ingenious and um what it will do is open the
+ doors to folks who want to do their own programming to extend what the pico can do because that can be
+ done really really easily um so uh and ricardo had said midsummer here we are midsummer
+ which is pretty good you know for an all-volunteer open source project where
+ you know people have actual lives we're not just you know dedicated to doing this uh you know 40 hours a
+ week all right so with that um i want to ask ryan just to give us a little recap of his thought that
+ he had in the prior meeting about um what if what if there was this thing okay um well actually what it
+ was was was well it was a thought a while a good while back um probably even back in the day that
+ most of the changes um between the zx81
+ and the spectrum were in the rom in terms of the basic the capability of the basic that was built in
+ and this was true of the especially true between the zx80 and 81 which you literally could put the 81 rom in
+ and have nearly every feature um except slow-mo because that was that involved a hardware
+ uh change and so i was just making the point that hey you know most of what made a spectrum
+ a spectrum is that wrong and yeah there was the help of some circuitry um
+ but it and so the the new thought that occurred to me was like well how much of that's you know we
+ we have all these hardware people and we're dinking around and and uh you know we have things where
+ potentially we could just replace the internal rom externally and i thought well how much actual
+ hardware changes would you have to make to have a probably slightly modified spectrum raw actually
+ work um because otherwise everything's fairly the same obviously the buses got fewer signals that sort of
+ thing um and so after the meeting maybe later that night or whatever it was i googled around and
+ quickly it came upon uh pretty much exactly that it was just but it was very uh very mysterious there
+ was just this hey here's this rom out i've made you know and there was this forum posts and uh
+ you get an old version and then there was some newer version several years later in 2018 i think the project started
+ uh somewhere before 2013 i think um
+ and yeah it's uh it's actually got then some special features and then that i and at that point that's
+ kind of where i i looked at and said well okay here's lynx guys getting this interesting and then turns out i
+ i kept joe up late it seems so over to you joe
+ okay so once i saw that and i read just the beginnings of that uh set of forum posts
+ and i saw that my zx81 could have read data and restore and out commands and open and close and
+ all these things that i've always wanted on a zx81 but never had uh back in the day i i was determined to
+ make it work so um i downloaded the what was called the spawns the final rom apparently it's not the
+ final round the 2018 is the 100 latest rom um with a few bug fixes but anyway uh
+ i dug out a board that uh
+ i don't know i bought it for like a dollar because the case was all smashed up with zx81 that i bought
+ for a buck um and immediately started molesting it so of course i had to replace the five volt regulator
+ and put in a uh uh amplifier for the composite video out i was lucky enough that it had the
+ ula with the back porch on it so that part was done so it's an issue three with the newer ula
+ um then i started figuring out how how do you how do you cram a 16k rom into an 8k space uh and
+ actually most of the work was already done for me because if you look at the zx81 out of the box
+ uh there's a lot of extra pins in the rom sockets that aren't used
+ and uh it was made for a 16k mask rom which is a slightly different pin out than a eeprom okay so
+ if you look i don't know how close i can get that and still be in you see some flying leads and some
+ bent pins where they didn't match up and i had to go out and find uh the correct address lines uh like uh
+ i believe 12 13 and or 12 no it was just 12 and 13 i think for that because it's relatively low
+ right and then uh there's a jumper there for the chip select to make that correct and then once i had
+ that then it would uh uh start to boot up but it only had 1k of ram so there wasn't enough ram for
+ it to actually work but i did see activity on the data bus so i knew the processor was doing stuff so
+ i said okay that's good let's move on to a 16k ram upgrade so i uh and there's lots of
+ tutorials out on the web how to do a 16k ram upgrade um a lot of them mix up the address lines
+ because it doesn't really matter i'm too ocd for that i have i have to make the uh i have to make the
+ address lines correct uh it just helps me when i'm trying to troubleshoot something and i if i'm on the
+ right address line or not um so i actually modded the board cut some traces and patched some traces and
+ added a few bodge wires which you can see over here you know and i made them as short as possible
+ my first try it was i just bent the pins out and soldered into the right spot and the computer was working
+ but the display was scrambled it just had a bunch of garbage in it and it was a timing issue between
+ the rom the new rom and that static ram because the new rom actually uses time that was set aside for
+ dram refresh to process the high resolution screen image okay and this rom depends on the high resolution
+ screen image so um i reworked it so that it was you know all the leads were short as possible minimal
+ amount of noise and shortest lead length and plugged it in and it worked i came up to a
+ a little timex sinclair banner at the bottom much like our 2068 and you hit enter and you're at a k
+ cursor wow okay how much ram do you have in your thing then i have right now there's a 32k ram chip in
+ there but i'm only using 16k of it i didn't map the other 16k yet uh because i'll need to add some
+ additional decoding okay okay so i will try that and see if it works i'm also
+ uh contemplating just doing a like a 48k add-on on the expansion
+ to fill in the you know from i'm sorry 30 another 32k excuse me expansion up here to fill in that last
+ section case the dynamic ram i think you said yeah with dynamic ram and see if it see if it works but
+ i'll have to take a one of the dynamic ram uh boards that i have and remap it because it's going to want
+ to map to the same spot as the 16k so i'll have to remap that
+ why dynamic ram on the external bus versus static because i can't no
+ uh the timing is only most critical for that video portion
+ so to make it as you know 1982 as possible i'll use the dynamic ram ram pack i'm thinking i could
+ possibly you know take something that somebody already has and put it on there although i could create a
+ you know just a little plug-in module that has the surface mount 32k on it and
+ just map it into that section yeah that reminds me that um someone just recently
+ uh completed working on uh completed working on such a thing yeah but there's actually several out on the
+ web and i i think there's even folks with tindy stores that sell them but uh
+ yeah and i think this one maps you know starting at the 16k and i don't know that necessarily you'd be
+ able to be able to remap it um there's there's some that have switches that i saw as projects
+ they're probably out on github somewhere uh that have the ability to you know flip a set of dip
+ switches and map the blocks anywhere you want okay that built anything it would be like that yeah yeah cool and
+ besides how can i have a zx81 with all this power yeah and not have the fear wobble and die syndrome
+ of course the dynamic ram um all right so so all right since you are uh insistent on the dynamic ram
+ no i'm not i'm not i'm i just wanted to see if i could take what i have and make it work which is
+ kind of in vain of what i used to do as a kid yeah yeah no and i'm you know only being slightly you know
+ a bit of a smart ass um the there was a guy who wrote an article about turning a 1016 into a 64k
+ um unit and you know it requires a couple dead bug um ic's uh and there's an article about it on the
+ on the website um which might get you close to what you want but then again you'd have to find
+ in your parts drawers which you probably already have joe the you know what is it uh 64k by one
+ dynamic uh ram chips yeah i might have a couple of those left
+ so i guess i have some questions then uh maybe you're not at the point you can answer it i don't know
+ but um well one that just additional one was you know i would you well you said zx81 which is it's
+ the hardware obviously so now it's basically a spectrum pretty much um but
+ one can imagine that you know i guess you could put in a potentially a rom switch couldn't you
+ but that would be one thought um the other was well that's what i was hoping to do with the larger
+ eeprom so i oh i see eprom and i wanted to divvy that up into
+ chunks so like a 16k chunk and then several 8k chunks
+ and that way i couldn't select but ram and i wanted to run oh okay yeah okay but again somebody's
+ already done that and it's a github project oh wow uh that i don't happen to have the link handy
+ but i can post it to the group later yeah um what happens to paper and ink do we know
+ and you know border and flash and what flash would be fine but any of the color commands they're just
+ not there they're just not there okay so i don't see them on the keyboard um yeah point and circle yeah
+ okay um and it's not it's not an implementation of the spectrum completely in that way then
+ yeah no this is a rom that just adds the extra it looks like it adds all the extra basic
+ and high-res screen to the okay i guess i misinterpreted some of the stuff i was reading then
+ that's really curious because what
+ oh yeah i guess there was there was a 16k spectrum all right so i'm just trying to you know imagine the
+ the memory map is it the spectrum memory map i mean you know is there a 6k block that is the video
+ i'm not sure yeah dig further well that's that seems like what you said it puts it in the 16k
+ area there yeah there must be yeah and and the spectrum's display starts at that point right
+ although i don't need it don't know if it needs to be 6k if it's only black and white right well
+ because you could do high-res screens in a 1k cx81 yeah yeah well full high-res screens in
+ a 2k ts 1000 using the onboard static ramp well the idea would be is that you know if it's
+ um got all the layout and everything that it could be could be spectrum compatible in a sense right but
+ yeah it's the spectrum compatible as much as it doesn't have the color command okay but the rom
+ call points are as close as they could possibly do with the missing pieces so if you took a spectrum
+ program written in basic yeah and basically just stripped out all the color any color stuff
+ if there was any in there and then loaded it into this it should run um and what tape what tape format
+ does it use does it use the 681 spectrum one of the header and then data okay huh so would it actually
+ load a spectrum program and just ignore the other things yeah so what the folks on the forums did is they
+ actually wrote a a program as a demo and that's what i downloaded and it was i listened to it
+ on the little sci cas and i go oh yeah that's that's spectrum because you could hear the
+ it sounded just like you know a 2068 program versus a 31000 program right and so
+ uh i played it in there and it it ran right but that was one of my tests to make sure this thing was
+ running and so i thought well okay this is a spectrum program so i got the harlequin and put that tap file
+ on the sd card and it ran there just the same except it didn't do fast and slow
+ because there was a fast and slow command it just ignored those because they're prefaced by ram so
+ yeah yeah these extra commands are actually prefaced by ram with a with a like dash dash and a
+ uh a greater than symbol to signal that that's something that the rom should pay attention to oh
+ really okay so it's not it's not a direct inline um no fast and slow or like kind of off and you have
+ to call them special within a realm there were a few other commands too uh i haven't gotten into those
+ yet okay but i can show you this really is a frankenstein oh yeah it is it really is uh i can share my
+ screen yep i think so
+ i guess the other one would be i mean can you load the spectrum
+ in but it just ignores those keywords okay so let's see well i mean the all important are you just
+ seeing the uh keyboard yep okay good yep yep there's the all important uh read data restore
+ open screen okay so if it's got a screen command then the screen memory is going to be
+ like it's going to it implements spectrum screen memory
+ so in that case joe you're going to need uh
+ you're going to need 48k of ram
+ uh you know for it to be sort of useful
+ because with 16k of ram i think um i'm trying to think what's the available amount
+ it's not much it's not much on a spectrum right so it's going to be about the same
+ right yeah well i guess build a ram upgrade so other the other questions are with respect to hardware
+ because we had just in recent uh meetings been talking about
+ um you know the addressing peculiarities of a zx-81 so does this ram just simply
+ uh not had that or is it getting around some of that or is that still an issue it gets around it okay
+ yeah you know like the uh the the high memory mirroring of things right yeah so there's i mean
+ that's still there if things aren't mapped into that space and i'm gonna have to do a little bit of
+ playing because it's the forum the forum posts leave a lot to be desired there's there's no tutorial
+ there it it expects a high level of understanding of what they're doing um so you know i don't know
+ what to tell you i'm gonna i'm gonna try things and then i'll let you know if it works or not sure
+ um what what's going on in the bottom row the n-o-p-q-r-s-t and u on space i have not figured
+ that out yet and i don't think anybody's mentioned what that what yeah that's weird okay it's almost
+ like inverse letters but not all of them have an inverse because the graphic take up that's exactly
+ what that is space so i i guess what it is but again i don't have a keyboard uh well i have those
+ those are the user defined graphics yeah those are user graphics that's yeah those are the user
+ defined graphics it's a through you okay what about lock on eight there's two locks there's a green one
+ i don't that's a caps lock i think is it both just lock caps lock yeah because because if you notice
+ there's uh in the green yeah lowercase lowercase so you can lock caps because it comes up automatically
+ lowercase yeah and i think you can lock inverse or or something like that and then you've got an inverse
+ video and a true video in the nine and zero wow this is really crazy this is this is a frankenstein
+ i mean what the 1500 should have been yeah i guess how many um how many how do you get a merge command
+ what do you press um i think you have to hit um oh gosh i worked this out the shift function and
+ then function merge function shift yeah yeah that's what it looks like okay so you shift function to get to
+ the f cursor right and then shift m to get merge if you just hit m you'll get pi yeah
+ if it's normal you'll get so they left they left that mode like like the zx81 yeah i just added a uh
+ a shift a shift the cx81 if you're in function the shift won't do anything to those keys yeah and so
+ they they added that to some of them to get the extra keywords
+ this is something else
+ this is really strange
+ and and you can tell it's a modern uh pipe symbol because it has the little divider in the middle
+ of it versus back when you know back when they did this pipe symbol on
+ both the spectrum and the 2060 it's just a solid solid line on the screen it's a solid line yeah that
+ makes sense yeah yeah wow wow wow that's that's crazy joe that's are you going to use um
+ one of those little micro switch keyboards no i i have this um so i printed this as a test keyboard for
+ uh hang on let me spotlight that okay i don't know oh wait i gotta stop sharing you might have to stop
+ sharing yeah okay okay there we go can you see that okay yeah yeah oh it's it's just a bunch of
+ cherry keys you know i watch the uh amazon returns auction for these i i get these for about a buck a
+ barrel whoa is that the clear snap on cap one what's that is that the one with the clear snap on cap
+ uh no no these are just the key switches oh the key switches okay right and then i ordered the clear
+ snap on caps from china they'll be coming along here uh in you know 10 days to a month
+ and uh i'll uh convert these into a word document kind of like i did for the uh 2068 yeah i shared a long
+ time ago uh and i did these for the you know time at sinclair as well uh there it'll just be a word
+ document with all this information or as much as in there as i can cram and uh it'll fit inside those
+ little keys are you gonna need to get uh little surgeon magnifiers for your glasses okay i don't know how
+ how else to do it though but actually just uh well no you put the you put the big fresnel lens just in
+ front of the computer yeah that's a good style right yeah but uh the uh key caps that i get you can
+ actually make the paper longer than the top of the keycap and fold it over and see the front oh okay so i can
+ add what's on the bottom here to the front of the key cap and it's still visible when i when i put it
+ on a flat keyboard like this well you know i mean joe another option is um to haunt uh
+ garage sales for those phones with the really large buttons
+ you know the one spot oh there's a hard to wire senior citizen version that's exactly right
+ yeah wow
+ and then throw a monkey wrench in it there's a 40 key i believe it's 40 keys keyboard
+ usually for macro controls but you can animate the key top
+ wouldn't that be putting a uh uh you know a keyboard in with where each key is more powerful than the
+ actual computer itself that's what we do
+ load each key top with a gif a gif and have it cycle through the command structure for the key
+ yeah it can make it massively parallel uh zx80 ones
+ that's i think it would have i think it would have to be a zx81 per key
+ just to be curt just to be you know all right can you see that one that's the old gladstone one
+ yeah it is really hard to read the newer ones are flat yeah if you give me a minute i'll probably find one
+ for you yeah well and that's um that was actually imported from from england by some it was a dean
+ what's the name of the um thing in england
+ wow so mike my question to carl who i guess isn't here yeah he's not here is he i don't know
+ well we got somebody we gained someone no who did we gain gustavo okay so was it would be like
+ hey is the is the ram chip that you put in my zx81 uh work for this is a static ram or not but then
+ obviously there's the rom uh fiddling you have to do kind of leads into another question which is
+ hey how much fiddling would you need to do this to uh what's the well i'll just write the name of
+ it is it the harlequin or is it the other one the the little spectrum retro clone the the it's the 80
+ 81 clone that carl has oh um yeah that's actually eight or something i got yeah the yeah like how much
+ would you have to do to that well you have to get that running there's some is it is it rich uh
+ yeah that's true rich j is in having he's got three of them he's built and he can't get one of them to
+ even want them to work which well carl showed us what he had to do just for the keyboard and just
+ carl has a different project he has the cxcd slash 81 cloney thing
+ which oh yeah that's a different than uh yeah yeah i'll see if i can find that right okay this is an
+ example can you see that spectrum keyboard that's on the harlequin
+ it's yeah much easier to read with the newer wider taller keycaps and uh
+ it's glare but uh can you see the the colors and stuff that are down oh yeah
+ yeah i can see a little bit so yeah it doesn't want to focus um
+ but yeah i plan on getting this exact same kind of keycap okay and uh building up
+ probably not this keyboard but another one using these switches
+ and uh i don't know this this was this was a what i want to say prototype
+ uh keyboard that i made a long time ago but basically just made holes that fit those key
+ switches so i can plug them in and then just wired up on the mat yeah i remember doing that kind of
+ thing what's your what's your what are the keys mounted and did you 3d print that yeah yeah it's just a
+ 3d printed plate yeah okay with some with some screws and it's all off the ground but again it's just a test
+ keyboard you know i can wire it for either spectrum or 2068 or whatever you know and then i can just plug
+ plug it into the board when it's on the bench um ryan i'm gonna share here we go so this is the project
+ that carl's been talking about this zx80 81 double clone and uh oh yeah the white you know you can see
+ that this is a 3d printed case you can sort of see that banding on the on the hood yeah we saw the case
+ yeah and um you can you know it's it's got the what gives it away as an 81 is an 80 rather is the
+ expansion connector on the left hand side in particular you know um versus that
+ and then i don't remember what they what was the function of this expansion board oh room for 81 cards
+ right because like the 1500 there were certain um you know cards you couldn't plug into the 1500
+ because of the way it was laid out right uh and then the one that rich and i have is the uh what
+ what joe said the zx 81 plus 38 let's see if i can yeah plus 38 yeah the plus 38 which wow uh let's show
+ that is this it that looks like it am i sharing the right thing
+ yeah okay um and in you know for somebody he's this dude started this in 2019 and he's up to uh if i
+ recall revision 11 ish um which is crazy i wonder what this ts1000 uh
+ okay okay interesting so you know uh if you're if you're a person that likes soldering chips lots of
+ chips these are two excellent projects to take up your time
+ this is a related thing based on what joe mentioned about redata restore was uh
+ as i recall well i did see i can't remember the program i saw it in recently was that there were
+ machine code routines that did that with like rem statements on the 81 yeah
+ so like you it was like a one i think was like rem comma and then you put the values and then you
+ call these routines that were basically redata restore um equivalents and i think you could
+ oh i imagine i don't know but i imagine someone then put them on a rom that we lived in the upper in the mt8k
+ spot where people tend to put stuff yeah yeah but i guess
+ yeah but i did i have seen that before
+ um although i guess some programs used it they came on tape and they just had their own little
+ machine code routines
+ they supplied for that yeah there were a couple solutions yeah i think it was uh may have been
+ um what's the name of that um what's the name of that
+ it was
+ is it the hitchhikers
+ anyway i've seen i've seen it though yeah
+ i can see the name of one of the programs in my mind's eye
+ um but i think that there were you know multiple solutions and they and i think they all acted
+ just like you said ryan where it was you know put the data in a ram and do some user calls for
+ the equivalent of read and restore there's one i've got it's called hitchhiker
+ interesting i guess it's a hitchhiker's guide of the galaxy kind of
+ read a game but it uses this technique
+ yeah it it has it it supplies its own little machine code routine
+ but it does those functions and so that's how it has all its data in the game another benefit of
+ this is the first 127 characters are ascii oh is it a weird blend or it's kind of like the spectrum
+ okay yeah it's had ascii they moved from the
+ 81 and zx80 character codes to yeah ascii character codes so
+ you know writing a terminal program would be
+ trivial because you don't have all that translation to do
+ what are you saying you don't want to use uh you know zx term and 80 columns on a 81
+ 300 pod modem well i'd be curious to see how what the uh
+ compatibility with existing spectrum files turns out to be
+ um that i mean that like i've i've been on this soapbox before about
+ the compatible and non-compatible things and so you were calling it a frankenstein earlier
+ you know in in some sense it is heavily basically a modified spectrum rom and the question always
+ as well is it modified in a compatible way or an incompatible way right and if it's a compatible
+ way and you can load spectrum programs with almost no mods like it ignores things that is that makes that
+ viable otherwise it's it's interesting but it would be you know well it'd be fun to code on but
+ you're not going to have uh programs available but then again that's where i was in 1982
+ you know i had a machine you couldn't buy software for it until after a while where i could finally find
+ where i could mail order stuff but then i couldn't i could i didn't have money to really buy much of
+ anything so i wrote all my software so i had to learn yeah yeah that was kind of the point
+ for for a lot of us yeah um
+ ryan i have been uh digitizing tapes and i have done a few um
+ uh six eighty one slash ts1000 uh tapes so i have some new programs for you to try out with your
+ uh you know two fifteen ten converter oh okay it might be it might be curious because you know these
+ are um these are commercial tapes uh one is a um one's a little word processor it might have it might have
+ some machine code in it like in the ram right um and then there's some games from fred knackbauer
+ there's a there's a drawing program he calls it doodle um and so i'll send you those because it would be
+ i'm curious to see whether they can be converted or if they're too funky well i i think like i said once
+ i got the one that loads i call it tape like which is basically loads everything in the p file which is
+ nearly all the system variables display file variables yeah there are some programs what they
+ would do is they would their auto start line is in the system variables and they poked a line of basic
+ into like the print buffer or whatever it was and so my program goes and said looks and says oh you the
+ address says here and the prince of warning that's not the usual place and then it says well the line
+ number is this and here's the line of basic that i see there and sure enough you know they'll i think
+ the hot z might do that more than others but you get stuff like that but that that loader solves that
+ problem basically um so i think most of those things and so at some point i might try to do the one where
+ i have two programs stored
+ and it'll load the first one
+ and you have to modify that one instead of a load command chain load the second program on the tape
+ you have to change that line a basic to call rand user again and and it would it would see i'll have to
+ store i'll have to use i'll change a byte in the system variable somewhere to say i've done this before
+ so skip and do load the second one in the rom and and then that would do that it's just there's you know
+ i don't know that too many do that on the 81 well that's sort of the next that's sort of the next
+ uh feature to add to that actually that is exactly what one of the tapes does the tape has a loader
+ at the beginning of it and then five other programs and they are 2k programs so they would
+ you know theoretically all fit right um
+ that might be that might be you know just the challenge that drives you around the bend
+ well so it's like a it loads a menu and then and then at the menu you get to pick you know which of
+ the five i mean it with with the cartridge would be totally superfluous because you could just put the
+ programs into each of their own slots but if you wanted to preserve that that menu yeah and that's
+ where you have to kind of say well you know how what exactly do you how many things do you want it to
+ be able to do yeah and um so hey maybe yeah um
+ joe didn't you have a question about either like the 1510 or about how ryan's program worked
+ yeah i was i was getting to that i was wondering um how it worked if it was just trying to run it out
+ of that 8k space or is there a loader so basically just machine code or basic after that
+ so that when you when you like if you plugged into a tf or tf 1500 or you you did the rand usr on a dx81
+ the very first thing it hits is basically just a machine code that that's gonna copy it
+ yeah that's all it is and just put it into the 16k where everything belongs
+ isn't that how the original 1500 cartridges were written is my question
+ well basically one code out of that 8k space no they they were intending to well looking at the
+ four examples that we had they were intending they looked at it i'm sure and said it's clear to me
+ because they're all slightly different because the four programs are done differently like for example
+ the chess program is largely machine code stored in the variables area
+ but and then you know we know flight simulator was just big so it was bigger than one eight k block
+ but looking at it they're all slightly different so they were just
+ sort of like well someone had an idea and they sort of hand wrote them for those things that were
+ probably proof the initial proofs of concept i imagine and they got those running but the thing is
+ they're tape software in other words there was never any program written to run out of a rom on 81
+ so i'm sure the task was hey how could we make stuff designed for tape just run out of the rom so that we don't have to go
+ and redesign it um to run out of a rom but you know where it did have ram but um
+ and so that's it just says well you know a lot of these programs aren't real big we could store them
+ most of them in the ak space and make a little loader initializer that's pretty small
+ and that was done and it it looked like they you know he reserved like
+ 250 these first 256 bytes for whatever the loader needed to be that it could change
+ so it just starts loading data at 2100 hex and it was storing like some addresses and links
+ and a few bytes at the very end of that 8k block um to say okay where does it need to go where where
+ where are you going to find the rom the block to copy and where does it and how long is it
+ and then if it was uh 16k one there's just code that says okay i'm going to need another address
+ and length and it's going to find it up in the higher memory and copy that you know right after
+ the first block the but the other thing it does is a little bit of initialization
+ um and that's what i found out later that why some of my things weren't working on the 1500 because
+ 1500 jumps to the cartridge when it sees it it jumps to it before it's completed all the basic admit
+ and so that was what some of that that loader was doing it goes through like the first thing it would
+ do is just i guess ram top system variable has been established so it saves that and then zeros ram
+ all the way down puts the ram top value back and then sets a few key variables and values
+ to sort of a minimal system then copies the program into place where the basic program starts 16
+ 509 and then the i think they say most maybe two of the loaders or i think all the loaders
+ just generate a collapsed display file 25 new lines of memory so that's not stored
+ and then it calls some of the init routines and rom to then pad that out
+ and that establishes where the variables start and then it goes back and if the variable so that for
+ chess it had variables and the variables block has additional addresses and it says okay now go to e-line and
+ go to e-line call the routine to insert as many bytes as we need because there's a rom routine for that
+ now copy the variables into that new space and uh and then it calls a particular routine that essentially jumps
+ into the basic loop more or less or you have to set the the other thing that's stored is the address of the
+ line to start on and so that's that's set and then um and then there it goes and so all i did was kind
+ of look at those and generalize it to say well we know we can do 16k programs and there's
+ some of those and so i just said well either the program part or the variables part could cross that
+ 8k boundary so i just generalized that to say you could either one could be split so it would store
+ that information so it could figure that out and then that's when we ran into well not everything
+ is working because the example was uh like view file view calc do a check sum of the system variables
+ and so i said well i got to load the system variables but that's okay because they're in
+ the p file anyway so well why don't i just make one that just does it like the load command and just
+ load all the variables everything in the p file is essentially memory image from that one memory location
+ to the end and that pretty much was it but i had forgotten about some of the other things that have
+ to be initialized because they weren't on the 81 and 1000 you booted already so those things were
+ already established in the basic area so that worked okay but the 1500 doesn't do that it doesn't do all
+ of that so i had to insert those back in and then the tape loader scheme has been working fine so the only extra
+ that is much shorter routine loader so that saves some space about equivalent to the system variables
+ so the only extra cost of that loader is it it stores the display file too i could get away with not
+ storing it but i had to do like some other memory math that might be a little risky so i just said nah
+ and so if it should so the the overheads only like i don't know what's it down to if it's like 100 bytes
+ or something um so that pretty much anything should be able to fit in the 16k part um and then there's
+ a few options that let you set the auto run line it'll tell you what it is and that and you know and so
+ they give you some information that and it might tell you like hey it looks like maybe you might need
+ to use the tape like loader but if it doesn't work then you'll have to do try that one um so basically
+ it's all it's doing is just jam it storing that in in the rom and then copying it into ram after it
+ initializes the system enough and then saying okay you're a basic system now and then it's just as if
+ you've loaded it from tape more or less so ryan you take a file um it sounds like you run a script on your
+ library c code program that you feed it a p dot p file yeah and then you have a few options and then
+ it'll spit out a rom image or very cool okay and you just burn that and there's a couple of options
+ like if you want the 16k split the two rom files and i just wrote another utility based on what carl said
+ that basically says okay i'm going to stack these in the neprom so i'm i'm gonna have an 8k so what he did
+ i think was he has like the first 8k and then he's got the second 8k is like what was it three blocks
+ three 8k blocks up in memory so they're they're actually that far apart in the eprom
+ so that when he maps it that's what's seen but then you see those two blocks so he didn't have to like
+ map this block here i guess that's simpler so then the second program when you change the dip switches
+ these interleaves and so the second program starts in this 8k block and its second 8k block is over
+ here so i made a program that you can give it you know multiple rom images and you tell it what the
+ interleave is and it it arranges them like that to one big rom image you can just burn
+ oh that must be yeah there must be a special addressing need for that so that'll make you
+ know that make it work easier to him to make those rums and i guess anyone else and so so yeah i'm
+ borrowing the one i didn't get the one he had made for me i showed you this last minute yeah yeah adams
+ barring adams where that's the that's the one he's done and that's on the
+ out there and then that goes into these there with the new keyway and uh yeah so um but i did get the
+ i don't have a burner yet so um but i have pretty i did get uh 81 working and that seems to be
+ give me reliable results in emulation for when i make it a rom and i'm pretty confident it should
+ work on the real thing yeah and he wants a nice uh nice emulator
+ yeah did i did use this rom hang on the profile
+ show us again oh sorry you read it yeah nice profile and quick load no i don't think you did
+ i don't think you read that i'm bad okay i i will get this one uploaded to you or up on the cool thing
+ for uh but that's another one ryan maybe you can look at this one and see how it's done because it's
+ this is a completely different implementation this is the rom pack and you plug it in and you ran usr
+ or whatever the code is that it tells you so it might be able to see how they did this one you know
+ well do you know what the address it is that you yeah it's printed right on here uh like the zx profiles
+ at 9 000 but there's a quick load at 8 200 decimal well that sounds like they just mapped it into that
+ that second ak block exactly so it doesn't so it doesn't you won't need to load you're just calling
+ some rom routines no i'm pretty sure that this actually well the the quick load i'm not sure about
+ i don't remember i'll have to look at it it seemed like the quick load uh patch the the save and load
+ routine and redirected them to this so that you could save and load the data much faster to tape
+ but the the profile looks exactly like the tape loaded version of the software
+ so let me get this to you and i'll put that on my to-do list i wonder if that's mindware's quick load
+ i mean you say it patches it i'm trying to think of how you patch stuff other than you i don't know
+ i never disassembled it i just used it you know you plug it in rand usr the number it it made the quick
+ loader work and then you could run profile and then any data that you saved to tape did it in about half
+ the time i mean is it just something that replaced the whole rom as well no i don't think it replaces
+ the whole rom i don't think it's big enough to do that i don't know when i look at it that's a
+ that's a 74 ls 138 yeah it looks like it's only using like half of it though yeah
+ yeah yeah just a couple pins
+ hmm i wonder the point of this well i mean it you know i assume the point of those extra large
+ um lands is so that you can jumper them or something scrape off the solder mask and jumper them or they
+ just wanted to make antennas no if i had the book for this um i never did get the book for this i bought
+ this out of a box of goodies right at a not a flea market but a computer show way back when um
+ when south end indiana used to have they called it the century center and they had a massive computer
+ shows and people would bring all their old junk and try to sell it for outrageous prices but but uh
+ there was a lot of 81 stuff there it had to have been right around
+ 85 yeah winner of 85 and i bought that and that was in there cool i wonder if those are
+ those are probably decimal addresses yeah okay okay because i'm looking at a regular you just typed in rand usr
+ you know 8200 and it would start the quick load software and then once that was established then you could uh
+ yeah i'm looking at this one yeah um which has you know a couple of load verifying and save addresses
+ yeah but those are all in that second 8k in that 8k yeah exactly yeah
+ but the profile thing you said it starts it has an address at nine something yeah interesting interesting
+ but then you did that and he's saying that once you did this then after that the basic save load
+ worked that way
+ my recollection yeah but again that's been more than a couple years ago i just don't see how it could
+ without having like a rant or you know i don't know if you'd have again my my recollection may be
+ yeah like the 64k ram pack would you could opt to copy the rom into the ram and then you could patch it
+ like it would have to have that yeah i think yeah i'm willing to bet it's just these alternate routines
+ that are stuck in that extra 8k and it might have been it might have been buried in the profile program
+ that when you told profile to save something it would use the quick load routine could have been yeah
+ very well modified you had to initiate them first for some reason maybe maybe that was it maybe it wasn't all
+ all the save and load it was just save and load within the program
+ i'd have to run it again and see and enter data but
+ again you know it's been a couple years
+ um hey gustavo
+ you wanted to talk about
+ you want to talk about a project you're working on okay
+ okay no problem uh i need to to share yeah go ahead
+ the measuring this this meeting has been atomized
+ all right
+ can you see can you see yeah okay okay okay this is the the last version i am working off of the new toss
+ operating system well hang on uh gustavo so um
+ what give us a little background because not a reason is going to know uh what this is for
+ this yeah okay this is an old project i put on the 2024 year is a new version of the last version of of the fdd
+ system because i am user since 85 and this is the last update uh with the new file system because this
+ version support is not the cpm the old cpm structure you can save or load directly on the
+ any fat system like a sd card a hard drive or whatever in this particular version
+ you have multiple application
+ let me check one second
+ so real quick what are you using for an emulator
+ no it's a proprietary emulator okay all right so then you've implemented the
+ the um fdd in your emulator as well exactly this is a complete emulation of the timex plus fdd system
+ what why haven't you shared this with us
+ yes this is for example the catalog of the test directory okay the the new add-on is uh because it's
+ fat i have a date and time on the system the first line put the create of the volume of the disk because
+ all these virtual disks you have a directory in on the sd card on the storage and then you can get the
+ date and time and also if you have a share directory or folder you can explore for any windows machine
+ and then access to the same directory or file that the timexc is online you can modify any file on the
+ windows or directory remote access and then you see here online okay so within your emulator
+ no no it's not an emulator it's the software the software support that because
+ the software collect the data online or from the storage when i type the catalog yeah okay it's
+ reading the storage it's not an emulator or image or whatever i mean i mean it it's reading the the
+ the hard disk of yes emulators running on okay exactly this is part of them the machine okay and so this
+ is the this is the this is the dos directory so if we changed to a command window you could get a directory
+ and it would it would show kind of the same thing exactly right if i need to gain access for the back
+ part i open explorer and access to the same directory okay okay yes yeah and also in the same case if i for
+ example go one level up i don't know remember what is the key sorry because i don't have a keyboard
+ this is the next step to create a keyboard for what is the okay in the h
+ page no it's with no circle there oh yeah oh of course i go up directory yeah then i see the catalog is
+ different i go this is the route yeah it's more more bigger okay also i have the demo
+ then cut then cut okay you see the difference this is the standard toss this okay
+ and it shows you the file size in bytes for a directory so that is that the entire
+ allocation for the directory exactly i modified the the final line of the of the list because it's more
+ normal if you have the max capacity this is limited by a variable yeah i put one meg in the disk to move
+ easy on on any floppy okay but this is the current total disk allocation and the remain okay yeah but
+ this is not in in the files i see on the screen just is the total disk because if i need the size of the each
+ file i read directly on the screen they don't need i need more it's more important the the the total disk okay
+ let me go
+ okay now i have a for example a read dot txt this is a a text file which have a single line now i go load
+ so we put a program in this case td dot bus okay this is the program the program is very easy open
+ on the channel one the file in mod input then list the channel to see if available or not is open or not
+ then pause input for the channel one in a variable alphanumeric and then print the length and also the content yeah
+ okay okay very simple run run this is the the first line status when open the file is pointer in number
+ one record length one size 10. this is the the original print me txt then i use a single channel that's why
+ have 15 channel free and one channel open and this is the the print in length plus the container of the file
+ we support also if you for example format to format a channel channel
+ a a dot scp this is the instruction to format a cdl port okay you see text provide text
+ how do i feed the
+ a dot scp this is the extension to format a cdl port bar a op sorry even a okay yeah perfect now
+ if we go to the number 210
+ oh i need to open open the the channel it's like line 100 yes exactly yeah okay open channel blah blah blah list
+ okay okay okay okay you see the here the configuration of the of the channel
+ works works that's crazy yeah now we go one level up
+ oh demo
+ is your channel still open your your serial channel
+ or did you oh you closed it okay on 130. let me see this
+ one one one no no no channel open yeah oh neat okay cut
+ we can go maybe
+ fun i don't know where where they are fun
+ dot also support the the errors right
+ if you're not type the correct syntax you receive an error
+ for example colors
+ it's not key sensitive right no no okay colors
+ print
+ user
+ zero this is the robot and this is the wrong
+ plus the operating system right yeah
+ so okay so you've been working on
+ the
+ upgrades to the timex operating system i think that's what toss stands for right
+ exactly okay uh you've been working on that basically since you got your
+ fdd system
+ okay this is was because i
+ when i start with the user of the fdd and also i investigate the core of the fdd and have all the
+ code included the functionality the table the structure all the internals and i use this information
+ uh because many items was stolen but uh to to save the the the info that i keeping on on my hands i decided recreate this
+ wow um and what about your your emulator that you showed us just now is is that something that
+ that you intend to share eventually
+ uh apparently not now because it's not the it's not the product or it's not the stand alone
+ uh the the emulator need the
+ the specific tools that i create okay on the past this is not a single product it's not a single
+ a single executable okay because i i have a connect to this emulator and also i can
+ run step by step instruction by instruction i can see the register of the c80 it's a real complete system
+ to debugging that is the reason because i create the the tsp go wrong without existing the board
+ um remember when yeah so you did you um did you sort of program an emulation of the board itself for your
+ emulator or yes yes of course yes i can create any peripheral for the timex include the the the scld
+ because i have the emulator of the scld because it's the screen you see it's around the emulation of the
+ the scld yeah plus the ports plus uh that's why i can recreate the interface one version of the of the
+ of the of the peripheral for timex and the bank system remember when we share sometimes on the meetings
+ on the website meetings yeah yeah wow this is my secret my secret tool right yeah yeah
+ yeah well and it's no longer a secret you've you've let it out of the you've let the cat out of the
+ bag a little bit here that's pretty nifty gustavo that's pretty nifty yeah just only to share with
+ you because we we see the faces more than one year and and also you would like to to present
+ in the community yeah yeah are you um
+ are you still using like the physical uh disk drive units uh not uh here because uh i'm not in my my home
+ now this is my my wife home and that's why when i return to to workhouse we can use the real the real
+ hardware and and also the real lab because here i have a limited access just only the computer okay no more than
+ so like you need a big old lab shed like joe has
+ but but but on wheels so you can take it back and forth nobody needs that
+ okay um that is the all for today that that was really nifty gustavo um we yeah i mean we should at least uh
+ document your emulator we know we should write something about it just because you know that that's an
+ accomplishment unto itself and i think i think it'd be cool to have you know have that documented in some way
+ i think people will be you know be a nifty story to read
+ maybe but uh it's possible but i don't have a many time to to document this because
+ remember i'm not a native in english right i need fears to
+ type the document in spanish then translate and then correct i have a multiplied my time by four in total
+ well i mean that's what you know that's what ai is for these days bad translations oh yes of course but
+ no i use the old metal
+ okay that's why it's interesting to to get all the info in a single site because i know that the timex
+ specs or the timex documentation is hard to find and this was created around 15 years ago because it's in c
+ portable the code and you can also compile in in different platforms
+ yeah wow wow cool thank you gustavo no thank you you debbie to to create this space to to see the
+ different hardware solution or or software solution too uh also right i'm very interested in finding
+ new new walls for the thousand yeah very cool yeah i don't know what to expect from you guys on any given
+ meeting
+ always pull something out um hey tim i want to check in with you and uh
+ see what truck to
+ oh um not much really still working on a few articles for zxzine uh waiting for anything any submittals to
+ come in so so we should not wait to send you things correct correct okay okay once you got it and you're
+ done let me know and then i've got it feel i've got enough fall say okay here's what we've got and we
+ can start working on doing a draft and uh getting that going
+ so and supplies to anybody even something we've already talked about something new
+ uh if you got something that's i don't know i think i would prefer i think we could have completed
+ projects uh but you know i can take uh any type of document format really jpegs pngs whatever uh
+ binaries put them in a create a zip file put them there that'll go as part of the download
+ like that's with each issue so there's no concern i don't know david extent well you know if it's a
+ thousand uh line basic program no one's gonna want to retype that you're right we don't put it in the
+ we don't put it in the easy yeah keep it as a separate file then you just you know it's all digital so
+ why i have to retype yeah brian you were going to say something oh i was just saying i i hope
+ eventually no promises here but to have some article i just haven't worked out the
+ i'm still working on the idea a bit but uh this is before the uh 1500 rom uh thing or no no it's just a
+ okay just a uh a reflection piece cool um
+ would you would you be you know would you consider writing up
+ the work that you've done towards that 1500 rom thing
+ um i don't want to put you on the spot but just you know think about it because this is a good
+ opportunity to uh commit mistakes to paper yeah well i suppose in the sense of like
+ you know sort of a dissection of how that works i suppose yeah maybe i could work on that with carl
+ come up with something yeah i mean something for that the zine i would think it would just be sort of
+ like okay i'm not going to go through the go and i don't think he would go through the gory detail
+ every iteration creating a light bulb just you know hey here's here's how this is laid out
+ you know high level summary yes and sort of like the final version you know no no super gory detail
+ i don't need you know annotated assembly and if you want to have like a um a pcb uh diagram or draft
+ thing that would be a binary file or digital file that would go with the zip file yeah
+ yeah yeah anything anything like that but i think i like the idea of
+ you know like the things we do right um we've got uh we've got the list right so there's all this email
+ history i guess that's a bit of a uh you can think of it as like unmined ore right there's this big
+ pile of stuff if you want to find out where what are they doing or where did they ever get to on this
+ you've really got to dig through that yeah um and i have a thing that's sort of like okay sort of
+ recording the final cleaned up stuff in some form i think is is pretty useful
+ yeah i think even articles as far people interested know what do people do with if someone says well
+ gee i don't really have i don't write hardware i don't do hardware new software well what do you use
+ your stuff for what you know that people might find using also and and tim exactly to your point um
+ i i don't know if you remember jamie mcbeth he joined us quite a long time ago for a couple meetings
+ and um at the time he and he's he's here today so i'm hoping he can he can jump in if he's not
+ you know uh otherwise occupied um at the time i'm maybe misremembering this a little bit uh he wanted
+ to use the 2068 to teach cd assembly at the college level jamie is that right did i summarize that correctly
+ hi hi david uh can everybody hear me yeah maybe you can see me a little bit too sorry um yeah yeah
+ that that that summarizes it pretty well um well yeah i teach uh introduction to systems at the college
+ level and um that involves uh teaching uh assembly programming and things about computer architecture
+ so so yeah that's what that's how we got that's how i got involved
+ and and were you able to do that were you able to you know use the 2068 or something
+ to teach c80 not not yet okay this this takes this will take a while okay okay all right so
+ so the point that i was going to make was you know if you had managed to get that you know if you had
+ managed to teach a you know a semester of that or something that that would be an interesting kind
+ of story about uh you know how folks are still dragging these things out of the closet
+ i know i know on the ql side there's at least one person on the vault quill who with the ql i met him years
+ ago he's actually a professor in uh somewhere in boston area uh when i met him he was she's like
+ just right out of high school i think or just in high school um and then there's a
+ woman professor but she's more into the spectrum she's in the u.s but i think she's originally
+ british so that's why she's more into the spectrum and it's nice to see professors still interested in
+ old retros they're like oh gotta have the latest and greatest she's this one gal is doing kind of
+ some sort of newer stuff but loves running it on the spectrum and i think recently she was she
+ joined our ql list so she has some questions in my ql i think so but yeah the the attraction is that uh
+ modern systems are they're obviously more powerful but they're way more complex so if you want to teach
+ people about what what bits and bytes are but you have to look at a 64-bit registers and instructions
+ you can't you can't go to a blackboard or whiteboard and start talking about 64 things up there
+ if you have only eight or 16 it's sort of it's almost doable like teaching automotive and starting
+ with a model t ford versus a current car right that's yeah that's one of the best uh analogies i
+ think that i bring up with people you know why do why do people like fixing and working on old cars
+ um because you you can i don't think you really the newer cars i don't think you can really
+ do much uh because what's going on under the hood is so complex and all the parts are um
+ uh you know you uh regular person can't really work on them yeah yeah it's kind of learning unix and
+ learning some of the early kernels versus current kernels yeah
+ there's a book a while back that actually printed out the entire unix source code somewhere back in
+ the mid 80s now you couldn't of course because it'd be you know volumes but yeah simple enough to early
+ on well and and you remember andrew tenenbaum wrote that book about minix his you know version of unix
+ i believe i heard somebody ported minutes to the ql but i never got the diffs
+ and then so yeah yeah well and and my understanding is that he had a pretty strong opinion of linux back
+ in the day uh uh andrew tenenbaum and uh linus torval definitely had some discussions about
+ uh i think it was monolithic and non-monolithic kernels of my time but uh yeah i didn't really care it
+ as long as it worked i like linux and unix as long as it worked like it i didn't care about the internals
+ too much yeah yeah so um the short version is send if you're going to do something do it now send it
+ sooner than later to tim which is uh you know perhaps a command to myself
+ you are down for a few articles you've got a few things yeah yeah yeah yeah but again there's no
+ there's no set time on this it's when the group wants it done uh then we'll get it done uh and then
+ we'll do you know once we get it we think is a good state we'll put out hard copies we'll have to figure
+ out what the cost is with the mailing cost that sort of thing yeah we do have that uh funds from the um
+ bill miller collection we can use for printing and
+ maybe we'll just print them up and charge everyone for mailing costs i don't know then we have to figure out
+ do we charge people that are non-members in other words who's a member who's not a member
+ um do people from the uk want a copy so i'm sure some would so we figure out what kind of costs
+ associated mailing and that sort of thing so right right yeah odds are i think the format i'll probably
+ go with is 11 by 17 folded in half and saddle stapled but i'll talk with all the printers see what's the best
+ option yeah so yeah that's a nice format that's nice size okay if you ever looked at time designs it was
+ that same 11 by 17 yeah exactly yeah yeah yep i needed to get a brochure done i hired goodwill industries
+ for the actual printing okay did they do printing wow we have a local school does some printing when
+ museums use them uh i used back in 2009 for something myself give me one second
+ it was the same idea i only printed 9 000
+ yeah so basically this i printed at a local printer in hayward but the guy that owned it lived
+ was in union city and it's also you know 11 by 17 in half
+ policy-ish on the inside glossy on the inside no no uh typical
+ oh okay xerox type stuff i mean it's not xerox but then because the printers the pictures are black
+ and white they came out pretty decent so uh for the printer although the original pictures were
+ newsprint to begin with so you're not the best uh but uh we can do a hard hard stock cover that's
+ actually got color this is actually got some hard 20 stock or something yeah so that's the general idea
+ uh remember this one this right here is uh just over about 60 pages okay i can't remember what the cost
+ was i think we did 3 000 but we're not going to do that much we're going to do maybe 100 or maybe 150 i
+ don't know however many we need to see you know we can also ping the folks in europe say hey
+ anyone who's interested let us know this is what it's going to be what it's going to cost us and
+ we'll print out enough to cover everything and probably a few extras because like when people do the uh
+ oh there's the the spectrum next there's always you know that somebody were made and then they're
+ like oh people come out the woodworks wanting more so right extras right so but again it will
+ always be available as a download but it's just a hard copy people will kind of like i guess
+ so well i think it'll be nice you know
+ nice uh you know yep marker you know you guys do like your hardware this is technically hardware
+ yeah well so it's physical but that way isn't that firmware of some sort
+ hard copy it's physical yeah well it's physical oh yeah everything i do is virtual electronic like you
+ know the other past issue has always been digital so you guys like the physical
+ hardware stuff and anybody know the the line from hackers the the bad guy he's we gave him a print
+ out and he goes you hard copy that's uh not well having a few extras maybe if we ever get a
+ little bit more presence at some of these uh oh for the vcfs yeah yeah um give me one second
+ uh vcf west is going to be august 2nd and 3rd here at the computer history museum i plan on going
+ uh which yeah i really would love to go there now if we actually want i mean we could
+ i could look at maybe passing out some flyers advertising our group or something yeah sometimes
+ they'll have a table where people just drop off flyers so we can advertise our group
+ yeah certainly a flyer yeah and then what that the the plus the group the zines maybe they'll say hey we
+ got a hard copy coming out let us know um well i went to origins back years ago i i was a subscriber
+ to a small easy well physical hard copy i for fun i print up a small flyer for the guy didn't tell
+ him passed him out put him on a table at origins he's like wow i suddenly started getting letters
+ from people for looking for i'm like yeah yeah that was me i had no idea that i did that until
+ people started subscribing more so but you know even just having the zine if in there are articles about
+ some of the hardware projects and software projects yeah you know that could show that oh hey it's not just
+ you know this list of things there's actually you know new stuff happening right right i think if
+ the people in the uk hear about the ts pico they'll be impressed because to them the 2068 is very rare
+ yeah maybe and you know it to them is something oh it was way over the us and
+ very few people have them so uh whereas not so rare here and so
+ yeah and they might want something well they have some do they have something similar for the
+ spectrum and basically it's the ts pico is kind of like z expand well on the spectrum side there's
+ the div mmc is the most popular thing okay uh i've followed it too closely yeah and it's
+ it's a different philosophy it's really interesting i mean it it does map in you know it's rom um
+ but there are enough there are few 2060s in the uk we might get if once people know about it you
+ might get some orders from the uk well funny you should say that because uh
+ one of the earliest you know when when we first made these things available one of the orders was from from
+ from from a guy in in the uk and um you know i've i i he just ordered a pico video and so i sent him that
+ and the the upgraded rom that he needed um but i don't really hear from him so i don't know what he's doing
+ i wish he would you know we don't know his name would you john something okay no because so on this ql
+ daily chat irc thing there's a bunch of people there that are multiple systems people got amigas
+ and bbcs and other things so yeah it's a few us folks but i'm surprised they haven't joined our chat
+ our group here uh there's one guy in north carolina a couple people local i think we had lewis join
+ once or twice but it's been a while since he's joined okay i don't think it shows up all that often
+ um but a lot of them are in the uk and so they're about multiple machines yeah yeah yeah there are
+ people who do that i'm not one of them but uh so tim if you do make a flyer for the vcs
+ uh send it to the list because you know i kind of recall your mention about origins reminded me that
+ sometimes um you know you can send flyers to people who organize these and they'll put them out
+ on that table for you if you just send them a pile also then you know like randy would scoop that up
+ possibly yeah he gets to something else you know yeah yeah to some yeah and uh i thought i'm i plan on
+ going so i can just drop the flyers off yeah but also probably probably contact them about possibility
+ but but they're usually pretty good especially when something's like that's i'm not i'm not selling
+ anything it's just a hey where's this user group and they're like they're usually good about
+ yeah yeah you are people would like to know more about that i have no idea i'm just doing anything for
+ vcf sinclair wise at all um i'll probably wear one of my shirts nice
+ i'm actually wearing one with with just the whole picture of the ql on the other day is at a thrift
+ store and the guy's i don't like your shirt you know what it is yeah it's a keyboard like no it's a
+ computer the whole thing he was probably in his 20s or something so i did about home computers
+ uh so what i was thinking of though was um reaching out to the folks who organize vcf you know like
+ on on the east coast and whatever to see if if i can send them a pile of of you know the flyers and if
+ they have like a table for it because i'm not going to go because it's in like jersey or something
+ i used to know the guy that organ that started the vcf he was local because i went and did the v
+ the vcf was it number five or something this is like
+ a little while ago yeah um i'm on his i'm on the website but i doesn't it doesn't say what year
+ might have been like 2005 or something it's when the computer history museum was still at moffett field
+ it hadn't gone over to the uh uh the old sgi building one something like that
+ because the building they're in now was built by sgi it looks exactly like an indie computer
+ and when of course when they moved first to moffett they didn't have a whole lot of funding and
+ then suddenly they got some funding and then really took off they've been doing a lot since
+ but uh well i was it but the vcf uh i knew the guy he was out of livermore he and i chatted a few
+ times he was big into older stuff i had i think i had a linus right top that he wanted access to
+ i can't if i still had that at all he was surprised the lines right top was one of the first pen-based
+ laptops you could get it basically was it never hit the market
+ but a guy i knew the guy i met in dc picked up like 10 or 20 from someone who was in the west coast
+ and then resold them in the dc area and i got one oh wow that's crazy
+ that's great i still have it running around in pieces
+ what i used it for but it's just a simple dos machine it was a nice little lc display and
+ everything but uh it worked it had a pen or a finger touch thing uh it used it was on a wire though
+ oh okay so and think of it like an oreo where the screen and then then inside it was small it was a
+ smaller main processor then a little bit bigger but the screen detached from the computer so you could have
+ the computer in your backpack and then the tablet on a wire to the computer could be you could be holding
+ look up somebody look up the lines right top i'm looking it up right now yeah oh my gosh that's
+ craziness let me just share this uh there it is
+ yep there you go yeah wow that looks really small
+ uh it's uh it's no it's probably yeah no that was that was sarcasm it looks like it's really big and
+ heavy it was it's a good eight half by 11 maybe a little bigger and the little lid there flipped up
+ to expose the right the screen yeah yeah and so the thing on the left is the pc the cpu what's the
+ what's the bigger part that it's mounted on just a handle okay yeah sort of and then us came with a
+ a three and a half inch drive the little cord that comes out more there's your pen that that roosted
+ inside the little hatch the you know the top of the uh hinge there was where it roosted interesting
+ came with some software to you know do pen stuff other than that it was a typical dos machine
+ i'll be darned and i ran uh micro emacs on it so wow because it would stand up proper lift the thing up and
+ just use like a regular and i also allowed an external keyword too wow
+ yeah let's see what the
+ i don't know what
+ whatever that hmm okay interesting
+ reminds me of the stylo phone it was basically it was way for me at a uh uh uh ms dos laptop dirt
+ cheap well moderately cheap back in 91 92 ish because i left dc about 92 i had it for about
+ a year in dc so like 90 91 yeah so yeah some guy put a posting at the bulletin board of the pentagon i
+ ran across it and what was laptops like in those days 91 90 90 91 was it costing for laptops i think i
+ paid 400 for the right oh you got a deal
+ yeah a lot tougher going for a lot more back then yeah i mean i think when was the toshiba t1000 uh
+ roughly the same time uh yeah exactly the same time 87 both and it was 1200 when it came out
+ so a few years later and again this is something that never hit the market
+ what i heard was uh it was made by trw for linus linus died before trw could pass it on to them so trw
+ sold it in the discount market hey we got a pallet these sell it and somebody here in the in california
+ had a friend in dc he sold a bunch and the guy in dc then sold it to me that's crazy
+ see any of the hardened laptops
+ only i saw hardened was desktops although i thought i thought the grid compass might have
+ been hardened i'm not too sure i ran across hardened uh tempest uh desktops before
+ it was hardened you think you're thinking maybe all of those toshibas and not uh panasonics
+ that the i think the carpet grid compass there was a hardened version i think yeah i may run
+ across one that was partially tempest uh i ran across some desktop um i know we had sun 36is that
+ had removable hard drives because if you're in the e-ring in the pentagon and you had classified you
+ couldn't keep it in on the computer had to remove it put it in a safe so some people had cyquest drives
+ and one guy had a cyquest and you would it was basically like a big floppy you push a button
+ it would then eject and you you know yeah he would like push the button to spin it down
+ and this manually eject it without it spinning down properly and so i somewhere i've got a copy of
+ a cyquest drive with grooves in the disk because it was still spinning when he ejecting it and like oh
+ don't do that so we took out both the drive and the and the module itself probably more like the drive
+ i can't remember vice members like oh every time we did it it's like don't do that oh yeah yeah we lost
+ the drive because the you know security was just would go in periodically and just look at logs and
+ things and they would just yank them when they were done and soon after they powered off and wouldn't
+ back in the day when you had to let them sit a couple seconds yeah when you had a dos command to park the
+ head yeah you guys remember that years ago when i worked at uh at legato i supported a failover product
+ based on two windows machines you can fill it back and forth and one of the companies that had this
+ product was a carnival and i thought you know if you don't shut this down right things can go bad
+ and i didn't really trust the carny people to shut down servers that well but apparently they did
+ because they used the servers to then run all of their ticketing systems so hopefully that's somebody
+ that knew how what they were doing wow wow well you know that was attached to money generation
+ sidequest there you go
+ so uh i'll i'll be a little bit of an early adam just to say yeah 14 minutes left i gotta look at the
+ calendar you wanna give me a sec
+ start wrapping up well okay so this is one of those weird months because monday is the first
+ the third sunday is going to be the 21st and so there's actually oh there's five is there five
+ no there's not five weeks maybe it's five weeks in the last month um anyway almost five weeks yeah
+ uh four and a half so our next meeting is going to be
+ two and change just a little bit over two weeks um sunday july 21st it's not a holiday that i'm aware
+ of so we won't need to reschedule um that'll be the usual 2 p.m eastern time
+ and uh yeah we'll probably have topics that we don't even know about to talk about
+ um we're especially great things from right now out there yeah johnny i just want to check with you
+ is there anything you wanted to touch touch base with us on
+ i'm gonna i'm gonna take your silence as a no
+ okay all right well uh gentlemen this was this was enlightening entertaining i you know you always
+ surprise me with the stuff um and i think with that maybe we'll call it an early evening
+ by 13 minutes or you'll add i will add that i've been playing with the uh the rom cart that i got from
+ carl um states and capitals i've been practicing so i finally aced
+ uh aced one of the tests okay so uh capital of oklahoma is what
+ i gotcha oklahoma city
+ all right good good okay l-a-h-o-m-a oklahoma
+ now i gotta do the reverse where you uh it gives you the state and then you have to remember that
+ the city that's harder how about springfield is the capital of what
+ illinois okay all right i was i was surprisingly rusty
+ did not use this knowledge south dakota
+ here yeah i think so is bismarck north dakota yeah okay
+ we have learned nothing from this educational software that was supposed to be the the most
+ important mission of the the timex sinclair 1000. yeah but see in playing it then i'm like
+ already thinking of like oh let me try to make a new version
+ where it like includes oh quiz you on the state abbreviations
+ it's two letter post postal abbreviations add that in and then uh add in some string manipulation
+ to sort of like you know in case you didn't type enough s's in mississippi or something like that maybe
+ i have vague memories about being in grade school when we were doing this that sort of thing the postal
+ codes you know the state abbreviations and someone couldn't get montana it's in the structure said
+ point to your head and what what is it mt
+ um ryan if i recall correctly george uh uh grimm who wrote that program
+ said that there's a spelling error in one of the capitals
+ oh i guess i hadn't really looked that close all right well that's that's your mission for our next
+ meeting double check it well all of them gets wikipedia we'll see if i catch you guys there's a
+ good chance i might it'll be like 7 p.m in the uk where i'll be that's right that's right all right
+ everybody put in your orders email ryan what you want him to pick up for you
+ we got where i missed what he said
+ all right we're gonna we're gonna vacation later this month so in the uk
+ yeah i do do you watch control reese on youtube at all
+ no no oh okay so i think you mentioned a uh i'll see if i can find it uh basically it's an interactive
+ map on the on the web where you plug in the town that you're going to visit it'll tell you all the
+ uh uh vintage computer sites and and places to visit that are in that area oh that would be very
+ cool do you know where the uk are going
+ yeah well we're going to uh west central
+ uh areas i mean we're gonna we're gonna go kind of all around we'll get to london at some point
+ so i'm gonna try to hit a few of the at least one so i got several of them mapped out to see where we
+ ones nearby i want to try to get to the one in cambridge oh that's pretty good because i want
+ to see the old sinclair building i'd say hit car boot sales but everyone over there is saying that
+ all the older aids computers are still expensive they're not they're they're very collectible now so
+ they're not available real cheap so oh yeah back when i was there many many years ago
+ i should have picked up something but i didn't
+ all right well yeah um i guess you'll you'll get a bye on that uh on that meeting you don't
+ necessarily have to make it ryan but if you can that'll be cool if i certainly i'll be on the lookout
+ for things um so maybe maybe chance will uh uh serendipity i guess you could say would
+ put me in touch with something that'd be cool that'd be really cool awesome all right gentlemen
+ have a good evening see you in two plus weeks yeah and i still have daylight by the way you still
+ have daylight yes well of course it's because you live in you know yes all right bye bye bye

@@ -1,0 +1,1245 @@
+ I record an intro later and dub it on top of this, but I want to say hi, Michael.
+ I think you joined us before.
+ Yeah, okay.
+ Okay.
+ I thought I recognized you.
+ Looks like it might be a slow Sunday.
+ Oh, and there's Jeff joining us.
+ Adam, I want to let you take it away.
+ Oh, okay.
+ Hello, everyone.
+ I'm Adam Tronfo.
+ I live in Albuquerque, New Mexico. I kind of wanted to start off things when I got a chance
+ to talk, and since I'm getting a chance to talk now, to say that I actually got to meet Ryan
+ twice. Well, I met him once, and we got together a second time since the last meeting.
+ Ryan and I live close together. In fact, just a few blocks away, it turns out,
+ from each other, which is pretty crazy. And so we met out, and we had dinner together one night,
+ And then he came over here with his Raspberry Pi, what is it called?
+ The 400?
+ Ryan, is that right?
+ And he showed me the program he's been working on and how he runs emulation on the Raspberry
+ Pi, which is its own computer, for those not familiar with it.
+ It kind of reminds me of the old days with the Timex itself, like a C64 or what have
+ you.
+ A little faster.
+ A little faster.
+ Oh, cool.
+ That's it.
+ Yeah.
+ So he was showing me that, and we got it going.
+ and he has an emulator running.
+ What emulator do you have going for the Timex?
+ Well, I've been mainly using Fuse,
+ but I've got Xisarx on there.
+ Why don't you tell us about what you've been working on
+ on your side of it and what you're showing me?
+ Well, you may have seen me post
+ about the QuickFont program in the forum.
+ And that was a program I did, of course,
+ back in the day in 85, the show.
+ um my I had on tape but that wasn't going to load so but I happen to have a rolled up listing
+ or two and uh type that back in and then which I want to say he brought over to my house and he
+ just unrolled it and then unrolled it and then unrolled it it's long it's not that long I think
+ it's long to me it's about that much it's about three feet long right something like that
+ i like i liked it yeah three feet you're right yeah pretty long
+ how many lines per foot
+ i'll measure it um so and then of course i find some bugs and then i was looking at it and i'm
+ like oh well i was going to post it to the group and i'm like i look at it and i go wow this was
+ only ever written for me and that it's kind of not great so let me let me improve it
+ so i said about doing that and then would uh got pretty good and then uh posted it and adam
+ noted that the uh the key loop was a bit pokey which you know it always had been and
+ i guess i was just too used to it you know you kind of get used to the little increment and you
+ know when to press the key how fast to press the key to just be in sync with the key read loop
+ to do it right and uh so i had to go at improving improving that
+ uh and that did okay but then there were some other
+ one of the parts was you know when you select a character it reads it reads the eight bytes of
+ the character definition and then loads those into a big character array to display in big bits
+ magnified and so i what it was doing was i was reading eight bytes and then decoding it into
+ bits so i could set the block characters in a big array and that kind of was slow process and i think
+ a little bit of things related that was covered recently in the form um has anyone else tried
+ ryan's program here because he i don't think the last couple versions have been posted but
+ like it's the quick font like and uh yeah it's pretty cool i know it's like yeah i need to post
+ that last version i was i i thought i was going to double check but i think it might be at least
+ certainly better yeah i he sent it to me um privately i totally forgot to do that and i i
+ tried it out and i was and then he came over and it worked and then he came over here and we were
+ trying out unreal hardware and um when we moved the font from like ram or from rom to ram it worked
+ okay but when I made changes and tried to save them it kind of garbled it up a bit and so he
+ under emulation on his raspberry pi he's over here and he's like let me see what's going on here
+ and we were talking z80 he had a z80 assembler going in the background and I was like whoa this
+ is the only other person I've talked z80 with is Carl like locally I mean so to have someone else
+ who knows any z80 at all like in my house is I was gonna say rare but I guess I've had two people
+ here in the past few months so it's not that rare i guess not in this house anyway well yeah you
+ you'd talk to carl you know but i don't know if i've talked zated anybody in decades so it's a
+ bit weird but uh except on here we do we'd get into the z80 once in a while
+ right well that was becoming the hub now of uh sinclair stuff
+ what do you mean becoming we are the hub well it's the the original it's where the altair was
+ born anybody that's right doesn't remember that yeah speaking of the altair i used to work near
+ the one of the places where mitzvahs oh yeah yeah yeah by the airport yeah i've talked to carl uh
+ and uh we both went to uh the local community college here and in the electronic lab
+ even in the 90s they had an Altair just sitting there you know collecting dust which is because
+ they were so common here in Albuquerque and and you know you'd see documentation around and it's
+ cool it's cool to see them so Ryan you don't have a way to show your quick font program huh because
+ you're doing this on an iPad well I don't yeah I don't really have it over there I tried to get
+ the zoom client for the browser in the pine it's i think it's just a little out of date it doesn't
+ ever connect oh okay um but i mean i could probably um do a little uh
+ because i could i suppose i could i might be able to load it too but
+ um i don't want to screw up but i've already loaded because i was going to share my screen and
+ during me i'll just be like oh no now i've messed everything up yeah it does look like i could share
+ the screen on the ipad and i found in the menu there but obviously it's not there i don't know
+ yeah if i if this is man i can't show off my office if i showed off my office it'd be embarrassing
+ like i this desk behind me is full of crap and junk that whenever we have a meeting i clear off
+ The desk.
+ Well, I can't.
+ You probably only see me.
+ Or is that backwards?
+ No, it's straight.
+ I can see, yeah.
+ We can make it out.
+ Oh, okay.
+ There we go.
+ Yeah.
+ Okay.
+ So let's run that.
+ So this new version has some machine code.
+ So here's the old way of doing it, you know, put it in the REM statement.
+ So this one's going to have to load it the first time.
+ Yeah, so he's got like a little menu bar going across here
+ that as each thing is poked in the memory,
+ it shows what's happening, which is pretty neat.
+ Okay, so there's that.
+ And you have to tell me if I'm not centered because...
+ It's a little hard to see the top of the emulated screen.
+ Oh, let me tilt this.
+ There you go.
+ Yeah, that's better.
+ yeah yeah yeah that's much better oh that's perfect yeah yeah okay
+ so let's see let's uh so one of so one of the things here is if you view of course there's
+ no font loaded this is the reference characters and then so the user font's blank right now
+ on these lines so one of the things i added was you could load the rom font in as a starting point
+ and so we're going to do that and so that's done in machine code to go to not be pokey i mean it's
+ not long to wait but it's pretty simple machine code to copy that so now i got an identical font
+ and i'm viewing a and so the you press the letter of the character to view and so each time you do
+ that you see it's showing it large here and so it's time to decode the bit all 64 bits out of
+ there that set an inverse space or a space in this array and that was that was kind of pokey
+ um and so i figured out a way to do that in machine code and to make that faster but that's
+ really only two things it's still machine code is doing here and uh yeah the bug we were talking
+ about earlier actually wasn't in the machine code it was in the i don't remember if you remember
+ adam i told you that it was in the feature of when you're editing it uh zeroing all the bits
+ yeah for some reason um i'd only ever tested it with a blank initial font
+ and i think so when you had something there already then it didn't clear uh an array where
+ i keep the the bytes actually from the previous and it was it was combining them with the zero
+ bits and it was mangling it right well what's uh funny about uh like having the group and having
+ people test your software is when we test our own software we don't really test it like we think
+ we're testing it yeah yeah we're like oh it works fine this is perfect and then like you know you
+ hand it off to someone else and like right away i ran into a an issue and you're like shoot i
+ didn't even think of looking at that so you can go in here and you could modify the
+ existing font and then you know go on in there and so that that one that sample
+ when I did was just coming in here and making a bit of it thicker that was
+ pretty easy to do once you copy the original and so you can see them going
+ in up there yep and so you've got some functions here between a viewing and
+ editing mode so um use the arrow keys which adam was i think you were using directly with
+ the shift key so when you hit the space bar that broke broken yeah yeah so it was really
+ meant for the simulator lets you use the arrow keys um and apparently it doesn't it's not like
+ holding the shift down, right, since it's an emulated arrow. So it actually works that way.
+ Sorry, I don't mean to break the program.
+ So, but so you can individually copy the ROM character if you want to.
+ Well, one of the nice features, too, is that I don't know if the version that you've uploaded,
+ Ryan has this or not, I can't remember.
+ But the version that I've been using,
+ I have the ability to load a whole font
+ that he created separately from tape,
+ and that works fine, and then it just loads it in.
+ - Yeah, let's see.
+ Oh, that's, I don't have, let's.
+ - The interface for Fuse is a lot better
+ than the interface I use.
+ - I don't use Fuse.
+ - Interface refuses a lot.
+ - There we are.
+ - Yes.
+ - Okay, so now I got that little font.
+ So I can shift four.
+ Let me just load the next font.
+ So there's that font now loaded, you can see.
+ So that's just a bytes, whoops.
+ rest so that was just some bites on on the saved of tape
+ so if you stop the program we're losing your top half of your screen here ryan there we go
+ oh sorry
+ are you holding it by hand as you're doing all this the camera
+ Well, I've got it sitting on a, on a, on something, but I got to hold,
+ I got to tilt it. So when you quit it,
+ it kind of gives you some info on how to use the font.
+ But on the distribution.
+ Let's see. I include this sample font loader.
+ to show you how to, you know, you basically, you could do other ways, but what this does
+ is it clears with an address, which moves the top of memory down to make, push the basic
+ area down and leave rooms where you can put the font, which takes 768 bytes.
+ So then you set the system variable to where you want to point to the font.
+ So you can, so here's how to point to the one in ROM, which is the default.
+ That's just to make sure we can see the characters being written just in case.
+ Okay, then you load the code into that spot.
+ And then you set the system variables to point to that.
+ And then a reminder that that system variable,
+ hopefully I'm getting that.
+ That system variable is actually 256 bytes less
+ than the address of the file, which seems peculiar.
+ Yeah, did you ever figure out why that is?
+ Or maybe David might know, I suppose.
+ That is because one of the things you want to do
+ is to find the
+ bytes of any particular character, you need
+ to know the offset
+ from the beginning of the font to the character
+ you have.
+ And if we
+ look
+ We probably don't want to get too deep down to this.
+ I don't think you need to explain your code, but maybe you can load up a font and show what maybe you can do with it.
+ Oh, where's that?
+ There's a lot of parentheses there.
+ Advanced math, Adam.
+ I was just looking for the, I'm forgetting where.
+ Oh, something I wanted to suggest to you, Ryan, about your, you were running into some issues with the REM statements taking up, obviously they take up RAM.
+ If you use ZmakeBasic to write your basic code, you can put like, I think if you make your first character on a line a pound sign, or I think it's a pound sign, one character, then that line is just ignored by ZmakeBasic.
+ And so you can put all the comments you want and they don't get included with the basic program.
+ Right. Well, that was for that other program I was trying out, and then it turns out it cared how big the basic program was, even though it wasn't obvious.
+ Anyway, I can't seem to find that line for some reason, but basically, it's 256 bytes less because to calculate the offset of any character, you take the code of it and subtract 32, then multiply that by 8 to get the byte offset into the font.
+ Well, it turns out if you start the font address 256 bytes lower,
+ you can skip the minus 32 part of the calculation,
+ and that makes all their calculations simpler and quicker in the ROM.
+ Oh, like in the ROM, you mean?
+ So they don't have to do the subtraction.
+ They just do the multiplication and add it.
+ And so it's already 256 bytes, 8 times 32 offset.
+ So that was how.
+ A thing I was going to show, I don't know if it's been discussed.
+ You were talking about all the parentheses?
+ Yeah.
+ Okay.
+ Oh, wait, this isn't doing it.
+ Okay, that's...
+ No, I thought that was an example of it.
+ It was something to do with the way, because there was a thread a while back about the
+ the boolean logic and sinclair basic yeah and how you didn't have bitwise operators
+ but the which is true there is but there is an interesting behavior which is um
+ you can say if you remember
+ you can say
+ hey ryan i think what they call it it's rather than keep going down this i ryan i know that
+ wanted to ask the group some questions about how people use their computers. Why don't we
+ take a look at this maybe more next time and we'll ask the people because there's like, what,
+ nine people I think participating right now. We got some more now. Yeah, we've got a couple folks.
+ Yeah, if there's anyone else who's maybe perhaps not ever talked or been on the meeting before,
+ maybe you can speak up. Well, thank you for that, Ryan, by the way. That was really cool.
+ And maybe you can speak. Is there anyone here who's not been on one of these meetings that wants to, has anything to say?
+ Well, Adam, before you do, I mentioned a story that David told me in a Zoom meeting that we did individually about a program that he had written, David Solly, a program he had written for somebody who ran a business and was using that program until kind of recently.
+ David, can you tell that story?
+ Because you tell it better than I do.
+ Having done the work.
+ I think your mic might not be switched on.
+ I have to turn off my cell phone here.
+ Give me two seconds.
+ okay sorry about that i had my cell phone too close and every time uh i said something like
+ okay it wanted to it wanted to it wanted expected me to say something that i could search anyway
+ uh actually i didn't write the program uh the lady whose name is uh um
+ was this iris tenholder iris tenholder yes who owned a cafe in uh in october named cafe whim
+ she was the one who actually wrote the programs and i used them a number of times
+ to do data entry for her, but it was one of the more unusual applications
+ of the time, the TS-1000.
+ So she actually wrote her own ledger program and wrote her own payroll program,
+ And she and I were going to cooperate on an inventory program.
+ But by that time, she had acquired a 2068.
+ And together, we both took a Pascal programming course.
+ Excuse me.
+ Allergies.
+ anyway anyway uh we were going to start programming in pascal to make an inventory
+ program but then at that time she just decided that she had enough of the
+ of the cafe business and she sold the business and the idea for an inventory program kind of
+ died with her retiring from Café Wim, but considering that she was using TS-1000
+ and Larry Kenney's disk drive system, she created a fairly complex program.
+ And the lady is still alive, although she's 89 now.
+ I was thinking of inviting her to the group.
+ You should do that.
+ See if you can get her to somehow show up.
+ Because she could probably tell you more about the development of that or those programs than I can.
+ Well, actually, you know, I'm a little surprised to hear that you still are in contact with her all of these years later.
+ Yeah, we became pretty solid friends.
+ Oh, that's cool.
+ Yeah, because I was living in Northborough at that same time.
+ And it was kind of rough at that time because the government was employing and then it was releasing, it was employing, it was releasing, it was employing, it was releasing.
+ And in between times, I had multiple agency jobs, and the agencies, well, they kind of treated you like dirt, and so did people who hired you through an agency, and I mean, if you were supposed to come to them already knowing their business and how they operated things, then they could get rid of you for as much as not liking the color of your eyes at that time.
+ So anyway, I was on the rocks again between jobs and I asked Iris if there was something I could do for her for a couple of weeks.
+ So I did input into her TS 1000 programs to help her with that.
+ Yeah, it was quite amazing.
+ then i converted some of them uh over to the uh 2068 and she used the linter emulator
+ for quite a while to uh to keep her uh programs going so what do you what was the name of the
+ the emulator i don't uh it's an emulator it was called the z80 spectrum and we later and it was
+ invented by a dutch fellow uh named gertran lent gertran linter so is that the same as just like
+ what we use nowadays with a cartridge or like it was a dos it ran on dos and uh yeah i ran on dos
+ And he later created a Windows version, but the moment that the moment that Windows was updated past Windows XP, it stopped working.
+ So I think the program, even though it was the Windows version, was essentially running on the back of DOS.
+ using a window of some sort to display because I can still run this Z80 program on Windows 11
+ using the DOSBox emulator. And it works perfectly. But no, I can't work a so-called reworked
+ windows version so that's why i eventually had to switch over to um
+ shoot a different emulator i'm sorry a different emulator emulator yeah
+ um i'm sorry for some reason i block at names
+ okay you may laugh here i'll let you get away with it this time next time though
+ So, David, let me ask you, how did you, you said you took a class in Pascal.
+ Was that your introduction to Pascal?
+ Is that when you started using the high soft Pascal?
+ Yeah, that's when I started using high soft Pascal.
+ Actually, I got the high soft Pascal before I took the course.
+ But my knowledge of Pascal was between zero and zilch, and in order to use the program properly, I did take the Pascal course, though what they taught at that time was the ISO Pascal and the high soft Pascal in some ways was just different enough that it did cause a few problems.
+ program uh programming problems that i had to learn to work around uh anyway um my very very
+ very very first program in uh using the ts1000 was a library cataloging program which i typed in from
+ are you laughing at me no i'm just laughing i'm laughing at the concept of a library cataloging
+ program in 16k i mean you know you've got the program and then you've got you know what you
+ catalog four books well the great thing about that though is that you can the the zx81 or the timex
+ 1000 is not much bigger than an index card which can fit right into the card catalog right you know
+ you just put it right in the box along you just put the computer in the drawer it's strange that
+ you should mention that because that's how that's one of the things that i i did do but i very
+ shortly got um the 64k ram pack so i was able to uh make uh more i could make uh
+ bigger files uh but yeah it was still yeah it was still skeletal uh skeletal cataloging
+ compared to what can be done nowadays with modern uh library cataloging programs which uh
+ can which you in which you can add practically everything but the kitchen sink
+ so i have a couple of questions about the um the program that was used for the uh
+ i guess you said for the ledger and maybe the for the business was that used past the 80s or
+ like when you said she closed down her business eventually um the cafe but was that when was that
+ uh that was uh the year 2000 exactly if i remember correctly so she was using the 2068 and all the
+ but using an emulator of the 2068 all the way to the year 2000
+ to run software that was written in the 1980s.
+ Am I getting this straight?
+ Yes.
+ Wow, okay.
+ And was it saving to like an emulated tape?
+ No, she was saving to, she had a, okay, what are you asking?
+ So she's running in the emulator.
+ Was the emulator talking to an emulated disk system,
+ interface one or was it uh well if you it had a interface one excuse me
+ sorry let me get my breath here the emulator could uh produce uh
+ type top files dot tap yep and that's where she saved most of the stuff but we were also looking
+ uh into using the mdr files because it could emulate uh interface one and the interface one
+ allowed us to use uh emulated mdr files that's microdrive files and in some ways um
+ In some ways, it speeded up things because the microdrive save would overwrite anything with the same name.
+ So she didn't have to constantly hunt for the old program and delete it or try and remember what the latest unique name was that she gave to the files.
+ So, yeah, go ahead.
+ Did she have an accountant that she worked with?
+ Like, did she know that at the end of the year, go get her taxes done for the business, as it were?
+ I don't know.
+ Okay.
+ Because I can just imagine the accountant, you know, showing up, her showing up with this God knows what.
+ The accountant's like, what on earth are you thinking?
+ Well, she was actually a pretty good, pretty clever lady, or she is a pretty clever lady still.
+ And she probably did the whole shebang, even down to writing, doing her taxes.
+ Yeah, that's hilarious.
+ But you have to remember that the Canadian tax system, from all I hear, is a lot simpler than the American tax system or the British tax system.
+ So maybe it wasn't that much of a deal.
+ From what I understand, the tax system in the States and in the UK is one of these ones that has everybody running around in a circle screaming and pulling out their hair.
+ Fair assessment.
+ Yeah.
+ Yeah.
+ I mean, look at how many of us are missing hair.
+ But anyway, yeah, like Adam, was it?
+ Sorry, I lost track of who was speaking.
+ I was interested in fonts. I was interested in fonts and fonts of creation, mostly because I was heavily into foreign languages.
+ I even went through several foreign language magazines and found the German version of Task Force 2, which are allowed to write German with the umlaute characters and the double S.
+ I didn't even know such thing existed.
+ Well, I wonder, I mean, I guess that means the spectrum was popular there.
+ don't i mean it's almost popular everywhere really i mean it seems like it's so inexpensive
+ so i guess why not in germany yeah it was surely popular in europe yeah because i mean
+ so germany being part of europe i'm sure that had quite a following there well it would have
+ been half of germany at that time well yeah west would have been only west germany right
+ certainly east germany had they had their own you know they may have may have gotten uh you know
+ access to some of the the soviet bloc clones you know hundreds of them it seems like now that i've
+ learned a little bit but um i eventually uh learned how to make a font designer program
+ well not exactly full it wasn't a full-fledged thing uh a font loader program
+ so I could load fonts different types of fonts into my uh into my uh pascal programs the only
+ thing is that the font program only worked when you were using pascal in what was called 31
+ one-character mode.
+ If you tried it in the 51-character mode,
+ it wouldn't work for some reason.
+ But the next thing--
+ --characters across the screen, like 51 columns.
+ Yeah.
+ Yeah, OK.
+ But the nice thing about Pascal is you could--
+ in your Pascal definitions, I don't know how many people here
+ have worked with Pascal before.
+ okay okay you could define you could define a character array of so many bytes i think it was
+ something like 720 something or other bytes that you required for the full for the full font
+ and
+ you could actually
+ you could actually do this
+ multiple times so
+ you were able to load
+ fonts
+ multiple fonts but switch
+ between them simply by
+ pointing to a different place in memory right
+ yeah pointing to different places of memory
+ And because these arrays were integral to the whole program, they didn't get accidentally written over that.
+ That's a good point, because then you would know where in memory the array was.
+ Yes, because in high soft Pascal, they had a keyword which was specifically used to locate the beginning of any array.
+ yeah okay very cool it was called adder yes so uh yeah and then they had a a command called a doke
+ which was uh like a double poke yep 16 16 bit poke yeah that'd be handy poke yeah it had a 16
+ that poke so it was very it um it was very easy to get to the um the front of the beginning of
+ of an array and then you just poked into those bytes of memory that show the location
+ of the font or it was doke or whatever the address was the the start address of the array minus
+ 256 and that was it um there's that 256 number again yes exactly so yeah you had to do it i don't
+ know but you had to do the minus 256. it it would be for the same reason yeah because it's setting
+ it's setting that same system variable that expects it to be 256 lower but uh it worked
+ perfectly you know it worked perfectly very cool very cool so there you have it running a business
+ on the on the the 1000 and then the 2068 i mean under emulation as well you know if you have a
+ DOS machine, I would figure it would probably be time to start running DOS programs like
+ not be using that emulator. But hey, you know, if that's the best way to go.
+ Throughout history, there's been a lot of systems like that. I want to say that the I think the air
+ traffic control system went through a few uh iterations of emulation of older the older hardware
+ to run the software on that is not something you'd want to mess up is it at all well this is exactly
+ it i mean if you've got a program that's been developed and you've been using it for 10 20 odd
+ years without any problems why do you want to have to go through the whole thing and probably
+ pay a developer to redo the whole thing um uh so you could use an up uh the updated uh operating
+ system when you could use an emulator and still run your your program and for a while you know
+ I mean, like Microsoft was changing DOS and or Windows every two years or so,
+ which usually meant that the programs on the previous DOS were no longer working on the upgraded DOS.
+ And I mean, it's exactly that, that it's the redoing of it and the verification of it.
+ So there are quite a few scientific codes.
+ People are still amazed.
+ It's like, wait a minute, what do you mean it's still in Fortran?
+ It's like, well, the thing is, it was validated to be correct.
+ And so unless you're going to pay not only to convert the code, but also pay to have it revalidated, then it's staying the way it is.
+ Yeah. And when you consider, too, not that long ago, when COVID first hit, look at the rush there was for COBOL programmers, because the current version of the program they had, which did run under COBOL, was not designed to handle the influx of applications that were coming in.
+ And, you know, the programs that they were using were catching fire and leaking radiation and blowing up hither and all over the place.
+ Yeah, there are also an embedded systems.
+ I think there were quite a few early software systems embedded on like some fighter jets that, you know, it just kept working.
+ so you you kept maintaining that and i mean it wasn't that many years ago there was like some
+ um you know rfp that said hey we need some people who know some cdc
+ 6600 assembly language or something like this we're like wait what you got something running
+ pdp 11 pdp 11 assembly
+ yeah it was old yeah that nasa runs into that quite a bit with their spacecraft that are like
+ out in the outer planets and they need to change their program they need to find people who can
+ still program for like the 1802 and just weird processors that no one's used for 50 years
+ yeah yeah i just as a matter of fact i just read a little bit of a snippet in an article
+ in one of the many you know sinclair newsletters about the nasa needing to reprogram
+ the voyager 2 was it uh and they pushed out new code to it back in the 80s
+ and you know was possible because it only had 64k of ram and um you know if they if they'd had
+ three megs of ram it would have been or you know three megs of memory space it would have been
+ possible because 64k luxury you know i'm gonna tim tim i have a question for you uh just about
+ spacecraft didn't you say you were into amateur astronomy yeah yeah okay so um in your opinion
+ is the voyager uh two is it two or one is it has it left the solar system yet because there's like
+ a controversy like where's the end of the solar system i know we're getting off subject here but
+ i like to do that um i'll leave that to the experts because i really don't know because in
+ opinion yes it's gone it's gone but they're like well wherever gravity is still in effect and it's
+ still our solar system i'm like well then where it's never going to end you know yeah in that
+ regard yeah there's no boundary but uh you know it's pluto a planet right hey no it's not speaking
+ of tim and astronomy tim scanned in was it eric burgess's book no it was uh it was his father and
+ son it was eric and give me one second he scanned in um this uh astronomy there we go yeah eric and
+ howard and it's it's uh i uploaded it to archive it's on the website now so if you you know if you
+ want it looks to be a more updated version than uh the one i had because uh the the one i had was
+ only burgess i believe yeah that was celestial basic originally written for the exity sorcerer
+ then he converted it for i want to say the apple too uh but it isn't updated and i do have a number
+ of of the programs in the book already typed in um so i think there's one or two that won't work
+ now because they had a limit of somewhere in the 90s says this program worked from this date to
+ that date and that was in the 90s so i do have a number of them typed in those would be for what
+ tracking like positions of planets or what oh it's for everything so rise easter yep setting julian
+ date uh rising uh times of the moon right right ascension declination of moon eclipses faces of
+ moon um well if it doesn't do astrology charts i don't want it forget it forget it
+ there's also a variety of things there were also interesting is that a lot of the astrology stuff
+ is still useful for astronomy because they use the same algorithm so they need to know when a
+ particular planet is in a certain position that's all astronomy just they use it for different
+ things so but the procedures and how it works is all basic astronomy but there are also uh at least
+ two other uh books uh written in uh written for the um spectrum yeah uh which deal with astronomy
+ and then there was a one commercially available one i think it was called astronomy two or something
+ like that and then there was a french language book this is one for the spectrum there we go
+ okay oh and you're originally talking about that one yeah celestial basic okay
+ yeah and there was one written entirely in french by a fellow named serraine
+ uh which was designed for the uh for the spectrum uh the only thing
+ that was a bit confusing is uh he was living in the southern hemisphere so all his programs were
+ designed for people living in the
+ southern hemisphere. So you had
+ to do some additional calculation
+ to make it work for
+ the northern. I think
+ actually just look at the program upside down
+ and it's great.
+ Turn your head upside down.
+ Yeah, yeah, yeah, yeah.
+ Turn the monitor upside down.
+ Isn't it you reverse
+ the polarity of the neutron flow?
+ If only Tim Horner were here, he could
+ tell us.
+ Don't cross the streams, though.
+ anyway um i think i think i've got soft copy of another one so i bought the hard copy of the
+ astronomers software handbook but i think i've got a soft copy of another one so while tim's looking
+ uh jeff uh z i believe it's oh no k i think his last name is sort of the k um sent me a message
+ a couple weeks ago saying that he had a copy of beepers which is a uh coil bound
+ hardware project book for the 1000 and uh 1500 and so he sent that to me to scan in
+ and that'll be up in a couple weeks is this the programs that tell music or
+ no this is this is uh hardware uh interfacing oh so if you want to for instance put a shift
+ lock on your keyboard that's in here this is for the 1500 although the shift lock would work
+ uh for both um there's an it is an analog to digital converter which is a useful thing
+ you know the light pen won't work anymore because uh the way led lcd screens work versus tvs
+ i mean it'll work it would work for me because i still use the crt so okay you're right it will
+ work for you um there's an unbeatable burglar alarm i i suspect that you know someone might take
+ take uh issue with the unbeatableness of the burglar alarm although it would be kind of
+ embarrassing in 2022 to like go to jail and they're like what kind of a burger alarm do you
+ have you find out you know it's running on a timex machine you're like crap right a 1000 or less
+ so actually adam there is a here's a beeper okay yeah and it uses a looks like it uses a timer to
+ generate the a timer chip that is to generate the the sound but how does it and it's just a single
+ a single bit out port so my suspicion is that literally it just makes a beep sound
+ yep yep it just makes a beep sound based on so you can't even control its length
+ you can control how long
+ you can control within
+ basic how long
+ okay well isn't that all
+ the spectrum does I mean it's just a beep sound
+ no no the spectrum has
+ pitch and
+ length
+ oh okay
+ people wrote tunes
+ some of them are amazing
+ of the spectrum and you know figured out
+ how to do
+ uh more than one note you know right sort of simulated sort of yes exactly yeah yeah it sounds
+ real to me though so whatever if it sounds real it is real i think a lot of machine
+ frogger that used a lot of that did it yeah i believe it had an ongoing melody
+ playing in the background and that used the uh the spectrum sound chip and that's one reason
+ a reason too that even in canada mostly um most of the programs available were designed
+ uh for the uh spectrum and of course because of the difference between the ts 2068 configuration
+ in a spectrum configuration especially anything that relied heavily on machine code just wouldn't
+ work yep yep yeah so how exciting getting getting back to brian's question i'm gonna ask rick b
+ i know rick's on a rick's on a not great connection so he might not be able to get
+ get on video again but rick are you there can you can you tell us brian repeat your question
+ um what was my question it was well how well one was how did you use your computer back in
+ your timex to clear back in the day yeah um you know programs play games
+ and how do you use it now
+ it looks like rick rick uh can you hear us are you you're muted for one thing
+ let's see if i can get him to unmute
+ well while we wait for rick how about willie because i know willie was very busy because i've
+ read about willie i'm like can you guys hear me yeah willie willie there's going to be an
+ information dump to the to the email list when i finally get through all these articles
+ yeah i mean back in the day i use my pretty much like i am right now just learning and playing with
+ it and you know redoing programs and most of the stuff i do is in basic i've always wanted to learn
+ the assembly stuff and it seems like every time i take two steps forward i take four steps backwards
+ so i'm still playing with that but uh ain't making much progress just having fun i don't
+ know dealing with the stuff we have now and um so yeah i mean i you know i did run a bbs back
+ in the day and that was probably the biggest thing i would say i did with that with my 2068
+ i did do some word processing not a whole lot because i helped with some of the newsletter
+ stuff occasionally um i had several profile databases that i used but it was mostly my
+ record collection and things like that so um which i wished i had those now quite frankly
+ and i can't find those those the records or the databases the database i got the records
+ but i can't find the database dang i'd hate to have to recreate this thing so anyway uh but that
+ that's i mean i just enjoy playing around with that thing so i mean i i'm doing it all the time
+ and uh i found uh somebody i think it was neil sent me a utility the other day um i don't even
+ know actually i think his name's in the utility but it renumbers basic and takes a very uh gives
+ you a little variable list uh a couple other little things it does uh it'll compress your
+ basic programs and that is really cool because i'm going through a lot of my old stuff
+ and renumbering it make it look like if i didn't do what i was doing
+ really um i what do you mean when it would compress your basic program what do you mean by
+ that so you you go in and you renumber your your basic program and then it's got an option when you
+ go through after you renumber and you compress it so it goes in and it takes all of the go-to
+ statements and puts a go-to vowel with that number so you're saving a couple bytes every you know
+ every time it does that well if you got a lot of go-tos and jumps and things like that you can save
+ quite a bit of space uh you know by doing that so i play around with a little bit just to see how it
+ does or or what it came up with so it's kind of neat uh but i can't remember yeah i'm pretty sure
+ neil sent me that he has a whole bunch of uh utilities and stuff he inherited so huh was it
+ perhaps called time machine no i've got time machine but i don't have the directions so i don't
+ really know how to use that yet i'm still i've still got to get download some directions on that
+ and figure out what all it will do but now what is time machine i mean other than something you
+ used to go back on a front in time yes yes exactly no it's a it's a compiler for and it's the there's
+ the english version it's also i can remember so time machine by novelle soft was a port to the
+ 268 of the spectrum version i'm trying to say i want to say it was high soft basic uh and you can
+ find the uh the user guide for high soft basic pretty sure that's it i'll go do a little looking
+ in a minute and confirmed that so it was a port um so the high soft basic should work i've had
+ time machine for the 26th date to work the version of online doesn't seem doesn't seem to work but we
+ do have the directions for it i think the version that i've got is a spectrum version but i could be
+ wrong if i remember correctly though that one of the problems with uh time machine and also with
+ the high soft c if it was integer math only yeah that's what i heard maybe yeah so anyway i mean
+ it's pretty much what i do i mean it's uh i kind of want to say for it's just a big toy for me but
+ at the same token i uh i like trying to do something practical with it that's why i did
+ the alarm thing and the relay thing because i just thought it was neat i got tons of that stuff
+ that i could do with other devices of course and things but i wanted to physically do it with the
+ 2068 so that's why i you know kind of got into those two projects um willie what did you did
+ you have multiple 2068s when you were running the bulletin board system yeah i had like uh i had
+ three or four 2068s back then okay and uh yeah we had one dedicated solely for the for the bulletin
+ board i mean it ran 24 7 and um we had a 2068 and a 2040 printer hooked up to all that with one of
+ the radio or one of the uh timex modems uh 20 what is that 2048 or something yeah yeah yeah i had one
+ of those on there and it just kind of sat in the corner and did its thing and i just go to went over
+ and update it every once in a while,
+ change the messages on it
+ to reflect whatever the meeting times
+ and things like that were.
+ It was a lot of fun.
+ I really enjoyed that.
+ I have a question about that bulletin board.
+ I'm guessing you had,
+ could people like,
+ I mean, was it hooked up to a disk drive?
+ For one thing, I guess it had it then, right?
+ It was hooked up to a floppy drive, yes.
+ Okay, so could people upload files
+ and download something?
+ No, we never really got to the file stage.
+ They just did more like email, basically, is what we did.
+ But, yeah, we never crossed the bridge over to the file stage.
+ We had talked about it and that kind of stuff.
+ We probably, you know, the interesting part about that, and, of course, I'm going way back thinking.
+ There was probably, I had that thing running for probably two and a half, almost three years.
+ And I want to say we only had about 60 to 65 people that actually used it on a semi-regular basis.
+ That's a lot of people, actually.
+ I mean, you said only, but that seems like a lot.
+ Well, I didn't think it was that many at the time.
+ Maybe it was.
+ I don't know.
+ I mean, of course, back then there was a BBS on every corner.
+ But I got a lot.
+ Yeah, I got a ton of, you know, like one hits, people just checking things out or whatever.
+ things like that I can't tell you how many of those we had but uh as far as actual one I want
+ to say Sinclair Time ZX81 people the most I can remember our count was 60 65 is somewhere around
+ there but it was still enough to get me interested I was it was a lot of fun so you just and you just
+ had the one modem right so only one person could call in at a time yeah yeah you only had one line
+ yeah exactly yeah and this is the bulletin board that you and paul wrote correct yeah yeah wow
+ it was neat though i mean we had a lot of fun with it and then uh there was a couple more there's a
+ couple more i think tiny board yes actually tiny board really speared the ideal um i can't remember
+ the guy that wrote tiny board but he sent it was like a husband-wife couple or something yeah yeah
+ yeah yeah so they they actually sent us a cup we tried it but it kept um tiny board kept crashing
+ right i just i had a lot of problems keeping it up i mean it literally was crashing quite a bit i
+ mean if you called in with the wrong parity bid or something like that the system couldn't handle
+ it but it would lock the system up so that's when we started writing our own we we took some of the
+ ideals it was in tiny board and after we got ours wrote we sent him a copy of it i don't know which
+ one he ended up using in the end but uh and then of course we tweaked ours um because i used john
+ oliger stuff a lot i mean to this day i love the john oliger system and so we tweaked it to use
+ that so that we had more memory for messages and things like that we were able to dump them onto the
+ disk and load them up and they were so fast you know people behind the scenes didn't even know
+ it was happening so it really extended the message base from you know 100 messages to
+ well over a thousand so you know who else on today's zoom meeting ran a bulletin board
+ or at least was the system sysop for a bulletin board was david ah cool i saw i've learned that
+ by reading again the skajillion newsletters i think it was called sir clive's um
+ shoot david david what was your bulletin board system called
+ wonder if his wonder if his telephone stole his microphone um
+ david what was your bulletin board system called i'm sorry the bulletin board system that you you
+ ran briefly? I'm sorry, forgive me. I'm not quite hearing you. Oh, okay. Do you remember that you
+ ran a bulletin board system when you were involved? Oh, yeah, yeah, yeah. The bulletin board. Yeah,
+ that was something that Michael Dove and I worked together on. It was called saying.
+ Sir Clive something. Sir Clive's Castle. Castle. Yes, that's right.
+ yeah cool uh yeah um somebody was asking about astronomy programs oh look at that
+ and the programs are very uh very uh detailed and so are the expert exclamation explanations
+ and there are some of them that actually use the graphic function oh cool so uh that is interesting
+ and then this is uh this guy here wow wow there was a lot of interest in uh astronomy astronomy
+ and the using your sinclair to solve for uh the position of jupiter as it were uh astronomy on
+ the zx spectrum and spectrum plus yeah ralph was real big into that stuff back in the day he did
+ some stuff like that with his 2068 hey dave who's the author of both those books please
+ okay uh astronomy uh this one here yep is uh by a fellow named lucian strebler
+ s-t-r-e-b-l-e-r
+ maybe you can put their names in the chat
+ that might make it a little easier
+ yeah that'd be nice
+ for both of those please
+ yeah
+ I'm not quite sure if I know how to use it
+ click on chat and start typing away
+ okay
+ yeah
+ thanks
+ i'm just looking him up on google too what was it yeah what was the second the first one
+ it was guy something
+ did did you get it tim i got the first one in chat okay well i'm not entirely positive that
+ I spelled it right because Google's not turning up. Of course, you know, I'm searching the English
+ Google. Right. Let's try a strong change. Let's see. David, can you spell Lucius's last name again?
+ Just a minute.
+ You should.
+ I'm almost.
+ To fill up some dead time here.
+ Is anyone using their 2068 to connect via chat?
+ Lucian.
+ Okay.
+ I've used the QL for chat.
+ Oh, have you?
+ I like IRC.
+ Yeah.
+ So I wrote a proof-of-concept IRC chat program a while back,
+ and then Dilwin Jones of Wales picked it up and really made it –
+ so basically it was like – I wrote something that's like, I don't know, 7K.
+ This one was like 50K or something.
+ It was size.
+ So he basically allowed chat to do the full spectrum of the commands,
+ whereas mine just did barely anything just to get in.
+ Oh, wow.
+ and how how long ago was that tim because irc is like i mean i feel like oh i'm saying the last
+ probably the last i think i did a prior pandemic but i'm not too sure it might have been after the
+ pandemic oh um it was called uh ql irc uh again my something was just a proof of concept have fun
+ with it and then dillman goes oh this is neat and he really expanded it uh the last he never
+ officially finished it but if you go
+ onto the QL forums
+ I think 1.98
+ was the last version
+ of IRC
+ it's again it's QL IRC
+ all one word QL capitalized
+ okay
+ written in super basic not C or anything
+ just some kind of super basic
+ and it worked
+ pretty good it can't be plain
+ if it's got the word super in it you can't call it
+ plain basic
+ super plain basic
+ wow yeah i can i can yeah i would use it occasionally it worked i would test it uh
+ the nice thing was my evening was basically in the middle of the night for the uk guys so i get
+ on chat and do things and they never hey what's this going on they're like they only get it later
+ the fact that i was actually doing something aha someone found it yeah 1.998 it says
+ okay that's no that's probably that's probably from dillwyn because he was running qpc
+ yeah yeah that's they found that um where did i find that you probably on his website
+ yeah it's sinclair blase i haven't done i know there is for the zx71 zx foxy it's a web browser
+ for the zx anyone oh not a web browser no no something like that no i don't even think you
+ could run something like links on the on there like so it requires it requires zx band and i
+ think it runs of course in emulator for hardware i think it runs zx band and there's an extra
+ option zx band to do ethernet so oh well i think it's zx foxy okay let's see i used to use a
+ program called z term quite uh quite a lot uh however to run the program you required the
+ z term os64 chip
+ um are you thinking of
+ are you thinking of it was spec term 60 no the spectrum 64 was software
+ but there was a terminal emulator that ran using the zebra uh and it was called z-term
+ in fact i sent you uh i sent you a copy of the manual which i retyped because the manual itself
+ was written written in me's type if i can call it that i mean one of these things where you
+ almost have to use a microscope to read it yeah so i i retyped the whole thing so it could be
+ read with people by people with normal eyesight and yeah i did send it to you dave
+ yeah i'm just getting to it right now uh oh yeah z term 64 that's right
+ yep and why don't i have the manual length well i've been prompted
+ who's running that site that's what i want to know right what kind of half-assery is this
+ um so and and as it turns out there was uh
+ curt a guy named kurt casby also wrote a bulletin board system passport yep and um larry kenny's
+ max com terminal program was also a bulletin board program from what i understand in a different mode
+ one of the things i had a problem with um and i've never run any terminal software on my
+ timex machines or anything but um i used to like use an amiga back in the in the 90s and even in
+ the early 2000s and when you get on the bulletin boards with that unless you had a terminal emulator
+ that supported an ansi um i mean things look like crap so uh how did it work if uh you were on a
+ timex machine did you have to stick mostly to like bbs's that were timex only or what was
+ how did that work well i mean in the 80s it was you know we were running ascii so it was anyone
+ smaller restricted character set it was just text and you know all that antsy stuff came in in the
+ very well antsy sure but i mean like i mean i'm referring to like all the other uh like uh commodore
+ um and atari had you know there was a tasky and uh petsky and all that the trsad not trsad the
+ time we had a lot of commodore people and even some atari people and stuff like that that were
+ getting on our website all the time it all it was just ascii you just had to have the right parity
+ bit and all that and it it works fine because it just it's the same ascii on in the machine so
+ we had a lot of different kinds of machines that got into us and asking questions of what's a timex
+ well one of the applications i made using pascal too was i very quickly learned how to
+ make lookup tables and i would go onto these bulletin boards especially when i was looking
+ for information i used to uh uh let's see capture capture the text uh buffer the text i'm not sure
+ what the term is anymore but yeah uh then when you try to look at it it looks like it looks like
+ craps so but uh what i did was i developed a number of lookup programs that would just go
+ through everything bite by bite and kind of look up well uh you know i mean pet ski uh 632 is
+ actually ascii something or other you know i mean it just went through the whole text like that
+ and it did a good job of uh cleaning up everything so you had readable text uh a lot of times i just
+ skip the graphics unless it was done in 7-bit ASCII. And the other thing that was
+ complicating things was that different bulletin boards used to use different symbols or
+ codes for end of lines. So some of them were using L feed line returns, some were using only
+ line feeds and we're only using carry-through trade and then you got these odd bulls and
+ boards i think it was ibm operated i where every every line was terminated with a double knot
+ or a double null
+ so did did we answer your question adam i never have a question that needs answering
+ don't pay attention to me what you talked about i think all the i think all all those other than
+ the zx81 1000 had a common seven bit ascii yeah the special characters are all in the high
+ the high numbers if if uh ryan if you don't mind i'd like to be more specific and maybe ask a
+ general question when was the when did people here um who were using their timex systems or
+ sinclair systems in the in the 80s when did you finally pack it out and upgrade to another system
+ i mean what's the general was it the mid 80s late 80s like right away after timex pulled out
+ willie's willie's you know zooming in through 2068 yeah i mean i i did it was quite it was
+ actually quite a while i i messed with mine for i mean shoot i don't know maybe 10 years or so
+ uh and then there was a period of time here that i had everything put in boxes and put in the garage
+ and uh i just simply didn't have any free time more or less to do anything and i it went on
+ it probably said in the garage i mean i'm guessing a good 18 20 years and then one day i'm online i
+ mean actually uh it's dave's website what brought me back i'll be honest with you i found his by
+ accident i found his his website and i started going through it and of course you know then i
+ started getting all all fuzzy and warm about my 2068 again went out unpacked all this stuff got
+ the cobwebs out of it and to to my surprise everything still worked just as what did when
+ i put it away and uh i was just totally shocked that that as old as it i mean even on the back
+ here and you know you guys are kidding me the other day about i'm running so much stuff on the
+ original power supply and all that actually i actually felt bad and i went and ordered me some
+ new regulators so i figured well maybe they're right i better i better upgrade my machine a
+ little bit that's pure pressure you know that's called pure i know i know man i just i felt it
+ they got me so yeah i ordered me some regulators i'll be changing those here for too long but
+ that's really for me that's what happened i mean i just but i'll be honest with you i'm just
+ reliving my youth i had i'm back in the day i didn't have a lot of money to throw on these
+ things i mean it took you know i'd gotten married young we you know buying houses all this kind of
+ thing and i didn't have money to play around with this stuff that much even though it really wasn't
+ that expensive to me at the time it was it felt like it was very expensive and you know now i look
+ when i yeah things have went up a little bit on them but unless you've got some real crazy stuff
+ out there that you do see somebody thinking that they're you know made out of pure gold but uh
+ i can now get a lot of the little pieces and stuff that i wanted back then
+ and uh just just play around and have fun and that's pretty much what i'm doing i'm reliving
+ what did you pick up you said you there was stuff you wanted uh so what have you picked up recently
+ i mean you know i've got you know parallel printers which i had one back then it just
+ wasn't a very good one but what kind of printer did you say parallel centronics dot matrix yeah
+ sure um i've got a couple of those now and i've you know a slew of floppy drives that i couldn't
+ afford all that stuff back then i had a few that you know i just kind of bounced before
+ between machines and now i got them waiting everywhere i got at least two sets for each
+ machine so in case something happens but uh and just pretty much anything i want for it i just get
+ it so willie do you have that any of those syntronics interface to one of your 2068s
+ yeah i well i use the oliger the oliger okay yeah i use the oliger because he's got all the
+ print drivers stuff built into the oliger in the wrong interface yeah so i don't have to load
+ anything into memory it's all already there i just go in and set up my parameters and all that
+ and away it goes so yeah i actually built three of those uh over over this past i don't know six
+ months or so so um but yeah that's that's just kind of what i cut my teeth off when you you think
+ of easy way to get your programs in and out to me was the the JLO with the three and a half inch
+ disc and I can't remember the day I finally graduated from the five and a quarters those
+ things were just such a pain I mean they worked and they did what you wanted them to do but
+ you know the three and a half are so much easier and put so so much more on one and
+ it was just it's just a totally cool thing so i need a drink to those days uh
+ uh i don't know i i'm really hoping somebody comes out i was reading the thing you downloaded
+ or you just bought adam for the the speaker we had but yeah i was reading about that i got this
+ about one of those for the 2068 that would be cool so you know i you know honestly i haven't
+ even taken out of the bag so i will do a live on opening i got it yesterday afternoon and i didn't
+ i just took open the box and let's see but i mean to do you know i've got all that stuff for the
+ spectrum i don't know it's got a little thing on here and then i've got i got three adapters
+ i got one for the let's see the atari 8-bit thank you um the odyssey 2 and which i don't
+ have an odyssey 2 but a local friend of mine does and for the of course the best system ever made
+ the valley so the what now valley yeah so yeah i was reading about all that and all the different
+ machines that it covered and all i thought wow this is pretty slick and yeah i'm hoping they
+ that she does have time to develop one for the native 2068 then i might jump on the bandwagon
+ but uh so far i haven't found anything other than you know something like the divvix that they have
+ of the spectrum which is awesome by the way it does work great but I like using my 2068 in native
+ mode I just always have I don't know why I guess I'm just being hard-headed but I just that's what
+ I want I want that same feature for my native 2068 then I might get away from the JLO a little bit
+ I know that Evie was Evie was developed while she got the 2068 right she showed it to us on the
+ on the last meeting so i think she's probably getting around to that sooner or later and you
+ got yours quick adam because i know i ordered mine like back in april and i just got it you
+ know a couple of weeks ago well now you know who she likes better so well i guess
+ if i may ask a slightly oh mine's red okay if i may ask a slightly off topics question does
+ anybody know of a usb uh five and a quarter external drive i've seen the three and a half
+ inch drive but i've never seen a five and a quarter no now they make five and a quarter
+ through uh usb yeah too old no i've never seen it right i was just hoping yeah right now
+ i wonder if you crack open a three and a half inch the usb three and a half inch drive
+ if the interface in it might fit on a five and a quarter.
+ You probably need external power.
+ Yeah, the software probably wouldn't work either.
+ So, yeah, I mean, you need at least five.
+ Yeah, there's probably somebody out there that's done that, I would imagine.
+ Because I know that the cables I used on my QL for five and a quarter
+ also worked on three and a half.
+ I didn't have to make any new cables.
+ They just worked.
+ But I did have external power on both three and a half and five and a quarter.
+ That's the way the GLO is. Everything's external power supply, but you can use the same cable.
+ Yeah.
+ And I know back in the day, too, I used to get a lot of the combo drives, right?
+ They were a five and a quarter inch size, right? A half height size, but they had the three and a half and the five and a quarter in that same.
+ And they just used one connector.
+ I saw those. I never actually used one, though.
+ Yeah, I used to use those all the time.
+ Yeah, there's a few of those on eBay I saw.
+ Yeah, I used to build IBMs back in the day, and it was just not only a space saver, but you could get both sizes in the one size.
+ Let me try ED drives.
+ Oh, is that the we sell obscure stuff, people?
+ What does that mean?
+ That's the internet.
+ I just say this because somebody, I think Tim probably posted this to the groups at one point about, you know,
+ somebody asked you know like where to get five and a quarter inch floppy disks or or something
+ and they i i feel like i feel like it was it was tim that um swenson that posted and you mean the
+ media yeah the media okay and then so what was the what was the url tim do you remember i don't
+ remember unless you're talking about weird stuff but that's been closed no no no it's not weird
+ stuff there's a there's a company that carries old media and old drives isn't that just ebay
+ yeah i mean like old stock like new old stock is that the kind of thing um i think so i think so
+ they do have a lot of media on on ebay oh yeah yeah i forget about anything but the only thing
+ i can't find is the little waffle drive i can't find those anywhere so so and and another thing
+ i read is there was a point at which they stopped making them it was like around 1989
+ and so both oh really both a and j got out and and you know the the way for drive people got out
+ because they couldn't get them anymore you know apparently yeah i mean i i have searched and
+ search and search and can't find those things
+ anyplace. Exetron and BASF
+ stopped making them.
+ Yeah, they weren't that common to begin with.
+ Yeah.
+ But the ED drives were
+ 2.88 megabyte
+ for IBM, but on
+ the QL, they formatted to 3.2
+ meg. So on the QL,
+ they're basically mini hard drives.
+ Yeah, you're talking extended density. Okay.
+ That's what you mean by ED.
+ That's why I've always called it ED.
+ I remember, I think
+ uh no actually when i got rid of my ql i was they still had ed drives on them
+ i think in the ivm world i think they called them uh uh uhd ultra high density i think okay
+ hd drives but 3.2 meg they were many hard drives for a ql yeah and they didn't click to death
+ they didn't do what click they didn't click to death like zip what do you mean
+ discs oh yes the discs had the click of death yeah never had to happen but yeah by the time
+ those came out those you know those 288 drives that was late in the floppy era you know they
+ really didn't sell a lot of those yeah i think only ibm manufactured those actually is that right
+ does anyone know not that it matters i guess i know i think probably did or really i'm sure that
+ tiac or whoever made the ibm might have been the one that actually bought them from tiac but they
+ i think you know there weren't that many companies out there but i i saw them that people always say
+ yeah they're ibm drives but they might have actually been made by tiac then resold by ibm
+ or somebody so wasn't there also something called a z drive at one time though i don't think it
+ he would have been able
+ to use it on
+ Sinclair
+ I remember
+ for external drives you could get like
+ PsyQuest made some
+ there was who made the Zip
+ was that also PsyQuest?
+ no
+ there's also the Benouli drives too
+ they were earlier
+ they were large drives
+ from Iomega
+ Zip and Jazz
+ when I was at SGI
+ i specialized in supporting anything on that was external to the unit so external tape drives hard
+ drives zip drives jazz drives a bunch of different tape formats they used on them
+ uh so i remember getting the whole you know they had the the eight millimeter mammoth or mammoth
+ you had all these different ibm ones and dst and dlt and yeah wasn't there also an external drive
+ but one time that actually used 10 inch uh floppies i i think well the first floppies were
+ eight inch yes then many many floppies were five and a quarter and then three micro were three inch
+ and three and a half yes and the eight inch floppies actually started to make a data back in
+ like 77 or whatever it was yeah i only so i used an eight inch floppy with xerox machines we had
+ some xerox machines in the pentagon and they used eight inch floppies uh i had a couple machines at
+ college that used five and a quarter hard sector so you had to buy specially designed hard sector
+ floppies to work with them actually eventually turned it to look like a toaster
+ say that again i i remember what one of the jobs i was working they had a disc stripe and i was
+ told it was a 10 inch uh disk drive and the whole affair looks somewhat like a toaster
+ that could have been a hard disk there were disk packs which were a plastic container with
+ multiple platters of hard drives for larger mainframe systems or uh mini computers uh
+ but i think age was the was the first floppy and it was i think i don't not aware of anything
+ bigger than that no i think you're right i wanted to bring up something that david uh sent to me
+ yesterday um he actually uh sent me an email in the morning uh because i begged him to that was
+ like send me something that you that has some basic programs that has video art in it and this
+ was like i think i made this request on thursday and he he managed to do it before before the uh
+ meeting today and i actually typed in a basic program which maybe i'll share i don't know
+ David, do you think it's worth sharing or?
+ Yeah, absolutely.
+ I've got it running if you want.
+ Oh, if you have it running, do it.
+ You're better at this than me.
+ Oh, yeah, yeah.
+ It's still running.
+ It's hard to tell because it's moving so slowly.
+ Yeah.
+ But yeah, let me just.
+ Hit share.
+ There we go.
+ And it's drawing out a circle from the right hand corner now.
+ But it starts out.
+ So it's random, but it's not until after it finishes drawing the screen.
+ It clears the screen, but in fact, it's going to get almost to the top in a minute.
+ And then it does this really strange effect, and that's when it looks cool.
+ And then it clears that, and then it continues to draw randomly again.
+ And then it does this weird effect where it looks cool.
+ So, you can't really kind of have to see a full screen, but it's only a few lines of
+ code, too, which is, there it goes.
+ This is the, oh, wow.
+ And now it's going to, on mine at least, it does, yeah, I think that looks cool.
+ Yeah. Ooh. Look at that. Okay, so that's the effect.
+ We saw the whole program now. It does it randomly, but it's,
+ I think it's what, let's see, one, two, three,
+ about 10 lines of code,
+ if you don't count the RAM statements.
+ Oh, that's cool.
+ Yeah.
+ Now, is this, I use the star X nine.
+ Is this special menu part of 10?
+ Yeah. The stuff on the right.
+ Yeah, it's 10. I have it turned on, but you can turn it off.
+ yeah i've never actually used that stuff i use 10 as well i just have problems with the author
+ the the author not wanting to write a manual i'm like well how much i understand how this works
+ it's it's it is challenging and i have i have managed to figure out how to do things like um
+ you know create a tap file and you know save and uh i should i should probably put all the things
+ that i've learned into some kind of yeah after um ryan demonstrated fuse i might go try fuse and
+ see how it works really nice fuse is really nice yeah this one's so and what i hate about this one
+ is you try and close it by the uh the you know the the closed window yeah it won't let you it
+ doesn't say exit he hasn't he hasn't implemented uh what's it command q or something like that
+ i don't know but it's kind of a pain so it is yes there's some there's some issues with it
+ so i just put on my to-do list to do fuse later today also with fuse there's a fuse utils
+ that come well i guess depends on how you get it you want to make sure you have the fuse utilities
+ um because i've been using um and there you've got list basic which takes a tap file and then
+ It gives you the basic in a text file.
+ I think I've got the Utils store installed on my netbook.
+ I had it on my laptop, but I didn't install it when I got my desktop.
+ So I need to install Fuse there and the Utils.
+ Last time I, every time I tried Fuse, it's like really tiny, like, you know, inch by inch on my screen.
+ Well, you do have to play with the settings and make sure you save them to.
+ And I know with the 2068, there's like, it has like a Timex TV mode that I like.
+ But like the spectrum one starts out by default, very small.
+ And you have to go in there and say 2X.
+ And you kind of want to make, I think I keep forgetting to save that setting.
+ And I haven't figured, I need to, I don't think there's a command line switch for windowed mode.
+ So I always had to start it and then go into the menu and say full screen to toggle it back to window mode.
+ And then you have to press escape to get your mouse cursor back for some reason.
+ And the other option for Linux would be running Warioevo under DOS, under DOSBox, but that's not that great.
+ I mean, decent application, but DOSBox has issues.
+ i want to ask jeff burrell his origin story because i don't recall off the top of my head
+ if if he's ever told us and certainly not when ryan was here jeffy there can you hear me yeah
+ tell us how you got into the into the sinclair world well i was um in the air force stationed
+ in the uk um in the in the early 80s and saw the uh zx81 advertised and bought it and was playing
+ around with it and it was mostly just to get computer literate because the last time i had
+ programmed anything was back in college when i was um at the university of minnesota we programmed
+ fortran for none of this fortran 77 garbage um on a on the cdc mainframe there but and that's from
+ 1904 right fortran 1904 because fortran 3 was 1903 but uh uh so at any rate i got i got fairly
+ proficient at basic and uh wrote a few programs for myself um one to emulate a tats modem that
+ as part of the satellite communication kit so and i kept that up got my 2068 when i went to off it
+ and was working at the AFSATCOM master control center by that time i'd learned enough basic
+ so that i could reprogram the ephemeris calculation program they were using for
+ satellites that officially didn't exist but the program was was written so it would step the
+ satellite through its orbit and find the apogee um by doing that and each satellite took oh it was
+ about an hour so essentially i just went through the the um uh went through the code and also
+ learned enough about orbital mechanics so that i could uh get the runtime down from i think it was
+ like an hour and a half to like five minutes to print out the ephemeris so
+ what was your fsc um it was 304 x 30476 so i was a satellite communications guy
+ i was a 4925 uh what was that here com computer okay what are you all talking about
+ i started out as we have a we have like a critical mass of foreign air force folks
+ on this group well remember uh uh tim ward tim ward and yeah and then when i there was a there
+ was another user group i was part of the os2 user group here in albuquerque and there was i think
+ it was a pretty his name military guy he was heading that up it was pretty common because
+ i guess you know they were exposed to computers in the military back earlier than a lot of the
+ people. IBM OS2? Okay. Yeah. Yeah. Oh my God. It brings back. Well, I got my computer away before
+ I went active. So Jeff, how did you get to the 2068 or did you? I did. And what happened is
+ that after I'd moved off it, I was working with a guy who had a 2068. He decided that he wanted
+ to move on to CPM. And since I'd already had a 1000, I'd decided to purchase this 2068 and
+ pretty much played around with it. I was transferred into a field training detachment
+ and became an instructor on the E4B satellite communication system. So I used my 2068
+ to write some software to help me develop lesson plans and things like that.
+ You're leaving out the part about war games, it seems like, on your 2068, but whatever.
+ I'll ignore it.
+ Well, no, he did mention, you know, the satellites that did not officially exist.
+ So I think the other place other than Offutt was the E-4B also sat at Wright-Patterson for a while when I was there.
+ Oh, I have memories about people that came from Wright-Patterson.
+ They're not good ones.
+ I was an airplane mechanic back before I trained into electronics, and they closed down the B-52 wing at Wright-Patterson, transferred a bunch of people over, and for three years, I had to hear about how they did things at Wright-Pat versus how we did things at Grand Forks.
+ all right yeah i was i got the right pat way after the b-52s left they had the uh a test wing there
+ and some c-21s and that was pretty much it c-21s wow uh yeah basically a few um corporate jets to
+ the for the big wigs to fly around so yeah z-21s wow what it's i don't know what are you talking
+ all right so so just so my first afsc in the air force was 000 0005 student pilot
+ didn't quite work out so i came up a 4925 comm computer officer so hence i like to look at planes
+ a lot hey here's a book recommendation for us old guys oh my gosh oh man oh wow one second
+ That looks good
+ You can't stump Tim
+ You can't stump Tim
+ Tim's got all the books
+ That's not Fortran
+ It has the
+ It looks like the old book
+ It's a history of
+ It's interesting
+ So actually how far back does it date?
+ Fortran dates back to the late 50s
+ Or early 60s or what?
+ 57
+ 57 wow wow yeah a guy a guy at work gave me some output of his code to uh work on
+ and the you know the the the sample output page i noticed at the top had a date 1976
+ when was this so when i was working on some stuff and so he had this code he worked on
+ back at rocket dine a long time ago when i was 10 or something okay a couple years back i met a
+ grad student uh in he was doing statistics or some numerical something like that uh in in data
+ sets and he had to write some sort of program as professor told me he had to write in fortran 77
+ not fortran 95 or whatever fortran 77 to kind of give him a feel for how it worked i guess
+ so good luck that's student abuse that was a that was a luxury compared to the before that though
+ you didn't have uh you didn't have like uh if then else you know this is only like three years
+ ago three or four years ago i met this grad student so oh man yes oh my god not set to luxury
+ yeah but hey uh good news fortran should work as a fortran 77 compiler there's lots of books out
+ there so wait so so tim i wanted to bring up something david sent to me yesterday um let's
+ see if i can't i printed out some stuff he sent oh my god yes yes how could we not um actually
+ now it's time to change my glasses oh my gosh all right you're getting old adam yeah well i'm
+ i'm gonna yeah i won't say the date but soon coming up i'll be 50 so let's see for me so uh
+ let's see in a newsletter called a ramp top uh the late fall 1994 issue on pages three and five
+ there's an article oh wait i might oh shoot i'm i'm looking at the wrong looking at the wrong one
+ jeez adam jeez get it together together ah here we go here we go glasses yeah it's the glasses
+ don't help with stupidity here all right so also in ram top uh from fall 95 on page six there's an
+ article called the dayton trip uh by james g uh deploy and um he's talking about a show that was
+ in dayton um and uh tim probably knows where i'm going with this i'm guessing yeah any bells tim
+ of course okay okay so we had there was a computer show there but we had hanvention
+ uh it was a a lot of the midwest sinclair folks would show up in from people from indianapolis
+ from from milwaukee from cleveland uh would come down a couple people from nashville area would
+ come down uh you're asking about the uh the picnics or the whatever yeah i want to i want
+ to just read a couple of sentences here um it's how he closes it out and then there's some pictures
+ including one of your daughter and wife apparently um uh so anyway uh it says there seemed to
+ to be less people than two years ago at the show,
+ that made it a bit less crowded.
+ Another high point, he says high point,
+ was the cookout at Tim Swenson's house.
+ And then he mentioned some people who are also there.
+ Maybe these people ring some bells.
+ Bob Swagger from SMUG showed up.
+ And even Gary Ganger was there for a little while.
+ - Gary Ganger's from Dayton.
+ - Yeah.
+ And then I guess he says you're gonna be moving away
+ after not too long after that to go somewhere else.
+ So I think we held that four different times.
+ um the story behind it was the year before i moved to dayton i went to dayton for the
+ computer show with manny quintero of virginia we jumped in a car together and i get there and we
+ sit down with all the other sinclair folks who are at a restaurant and but there's no chance to
+ mingle you see you got you know six people per table there's a bunch of other tables you want
+ to meet somebody else you really can't it's a restaurant so and there's no other place to meet
+ so i'm like okay i'm here now i don't want to do that i want to meet everybody so for minimal cost
+ i held a barbecue or cookout i rented chairs for like 20 bucks at mwr bought a neighbor's picnic
+ table uh we buy the burgers and buns gary ganger we go out and buy a k a 24 pack or case whatever
+ of low-end sodas and some ice and bring it to the house and um it was fairly inexpensive but
+ it got a chance for everyone to kind of meet and greet each other the doug laverne of nashville
+ or actually he was from not nashville what's the other one in oakridge he came up and actually
+ brought his um steel uh steel drum and was playing it you know the ones you hammer it
+ um so yeah it got to be rather rather popular it's kind of nice so something i was a little
+ unclear of in the article was like this was i guess it wasn't a national show but it was a
+ like a statewide show kind of like so hamvention so there's two events there was hamvention and
+ the dayton uh another one so dayton microcomputer association held a meeting a show and i wish when
+ it was but it really did draw a lot of people from the midwest sinclair folks it was like hey
+ they had no sinclair show but this big show happening in dayton it's got a lot of people
+ there uh not just sinclair folks it was a bunch of other computer stuff indoors outdoors um
+ thousands of people so like hey we'll just thousands of people or is that oh yeah yeah
+ it was a big event because it was more than sinclair oh yeah i remember going in so i had
+ an epson geneva which was a little laptop and i walked into this to go visit mr nycad
+ who told nothing but nycad batteries and i asked him you got an epson geneva battery he goes oh
+ yeah right here i'm like whoa yes you knew what the epson geneva was i don't even know what that
+ but that's probably off topic but it was a big show between the hamdension and the dma computer
+ show thousands of people there uh they filled the parking lot with uh you know flea market type
+ stuff inside was the bigger vendors yeah there was a lot of people there and so we just had also the
+ dayton microcomputer association had a computer museum gary ganger uh managed and i came along
+ i helped him a couple times to man the booth and everything and put a few other machines in mind
+ and then close by with the sinclair the sinclair folks kind of grouped together as far as their
+ booths go mostly it was um mechanical affinity and a few others but mostly mechanical affinity
+ and then people busy from out of town to come and you know buy stuff from them what does that mean
+ mechanical affinity i'm sorry that was the name of the company it was frank davis and paul home
+ groom paul was from indianapolis frank was from peru indiana uh frank and i know paul and i that
+ we went to the first second soon second rhode island show paul said hey i want to go i'll pick
+ you up so he drives indianapolis to dayton picks me up we drive all the way to rhode island his
+ concept was to drive straight through so he had a little ice box with stuff for making sandwiches
+ so we have to stop for food and then he just had it was a a bench seat in the back of his van so he
+ slept there while i was driving for like five or six hours he had a nice snap and we drove straight
+ from dayton londonapolis picking up dayton straight through rye island and did the exact
+ same thing on the way back what was worse for him though was we get to pennsylvania middle of
+ pennsylvania he calls his wife say hey this is where i'm at he goes yeah uh my mother just had
+ like a heart attack something like that and he's then she's in new jersey so he drives like a mad
+ man from pennsylvania to ohio draws me off drives indianapolis doesn't sleep and turns around and
+ drives all the way back to new jersey oh my god poor guy tim i i have those pictures do you mind
+ if i share them no go ahead i don't think i don't know if i've seen them or not all right and speaking
+ of paul so paul is in the upper right picture it says here paul holmgren sells a ql out of the back
+ of his station wagon at tim swenson's house that's so awesome and then below tim swenson's
+ wife watches her daughter react to all the sinclair enthusiasts at their house that's my oldest
+ what's the other photograph there well it says here the author of the 2068 emulator now is that
+ uh is that keith watson that guy with the last exactly he's not the author but keith
+ extended Z80, the emulator, to the 2068 and do other interesting things like talk to the
+ emulated interface one. Well, I have that article, the 2068 emulator article by Keith Watson. He
+ says that this Z80 emulator is written by, he just says the person's last name of Girton.
+ that's his first name Luther that's his first name Luther Luther okay okay something like that
+ but yeah because I mean I recognize Keith from the from the thing like hey your wife might
+ recognize herself in this picture yes I brought her over right and that's the girl is my daughter
+ Caitlin the oldest which who will go see later today oh is she okay oh they're there already
+ yeah they're there already we're going to bring a timex for her to see yeah well actually guys
+ she's already at the greek fest i'm gonna take off them all right okay hang out with us all
+ right gentlemen talk to you guys later so we're down to about 10 minutes left uh what do we have
+ for final business going on um anyone need to say something and then maybe we can catch up when we're
+ going to have the next meeting. Our next meeting is Labor Day, gentlemen. Yes. And, and so, you
+ know, you can bring your hot dogs, but you can't bring your barbecue. You know, if, if, if Labor
+ Day is a, you know, a challenge for you, well, okay. But we'll be here. We'll be here to talk
+ about the silliness that is our world let's see maybe jeff um we didn't we didn't get an update
+ from you do you have a quick update on your project or do you want to keep it until the next
+ meeting well just a quick update um i've got the code written i'm able to to hook into the uh 2068
+ rom load and save programs and load and save um code files things like that and now i'm i'm getting
+ to the point where i need to fish or cut bait on how the interface works because disk files are
+ a whole different animal than using uh tape for storing programs yeah and uh for instance the
+ issue is is like frogger it has three separate um sections of the tap file that have to be read in
+ And so I'm trying to figure out the best way and the most intuitive way that I can get the software to use things like that.
+ So I should, by the next meeting, I should have something more.
+ Very cool. Very cool.
+ Yeah, I know that that is an issue with those multiple programs in a single TAP file.
+ I think what they do for some of the other stuff is they make it so you have a Z80 snapshot.
+ And so it's a different format altogether.
+ So you can either convert it to, I think, a Z80 snapshot.
+ And I've used them both.
+ They both work on the one I have for the Spectrum that I use with the Twister board.
+ But you can also use tap files as well.
+ Do you know what I'm talking about, David?
+ Yeah.
+ Snapshots, yes.
+ Yeah, OK.
+ You looked a little confused there for a minute.
+ No, no, I was just thinking because I was just trying to think if, you know, what do you do?
+ So there's a tap to snap converter, I believe.
+ Yeah, I think there is, yeah.
+ And so that was what I was thinking is, well, what do you do if you have something that's not been converted?
+ You just use the converter.
+ Yeah.
+ That's what I like about the Oligar.
+ It's got, you can do an NMI save and it just dumps the whole computer into one file.
+ And then when you load it, it's just like you loaded it back.
+ I mean, it's some of these programs that you get on tape that are hard to crack.
+ They're mostly machine code anyway.
+ Like the easiest way for me to put them on a disc is just hit that N and I button, just save it, the state of the computer.
+ And it saves it all as one chunk.
+ And then when it loads, it loads it exactly the same way, just like you'd loaded it from the tape or whatever.
+ The machine's in the exact same state it was when it saved that code and everything else.
+ So it's kind of neat.
+ I think that that is essentially a snapshot.
+ I think what you're describing sounds just like a snapshot.
+ It is more or less.
+ I mean, I think it just words it a little differently.
+ But it's exactly the same thing, I think.
+ It just saves everything, the state of the machine.
+ I didn't realize you could do that on real hardware.
+ I thought that was just something they did under emulation.
+ No, there's a button, literally.
+ i got a button i just pushed the button and and hit numbers one through nine whatever number you
+ want to call it and then you have to go in and rename it of course but you called it what nmi
+ because that's non-maskable interrupt yeah exactly that's that's what he called it yeah
+ yeah so i must be using that line yep you hit that red button and then you just
+ you know hit it must have some code he must have some code that he wrote one file yeah so it's
+ pretty slick but he also he also allows you to break into that file if you want okay i can
+ actually hit that button and i can stop a machine code program and get in there and do whatever i
+ want sometimes oh like look at the hex data yeah some code crash some won't but it depends on how
+ it's written but i can actually get into programs that normally i wouldn't be able to get into
+ wow it seems pretty i didn't realize that uh something like that existed uh in that and that's
+ on the oliver disk system oliger john oliger yeah yeah he's got a lot of nice little utilities in
+ his code yeah i know when i do machine language uh they you could load code from another program
+ like into the assembler and you could run it through the assembler and step through it that
+ way too. I don't know if it was, I don't know if it was the time mix. Maybe I'm thinking,
+ cause I used to, you know, when I went to high school, I, I, they didn't have another computer
+ course for me. So they, they made a course for specifically for me called individualized studies.
+ And basically what I did is I went to class and I did whatever the teacher told me to do. And
+ basically what he wanted me to do was crack commercial software, just not, not necessarily
+ to resell it but you know you uh you learn a lot of machine language on the ibm that i was doing it
+ on the pc at the time but uh uh i know you had to you had to load code into the assembler and then
+ you'd step through it to see where you know what it was doing so you could circumvent the copy
+ protection this copy stuff that was not for the timex then you were doing it like i i want to say
+ that there was probably something that i used to do like that in in hot z as well because i know
+ hot z i think you could load code into and you could step it through so you could see what was
+ going on that's pretty interesting story yeah that was that was what i did in senior year in high
+ school at the crc what they well i think they used to call it the career enrichment center
+ um here i don't know what they call it now but uh but you know i went to electronics was my
+ sophomore year junior was some kind of computer course i can't remember what it was and then
+ senior year yeah they didn't have another so he's like if you want to come back man i'll i'll just
+ i'll i'll have you cracking stuff so was that the politically correct way of saying hacker
+ i guess so i guess so because it really uh you really learn how they you know they copy protected
+ stuff back then because i i remember one that sticks in my head is uh they would burn a hole
+ in the disc with a laser on a certain track right and that's that was the copy protection they would
+ try to write to that track they would read it back and if it read back they'd say hey man this
+ is a copy and it would tell you would kick it out but you just go in there and knock a couple of
+ things out right so it doesn't it doesn't jump to it doesn't jump if it finds it and then there
+ you go you've cracked it i'm just thinking of uh the easiest way to crack that was be put a
+ freaking uh laser beam on your forehead like an austin towers you know the sharks
+ i'll crack that disc yeah angry sea bass that's right you got it you got it
+ hey willy um listen when i started doing my website you're the person apparently that i
+ hoped would find it useful and so you know it got you to take your stuff out of your closet because
+ that was my goal i kid you know it's brought a whole new world back i really appreciate exactly
+ my goal yeah well you you mission accomplished actually you brought a couple two or three people
+ back that i know of so excellent excellent and meeting all you good folks has helped just keep
+ going so i know this is good and closing this is icing as far as i'm concerned
+ uh it's been a lot of fun i mean i have to say i wish i had i wished i had a lot of these
+ resources back in the day because wow i just can't imagine and then seeing how much stuff
+ is just out there still just amazes me and to see that you know how uh act of the spectrum world is
+ is unbelievable it's like it's never even slowed down i mean it's unbelievable but i just never
+ got onto that bandwagon even though i've got a couple of them i just never really jumped onto
+ that bandwagon for some reason i just always you know stuck with the 2068 so yeah but anyway
+ so i guess we're about we've got about a minute left so uh labor day uh 7 p.m eastern standard
+ time what what do you mean 7 p.m 9 p.m no oh sorry that's 7 p.m my man i'm really confusing
+ things now see don't listen to me this is why i got to clear it with you see i can't run one of
+ these meetings forget about it nine on the east coast go to eight central seven mountain yeah
+ the forgotten time zone pacific you're right it is that's where denver is that's you know that's
+ what people say yeah yes yes i guess that's about it i'm kind of disappointed that we didn't have
+ anybody from uh you know the overseas because that's kind of what this meeting time was for
+ one of the one of the guys was said he wasn't going to be able to make it but yeah actually
+ both of them did joao and um and and the other guy both couldn't make which is unfortunate but
+ and no tim i was hoping we'd see tim uh today as well oh tim uh yeah yeah tim two t2 t2 yeah
+ all right folks i've got to get out of here i've got something to go to um i'll see y'all later
+ and i'll see you in a couple weeks hey dave did you get your cards not yet but okay they're they're
+ in the mail but you should get them any day all right thank you sir yep you got it back
+ bye everybody all right have a good one guys

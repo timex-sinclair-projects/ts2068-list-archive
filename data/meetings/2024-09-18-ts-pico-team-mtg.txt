@@ -1,0 +1,1623 @@
+ I'm not going to post this to public consumption.
+ Hey, Jeff?
+ You want to take over?
+ Oh, let me, let me, got to, since Adam's not here, I have, you know.
+ Now you can share your screen, Jeff, if you want to.
+ You, you're talking to yourself again.
+ It confuses less people.
+ There's, there's not much to, to tell or show.
+ Um, this is for you guys.
+ Uh, this is an example of the FPGA board.
+ Um, I built six of them, so I have five that I can ship out.
+ I still, uh, I still need to work on a little bit, uh, a little bit more on them.
+ Um, but this, these boards, I've already, I've tested them with a,
+ uh, 48K spectrum core, um, and a standard USB keyboard.
+ And then I also wrote a test program for, um, what I call the services, things like the audio
+ and the joysticks and whatever.
+ And, uh, so far, uh, the testing has shown that the static RAM works.
+ The audio is working, uh, obviously the, the keyboard is working.
+ And so, um, I, it's probably going to be about another week before I ever have everything hammered
+ out, um, and can start thinking about, uh, sending them out to people.
+ I guess the question is, um, since I have five of them available, I already know two are going
+ to go to the Argentine, uh, contingent.
+ So, sorry, Gustavo, you're going to have to deal with this too.
+ Um, and then one to Dave, which leaves, you know, two more that are, you know, can go to
+ someone.
+ The, the big issue here, uh, uh, as I emailed David, the hardware is done, which is actually
+ the easy part.
+ The next, uh, the more difficult thing is going to be putting together a, um, a software
+ suite to make development for this thing easy.
+ So, oh, by the way, Tim, do you want, do you want one of these?
+ I dearly do, but it's like, I'm on the other side of the world.
+ So it's not a, it's just not a cheap option.
+ And, um, you know, the getting something to, yeah, that wasn't the question.
+ Well, yeah, I know what you're saying.
+ Yeah.
+ Okay.
+ Yeah.
+ Well, let's throw it into orbit and wadily rotates around.
+ I like that idea.
+ No, wait, I don't have that idea.
+ That might not be how that works.
+ It's worth a try.
+ Yeah.
+ Orbital delivery.
+ Suborbital.
+ Um, Jeff, you had, you said you had, you know, several of those, you had them somewhat,
+ uh, um, assembled.
+ Can, do you, do you mind if I ask?
+ Cause that's a bigger sport.
+ That's what he, how big is that board?
+ Um, well, it's, it's designed to fit in this chain cone closure.
+ Hold on.
+ Okay.
+ This is a, about a 10 by, I think six enclosure.
+ Okay.
+ So the board is, is a little over, uh, eight bananas by six bananas.
+ Okay.
+ And how many, how many itty bitty parts are on the back?
+ Uh, probably at a guess about a hundred.
+ Okay.
+ Um, how much did they charge you for like, uh, per board do you think?
+ I think it was like $30 per board with all the passives mounted.
+ Okay.
+ Really?
+ Yeah.
+ It wasn't, uh, it was JLC PCB.
+ Yeah.
+ Yeah.
+ And I was able to use parts from their standard stock.
+ Yeah.
+ Right.
+ Right.
+ Okay.
+ And no, cause that no coupons is that quite a good price though.
+ Uh, I was, I was pleasantly surprised.
+ How many layers?
+ Uh, well, it's a four layer board, so it's not real complex, complex, but with something
+ like this, I didn't want to run without ground planes.
+ But, but a four layer board's not that much.
+ I mean, ignoring stuffing it, a four layer board's not, not that expensive compared to
+ these days.
+ Yeah.
+ A four layer board is, is the cost of a two layer board 10 years ago.
+ So I mean, it's, you know.
+ Yeah.
+ Yeah.
+ And if you can squeeze it out there 10 by 10, a hundred by a hundred or whatever, then
+ it's really cheap.
+ I mean.
+ Oh yeah.
+ Yeah.
+ And, and the FPCA, the cost is lower or not?
+ No, the, the FPCA is about 30 bucks a pop.
+ I think.
+ Oh, it's a 30 now.
+ Okay.
+ Um, that's a good question.
+ I, now you've got me on a quest.
+ Digi-keys on my, uh, short list here.
+ Frequent flyer.
+ Yeah.
+ I just got, got a shipment from them today too.
+ Um, see what a T20 is.
+ Oh, my mistake.
+ Um, I was thinking of an Altera part.
+ This, uh, it's 12 bucks a pop.
+ So it's, it's, it's cheap.
+ Yeah.
+ Altera is lower the price because I remember a hundred or close to a hundred dollars each.
+ Yeah.
+ And I've, I've pretty much given up on Altera just, uh, because you can't get the parts.
+ Exactly.
+ So, um, at any rate to, um, to get to David's point, I haven't put the bus buffers on yet.
+ And I told David that's during development, I didn't want to do that because if you get
+ something wrong, it can fry the IO pins on the, uh, FPGA.
+ So, um, and then there's some level shifters for things like the interrupt line and, uh, and
+ the reset line coming in from the, the bus.
+ So those have to be, I have to put the FETs on the board for that, but those are the only
+ parts that aren't there.
+ Uh, the rest of the hardware seems to be working just fine.
+ Hmm.
+ One question I had for you guys, um, I have right now, this thing is hot wired.
+ So it uses a five volt power supply, um, which means that you're not going to get like the
+ nine volt or whatever, um, or any, you know, any peripherals powered off of the bus.
+ Well, the bus has five and 15.
+ Well, I'm thinking, you know, I can, I'm using DC to DC converters that, uh, at least for the
+ 3.3 volt, it could handle easily handle nine or, or even 12 volts, uh, on the input, but
+ that would mean I'd have to put a five volt DC to DC on this board, which, you know, is
+ trivial to do.
+ Um, I'm just wondering if you guys think that's worthwhile.
+ No, because I've, I've, I've not seen anything that uses the 15 volt line and obviously the nine
+ only exists on the spectrum.
+ Uh, and that's only for the printer, isn't it?
+ I don't know.
+ I mean, does it, is there a five on the spectrum as well?
+ Yeah.
+ Okay.
+ Now I thought nine on the spectrum was for something else.
+ You have the Timex computer bus on, on back?
+ No, uh, this is a, uh, this is an expanded version of the PC 2068 slash spectrum bus.
+ Um, the, the thing is that all the peripherals that we have designed for the 2068, I will
+ be in the FPGA or, you know, uh, so we won't really need them.
+ And so that's why I decided to go with a TC bus because in theory, then you can use the
+ spectrum peripherals as well.
+ Okay.
+ Right.
+ You need nine volts on back.
+ No more than this.
+ 15 is too high for the peripheral, the spectrum.
+ Right.
+ I forgot that he had the, uh, the spectrum ish bus.
+ Um, but what uses nine volts other than the printer?
+ I don't, I mean, I don't know enough about, uh, the spectrum world.
+ Not having lived in, in that experience.
+ For the printer, the printer has a power supply.
+ The TS 2040 does, but the, not the ZX printer.
+ ZX printer ran off the computer.
+ Yeah.
+ And it steps up to the, um, steps up to like 30 volts or something.
+ So it can do the spark.
+ So it can burn through the aluminum.
+ That's insane.
+ No, I, I never see any peripheral that use the, another DC option more than, except the
+ modem, maybe use the 12 volts.
+ But he's, but is it, is there a spectrum modem?
+ Um, yes.
+ For the CDL, for the CDL communication.
+ But in, in the only case I see connect any peripheral with the, these nine volts or, or whatever.
+ Yeah.
+ The rest, the rest, the rest, I thought the, I thought the spectrum stepped the nine volt up
+ for the RAM to 12.
+ Maybe in internally, certainly.
+ Yes.
+ There's a, there's a, there's a DC to DC.
+ Yeah.
+ Yeah.
+ There's a plus or minus five and a 12 is in there internally.
+ Yeah.
+ Yeah.
+ It's not always a requirement internally, but externally with the new technology.
+ You don't need this voltage on the, on the, on the connector.
+ The old repair guy here that's realized that his old parts spectrum and ZX parts are worth
+ something.
+ He's got a bag full of the coils that they step up.
+ And, um, and of course he's realized they're worth like 20 bucks each or something on, but
+ he's got a sack of them.
+ So, uh, yeah, he's, he's realized, um, when he eventually saturates New Zealand and he goes
+ on eBay, he's going to use that for his retirement.
+ He's, he's retired now, but he used that for us for dinner money.
+ Those little bobbins.
+ Yeah, yeah, yeah, yeah.
+ Yeah.
+ He's also got a bag full of the little styluses from the printers, the ZX printers.
+ Oh my God.
+ A little bendy sort of coil of wire.
+ I mean, was he like, uh, uh, the repair guy, you know, for Australia or something?
+ Okay.
+ So the New Zealand agent.
+ Oh, New Zealand.
+ Okay.
+ Yeah.
+ He was the repair guy here for that.
+ Okay.
+ Interesting.
+ Sorry.
+ You like history, David.
+ Um, what happened was someone passed away.
+ Um, and then the retro community here picked up all his stuff.
+ And then it was a, um, uh, it was an invoice from him doing this guy, doing a repair separate
+ guy, doing a repair.
+ Yeah.
+ And so they thought, I'll just ring that number.
+ And he said, I've still got the same number 35 years later.
+ And he answered the call and they said, and he goes, well, actually I've got these things
+ sitting in the attic.
+ And they go, well, do you know, they're worth something now?
+ And so he's been busy selling the, he sort of said, he thought, no, this is just junk.
+ It's in cardboard boxes.
+ And, um, so on our local eBay, the local, the, it's not eBay, but it's a local thing.
+ He's been busy selling them off.
+ And when he saturates the market, so he's got, he's got all the sockets and various bits and
+ pieces and problems and, and, and the ULAs and the old keyboards.
+ I bought for the old, the original keyboards, um, uh, with the grayish, the lighter gray,
+ right?
+ Yeah.
+ Yeah.
+ That's funny.
+ Yeah.
+ I've got a drawer full of, uh, a Y three 89 12s.
+ I think it is that, uh, you know, that came from time X and literally it's one little drawer
+ full, uh, you know, uh, chef the speed.
+ You can emulate on the FPCA for the C80.
+ You test the, the, the, the effective speed.
+ No, I haven't, uh, I haven't done anything like that.
+ Although in, in past, past experience with this FPGA at 10 megahertz Z80 is, is not a problem.
+ The real issue is going to be what the external bus will support.
+ So, and you, you have plan to put in 3.5 or get the turbo version?
+ Um, well, I have, I have, uh, uh, a turbo version of what?
+ Oh, 3.5 megahertz.
+ Oh, right now, right now, right now the core, um, uh, one of the cores I'm using is 3.5.
+ Um, and, um, it, it, it won't be, it would not be difficult to bump that up to seven or even
+ 14 megahertz because, you know, we're, uh, the video's handled by a separate VGA core.
+ So, um, what does the ZX next go up to that, that, um, uh, uh, over, they go to a faster
+ point or something.
+ Uh, I think maybe 21, yeah, it might be 28.
+ Although, you know, uh, way I look at it, that's getting kind of ridiculous, but yeah, need
+ to put a turbo switch on it.
+ Like the old AT thing.
+ Um, okay.
+ Well, I'll tell you what guys I'll, I'm going to go ahead and put a five volt, uh, DC to DC
+ converter on here.
+ They're like four bucks a pop.
+ Yeah.
+ And then that way we can use a nine volt power supply.
+ And, um, that's already routed.
+ It's already routed out to the, uh, the edge connector.
+ So, so you use those contained DC to DC converters, Jeff, yeah, Traco, or I like
+ Recom, but, um, because I use those from my medical devices and I know they're
+ reliable.
+ Sorry, David.
+ Oh, no, I was just, um, I'm still disassembling here.
+ Um, I think I mentioned in one of our meetings that Don, um, super foe Don, uh, had built
+ a board about the size of a Raspberry Pi that does the, um, the next.
+ Oh, wow.
+ Yeah.
+ So that's the thing at the, at the, the thing at the, uh, you know, 45 degree angle is the
+ FPGA.
+ The bigger thing is, uh, Ram, I think.
+ And, um, yeah, there's a couple of other small parts in there.
+ Is he using static Ram or is he using dynamic Ram?
+ Some of them use that SD Ram, don't they?
+ Um, I don't think part number up, but it looks like a static.
+ Oh, okay.
+ I've used SD Ram, but it's really hard to push that much past 10 megahertz, uh, for zero
+ weight state.
+ Well, the problem is, you know, it, if you're going to do, if you're going to do, um, multiple
+ reads from it, you can do it at, at full clock speed.
+ But if you're doing read, modify, write cycles out to the Ram without having any cash on the
+ FPGA, it gets to be, uh, you, you run into the, uh, RAS CAS cycle times.
+ Yeah.
+ Yeah.
+ So this has got the Spartan six on it.
+ Oh, brand X.
+ And I don't know what are these other parts here?
+ Just like misleading stuff.
+ Oh, so he's got a spectrum next there.
+ Yeah.
+ That's basically what this is.
+ Is it'll run the, run the spectrum next the first one, not the, not the second one.
+ Um, and it's got, um, HDMI.
+ Video.
+ Um, I think that's joystick and that's a keyboard and a little wifi board that plugs in.
+ I haven't actually turned this thing on.
+ It's got a card slot on the, on the bottom.
+ Does it sell for $600?
+ No, it was not worth one 50 ish.
+ No, right.
+ It doesn't, it's not absolutely not worth anything.
+ And then this weird little header for, for VGA, if you need such a thing.
+ Um, it's actually a pie format that you said with the 40 pins and all the biz, it's the same.
+ Yeah.
+ Look, it's got, it's got this, you know, header here.
+ And if I recall, oh yeah.
+ Uh, I think, I think these unpopulated headers can be used for the, uh, keyboard.
+ The Mylar keyboard, right?
+ Yeah.
+ So I'll power it up one of these days.
+ I was finding a little technical info on that nine volt thing.
+ Yeah.
+ What are you finding out?
+ I don't quite understand what this says, but I think you might.
+ And it's just the spectrum service manual.
+ No, wait, I'm sorry.
+ This is the one 28.
+ That's what this says.
+ Hmm.
+ That may be not right.
+ Yeah.
+ It's the one 20 inches.
+ I'm sorry.
+ Um, does the one 28 use the nine?
+ Well, I mean the one 20.
+ It says, it says that it takes the, the, the 7805 does the five volts, but then does something
+ for an inverter stage input.
+ And that takes the nine volt up above 12.
+ Okay.
+ Um, and something else was saying that I guess the nine volt powered the speaker circuit.
+ Speaker amp.
+ Oh, okay.
+ Oh, okay.
+ But not in all revisions, maybe.
+ Okay.
+ Um, and obviously, as you say, passed on to the bus for.
+ Whatever.
+ Whatever might use it.
+ Yeah.
+ Um.
+ Yeah.
+ I mean, it was just that it was, you know, that was a very common voltage.
+ Yeah.
+ Back then.
+ Um.
+ Okay.
+ Here's the spectrum.
+ And if you play guitar, it's still common.
+ Hopefully sent into positive though, you know, none of this evil sent to negative stuff.
+ When did the switch happen?
+ Because, you know, back in the day, you know, everything.
+ Polarity shift.
+ Yes.
+ Right.
+ When did the great polarity shift happen?
+ When did North become South?
+ Well, I've never understood, you know, center on the outside, because if the power supply
+ is grounded, um, and you lay it down on a metal table or something.
+ Oh, yeah.
+ Yeah.
+ Yeah.
+ That's why the center power is.
+ Yeah.
+ I fried my ZX81 power supply because it was just, you know, three and a 3.5 jack, audio
+ jack.
+ And I was just sitting loose on the table and something metal hit it.
+ And then it was under a pile of paper and I didn't even notice it.
+ And then when I had to look, it was all, it was all smoked.
+ Oh, boy.
+ Oh, man.
+ Okay.
+ So now I got the spectrum spectrum plus manual.
+ It says.
+ Um, actually for that one, they would need, they need plus five, plus 12 and minus five
+ for the drain.
+ Yeah.
+ But it looks like it's kind of the same affair.
+ I think it's the way of describing it.
+ Regulator deriving the plus five power rail and an inverter stage TR4, TR5, the latter
+ inverter stage raises the level of the plus nine volt unregulated.
+ Above plus 12 volts.
+ It results in square wave at the junction of TR4 collector and inverter coil is subsequently
+ rectified and smooth, producing the plus 12 volt output for the RAM.
+ So I think basically it's the, the five volt regulator is powering this inverter stage that then uses
+ the nine volt to get to 12.
+ Okay.
+ Rather than going from five to 12.
+ Well, you know, you have to remember that Sinclair, one of the cheapest possible method for doing
+ anything.
+ And then it was saying, or maybe the other thing was saying that, you know, then, but then
+ like a 12 volt supply would have been, um, bigger and bulkier.
+ And then you would have the extra watt is to bring it down to five.
+ Oh yeah.
+ That would have generated a whole lot of heat.
+ So then the idea was just, okay, take the nine down to five and then I end up to 12.
+ So it seems a little more sensible perhaps than just being cheap.
+ I've been doing a pile of stuff with background threads on the Pico and, um, and it's causing
+ the thing to lock up because it's powered by the Timex, the TS.
+ I have to sort of turn everything off and on and it's lovely having an on off switch.
+ Instead of having to pull out a socket, I can just flip it off, flip it on again.
+ And we're back again.
+ Yeah.
+ Go, go, go Timex for deciding an on off switch, but was worth the, our contribution to the
+ world.
+ You got to save that, uh, five P I mean, um, a dime in, um, Tim, you're using circuit Python,
+ right?
+ No, I do use it for everything except for these projects.
+ Yeah.
+ Okay.
+ Um,
+ I went down a rabbit hole of trying to understand, uh, exactly that thing, you know, running stuff
+ on the other core threads or whatever they call it.
+ Um, and like you said, it's, you know, still marked experimental here be dragons kind of stuff.
+ Um, one of the things that I came across was that something else, I don't remember what the
+ other, the something else is, but something else runs out of the second core, um, as part of
+ micro Python.
+ Um, uh, was it, uh, was it like a timer or something?
+ Um, it's the USB, it's the tiny USB.
+ Okay.
+ So, so yeah, I mean, clearly the internet sends us to the same places.
+ Um, and it's annoying because there's a PR out there, um, that's been waiting on one of the
+ things to approve for, for a few months and it doesn't fix the problem.
+ It just sort of says, don't try to start it on the tiny USB.
+ Um, don't try to start the USB, the tiny USB on the second core on a Raspberry Pi, um, Pico.
+ Um, but it's not been approved.
+ Okay.
+ There's a better fix they want to look at.
+ And if you follow around all the issues and stuff, but anyway, it, it, that's the bit
+ that's been frustrating me and it got worse than 1.23 of micro Python.
+ Um, did it?
+ Yeah.
+ Oh, so on 1.23, it locks it up so bad.
+ You can't even get a, um, get back to the REPL and, um, on 1.222, um, you can get back
+ to the REPL, but then if you do some stuff with the file system and stuff, it gets mucked
+ up, but you can sort of boot from there.
+ So it's better, but it's still broken.
+ Um, yeah.
+ Tim, you just unveiled all sorts of information.
+ You were not here for, uh, we were, um,
+ we were working through some real bizarre challenges, um, a few weeks ago.
+ And one of them is that on the, on the firmware that all of us, but Ricardo had, uh, you, you
+ know, you'd start the, the, the Pico would start running and you could not attach to it
+ from Thonnie.
+ You couldn't get to the REPL, right?
+ And, uh, you know, we're going around and around and around about this.
+ And finally we got to the point of screen sharing or, or even, you know, just iPhone showing us
+ the screen.
+ Right.
+ And we picked up on the fact that everybody, but Ricardo had, uh, uh, a UF2 that was built
+ with 1.23 and whatever, you know, 1.1 of, of his code.
+ Ricardo was running 1.2 and his code, which explained why he was able to get to the REPL
+ just fine.
+ No problems whatsoever.
+ And we, we, we kind of figured out that two, two, three was somehow problematic.
+ Uh, and he built us, you know, uh, UF2s with 1.2 and 1.2.2 and, um, 1.2.2 is working
+ reasonably well, but that whole thing that you just explained now, it just all makes kinds
+ of sense.
+ It makes all kinds of sense.
+ Yeah.
+ Sorry.
+ I've been just nuts.
+ I can't find a window.
+ This is the middle of my day.
+ So I can't always join.
+ And no, no, no, no.
+ It was cool.
+ Yeah.
+ But the point I'm making is that, um, yeah, no, it's just annoying that if I've gone, been
+ bitten by a dragon, I should be able to share it and I, and yeah, I'm not here.
+ Well, but you just did.
+ And so, um, you know, and, and thankfully we're recording this for Ricardo, so he'll get to
+ see it.
+ And now, now it will all make sense to everybody.
+ So that, that I, there is a one, two, three issue and there's people, yeah, there's a
+ bit of back and forth over it, but that was like, it's like May or something.
+ They did that.
+ And, and, and then there's a fix that's sitting around since June that hasn't been approved.
+ It's not a fix.
+ It's a, like a patch.
+ Um, and they've got this bigger fix that they want to do.
+ And yeah, it's yeah.
+ And of course it actually gives up on being a USB device.
+ Um, it, it shows up in the device manager, well, windows device manager, but it, you can't
+ connect to it.
+ Um, and, um, yeah.
+ And it gets cool, which is why I've been using the on off switch because, you know, power down,
+ power up is the only way to resolve it.
+ And one, two, two, two, the one 22, um, you can, um, you can run a reset and it'll, it'll
+ be fine.
+ But, um, which is like a reboot, it disconnects and reconnects, but it's fine.
+ Is it the control D?
+ Uh, no, that's a soft, soft boot.
+ Um, the control B doesn't fix it.
+ Um, it, um, it's still a bit wonky with the soft boot, but, but the hard boot does the,
+ um, there's a machine reset, which is hard, which will disconnect the com port and reconnect
+ it.
+ But yeah, that, that final one, two, two, I'm just, I'm just going to give up on the
+ threads and find another way to solve it.
+ So let me ask you where, and that's another thing is, um, you probably discovered this
+ about, um, writing to the internal flash and trying to communicate with USB, uh, is not
+ optimal because the, the, um, the code that writes to the internal flash does not want
+ to be interrupted.
+ Oh, interesting.
+ No, I hadn't bumped into that.
+ Yeah.
+ I, I'm just having, you're right now.
+ I think that I just don't have that in my, in my pattern of work.
+ I came across that somewhere.
+ Um, and, and so the, um, the suggestion around that is to turn off, I think you have to disable
+ interrupts or something like that.
+ Not, not, not unlike the spectrum, you know, or the, or the zinc or you have to do interrupts
+ before you want to do something important.
+ And then you can re-enable the interrupts when you're done.
+ Uh, in essence, it was, it was a very similar, uh, kind of thing, you know, turn off the things
+ that are going to upset writing to flash.
+ Um, and then, you know, come back.
+ The other thing I was going to mention in my exploration of threads is that you spin up
+ a thread on the other, um, core and whatever's listening on the first core could just go away.
+ Um, it could finish before the thread on the other core actually finished.
+ And then that's problematic.
+ Oh, okay.
+ I've just got to like a, a, a loop, um, forever loop over on the other course.
+ I haven't bumped into that yet.
+ Okay.
+ Yeah.
+ Yeah.
+ I went on my deep dive for threads because I thought, you know, maybe this is our issue.
+ It turns out our issue is that 2.3 is fucked up.
+ Sorry, Ryan, go ahead.
+ Oh, well, I just say I'm probably going to go, but, um,
+ you said you knew what my version problem was?
+ Okay.
+ Yes.
+ Uh, can you bring up, um, Fonny, connect to your Pico?
+ And, um, I want you to open the, uh, I'm going to bring up Fonny so I can tell you exactly
+ the right file.
+ Um, uh, let's see about this 1.1.
+ I got to figure out which of these files is the one that has the command.
+ Ah, okay.
+ So look at the main.py on your, um, on the Pico itself.
+ And the shell window says, like Python 1, 2, 2, TSPCO 1, 1, C.
+ Okay.
+ Now in main.py around line six and seven, there should be two similar from import statements.
+ Okay.
+ Which one is not commented out?
+ The first one.
+ Okay.
+ So comment is at line six for you should be line six.
+ Okay.
+ Comment out line six uncomment line seven.
+ Okay.
+ And you'll need to reboot.
+ So what's happening is, um, um, there are routines.
+ Uh, and, uh, Ricardo has put them into the compiled portion and those are in the TS Pico.
+ Uh, I don't know if it's library or whatever.
+ Um, but that line six, what it will do is it is, it'll use the, um, it tells the Pico to
+ use that TSP go.py file.
+ That's in the TS folder.
+ But line seven says, use the one that's built into the UF two.
+ And that will guaranteed get you 1.1 C.
+ Okay.
+ There we go.
+ Got it.
+ No.
+ Oh, cause he didn't fix everything.
+ Yes.
+ Yes.
+ All things are fixed by that.
+ Okay.
+ So maybe that was what I, I can't, I couldn't figure out cause I was, oh yeah, I didn't realize
+ I needed to update that thing and it had new release.
+ And then I didn't, you know, and, and Ricardo has only given us a UF two.
+ And so that's why you have to use line seven.
+ Um, and it's also why you don't have to upload a new TSP code.py file to your, to your Pico
+ is because it's, you know, well, and that's what I thought Adam had done was he'd overwritten
+ it with the older one, um, by uploading the P, the PI file.
+ But he said, we had to do, we had to do exactly the same step with Adam last week.
+ Okay.
+ Cause he had the, he had the same question as you, you know, how do I know that I'm using
+ the right one and et cetera.
+ And, um, we went through exactly the same step of commenting out six and uncommenting seven.
+ But now I don't have the source for, right.
+ So, or is it on there and I can copy it all?
+ No, it's, it's compiled into the UF two.
+ And so, but you know, when Ricardo's back, we'll get him to upload it to the GitHub.
+ Check it in or whatever.
+ Cause I did have success like modifying that and uploading.
+ Okay.
+ Yeah.
+ Yeah, exactly.
+ Exactly.
+ Yeah.
+ Okay.
+ So just quickly here, I was, I reloaded my program and I'm going to try to load a doc out of there.
+ Select it, mount it, load it, which really just says, oh, uh, it tells me, okay.
+ I say, okay, you're going to load it manually.
+ So it exits the doc bank to the home bank.
+ 23, seven, 15 is indeed zero.
+ Cause that's what I do.
+ Presumably at this.
+ So at this point I can say, excuse me, load.
+ And I get the doc update program comes in here.
+ Okay.
+ Okay.
+ Okay.
+ Let's load it into slot two.
+ And writing lower 32 K block never finishes.
+ Yeah.
+ Yeah.
+ I think, um, I think, um, I think there's conflict between running your program out of doc.
+ Now I, now I loaded mine into slot two Pico.
+ Yeah, I know, but it's still in, it's still in.
+ You didn't, um, well, no, I exited.
+ I poked 23, seven, 15 to zero to go to the home bank.
+ Yep.
+ And I stopped my program.
+ Yep.
+ Yep.
+ And it just says, you need to do the load quote, quote.
+ Yep.
+ And that's what I do.
+ This is what we're going to need a little bit more insight.
+ And it fires up the doc update, but the doc update apparently doesn't like something.
+ Yep.
+ Even though we're now back in the home bank.
+ Yeah.
+ Yeah.
+ Oh yeah.
+ So that hasn't changed.
+ All right.
+ All right.
+ Um, can you, can you,
+ how did you get your program into the doc bank?
+ I use that Python script from a while back.
+ Oh yeah.
+ All right.
+ You knew who wrote that.
+ Um,
+ then
+ I don't think we need to.
+ Yeah.
+ so can you send your doc bank file to the list so that we can get Ricardo to run it on
+ his hardware?
+ I mean,
+ not this minute,
+ but you know,
+ before he comes back from vacation,
+ whenever that is.
+ Okay.
+ And I think that'll help.
+ Yeah.
+ So I just ran my regular version.
+ Loaded the doc file.
+ And that all worked.
+ Okay.
+ Okay.
+ So you're right.
+ When you say your regular version,
+ you mean out of ramp.
+ Yeah.
+ From a tap file.
+ From a tap file.
+ You were.
+ Okay.
+ Okay.
+ Okay.
+ And then,
+ um,
+ I get what I expect.
+ The,
+ um,
+ what is interesting is,
+ um,
+ Oh,
+ oh,
+ right.
+ If I,
+ I can type again.
+ If I load my RAM version of my program.
+ So I have this little test doc doc program.
+ I have a tap version of that too.
+ Okay.
+ So if I load.
+ I mean.
+ Tap version of that.
+ Like that.
+ Something happens.
+ After a doc program has been invoked.
+ So if I start from power off.
+ I guess that's what I should have done.
+ And I would say load that guy.
+ I don't guess I have to load my program particularly to load the other one for the tap version.
+ But okay.
+ I'll load it.
+ And what this pro what this little test program is,
+ it does the little for loop.
+ And so you get the four without next error.
+ Oh yeah.
+ Yeah.
+ Okay.
+ But of course as a regular program and RAM,
+ you don't need what works fine as expected.
+ So if I use my program to load.
+ That guy up.
+ It works just fine.
+ Um,
+ And if I load the doc version,
+ you get the four without next error as expected.
+ But if somehow a doc program was invoked,
+ if I load my doc version,
+ I'm going to go around the horn here.
+ And I'll go load the tap file version of that for loop program.
+ I get the four without next error.
+ Hmm.
+ Even though that presumably is running not in doc.
+ Cause there's,
+ I can see the listing 23,
+ seven 50 is zero.
+ Mm-hmm.
+ Now I did have my program do the load quote,
+ quote,
+ but that had been working,
+ but somehow it's still believes it's,
+ it's playing by the doc rules.
+ And I'll get a four without next error.
+ The list,
+ not least the doc basic program.
+ If you have a cartridge active,
+ you cannot see the program.
+ No,
+ I can see it.
+ Cause I switched out from what I understand.
+ That's why I'm saying is I probably don't,
+ I'm probably not doing everything I need to do to exit the doc,
+ but.
+ As far as I know,
+ all you have to do is poke,
+ you know,
+ that one variable switch.
+ and that's what the toolkit said and that had been working just great.
+ So I can,
+ you know,
+ I can poke that.
+ I can poke that to 1.8 and I can say,
+ and I can sit run and my,
+ my program fires back up cause it's still in the doc.
+ But if I load that ordinary tap file in the memory,
+ it behaves as though it was in the doc.
+ I don't know,
+ but it's just kind of a weird thing I'd observed.
+ Yeah.
+ Did you get that link that I put in the chat?
+ Yeah.
+ Let me try to copy it.
+ Cause this is on my phone.
+ It's not on my computer.
+ So I have to,
+ Oh,
+ I'll email it to you.
+ Okay.
+ So,
+ this is the other really good resource.
+ I mean,
+ there's a,
+ there's a few,
+ but this is one of the,
+ the better.
+ Because Bob or felt did all the work to figure out how to put things on to
+ cartridges and then sold it as a EEPROM programmer kit,
+ expressly for put,
+ you know,
+ making your own cartridges.
+ Okay.
+ And so it's good.
+ About all those little vagaries.
+ Yeah.
+ All right.
+ So it'll be in your email in a few minutes.
+ Yeah.
+ Hey,
+ Tim,
+ do you have a few minutes?
+ Yeah.
+ Yeah.
+ Yeah.
+ No,
+ I'll see you all later.
+ Okay.
+ Bye.
+ Right.
+ Good to see you.
+ Okay.
+ So I'm just,
+ I'm just trying to carry on.
+ Yeah.
+ No,
+ I just,
+ I was just going to ask you to demo your,
+ your thing for Jeff.
+ Cause I was telling him how cool it looked.
+ Yeah.
+ I can plug that in the,
+ sorry on that.
+ When I do dead with people,
+ I want people to be brutally honest.
+ And so Joe's public shaming of me is actually meant I've spent quite a few
+ hours trying to,
+ trying to get this over the line.
+ Like that was excellent.
+ You know,
+ him sort of saying,
+ you know,
+ when are you going to,
+ when are you going to share it?
+ Which is nice and blunt.
+ So I really do need people to be like,
+ you know,
+ that,
+ that works because I don't want people to praise me because that doesn't
+ make anything any better.
+ But telling you when you're screwed up or you're not doing all the
+ stuff that's,
+ that makes things better.
+ So please be,
+ be as I know Ricardo's incredibly polite,
+ but I'd rather everyone be not polite in some ways.
+ We have to do it the New Zealand way,
+ huh?
+ Yeah.
+ If you're polite to someone,
+ you're not their friend.
+ I told you the guy getting the biggest crap is the three guys in the bar and
+ the guy in the wheelchair is getting the most shit because he's the most
+ vulnerable.
+ He's the one you can affect the most.
+ There's a New Zealand billion,
+ well millionaire and he had a property guy and,
+ and he had these things where he'd sit there with a glass of whiskey and a
+ cigar and have a chat with someone else.
+ And cause it's like,
+ that's not very politically correct.
+ And one of those conversations said about you don't give wheelchair access to
+ your buildings and he's saying,
+ bugger them if they have to go to another building,
+ if they want to come in and yeah.
+ So yeah.
+ Anyway.
+ Right.
+ Let me find this thing.
+ That's what I'm doing.
+ How up is all this stuff.
+ I've got the stuff all turned off so I don't get tempted while I'm working.
+ Yeah.
+ I have to do that as well.
+ And it's nice.
+ You can buy those boards.
+ I was saying that I'm lucky.
+ I don't,
+ I'm not into cars because I can have heaps of stuff on my shelves,
+ but if I had cars,
+ I'd have to have a big property to sort of have all my hobbies sitting out
+ there.
+ It's a G Leno type garage.
+ Yeah.
+ Yeah.
+ Oh,
+ that's insane.
+ His one's crazy.
+ Well,
+ Carl let on that he used to do,
+ used to do cars and he used to have,
+ you know,
+ a few.
+ That's even more expensive than an electronics hobby.
+ It certainly is.
+ Lots of buttons to press to get back to this.
+ Yeah.
+ I'm being caught by that background thread thing.
+ I'm being caught by that background thread thing.
+ And then there's a bug in my,
+ visual studio code plugin that once it gets the serial port manked up,
+ you have to restart it.
+ So I'm getting caught by bugs in all directions.
+ I shouldn't have done this background thread thing.
+ I shouldn't have done this background thread.
+ I shouldn't have done this background thread.
+ I shouldn't have done this background thread.
+ I shouldn't have done this background thread.
+ I thought I was being clever.
+ Never use something that's not finished.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ I should have done this background thread.
+ It's dropped out of there.
+ Right.
+ I'm there.
+ Which screen is it?
+ That one.
+ No, it's the wrong.
+ Wrong screen.
+ No, we're seeing your Pico printer page.
+ Oh, okay.
+ That's not...
+ Okay.
+ Fair enough.
+ Good.
+ Right.
+ Yeah.
+ So, sorry.
+ There's another bug with the scrolling that loses the...
+ I've did a whole lot of copies, but nothing on the screen.
+ Blankness.
+ Yeah.
+ Yeah.
+ So, these are a couple of other tests.
+ There's also the SD card support now.
+ So, you can flip back and forth.
+ There's only one file on the SD.
+ Wow.
+ But yeah, and there's a series of settings where you can sort of scale it up.
+ Theoretically, it scales up.
+ and you can say make it 2040, which is white instead of the silver.
+ I mean, the file is a bitmap, but a BMP, but you can make it any of the other two.
+ That doesn't make much sense.
+ So, if I pop back to the internal one, I don't know how much of this Jeff's seen.
+ The...
+ Oh, the scales.
+ Cool.
+ You can...
+ Yeah, let's...
+ Now, those are all...
+ You've generated those fonts for yourself.
+ They...
+ So, let me just flip back so that my scales back down so we can read them.
+ No, these are actually just...
+ These are just the bitmap.
+ So, there's no font involved in that.
+ Oh, okay.
+ So, this is just the bitmap.
+ But when it eventually...
+ Like I say, the scrolling knocks the menus off the bottom.
+ I've got to fix that.
+ Oh, I see.
+ Double click on it and go down.
+ Then you can flip the page over.
+ And this is actually a font, which is...
+ Oh.
+ You can...
+ You can...
+ I'm not controlling the whole lot.
+ But you can grab this and if I dropped it into just a text editor.
+ And pasted it.
+ It's just regular.
+ Oh, cool.
+ It's just with a font that I...
+ The one that I shared with David for the TS.
+ And it's also...
+ There's a Spectrum version of it too.
+ And you see the inverted ones, which are from the...
+ 81.
+ Yeah.
+ Yeah.
+ And the ZX81, that sort of hashy character, the...
+ Yeah.
+ ...board ones.
+ And that's flipping it over.
+ But if I go...
+ I can't get back to that other page now because I can't scroll.
+ I should delete some of these.
+ I'm doing a thing where you can select the thing in that.
+ Oh, it's automatically reset.
+ Well, it's cool that you've internationalized it because you flipped the text 180 degrees
+ for those of us in the Northern Hemisphere.
+ You're looking down.
+ Yeah.
+ Yeah.
+ Yeah.
+ If I go to ZMakeBass and I get back here and flip it over, then it's actually...
+ It's actually...
+ It does the...
+ See the encoding for the ZMakeBass.
+ Yeah.
+ If I double click.
+ With the sort of backslash dash, which is the sort of...
+ I'll zoom a bit.
+ Yeah.
+ Backslash dash, which is the Z for the block characters.
+ Oh, cool.
+ So it sort of understands.
+ So that's just normal font and then ZMakeBass.
+ And the idea is that it understands listings.
+ So if I flip this guy over, it knows it's a listing and it'll do the line wrap.
+ Do I have something with the line wrap?
+ Yeah.
+ Here, there's a line wrap.
+ There you go.
+ And if I flip that over...
+ Oh, it's because I'm out by one.
+ I was one pixel off on these files.
+ I think that's like that for all these.
+ Yeah.
+ It was shifted right by a pixel.
+ But yeah.
+ Anyway, the bottom line is if the demo worked, it would actually show this line, the 160 unwrapped.
+ So it runs down and detects whether the first character, the first few characters are numbers.
+ And if it's on more than half the lines, it then thinks it's a listing.
+ And then it tries to unwrap any lines that don't have line numbers back onto a single line.
+ I'd be more impressed if it actually worked.
+ Yeah.
+ I just copied a whole lot of files to fill the screen up to fix the scrolling bug.
+ The scrolling bug, I can get to the bottom, but then it's scrolled the menus off the bottom here.
+ I really hate front end design.
+ And it shows.
+ But the...
+ Yeah.
+ And if you had printed, there's a little print preview.
+ And if I flipped it back to being TS there.
+ Oh, cool.
+ The print preview would be there.
+ And if you print preview on a text file, it's just a text file instead of the...
+ And what else can you do?
+ I've got it so you can actually check to it over the serial port.
+ So it's got...
+ You can either check to it over...
+ And it's actually much quicker.
+ If I could get to the other screen.
+ That's the best way of doing that.
+ If I connect over serial, the port's in use.
+ Who's using the port?
+ Is it Visual Studio?
+ Yeah, it's the...
+ It's the Visual Studio code.
+ So theoretically.
+ So now I'm connected over serial.
+ It actually looks...
+ Looks down into it and sees that the Wi-Fi state.
+ So you can configure all the Wi-Fi that's sitting on the Pi.
+ And because it's got this chicken and egg thing.
+ And it...
+ You can configure these values up.
+ And like it'll actually try to do a connect.
+ So now it's chatting over serial to the board and sending through the commands like Thonny would do.
+ And it even lets you query, oh, here's the networks I can see from the board.
+ And it checks the status.
+ And then it actually returns the IP address of it.
+ And then you can sort of grab a copy of that and go over to the web.
+ And when you're chatting to a web, you can sort of paste it in here.
+ So the idea is you can start with a blank board.
+ And I'm going to have a button in here that says install, which would then put the software from GitHub straight over there.
+ And maybe a button called upgrade if it's already installed.
+ And then you can check the Wi-Fi, enter the credentials, hit connect, and then go back over to it and chat to it over the web.
+ And so while it's chatting over serial, you'll see how much quicker it is to pull stuff up.
+ Because the serial is running at like a meg or 900 and something, which is strangely quicker than the Wi-Fi on a Pi picker.
+ Yeah, so, yeah, there's sort of all this management over the serial port means that I'm going to have a web page on GitHub you can hit.
+ And that'll then let you chat locally to your board over serial, let you install the software without Bonnie, do upgrades, get the Wi-Fi connected, and then you can go chat to it over.
+ So this is over the web now instead of the serial.
+ What do the other buttons do in the lower left?
+ I'll hit refresh.
+ This lets you pull up, oh, it lets you pull up the log over the serial port.
+ Yeah.
+ So it grabs over, there's a, it's a bit like Ricardo's.
+ It has a log file that it, it's a rolling log file.
+ So it pulls stuff off the beginning and takes stuff on the end.
+ Mm-hmm.
+ So this, and you see the times are all right.
+ Well, right for New Zealand.
+ It's tomorrow for you.
+ But the, it goes to NTP server and grabs the time.
+ And so it, it sets the time properly.
+ And this was us just viewing the printouts.
+ It's got a little rest API on it that it chats to, to, to peel back all the, to peel back all the various bits.
+ And the, the stuff with the dollar is the serial commands.
+ So this is when it was stuck back over serial.
+ I've just got like a simple protocol that it chats to over the serial port.
+ Hmm.
+ Yeah.
+ And so you can sort of see the errors and if it hadn't scrolled off.
+ Oh, there's, there's it actually pulling up the SD card and finding the next file and.
+ Hmm.
+ And so on.
+ Hmm.
+ If, if it, if we, if the log was longer, we would have seen the initial wifi connect in here as well.
+ Yeah.
+ And so that's the log file.
+ This lets you actually, this is just an experiment.
+ It fires code down to it so I can upload the code.
+ Hmm.
+ But that'll be the upgrade button when it's finished.
+ This is just a test button.
+ And then the settings is.
+ Settings.
+ Yeah.
+ I'm going to move all these settings over to the gallery because they're all related to
+ that.
+ Anyway, sorry, all work in progress.
+ Yeah.
+ Yeah.
+ And you can sort of, you know, it's all responsive.
+ You can.
+ It's all sort of, um, animated and.
+ Sort of modernish.
+ And the, um, I've just put this advanced view thing in which pushes everything down.
+ And then you should be able to select these guys and hit delete.
+ Delete.
+ But that view certainly is advanced.
+ Yeah.
+ Yeah.
+ Yeah.
+ I mean, I thought that you try to keep it as simple as possible.
+ At the moment you can double click on these and get that, but I'm going to turf that.
+ That's a done ready.
+ It's non discoverable.
+ Oh yeah.
+ Right.
+ Right.
+ Um, so it's just better to, and everything all soft things and, you know, the stuff fades,
+ um, fades in and out.
+ If you look at it at all.
+ Well, I mean, you know, given that you are down under, shouldn't the controls, uh, you
+ know, relative to a printout be at the bottom of the printout.
+ Good point.
+ Anyway.
+ Um, do you ever, um, I'll stop sharing because it's rubbish, but do you ever, um, I mean, you
+ know, Paul Hogan from crocodile Dundee.
+ Yeah.
+ Um, he, um, he used to do a bit before he was super famous, but he did a bit, um, where
+ I reckon that, uh, uh, the, the globes upside down and Australia really the top of the world.
+ And how does he reason that he says that, um, he says metals heavy.
+ So it falls to the bottom and, uh, compasses point towards metal.
+ So North must be down.
+ Uh, they actually make a globe.
+ Um, where Australia's at the top, um, the Antarctic's at the top.
+ Well, and Argentina.
+ And, and yes.
+ Yes.
+ Yeah.
+ Mm hmm.
+ Mm hmm.
+ You guys are in the same hemisphere there.
+ Wow.
+ Yep.
+ Winter.
+ Well, uh, frankly, Tim, it looks like crap and you should be embarrassed.
+ I really so much don't like printing.
+ Um, but yeah.
+ Yeah.
+ Hey, I hear you.
+ I was, I was doing some work where I just needed to get the content on the page and then
+ it needs to look a little bit pretty.
+ And I'm like, you're going to get the barest amount of pretty.
+ And then if you want anything better, you're going to have to call in a designer.
+ Okay.
+ The, the, the printer is independent of the machine, right?
+ If you connect the CX 81 works too.
+ What do you mean?
+ Sorry, Gustavo.
+ If you put the printer in the, in a CX 81 or 2068 machine works, it's in the machine
+ independent, right?
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ No, it, it, it, well, sort of, um, it turns out that the ZX printing, um, bangs an extra
+ control at the beginning of every line at the beginning of every row.
+ And, um, and so I was compensating that at my end by just offsetting everything by one,
+ which is that reason that you serve everything was off by one.
+ Um, and so what I did is I put a bit of code in that detects what it does.
+ It sort of asks, am I on the paper?
+ And it does a couple of extra, those commands.
+ And, um, whereas the time X and the spectrum don't.
+ Um, so then I made my code a bit smarter.
+ So let's say I'm not on the paper and then say, yes, I am on the paper.
+ And then everything lined up and that worked fine on the ZX 81, but it's, there's a timing
+ issue on the, on the TS.
+ But anyway, so I'm working through making it so that it's a hundred percent.
+ I don't want to have a button where you say what, what device I'm plugged into.
+ And so it'd be nice.
+ I mean, if I have to, I will.
+ Um, but, um, but if I, if I can solve that, it'd be yes.
+ So it would be independent.
+ It wouldn't know.
+ It wouldn't care.
+ Um, but there is some slight differences between the two.
+ Um, and the TS wants to have a seven wide through.
+ Um, whereas the ZX 81 doesn't.
+ It just wants a two.
+ I think it is.
+ Yeah.
+ Um, but that's just a little bit of decoding and that was in there from day one, but yeah,
+ the, it's just slightly different code.
+ The, the time X pretty much has the Sinclair code and then the ZX 81 for whatever reason,
+ they rewrote it.
+ And yeah, it's off by one pixel.
+ Um, okay.
+ Okay.
+ But yeah, the intention that font that I've got is combined font.
+ So it's got the, all the ZX characters, all the spectrum characters, and then it automatically
+ has the W and the M.
+ Um, and so when it detects them, it just uses those.
+ So that fonts like a combined font for all three.
+ So, um, that works as expected.
+ Um, and then apart from that, it's a bit map.
+ So it doesn't really care.
+ Yeah.
+ Yeah.
+ Yeah.
+ Um, yeah, I'm sorry.
+ There was a long demo.
+ Yeah.
+ That was about, uh, 20 minutes too long.
+ Yeah.
+ Yeah.
+ Don't ever do that again.
+ I didn't jump on the share because, um, you know, I was chastised for, uh, for not
+ sharing, but what I'll do is I I've got a little tweak to the, to the, um, PCB, but I'll,
+ I'll just link you guys into that.
+ Cause it's almost done.
+ I want to put the reset button on there after having all this trouble with the threading.
+ So I just got a bang attack switch on there for that.
+ Cause it's a hassle to unplug the USB and plug it back in.
+ Oh, it's a reset for the Pico.
+ Yeah.
+ Yeah.
+ Okay.
+ Not for the, not for the computer.
+ No, no, it doesn't.
+ Yeah.
+ Okay.
+ The moment the computer's turned off.
+ I was just reading from the SD cards and the, and the flat.
+ Um, yeah.
+ Cool.
+ Um, yeah.
+ And that was all running on local web, but if I'd hit, there's a little button on the screen
+ there that you can hit that send you over to the served by the Pico instead.
+ Um, once you've got the IP address, which.
+ Yeah.
+ Pick up.
+ Serial.
+ Yeah.
+ And, um, you could, um, use one of those, uh, IP, uh, uh, hosting services.
+ It's like no IP.
+ And there's some other ones that are like that where, um, you can map a URL into, you
+ know, a local IP could put your website, your web on the web.
+ Yeah.
+ Well, I'm, um, I'm going to host this on a GitHub page.
+ The GitHub has, um, web page servings.
+ So, um, so initially you'll go to that and then that'll let you download everything and
+ get everything going.
+ So that'll, um, that's just sort of bootstrap.
+ You start with a blank one and jump to that.
+ Um, and then annoyingly micro Python, they screwed up the MDNS, the, the one that you can
+ put dot local host names on it.
+ You know, I could have called it ZX printer dot local, but they've screwed that up.
+ Um, and, um, um, and.
+ So now the, the, um, um, the, um, uh, the hosting grabs that port and you can't put your
+ own MDNS on it.
+ And, um, and I don't know what they say.
+ I'll just build your own, um, like Ricardo, build your own, um, you have to and, uh, and,
+ uh, and just turn that feature off, but you should turn it off.
+ It doesn't work and it's grabbing the port.
+ So I can't put a bit of code, a Python code that pretends to do it there.
+ Um, the circuit Python guys have fixed that.
+ Um, and it all works.
+ You can just refer to it by name instead of IP address.
+ Oh, wow.
+ Um, the, um, it's the micro Python guys that it's lovely.
+ They give us that stuff, but they're a little bit.
+ Your circuit Python's up to version nine or something.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ Micro Python's not as, um, does not, not as dynamic as that.
+ Not as speedy.
+ Yes.
+ Yeah.
+ Um, anyway, sorry.
+ I'll wait.
+ No, that's cool.
+ I mean, I, I, it reminds me of, you know, reading through, uh, lots of error reports on
+ the micro Python side and people saying, yeah, there's a patch for this.
+ And, you know, it's in PR three weeks, three months ago.
+ What are you waiting for?
+ Yeah.
+ It's all volunteered and it's excellent.
+ People do that.
+ And I haven't shared much of my stuff though.
+ I mean, I can't really complain, but yeah.
+ Yeah.
+ Well, you know, and obviously I'm in a commercial environment and, you know, I watch people say,
+ can you PR this?
+ And 30 minutes later, the person says, yeah, it's, but that's a commercial environment.
+ So a little bit of a different world.
+ Do you ever watch any Dave Farley, the, the, um, CD guy?
+ I know who you're talking about.
+ Yes.
+ A friend of mine has recommended him as well, but he's more of a, my friend Lucas is way
+ more of a, uh, uh, engineer than I am.
+ So, so where, where he comes from is that, um, the problem with PRs is that you have to
+ sort of get into the context and try to think about the code to approve them.
+ It's, you have to really any, and his whole thing is just do it as peers, peer programming
+ or mob programming and essentially you don't need a PR because everyone's approving it.
+ You're doing it together.
+ It is.
+ Yeah.
+ And so you don't have this big lag on PRs, which is the, you know, sometimes they sit there
+ for days and in some places it's, um, never alone.
+ Yeah.
+ Well, it's a real, it's a real, um, context switch to do that work.
+ Yeah.
+ Yeah.
+ Totally.
+ How well does mob programming work?
+ I think that you could get into some, into some deadlock conditions.
+ It's, it's quite, I'll never end up in a race condition.
+ I've never used it in anger, but the whole lot of the teams that I, where I used to work
+ did it.
+ Um, and so there'd be standing desks with four, maybe five people standing around working
+ mob programming.
+ Um, and they do one person on the keyboard that's not allowed to make decisions.
+ He's just a keyboard monkey.
+ And then the, um, everyone else sort of talks what they want.
+ And then every X number of minutes, you flip that person to the next person.
+ Um, the keyboard person and, um, and, uh, yeah, the, the young guys seem to love it.
+ Um, and, and theoretically it's less productive, but it turns out with all the other advantages
+ that to be quite productive.
+ Um, and you know, the things largely done when it's done and you just push straight to, um,
+ the main branch and it goes straight out.
+ And if you've got enough safety nets and testing around it, it works quite well.
+ Um, I can see where, um, it would minimize debug time if you don't write bugs.
+ Yeah.
+ I mean, I always been a solo dev, so, I mean, I do a bit of peer, peer programming, but apart
+ from that, um, yeah.
+ So no, it probably doesn't suit me.
+ Yeah.
+ Yeah.
+ Go mob programming.
+ Hmm.
+ Cool.
+ Um, so David, yes, I've been, um, I've been, um, what's.
+ Group shamed into, um, to, to, to, to making my partner, uh, a retro, um, widow for a chunk
+ of time.
+ And, um,
+ I work your son.
+ Yeah.
+ She, she, um, she has to, yes, drink wine and watch TV by herself.
+ Well, let me, I will say this here as well.
+ Um, I said this, uh, at our, at our, at our Sunday meeting, and that is, I am largely here
+ to facilitate your ability to connect with each other.
+ You know, it, and the way I expressed is, you know, this is not my meeting.
+ This is, you know, I, I, I open the door and turn the lights on.
+ You guys can run wild, you know, just don't, you know, spray paint the walls or anything,
+ I guess.
+ Um, and, you know, it's, it's more of a, it's, I feel more of, of, of, uh, you know, uh, of
+ that going on in the, you know, in the bi-monthly meeting where, you know, I, I, I, especially
+ because Adam will ask every once in a while, well, do we have an agenda?
+ Well, no, cause you know, I got other things to do.
+ Um, yeah.
+ So, you know, but you know, and, and, and, you know, Jeff, I, you know, you, you send
+ me these updates and I, and it dawned on me.
+ It's like, uh, you know, I love, I love reading them.
+ And, and then, then it dawned on me, you know, part of the reason you're sending them to me
+ is because I'm like, you're, you're acting project manager.
+ Um, so I'll be your acting project manager, uh, and, you know, give you all grief about
+ not, uh, you know, bringing in your PRs on time.
+ And, um, but what the fuck do you mean you want to take vacation time?
+ I don't know.
+ A bit of cat herding is quite good.
+ So, you know, the, you know, you can, yeah, without having some sort of leadership, it can,
+ it can, it's not good.
+ Right.
+ Well, and the other thing is, uh, you know, sending updates gets me thinking outside of
+ my head.
+ Yeah.
+ Yeah, exactly.
+ It's that, what do they call it?
+ Rubber ducking or something like that.
+ There's a process.
+ Yeah.
+ Yeah.
+ The discovery by explanation rather than, you know, self discovery by telling someone
+ Yeah.
+ Yeah.
+ Yeah.
+ Because if, if Jeff can explain it to me, um, you know, and if I can grasp it, then,
+ uh, you know, he's done a good job of explaining it.
+ Yeah.
+ Well, you know, I might have to wordsmith a little bit for, you know, the general public,
+ but, but yeah, if you, you know, if you feel like you can express it to me and I grasp what
+ you're, and I don't come back with questions like, well, what does that mean?
+ Um, because I'm not afraid to ask that question.
+ That's where, that's where it got me where I am today.
+ Yeah.
+ Yeah.
+ There's a, you ever read the design of everyday things?
+ Lovely little.
+ Yeah.
+ Yeah.
+ A little red book.
+ Great book.
+ With the, with the teapot on the cover.
+ That's the one.
+ Yeah.
+ Yeah.
+ Yeah.
+ And he, he did an update of it where he took out this, the overhead slide projectors
+ and stuff that don't exist anymore, but, um, there's a version two of it that, um,
+ that, that, that, that doesn't talk about film anyway.
+ Um, um, in there, he has that little model where the two people chatting and my mental model
+ and we're just trying to, to, to get the image in my head, the same as the image in your head,
+ or at least similar.
+ Um, and yeah, it communications even.
+ Yeah.
+ I saw a thing where they had some astrophysicists and they, there's only a handful of top ones
+ around the world and they used to get together and they, they said it took a week to get someone
+ contextually switched up to the point where they could then discuss what they would.
+ And that's amongst the peers.
+ Um, so there was, there was somebody talking about exactly that on, um, we have a show called
+ Science Friday on our, um, public radio and, uh, what was she saying?
+ That they have an annual conference and they, you know, everybody is off doing their own thing.
+ And they come together at the annual conference and bounce ideas off each other.
+ They do so much, you know, idea generation and learning in a very short period of time.
+ And then they go off and spend the rest of the year doing the work.
+ It was, it was pretty neat.
+ Yeah.
+ What was, what was it?
+ What subject was it?
+ What were they?
+ It was just science in general or was it?
+ No, no, no.
+ It was a specific thing.
+ Let me, let me see if I can, this was within the past couple of weeks.
+ Um, not the 13th.
+ Nope.
+ Not sure.
+ Not the ants.
+ I will find it, but it's, it's like what, you know, the same group that you were talking
+ about, you know, very small group, rare Friday, um, God, I feel like it was more recent than July.
+ I'll find it.
+ I'll send it to you.
+ Cause it's, it's available as a podcast too, or you can listen to it online.
+ And, and I don't know whether it's been brought up, but I'm really appreciating you dropping
+ the, the, the two weekly meetings, um, so quickly up.
+ I, um, I, um, I see you're, you're publishing them within, you know, a few days type thing.
+ And, um, I mean, it's just excellent because I feel like I'm there, um, to be able to go
+ look at the YouTube videos.
+ I am exactly trying to keep up with that.
+ What was this angry person?
+ Um, cause I did the six hours when you did three in a row once.
+ Yeah.
+ Yeah.
+ I mean, I get to watch it at two speed, but, um, yeah.
+ Still.
+ Still.
+ Yeah.
+ All right.
+ It'll, it'll take me a minute to find it.
+ Cause I got to get back into whatever that headspace was that they were talking about.
+ Yeah.
+ It was really cool.
+ Yeah.
+ Yeah.
+ That I do like that.
+ Different.
+ Yeah.
+ Picking up stuff from different areas and different branches and different groups.
+ It's, um, it's very good.
+ Yeah.
+ Science Friday is.
+ Um, uh, it's been on the air for a couple of decades.
+ Um, let's see.
+ When does it outside?
+ It's Friday.
+ This guy, Ira Flato.
+ I mean, this, the fact that I remember these things.
+ But Bell mentioned about Bell Labs back in the day, back in the forties or whatever.
+ And, um, um, they had this thing where they made these big long corridors and big cafeterias.
+ Um, cause they had people from material science and electrical and, and chemical and all sorts
+ of, you know, different fields.
+ Yeah.
+ Working on the tech for that.
+ We all use today for all sorts of stuff.
+ Yeah.
+ And, um, and they said the designers deliberately did that to get a bit of cross-pollination between
+ groups that wouldn't check to each other in the, in that world.
+ Um, and so, um, yeah, that's my head.
+ I mean, I don't know how true it is.
+ Um, this book, uh, designing for cognitive bias.
+ Um, it might be available free because of the company that published it has decided to go
+ under after doing this for 20 years.
+ Um, and it is full of stuff just like what you said.
+ Um, narrow corridors prime the subject to feel like their choices are being taken away.
+ Uh, there was a study he talks about in here in terms of, um, public, not public, uh, meeting
+ space, uh, meeting space design and, um, uh, where they put, uh, things like the coat racks
+ and the chairs and stuff like that and how that affected how people used the room for meetings.
+ Uh, this is a great book just in terms of, I mean, it's, it's physical space design.
+ It's, you know, web design.
+ Um, but it's the bias part that is really, really interesting to me about this book.
+ Um, it's such a short one.
+ Did you find it?
+ Um, no, I've got a slide thing for it and I found that I like a sample chapter, but I'll,
+ I'll, I, the, the Russian and the Chinese sites quite often have these things.
+ So I go hunting through there and, um,
+ Well, um, hang on.
+ Going to the website for ABA and, uh, yeah, 2010.
+ Okay.
+ I'll, I'll find it.
+ Um, yeah, people.
+ Rights are going back to the authors.
+ Um, so I wonder what David.
+ Dylan is doing with his book.
+ I will find it though.
+ There's a, I can only think of a couple of books in the last however many years that I
+ haven't managed to put my hands on.
+ Then it's, it's, um, looks like a 60 ish pages or something.
+ Maybe let me, let me get.
+ Yeah.
+ Two.
+ So real words that you want to read is 90, about 90 pages.
+ Yeah.
+ I'll hunt it down.
+ Um, no, cheers for that.
+ I like a good hunt.
+ Yeah.
+ Fun book.
+ He's on the LinkedIn too.
+ So he might be, he might be handing it out there somehow.
+ I'm not on the digital.
+ I'm not on anything.
+ I'm not on Facebook or LinkedIn or anything.
+ I'm nowhere.
+ Nothing wrong.
+ Tim's an enigma.
+ Um, the, um, you know, the guy that lives up in the hill and comes down for sort of sugar
+ and copper pipe, every sort of 12.
+ Yes.
+ Well, Tim, you work from home, right?
+ Yeah.
+ Yeah.
+ Yeah, me too.
+ And so, you know, there'll be days that I don't leave the house.
+ I just go as far as, you know, I go out the back door to the backyard, but you know, I
+ don't leave the house.
+ You know, the refrigerator is full.
+ I probably mentioned I like COVID in some ways because isolation and then my personal space.
+ I like that two meters.
+ So it's, I quite, quite like the, the, the, the distancing and the isolation were actually
+ suited me.
+ Yeah.
+ Yeah, exactly.
+ So, all right, gentlemen.
+ Um, I'm gonna, I'm gonna go to bed.
+ I mean, it's only nine, but you know, I'm an old man now.
+ I'm an old man now.
+ So.
+ We filled up some video for Ricardo.
+ What?
+ Yeah.
+ Were you gonna say, Jeff, what does that make me?
+ We're just not going to go there.
+ Thank you very much.
+ Yeah.
+ Shout out to Ricardo.
+ Yes.
+ My old dad made 97.
+ And, um, and I remember one of my friends turning 40 or something and putting his arm around
+ him saying, you're just a boy.
+ Yes.
+ You're not even halfway.
+ Um, Ricardo is, is doing this, um, this vacation across, uh, uh, a mountainous region
+ of Argentina where the peaks are over 6,000 feet.
+ Yes.
+ Feet?
+ Is it Gustavo?
+ Or meters?
+ Yes.
+ Exactly.
+ Meters.
+ But this is Ricardo.
+ His friends.
+ The mountain.
+ Wow.
+ Yeah.
+ Yeah.
+ So he sent me some pictures, but we'll have to get him to, you know, show us some pictures
+ because the, the ones he sent me were just fantastic.
+ Yeah.
+ Really fantastic.
+ Yep.
+ He is officially insane.
+ Yes.
+ Yes.
+ And I, and I don't see a mark, a telescope on his back.
+ So, you know, the nice, clear skies with no light.
+ Yes.
+ It exists.
+ I don't know.
+ It's in this region, but it exists.
+ Yes.
+ We have one telescope.
+ The real high altitude ones.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ Very clean.
+ Yes.
+ So living vicariously through Ricardo.
+ Right.
+ Bye guys.
+ Good night guys.

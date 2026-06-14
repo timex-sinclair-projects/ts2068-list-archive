@@ -1,0 +1,1618 @@
+ Okay, so it's another beautiful Sunday afternoon. Warm for some folks, not so warm for other folks, especially folks south of the equator. And you are spending it indoors, yet again, out of the sun, with a bunch of enthusiasts. I think that's the nicest thing that I can call us.
+ We don't have an agenda, but I am gonna ask Jeff if he's ready to do a demo of some new toys that are coming soon. Jeff, are you able to do that today?
+ Yes, I am.
+ Awesome. All right. So, gentlemen, I use the term loosely.
+ Let me give a little intro here. So, we've seen Jeff's video board a couple times, and frankly, I think it's pretty awesome.
+ A very long time ago, it feels like, I started getting these emails from a guy in Argentina. And every six months or so, he'd email me and ask, you know, is there any kind of modern device for saving and loading, right?
+ Is there some new disk replacement thing? And I would tell him, no, but, you know, there's these resources. And, you know, I've found all these articles and these interesting things that people have done that you could, you know, sort of leverage, if you wanted to, you know, want to go down that route.
+ And, you know, I gave him some thoughts, you know, like, this was a few years back, I was like, well, you could probably do something with an Arduino, you know, and then the teensy came along, I was like, you know, maybe you could do something with the teensy.
+ And, you know, so I would get these emails every couple months, and they were very excited. You know, he was, he was very enthusiastic. And, you know, I felt really bad, because I wasn't, you know, given him much help.
+ So, let me think about this last, last fall, last winter, I think it was, Ricardo emailed me and said, I've made a thing. You know, the COVID gave him all kinds of time to learn how to, you know, do stuff, circuit boards, and programming in Python.
+ And so he picked up the Raspberry Pi Pico, which is a little $5 board. And for $5, you get an amazing, amazing set of features, and what you can do with the thing is just so cool.
+ And he took this project that a guy in the Netherlands had done a number of years back for the Spectrum.
+ And basically, the project that this guy had done was a little expansion board, and a, I believe it was a serial, oh, it might have been a parallel, oh, it was, I think it was a parallel connection, actually.
+ It was a parallel connection over to a PC, and then there was a server running on the PC, I think might have been written in Turbo Pascal or something.
+ And so what you could do is, you know, you could type some commands on your Spectrum, and it would load and save to your PC.
+ And so Ricardo took this as his inspiration and replaced the PC with the Raspberry Pi Pico, and, you know, did the necessary voltage interfacing and some other stuff.
+ And then also, he reached out to Gustavo.
+ Gustavo has been programming in machine language on our favorite computer for a very long time, since, you know, since he was just above being a teenager, like most of us.
+ And Gustavo really, really knows the ins and outs of the ROM and the XROM and the kind of things that he can do.
+ He knows all sorts of stuff and is my go-to person when I, you know, have a question about, well, what about this thing?
+ How does that work?
+ And so Gustavo and Ricardo worked together.
+ Gustavo worked on writing some code that took up the, used up the free space in the XROM that would let you talk to Ricardo's board using the regular load, save, verify, merge commands.
+ And so they worked together.
+ And one of the things that was amazing to me is that Gustavo did not have access to his 2068, nor Ricardo's hardware.
+ So he did this all on paper, hand assembled, on paper.
+ Like, you know, like they did back in the day.
+ And every day, every time that, you know, we talked to Gustavo about this and he just popped off something off the top of his head.
+ And they're like, what?
+ So Ricardo reached out to me at the end of last year-ish.
+ And I said, well, you know, you've gotten to a certain point.
+ And I think, you know, what I could do to help you is hook you up with somebody who's also good with hardware.
+ So I asked if it was okay for Tim, Tim too, who's not been at some of our meetings recently, to come in and help out.
+ And so for many moons now, every Wednesday night, we've been getting together on Zoom to talk about this project and push it forward and, you know, report bugs and figure stuff out.
+ And a little while back, Jeff got voted onto the island.
+ And Tim had to step back because his work was killing him.
+ And so Jeff came up to speed super quick.
+ Also, we wanted to make sure that Ricardo and Gustavo's work was compatible with Jeff's video card work.
+ And so Jeff took Ricardo's design and turned it into some PCBs and overcame some hurdles in the past two-ish weeks and now has a working unit on his desk.
+ How's that for an intro, Jeff?
+ Works for me.
+ That's a pretty good synopsis of everything that's gone on.
+ And I just want to jump in and say that I've been extremely blessed to have worked with this group.
+ They're a bunch of really smart software and hardware guys.
+ And I just stepped in when it was necessary.
+ So I'm going to share my screen, if you don't mind, David.
+ Yep.
+ I got it set up, even though Adam didn't tell me.
+ Okay.
+ Are you seeing?
+ I am.
+ Yes.
+ Okay.
+ So this is a photograph I took of one of the two boards that I've built up.
+ And this shows what the mass storage board, we'll have to come up with a better name for it, is right now.
+ As you can see, it is all through-hole components.
+ So it is buildable by the hobbyist, and the code for the Pico and for the Flash are on GitHub and will be available once the project is released for people to build themselves if they want.
+ I expect, David, I'll put you on the spot here.
+ At some point, you'll probably have these available for as kits or as built objects, right?
+ Yep.
+ For people who like to burn their fingers, it'll be available as a kit.
+ For people who want to just plug it in, that too.
+ Yeah, kits are fun.
+ I've learned to grab the correct end of the soldering iron nine out of ten times with no instructor assist.
+ So I can guarantee that it's not difficult to build.
+ At any rate, it's kind of a tour around the board.
+ The Raspberry Pi Pico uses its programmable I.O. ports to interface with the Timex bus, but it also does all of the heavy lifting for file access and for file storage.
+ Right now, the files are stored in the serial flash that's on the Pico.
+ However, that is going to eventually be stored on the SD card socket that we have available.
+ All of the code that Gustavo has written to enhance the functionality of the XROM and the Home ROM are stored in this 512K by 8 flash.
+ There are commands that allow you to page this flash in and out if you want to use it for some other purposes, such as, say, for instance, a dock or a cartridge program.
+ We also have the ability to put in an SRAM.
+ Ricardo and I are working on that.
+ It was actually just yesterday that we finally fixed an interoperability problem between my new design and Ricardo's old design, if you will, for the PIO pins on the Pico.
+ So, all of that's working and with any luck, we should also be able to have 512K of static RAM on this board as well.
+ For those of you, well, I shouldn't say that.
+ For those of us who are crazy enough to want to run CPM on our Timex or for whatever else you might want to do.
+ So, that's kind of just an overview of the board itself and what's on it.
+ And as I said, it's easily constructible by anyone.
+ I usually do surface mount.
+ And I was telling David, I forgot just how relaxing it is to build through whole projects.
+ So, I might have to do that more often.
+ Let me interrupt you just for a sec, Jeff.
+ So, you know, we're talking about it being a storage device.
+ But there are just a ton of things that Pico can do.
+ And to me, that's one of the cool things about this is that this device is really, it's just an interface to, you know, to a Pico.
+ And it lets you do, you know, run code on the Pico and talk back to, you know, talk back to the 2068.
+ And it uses a couple of I.O. ports to do that.
+ So, it's not, you know, just a storage device, but it's like an amazing experimentation board with a coprocessor.
+ Drew, thank you for bringing that up because this thing could be a nightmare for people like us.
+ Our wives will never see us again.
+ That's right.
+ I'm not, we're not responsible for that part.
+ All right.
+ So, I'm only going to have a short demo of the actual board in action because there's still some, there's still some things that are in process of being, of being finalized.
+ However, I'm going to reset my time X.
+ And you can see now with everything running, we'll get the sign on message.
+ Plus, we'll also be notified that the Pico interface is up and running.
+ Now, the way that Gustavo has set up the interface, which I think is really, really nice, it doesn't use the restart eight method of grabbing hold of the bus.
+ He's done it a slightly different way.
+ So, once you've booted, and here's a demonstration of what's going on.
+ Once you've booted, you first have to tell the system that you have, that you want to load from the SD card.
+ So, you type in save, TPI, SD card.
+ And now the system is essentially set up so that any commands for loading and saving will be passed off to the Pico.
+ And now we can, in this case, we can do a load.
+ TPI is kind of your preamble to get, to send a command to the Pico.
+ And we're going to do a directory.
+ Now, the Pico boots up and goes to a directory called tap that is in the SD card.
+ And so, now we can get a directory of that particular subdirectory.
+ Now, this subdirectory fits on one screen, but if you go to a directory that has enough files that would fill up the screen, there's a prompt at the bottom.
+ And you can page down to the next page or pages of directory that you need.
+ And so, you can see, right now, we've loaded some stuff into the Pico flash to go ahead and load.
+ Now, I happen to like Frogger.
+ So, in order to load Frogger, we're going to do load, TPI, colon.
+ And file names are case sensitive.
+ That's important to remember.
+ Now, I just want to mention Frogger is a 38k byte tap file that contains three subtap files.
+ So, if you were to do this by tape, we would adjourn, go have lunch, and then come back.
+ So, I hope I've got this right.
+ I'm still learning this.
+ Now, what this has done is it's mounted the Frogger tap file.
+ And that's to allow the machine to automatically load everything else up.
+ So, we do load, double quotes.
+ And we have Frogger.
+ You can't hear it because I'm using my earphones, but the audio is playing.
+ Are you any good at this, Jess?
+ I'm a hardware guy.
+ I don't do software.
+ Oh, yeah.
+ Yeah.
+ So, you can see.
+ So, at any rate, you can see that this, as I said, is still kind of a work in progress.
+ But it's rapidly coming to the point where the hardware and the software will be ready for general release.
+ Even as it sits right now, it is able to allow you to load programs.
+ I tried saving some today, and I don't think I know the magic decoder ring settings to do it properly.
+ But I was able to get it to save and load a program that I wrote, but sometimes it barfs and doesn't like that.
+ So, as I said, I think that's more me than it is the software.
+ And are we looking at this with your video?
+ Oh, yeah.
+ Yeah.
+ My Timex is the video display ranges somewhere between god-awful and completely unusable.
+ So, yeah, this is my video card.
+ So, Rui asked if it supports saving.
+ Yes.
+ Does it support TZX?
+ No.
+ But, to me, this is the brilliance of the design.
+ The code that runs on the Pico is all written in Python.
+ So, and like Jeff said, that's going to be up on GitHub.
+ And, you know, you don't necessarily have to run whatever that body of code is.
+ You know, you can put your own code on there, or you can take that and extend it, right?
+ So, neither Ricardo nor I have spent any time trying to figure out how to load and parse TZX files.
+ But somebody else could.
+ And then that could get added to the feature set because it's open source hardware and open source software.
+ So, this is the result of many, many moons of work.
+ A lot of, you know, folks spend all kinds of time.
+ And we are shooting to have it available by November.
+ That's the goal.
+ Waves or MP3s?
+ No.
+ No waves or MP3s yet, Mike.
+ More likely a wave would be easier format to support.
+ And actually, there is another version of the hardware that Tim Horner has been working on that has one of the pins from the Pico connected to the ear port line on the expansion bus.
+ So that you can load a, you can load a program as a WAV file directly into the computer from the, from the Pico.
+ And, yes, go ahead.
+ Sorry.
+ This is Gustavo.
+ Hi.
+ Remember that you can not lose the audio port.
+ You can send the command TPI colon tape and move the, the input output to the normal ear phone and mic connector on the, on the Timex.
+ You can load a WAV file directly to the Timex and then save it to the, to the Pico.
+ Yeah.
+ Not an interface, but you can use both mode mode in, in the same time.
+ Yep.
+ Yep.
+ Yeah.
+ So, you know, that's one of the things that I've been working today.
+ I was working today on the documentation and one of the, um, one of the demo programs that, uh, Gustavo included in the documentation is in essence, how to port a program from tape to, uh, you know, to a tap file.
+ So you load, you know, you can load a tape and you can switch, you know, uh, which interface you're going to be saving to save to the SD card and then boom, you're done.
+ It's really, really, really fun.
+ Um, and I put the link to, uh, the very minimalist website about this, um, in the chat.
+ And, um, there's a thing, a form at the bottom where you can sign up for, you know, just plugging your, your name and your email and we're building a little email list.
+ So when we're ready, we'll let you know.
+ Um, uh, David, can I ask Carl, uh, would the Albuquerque group be willing to get a pre-production version of this thing?
+ To help us beat out some of the bugs.
+ I don't see why not.
+ You know, I'm sure Adam would, would love something like this to play with since he's got more time, I guess, on his hand than, than most.
+ Yeah.
+ And Adam, you know, and it's funny because Adam is, is always the test case when, when we're talking about this stuff and I'm like, okay, but it has to be, you know, it has to be masterable by Adam.
+ You know, Adam has to be able to understand it and master it.
+ Uh, you know, because he's, you know, in a sense, he's the youngest of the 2068 users among us.
+ You know, he's the one with probably with the least amount of experience in terms of, you know, not having had one as a, as a kid or something.
+ And I think it also kind of will give us a, you know, and, and, uh, a reference point because, you know, we have the back bit, right?
+ We know that's another SD card thing.
+ We also have, uh, he has the div, uh, IDE, right?
+ Which is yet another, uh, SD card storage medium, right?
+ Granted, it only works in Spectre mode, but you know, the Twister board, uh, uh, it works on the 2068.
+ I'm pretty sure that he's tried it.
+ I'm not a hundred percent sure, but I think it does.
+ Um, the only other kind of thing is I got a question, a couple of questions about this.
+ This is obviously an expansion board, right?
+ I think this is meant to design to go into your, your expansion thing, David, that you have for the 2068.
+ That's a good point.
+ Um, you know, I have a street expansion board and, uh, in the course of doing this, one of the, the, uh, potential issues that came up with was what if you have two boards on the bus that both want to use memory, right?
+ Like this one uses, it swaps in for the home, home ROM and the X-ROM.
+ That's where, that's what that flash chip is for.
+ Right.
+ Uh, and it has that, that big old chunk of, of SRAM that, that Jeff put on.
+ Um, but at one point Jeff had SRAM on his video board.
+ And so it led us down to the, to the, let us down the, the, the path of, well, how do we deal with that conflict?
+ And so what we decided was there's an unused pin, um, on the expansion bus connector that is relatively close to the not BE line.
+ And the way we've worked it out is that, um, that, that pin runs, uh, the, the, the BE, the not BE line from, uh, from any board runs to that unused pin on the socket in front of it.
+ There's a little jumper that you can select, which one, which way it'll go to.
+ And basically, um, the, the board furthest back from the computer is the one, if it wants to take over RAM, it's the one that gets to take over RAM because that signal gets passed forward.
+ And every board in front of it sees that signal and gets out of the way.
+ So we had developed a little protocol for attempting to minimize collisions.
+ So, yeah, that kind of brings up, uh, go ahead.
+ Well, and Carl, this is, uh, this is a board that I've designed that incorporates that protocol.
+ Uh, it also, um, it has four slots for, uh, expansion boards, uh, a legacy slot for, let's say a disk drive.
+ Port that if you want to put it on the back and also it has a relay that will allow you to, um, power up, uh, the boards, including the legacy expansion slot from an external five volt supply so that, uh, you don't overtax the internal supply.
+ Hmm.
+ Okay.
+ Cause the other thing I was thinking is, you know, I mean, if we could incorporate, uh, maybe some more, you know, other board functions into this board.
+ I think there's room, uh, one thing that comes to mind is the spectrum ROM.
+ I think you probably have enough room right in that five 12 K you could probably put a spectrum
+ ROM in there and then bank that in.
+ So you could kind of make it a, you know, if you wanted to boot into spectrum mode, uh, or use the spectrum ROM instead of the time X ROM for, you know, a spectrum game that you could do that with this board.
+ Right.
+ Gustavo.
+ Yes.
+ The spectrum ROM, you can put the, the image on the cartridge.
+ If you have a full 64 K of RAM, you can use the 16 lower, uh, address to put there, the ROM for spectrum.
+ And then after the switch, the input output port, you enable in the lower part, the spectrum ROM.
+ Uh, the spectrum does not use the port to handle 44 and never switch out this memory.
+ This is protected by the input output uses for, for the spectrum.
+ Uh, that is there, the way in order to put the, the ROM, the spectrum ROM on the lower part.
+ In parallel, I don't know if, uh, you can set up a, an image of the spectrum ROM in the flash, and then switch this specific part of the flash memory to the lower part.
+ But in this case, you can switch the, the spectrum ROM as a home ROM.
+ Okay.
+ In, in my solution, you can put the spectrum ROM in a doc bank.
+ Okay.
+ Two options to put the, to change the ROM.
+ And Carl, Ricardo demonstrated this to us, um, uh, maybe two or three weeks ago, he's been on vacation, but, um, he, he did a little demo of, you know, booting up in, in, in 2068 mode, and then, you know, sending a command to the, to the Pico to switch to the spectrum ROM and then loading something from the, um, you know, from the SD via, uh, in the spectrum mode was really neat.
+ Right.
+ Okay.
+ Well, that's kind of covers, that's kind of one question I had is let's, you know, maybe we can incorporate, you know, all these spectrum ROM expansion boards, right.
+ So we don't have to have that anymore.
+ This, this can actually, uh, uh, do that function as well.
+ Right.
+ So it can, it can turn the 26.8 into a spectrum.
+ Yep.
+ Uh, the other thing is kind of goes to the, uh, uh, maybe the expansion bus.
+ So, you know, obviously we had twister boards and this, this board here obviously doesn't have a, uh, uh, an expansion because I think it was meant for, like you said, to plug into these.
+ Oh no, there's a, there's a, there's a, there's a, an edge connector on the back.
+ Oh, is there on that?
+ I didn't see that.
+ Oh, so yes.
+ That connector is, is, is on that board, the 2068 board.
+ Yeah.
+ Okay.
+ On that board, but not on the Pico board itself.
+ There's no, it's just got the one connector.
+ Um, so I guess maybe either on Jeff's expansion board, maybe we can, you know, on the right side or left side or whatever side makes sense, maybe make a spectrum bus edge card.
+ So that you can kind of combining a twister board with the 2060, you know, you, you see, I'm going with this is you kind of want to cover all those bases so that you can plug in spectrum, uh, peripherals, um, and Timex peripheral, right?
+ So you can, you're covering both bases with the one expansion board with that, you know, you say that the, the back side of this board, maybe you have a two versions, one 2068 expansion or spectrum expansion or 2068 Portuguese version.
+ I think Carl's saying, um, you know, on one edge, you have a, like, for instance, as, as it is now it's, it's sort of straight through there's the connector that plugs into the 2068.
+ And then the other end of the board is an extension of the 2068 board.
+ Um, but zebra, a Gizlian years ago came out with this twister board, of course it was huge, but, uh, they came out with a twister board that did the same thing, but also had a right turn on it.
+ That had the, um, um, um, spectrum bus.
+ And that's how you were able to plug the, uh, the zebra floppy, uh, the FDD three into a 2068.
+ Right.
+ Yeah.
+ So I'm just kind of, I'm just kind of think, you know, since we're kind of redesigning this, uh, you know, maybe let's, let's kind of throw, you know, I hate to say it, the kitchen sink at it.
+ I don't think it's, I don't think it would really be a bad idea because, you know,
+ Otherwise you're going to have to, okay, I want to do spectrum stuff.
+ So I gotta, I gotta put a twister board somewhere.
+ Yeah.
+ Right.
+ Well, let's, let's just maybe think about combining all of that into this one board and then everybody's issues or, you know, potential having to have more than one board kind of goes out the window.
+ Right.
+ We've, we've, we've solved that problem.
+ And I don't think it would be a problem.
+ You know, the twister board just rearranges the lines, right.
+ That, that go to the spectrum bus.
+ There's no new lines.
+ Well, there's some lines in the spectrum that 2068 doesn't have and vice versa, but you know, um, it's, it shouldn't be, there's no logic involved there.
+ Right.
+ There's, it's just basically routing the lines to the proper place on the edge card connector that you'd have to create.
+ Right.
+ I guess it would, uh, depend on how that, their new, uh, uh, their new, uh, scheme works would work with that spectrum bus, I suppose.
+ If it had any effect on it.
+ Yeah.
+ I don't think it would.
+ Cause it's like, you know, this, this actually potentially could work on a spectrum, right?
+ If you hooked it to a twister board, I don't think it would, you know, it should probably work on a spectrum as well.
+ It's just the edge card connector would have to be, you know, changed to a spectrum.
+ But the, the, the main point is, you know, since we're hooking this to a 2068 and we want to potentially maybe use spectrum, you know, peripherals, uh, in addition to 2068 peripherals within, you know, we, we, that's why the twister board exists to begin with.
+ Right.
+ And so, uh, I think if we could incorporate that into one of the boards, you know, either Jeff's expansion, you know, expansion board.
+ If this plugs into, or, uh, maybe on this board itself, I don't know on, on the Pico board itself, whatever, you know, uh, but the, you know, we have to be kind of cognizant of, you know, peripherals, you know, how big they are.
+ I don't know that the right side, you know, the, having it on the right or left side of this board may be a good idea because of some of those peripherals may hit the back of the, of the computer.
+ Right.
+ They won't be able to fit in there.
+ Right.
+ So, um, you know, there's things like that to consider, but, uh, on the right side, you'd, you'd probably have to, you know,
+ I guess you'd probably have to get over some to be, to have, if you want to make sure you were clear for anything that went on the right side.
+ Right.
+ If, if you're using the expansion board, but I think if you put maybe like a spectrum edge card on top of the Pico board, then that, I don't know, that's kind of a cheesy thing too, because now that connector is way the heck up, up here, you know, way above the computer.
+ Because that board plugs in, uh, vertically, right.
+ On that expansion.
+ I think that that might speak to something I was going to bring up a minute ago was to me, a case for putting as much into the kitchen sink as we can is just the number of little add on doohickeys that do not have a pass through.
+ And when you want to put more than one of those on, it gets to be impossible.
+ Right.
+ Right.
+ Yeah.
+ And I was like, oh, I can have this or I can have that, but I can't have both.
+ And the existing expansion things don't solve that problem.
+ So Ryan.
+ Jeff's board does.
+ Cause he has four slots.
+ Three slots, but they're not edge connectors for other peripherals that expect the edge connector.
+ That's what I'm talking about.
+ What's a, what's a, what's an example of an edge connector or a device that dead ends that you're thinking of.
+ Let's see.
+ Probably stuff like this.
+ Well, let's see that.
+ That'll go away.
+ That's taken care of by the video board.
+ Exactly.
+ So, you know, okay.
+ So there's, there's, to me, there's, there's a couple ways.
+ Well, okay.
+ Yeah.
+ Right.
+ You're correct.
+ We're absorbing this.
+ So that one goes away and you can knock out several of them.
+ I still think it would be kind of nice that, yeah, you've got the one in the back.
+ So probably if we put enough in there, having the one on the back pass through then might be sufficient.
+ I always kind of thought, well, why can't we, what would be a good scheme?
+ You know, like it's sort of that expansion board, but you have, gives you multiple edge connectors, but incorporating all the useful things into one device is a way of solving that.
+ Well, and, and Ryan actually, um, uh, I, I, I did a re-spin of that board and it now has, um, an edge connector kind of like the, the, um, well, it has an, it has an edge connector, like the one that, um, uh, you know, is on the Pico board that Jeff showed.
+ And it can either fit in a slot or you can solder a, uh, you know, a regular edge connector to it, which is usually.
+ I've got a gender changer that I made.
+ It just sticks right into there.
+ Yeah.
+ And that's what I was thinking too.
+ It's a little card about that big.
+ Yeah.
+ Solves the problem right there.
+ Yep.
+ Well, okay.
+ Then if those could be available, that'd be pretty cool.
+ Yeah.
+ I'll just say this to, to Carl and Ryan.
+ It's a matter of time and money.
+ Yeah.
+ I mean, there's.
+ I really meant to grab this guy, but.
+ What's that?
+ What is that thing?
+ That's the back bit.
+ Let me spotlight you for a second Ryan.
+ Okay.
+ All right.
+ Give us a, give us a full 360 on it.
+ All right.
+ So the back bit that can plug on to the end, of course.
+ And that would end, uh, you know, that would end the chain.
+ You would everything, everything, all these things are cabooses.
+ So there's really not.
+ But this peripheral is only input up, but you can plug in, you don't need the.
+ the twisted lines to, to, to plug in this or not.
+ Just only the, the interface one or any mass storage device.
+ You need the full address change for the 2068 to the spectrum.
+ Normally all the peripheral and 90% of the peripheral use has only the input output lines, address and data.
+ And, and also the, the nine volts, the powering.
+ You need to put a regulator because the timer has 15 volts on, on the power pin.
+ Yeah.
+ That's right.
+ You do have to drop the voltage.
+ Well, here's, uh, it would not be that difficult to incorporate a twister, um, functionality.
+ Uh, as long as we, we'd have to look at, at the subtle differences between the spectrum and the Timex bus.
+ But, so, I mean, all of this is possible.
+ And, you know, the beauty of it is, is that, you know, the board, the, the expansion bus board that you have right now, Jeff, that can, you know, it's, it's not terribly expensive.
+ It's probably expensive because there's nothing to it in terms of, of, of, you know, it's not populated with chips or anything.
+ No, but for, for example, in, in my case, I had the FDD3 from Portugal using on the Timex, uh, us version.
+ Okay.
+ Computer and use the twisted board and also the, the, the interface for the system disc does work perfectly.
+ And, and also I have the ARCO, DICS drive.
+ If I need to plug in both DICS system at the same time, I put first the ARCO because the ARCO has the expansion of the bus on the back and then put the, the conversion bus board and then the FDD3.
+ That could be possible.
+ If the, if the chef created another version for Spectrum, for example, to get the expansion bus in the Spectrum mode or, or 2068 Portugal version, and we can plug in directly the FDD3 interface without any, any changes.
+ Yeah.
+ Yeah.
+ That could be possible.
+ Or just do another spin of, uh, Jeff's expansion board, but with, uh, you know, Spectrum bus coming off the side, like Carl suggested, or a twister board that plugs onto the back with a Spectrum, uh, bus that comes off the side and the 2068 bus.
+ If you think to support the Spectrum, you need to support nine volts too on the, on the power pin.
+ Yeah.
+ So yeah.
+ Yeah.
+ You just put a voltage regulator in there as well.
+ And the problem is to replace the ROM because in the bus you have the roster select signal working in, in, in one, when you put in one there, you disable the, the internal ROM.
+ You need to also disable the, the Pico ROM.
+ You need to put a diode or whatever directly to the flash in order to deselect the, the, the memory selections.
+ Okay.
+ Also the VE.
+ Well, you know, I mean, the main point is I just wanted to bring that up, right.
+ Just to put it into, you know, into the brain sauce so that you kind of start, you're thinking about that for the, for the final design, right.
+ Let's, let's figure out some way, I think, to incorporate some type of twister.
+ In fact, maybe, maybe a slot or two on your expansion board, Jeff, could be actually Spectrum bus instead of Timex bus.
+ So you could theoretically plug in, I don't know, I don't, I don't see really the use case for that,
+ but maybe you could plug in a Spectrum card.
+ The only, the only one I could think of is maybe like a diagnostics cartridge, you know, for the Spectrum like this,
+ but it obviously has the, the female connector, right, not the male side.
+ You know what, Carl, you know what, um, I forgot about that, but what you could do is make a twister, um, stub extension board.
+ Thank you.
+ Yeah.
+ Yes.
+ Yeah.
+ And then that would plug into one of the, you know, plug in vertically, but go have a horizontal port out the back, right.
+ Or something like that.
+ Well, horizontal or vertical.
+ Yeah.
+ Either way.
+ Yeah.
+ That would be a, that would be a nifty solution.
+ And, um, yeah, cause I know I'm, you know, obviously looking at your, you know, your twister board, right.
+ This is a twister board with the, with the Spectrum ROM.
+ So that this is kind of what my idea is I'm thinking about is incorporating these, this, this functionality in that system setup, right.
+ So we don't have to buy this board anymore.
+ I mean, it'd kind of be not as, uh, financially lucrative, although these are, you're now selling millions of these.
+ But, um, the other thing I was wondering is obviously, you know, we're talking about just video board as, as a feature set, maybe of this, but what if you didn't want to buy that and you still wanted to use, uh,
+ you know, the, the video that you've got on this, that goes to the, to the Spectrum HDMI thing.
+ Um, uh, you know, my kind of question there is, cause we were doing stuff last weekend, uh, we were trying to see if the audio was coming out of this or out of the HDMI.
+ And it looks like there's some, it looks like there's traces here.
+ I haven't tried this particular board, but we couldn't get the audio out.
+ Uh, there is an audio pin, right.
+ In addition to ear and mic, which are separate pins, but the audio pin or the sound pin, I think it's called, uh, we were looking at the schematic and I was telling him, well, you can see where they combine the signals.
+ Yeah.
+ Right.
+ Um, so on the sound pin, you should be able to hear your, your mic sounds and, and the AY chip sounds should be coming out of the sound pin.
+ Uh, and cause he was trying to capture some video and of course he couldn't capture the sound because it was using the AY chip.
+ So it wasn't coming out of the, uh, mic jack.
+ Yeah.
+ Um, and I don't think you pull that pin into this, uh, nine pin, you know, mini din.
+ It, it goes in, but it might be on the wrong pin for the, um, the, the HDMI adapter.
+ Okay.
+ Okay.
+ So maybe, you know, that's another thing is maybe if we could, uh, figure out how to incorporate some, maybe sound here.
+ Maybe have a, uh, a 3.5 millimeter jack that's on this board.
+ Oh, that's a good idea.
+ Yeah.
+ All right.
+ You can plug in speakers, right.
+ So that you can, uh, you know, amplify the beeps and the AY chip together.
+ Right.
+ Beeps and the boops.
+ The beeps and the boops.
+ And, uh.
+ I don't want to attenuate them.
+ No, no.
+ You want that full volume.
+ Unfortunately, we, we, there's no way to shut the speaker off inside the 2016, you know, it's permanently hooked up.
+ You can't, we can't turn that off.
+ Just hold my beer.
+ So, you know, I'm still thinking that maybe this is valuable if they don't get Jeff's board.
+ Once they get Jeff's board, then this is kind of redundant, but it's still another option.
+ Yeah.
+ Well, and, uh, one, one reason I mentioned my video board and I should have, I forgot to also mention the mass storage board will work fine without my video board.
+ Right.
+ So if you want, if you want to use your Timex video.
+ It sounds like if you just had, you know, as you were saying, David, I think, you know, you have these card versions of these things, you could just slot that in instead and then, or the video board.
+ Yes.
+ And so Rui, can you show the thing that you're showing in chat?
+ You were, you were just talking about it.
+ And I'm going to go grab a, a board to show y'all.
+ Yeah.
+ See a picture in chat.
+ I'm not sure.
+ Rui, you should be able to share your screen.
+ You said it was a TC board.
+ Um, yeah, I mean, I see a picture in chat.
+ I don't know.
+ What are we looking at?
+ Is this a, um, what is this thing?
+ I see.
+ Are you, are you only spotlighted?
+ Am I only spotlighted?
+ I don't think so.
+ Let me, uh, I don't think so.
+ Let me, let me bring up this picture and let me just rotate it first.
+ Maybe he's not, uh, able to.
+ Yeah.
+ Maybe he's not able to do a screen show video because you've, you know how we've kind of
+ blocked things so that people can't.
+ No, I've, I've got it set.
+ So anybody, this is, you know, the Adam moment.
+ Can y'all see this thing?
+ Yeah.
+ Yeah.
+ I was looking at it.
+ I don't know what that is, but obviously it's got a twister board there.
+ Yep.
+ And it's got some Ram.
+ It's got a 60, that's a Hitachi Ram chip.
+ And that looks like on the right-hand side, a flash chip.
+ And I'm guessing the thing with the white sticker on it is probably, uh, an EEPROM.
+ And then like you were saying, Carl, that's probably video output on the left-hand side.
+ Those are giant resistors.
+ And it shows use.
+ Hi, are you seeing me now?
+ Yeah.
+ Okay, good.
+ Actually, it's, um, interface for, uh, Timex 128 to have compatibility with, uh, Sinclair 128K.
+ And, uh, who made it?
+ That was Vito, not me.
+ Oh my gosh.
+ Together, he was able, able to work and adapt it for the, another spectrum interfaces.
+ But it was a bit of a hack that he did.
+ Uh, some, uh, uh, materials from Aliexpress can be exact to connect to another interfaces.
+ And it is just like that.
+ Or connecting other spectrum interfaces.
+ I'm using another interface connected here for having an NSD card.
+ Interesting.
+ Uh, obviously, uh, obviously a spectrum bus, cause it only has the four pins before the.
+ Yeah.
+ The key, so it's probably, I'm assuming a spectrum bus.
+ Yeah, but I'm using a TC, not, um, not a TS.
+ Okay.
+ Yeah.
+ Uh, and that goes, that goes to a TC, TC 2068, right?
+ Pardon?
+ That goes to the TC 2068, right?
+ Yeah.
+ Because the 2048 already has a spectrum bus.
+ Oh, okay.
+ And this one allowed me to connect to a spectrum interface for having an NSD card for loading software.
+ Okay.
+ Interesting.
+ And this board use or emulate any storage or any, I don't know.
+ This one has got 128k memory and, uh, four homes, one of, uh, uh, a couple of homes is for 128k compatibility.
+ Okay.
+ Okay.
+ As a spectrum 128k, right?
+ Right.
+ Yeah.
+ It's, uh, like a Timex 128k, it's maybe 80% compatible or something like that.
+ No, great.
+ Yeah.
+ Notice it has a, uh, DB9, which is probably, is that a serial port or a joystick port?
+ Probably joystick.
+ Joystick port.
+ Joystick port.
+ Okay.
+ The expansion board, the, sorry, the expansion connector you are, you have in the back is because
+ the Timex computer has a spectrum bus from the, from the manufacturer.
+ You cannot need switch any line.
+ You put one-to-one.
+ Yeah.
+ Basically, yes, in, in case that the, if you are using the, the US version, we need to change
+ the position of the address.
+ Yeah, that's why a chef need to rewrote the extension.
+ It's not direct one-to-one need to remap the, the address and also to get the compatibility
+ with your extension.
+ Yeah.
+ No, the idea is to put our bus in the same position like you, for example, okay, but maintain compatibility
+ with the new, with the new version.
+ And I noticed, and I noticed too, there's a, uh, there's a 3.5 millimeter jack.
+ I imagine that's audio, right?
+ Audio, yes.
+ And you got, uh, uh, and, uh, all the one video, RGB.
+ Yeah.
+ RGB, okay.
+ Now, the, the, the, the, the idea for the, for the interface for us is to continue with
+ the 2068 deployment because in the spectrum world, we have many, many options.
+ Yeah.
+ Different solution.
+ The idea is to put an interface that's only works on the 2068.
+ This is for, for, for, for all the white or different time.
+ Yeah.
+ Yes.
+ Interesting board though.
+ I don't know if there's any, uh, information somewhere on, on how that thing's built.
+ Ryan and Carl, here's my next version.
+ The newer version of that, um, expansion card.
+ And so the video card, and I just solder, uh, a connector to these lines.
+ And instead of, um, uh, sticking, uh, being at a 90, you know, parallel to the back of the
+ computer, it, it sticks out to, but if you, you could just stick this, you know, into,
+ um, Jeff's expansion bus without a problem.
+ You'd have to cut the key though.
+ You're.
+ Oh yeah.
+ I do need to cut a key.
+ Yes.
+ I got to do one more thing to this one.
+ Right.
+ And I see, I do see the sound line.
+ I do see the sound line goes up and goes to the bottom pin there on the four.
+ Yeah.
+ You have the five pin.
+ So I'll have to take a look at that because we get, we didn't get any sound out of this
+ TV.
+ Right.
+ So, um, and I know I was looking at one of the spectrum things as I took it apart.
+ Cause I'm getting, you know, I'm working towards getting the RGB to his, uh, Amiga monitor.
+ Right.
+ So, um, I had a couple of questions about the video on that, but anyway, I mean, I'm, I'm,
+ I'm working through that, but it's the, the main one was the sound.
+ And I noticed there is like mono sound and I, and there is a left and right sound that goes
+ into this, into this.
+ So, uh, the Sager connector, I think only sports mono sound.
+ Okay.
+ I have a question.
+ I have a question.
+ We have a, uh, in the same space between the, the slot.
+ The idea is, is possible to put in a screw to pass all the boards and put in, in hard location,
+ the boards that improve the, the, the movement or to hangs the, any issue related to the, and
+ loss of the connector, a screw where inside the expansion board.
+ So they can kind of, to pass all the boards, a plastic screw with a separator in order to
+ put a big screw to, to put solid three or four expansion boards.
+ Oh, it would have more than one.
+ Yeah.
+ I see what you're saying.
+ Gustavo, you want something like a card cage to keep all the boards from wibbling and wobbling
+ around.
+ Exactly.
+ But that's, if someone has, knows a 3d printer guy.
+ Oh, okay.
+ And what would life be without Rampack Wobble?
+ Wonderful.
+ Carl, I think you were asking about what that thing was.
+ And I believe that that is from Don, um, Dindang, Superflow.
+ Yeah.
+ I think I have, like, I've seen one of those.
+ It'll take me a bit to remember where I found, where, where that was.
+ But I remember he showed, he showed something similar to that at one point.
+ Well, you know, that kind of brings a point about the video thing.
+ So obviously, you know, in this board, right, you're using the LM1881, right?
+ I believe that's how you get the composite sync out of it.
+ Right.
+ So I'm kind of looking at this board now, and I haven't hooked this one up, but this
+ one, right, you have none of that stuff on there.
+ It's only got four components, two resistors and two diodes.
+ Yeah.
+ Yet you have the video out.
+ So I don't know where the schematic for this is, but obviously you simplified it or you figured
+ out you didn't need to use an LM1881 anymore for that to work, I guess.
+ So I don't know, because, you know, there's a ton of circuitry that's on your old board,
+ right?
+ That you just, it's gone.
+ You didn't need it anymore on the new board, on the Twister board.
+ So yeah, it's not entirely required, but I put it on in case, you know, folks have decided
+ that they want to use something else.
+ Like you could, for instance, take the output, you know, from that jack and you don't have
+ to put it into an HDMI converter.
+ You can, if you have an old CGA monitor sitting around, you know, you could feed it into that
+ because the signals are there.
+ That's kind of what, you know, his, that old Amiga monitor is.
+ It's a RGB monitor, right?
+ Right.
+ You can either have analog, analog RGB or digital RGB, which is what the Timex is.
+ Yep.
+ And, but, you know, sync, right?
+ When you're in digital mode, I think it only takes, or it may need horizontal and vertical
+ sync.
+ You know, that's where I'm kind of playing around with this.
+ Or maybe it'll just take composite sync no matter what and figure it out.
+ And, you know, I have the schematic for the monitor, but it's like, you know, it's, it's
+ third party, you know, it's, it's very calm, you know, it's a compact schematic and they
+ go through switches, you know, when you switch the different modes and it's like, so I don't
+ really know, you know, I was just going to hook it up to his monitor and try it, but I couldn't
+ get those connectors that you were using.
+ Well, you know, I ordered three or four times from Amazon and they would send me something
+ slightly different.
+ It wouldn't fit.
+ It's a nine pin mini den, but either the pin was like offset or I don't know, something
+ wouldn't fit, you know?
+ And I was like, well, I can't really tell guys what exactly this is.
+ You know, you keep, I keep ordering these and they're wrong.
+ So eventually what I did was I just, you know, I've got this now, which is a, uh, SCART
+ connector.
+ It goes to the Genesis two, right?
+ So it has the Genesis, it has the connector that goes into your, you know, your video
+ jack.
+ It's the right one.
+ I've tried it.
+ It actually plugs in and fits now.
+ And then of course, on the other end, I can do whatever I want with these, these wires,
+ you know, it has RGB and, and all that stuff, the audio and, but you know, that's kind of,
+ um, where I'm at with, with at least Adams, right?
+ I mean, this will probably work for some other RGB monitors too, if we get there, but
+ it's like, you know, do I need 75 Ohm termination with his monitor?
+ Do I not, you know, things like that.
+ That's kind of why I got a breadboard this first, see what really works with his monitor
+ and then we'll go with that.
+ But, um, the sync thing was kind of nice cause you, you could get horizontal and vertical
+ sync out of the LM1881, even though you're not really using all of that.
+ Right.
+ It's still, the pin's still there and it's still spitting out that information.
+ Um, but on the, on the twister board, like I said, there's none of that.
+ So, uh, you must be just taking the, the, the composite video.
+ Yep.
+ Yep.
+ The Sega devices will accept that.
+ Right.
+ And just figure out the sync from the composite video and just throw away all the video information.
+ So, um, I'm not sure that his monitor will do that, but you know, Hey, I, you know, I plan
+ to try it on that board as well, you know, cause the pinouts are all the same, you know,
+ the RGB is the same.
+ Um, and that's the other pin out, right?
+ That's a nine pin pin out.
+ Yeah.
+ Is it, um, is there any standard for that for RGB?
+ I don't think so.
+ There's probably as many standards as there are monitors.
+ Okay.
+ Okay.
+ Yeah.
+ But you know, I mean, how, you know, look, look at it from a, from a, like a VGA monitor
+ standpoint, right?
+ That's analog RGB.
+ So I don't know.
+ Uh, there's probably some interface out there that somebody's made that converts digital
+ RGB to analog RGB.
+ Cause it's just, you're going to have to have like some DDA converters are in there, something
+ to, to get the natural voltage to, you know, instead of zero to 55, it, it has to convert
+ that into an analog voltage.
+ Right.
+ So, um, but there's some, probably something out there to do that just so that we may be
+ able to hook this up to maybe a VGA monitor.
+ I just don't know about the refresh, you know, the, the refresh rates, right?
+ Because I think a lot of VGA monitors run up in the 31 kilohertz range.
+ 31.5.
+ Instead of the 15 kilohertz.
+ Yeah.
+ So the 15 kilohertz, which I think we need this to work at for the video to work on this.
+ So I don't know if maybe a multi-sync VGA monitor might work and go down that low, but
+ maybe not.
+ I don't know.
+ I mean, most of them, these, most of them these days are going to be multi-sync, right?
+ We didn't really have that problem.
+ Well, we had that problem in the eighties when, yeah, we didn't have multi-sync VGA monitors,
+ but I think ever since then, you know, those are pretty much long and dead because they're
+ kind of specific.
+ Yeah.
+ But once, once the multi-syncs came out, I think, you know, 90% of what's out there would
+ be a multi-sync.
+ Yeah.
+ Anyway, so that's kind of what I'm doing with video-wise.
+ And then, like I said, the audio, we couldn't get any audio out.
+ So I see that it goes to that pen.
+ I didn't desolder the jack to see where it went.
+ I guess I could have owned it out too and figured it out that way.
+ But maybe we'll need to just jumper it over to one of the other audio lines and see if
+ we can get it to come out of this TV.
+ Do you want me to send you one of these new ones without the mini DIN connector soldered
+ in so that you have just solder holes?
+ Well, that probably would help, you know.
+ Okay.
+ I mean, yeah, but just because I would like to get sound out of it.
+ Since you have it, you actually have a trace that comes off of that.
+ We should be able to use that.
+ You know, that would be nice to actually hear sound out of this TV.
+ Yeah, yeah, absolutely.
+ Mike, which edge connector?
+ You were asking about what the finish was.
+ It's probably just tin.
+ We're not going to do the gold-plated stuff, man.
+ Lead solder.
+ Yeah.
+ Mike, you're muted.
+ So, yeah, if you live in California, you can't buy this.
+ It's not ROHS, whatever that is.
+ Right, right.
+ No, one of the reasons why I've shied away from edge connectors is because of the wear on
+ the copper.
+ And honestly, I don't know how to specify a board when I send it to the board house to
+ get the right finish on it.
+ So what I did, and I suspect what Jeff did, is you can make, you can just draw a rectangular
+ spot on the, you know, top and bottom solder layers, and it'll get coated with solder.
+ Right.
+ Yeah.
+ I know there's a, I know there's a Hazel, right?
+ H-A-S-L option.
+ Yeah.
+ Which is kind of made mainly for gold-plated edge connectors, but that adds quite a significant
+ cost when you, when I tried it.
+ It was like, wow, that's a lot.
+ Yeah, Carl Hassel is hot air, surface leveled.
+ You can either get that tin or leaded solder.
+ What you'd want is ENIG, E-N-I-G, which is electro-plated nickel and gold.
+ Okay.
+ Because they need to, they need to put a nickel layer down to act as a buffer between the copper
+ and the gold.
+ And then you, then you need to specify the thickness of gold you want plated down there.
+ And typically you go for like 30 micro inches or something.
+ That's from way back in the day when I was using cartridge connectors for work.
+ And we got away from that quick.
+ Yeah.
+ And I, and I know like, like Jeff was saying, I tried that on one of my boards because I was
+ making these little cartridge boards for the 1000.
+ Um, and God, that was like, the board was like, you know, $2 before doing the hassle with the
+ gold thing made it like, I don't know, $10 a board.
+ I was like, well, we're not doing that.
+ Yeah.
+ Yeah.
+ Yeah.
+ And, and from my perspective, I use, uh, JLCPCB.
+ I use their, um, easy EDA, uh, uh, software, which is, you know, runs in a web browser.
+ Um, and when, you know, when I go to build the board, I, you know, just click the buttons
+ and follow the directions.
+ But to your point, Carl, you know, you get a series of radio boxes of, you know, what
+ finish do you want?
+ And, you know, I just pick, I don't remember what it is that I pick.
+ Um, usually it's the one that comes with it.
+ Uh, but I did, I did, uh, you know, look at Enig once and it was prohibitive.
+ Yeah.
+ Yeah.
+ Well, and you, you only really need gold.
+ Uh, gold plated, uh, edge connectors.
+ If the board is going to be somewhere where it's hard to get for our stuff.
+ If you have a connection problem, you just cycle the board in the connector a couple of
+ times and wipe it clean.
+ Yeah.
+ Yeah.
+ We're a little bit better than, I mean, the, the, the technology has improved a little
+ bit in 40 years.
+ You know, yeah, it would be nice.
+ It would be a nice to have, like I said, if it wasn't so expensive to do, you know, if
+ it was like another dollar a board or something like that, that's, that's reasonable.
+ But, you know, when it's like, you know, three times the cost of a regular board, it's like,
+ um, you know, now I don't think I want to, especially since it's going to just be, well,
+ no, I guess all the, all the expansion cards will be edge.
+ You know, the edge will be what we're talking about here.
+ They won't, it won't be a connector soldered onto them.
+ Right.
+ Um, I mean, ultimately, if, if you really want to do something like that, a Euro card connector
+ is not that expensive.
+ That's true.
+ So that's true.
+ Yeah.
+ Cool.
+ Um, Carl reposted a link to the TMX one 28 K, which is the thing.
+ Okay.
+ Well, and that then has a link back to Don, uh, Don's work on the, on that GitHub page.
+ Where is Don?
+ I, God, this guy just does all kinds of shit for the, well, he has, you know, been years
+ and years ago.
+ I don't know if he's doing much.
+ He's, he's still making, you know, stuff.
+ He's still, uh, doing, um, you know, we should get him on the, we should get him on one of
+ these calls.
+ I have tried multiple times and he's not, you know, he's sort of camera shy.
+ Um, uh, you know, he also, uh, I believe he works for, um, uh, a microchip manufacturer
+ that you probably know.
+ Um, and you know, this is sort of a side gig for him and, um, probably doesn't really
+ want to have too much attention called to it in relation to his main line of work.
+ Right.
+ I get that.
+ I get that.
+ Um, but yeah, he's really prolific.
+ He's, um, one of his latest, uh, uh, Harlequin boards is a TC 2048.
+ Um, and he's, you know, working his way closer to a, uh, I don't know if it's a Portuguese
+ 2068 or an American 2068, but he has said that that is a thing that he wants to be able
+ to have happen eventually.
+ All in TPL.
+ That'd be nice.
+ All in TPL.
+ Right.
+ Because then, because then if it breaks, you can actually fix it.
+ Yeah.
+ Yeah.
+ Since we can't get, uh, since we can't get any more SCLDs anymore.
+ There are no SCLDs indeed.
+ But TTL is even getting hard to get.
+ Uh-huh.
+ Mm-hmm.
+ Especially, especially, you know, through hole.
+ Yeah.
+ Lots of parts being discontinued.
+ Although I can, I can't think it's going to be that hard.
+ I mean, the market's going to be obviously probably small for it, but, uh, you know,
+ just like the guy in Australia, you know, I can't remember his name, that makes the ULA
+ replacements.
+ Oh, yeah.
+ Charlie Ingley, I think.
+ Yeah.
+ You know, I mean, I don't see why it wouldn't be, it shouldn't be that hard to make a ULA
+ replacement for the SCLD, right?
+ Uh-huh.
+ Mm-hmm.
+ Well, it's just the market there is, is tiny.
+ That's an understatement.
+ Yeah.
+ And, and to put it, you know, and to replace it means desoldering, you know, a surface mount
+ part.
+ Whereas with, you know, the Spectrum and the, uh, you know, the, the ZX81, you just, you
+ know, you just pry up the ULA with a screwdriver.
+ Right.
+ You know, and then, you know, once you desoldered that surface mount part, what do you do?
+ Do you put a socket in?
+ Yes.
+ You know, I thought it would be my recommendation.
+ And then, you know, cause surface mount and that's in the 2068 sense is really pushing
+ it.
+ But yeah, you're, it is surface mount, but it's pretty big surface mount, you know, comparatively.
+ Well, my question is whether or not the footprint for the SCLD, it comes even close to a standard
+ socket.
+ And my guess is that it kind of waves at one as it passes by.
+ So.
+ Oh no, no.
+ I actually have a couple of sockets that.
+ Yeah.
+ I think it's a standard, uh, it's a 68 pin PLCC, I think.
+ Right.
+ Socket.
+ Yeah.
+ Yeah.
+ Now those may be hard to get now too, but I got two of each.
+ Wow.
+ Did, did you, uh, also get SCLDs to, to go with them?
+ Yes.
+ I'll see Paul.
+ Paul's your man.
+ Apparently.
+ I believe I have two sockets and two chips leftovers.
+ Wow.
+ Now, Paul, did you get those from, um, uh, the cats group or, or some other way?
+ I had no recollection of when or where all I know is they've been in a box for 20 years.
+ Yeah.
+ Yeah.
+ Or longer.
+ So the fire was a 95.
+ So that makes it what?
+ 18, 20 years.
+ 95.
+ That's 30 years.
+ Okay.
+ It's been in a box for 30 years.
+ Well, long as you know where they're at, you know, definitely keep a hold of those because,
+ you know, like I said, the SCLD failure rate is, is not particularly high, but I, I do, I
+ have heard people say that their SCLD is toast.
+ Yeah.
+ A lot of people, you know, weirdly enough that, that appeared to, you know, in a lot of, uh,
+ the newsletters, you know, people would say, well, my SCLD died.
+ It's like, I wonder, you know, how they, how they knew that.
+ Yeah.
+ I, you know, they might've replaced everything else and it still didn't work.
+ Right.
+ Right.
+ I mean, the other, the other thing too, that would be nice if somebody did do a SCLD, you
+ know, replacement in a FPGA or COPD, whatever is we might, we could do the, redo the video
+ where we could actually get a bright output out of it.
+ It wouldn't come out to a pin, it'd probably be like a pad on there.
+ You have to solder on too, but at least you could get that right.
+ And then that would, uh, that would make life a little easier for all these RGB, uh, mods.
+ Cause we got, you would have an intensity bit.
+ Well, you know, what you could do is you probably take a Pico and a couple of level shifters,
+ um, especially if they're surface mount, make a circuit board just a little bit larger than
+ the Pico that sits inside and monitors the, uh, in essence, the attribute, uh, bite from the screen
+ memory and spits out a, spits out a bright at that point. And it wouldn't be expensive. I mean,
+ it'd be a huge, huge colossal waste of horsepower, but if it wouldn't be expensive, that's the,
+ that's the good part.
+ The other thing too, I kind of thought is, you know, intensity obviously goes out through the
+ YUV lines. Um, and so there might be some way we could, uh, you, you'd have to actually look,
+ you know, you'd have to have a clock and be looking at that particular, you know, the NTSC signal and
+ seeing where the brightness of it is, because obviously the color is going to be a lower voltage
+ for non-bright and it'll be a higher voltage for bright, but you would have to be able to
+ sync up with those signals, right? On the analog output somehow. That's just, uh, that's maybe another,
+ but you know, the Pico might just be faster and easier.
+ Mm-hmm. Mm-hmm. Um, there is a schematic on the internet, I think for the MSX computers,
+ and it's been a while since I've seen it. Um, it does that. It looks, it takes the YUV and turns it
+ into RGB. Oh, maybe it's, maybe it's spectrum. Let me just, well, you know, I still have that board
+ that you sent me. I finished populating it. Uh, I got to actually hook it up now that, you know,
+ I got a couple of 2068s from Ryan that I need to test. So, uh, I think that may be the window of
+ opportunity for me to hook these things up and see what they, what they do. Yeah. Yeah. And plus,
+ I got that other one that uses the TMS. It's a, you know, the TMS 99, 19 or whatever replacement
+ boards. And I, I finally got, well, you know, I've got those little bitty, um, the miniware mini,
+ uh, heat plates. I don't know if you've seen those little things. And I, and I, and I'll tell you what,
+ I bought two of them. I haven't used the second one, but man, I've built so much SMD stuff now just
+ using that one. That thing is awesome. Just don't burn your fingers, but oh yeah, you put, you put
+ solder paste down, populate your parts and you can just, you know, move the board on there and move it,
+ you know, if it's a little bigger board, of course, you wouldn't want a huge board to do that.
+ That'd be pretty ridiculous for that. But you know, most of the boards I'm working with are pretty
+ small. So, uh, you know, I may only, I may have to move it twice to get both sides of the board,
+ but that thing works a treat, man. That thing is pretty awesome.
+ How much does that cost?
+ Ah, I think it's, yeah, maybe. I think it can't be more than a hundred.
+ Yeah. Wow. And it's, it's tiny. It's, I mean, literally it's, you know, it's maybe
+ two and a half inches tall and it's, it's plate is three. I think it's three centimeters square.
+ I think that's where the 30 comes from.
+ Yeah. It's pretty small, but yeah, but you can move a board around on it and it gets hotter than
+ hell. Right. I think it'd go up to, uh, well, I usually use it around 230, 250 C, but I mean,
+ I think it goes up to 400. Yeah.
+ It gets damn hot, man. It sure does. Yeah. It's a nifty thing. Um, so we've, we've hogged
+ up, you know, an hour and 15 talking about this and I want to make sure other folks, you
+ know, get to talk about the things that they want to talk about. Then we have, uh, uh, stuff,
+ stuff they want to share, Mike, you sent me your board. I haven't plugged it in yet. Uh, Dave
+ that I've, uh, spent a lot of money, uh, stuff that I've forgotten. Um, I'm enjoying my, my
+ board because I can send my listings and my print statements to the PC and then search those
+ listings for keywords and statements and help me edit stuff, which is a lot better than 32
+ column. Uh, that's the success that I was looking for. Uh, but I was kind of hoping that I could
+ be a blessing to some of you guys by providing that as a tool. And it looks like you guys are
+ so far up in the stratosphere above me that, uh, I've got a lot of spare cereal boards now. Um,
+ one of the things that, uh, that I thought about when looking at your board was how can we turn it
+ into a, um, you know, you have a, you have a right angle. I don't know if you guys can see this. You
+ have a right angle, uh, uh, uh, uh, connector. So it sticks up, you know, behind the 26, 2068 and
+ the, uh, the nine pin is on the backside, which is good because the nine pin facing forward would
+ not work out so well. Um, but one thing that you could do Mike, if you're so inclined is, uh, use the
+ same sort of form factor that, uh, Jeff and, and I've been using for stuff like the Pico where it
+ becomes a, you know, a thing that plugs into a slot vertically on that expansion bus.
+ Right. I don't have an expansion bus.
+ Well, we'll have to remedy that.
+ Everybody will have to have one.
+ Mike, you just made the wrong statement.
+ Yep.
+ I've done that a lot in my lifetime.
+ Well, at least that'll give you, you know, that'll be, that'll give you some more market for, uh,
+ you know, your, your RS-232 board. It'll plug into this expansion that Jeff made.
+ Yeah.
+ Use a different serial chip though, because the 6850s are, are getting very hard to come by.
+ The RC 2014 guys are using the dual Z80 SIO chips.
+ So I'm open to suggestions. Uh, if anybody wants to, uh, to email some ideas as what, uh, ACIA or serial
+ IO chips you would like to see on a board, I can set my mind to a target.
+ So Mike, the, um, the 2050 modem used an 8251 and I don't remember off the top of my head what the
+ port numbers were. It was like 77 and 73 or something. Um, and the terminal software is written,
+ uh, to talk to that, you know, like, so M term and whatever else, um, was, was written to talk to
+ that. So if, um, you know, if you wanted to make something that didn't require a lot of extra,
+ um,
+ frustration,
+ not so much extra frustration, but extra software to, you know, to talk to external devices,
+ um, that might be worth looking at. And there were, there were a couple of articles about how to do
+ that, how to take an 82, how to take a, um, a 2050 modem board and, um, leverage the 8251
+ to talk to a faster modem, like a 1200 baud modem, you know, or even a real 300, you know, a non
+ like a, like a haze compatible instead of, um, or just use it as a serial port, hook it up with a
+ serial pointer. Yes. And also the problem with, with this, uh, packet is the, the performance. The
+ performance is too poor because it's thinking to use in lower speed. You can increase the speed. It's
+ terrible because you're not using interrupt or whatever. This is very simplistic. The, the way to
+ use the 8251 word. I think it's limited to like 64 kilobits. Yeah. The 68 b 50, I'm running at 115 200.
+ Wow. Difference is like night and day with the slower speeds. The lowest my, my board goes is like 1800.
+ And it is like, it's crawling. Wow. Well, you know, and that's a good point, Mike. And at our age,
+ I mean, do we really have the time to wait around for 300 baud anymore?
+ So where were you getting your chips before Mike? Well, just had some or I had two that had been in
+ storage for like 20 years and those, uh, went to prototyping and a proofing. And then I tried to
+ order another five through Amazon and not one of them worked. So I bought 10 from Janeco and so far,
+ every one that I plugged into my test board has worked. These, these are the guy, the tech at Janeco admitted
+ that these were, uh, removed from equipment, from socketed equipment. Okay. So that, that was a cue.
+ Uh, if I was going to redesign the board, uh, although the 8251 is a really nice chip, it's too slow for
+ my blood. Okay. Uh, I, there are, there are chips that will run a megabit and that's what I'd be looking at.
+ Well, I mean, it does, does, does Jamico still have stock of that chip or did you wipe them out?
+ Uh, I think when I ordered my 10, they stated that they had 22.
+ Okay. Okay. I just, I just look online at Janeco and they don't have that many left.
+ I hate to bring this up, but this might be a, uh, a Ricardo request because a $4, uh, Pico.
+ Yeah. With, with the right PIO programming could act as a UART and it has a USB. It has an onboard USB
+ UART that would allow you to communicate at one 15 too, or you can jack that up. Uh, so it may,
+ it may be better to look at a more modern chip. You can make it look like an 82 50 or an 82, uh,
+ a 68 50 or whatever at the bus interface and just let it do, you know, let it do all the serial
+ communication. Well, okay. So in the, I was just looking at something because I couldn't remember
+ for a fact, but the, uh, the 16, uh, five 50 is a replacement for the 82 50.
+ And the 16, five 50 was real popular in, you know, PC hardware.
+ It's not the direct resistor compatible. It's different. The compatible in software is W 21, 23.
+ This is a dual port. This is compatible with the 82 51, but not the 16 C 50 because it's different
+ instead of resistors. Okay. Okay. Uh, as far as using Adreno or P or PI, uh,
+ my programming skills are fairly limited.
+ Well, I think that's why David was saying that maybe a Gustavo, you know, because he'd have to write
+ the code for that, you know, to emulate a serial port that that chip and, you know,
+ have a serial port available on that board as well. Again, that goes along with the kitchen sink.
+ Yeah. What do you know?
+ Ability to plug in the USB port. Once you download the, uh, Pico code and use it as an IO to your PC or
+ whatever. Uh, that would be a dream, you know, uh, it would be something really worthwhile. Yeah.
+ Well, I'm sure there's plenty of code space left in the Pico there.
+ No, we have a direction to, to communicate the, the Pico board and also the time is with the rest of
+ the world. We are thinking on the IP, IP work, no more serial, no more nothing. That's only
+ output and input through the TCP IP protocol. That is the way we are thinking.
+ Yeah. I'm just, I'm just bit banging it straight across the RS-232.
+ Yeah. Old school.
+ Well, I mean, why should I get into all, all the TCP IP protocols when
+ the serial port on my PC doesn't require it to talk?
+ You must have an older PC, Mike, if, if you have a serial port.
+ No, uh, I'm using, uh, no, I do have a serial port and I've also bought a USB serial port that
+ works just, just the same. Okay. Okay. Like one of those FTDI devices.
+ Uh, it's got a pipe base or a USB on one end and a nine pin serial on the other.
+ Oh, nine pin. Wow. Okay. Wow. So the, I don't know if you, you probably didn't know about this for
+ the Arduino world. Um, you know, we don't have a five pin connector, I think maybe four or five pin
+ connector. Uh, and you know, if there was a point in time in which if you bought an Arduino, you also
+ got the programming cable with it and you know, I have like five programming cables somewhere spread
+ around my house that are, you know, USB, like you said, USB a to this little, uh, little five pin
+ header. Um, and it's got a little, you know, little FTDI chip built into it shows up as a,
+ as a serial ports for the industry. I've got two Unos. Okay. I believe they have the, uh,
+ many USB on instead of the five pin. Yeah. Okay. That's right. Yeah. And I know, I know,
+ you know, since I work for HP and we have a lot of commercial customers and I'm close to Texas,
+ um, there's a lot of gas and oil companies, right. That use that one RS-232 because they have
+ ancient equipment out in the field for these oil rigs and the oil fields that use RS-232.
+ Um, however, I guess they were trying some of these USB ones, right. And they weren't working
+ because I think they must use more of the handshaking lines or, you know, uh,
+ they weren't getting fully decoded in some of these cheaper USB to RS-232, you know,
+ I think there's some that work, but they're not cheap, right. They're not the cheap ones. I think
+ they're the more expensive ones that maybe that even go out to a 25-pin, right. So,
+ right. So they can get the full, full handshaking capabilities and, you know,
+ everything on those just, you know, just as a note, just a, you know, I don't think we need to worry
+ about that. But, uh, like I said, five pins is probably going to be fine. You know,
+ receive, transmit and the two, I think there's two handshake lines you kind of need, uh, and then,
+ and that's it. Most of the stuff works nowadays.
+ If you're going to use a modem, then you're still going to need data carrier detect. And, uh,
+ there's one other that I can't think of right now.
+ Yeah. Speaking of modems and remote devices and whatnot. Um, I don't know if, if all of y'all saw this,
+ but Sennon who lives up in Canada about an hour north of me, uh, uh, I guess somewhere
+ that he stumbled across is discarding these old, um,
+ remote modems. Uh, you know, it's got a, it's got an RS 232 on one side that plugs into whatever the
+ device is. And, you know, it's a, it's a industrial modem that I guess can call home and dump data and,
+ and do whatever. Um, and so he put a message out on the, on the list about, you know, did anybody
+ want one of these things? And, uh, in a week or two, I'll probably go up there and pick up some of
+ these things. So if y'all have an interest, let me know if you want some wacky, bizarre, you know,
+ uh, uh, field deployable modem from the eighties or early nineties.
+ I know I have looked at, uh, you know, since nobody has a landline anymore. Um, well, I'm sure some
+ people do, but, uh, they're not using computers if they are. Uh, anyway, uh, I was looking at the,
+ you know, some people have some YouTube videos out there of how to create your own pots
+ network because, you know, they kind of wanted to use older PCs or whatever to actually dial into a
+ BBS. Right. And you kind of have to have, you have to have that infrastructure where the, you know,
+ you can hook up the modem to a actual phone line and, and, uh, you know, I guess they hook it up to
+ another computer that acts as the server, but, you know, uh, there's some specialty equipment out there
+ that are, that handle the whole pots, you know, the plain old telephone systems, uh, you know,
+ handshaking and voltages and all that kind of, you know, ringing and answering calls and all that kind of
+ thing. And I don't know that this thing that you were, and I kind of looked at that listing and I
+ was like, well, I don't know exactly what it could do. Uh, it sounds interesting. Maybe it'd be nice
+ to have one just to see what it can do. But, uh, you know, I just, I just kind of just wanted to
+ mention that I've seen some YouTube videos out there where they kind of explain the equipment
+ that you're going to need, right. To set up this, uh, you know, the whole chain for you to use a BBS
+ like in the old days, because that, you know, that's, that's becoming a thing, I guess, kind of
+ maybe not a thing, but people want to recreate that BBS experience, which is kind of hard to do these
+ days. Well, Tim says he has one and so is Rui. So, uh, Tim, what's your phone number?
+ Well, if the Albuquerque group is really serious about this, you guys live close enough that you
+ could just string cable between your houses.
+ Yeah. Oh my God. The local municipalities won't have a, have a say about that.
+ I'm not going to give you my phone number.
+ It only needs two wires.
+ Well, but you still need some infrastructure there, right?
+ Hey, because I do, I do, I do, I did buy this thing from EDS, an electronic design specialist.
+ It's a, uh, I'd like to get the new one. It's called the teletester two.
+ Oh my gosh. And, uh, I guess you could hook two phones up to it and it's got switches on
+ it where you can ring them. And, you know, it basically tests the, uh, I guess it's kind of,
+ uh, a pot system inside. Uh, but they have a third one that actually does more. And anyway,
+ uh, I, I had kind of been looking at making a pot system, you know, because that would be kind of cool
+ to actually be able to hook up all these old modems, you know, like a 2050 and actually call,
+ actually call and log into a BBS that I had set up on my PC.
+ Well, so, so one of the device, one of the, there's two, two kinds of modems that,
+ that Zenon has, and one of them is a higher speed, uh, device. And, you know, like you,
+ most of you probably have, you know, some kind of hardware sitting around unused,
+ you haven't powered on powered on in five years. I have multiples of that sort of thing.
+ And, you know, at least one of them has a serial port on it. And so I'm going to look into the cost
+ of a, of a landline and, and see about whether it's possible to put up a BBS. Of course, only Tim
+ will be able to call it. You could have done what I did was work for the system and then retire.
+ It's only $10 a month. Damn.
+ And that includes the long distance for the free long distance.
+ Yeah. So that's the thing I was wondering about is, you know, what is long distance on a,
+ on a landline these days, given that it costs nothing on, on a cell?
+ There's a bit of a minimum charge. If you don't have long distance, then there's a, like a $5 charge,
+ I think for, uh, continental unlimited. Okay.
+ Now, if you're a senior citizen, ask if they have a senior citizen rate.
+ Well, some systems do.
+ Paul, that, that may be, you know, a significant number of people, uh, on this call.
+ Well, it's just a suggestion that you should ask.
+ Well, and I, and I kinda, I kinda do have a landline because I use DSL. That's, uh, we don't,
+ I don't use cable internet. So I'm using phone line, right? But they're both, they're,
+ there's two lines that they moved in. So I have, there's 20 megabits per line. So I got 40 megabits
+ because they like join them somehow, uh, uh, ASD will join. And, uh, so I do have, I do have phone
+ lines to my house, but they're not used for the phone. It'll carry voice over it as well.
+ Okay. DSL and voice go over the same wire. Right, right. But I totally turned off the
+ phone part of it, right? It's just purely DSL now. Well, yeah, because then you're not paying for that part.
+ Right. Exactly. So I guess I could get a landline again, but, uh, yeah, once you get the cell phone,
+ go ahead. The bell system wants to get out of that business. Yeah. Okay. I thought maybe, uh,
+ Carl, if you had a, an extra pair there, we could, we could set up some sort of, uh, radio link,
+ you know? Yeah. Put a, put up the egg in town. Hey, I, I finally figured out what,
+ what this guy in my box was. 82.50. Hey, and now you know what to do with it.
+ Uh, I want to just make sure, you know, Jeff, Tim, Joe, Paul, Willie,
+ Bob, Mark, Larry, anybody, uh, have anything that they want to, uh, jump in on report on Brian,
+ anything y'all have been up to? Um, well, I had a bunch of things die. I think I mentioned some of
+ that last time my 2068. You killed it. Cause I was, I was shuffling the back bit and the,
+ and he came out of one, didn't notice, put it in the other instant death. Yeah. So Carl's
+ going to tell me the good news. I've got, I've got two of this. Well, I'm sure the one 2068 works,
+ but yeah, the one that you did this on, hopefully there's nothing bad about it, but I've got a,
+ yeah. Hopefully I can do that just this week. It's coming week. Okay. Yeah. I don't have a lot of
+ hope. Well, you know, uh, Paul apparently has two SCLDs sitting around.
+ I might even be able to know which box they're in.
+ Yeah. We've got that anti-static box that I've got. I believe there's air code chips in there too.
+ Oh, crazy.
+ We should be able to fund your crews.
+ We may be able to, we may be, uh, needing one of those SCLDs maybe.
+ Well, I mean, that's why I get, you know, I gave them one for parts, but I got some others
+ I acquired years ago for parts. It's just that, you know, I'd never opened that computer
+ and then in short order, I fixed the video coloring and then killed it
+ after decades. I also, I also apparently killed the, uh, teensy on this little rig.
+ Oh my gosh.
+ Just as I got it working and then I soldered it up and apparently I somehow I blew the teensy,
+ which was just, I got the programming so that you, this is what I was using the micro switch
+ for is plug this in and then just use this with your emulator.
+ Oh, interesting. Uh, you know, you could almost run an emulator on the teensy.
+ Yeah. Well, there's other configurations. Um, I was telling Carl about some, like, you know,
+ yeah, I know some people, what they've done is they put a Raspberry Pi inside a 81 case.
+ And I thought, yeah, okay. So you could use something
+ like that, like this to, for the keyboard in the case. And then I thought it'd be cool to be just run
+ a Raspberry Pi, like I do, but it's just inside of the ZX81 case for the hell of it.
+ Well, and Ryan, you have, uh, done the exact same thing that I have done, which is you take your,
+ you know, whatever and solder it directly to, you know, the thing that's kind of, uh, volatile and
+ potentially fragile and then destroy that thing. Yeah. And then you learn the lessons like, oh,
+ maybe I should put pin headers on that next time. Well, I was, yeah, I was going to do that, but I
+ didn't know how, what I was going to do for final configuration. So I thought, well, I'll just do this
+ for now and then think about it. And I don't know if it was doing that or something else that killed it.
+ But you know what he was trying to do is he's trying to use the ZX81 keyboard and convert it to PC commands so
+ that he can use that with his emulator running on the, on the, well, USB, you know, he's using it on
+ his, on his, um, Raspberry Pi, but he, it converts the ZX81 keyboard to a USB port so that it can go
+ directly into an emulator so that way you don't have to figure out where all the keywords are. Right.
+ Right. You actually have a real keyboard that you're using with your emulator.
+ I started with, well, one is just cause I didn't think I was going to use this micro switch one on
+ any of the 80 ones cause it's, you know, bulkier. But, uh, so I thought about purpose repurposing it.
+ But then the code I got for the, uh, Arduino, apparently I'm not sure how it was working, but
+ apparently it was written for using this as a PC keyboard. So it was, I think it was mapping
+ all these keys and keeping track of the function state to actually use it as a PC keyboard. Yeah.
+ And then had crazy mappings of, you know, other symbols. This doesn't have onto,
+ you know, edit and then in two, and you have to memorize that, I guess.
+ But so I had to just redo all that. So it's just sending the key or the shift key,
+ which is what the emulator is expecting. So, uh, Ryan, and this is a good, um,
+ segue. Um, uh, the guy, Randy Kendig, who does the floppy days, uh, uh, podcast had asked on the email
+ list if there was a discord and Lewis Floret popped up discord. And so there's, I don't know,
+ four or five people in there. Uh, one of whom is a guy named, uh, Brendan, and he
+ is, uh, apparently responsible for a thing called the pie key, which is, um, some kind of adapter.
+ Oh, let me press enter. Um, some kind of adapter that lets you take a keyboard that's, you know,
+ not a PC keyboard and turn it into, uh, you know, some kind of PC keyboard. So in his case, he used
+ well, and he could, Oh, he did it for the, um, the TRS-80 MC 10 micro color computer, uh, and put
+ a couple of joystick ports on it. Got one of those. Um, and so he's, he's talking in the discord about
+ doing the same thing for the 1000 and the 2068.
+ But the starting with the one, the 1000. So if you did not join the discord, go join the discord.
+ It's kind of interesting. Um, you know, it's just, you have another channel in which you can
+ do. I need another inbox. You need another inbox. Exactly. That's the thing,
+ you know, is, is I have my computer on and it makes these weird boop noises and I'm like,
+ what the fuck's going on. And I look over, it turns out it's discord, you know, when somebody makes some
+ sort of message. Um, but it's great. It's another inbox. That was, that was exactly what I was thinking.
+ Um, or put another way. It's another dilution third party service to host stuff that, um,
+ ultimately will go away one day. Uh huh. Yeah. Yeah. That is exactly my concern is that, you know,
+ it will ultimately vanish. Like, you know, when Yahoo went away, both Adam and I uploaded, you know,
+ whatever Yahoo would let us download, there was a point where you could get this giant bulk file.
+ And so, you know, many, most of the emails, most of the files, whatever are up on archive, but
+ you can't, you can't parse them. You can't read them in threads. It's
+ yeah. Yeah. Yeah. I'll stop complaining. Yeah. I don't, I try, I sort of wrote Carl into my, uh,
+ I don't even want to call it that kind of thinking thread. We were together last. And, uh, that,
+ you know, ultimately seems like everything's going to go away. And, um, of course, when all the stuff
+ we're interested now goes away, it goes away with us and there probably won't be anybody behind us.
+ Well, it's kind of ironic because, you know, I mean, I used to use, you know, there, the first thing I've
+ used voice like that was, was team speak. Right. Cause you know, I played video games and, uh, you know,
+ games back then didn't have voice integration that were built into the games. So if you wanted to talk
+ to the people you were playing with, you know, you would have to use team speak, which are ventrilo or,
+ and eventually, you know, the kind of discord kind of is, is another one of those things because all
+ it is is a voice voice. Well, I think you can do more with it. Right. But main thing is, is you get
+ in there and you can talk to other people that are interested in that subject that you made the discord
+ for. Um, and, um, so, you know, I don't know that that would go away because it's just another social,
+ it's just a social channel, right? It's, it's just a social thing. And so, but you know, it's,
+ it's a good idea, I guess, because it's, uh, instead of having these meetings twice a week
+ or twice a month, um, you can just pop into the discord and, and maybe somebody else is in there
+ and you guys can chat about stuff all the time, you know, or anytime. Yeah. Um, or, you know,
+ since this guy's making this, you know, Pikey or whatever, uh, you know, maybe he can give you some,
+ you know, pointers or you guys can work together on it to get it to maybe do what you want it to do,
+ Ryan. Right. Um, like ICQ. Oh God. Well, that was more of a text, like a text thing,
+ right? Yeah. That's what this is. Yeah. That's what largely what, what discord is,
+ is this threaded, uh, text chats or chat channels, whatever. Yeah. It's very similar to ICQ. I mean,
+ but I guess you can do audio, like you said. Oh, really? I, I didn't know you could do that
+ with discord. I thought discord for me is audio. You log into a discord server and you,
+ everybody's chatting in there. Oh, how bizarre. Yeah. I've never experienced it that way. Really?
+ But yeah, now that I'm thinking about it, you're right. Discord has all the yeah,
+ the threads and you can do stuff in there too, but, uh, you call the UC can talk,
+ you can join a channel and talk to other people on that channel. Yeah.
+ Um, let me take a moment to talk about our next meeting, which is on the fourth labor day.
+ Um, so, you know, bring your hot dogs, bring your beers. Uh, um, I dug up somebody for somebody to
+ come talk to us, a guy named Steve North, who is a comedian and a comedian coach,
+ uh, comedy coach rather. Uh, but way back in the day, he wrote a couple of, um, pretty cool games for
+ the 1000. Um, there's a football game. Um, let me go to his webpage and all.
+ We said you dug them up. Hopefully not literally, but yeah, exactly.
+ This demo, you never know.
+ It's right. It's always touched. Go. Um, all right.
+ By the way, David, is this real football or is this the, that fake stuff with the,
+ no, he's American. So it's, it's, um, it's American coach.
+ No, no, no, that's a, that's a British football. Um, all right.
+ It was a printout or something for an American version.
+ I saw somewhere. Okay. Yeah. We call that British football soccer here, right?
+ Yeah. And, and, uh, the Brits used to call it that too soccer. It's actually their word.
+ Uh, okay. So everyone forgets this. Um, this is the one that I was thinking of this NFL X
+ football. And I believe it's kind of strategy based where you get to, you know, uh, call the plays.
+ Um, I've not actually played it to any, any extent. Um, so he wrote that he wrote this, uh,
+ miners revenge. Uh, this one, I like, you have to make an emergency landing at an airport that no
+ longer exists. Denver Stableton airport, uh, you know, during a thunderstorm. And then there's this
+ 1988, you know, what was once the future Olympic bobsled event representing the Jamaican team.
+ Right. Right. Um, and so these, these programs were released by, um, you know, he wrote them
+ and then Fred Knackbauer mostly marketed them. Um, and Fred was one of the guys, uh, involved in
+ Syncware News and, uh, a bunch of other stuff. He was, Fred was really, really knowledgeable
+ about the 81 and the 1000. So when I send you the, uh, chips, I'll send you the picture of Fred,
+ Tom and, uh, uh, the other guy. Oh, okay, cool. I've got a picture of the three, uh, principles
+ from Syncware News. Oh, very nice. I think I know what picture, I think that got printed as a black and
+ white picture in the, in the magazine at one point. I got it color. Cool. Awesome.
+ Um, and then in October, I don't know which one of the two meetings in October, uh,
+ I got a whole Jeff street. And for those, you know, of you who don't know, Jeff worked for
+ Stewart at, uh, zebra. And one of the things that Jeff wrote, although he says he doesn't remember
+ doing it, um, was the OS 64 for the 2068. It's a hard thing to forget. I know, maybe he,
+ maybe he's had a rough life. I don't know. Well, so when I was talking to him on the phone,
+ you know, he's like, yeah, that was three lifetimes ago.
+ Speaking of zebra, um, well, I don't know if you had more to say there, but yeah, I was, uh,
+ I was looking at something cause I know Adam was kind of, uh, messing around with joysticks on the,
+ on the, on the 1000, right. He couldn't find anything. And I noticed that zebra made a joystick
+ adapter. Yeah. Right. And, um, I don't know what's under the cover. I just see the picture.
+ I think it was on your site. Yeah. So I don't, I don't know what the circuitry is there, but I think
+ it went to, uh, the, the arrow keys, or I think it said you could actually program it somehow, um,
+ to use different keys. But I, I, I don't know if we have any information on that or, you know,
+ Stuart hasn't been on these for a while, or maybe he was when I wasn't here, but, um,
+ I haven't seen Stuart on in a while. I don't know if he has any information on what went into that
+ joystick, uh, adapter utility, you know, peripheral, but that may be something that, uh, you know,
+ that would help Adam out and trying to use the joystick on his 1000 with some of these games.
+ So what I know about it is that it uses port one D and, um, you know, for it's for reading it.
+ Yeah. Cause it, cause it had a little machine language, uh, basic program that you could type
+ in. I saw that. Yeah. Uh, I mean, I didn't, I didn't disassemble it, but obviously that's what
+ that is. And, uh, yeah. Um, I was just kind of wondering, you know, maybe we could recreate
+ that and then, you know, unless somebody has got one of those things laying around somewhere when
+ they do, they're probably buried underneath all kinds of other crap and they'll never know.
+ But anyway, I, you know, not like we're going to find one somewhere, uh, in a, in a short period
+ of time. But I was thinking about that and him trying to, you know, he likes to use a joystick all the
+ time. So, um, it would be kind of interesting to, I could see myself using that on like 3d monster
+ maze, you know, because 3d monster maze, uh, for those of you that played it, you know,
+ cause I used to love that thing. You can't, you can't just hold down the, I don't know. I think
+ you can, you can hold it. I thought I, I thought I just trying to hold it down and it wouldn't move,
+ but maybe I was hitting a wall, but I think you can hold it down and it'll just keep,
+ it'll just keep going down the corridor. Um, if you hold the key down, but you can't,
+ you know, you can't push two keys at once, right? You can't like go forward and turn and
+ you have to, they have to be individual key presses on those three keys, right? Because
+ there's only three keys that control that thing forward, left and right. You can't go backwards.
+ You have to turn around, you know, rotate around and
+ And what keys does it use?
+ Uses the arrow keys on the keyboard, five, six and eight or whatever. Yeah.
+ Whichever ones. So I think that joystick adapter would work.
+ Yeah.
+ But we just don't have one, you know,
+ it'd be nice to see if we could rebuild that because I'm sure it's not that complicated.
+ Well, um,
+ Okay. Yeah.
+ I have a question.
+ Yeah.
+ Um, what would a joystick adapter go out the,
+ out the back of the,
+ Yeah. It plugs into the back.
+ Yeah.
+ And, um, you know, like your little joystick will then go into that. Right.
+ Right.
+ Okay.
+ Yeah.
+ Um,
+ uh, David or
+ I sent you so much stuff that something might be like that coming.
+ Okay. Okay. I'll keep my eyes open.
+ Um, and that reminds me that,
+ um,
+ Willie designed this little teeny tiny expansion card for the 1000.
+ Uh, it's only got two, two connectors in it.
+ And fortunately we wouldn't have to, you know, make it spectrum compatible.
+ But, you know, uh,
+ I'd like to see you try that.
+ If we're right.
+ No, no.
+ If, if, if we can figure out, you know, what's a good common sort of standard for the joystick,
+ like, does it just support five, six, seven, and eight? Right.
+ And then what's the fire?
+ Is it zero?
+ Is it whatever?
+ Uh, or is it mappable?
+ In which case to me, it seems like you'd want to put like an Arduino in there to do the reading
+ and then, you know, spit out the, the keys, the key, um,
+ lines that, uh, that the 1000 wants.
+ Sorry.
+ Well, was it go ahead.
+ Well, I'll just say, I, I, I understood that the zebra one was remappable.
+ Um, it's not mappable, but it came for, with instructions for patching games.
+ Oh, okay.
+ Yeah.
+ Yeah.
+ I know that's, that's the big thing is that, you know,
+ any kind of joystick thing would have to be remappable because all the different games use different keys.
+ Right.
+ And, and well, and Carl, there was a, there was one available in England that was like that.
+ And it had this, this like, you know, square, uh, peg board and it came with little wires and you would
+ put in jumpers, you know, for whatever, whatever the game was and whatever its keys were.
+ Okay.
+ Hmm.
+ But, you know, I mean, that can be, that can be done with like, uh, a matrix, uh, switch
+ chip, which I stumbled across somebody doing something interesting with one of those the other day.
+ Yeah.
+ Crosspoint switch.
+ Yeah.
+ Crosspoint switch.
+ Thank you.
+ Yeah.
+ Um, I thought that was a pretty nifty solution.
+ Yeah.
+ Well, it's just something I saw that I thought it said it was remappable, but like you said,
+ maybe it gives you some instructions of how to change the code in the game.
+ Um, but you know, I know that Adam was looking for something like that,
+ a joystick adapter for the 1000, right.
+ Or the ZX81.
+ Yeah.
+ That allowed you to use like an Atari joystick, which is what the zebra says it uses,
+ any Atari compatible joystick.
+ Yep.
+ Yep.
+ Um, so, uh, you know, it'd be nice to see if we could find one of those things or maybe the schematics
+ for it.
+ Oh, do you ever see one of the radio stack command sticks?
+ Uh, well, is it the one for the color computer with, uh, yeah.
+ Okay.
+ So, well, yeah, it works with, um, actually zebra's, zebra's, um, analog input card that they,
+ they sold with, uh, the touch tablet.
+ Uh, Mark found this thing I'm going to show y'all so you can see the craziness of this device.
+ Uh, is that it?
+ I think that's it.
+ Can I, can I get up?
+ I don't think I can get a bigger picture.
+ I just have to get a bigger picture of the hard way.
+ There we go.
+ And is that, I mean, is it every, oh, it's for the spectrum, but yeah, it's to look at maps.
+ You can see it maps to, oh, it's not going to get.
+ Oh, okay.
+ But yeah, you put, you plug the connectors into the key that you want.
+ Oh, good grief.
+ That's even worse.
+ Oh, it has like, it has, it has like up, down, left, right, F1, F2 on the top up there.
+ Yeah.
+ And I guess, so that corresponding cable goes to what key you want it to, to press when you.
+ Yeah.
+ And, and, and Carl, it has an expansion connector on it.
+ I mean, at a, at a right angle.
+ Oh, and, and David scroll up.
+ It actually won an award for best hardware add-on.
+ Yeah.
+ Well, from crash readers.
+ I mean, come on.
+ Yeah.
+ I don't see why it wouldn't work on the ZX81.
+ I mean, you had to, you obviously make a edge connector proper edge connector, but yeah,
+ I mean, I don't see why, like you said, why it wouldn't work.
+ Oh, good grief.
+ Wow.
+ That was cheap.
+ 17 pounds, 18 pounds.
+ Well, back then it was like $4 a pound, wasn't it?
+ Yeah.
+ Yeah.
+ Right.
+ Probably about 270, as I remember it.
+ Yeah.
+ It was pretty.
+ It was closer to two, really.
+ Yeah.
+ Yeah.
+ Yeah, that's cool.
+ Wow.
+ You could, you could, you could remap that on the fly.
+ It looks like that.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ With, you know, for a loose definition of fly.
+ You could, Ryan.
+ That's the true.
+ There's no anchors on the, uh, box end.
+ Sorry?
+ It's, uh, no strain reliefs.
+ Oh yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ But that's, that's the true case of a flying lead.
+ That's, that's, there you go.
+ That's what they call flying leads.
+ Oh my God.
+ What a, yeah.
+ I had not actually seen this in a long time.
+ That is, uh, that's an interesting way to do it.
+ But yeah, these days, uh, microcontroller could easily, it's just, you'd have to write
+ the software to interface to it, to tell it how to do all these things.
+ That's it.
+ Yeah.
+ Yeah.
+ And run that matrix switch.
+ Right.
+ Yeah.
+ Cool.
+ Uh, well, we've done it again.
+ We've run out of time.
+ How does this happen?
+ You just get started and it's like, oh, look, it's four o'clock.
+ You can't, you can't put, you can't put pause on the time.
+ Time just keeps going.
+ That's right.
+ Time keeps slipping into the future.
+ I was going to say, didn't Steve Miller have something to say about that?
+ That proves that time travel is real.
+ Well, I'll tell you what, you know, every time we do one of these, I feel, you know,
+ like I feel like I'm 15 again.
+ So why, why do you think that, uh, the Albuquerque meetups last all day?
+ Oh man, that must be awesome.
+ That must be fantastic.
+ The other thing too, David, you know, I, uh, you probably saw that, but I, uh, just a plug
+ for his, you know, his andertone site.
+ Um, because, uh, you know, I, I had been looking for a external keyboard.
+ Right.
+ What that they used to sell back in the eighties.
+ Yeah.
+ Right.
+ And, um, I've seen some on eBay and it's like, some of them were just horrible shape, you know,
+ horrible condition.
+ And, and plus they wanted, you know, a stupid price for this piece of crap.
+ Right.
+ I mean, yeah, sure.
+ It was what it was, but it's a horrible shape and you want 200 bucks for it.
+ I'm like, come on.
+ Right.
+ But anyway, you, so he had a, what is it?
+ I think it's a sun, uh, Oh, centronics.
+ Yeah.
+ The centronics keyboard, uh, with, with, uh, I guess an unknown condition, 81 in it.
+ Yeah.
+ I guess you shouldn't try it out or anything, but, uh, yep.
+ Yeah.
+ But I bought that to you.
+ Yeah.
+ But I bought that from them and it's like David mentions in one somewhere in there that,
+ you know, he's basically kind of doing that since he comes across a lot of these, uh,
+ oddball products for the timex and Sinclair stuff that he puts it on his site.
+ But I don't think a lot of people know about your site so that they can kind of keep a tab
+ on it and maybe, cause he doesn't, he just, you know, I paid 75 bucks for that thing, which
+ to me is reasonable.
+ Right.
+ Uh, I'm not going to pay 200, $300, you know, some of those things are going for outrageous
+ prices on eBay.
+ Yeah.
+ So, uh, so he kind of cuts the eBay out of it.
+ He sets a price that's fair for everybody, right.
+ For us and for him.
+ And, um, you know, so definitely check out that, you know, he's got software up there.
+ I don't know how you got some of those, you know, software things, but, uh, what, what
+ else did you have?
+ You got computers, you've got a Harlequin up there right now, I think.
+ Yep.
+ Yep.
+ The one I showed earlier.
+ Uh, well, and so to your point, as, as long, what I, what, what I do is, you know, take
+ pictures of it.
+ If it's software, you know, extract the software.
+ If we don't already have it archived, right.
+ In, in, in all ways possible document it so that, you know, it it's preserved and then it
+ does not need to stay in my house.
+ It can go to someone else's house and then the boxes are great.
+ You're right.
+ Exactly.
+ Um, and so, um, I, you know, I put out, I put, you know, stuff up and, uh, and then
+ it funds this.
+ Yes.
+ You know, it makes this possible.
+ Um, and it, you know, keeps the website going and it pays for, you know, uh, shipping,
+ um, you know, when, when, um, um, you know, uh, uh, somebody wants to send me stuff and
+ I can, you know, reimburse them for shipping, you know, if that's a thing that they want.
+ Um, but you know, my goal of course is preserve all the things time it's Sinclair related.
+ Uh, and also what it has gone towards is facilitating the meetings with, um, Ricardo and Gustavo
+ and Jeff and Tim and paying for a GitHub account so that, you know, that they can, you know,
+ work within GitHub and, you know, do the, you know, do that project stuff.
+ And so, you know, it just gets, it gets plowed back into, into this in some way.
+ Yeah.
+ So that's kind of another reason I don't mind, you know, buying this stuff from David because
+ I know, you know, it's helping to fund this other than just, you know, a lot of the times
+ with the IO because even the IO groups needs money that has to get renewed every year.
+ Well, that's a, so that's a, that's a different David who's running that.
+ And he only dips into the group once in a great while.
+ And I, you know, I'll, I'll, I'll, I'll email him again and see if, you know, what we can
+ do to get, you know, a paid account going there.
+ Um, but he's, he's a little hard to get ahold of, uh, you know, he sent us the one message
+ and saying, you know, we're getting full up and then, you know, kind of took a vacation.
+ Oh, so I, I guess we're on a free account then.
+ And that's why we're getting full up.
+ Yeah.
+ Yeah.
+ Um, and, and so, yeah, but that David is in, in Austin and, uh, so he's a little harder
+ for me to physically get to, I have to, you know, call him on the phone or something.
+ Well, maybe he can transfer ownership to you or something.
+ Yeah.
+ Yeah.
+ Maybe we can get something sorted out.
+ That'd be good.
+ That'd be good to get it.
+ You know, get those extra features.
+ Cause you know, well, it'd be nice to have the extra features, but then, you know, the
+ problem of GitHub and being a closed environment.
+ And when it goes away, we, how do we get that stuff back out?
+ But, you know, at least not get the warnings about sending images and stuff.
+ All right, gentlemen, go enjoy the rest of your, uh, afternoon.
+ Um, Tim, Tim, have you had lunch yet?
+ Is it almost time for lunch, Tim?
+ I was actually eating lunch as you were talking.
+ Usually Tim tells us, you know, promptly that it's lunchtime.
+ I got to go.
+ My stomach rules, the rules, rules things.
+ So, you know, I hear you.
+ He's a QL user.
+ He's used to multitasking.
+ Yeah.
+ Okay.
+ And, and Mark is telling us that it's, it's late for him and we need to wrap it up because
+ his battery's dead.
+ So see you in two-ish weeks, roughly on the fourth Labor Day, you know, come by after
+ you've had your hot dog with your family or whatever it is you do on Labor Day.
+ Later, bye.
+ See you guys.
+ Bye.
+ Thanks guys.
