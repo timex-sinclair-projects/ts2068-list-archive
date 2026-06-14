@@ -26,7 +26,34 @@ The TS-Pico is the community's go-to modern storage interface for the TS2068: a 
 
 ## In the meetings
 
-_Meeting transcripts aren't indexed yet — once they are, updates discussed in the monthly Zoom meetings will appear here._
+Discussed in 58 meeting recaps:
+
+- [June 1, 2026 — TSU Meeting MONDAY](../meetings/2026-06-01-tsu-meeting-monday.md)
+- [May 17, 2026 — TSU Meeting SUNDAY](../meetings/2026-05-17-tsu-meeting-sunday.md)
+- [May 4, 2026 — TSU Meeting MONDAY](../meetings/2026-05-04-tsu-meeting-monday.md)
+- [April 26, 2026 — TSU Meeting SUNDAY](../meetings/2026-04-26-tsu-meeting-sunday.md)
+- [March 15, 2026 — TSU Meeting SUNDAY](../meetings/2026-03-15-tsu-meeting-sunday.md)
+- [March 2, 2026 — TSU Meeting MONDAY](../meetings/2026-03-02-tsu-meeting-monday.md)
+- [February 2, 2026 — TSU Meeting MONDAY](../meetings/2026-02-02-tsu-meeting-monday.md)
+- [January 18, 2026 — TSU Meeting SUNDAY](../meetings/2026-01-18-tsu-meeting-sunday.md)
+- [November 16, 2025 — TSU Meeting SUNDAY](../meetings/2025-11-16-tsu-meeting-sunday.md)
+- [October 19, 2025 — TSU Meeting SUNDAY](../meetings/2025-10-19-tsu-meeting-sunday.md)
+- [October 6, 2025 — TSU Meeting MONDAY](../meetings/2025-10-06-tsu-meeting-monday.md)
+- [September 21, 2025 — TSU Meeting SUNDAY](../meetings/2025-09-21-tsu-meeting-sunday.md)
+- [September 1, 2025 — TSU Meeting MONDAY](../meetings/2025-09-01-tsu-meeting-monday.md)
+- [August 4, 2025 — TSU Meeting MONDAY](../meetings/2025-08-04-tsu-meeting-monday.md)
+- [July 20, 2025 — TSU Meeting SUNDAY](../meetings/2025-07-20-tsu-meeting-sunday.md)
+- [July 7, 2025 — TSU Meeting MONDAY](../meetings/2025-07-07-tsu-meeting-monday.md)
+- [June 22, 2025 — TSU Meeting SUNDAY](../meetings/2025-06-22-tsu-meeting-sunday.md)
+- [May 18, 2025 — TSU Meeting SUNDAY](../meetings/2025-05-18-tsu-meeting-sunday.md)
+- [May 5, 2025 — TSU Meeting MONDAY](../meetings/2025-05-05-tsu-meeting-monday.md)
+- [April 13, 2025 — TSU Meeting SUNDAY](../meetings/2025-04-13-tsu-meeting-sunday.md)
+- [March 16, 2025 — TSU Meeting SUNDAY](../meetings/2025-03-16-tsu-meeting-sunday.md)
+- [March 3, 2025 — TSU Meeting MONDAY](../meetings/2025-03-03-tsu-meeting-monday.md)
+- [February 3, 2025 — TSU Meeting MONDAY](../meetings/2025-02-03-tsu-meeting-monday.md)
+- [January 19, 2025 — TSU Meeting SUNDAY](../meetings/2025-01-19-tsu-meeting-sunday.md)
+- [January 6, 2025 — TSU Meeting MONDAY](../meetings/2025-01-06-tsu-meeting-monday.md)
+- …and 33 more
 
 ---
 

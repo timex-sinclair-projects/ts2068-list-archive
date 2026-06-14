@@ -27,7 +27,14 @@ It sits in a small ecosystem of community converters worth knowing about: a **.N
 
 ## In the meetings
 
-_Meeting transcripts aren't indexed yet — once they are, updates discussed in the monthly Zoom meetings will appear here._
+Discussed in 6 meeting recaps:
+
+- [August 4, 2025 — TSU Meeting MONDAY](../meetings/2025-08-04-tsu-meeting-monday.md)
+- [July 7, 2025 — TSU Meeting MONDAY](../meetings/2025-07-07-tsu-meeting-monday.md)
+- [May 5, 2025 — TSU Meeting MONDAY](../meetings/2025-05-05-tsu-meeting-monday.md)
+- [April 13, 2025 — TSU Meeting SUNDAY](../meetings/2025-04-13-tsu-meeting-sunday.md)
+- [January 6, 2025 — TSU Meeting MONDAY](../meetings/2025-01-06-tsu-meeting-monday.md)
+- [September 25, 2022 — Timex Sinclair User Group Meeting with European Friends](../meetings/2022-09-25-timex-sinclair-user-group-meeting-with-european-fr.md)
 
 ---
 

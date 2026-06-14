@@ -20,8 +20,10 @@ echo "[4/7] generate site scaffold (index, thread pages)"
 python3 build/site.py
 echo "[5/7] apply AI topic classifications + summaries"
 python3 build/apply_topics.py
-echo "[6/7] generate community project tracker"
+echo "[6/8] generate community project tracker"
 python3 build/projects.py
-echo "[7/7] build static site -> ./site"
+echo "[7/8] generate meeting recaps (from AI summaries)"
+python3 build/meetings.py
+echo "[8/8] build static site -> ./site"
 .venv/bin/mkdocs build -q
 echo "done. preview with: .venv/bin/mkdocs serve"

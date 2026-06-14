@@ -14,9 +14,19 @@ and still valuable even with no recent activity, and reads that way (not "abando
 Run after site.py + apply_topics.py (site.py rewrites mkdocs.yml each build, so the nav
 patch must run every time). Idempotent.
 """
-import os, json, re
+import os, json, re, glob
+from collections import defaultdict
 from datetime import date
 from mask import mask_text
+
+_MONTHS = ["", "January", "February", "March", "April", "May", "June",
+           "July", "August", "September", "October", "November", "December"]
+def pretty_date(iso):
+    try:
+        y, m, d = (int(x) for x in iso.split("-"))
+        return f"{_MONTHS[m]} {d}, {y}"
+    except Exception:
+        return iso
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -63,6 +73,23 @@ def has_page(t):
     return t["count"] >= 2 or t["attachment_count"] > 0 or t.get("source") == "yahoo"
 
 num2thread = {t["first_num"]: t for t in threads}
+
+# meetings that discussed each project (from the AI meeting summaries; transcripts stay private)
+proj_meetings = defaultdict(list)
+for sfp in glob.glob(os.path.join(DATA, "meetings", "*.summary.json")):
+    b = os.path.basename(sfp)[:-len(".summary.json")]
+    mfp = os.path.join(DATA, "meetings", b + ".meta.json")
+    if not os.path.exists(mfp):
+        continue
+    try:
+        s = json.load(open(sfp)); meta = json.load(open(mfp))
+    except Exception:
+        continue
+    for ps in (s.get("projects") or []):
+        proj_meetings[ps].append({"base": b, "date": meta.get("date", ""),
+                                  "title": (meta.get("title") or "Meeting").strip()})
+for v in proj_meetings.values():
+    v.sort(key=lambda x: x["date"], reverse=True)
 
 def md_esc(s):
     return (s or "").replace("|", "\\|").replace("\n", " ").strip()
@@ -137,14 +164,21 @@ for p in projects:
         lines += [f"- {r}" for r in rels]
         lines.append("")
 
-    # meetings
+    # meetings (from AI meeting summaries that tagged this project)
     lines += ["## In the meetings", ""]
-    if p.get("meetings"):
-        for m in p["meetings"]:
-            lines.append(f"- {m}")
+    mtgs = proj_meetings.get(slug, [])
+    if mtgs:
+        lines.append(f"Discussed in {len(mtgs)} meeting recap"
+                     + ("s" if len(mtgs) != 1 else "") + ":")
+        lines.append("")
+        for mm in mtgs[:25]:
+            lines.append(f"- [{pretty_date(mm['date'])} — {mm['title']}]"
+                         f"(../meetings/{mm['base']}.md)")
+        if len(mtgs) > 25:
+            lines.append(f"- …and {len(mtgs) - 25} more")
     else:
-        lines.append("_Meeting transcripts aren't indexed yet — once they are, "
-                     "updates discussed in the monthly Zoom meetings will appear here._")
+        lines.append("_Not yet flagged in a meeting recap — the "
+                     "[meeting recaps](../meetings/index.md) are searchable for mentions._")
     lines.append("")
 
     # topics

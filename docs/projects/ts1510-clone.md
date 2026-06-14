@@ -27,7 +27,34 @@ The TS1510 was Timex's cartridge interface for the ZX81-class machines, and orig
 
 ## In the meetings
 
-_Meeting transcripts aren't indexed yet — once they are, updates discussed in the monthly Zoom meetings will appear here._
+Discussed in 26 meeting recaps:
+
+- [November 16, 2025 — TSU Meeting SUNDAY](../meetings/2025-11-16-tsu-meeting-sunday.md)
+- [November 3, 2025 — TSU Meeting MONDAY](../meetings/2025-11-03-tsu-meeting-monday.md)
+- [October 19, 2025 — TSU Meeting SUNDAY](../meetings/2025-10-19-tsu-meeting-sunday.md)
+- [October 6, 2025 — TSU Meeting MONDAY](../meetings/2025-10-06-tsu-meeting-monday.md)
+- [September 21, 2025 — TSU Meeting SUNDAY](../meetings/2025-09-21-tsu-meeting-sunday.md)
+- [September 1, 2025 — TSU Meeting MONDAY](../meetings/2025-09-01-tsu-meeting-monday.md)
+- [August 4, 2025 — TSU Meeting MONDAY](../meetings/2025-08-04-tsu-meeting-monday.md)
+- [May 5, 2025 — TSU Meeting MONDAY](../meetings/2025-05-05-tsu-meeting-monday.md)
+- [March 3, 2025 — TSU Meeting MONDAY](../meetings/2025-03-03-tsu-meeting-monday.md)
+- [February 3, 2025 — TSU Meeting MONDAY](../meetings/2025-02-03-tsu-meeting-monday.md)
+- [January 19, 2025 — TSU Meeting SUNDAY](../meetings/2025-01-19-tsu-meeting-sunday.md)
+- [January 6, 2025 — TSU Meeting MONDAY](../meetings/2025-01-06-tsu-meeting-monday.md)
+- [December 2, 2024 — TSU Meeting MONDAY](../meetings/2024-12-02-tsu-meeting-monday.md)
+- [September 9, 2024 — TSU Meeting MONDAY](../meetings/2024-09-09-tsu-meeting-monday.md)
+- [August 5, 2024 — TSU Meeting MONDAY](../meetings/2024-08-05-tsu-meeting-monday.md)
+- [June 23, 2024 — TSU Meeting SUNDAY](../meetings/2024-06-23-tsu-meeting-sunday.md)
+- [June 3, 2024 — TSU Meeting MONDAY](../meetings/2024-06-03-tsu-meeting-monday.md)
+- [May 19, 2024 — TSU Meeting SUNDAY](../meetings/2024-05-19-tsu-meeting-sunday.md)
+- [May 6, 2024 — TSU Meeting MONDAY](../meetings/2024-05-06-tsu-meeting-monday.md)
+- [April 21, 2024 — TSU Meeting SUNDAY](../meetings/2024-04-21-tsu-meeting-sunday.md)
+- [April 1, 2024 — TSU Meeting MONDAY](../meetings/2024-04-01-tsu-meeting-monday.md)
+- [March 17, 2024 — TSU Meeting SUNDAY](../meetings/2024-03-17-tsu-meeting-sunday.md)
+- [March 4, 2024 — TSU Meeting MONDAY](../meetings/2024-03-04-tsu-meeting-monday.md)
+- [February 18, 2024 — TSU Meeting SUNDAY](../meetings/2024-02-18-tsu-meeting-sunday.md)
+- [March 20, 2022 — Timex Sinclair User Group Meeting with European Friends](../meetings/2022-03-20-timex-sinclair-user-group-meeting-with-european-fr.md)
+- …and 1 more
 
 ---
 

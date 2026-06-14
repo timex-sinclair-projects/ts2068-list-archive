@@ -19,7 +19,22 @@ When Bill Miller's large Timex/Sinclair collection became available, the group o
 
 ## In the meetings
 
-_Meeting transcripts aren't indexed yet — once they are, updates discussed in the monthly Zoom meetings will appear here._
+Discussed in 14 meeting recaps:
+
+- [June 1, 2026 — TSU Meeting MONDAY](../meetings/2026-06-01-tsu-meeting-monday.md)
+- [March 15, 2026 — TSU Meeting SUNDAY](../meetings/2026-03-15-tsu-meeting-sunday.md)
+- [February 22, 2026 — TSU Meeting SUNDAY](../meetings/2026-02-22-tsu-meeting-sunday.md)
+- [September 21, 2025 — TSU Meeting SUNDAY](../meetings/2025-09-21-tsu-meeting-sunday.md)
+- [January 19, 2025 — TSU Meeting SUNDAY](../meetings/2025-01-19-tsu-meeting-sunday.md)
+- [December 15, 2024 — TSU Meeting SUNDAY](../meetings/2024-12-15-tsu-meeting-sunday.md)
+- [October 20, 2024 — TSU Meeting SUNDAY](../meetings/2024-10-20-tsu-meeting-sunday.md)
+- [July 1, 2024 — TSU Meeting MONDAY](../meetings/2024-07-01-tsu-meeting-monday.md)
+- [April 21, 2024 — TSU Meeting SUNDAY](../meetings/2024-04-21-tsu-meeting-sunday.md)
+- [April 1, 2024 — TSU Meeting MONDAY](../meetings/2024-04-01-tsu-meeting-monday.md)
+- [January 21, 2024 — TSU Meeting Sunday](../meetings/2024-01-21-tsu-meeting-sunday.md)
+- [January 2, 2024 — TSU Meeting Monday](../meetings/2024-01-02-tsu-meeting-monday.md)
+- [November 19, 2023 — TSU Meeting SUNDAY](../meetings/2023-11-19-tsu-meeting-sunday.md)
+- [November 6, 2023 — TSU Meeting MONDAY](../meetings/2023-11-06-tsu-meeting-monday.md)
 
 ---
 

@@ -23,7 +23,27 @@ ZX-Wespi (and the smaller ZX-Wespi-Nano) replaces the aging RF modulator on Sinc
 
 ## In the meetings
 
-_Meeting transcripts aren't indexed yet — once they are, updates discussed in the monthly Zoom meetings will appear here._
+Discussed in 19 meeting recaps:
+
+- [May 4, 2026 — TSU Meeting MONDAY](../meetings/2026-05-04-tsu-meeting-monday.md)
+- [February 2, 2026 — TSU Meeting MONDAY](../meetings/2026-02-02-tsu-meeting-monday.md)
+- [November 16, 2025 — TSU Meeting SUNDAY](../meetings/2025-11-16-tsu-meeting-sunday.md)
+- [November 3, 2025 — TSU Meeting MONDAY](../meetings/2025-11-03-tsu-meeting-monday.md)
+- [October 6, 2025 — TSU Meeting MONDAY](../meetings/2025-10-06-tsu-meeting-monday.md)
+- [September 21, 2025 — TSU Meeting SUNDAY](../meetings/2025-09-21-tsu-meeting-sunday.md)
+- [August 4, 2025 — TSU Meeting MONDAY](../meetings/2025-08-04-tsu-meeting-monday.md)
+- [April 13, 2025 — TSU Meeting SUNDAY](../meetings/2025-04-13-tsu-meeting-sunday.md)
+- [March 31, 2025 — TSU Meeting MONDAY](../meetings/2025-03-31-tsu-meeting-monday.md)
+- [March 3, 2025 — TSU Meeting MONDAY](../meetings/2025-03-03-tsu-meeting-monday.md)
+- [December 2, 2024 — TSU Meeting MONDAY](../meetings/2024-12-02-tsu-meeting-monday.md)
+- [October 20, 2024 — TSU Meeting SUNDAY](../meetings/2024-10-20-tsu-meeting-sunday.md)
+- [September 15, 2024 — TSU Meeting SUNDAY](../meetings/2024-09-15-tsu-meeting-sunday.md)
+- [August 18, 2024 — TSU Meeting SUNDAY](../meetings/2024-08-18-tsu-meeting-sunday.md)
+- [March 4, 2024 — TSU Meeting MONDAY](../meetings/2024-03-04-tsu-meeting-monday.md)
+- [October 15, 2023 — TSU Meeting SUNDAY](../meetings/2023-10-15-tsu-meeting-sunday.md)
+- [May 21, 2023 — TSU Meeting SUNDAY](../meetings/2023-05-21-tsu-meeting-sunday.md)
+- [November 20, 2022 — Timex Sinclair User Group Meeting with European Friends](../meetings/2022-11-20-timex-sinclair-user-group-meeting-with-european-fr.md)
+- [September 25, 2022 — Timex Sinclair User Group Meeting with European Friends](../meetings/2022-09-25-timex-sinclair-user-group-meeting-with-european-fr.md)
 
 ---
 

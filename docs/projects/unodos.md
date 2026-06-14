@@ -21,7 +21,12 @@ UnoDos was Jeff Burrell's modern interface project for the TS2068, developed in 
 
 ## In the meetings
 
-_Meeting transcripts aren't indexed yet — once they are, updates discussed in the monthly Zoom meetings will appear here._
+Discussed in 4 meeting recaps:
+
+- [August 21, 2022 — Timex Sinclair User Group Meeting with European Friends](../meetings/2022-08-21-timex-sinclair-user-group-meeting-with-european-fr.md)
+- [July 24, 2022 — Timex Sinclair User Group Meeting with European Friends](../meetings/2022-07-24-timex-sinclair-user-group-meeting-with-european-fr.md)
+- [May 15, 2022 — Timex Sinclair User Group Meeting with European Friends](../meetings/2022-05-15-timex-sinclair-user-group-meeting-with-european-fr.md)
+- [April 24, 2022 — Timex Sinclair User Group Meeting with European Friends](../meetings/2022-04-24-timex-sinclair-user-group-meeting-with-european-fr.md)
 
 ---
 

@@ -22,7 +22,10 @@ A cluster of reference-grade write-ups, mostly by Ryan Gray, that pin down how t
 
 ## In the meetings
 
-_Meeting transcripts aren't indexed yet — once they are, updates discussed in the monthly Zoom meetings will appear here._
+Discussed in 2 meeting recaps:
+
+- [May 18, 2025 — TSU Meeting SUNDAY](../meetings/2025-05-18-tsu-meeting-sunday.md)
+- [May 5, 2025 — TSU Meeting MONDAY](../meetings/2025-05-05-tsu-meeting-monday.md)
 
 ---
 
