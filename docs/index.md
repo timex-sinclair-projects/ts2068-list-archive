@@ -1,11 +1,12 @@
 # Timex/Sinclair 2068 List Archive
 
-A searchable archive of the Timex/Sinclair 2068 community mailing list across both eras — the current [groups.io list](https://ts2068.groups.io/g/main) (2020→present) and the earlier [Yahoo Group](https://archive.org/details/ts2068messages) (2001–2019), whose messages are preserved here. Quickly find out whether a topic has come up before, read the highlights, and jump to the original messages.
+A searchable archive of the Timex/Sinclair 2068 community across both eras of the mailing list — the current [groups.io list](https://ts2068.groups.io/g/main) (2020→present) and the earlier [Yahoo Group](https://archive.org/details/ts2068messages) (2001–2019) — **plus recaps of the monthly online user-group meetings**. Quickly find out whether a topic has come up before, read the highlights, and jump to the original messages or the meeting videos.
 
 <div class="grid cards" markdown>
 
 - :material-forum: **13,554** messages
 - :material-comment-multiple: **2,383** threads
+- :material-video: **109** meeting recaps
 - :material-calendar: **2001-09-30 → 2026-06-06**
 - :material-history: **876** Yahoo-era threads preserved
 
@@ -14,6 +15,8 @@ A searchable archive of the Timex/Sinclair 2068 community mailing list across bo
 ## Start here
 
 - **[Browse topics](topics/index.md)** — curated summaries of what the group has figured out, grouped by subject.
+- **[Community projects](projects/index.md)** — the hardware builds, software tools, and preservation efforts, each tied to its discussions and meetings.
+- **[Meeting recaps](meetings/index.md)** — summaries of the monthly online user-group (Zoom) meetings, with links to the videos.
 - **[Thread index](threads/index.md)** — every conversation, by year and era.
 - **Search** (top-right box) — the fastest way to check "have we covered this?"
 
