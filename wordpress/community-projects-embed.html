@@ -1,0 +1,53 @@
+<div class="tsx-projects" id="tsx-projects"><p>Loading projects…</p></div>
+<style>
+.tsx-projects{max-width:60rem;margin:0 auto;line-height:1.55}
+.tsx-projects h2{margin:1.8rem 0 .6rem;border-bottom:2px solid #ddd;padding-bottom:.2rem}
+.tsx-proj{margin:0 0 1.6rem;padding:1rem 1.2rem;border:1px solid #e3e3e3;border-radius:8px;background:#fafafa}
+.tsx-proj h3{margin:.1rem 0 .3rem;font-size:1.2rem}
+.tsx-badge{font-size:.8rem;font-weight:600;white-space:nowrap;margin-left:.4rem}
+.tsx-meta{margin:.1rem 0 .5rem;font-size:.9rem;color:#555}
+.tsx-summary{margin:.3rem 0 .6rem}
+.tsx-proj details{margin:.4rem 0}
+.tsx-proj summary{cursor:pointer;font-weight:600;font-size:.92rem}
+.tsx-list{margin:.4rem 0 .4rem 1.2rem}
+.tsx-list li{margin:.15rem 0;font-size:.92rem}
+.tsx-projects .muted{color:#777;font-size:.85rem}
+.tsx-active{margin:.4rem 0 1rem;font-size:.95rem}
+.tsx-cta{margin:2rem 0 .5rem;padding:1rem;border-radius:8px;background:#eef;text-align:center;font-size:1.05rem}
+</style>
+<script>
+(function(){
+  var SRC="https://timex-sinclair-projects.github.io/ts2068-list-archive/community-projects.json";
+  var KINDS=[["project","🔧","Projects"],["reference","📚","Reference & findings"],["preservation","🗄️","Preservation"]];
+  function esc(s){var d=document.createElement('div');d.textContent=(s==null?'':String(s));return d.innerHTML;}
+  function node(htmlStr){var t=document.createElement('template');t.innerHTML=htmlStr.trim();return t.content.firstChild;}
+  function block(p){
+    var h='<div class="tsx-proj"><h3><a href="'+esc(p.url)+'">'+esc(p.name)+'</a> <span class="tsx-badge">'+p.status_emoji+' '+esc(p.status_label)+'</span></h3>';
+    var meta=[]; if(p.owners&&p.owners.length){meta.push((p.owners.length>1?'Owners: ':'Owner: ')+esc(p.owners.join(', ')));} if(p.span){meta.push(esc(p.span));}
+    if(meta.length){h+='<p class="tsx-meta">'+meta.join(' · ')+'</p>';}
+    if(p.summary){h+='<p class="tsx-summary"><em>'+esc(p.summary)+'</em></p>';}
+    (p.description||[]).forEach(function(par){h+='<p>'+esc(par)+'</p>';});
+    if(p.links&&p.links.length){h+='<p><strong>Links:</strong> '+p.links.map(function(l){return '<a href="'+esc(l.url)+'">'+esc(l.label)+'</a>';}).join(' · ')+'</p>';}
+    if(p.threads&&p.threads.length){h+='<details><summary>Related discussions ('+p.threads.length+')</summary><ul class="tsx-list">'+p.threads.map(function(t){return '<li><a href="'+esc(t.url)+'">'+esc(t.title)+'</a> <span class="muted">— '+t.count+' msg · '+esc(t.date)+' · '+esc(t.era)+'</span></li>';}).join('')+'</ul></details>';}
+    if(p.meetings&&p.meetings.length){h+='<details><summary>In the meetings ('+p.meetings.length+' recaps)</summary><ul class="tsx-list">'+p.meetings.map(function(m){return '<li><a href="'+esc(m.url)+'">'+esc(m.date)+' — '+esc(m.title)+'</a></li>';}).join('')+'</ul></details>';}
+    if(p.topics&&p.topics.length){h+='<p class="tsx-topics muted">Topics: '+esc(p.topics.join(' · '))+'</p>';}
+    return node(h+'</div>');
+  }
+  function render(data){
+    var root=document.getElementById('tsx-projects'), P=data.projects, GH=data.archive_url; root.innerHTML='';
+    root.appendChild(node("<p>The Timex/Sinclair community’s ongoing projects, reference knowledge, and preservation efforts — hardware builds, software tools, and the work of keeping this little corner of computing history alive. Each entry links into the <a href=\""+esc(GH)+"\">searchable archive</a> for the discussions and meetings behind it.</p>"));
+    var active=P.filter(function(p){return p.featured;}).sort(function(a,b){return (b.last_activity||'').localeCompare(a.last_activity||'');});
+    if(active.length){root.appendChild(node('<p class="tsx-active"><strong>🚀 Active right now:</strong> '+active.map(function(p){return '<a href="'+esc(p.url)+'">'+esc(p.name)+'</a>';}).join(' · ')+'</p>'));}
+    KINDS.forEach(function(k){
+      var grp=P.filter(function(p){return (p.kind||'project')===k[0];}).sort(function(a,b){return (a.featured===b.featured)?a.name.toLowerCase().localeCompare(b.name.toLowerCase()):(a.featured?-1:1);});
+      if(!grp.length){return;}
+      root.appendChild(node('<h2>'+k[1]+' '+esc(k[2])+'</h2>'));
+      grp.forEach(function(p){root.appendChild(block(p));});
+    });
+    root.appendChild(node('<div class="tsx-cta">📚 <a href="'+esc(GH)+'"><strong>Browse the full searchable archive →</strong></a><br><span class="muted">25 years of list discussion + meeting recaps</span></div>'));
+  }
+  fetch(SRC).then(function(r){return r.json();}).then(render).catch(function(){
+    document.getElementById('tsx-projects').innerHTML='<p>Couldn’t load the project list — <a href="'+SRC.replace(/community-projects\.json$/,'')+'">browse it on the archive site →</a></p>';
+  });
+})();
+</script>

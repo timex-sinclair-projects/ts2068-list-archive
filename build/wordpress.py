@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Generate a self-contained 'Community Projects' HTML page for timexsinclair.com
-from the same data that drives the GitHub archive (data/projects.json + the meeting
-summaries). Full project write-ups live on the page; the exhaustive related-discussion
-and meeting lists are tucked into <details> blocks that deep-link into the GitHub site.
+"""Cross-publish the Community Projects to timexsinclair.com from the same data that
+drives the GitHub archive (data/projects.json + the public meeting summaries).
 
-Output: wordpress/community-projects.html  — paste into a WordPress "Custom HTML" block
-(or the Classic editor). Styling is scoped to .tsx-projects so it won't fight the theme.
+Emits THREE things:
+  docs/community-projects.json              -> deploys to GitHub Pages (CORS-open), the
+                                               live data source the WordPress page fetches
+  wordpress/community-projects-embed.html   -> PASTE-ONCE WordPress snippet (HTML+CSS+JS):
+                                               fetches the JSON above and renders it, so the
+                                               page auto-updates whenever the archive redeploys
+  wordpress/community-projects.html         -> static no-JS snapshot (fallback if a security
+                                               plugin strips <script> from Custom HTML blocks)
 
   python3 build/wordpress.py
 """
@@ -14,13 +18,15 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-OUT = os.path.join(ROOT, "wordpress")
-os.makedirs(OUT, exist_ok=True)
+WP = os.path.join(ROOT, "wordpress")
+DOCS = os.path.join(ROOT, "docs")
+os.makedirs(WP, exist_ok=True)
 GH = "https://timex-sinclair-projects.github.io/ts2068-list-archive"
+JSON_URL = f"{GH}/community-projects.json"
 
 STATUS = {"active": ("🟢", "Active"), "evergreen": ("🌲", "Evergreen"),
           "experimental": ("🧪", "Experimental"), "dormant": ("💤", "Dormant")}
-KINDS = [("project", "🔧", "Projects"), ("reference", "📚", "Reference &amp; findings"),
+KINDS = [("project", "🔧", "Projects"), ("reference", "📚", "Reference & findings"),
          ("preservation", "🗄️", "Preservation")]
 _MONTHS = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -36,8 +42,6 @@ def yr(s):
     return int(s[:4]) if s and s[:4].isdigit() else 0
 def featured(p):
     return p.get("status") == "active" or yr(p.get("last_activity", "")) >= date.today().year - 1
-def e(s):
-    return html.escape(s or "")
 def slugify(s, n):
     s = re.sub(r"[^A-Za-z0-9]+", "-", (s or "").lower()).strip("-")[:60]
     return f"{s or 'thread'}-{n}"
@@ -49,7 +53,6 @@ num2thread = {t["first_num"]: t for t in threads}
 def has_page(t):
     return t["count"] >= 2 or t["attachment_count"] > 0 or t.get("source") == "yahoo"
 
-# public meetings per project (respect data/meetings.json visibility)
 pub = None
 mcur = os.path.join(DATA, "meetings.json")
 if os.path.exists(mcur):
@@ -68,60 +71,43 @@ for sfp in glob.glob(os.path.join(DATA, "meetings", "*.summary.json")):
         continue
     for ps in (s.get("projects") or []):
         proj_meetings.setdefault(ps, []).append(
-            {"base": b, "date": meta.get("date", ""), "title": (meta.get("title") or "Meeting").strip()})
+            {"title": (meta.get("title") or "Meeting").strip(), "date": pdate(meta.get("date", "")),
+             "_d": meta.get("date", ""), "url": f"{GH}/meetings/{b}/"})
 for v in proj_meetings.values():
-    v.sort(key=lambda x: x["date"], reverse=True)
+    v.sort(key=lambda x: x["_d"], reverse=True)
+    for x in v:
+        x.pop("_d", None)
 
-def thread_li(fn):
-    t = num2thread.get(fn)
-    if not t:
-        return None
-    url = (f"{GH}/threads/t/{slugify(t['title'], fn)}/" if has_page(t) else t["first_url"])
-    era = "Yahoo era" if t.get("source") == "yahoo" else "groups.io"
-    return (f'<li><a href="{url}">{e(t["title"][:80])}</a> '
-            f'<span class="muted">— {t["count"]} msg · {e(t["end"][:10])} · {era}</span></li>')
+def thread_rows(p):
+    rows = []
+    for fn in p.get("threads", []):
+        t = num2thread.get(fn)
+        if not t:
+            continue
+        url = (f"{GH}/threads/t/{slugify(t['title'], fn)}/" if has_page(t) else t["first_url"])
+        rows.append({"title": t["title"][:80], "url": url, "count": t["count"],
+                     "date": t["end"][:10], "era": "Yahoo era" if t.get("source") == "yahoo" else "groups.io"})
+    return rows
 
-def render(p):
-    slug = p["slug"]
-    badge_e, badge_t = STATUS.get(p.get("status", ""), ("•", p.get("status", "")))
-    out = ['<div class="tsx-proj">']
-    out.append(f'<h3><a href="{GH}/projects/{slug}/">{e(p["name"])}</a> '
-               f'<span class="tsx-badge">{badge_e} {badge_t}</span></h3>')
-    meta = []
-    if p.get("owners"):
-        meta.append(("Owner: " if len(p["owners"]) == 1 else "Owners: ") + e(", ".join(p["owners"])))
-    if span(p):
-        meta.append(e(span(p)))
-    if meta:
-        out.append(f'<p class="tsx-meta">{" · ".join(meta)}</p>')
-    if p.get("summary"):
-        out.append(f'<p class="tsx-summary"><em>{e(p["summary"])}</em></p>')
-    if p.get("description"):
-        for para in p["description"].split("\n\n"):
-            out.append(f"<p>{e(para.strip())}</p>")
-    links = [l for l in p.get("links", []) if l.get("url")]
-    if links:
-        out.append("<p><strong>Links:</strong> "
-                   + " · ".join(f'<a href="{e(l["url"])}">{e(l.get("label", "link"))}</a>' for l in links)
-                   + "</p>")
-    # related discussions (collapsible, deep-links to the archive)
-    rels = [li for li in (thread_li(fn) for fn in p.get("threads", [])) if li]
-    if rels:
-        out.append(f"<details><summary>Related discussions ({len(rels)})</summary>"
-                   f'<ul class="tsx-list">{"".join(rels)}</ul></details>')
-    # meetings (collapsible)
-    mtgs = proj_meetings.get(slug, [])
-    if mtgs:
-        items = "".join(f'<li><a href="{GH}/meetings/{m["base"]}/">{pdate(m["date"])} — {e(m["title"])}</a></li>'
-                        for m in mtgs[:40])
-        out.append(f"<details><summary>In the meetings ({len(mtgs)} recaps)</summary>"
-                   f'<ul class="tsx-list">{items}</ul></details>')
-    tops = [topic_title[t] for t in p.get("topics", []) if t in topic_title]
-    if tops:
-        out.append(f'<p class="tsx-topics muted">Topics: {e(" · ".join(tops))}</p>')
-    out.append("</div>")
-    return "\n".join(out)
+# ---- render-ready data (shared by JSON + static HTML) ----
+pdata = []
+for p in projects:
+    st_e, st_l = STATUS.get(p.get("status", ""), ("•", p.get("status", "")))
+    pdata.append({
+        "slug": p["slug"], "name": p["name"], "url": f"{GH}/projects/{p['slug']}/",
+        "kind": p.get("kind", "project"), "status_emoji": st_e, "status_label": st_l,
+        "owners": p.get("owners", []), "span": span(p), "last_activity": p.get("last_activity", ""),
+        "featured": featured(p), "summary": p.get("summary", ""),
+        "description": [x.strip() for x in (p.get("description", "") or "").split("\n\n") if x.strip()],
+        "links": [{"label": l.get("label", "link"), "url": l["url"]} for l in p.get("links", []) if l.get("url")],
+        "topics": [topic_title[t] for t in p.get("topics", []) if t in topic_title],
+        "threads": thread_rows(p), "meetings": proj_meetings.get(p["slug"], []),
+    })
 
+payload = {"archive_url": f"{GH}/", "projects": pdata}
+json.dump(payload, open(os.path.join(DOCS, "community-projects.json"), "w"), ensure_ascii=False)
+
+# ---- shared CSS ----
 STYLE = """<style>
 .tsx-projects{max-width:60rem;margin:0 auto;line-height:1.55}
 .tsx-projects h2{margin:1.8rem 0 .6rem;border-bottom:2px solid #ddd;padding-bottom:.2rem}
@@ -139,28 +125,108 @@ STYLE = """<style>
 .tsx-cta{margin:2rem 0 .5rem;padding:1rem;border-radius:8px;background:#eef;text-align:center;font-size:1.05rem}
 </style>"""
 
-html_parts = ['<div class="tsx-projects">', STYLE,
-    "<p>The Timex/Sinclair community's ongoing projects, reference knowledge, and "
-    "preservation efforts — hardware builds, software tools, and the work of keeping "
-    "this little corner of computing history alive. Each entry links into the "
-    f'<a href="{GH}/">searchable archive</a> for the discussions and meetings behind it.</p>']
+# ---- static (server-rendered) blocks, shared HTML builder ----
+def E(s):
+    return html.escape(s or "")
+def block_html(p):
+    o = [f'<div class="tsx-proj"><h3><a href="{p["url"]}">{E(p["name"])}</a> '
+         f'<span class="tsx-badge">{p["status_emoji"]} {E(p["status_label"])}</span></h3>']
+    meta = []
+    if p["owners"]:
+        meta.append(("Owners: " if len(p["owners"]) > 1 else "Owner: ") + E(", ".join(p["owners"])))
+    if p["span"]:
+        meta.append(E(p["span"]))
+    if meta:
+        o.append(f'<p class="tsx-meta">{" · ".join(meta)}</p>')
+    if p["summary"]:
+        o.append(f'<p class="tsx-summary"><em>{E(p["summary"])}</em></p>')
+    for par in p["description"]:
+        o.append(f"<p>{E(par)}</p>")
+    if p["links"]:
+        o.append("<p><strong>Links:</strong> "
+                 + " · ".join(f'<a href="{E(l["url"])}">{E(l["label"])}</a>' for l in p["links"]) + "</p>")
+    if p["threads"]:
+        items = "".join(f'<li><a href="{E(t["url"])}">{E(t["title"])}</a> '
+                        f'<span class="muted">— {t["count"]} msg · {E(t["date"])} · {E(t["era"])}</span></li>'
+                        for t in p["threads"])
+        o.append(f'<details><summary>Related discussions ({len(p["threads"])})</summary>'
+                 f'<ul class="tsx-list">{items}</ul></details>')
+    if p["meetings"]:
+        items = "".join(f'<li><a href="{E(m["url"])}">{E(m["date"])} — {E(m["title"])}</a></li>'
+                        for m in p["meetings"][:40])
+        o.append(f'<details><summary>In the meetings ({len(p["meetings"])} recaps)</summary>'
+                 f'<ul class="tsx-list">{items}</ul></details>')
+    if p["topics"]:
+        o.append(f'<p class="tsx-topics muted">Topics: {E(" · ".join(p["topics"]))}</p>')
+    o.append("</div>")
+    return "\n".join(o)
 
-active = sorted([p for p in projects if featured(p)], key=lambda p: p.get("last_activity", ""), reverse=True)
-if active:
-    html_parts.append('<p class="tsx-active"><strong>🚀 Active right now:</strong> '
-        + " · ".join(f'<a href="{GH}/projects/{p["slug"]}/">{e(p["name"])}</a>' for p in active) + "</p>")
-for kind, emoji, label in KINDS:
-    grp = [p for p in projects if p.get("kind", "project") == kind]
-    if not grp:
-        continue
-    grp.sort(key=lambda p: (not featured(p), p["name"].lower()))
-    html_parts.append(f"<h2>{emoji} {label}</h2>")
-    html_parts += [render(p) for p in grp]
-html_parts.append(f'<div class="tsx-cta">📚 <a href="{GH}/"><strong>Browse the full searchable '
-                  "archive →</strong></a><br><span class=\"muted\">25 years of list discussion + "
-                  "meeting recaps</span></div>")
-html_parts.append("</div>")
+INTRO = ("<p>The Timex/Sinclair community's ongoing projects, reference knowledge, and "
+         "preservation efforts — hardware builds, software tools, and the work of keeping "
+         "this little corner of computing history alive. Each entry links into the "
+         f'<a href="{GH}/">searchable archive</a> for the discussions and meetings behind it.</p>')
+CTA = (f'<div class="tsx-cta">📚 <a href="{GH}/"><strong>Browse the full searchable archive →'
+       '</strong></a><br><span class="muted">25 years of list discussion + meeting recaps</span></div>')
 
-dest = os.path.join(OUT, "community-projects.html")
-open(dest, "w", encoding="utf-8").write("\n".join(html_parts))
-print(f"wrote {dest}  ({len(projects)} projects, {sum(len(v) for v in proj_meetings.values())} meeting links)")
+def body_html():
+    parts = [INTRO]
+    active = sorted([p for p in pdata if p["featured"]], key=lambda p: p["last_activity"], reverse=True)
+    if active:
+        parts.append('<p class="tsx-active"><strong>🚀 Active right now:</strong> '
+                     + " · ".join(f'<a href="{p["url"]}">{E(p["name"])}</a>' for p in active) + "</p>")
+    for kind, emoji, label in KINDS:
+        grp = [p for p in pdata if p["kind"] == kind]
+        if not grp:
+            continue
+        grp.sort(key=lambda p: (not p["featured"], p["name"].lower()))
+        parts.append(f"<h2>{emoji} {E(label)}</h2>")
+        parts += [block_html(p) for p in grp]
+    parts.append(CTA)
+    return "\n".join(parts)
+
+static = f'<div class="tsx-projects">\n{STYLE}\n{body_html()}\n</div>\n'
+open(os.path.join(WP, "community-projects.html"), "w", encoding="utf-8").write(static)
+
+# ---- dynamic embed (paste once; fetches the JSON and renders) ----
+embed = '<div class="tsx-projects" id="tsx-projects"><p>Loading projects…</p></div>\n' + STYLE + """
+<script>
+(function(){
+  var SRC=""" + json.dumps(JSON_URL) + """;
+  var KINDS=[["project","🔧","Projects"],["reference","📚","Reference & findings"],["preservation","🗄️","Preservation"]];
+  function esc(s){var d=document.createElement('div');d.textContent=(s==null?'':String(s));return d.innerHTML;}
+  function node(htmlStr){var t=document.createElement('template');t.innerHTML=htmlStr.trim();return t.content.firstChild;}
+  function block(p){
+    var h='<div class="tsx-proj"><h3><a href="'+esc(p.url)+'">'+esc(p.name)+'</a> <span class="tsx-badge">'+p.status_emoji+' '+esc(p.status_label)+'</span></h3>';
+    var meta=[]; if(p.owners&&p.owners.length){meta.push((p.owners.length>1?'Owners: ':'Owner: ')+esc(p.owners.join(', ')));} if(p.span){meta.push(esc(p.span));}
+    if(meta.length){h+='<p class="tsx-meta">'+meta.join(' · ')+'</p>';}
+    if(p.summary){h+='<p class="tsx-summary"><em>'+esc(p.summary)+'</em></p>';}
+    (p.description||[]).forEach(function(par){h+='<p>'+esc(par)+'</p>';});
+    if(p.links&&p.links.length){h+='<p><strong>Links:</strong> '+p.links.map(function(l){return '<a href="'+esc(l.url)+'">'+esc(l.label)+'</a>';}).join(' · ')+'</p>';}
+    if(p.threads&&p.threads.length){h+='<details><summary>Related discussions ('+p.threads.length+')</summary><ul class="tsx-list">'+p.threads.map(function(t){return '<li><a href="'+esc(t.url)+'">'+esc(t.title)+'</a> <span class="muted">— '+t.count+' msg · '+esc(t.date)+' · '+esc(t.era)+'</span></li>';}).join('')+'</ul></details>';}
+    if(p.meetings&&p.meetings.length){h+='<details><summary>In the meetings ('+p.meetings.length+' recaps)</summary><ul class="tsx-list">'+p.meetings.map(function(m){return '<li><a href="'+esc(m.url)+'">'+esc(m.date)+' — '+esc(m.title)+'</a></li>';}).join('')+'</ul></details>';}
+    if(p.topics&&p.topics.length){h+='<p class="tsx-topics muted">Topics: '+esc(p.topics.join(' · '))+'</p>';}
+    return node(h+'</div>');
+  }
+  function render(data){
+    var root=document.getElementById('tsx-projects'), P=data.projects, GH=data.archive_url; root.innerHTML='';
+    root.appendChild(node("<p>The Timex/Sinclair community’s ongoing projects, reference knowledge, and preservation efforts — hardware builds, software tools, and the work of keeping this little corner of computing history alive. Each entry links into the <a href=\\""+esc(GH)+"\\">searchable archive</a> for the discussions and meetings behind it.</p>"));
+    var active=P.filter(function(p){return p.featured;}).sort(function(a,b){return (b.last_activity||'').localeCompare(a.last_activity||'');});
+    if(active.length){root.appendChild(node('<p class="tsx-active"><strong>🚀 Active right now:</strong> '+active.map(function(p){return '<a href="'+esc(p.url)+'">'+esc(p.name)+'</a>';}).join(' · ')+'</p>'));}
+    KINDS.forEach(function(k){
+      var grp=P.filter(function(p){return (p.kind||'project')===k[0];}).sort(function(a,b){return (a.featured===b.featured)?a.name.toLowerCase().localeCompare(b.name.toLowerCase()):(a.featured?-1:1);});
+      if(!grp.length){return;}
+      root.appendChild(node('<h2>'+k[1]+' '+esc(k[2])+'</h2>'));
+      grp.forEach(function(p){root.appendChild(block(p));});
+    });
+    root.appendChild(node('<div class="tsx-cta">📚 <a href="'+esc(GH)+'"><strong>Browse the full searchable archive →</strong></a><br><span class="muted">25 years of list discussion + meeting recaps</span></div>'));
+  }
+  fetch(SRC).then(function(r){return r.json();}).then(render).catch(function(){
+    document.getElementById('tsx-projects').innerHTML='<p>Couldn’t load the project list — <a href="'+SRC.replace(/community-projects\\.json$/,'')+'">browse it on the archive site →</a></p>';
+  });
+})();
+</script>
+"""
+open(os.path.join(WP, "community-projects-embed.html"), "w", encoding="utf-8").write(embed)
+
+print(f"wrote docs/community-projects.json ({len(pdata)} projects), "
+      f"wordpress/community-projects-embed.html (dynamic), community-projects.html (static)")
