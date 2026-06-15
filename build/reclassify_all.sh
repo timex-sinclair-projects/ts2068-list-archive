@@ -1,11 +1,13 @@
 #!/bin/bash
 # FULL re-classification of the archive — the on-demand local equivalent of the old
 # monthly cloud routine. Re-classifies EVERY drift-prone thread (>= MIN_MSGS messages)
-# over its whole arc, re-summarizes ALL topics, rebuilds, and deploys.
+# over its whole arc, re-summarizes the topics whose membership changed, then deploys.
 #
 # This is heavy: many `claude -p` calls, several minutes, and it commits + pushes +
 # gh-deploys. The weekly refresh (build/refresh_local.sh) only touches net-new threads;
 # this re-examines the back catalogue to catch classification drift as topics evolve.
+# Only topics whose membership actually changed get re-summarized (merge_netnew
+# --changed-only), so a pass that shifts few threads stays cheap.
 # It reuses the validated bulk scripts (classify_bulk / merge_netnew / resummarize_all).
 #
 #   bash build/reclassify_all.sh [min_msgs] [chunk_size] [parallelism]
@@ -38,10 +40,15 @@ rm -rf data/netnew/chunks data/netnew/out.json
 
 log "classify in bounded parallel (chunk $SIZE, parallelism $PAR) — this is the long part"
 bash build/classify_bulk.sh "$SIZE" "$PAR"
-"$PY" build/merge_netnew.py
+"$PY" build/merge_netnew.py --changed-only
 
-log "re-summarize ALL topics"
-bash build/resummarize_all.sh "" "$PAR"
+AFF=$("$PY" -c "import json;print(','.join(json.load(open('data/netnew/affected_topics.json'))))")
+if [ -n "$AFF" ]; then
+  log "re-summarize ONLY changed topics: $AFF"
+  bash build/resummarize_all.sh "$AFF" "$PAR"
+else
+  log "no topic memberships changed — skipping re-summarize"
+fi
 
 log "rebuild topic pages + project tracker + meeting recaps + WordPress, then deploy"
 "$PY" build/apply_topics.py

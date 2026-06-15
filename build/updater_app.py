@@ -209,7 +209,8 @@ class Updater:
         else:
             self._append("Ready.\n"
                          "  • Run weekly update — pull new mail, classify net-new, deploy.\n"
-                         "  • Full re-classify — re-run AI on the whole back catalogue (drift pass; slow).\n"
+                         "  • Full re-classify — re-run AI on the whole back catalogue, re-summarize only\n"
+                         "    the topics that changed (drift pass; slow).\n"
                          f"Project: {ROOT}\n")
         if not os.path.exists(RECLASSIFY):
             self.reclass_btn.set_enabled(False)
@@ -241,8 +242,8 @@ class Updater:
             return
         if not messagebox.askyesno(
                 "Full re-classify",
-                "Re-run AI classification on every thread with ≥6 messages and "
-                "re-summarize all topics?\n\n"
+                "Re-run AI classification on every thread with ≥6 messages, then "
+                "re-summarize only the topics that changed?\n\n"
                 "This makes many Claude calls, takes several minutes, and will "
                 "commit + deploy the result. Use it occasionally to catch topic "
                 "drift — the weekly update already handles new mail.",

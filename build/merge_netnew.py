@@ -3,10 +3,17 @@
 
 Reads data/netnew/out.json = {"results":[{fn, topics, interest, blurb, anchors:[{topic,num}]}]}
 (written by the AI classification step), updates data/topic_index.json keyed by first_num,
-and prints the set of AFFECTED topic slugs (old topics of these threads ∪ new topics) so the
-caller knows which topic pages to re-summarize. Writes that set to data/netnew/affected_topics.json.
+and prints the set of AFFECTED topic slugs so the caller knows which topic pages to re-summarize.
+Writes that set to data/netnew/affected_topics.json.
+
+  python3 build/merge_netnew.py                  # affected = old topics ∪ new topics (weekly:
+                                                 #   every net-new thread is genuinely new/changed)
+  python3 build/merge_netnew.py --changed-only   # affected = only topics a thread ENTERED or LEFT
+                                                 #   (full re-classify: skip topics that didn't move)
 """
-import os, json
+import os, sys, json
+
+CHANGED_ONLY = "--changed-only" in sys.argv[1:]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -26,9 +33,14 @@ for r in results:
     fn = str(r.get("fn"))
     if not fn or fn == "None":
         continue
-    affected.update(old_topics.get(fn, []))      # topics it may be leaving
+    old = set(old_topics.get(fn, []))
     topics = [s for s in (r.get("topics") or [])]
-    affected.update(topics)                        # topics it joins
+    new = set(topics)
+    if CHANGED_ONLY:
+        affected.update(old ^ new)                 # only topics it entered or left
+    else:
+        affected.update(old)                       # topics it may be leaving
+        affected.update(new)                       # topics it joins
     anchors = {a["topic"]: a["num"] for a in (r.get("anchors") or [])
                if a.get("topic") and isinstance(a.get("num"), int)}
     index[fn] = {
