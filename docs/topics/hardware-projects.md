@@ -164,9 +164,9 @@ Smaller projects round it out and show the group's range. Tim H restored a ZX Pr
 | [Old newsletters to give away](../threads/t/old-newsletters-to-give-away-1001879.md) [↳](../threads/t/old-newsletters-to-give-away-1001879.md) | [17 💬](https://archive.org/details/ts2068messages) | 2008-08-13 | Don Dindang |
 | [Christmas tunes played on the TS 2608](../threads/t/christmas-tunes-played-on-the-ts-2608-7378.md) [↳ #7387](https://ts2068.groups.io/g/main/message/7387) 📎 | [17 💬](https://ts2068.groups.io/g/main/message/7378) | 2024-12-05 | Adam Trionfo |
 | [Beepers: 21 Electronics Projects for the Timex/Sinclair 1000 and 1500 Book](../threads/t/beepers-21-electronics-projects-for-the-timex-sinclair-1000--3630.md) [↳ #3634](https://ts2068.groups.io/g/main/message/3634) 📎 | [15 💬](https://ts2068.groups.io/g/main/message/3630) | 2023-05-31 | Michael A. Druckenmiller |
+| [Well I finally added the Z88 to my collection...](../threads/t/well-i-finally-added-the-z88-to-my-collection-7053.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/7053) | 2024-09-26 | Carl Miles |
 | ["Reel to Reel" cassette player in big iron style.](../threads/t/reel-to-reel-cassette-player-in-big-iron-style-9397.md) [↳ #9449](https://ts2068.groups.io/g/main/message/9449) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/9397) | 2026-06-01 | Michael Hart |
 | [Random hardware](../threads/t/random-hardware-3274.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/3274) | 2023-05-10 | Michael A. Druckenmiller |
-| [Well I finally added the Z88 to my collection...](../threads/t/well-i-finally-added-the-z88-to-my-collection-7053.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/7053) | 2024-09-26 | Carl Miles |
 | [Need additional moderators](../threads/t/need-additional-moderators-1002854.md) [↳](../threads/t/need-additional-moderators-1002854.md) | [12 💬](https://archive.org/details/ts2068messages) | 2011-06-24 | Louis Florit |
 | [Robotics and the Sinclair and Timex computers](../threads/t/robotics-and-the-sinclair-and-timex-computers-8584.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/8584) | 2025-10-09 | Richard Rowland |
 | [E-Z Keyboard Interface](../threads/t/e-z-keyboard-interface-5556.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/5556) | 2024-01-14 | Richard Burt |
@@ -219,6 +219,7 @@ Smaller projects round it out and show the group's range. Tim H restored a ZX Pr
 | [RS232/wifi](../threads/t/rs232-wifi-573.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/573) | 2021-12-21 | David Anderson |
 | [ZX80 badge for VCF](../threads/t/zx80-badge-for-vcf-7235.md) | [4 💬](https://ts2068.groups.io/g/main/message/7235) | 2024-10-20 | Lee Hart |
 | [Universal Memory Cartridge Board](../threads/t/universal-memory-cartridge-board-1000968.md) | [4 💬](https://archive.org/details/ts2068messages) | 2006-07-19 | Jarek Adamski |
+| [Zebra joystick](../threads/t/zebra-joystick-3297.md) | [3 💬](https://ts2068.groups.io/g/main/message/3297) | 2023-04-26 | larry lorenson |
 | [Twister boards](../threads/t/twister-boards-9437.md) | [3 💬](https://ts2068.groups.io/g/main/message/9437) | 2026-05-28 | David Laffineuse |
 | [New TS2068 Computer Possible?](../threads/t/new-ts2068-computer-possible-1000753.md) | [3 💬](https://archive.org/details/ts2068messages) | 2005-09-16 | Jeff |
 | [ZX-Spectrum 48k Clone](../threads/t/zx-spectrum-48k-clone-1003569.md) | [3 💬](https://archive.org/details/ts2068messages) | 2014-05-10 | alhartman6 |
@@ -238,7 +239,7 @@ Smaller projects round it out and show the group's range. Tim H restored a ZX Pr
 | [Good Morning - Where's my head at](../threads/t/good-morning-where-s-my-head-at-4193.md) | [3 💬](https://ts2068.groups.io/g/main/message/4193) | 2023-08-22 | David Anderson |
 | [ROM replacement on the 2068](../threads/t/rom-replacement-on-the-2068-1001275.md) | [3 💬](https://archive.org/details/ts2068messages) | 2007-05-29 | Rod H |
 | [ZX81NU ZX81 clone](../threads/t/zx81nu-zx81-clone-7118.md) | [3 💬](https://ts2068.groups.io/g/main/message/7118) | 2024-10-02 | RichJ |
-| [Zebra joystick](../threads/t/zebra-joystick-3297.md) | [3 💬](https://ts2068.groups.io/g/main/message/3297) | 2023-04-26 | larry lorenson |
+| [Questions about ts2068cart](../threads/t/questions-about-ts2068cart-1003980.md) [↳](../threads/t/questions-about-ts2068cart-1003980.md) | [2 💬](https://archive.org/details/ts2068messages) | 2017-12-12 | shanedownes |
 | [Question for the technical guys](../threads/t/question-for-the-technical-guys-1000868.md) | [2 💬](https://archive.org/details/ts2068messages) | 2005-12-25 | Paulo Leite |
 | [TS2068 Power supply & Rom Switch](../threads/t/ts2068-power-supply-rom-switch-1003556.md) | [2 💬](https://archive.org/details/ts2068messages) | 2014-01-31 | rjburt56 |
 | [Overload the Buss](../threads/t/overload-the-buss-1003356.md) | [2 💬](https://archive.org/details/ts2068messages) | 2012-09-19 | pxx1_2000_32724 |
@@ -249,10 +250,9 @@ Smaller projects round it out and show the group's range. Tim H restored a ZX Pr
 | [ZX keyboard beeper](../threads/t/zx-keyboard-beeper-1391.md) | [2 💬](https://ts2068.groups.io/g/main/message/1391) | 2022-05-05 | Jeff Mazur |
 | [RC2014 Pro - Homebrew Z80 Computer Kit](../threads/t/rc2014-pro-homebrew-z80-computer-kit-4384.md) | [2 💬](https://ts2068.groups.io/g/main/message/4384) | 2023-09-27 | John Mobley |
 | [FPGA Board Blurb](../threads/t/fpga-board-blurb-3829.md) | [2 💬](https://ts2068.groups.io/g/main/message/3829) | 2023-06-19 | JEFFREY L BURRELL |
-| [Questions about ts2068cart](../threads/t/questions-about-ts2068cart-1003980.md) [↳](../threads/t/questions-about-ts2068cart-1003980.md) | [2 💬](https://archive.org/details/ts2068messages) | 2017-12-12 | shanedownes |
+| [NTSC beta tester wanted](../threads/t/ntsc-beta-tester-wanted-1000928.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-11 | Andrew Owen |
 | [Build a Microcomputer-Controlled Robot by B.C. Taylor](../threads/t/build-a-microcomputer-controlled-robot-by-b-c-taylor-1003824.md) | [1 💬](https://archive.org/details/ts2068messages) | 2015-12-08 | des.1950 |
 | [TS-2068 Cartridge Boards...](../threads/t/ts-2068-cartridge-boards-1003797.md) | [1 💬](https://archive.org/details/ts2068messages) | 2015-11-10 | alhartman6 |
-| [NTSC beta tester wanted](../threads/t/ntsc-beta-tester-wanted-1000928.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-11 | Andrew Owen |
 | [TSPico beta testing and ZX81+38 clone](../threads/t/tspico-beta-testing-and-zx81-38-clone-6639.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/6639) | 2024-06-12 | RichJ |
 | [Bus splitter - request for comments.](../threads/t/bus-splitter-request-for-comments-1000644.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-03-23 | Jarek Adamski |
 | [ZX Spectrum Laptop](../threads/t/zx-spectrum-laptop-1003344.md) | [1 💬](https://archive.org/details/ts2068messages) | 2012-08-20 | pxx1_2000_32724 |

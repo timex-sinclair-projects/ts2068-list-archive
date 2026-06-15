@@ -155,6 +155,8 @@ For analog completeness, the 2009 NTSC Spectrum thread remains the reference for
 | [ZX-VGA-JOY Compatibility with TS2068](../threads/t/zx-vga-joy-compatibility-with-ts2068-7351.md) | [2 💬](https://ts2068.groups.io/g/main/message/7351) | 2024-11-28 | Patrick Leclerc |
 | [SPECTRUM NTSC?](../threads/t/spectrum-ntsc-1001242.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-02-24 | John Von Draugr |
 | [Hello and S-video mod for the TS2068](../threads/t/hello-and-s-video-mod-for-the-ts2068-1004006.md) | [2 💬](https://archive.org/details/ts2068messages) | 2018-09-17 | Rob Kim |
+| [bugg(er)ed code for 80x24 display driver needs fixing](../threads/t/bugg-er-ed-code-for-80x24-display-driver-needs-fixing-1000931.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-16 | Andrew Owen |
+| [NTSC beta tester wanted](../threads/t/ntsc-beta-tester-wanted-1000928.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-11 | Andrew Owen |
 | issues with HDMI | [1 💬](https://ts2068.groups.io/g/main/message/6951) | 2024-08-21 | Floppy Days Podcast - Ra |
 | [Ts2068 rgb output to lcd panel](../threads/t/ts2068-rgb-output-to-lcd-panel-1003558.md) | [1 💬](https://archive.org/details/ts2068messages) | 2014-02-09 | quantam2001 |
 | TS 2068 Personal Color Computer Video Interface | [1 💬](https://ts2068.groups.io/g/main/message/6501) | 2024-04-16 | Jay Carlson |
@@ -166,8 +168,6 @@ For analog completeness, the 2009 NTSC Spectrum thread remains the reference for
 | RGB adapter | [1 💬](https://ts2068.groups.io/g/main/message/543) | 2021-12-11 | Willie Jones |
 | A tape/video solution for the ZX81 that may apply to the 2068 | [1 💬](https://ts2068.groups.io/g/main/message/258) | 2021-07-19 | David Anderson |
 | [NTSC. sinclair](../threads/t/ntsc-sinclair-1001225.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-01-26 | Demetrius |
-| [bugg(er)ed code for 80x24 display driver needs fixing](../threads/t/bugg-er-ed-code-for-80x24-display-driver-needs-fixing-1000931.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-16 | Andrew Owen |
-| [NTSC beta tester wanted](../threads/t/ntsc-beta-tester-wanted-1000928.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-11 | Andrew Owen |
 | [3 screenshots](../threads/t/3-screenshots-9120.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/9120) | 2026-03-24 | Gus Lahoski |
 | spectrum ROM | [1 💬](https://ts2068.groups.io/g/main/message/6646) | 2024-06-14 | RichJ |
 | [Screenshot](../threads/t/screenshot-9124.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/9124) | 2026-03-24 | Gus Lahoski |

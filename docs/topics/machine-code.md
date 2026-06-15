@@ -40,8 +40,8 @@ A few smaller but useful takeaways recur. Since Sinclair BASIC has no bitwise op
 | ⭐ [Q*Bert on tape?](../threads/t/q-bert-on-tape-2011.md) [↳ #2044](https://ts2068.groups.io/g/main/message/2044) 📎 | [41 💬](https://ts2068.groups.io/g/main/message/2011) | 2022-10-26 | Adam Trionfo |
 | ⭐ [Grimm’s Fairy Trails](../threads/t/grimm-s-fairy-trails-2700.md) 📎 | [40 💬](https://ts2068.groups.io/g/main/message/2700) | 2023-01-31 | Adam Trionfo |
 | ⭐ [Archiving "Timeblasters" by Calliope Software](../threads/t/archiving-timeblasters-by-calliope-software-3129.md) [↳ #3400](https://ts2068.groups.io/g/main/message/3400) 📎 | [37 💬](https://ts2068.groups.io/g/main/message/3129) | 2023-05-05 | Adam Trionfo |
-| ⭐ [Tape Programs on the TS Pico](../threads/t/tape-programs-on-the-ts-pico-8807.md) [↳ #8852](https://ts2068.groups.io/g/main/message/8852) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/8807) | 2025-12-25 | Paul Anderson |
 | ⭐ [Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) by](../threads/t/timex-programming-tools-was-archiving-1983-timeblasters-3-20-3167.md) [↳ #3185](https://ts2068.groups.io/g/main/message/3185) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/3167) | 2023-04-26 | Adam Trionfo |
+| ⭐ [Tape Programs on the TS Pico](../threads/t/tape-programs-on-the-ts-pico-8807.md) [↳ #8852](https://ts2068.groups.io/g/main/message/8852) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/8807) | 2025-12-25 | Paul Anderson |
 | ⭐ [Clock program](../threads/t/clock-program-2877.md) [↳ #2884](https://ts2068.groups.io/g/main/message/2884) 📎 | [25 💬](https://ts2068.groups.io/g/main/message/2877) | 2023-03-03 | Adam Trionfo |
 | ⭐ [LOAD "" CODE with Zesarux](../threads/t/load-code-with-zesarux-5336.md) [↳ #5386](https://ts2068.groups.io/g/main/message/5386) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/5336) | 2024-01-01 | David Anderson |
 | ⭐ [Math Subroutines Book by Richard Booth](../threads/t/math-subroutines-book-by-richard-booth-3782.md) 📎 | [23 💬](https://ts2068.groups.io/g/main/message/3782) | 2023-06-22 | Adam Trionfo |
@@ -151,9 +151,10 @@ A few smaller but useful takeaways recur. Since Sinclair BASIC has no bitwise op
 | [Z80 Book called "30 Customized Microprocessor Projects"](../threads/t/z80-book-called-30-customized-microprocessor-projects-1002518.md) | [2 💬](https://archive.org/details/ts2068messages) | 2010-01-15 | Adam Trionfo |
 | [Linux in TS computers.](../threads/t/linux-in-ts-computers-8205.md) | [2 💬](https://ts2068.groups.io/g/main/message/8205) | 2025-06-11 | Christian Mann |
 | [Mastering Machine Code on Your ZX81](../threads/t/mastering-machine-code-on-your-zx81-1361.md) | [2 💬](https://ts2068.groups.io/g/main/message/1361) | 2022-05-02 | Adam Trionfo |
+| [bugg(er)ed code for 80x24 display driver needs fixing](../threads/t/bugg-er-ed-code-for-80x24-display-driver-needs-fixing-1000931.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-16 | Andrew Owen |
+| ZX Destroyer | [1 💬](https://ts2068.groups.io/g/main/message/3326) | 2023-04-26 | larry lorenson |
 | Manual for Ray Kingsley’s Hot-Z 2068 | [1 💬](https://ts2068.groups.io/g/main/message/3319) | 2023-04-25 | David Anderson |
 | Eightyone program | [1 💬](https://ts2068.groups.io/g/main/message/3245) | 2023-04-22 | larry lorenson |
-| [bugg(er)ed code for 80x24 display driver needs fixing](../threads/t/bugg-er-ed-code-for-80x24-display-driver-needs-fixing-1000931.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-16 | Andrew Owen |
 | Sinclair ZX81 Assembly Language Part 2 | [1 💬](https://ts2068.groups.io/g/main/message/8793) | 2025-11-28 | John Mobley |
 | ZX81-Screen-Editor | [1 💬](https://ts2068.groups.io/g/main/message/8754) | 2025-11-16 | David Anderson |
 | Stepping Z80 ML Code in T/S 2068 Emulator | [1 💬](https://ts2068.groups.io/g/main/message/2117) | 2022-10-09 | Adam Trionfo |
@@ -163,6 +164,5 @@ A few smaller but useful takeaways recur. Since Sinclair BASIC has no bitwise op
 | Bresenham Line article | [1 💬](https://ts2068.groups.io/g/main/message/8200) | 2025-06-07 | andydansby |
 | Z80 Assembly Reference Card by Micro Logic Corp. (Micro Chart) | [1 💬](https://ts2068.groups.io/g/main/message/1176) | 2022-04-06 | Adam Trionfo |
 | ["Freeway Frog" and ML Monitor (from Spectrum ML for Absolute  Beginner)](../threads/t/freeway-frog-and-ml-monitor-from-spectrum-ml-for-absolute-be-1001399.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-12-03 | Adam Trionfo |
-| ZX Destroyer | [1 💬](https://ts2068.groups.io/g/main/message/3326) | 2023-04-26 | larry lorenson |
 | [Grimm’s iry Trails with TS 1500](../threads/t/grimm-s-iry-trails-with-ts-1500-2767.md) | [3 💬](https://ts2068.groups.io/g/main/message/2767) | 2023-01-30 | David Anderson |
 | [Eightyone Debug window](../threads/t/eightyone-debug-window-2127.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/2127) | 2022-10-16 | JEFFREY L BURRELL |

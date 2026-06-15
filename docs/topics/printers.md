@@ -61,13 +61,13 @@ The **software** side is mostly community-built: Stewart Newfeld's Banner Design
 | [TS2040 paper?](../threads/t/ts2040-paper-1003511.md) | [4 💬](https://archive.org/details/ts2068messages) | 2014-01-11 | Rod H |
 | [Printer Advice](../threads/t/printer-advice-9030.md) | [4 💬](https://ts2068.groups.io/g/main/message/9030) | 2026-02-11 | SuperMikeNJ |
 | [Ryan Thermal paper](../threads/t/ryan-thermal-paper-8530.md) | [3 💬](https://ts2068.groups.io/g/main/message/8530) | 2025-09-22 | SuperMikeNJ |
-| [Thermal paper - is this any good?](../threads/t/thermal-paper-is-this-any-good-4273.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/4273) | 2023-09-13 | Senen Rački |
 | [Printer](../threads/t/printer-8300.md) | [2 💬](https://ts2068.groups.io/g/main/message/8300) | 2025-07-12 | Paul Anderson |
+| [Thermal paper - is this any good?](../threads/t/thermal-paper-is-this-any-good-4273.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/4273) | 2023-09-13 | Senen Rački |
 | [Conexion PC contra ALPHACOM 32, PC Vs. ALPHACOM 32](../threads/t/conexion-pc-contra-alphacom-32-pc-vs-alphacom-32-1000762.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-09-08 | rafael_mnrq |
 | 2068 / 2040 Banner program | [1 💬](https://ts2068.groups.io/g/main/message/1900) | 2022-08-28 | Willie Jones |
+| [Spectrum ZX-LPrint III printer interface listed on eBay](../threads/t/spectrum-zx-lprint-iii-printer-interface-listed-on-ebay-1002415.md) | [2 💬](https://archive.org/details/ts2068messages) | 2009-08-12 | Rod H |
 | [Anybody interested in Personal Printer Operating Manual?](../threads/t/anybody-interested-in-personal-printer-operating-manual-9224.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9224) | 2026-04-10 | Jungle Jim |
 | [Fore Sail](../threads/t/fore-sail-7421.md) | [2 💬](https://ts2068.groups.io/g/main/message/7421) | 2024-12-08 | Paul Holmgren |
-| [Spectrum ZX-LPrint III printer interface listed on eBay](../threads/t/spectrum-zx-lprint-iii-printer-interface-listed-on-ebay-1002415.md) | [2 💬](https://archive.org/details/ts2068messages) | 2009-08-12 | Rod H |
 | Timex goodies arrived. | [1 💬](https://ts2068.groups.io/g/main/message/7628) | 2025-01-27 | Christian Mann |
 | [TS-2040 Printer for sale](../threads/t/ts-2040-printer-for-sale-1002126.md) | [1 💬](https://archive.org/details/ts2068messages) | 2009-03-24 | Al Hartman |
 | [FS: Timex 2040 Printer](../threads/t/fs-timex-2040-printer-1002829.md) | [1 💬](https://archive.org/details/ts2068messages) | 2011-03-20 | Mage |
