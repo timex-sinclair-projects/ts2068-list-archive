@@ -1,6 +1,6 @@
 # TS2068 Archive — Session Handoff
 
-**Project location:** `/Users/david/Documents/Projects/TS2068 Group/` (note the space in the path — all scripts handle it).
+**Project location:** `/Users/david/Projects/TS2068 Group/` (note the space in the path — all scripts handle it).
 **Open a new session rooted here.** If memory doesn't auto-load, tell Claude: *"Read HANDOFF.md in this project."*
 
 **Live site:** https://timex-sinclair-projects.github.io/ts2068-list-archive/
@@ -64,7 +64,7 @@ message** (members view there) — archive.org hosting was dropped.
 
 ## Rebuild / common commands
 ```bash
-cd "/Users/david/Documents/Projects/TS2068 Group"
+cd "/Users/david/Projects/TS2068 Group"
 bash build/refresh_local.sh                 # full weekly cycle on demand
 .venv/bin/mkdocs serve                       # local preview at 127.0.0.1:8000
 launchctl start com.timexsinclair.archive.refresh   # trigger the scheduled job now

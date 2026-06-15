@@ -15,7 +15,9 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS"
 cat > "$APP/Contents/MacOS/run" <<EOF
 #!/bin/bash
-exec /usr/bin/python3 "$PYS"
+LOG="/tmp/ts2068-updater.log"
+echo "[\$(date '+%F %T')] launch" >> "\$LOG"
+exec /usr/bin/python3 "$PYS" >> "\$LOG" 2>&1
 EOF
 chmod +x "$APP/Contents/MacOS/run"
 cat > "$APP/Contents/Info.plist" <<'PLIST'
