@@ -6,15 +6,21 @@ message count changed since it was indexed (GROWN — its topics/interest may sh
 Emits a rich classification batch keyed by first_num (stable), plus the topics those
 threads currently carry (so the caller knows which topic pages to re-summarize).
 
-  python3 build/find_new.py        # writes data/netnew/{batch.json, old_topics.json}; prints count
+  python3 build/find_new.py            # net-new/changed only (the weekly cadence)
+  python3 build/find_new.py --all 6    # FULL re-classify: every thread with >= 6 msgs
+                                       #   (drift pass — feeds build/reclassify_all.sh)
+Writes data/netnew/{batch.json, old_topics.json}; prints the count.
 """
-import os, json, re
+import os, sys, json, re
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(DATA, "netnew")
 os.makedirs(OUT, exist_ok=True)
+
+ALL = "--all" in sys.argv[1:]                                  # re-classify everything,
+MIN_MSGS = next((int(a) for a in sys.argv[1:] if a.isdigit()), 0)  # gated by msg count
 
 threads = json.load(open(os.path.join(DATA, "threads.json")))
 index = json.load(open(os.path.join(DATA, "topic_index.json")))["threads"]
@@ -50,7 +56,10 @@ batch, old_topics = [], {}
 for t in threads:
     fn = t["first_num"]
     rec = index.get(str(fn))
-    if rec is not None and rec.get("msg_count") == t["count"]:
+    if ALL:
+        if t["count"] < MIN_MSGS:
+            continue                   # below the drift threshold — skip
+    elif rec is not None and rec.get("msg_count") == t["count"]:
         continue                       # already classified, unchanged
     if rec:
         old_topics[str(fn)] = rec.get("topics", [])
@@ -64,6 +73,7 @@ for t in threads:
 
 json.dump(batch, open(os.path.join(OUT, "batch.json"), "w", encoding="utf-8"), ensure_ascii=False)
 json.dump(old_topics, open(os.path.join(OUT, "old_topics.json"), "w", encoding="utf-8"), ensure_ascii=False)
-print(f"threads needing (re)classification: {len(batch)}")
+mode = f"ALL >= {MIN_MSGS} msgs (full re-classify)" if ALL else "net-new / changed"
+print(f"threads needing (re)classification [{mode}]: {len(batch)}")
 for r in batch[:15]:
     print(f"  #{r['fn']} ({r['count']} msg) {r['title'][:50]}")

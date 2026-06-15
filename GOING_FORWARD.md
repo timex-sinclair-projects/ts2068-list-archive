@@ -56,8 +56,12 @@ else is left untouched.
   button) that does mechanical ingest only (no AI). Its scheduled trigger is disabled so it
   doesn't double-process with the local job. Needs the `GMAIL_USER`/`GMAIL_APP_PASSWORD` repo secrets.
 - The remote Claude routine `trig_01BuHe133cMxbDStbMoM9auh` is **disabled** (superseded by the local job).
-- A full re-classification (rarely needed) is still available via `build/make_batches_drift.py` +
-  `build/workflows/monthly-refresh.js`.
+- **Full re-classification (drift pass)** — re-runs AI on every ≥6-msg thread + re-summarizes all
+  topics — runs **on demand** via `build/reclassify_all.sh` (or the **Full re-classify** button in the
+  updater app). It reuses the validated bulk scripts (`find_new.py --all` → `classify_bulk.sh` →
+  `merge_netnew.py` → `resummarize_all.sh` → build → deploy). Heavy: many `claude -p` calls, minutes.
+  (The old cloud path — `build/make_batches_drift.py` + `build/workflows/monthly-refresh.js` — still
+  exists but is superseded by this local one-button version.)
 
 ## Attachments
 Linked to the original groups.io message (members view/download there); not re-hosted.

@@ -15,9 +15,11 @@ Launched by the generated "TS2068 Archive Updater.app" (see build/make_updater_a
 """
 import os, subprocess, threading, queue, datetime, webbrowser
 import tkinter as tk
+from tkinter import messagebox
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT = os.path.join(ROOT, "build", "refresh_local.sh")
+RECLASSIFY = os.path.join(ROOT, "build", "reclassify_all.sh")
 SITE = "https://timex-sinclair-projects.github.io/ts2068-list-archive/"
 
 # Palette
@@ -162,9 +164,13 @@ class Updater:
 
         bar = tk.Frame(root, bg=BG)
         bar.pack(fill="x", padx=18, pady=6)
-        self.btn = FlatButton(bar, "⟳  Run weekly update", self.start,
+        self.btn = FlatButton(bar, "⟳  Run weekly update", self.start_weekly,
                               bg=ACCENT, fg="white", hover=ACCENT_HOVER)
         self.btn.pack(side="left")
+        self.reclass_btn = FlatButton(bar, "⟲  Full re-classify", self.start_reclassify,
+                                      bg=SUBTLE, fg=PANEL_FG, hover=SUBTLE_HOVER,
+                                      font=("Helvetica Neue", 14))
+        self.reclass_btn.pack(side="left", padx=(8, 0))
         self.stop_btn = FlatButton(bar, "Stop", self.stop,
                                    bg=SUBTLE, fg=PANEL_FG, hover=SUBTLE_HOVER,
                                    font=("Helvetica Neue", 14))
@@ -201,8 +207,12 @@ class Updater:
             self._append(f"⚠ refresh script not found:\n  {SCRIPT}\n")
             self.btn.set_enabled(False)
         else:
-            self._append("Ready. Click “Run weekly update”.\n"
+            self._append("Ready.\n"
+                         "  • Run weekly update — pull new mail, classify net-new, deploy.\n"
+                         "  • Full re-classify — re-run AI on the whole back catalogue (drift pass; slow).\n"
                          f"Project: {ROOT}\n")
+        if not os.path.exists(RECLASSIFY):
+            self.reclass_btn.set_enabled(False)
         root.after(120, self._drain)
 
     def _link(self, parent, text, cmd):
@@ -223,15 +233,34 @@ class Updater:
         self.log.see("end")
         self.log.configure(state="disabled")
 
-    def start(self):
+    def start_weekly(self):
+        self._start(SCRIPT, "weekly update")
+
+    def start_reclassify(self):
         if self.proc:
             return
+        if not messagebox.askyesno(
+                "Full re-classify",
+                "Re-run AI classification on every thread with ≥6 messages and "
+                "re-summarize all topics?\n\n"
+                "This makes many Claude calls, takes several minutes, and will "
+                "commit + deploy the result. Use it occasionally to catch topic "
+                "drift — the weekly update already handles new mail.",
+                icon="warning", default="no", parent=self.root):
+            return
+        self._start(RECLASSIFY, "full re-classify")
+
+    def _start(self, script, label):
+        if self.proc:
+            return
+        self._script = script
         self.btn.set_enabled(False)
+        self.reclass_btn.set_enabled(False)
         self.stop_btn.set_enabled(True)
         self._set("Running…", "#f5a623")
         self.log.configure(state="normal"); self.log.delete("1.0", "end"); self.log.configure(state="disabled")
         t0 = datetime.datetime.now().strftime("%H:%M:%S")
-        self._append(f"[{t0}] starting weekly update…\n\n")
+        self._append(f"[{t0}] starting {label}…\n\n")
         threading.Thread(target=self._worker, daemon=True).start()
 
     def _worker(self):
@@ -239,7 +268,7 @@ class Updater:
             env = dict(os.environ)
             env["PATH"] = (os.path.expanduser("~/.local/bin") + ":/opt/homebrew/bin:"
                            "/usr/local/bin:/usr/bin:/bin:" + env.get("PATH", ""))
-            self.proc = subprocess.Popen(["/bin/bash", SCRIPT], cwd=ROOT, env=env,
+            self.proc = subprocess.Popen(["/bin/bash", self._script], cwd=ROOT, env=env,
                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
             for line in self.proc.stdout:
                 self.q.put(("log", line))
@@ -273,6 +302,7 @@ class Updater:
 
     def _finish(self, code):
         self.btn.set_enabled(True)
+        self.reclass_btn.set_enabled(os.path.exists(RECLASSIFY))
         self.stop_btn.set_enabled(False)
         ts = datetime.datetime.now().strftime("%a %H:%M")
         if code == 0:

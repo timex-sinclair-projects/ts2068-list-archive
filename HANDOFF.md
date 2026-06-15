@@ -75,8 +75,10 @@ bash build/refresh_local.sh                 # full weekly cycle on demand
 .venv/bin/mkdocs serve                       # local preview at 127.0.0.1:8000
 launchctl start com.timexsinclair.archive.refresh   # trigger the scheduled job now
 ```
-"Run the monthly/topic refresh" → ask Claude; for a full re-classification use
-`build/make_batches_drift.py` + `build/workflows/monthly-refresh.js`.
+"Run the monthly/topic refresh" / full re-classification → `bash build/reclassify_all.sh`
+(or the **Full re-classify** button in the updater app). Re-runs AI on every ≥6-msg thread +
+re-summarizes all topics, then deploys. (The old cloud path `build/make_batches_drift.py` +
+`build/workflows/monthly-refresh.js` is superseded by this.)
 
 ---
 
