@@ -1,7 +1,12 @@
 #!/bin/bash
 # Build the double-clickable "TS2068 Archive Updater.app" that launches
-# build/updater_app.py under the system python (/usr/bin/python3, which has Tk).
+# build/updater_app.py under a python that ships a MODERN Tk.
 # Re-run this if the project moves (the launcher hardcodes the script's path).
+#
+# IMPORTANT: do NOT use /usr/bin/python3 — it has Apple's ancient Tk 8.5.9, which
+# on modern macOS ignores widget background colors and renders the dark UI as
+# light-on-white (invisible log). We use Homebrew's python3.13 + Tk 9 instead
+# (install once: `brew install python-tk@3.13`).
 #
 #   bash build/make_updater_app.sh [dest_dir]      # default dest: project root
 set -euo pipefail
@@ -11,13 +16,28 @@ DEST="${1:-$ROOT}"
 APP="$DEST/TS2068 Archive Updater.app"
 PYS="$ROOT/build/updater_app.py"
 
+# Pick a python whose tkinter is Tk >= 8.6. Prefer Homebrew 3.13 (Tk 9).
+PY=""
+for cand in /opt/homebrew/bin/python3.13 /opt/homebrew/bin/python3 /usr/local/bin/python3.13; do
+  [ -x "$cand" ] || continue
+  if "$cand" -c 'import tkinter,sys; v=tkinter.Tcl().eval("info patchlevel"); sys.exit(0 if tuple(map(int,v.split(".")))>=(8,6) else 1)' 2>/dev/null; then
+    PY="$cand"; break
+  fi
+done
+if [ -z "$PY" ]; then
+  echo "ERROR: no python with modern Tk (>=8.6) found." >&2
+  echo "Install one:  brew install python-tk@3.13" >&2
+  exit 1
+fi
+echo "using python: $PY"
+
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS"
 cat > "$APP/Contents/MacOS/run" <<EOF
 #!/bin/bash
 LOG="/tmp/ts2068-updater.log"
 echo "[\$(date '+%F %T')] launch" >> "\$LOG"
-exec /usr/bin/python3 "$PYS" >> "\$LOG" 2>&1
+exec "$PY" "$PYS" >> "\$LOG" 2>&1
 EOF
 chmod +x "$APP/Contents/MacOS/run"
 cat > "$APP/Contents/Info.plist" <<'PLIST'
