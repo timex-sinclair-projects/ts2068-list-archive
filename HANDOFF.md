@@ -36,9 +36,15 @@ topic pages + highlights) · `find_new.py`/`merge_netnew.py` (net-new detection,
 `fetch_imap.py`/`ingest_emails.py` (weekly ingest) · `emailparse.py` (parse one list email) ·
 `refresh_local.sh` (the weekly local job) · `migrate_to_index.py` (one-time, already run).
 
-## Going-forward automation (already set up & validated)
-- **Weekly LOCAL job** via launchd: `deploy/com.timexsinclair.archive.refresh.plist` →
-  `build/refresh_local.sh`, **Saturday 4:30 AM local time** (DST-correct). It: pulls new list mail
+## Going-forward automation
+> **As of 2026-06-15 the automatic schedule is DISABLED.** Updates now run **on demand** via the
+> desktop **"TS2068 Archive Updater.app"** (a button that runs `refresh_local.sh` — see memory
+> `updater-app-tk`). The launchd job below was unloaded and its installed plist renamed to
+> `~/Library/LaunchAgents/com.timexsinclair.archive.refresh.plist.disabled`. To re-enable the
+> schedule, reinstall from the repo template (see GOING_FORWARD.md → "One-time setup").
+
+- **Weekly LOCAL job** via launchd (**now disabled**): `deploy/com.timexsinclair.archive.refresh.plist` →
+  `build/refresh_local.sh`, was **Saturday 4:30 AM local time** (DST-correct). It: pulls new list mail
   (IMAP, label `TS2068List`) → ingests genuine new posts (dedup by Message-ID + number; footer
   stripped; sender name recovered) → classifies ONLY net-new/unclassified threads and re-summarizes
   ONLY affected topics (via the local `claude` CLI) → builds → `gh-deploy` → commits/pushes.

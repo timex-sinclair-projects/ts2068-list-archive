@@ -1,7 +1,13 @@
 # Keeping the archive current
 
 The archive regenerates from canonical data in `data/` (the 4 GB mbox was only the
-original import). Updates are **incremental** and run **locally** on a weekly schedule.
+original import). Updates are **incremental** and run **locally**.
+
+> **Trigger (as of 2026-06-15): ON DEMAND, not scheduled.** Run `refresh_local.sh` by clicking
+> **Run weekly update** in the **"TS2068 Archive Updater.app"** (see memory `updater-app-tk`).
+> The weekly launchd schedule described below is **currently disabled** (job unloaded; installed
+> plist renamed to `…/LaunchAgents/com.timexsinclair.archive.refresh.plist.disabled`). The
+> "One-time setup" steps below still apply if you ever want to re-enable the automatic schedule.
 
 ## How state is tracked (the meta index)
 
