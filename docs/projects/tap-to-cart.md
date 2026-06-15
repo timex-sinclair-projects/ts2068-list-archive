@@ -7,7 +7,6 @@
 ## Links
 
 - [GitHub — 2068-TAP-To-Cart (Python)](https://github.com/timex-sinclair-projects/2068-TAP-To-Cart)
-- [Online converter (taptodck)](https://timexsinclair.com/taptodck/)
 
 ## About
 
