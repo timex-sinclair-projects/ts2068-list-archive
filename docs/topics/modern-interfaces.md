@@ -90,8 +90,8 @@ The other modern-interface arc is reusing legacy peripherals. The TS2050 modem t
 | ⭐ Using the divMMC to LOAD/SAVE a BASIC Program | [1 💬](https://ts2068.groups.io/g/main/message/675) | 2022-01-18 | Adam Trionfo |
 | ⭐ Micropython versions and TS-Pico | [1 💬](https://ts2068.groups.io/g/main/message/7354) | 2024-11-29 | Ricardo Calcagno |
 | [TS Pico Enclosure](../threads/t/ts-pico-enclosure-5213.md) 📎 | [24 💬](https://ts2068.groups.io/g/main/message/5213) | 2023-12-23 | Jon |
-| [Silly question](../threads/t/silly-question-1000908.md) [↳](../threads/t/silly-question-1000908.md) | [19 💬](https://archive.org/details/ts2068messages) | 2006-03-14 | M. Emrah Oral |
 | [Found a Timex Sinclair 2068](../threads/t/found-a-timex-sinclair-2068-7073.md) [↳ #7094](https://ts2068.groups.io/g/main/message/7094) 📎 | [19 💬](https://ts2068.groups.io/g/main/message/7073) | 2024-10-02 | Thomas Hynes |
+| [Silly question](../threads/t/silly-question-1000908.md) [↳](../threads/t/silly-question-1000908.md) | [19 💬](https://archive.org/details/ts2068messages) | 2006-03-14 | M. Emrah Oral |
 | [Who knows how to build their own hardware...](../threads/t/who-knows-how-to-build-their-own-hardware-1001889.md) [↳](../threads/t/who-knows-how-to-build-their-own-hardware-1001889.md) | [18 💬](https://archive.org/details/ts2068messages) | 2008-06-23 | M. Emrah Oral |
 | [To Christian Mann RE: TS2040 INK](../threads/t/to-christian-mann-re-ts2040-ink-7642.md) | [18 💬](https://ts2068.groups.io/g/main/message/7642) | 2025-02-02 | Adam Trionfo |
 | [One big mistake timex made...‏](../threads/t/one-big-mistake-timex-made-1001476.md) [↳](../threads/t/one-big-mistake-timex-made-1001476.md) | [16 💬](https://archive.org/details/ts2068messages) | 2008-01-08 | Adam Trionfo |
@@ -114,8 +114,8 @@ The other modern-interface arc is reusing legacy peripherals. The TS2050 modem t
 | [Greetings from a Brit](../threads/t/greetings-from-a-brit-8278.md) [↳ #8293](https://ts2068.groups.io/g/main/message/8293) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/8278) | 2025-07-06 | paul |
 | [CD ROMS As T/S 2068 Program Mass Storage Device](../threads/t/cd-roms-as-t-s-2068-program-mass-storage-device-1000065.md) | [7 💬](https://archive.org/details/ts2068messages) | 2002-08-04 | William McBrine |
 | [new T/S 2068 owner](../threads/t/new-t-s-2068-owner-3934.md) | [7 💬](https://ts2068.groups.io/g/main/message/3934) | 2023-06-30 | Floppy Days Podcast - Ra |
-| [Using the TS2068 as a terminal to telehack... (through ts-pico?)](../threads/t/using-the-ts2068-as-a-terminal-to-telehack-through-ts-pico-8999.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/8999) | 2026-01-26 | David Anderson |
 | [Pico SD card](../threads/t/pico-sd-card-6436.md) | [6 💬](https://ts2068.groups.io/g/main/message/6436) | 2024-04-05 | David Anderson |
+| [Using the TS2068 as a terminal to telehack... (through ts-pico?)](../threads/t/using-the-ts2068-as-a-terminal-to-telehack-through-ts-pico-8999.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/8999) | 2026-01-26 | David Anderson |
 | [ts2068 Pico saving basic programs from cassette to micro SD card](../threads/t/ts2068-pico-saving-basic-programs-from-cassette-to-micro-sd--6390.md) | [6 💬](https://ts2068.groups.io/g/main/message/6390) | 2024-03-26 | Ricardo Calcagno |
 | [DivIDE interface‏](../threads/t/divide-interface-1001513.md) | [6 💬](https://archive.org/details/ts2068messages) | 2008-01-09 | Timex |
 | [TS1000 Composite mod](../threads/t/ts1000-composite-mod-279.md) [↳ #286](https://ts2068.groups.io/g/main/message/286) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/279) | 2021-08-04 | Jonathan Toy |

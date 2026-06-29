@@ -4,11 +4,11 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 
 ## Machines
 
-- [TS2068 / TC2068](ts2068.md) — 507 threads
-- [TS1000 / ZX81 / TS1500](ts1000-zx81.md) — 258 threads
-- [ZX Spectrum](zx-spectrum.md) — 151 threads
-- [Timex Computer (European: TC2048/3256)](timex-computer-euro.md) — 56 threads
-- [Prototypes & rarities](prototypes.md) — 31 threads
+- [TS2068 / TC2068](ts2068.md) — 508 threads
+- [TS1000 / ZX81 / TS1500](ts1000-zx81.md) — 259 threads
+- [ZX Spectrum](zx-spectrum.md) — 152 threads
+- [Timex Computer (European: TC2048/3256)](timex-computer-euro.md) — 57 threads
+- [Prototypes & rarities](prototypes.md) — 30 threads
 
 ## Storage & Peripherals
 
@@ -26,16 +26,16 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 
 - [Video upgrades (composite, RGB, HDMI)](video-upgrades.md) — 143 threads
 - [Repair & restoration](repair.md) — 185 threads
-- [Hardware projects & new boards](hardware-projects.md) — 261 threads
+- [Hardware projects & new boards](hardware-projects.md) — 263 threads
 
 ## Software
 
-- [BASIC programming](basic.md) — 207 threads
-- [Machine code, Z80 & assemblers](machine-code.md) — 135 threads
+- [BASIC programming](basic.md) — 208 threads
+- [Machine code, Z80 & assemblers](machine-code.md) — 134 threads
 - [CP/M](cpm.md) — 15 threads
 - [Games](games.md) — 169 threads
-- [Utilities & applications](utilities.md) — 127 threads
-- [Spectrum emulation & software](spectrum-emulation.md) — 152 threads
+- [Utilities & applications](utilities.md) — 128 threads
+- [Spectrum emulation & software](spectrum-emulation.md) — 153 threads
 
 ## Archiving & Media
 
@@ -45,6 +45,6 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 
 ## Community
 
-- [User group meetings & events](meetings.md) — 360 threads
-- [For sale, wanted & collections](marketplace.md) — 297 threads
+- [User group meetings & events](meetings.md) — 361 threads
+- [For sale, wanted & collections](marketplace.md) — 298 threads
 - [Other retro computers](other-retro.md) — 108 threads

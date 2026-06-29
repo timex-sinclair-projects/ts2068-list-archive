@@ -74,12 +74,12 @@ For analog completeness, the 2009 NTSC Spectrum thread remains the reference for
 | ⭐ [T/S 2068 Composite to HDMI Problems](../threads/t/t-s-2068-composite-to-hdmi-problems-2020.md) | [7 💬](https://ts2068.groups.io/g/main/message/2020) | 2022-09-23 | Adam Trionfo |
 | ⭐ [GBS-8220 GBS8220 CGA EGA YPbPr to 2VGA and TS-2068](../threads/t/gbs-8220-gbs8220-cga-ega-ypbpr-to-2vga-and-ts-2068-1003003.md) | [6 💬](https://archive.org/details/ts2068messages) | 2011-08-12 | fuentesea |
 | ⭐ [ZX Sectrum in VGA monitor? Anyone made it?](../threads/t/zx-sectrum-in-vga-monitor-anyone-made-it-1001684.md) | [6 💬](https://archive.org/details/ts2068messages) | 2008-02-25 | Adam Trionfo |
+| ⭐ [S-Video / Composite Video Color Fix..](../threads/t/s-video-composite-video-color-fix-1004023.md) 📎 | [5 💬](https://archive.org/details/ts2068messages) | 2019-04-18 | rowokii |
 | ⭐ [Yet another attempt at getting decent video](../threads/t/yet-another-attempt-at-getting-decent-video-2033.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/2033) | 2022-11-06 | David Anderson |
 | ⭐ [Connect TS2068 to monitor](../threads/t/connect-ts2068-to-monitor-8365.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/8365) | 2025-08-01 | Daniel Santos |
 | ⭐ [TS2068 -to- Sony TV](../threads/t/ts2068-to-sony-tv-1000100.md) | [5 💬](https://archive.org/details/ts2068messages) | 2002-09-23 | Jody Farr |
 | ⭐ [ZX Sectrum in VGA monitor? Anyone made it?‏](../threads/t/zx-sectrum-in-vga-monitor-anyone-made-it-1001691.md) | [5 💬](https://archive.org/details/ts2068messages) | 2008-02-25 | Adam Trionfo |
 | ⭐ ["12-Volt Modification" [To Get a Clean Composite Picture]](../threads/t/12-volt-modification-to-get-a-clean-composite-picture-1001452.md) | [5 💬](https://archive.org/details/ts2068messages) | 2008-01-07 | Adam Trionfo |
-| ⭐ [S-Video / Composite Video Color Fix..](../threads/t/s-video-composite-video-color-fix-1004023.md) 📎 | [5 💬](https://archive.org/details/ts2068messages) | 2019-04-18 | rowokii |
 | ⭐ [new CPLD working (only with z80 nmos cpu)](../threads/t/new-cpld-working-only-with-z80-nmos-cpu-9251.md) | [4 💬](https://ts2068.groups.io/g/main/message/9251) | 2026-04-29 | antonio vitor |
 | ⭐ [Hi-Res Upgrade](../threads/t/hi-res-upgrade-7815.md) | [4 💬](https://ts2068.groups.io/g/main/message/7815) | 2025-03-09 | larry lorenson |
 | ⭐ [TS2068 on VGA finally](../threads/t/ts2068-on-vga-finally-1003803.md) | [3 💬](https://archive.org/details/ts2068messages) | 2015-11-13 | CoCo Demus |

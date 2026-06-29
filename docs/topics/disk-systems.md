@@ -60,9 +60,9 @@ For the FDD3000/Zebra line, Claudius (2021) identified three TI ROM variants —
 | ⭐ [JLO DIsk Boards A & B and Printer Interface](../threads/t/jlo-disk-boards-a-b-and-printer-interface-4081.md) | [4 💬](https://ts2068.groups.io/g/main/message/4081) | 2023-08-03 | Willie Jones |
 | ⭐ [Pinout of Oliger expansion board](../threads/t/pinout-of-oliger-expansion-board-583.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/583) | 2021-12-28 | David Anderson |
 | ⭐ [Larken disk imaging is complete!](../threads/t/larken-disk-imaging-is-complete-3659.md) | [4 💬](https://ts2068.groups.io/g/main/message/3659) | 2023-05-30 | David Anderson |
+| ⭐ [FDD/FDD3000 disk geometry](../threads/t/fdd-fdd3000-disk-geometry-1003989.md) 📎 | [3 💬](https://archive.org/details/ts2068messages) | 2018-05-26 | mariochapas |
 | ⭐ [Additional info about the Millenia K disk interface for the TS2068](../threads/t/additional-info-about-the-millenia-k-disk-interface-for-the--1003373.md) | [3 💬](https://archive.org/details/ts2068messages) | 2012-09-28 | zxspectrum128 |
 | ⭐ [Larken 5 1/4 disk images from Bob Swoger](../threads/t/larken-5-1-4-disk-images-from-bob-swoger-3658.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/3658) | 2023-06-01 | David Anderson |
-| ⭐ [FDD/FDD3000 disk geometry](../threads/t/fdd-fdd3000-disk-geometry-1003989.md) 📎 | [3 💬](https://archive.org/details/ts2068messages) | 2018-05-26 | mariochapas |
 | ⭐ [A bit of emulated Microdrive fun](../threads/t/a-bit-of-emulated-microdrive-fun-3041.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/3041) | 2023-03-25 | Ryan Gray |
 | ⭐ [Oliger Board/RGB Output](../threads/t/oliger-board-rgb-output-1000785.md) | [2 💬](https://archive.org/details/ts2068messages) | 2005-09-23 | Paulo Leite |
 | ⭐ [Sektor 2068 Disk Editor Program](../threads/t/sektor-2068-disk-editor-program-6788.md) | [2 💬](https://ts2068.groups.io/g/main/message/6788) | 2024-07-18 | Adam Trionfo |
@@ -88,9 +88,9 @@ For the FDD3000/Zebra line, Claudius (2021) identified three TI ROM variants —
 | [Archiving: "More or Less" by Paul Bingham - Is it Archived?](../threads/t/archiving-more-or-less-by-paul-bingham-is-it-archived-931.md) [↳ #1010](https://ts2068.groups.io/g/main/message/1010) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/931) | 2022-03-14 | Adam Trionfo |
 | [3” disks to borrow?](../threads/t/3-disks-to-borrow-547.md) | [9 💬](https://ts2068.groups.io/g/main/message/547) | 2021-12-18 | Neil C. |
 | [Timex FDD with other drives (Re: Digest Number 69)](../threads/t/timex-fdd-with-other-drives-re-digest-number-69-1000161.md) | [8 💬](https://archive.org/details/ts2068messages) | 2003-02-12 | Jarek Adamski |
+| [Out of Curiosity - TS 2068 Peripheral](../threads/t/out-of-curiosity-ts-2068-peripheral-7109.md) | [7 💬](https://ts2068.groups.io/g/main/message/7109) | 2024-10-02 | Thomas Hynes |
 | [ZX Spectrum emulator for TS2068 and Timex FDD](../threads/t/zx-spectrum-emulator-for-ts2068-and-timex-fdd-1000439.md) | [7 💬](https://archive.org/details/ts2068messages) | 2004-07-21 | Jarek Adamski |
 | [To: Daniel Santos.](../threads/t/to-daniel-santos-8372.md) | [7 💬](https://ts2068.groups.io/g/main/message/8372) | 2025-08-03 | RichJ |
-| [Out of Curiosity - TS 2068 Peripheral](../threads/t/out-of-curiosity-ts-2068-peripheral-7109.md) | [7 💬](https://ts2068.groups.io/g/main/message/7109) | 2024-10-02 | Thomas Hynes |
 | [A&J Microdrive](../threads/t/a-j-microdrive-821.md) | [6 💬](https://ts2068.groups.io/g/main/message/821) | 2022-02-22 | Jimmy Ipock |
 | [DivIDE interface‏](../threads/t/divide-interface-1001513.md) | [6 💬](https://archive.org/details/ts2068messages) | 2008-01-09 | Timex |
 | [Timex FDD on eBay (U.S. seller)](../threads/t/timex-fdd-on-ebay-u-s-seller-1003247.md) | [5 💬](https://archive.org/details/ts2068messages) | 2012-07-06 | zxspectrum128 |
@@ -143,8 +143,8 @@ For the FDD3000/Zebra line, Claudius (2021) identified three TI ROM variants —
 | [OS64?](../threads/t/os64-1001121.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-11-27 | William McBrine |
 | [Eightone emulator](../threads/t/eightone-emulator-1001043.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-10-13 | Stephen Wenzler |
 | [LarKen FDD](../threads/t/larken-fdd-1001019.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-08-02 | grey_six |
-| [Larken Ram-Disk](../threads/t/larken-ram-disk-1003870.md) | [1 💬](https://archive.org/details/ts2068messages) | 2016-05-21 | rjburt56 |
 | [ZX1541 - new schematics and description, etc...](../threads/t/zx1541-new-schematics-and-description-etc-1000937.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-24 | Jarek Adamski |
+| [Larken Ram-Disk](../threads/t/larken-ram-disk-1003870.md) | [1 💬](https://archive.org/details/ts2068messages) | 2016-05-21 | rjburt56 |
 | [Need a LARKEN interface cable](../threads/t/need-a-larken-interface-cable-1003513.md) | [1 💬](https://archive.org/details/ts2068messages) | 2013-12-30 | Chatul he-Zibad |
 | [Auctioning off Oliger disk drive system](../threads/t/auctioning-off-oliger-disk-drive-system-1000688.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-05-22 | doidy34 |
 | [Larken Disk Formatting - 3inch disks](../threads/t/larken-disk-formatting-3inch-disks-1003293.md) | [1 💬](https://archive.org/details/ts2068messages) | 2012-07-10 | Marvio Santos |

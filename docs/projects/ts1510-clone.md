@@ -58,4 +58,4 @@ Discussed in 28 meeting recaps:
 
 ---
 
-**Topics:** [TS1510 cartridge interface](../topics/ts1510.md) · [Cartridges, EPROM & dumping](../topics/cartridges.md) · [Hardware projects & new boards](../topics/hardware-projects.md)
+**Topics:** [Cartridges, EPROM & dumping](../topics/cartridges.md) · [TS1510 cartridge interface](../topics/ts1510.md) · [Hardware projects & new boards](../topics/hardware-projects.md)

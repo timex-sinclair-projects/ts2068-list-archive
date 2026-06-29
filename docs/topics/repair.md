@@ -75,10 +75,11 @@ Carl's TS1000→TS1500 conversion project sits adjacent to repair: RAM upgrade t
 | ⭐ [TS2068 Keyboard Membrane Conductive Strip](../threads/t/ts2068-keyboard-membrane-conductive-strip-1003577.md) 📎 | [6 💬](https://archive.org/details/ts2068messages) | 2014-06-26 | Rich M |
 | ⭐ [TS-1500 Schematic](../threads/t/ts-1500-schematic-966.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/966) | 2022-03-10 | Carl Miles |
 | ⭐ [TS2068 Internal Power Supply Replacement / Repair](../threads/t/ts2068-internal-power-supply-replacement-repair-295.md) | [6 💬](https://ts2068.groups.io/g/main/message/295) | 2021-09-02 | Carl Miles |
+| ⭐ [S-Video / Composite Video Color Fix..](../threads/t/s-video-composite-video-color-fix-1004023.md) 📎 | [5 💬](https://archive.org/details/ts2068messages) | 2019-04-18 | rowokii |
 | ⭐ [ts 1500 schematic](../threads/t/ts-1500-schematic-1003149.md) | [5 💬](https://archive.org/details/ts2068messages) | 2011-12-29 | Billiam |
 | ⭐ [Connect TS2068 to monitor](../threads/t/connect-ts2068-to-monitor-8365.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/8365) | 2025-08-01 | Daniel Santos |
 | ⭐ ["12-Volt Modification" [To Get a Clean Composite Picture]](../threads/t/12-volt-modification-to-get-a-clean-composite-picture-1001452.md) | [5 💬](https://archive.org/details/ts2068messages) | 2008-01-07 | Adam Trionfo |
-| ⭐ [S-Video / Composite Video Color Fix..](../threads/t/s-video-composite-video-color-fix-1004023.md) 📎 | [5 💬](https://archive.org/details/ts2068messages) | 2019-04-18 | rowokii |
+| ⭐ [New Replacement Faceplates / Keyboard Overlays](../threads/t/new-replacement-faceplates-keyboard-overlays-1004041.md) | [4 💬](https://archive.org/details/ts2068messages) | 2019-02-14 | Rich M |
 | ⭐ [Diagnostic Cartridge for T/S 2068](../threads/t/diagnostic-cartridge-for-t-s-2068-2088.md) | [4 💬](https://ts2068.groups.io/g/main/message/2088) | 2022-10-14 | Adam Trionfo |
 | ⭐ [Starting the upgrade to Adam's TS2068 - Power Supply and AY Stereo Sound](../threads/t/starting-the-upgrade-to-adam-s-ts2068-power-supply-and-ay-st-8691.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/8691) | 2025-10-27 | Carl Miles |
 | ⭐ [My TS1000 3D Printed Case](../threads/t/my-ts1000-3d-printed-case-1856.md) | [4 💬](https://ts2068.groups.io/g/main/message/1856) | 2022-09-10 | Kevin Dorff |
@@ -86,7 +87,6 @@ Carl's TS1000→TS1500 conversion project sits adjacent to repair: RAM upgrade t
 | ⭐ [RAS/CAS timing from SCLD to lower RAM](../threads/t/ras-cas-timing-from-scld-to-lower-ram-4290.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/4290) | 2023-09-15 | David Anderson |
 | ⭐ [Horizontal bars display on power up,](../threads/t/horizontal-bars-display-on-power-up-568.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/568) | 2021-12-20 | kirk |
 | ⭐ [A happy day!](../threads/t/a-happy-day-58.md) | [4 💬](https://ts2068.groups.io/g/main/message/58) | 2021-05-21 | exile_in_paradise |
-| ⭐ [New Replacement Faceplates / Keyboard Overlays](../threads/t/new-replacement-faceplates-keyboard-overlays-1004041.md) | [4 💬](https://archive.org/details/ts2068messages) | 2019-02-14 | Rich M |
 | ⭐ [Defective 2068](../threads/t/defective-2068-9431.md) | [3 💬](https://ts2068.groups.io/g/main/message/9431) | 2026-05-27 | David Laffineuse |
 | ⭐ [TS1500 cost reduction version Diagram](../threads/t/ts1500-cost-reduction-version-diagram-9393.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/9393) | 2026-05-19 | Joao Diogo Ramos |
 | ⭐ [Dead Spider mod](../threads/t/dead-spider-mod-9277.md) | [3 💬](https://ts2068.groups.io/g/main/message/9277) | 2026-04-17 | Gus Lahoski |
@@ -171,8 +171,8 @@ Carl's TS1000→TS1500 conversion project sits adjacent to repair: RAM upgrade t
 | [2068 Key Board](../threads/t/2068-key-board-3916.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/3916) | 2023-06-28 | Willie Jones |
 | [ROM replacement on the 2068](../threads/t/rom-replacement-on-the-2068-1001275.md) | [3 💬](https://archive.org/details/ts2068messages) | 2007-05-29 | Rod H |
 | [TS 2068 SPEAKER HELP](../threads/t/ts-2068-speaker-help-1003978.md) | [2 💬](https://archive.org/details/ts2068messages) | 2017-11-13 | beanz991 |
-| [Replacement for L2](../threads/t/replacement-for-l2-9482.md) | [2 💬](https://ts2068.groups.io/g/main/message/9482) | 2026-06-08 | David Laffineuse |
 | [Wow](../threads/t/wow-9460.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9460) | 2026-06-02 | RichJ |
+| [Replacement for L2](../threads/t/replacement-for-l2-9482.md) | [2 💬](https://ts2068.groups.io/g/main/message/9482) | 2026-06-08 | David Laffineuse |
 | [TS2068 has sound but no beep](../threads/t/ts2068-has-sound-but-no-beep-1003845.md) | [2 💬](https://archive.org/details/ts2068messages) | 2016-02-02 | des.1950 |
 | [Broken T/S 2068 repair tips request; extra PCB on mobo](../threads/t/broken-t-s-2068-repair-tips-request-extra-pcb-on-mobo-2875.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/2875) | 2023-02-23 | qwertyfan2000 |
 | [TS2068 Power supply & Rom Switch](../threads/t/ts2068-power-supply-rom-switch-1003556.md) | [2 💬](https://archive.org/details/ts2068messages) | 2014-01-31 | rjburt56 |

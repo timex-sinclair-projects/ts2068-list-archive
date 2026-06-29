@@ -204,6 +204,7 @@ A throughline worth noting is that the group has also been documenting how the o
 | [ZX81/TS1000,  WHAT'S NEW !](../threads/t/zx81-ts1000-what-s-new-1001094.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-11-22 | zx81ab |
 | [What's New at TimexSinclair.com?](../threads/t/what-s-new-at-timexsinclair-com-3373.md) | [2 💬](https://ts2068.groups.io/g/main/message/3373) | 2023-05-03 | David Anderson |
 | [ZX81,  THE MARCH PROGRAM...](../threads/t/zx81-the-march-program-1000926.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-08 | zx81ab |
+| [JULY 2006.  ZX81 NEWS](../threads/t/july-2006-zx81-news-1000985.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-07-10 | zx81ab |
 | [THE JANUARY ZX81 PROGRAM](../threads/t/the-january-zx81-program-1000872.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-01-02 | zx81ab |
 | Digit Magazine 1984 | [1 💬](https://ts2068.groups.io/g/main/message/8891) | 2026-01-01 | Richard Rowland |
 | Timex holiday card | [1 💬](https://ts2068.groups.io/g/main/message/8849) | 2025-12-20 | larry lorenson |
@@ -220,5 +221,4 @@ A throughline worth noting is that the group has also been documenting how the o
 | [ZX81, OCTOBER 2006](../threads/t/zx81-october-2006-1001026.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-10-02 | zx81ab |
 | [ZX81,  the NEWS](../threads/t/zx81-the-news-1001022.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-08-29 | zx81ab |
 | [ZX81, the SEPTEMBER 2006 NEWS](../threads/t/zx81-the-september-2006-news-1001021.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-08-10 | zx81ab |
-| [JULY 2006.  ZX81 NEWS](../threads/t/july-2006-zx81-news-1000985.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-07-10 | zx81ab |
 | [ZX81 NEWS](../threads/t/zx81-news-1000981.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-06-29 | zx81ab |

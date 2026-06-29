@@ -51,4 +51,4 @@ Discussed in 34 meeting recaps:
 
 ---
 
-**Topics:** [Tape & library archiving (TAP/TZX)](../topics/archiving.md) · [Tape, cassette & loading](../topics/tape-loading.md) · [Spectrum emulation & software](../topics/spectrum-emulation.md)
+**Topics:** [Tape, cassette & loading](../topics/tape-loading.md) · [Spectrum emulation & software](../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../topics/archiving.md)
