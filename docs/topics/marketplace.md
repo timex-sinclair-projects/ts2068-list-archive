@@ -77,10 +77,10 @@ What most clearly separates the recent era is that **eBay finds now routinely be
 | [Brother, can you spare a disk drive?](../threads/t/brother-can-you-spare-a-disk-drive-3396.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/3396) | 2023-05-11 | David Anderson |
 | [VCFSW - Timex/Sinclair documentation and hardware](../threads/t/vcfsw-timex-sinclair-documentation-and-hardware-9441.md) | [10 💬](https://ts2068.groups.io/g/main/message/9441) | 2026-06-02 | David Anderson |
 | [Wanted: SINCLAIR ZX SPECTRUM BASIC Programming, By Steven Vickers](../threads/t/wanted-sinclair-zx-spectrum-basic-programming-by-steven-vick-8765.md) | [9 💬](https://ts2068.groups.io/g/main/message/8765) | 2025-11-26 | Adam Trionfo |
-| [Ebay auction](../threads/t/ebay-auction-1000011.md) | [9 💬](https://archive.org/details/ts2068messages) | 2002-09-14 | Louis Florit |
 | [Byte-Back Keyboard / Zebra Keyboard](../threads/t/byte-back-keyboard-zebra-keyboard-4416.md) 📎 | [9 💬](https://ts2068.groups.io/g/main/message/4416) | 2025-06-01 | Mitchell Sharkey |
 | [Interesting EBay auction](../threads/t/interesting-ebay-auction-1308.md) | [9 💬](https://ts2068.groups.io/g/main/message/1308) | 2022-04-26 | Greg Skuza |
 | [2068 with micro drive on ebay](../threads/t/2068-with-micro-drive-on-ebay-1259.md) | [9 💬](https://ts2068.groups.io/g/main/message/1259) | 2022-04-18 | David Anderson |
+| [Ebay auction](../threads/t/ebay-auction-1000011.md) | [9 💬](https://archive.org/details/ts2068messages) | 2002-09-14 | Louis Florit |
 | [A little something I'm working on](../threads/t/a-little-something-i-m-working-on-9508.md) [↳ #9513](https://ts2068.groups.io/g/main/message/9513) | [8 💬](https://ts2068.groups.io/g/main/message/9508) | 2026-06-29 | Luis Alberto D'Ardis |
 | [TS 2068 Inventory](../threads/t/ts-2068-inventory-1000885.md) | [8 💬](https://archive.org/details/ts2068messages) | 2006-05-06 | Louis Florit |
 | [Simple Needs...](../threads/t/simple-needs-1000461.md) | [8 💬](https://archive.org/details/ts2068messages) | 2004-07-27 | Jack Boatwright |
@@ -160,6 +160,7 @@ What most clearly separates the recent era is that **eBay finds now routinely be
 | [ZX81 BYTE BACK BB-1 INTERFACE AT EBAY](../threads/t/zx81-byte-back-bb-1-interface-at-ebay-4244.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/4244) | 2023-09-04 | Luis Alberto D'Ardis |
 | [Dumped Cartridges; was: Software prices‏](../threads/t/dumped-cartridges-was-software-prices-1001537.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-08 | Adam Trionfo |
 | [JLO Hard drive interface (Oliger Disk Interface)](../threads/t/jlo-hard-drive-interface-oliger-disk-interface-308.md) | [2 💬](https://ts2068.groups.io/g/main/message/308) | 2021-08-16 | Willie Jones |
+| Original ZX-81 US version w/shipping box on ebay | [1 💬](https://ts2068.groups.io/g/main/message/3363) | 2023-05-02 | Greg Bennett |
 | [2068 eBay Auctions](../threads/t/2068-ebay-auctions-1000787.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-09-27 | bryankvines |
 | Timex hardware and books mentioned on | [1 💬](https://ts2068.groups.io/g/main/message/6773) | 2024-07-12 | qwertyfan2000 |
 | Cassettes and Cartridges Archiving | [1 💬](https://ts2068.groups.io/g/main/message/2828) | 2023-02-16 | John Mobley |
@@ -181,7 +182,6 @@ What most clearly separates the recent era is that **eBay finds now routinely be
 | Recording of 12/20 meeting now available! | [1 💬](https://ts2068.groups.io/g/main/message/582) | 2021-12-22 | David Anderson |
 | RGB adapter | [1 💬](https://ts2068.groups.io/g/main/message/543) | 2021-12-11 | Willie Jones |
 | Andertone email list | [1 💬](https://ts2068.groups.io/g/main/message/3730) | 2023-06-06 | David Anderson |
-| Original ZX-81 US version w/shipping box on ebay | [1 💬](https://ts2068.groups.io/g/main/message/3363) | 2023-05-02 | Greg Bennett |
 | [GEAR DRAMA](../threads/t/gear-drama-1003129.md) | [20 💬](https://archive.org/details/ts2068messages) | 2011-12-28 | Christopher Blackmon |
 | [***SPAM*** [ts2068] Sinclair items For Sale (?)](../threads/t/spam-ts2068-sinclair-items-for-sale-1001191.md) | [12 💬](https://archive.org/details/ts2068messages) | 2007-02-04 | jboatno4 |
 | [Anyone interested in keyboard?](../threads/t/anyone-interested-in-keyboard-7289.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/7289) | 2024-11-21 | Paul Holmgren |
@@ -271,10 +271,10 @@ What most clearly separates the recent era is that **eBay finds now routinely be
 | [zx81NU PCB](../threads/t/zx81nu-pcb-7270.md) | [2 💬](https://ts2068.groups.io/g/main/message/7270) | 2024-10-29 | RichJ |
 | [Narrating cassette tape contents](../threads/t/narrating-cassette-tape-contents-3484.md) | [2 💬](https://ts2068.groups.io/g/main/message/3484) | 2023-05-10 | qwertyfan2000 |
 | [Ebay auctions](../threads/t/ebay-auctions-1003883.md) | [1 💬](https://archive.org/details/ts2068messages) | 2016-06-28 | david |
+| [I owns.....](../threads/t/i-owns-1000987.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-07-14 | Stephen Wenzler |
 | [Keep an eye out...](../threads/t/keep-an-eye-out-1003671.md) | [1 💬](https://archive.org/details/ts2068messages) | 2015-07-17 | alhartman6 |
 | [Anyone have a 2068 for sale?](../threads/t/anyone-have-a-2068-for-sale-1003649.md) | [1 💬](https://archive.org/details/ts2068messages) | 2015-06-23 | eebuckeye |
 | [Want to Buy VU-3D and Flight Simulator Psion](../threads/t/want-to-buy-vu-3d-and-flight-simulator-psion-1000750.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-08-12 | sgregoryboyd |
-| [swap n shop](../threads/t/swap-n-shop-1000745.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-07-28 | rtdos |
 | [ZX Spectrum Astrocade Collection](../threads/t/zx-spectrum-astrocade-collection-2810.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/2810) | 2023-02-08 | Adam Trionfo |
 | [Wanted: TS2068 twister boards](../threads/t/wanted-ts2068-twister-boards-1003455.md) | [1 💬](https://archive.org/details/ts2068messages) | 2013-05-02 | rga24us |
 | [Canada Post is insane.](../threads/t/canada-post-is-insane-1003396.md) | [1 💬](https://archive.org/details/ts2068messages) | 2012-12-15 | Al Hartman |
@@ -313,6 +313,7 @@ What most clearly separates the recent era is that **eBay finds now routinely be
 | [K2 Kradle on ebay](../threads/t/k2-kradle-on-ebay-7890.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7890) | 2025-03-30 | David Anderson |
 | [TS2068 Books on the Way](../threads/t/ts2068-books-on-the-way-1001655.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-02-02 | Adam Trionfo |
 | [Replacement TS2068-- All Right!](../threads/t/replacement-ts2068-all-right-1001654.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-02-02 | Adam Trionfo |
+| [swap n shop](../threads/t/swap-n-shop-1000745.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-07-28 | rtdos |
 | Timex goodies arrived. | [1 💬](https://ts2068.groups.io/g/main/message/7628) | 2025-01-27 | Christian Mann |
 | Suntronics keyboard on ebay | [1 💬](https://ts2068.groups.io/g/main/message/7611) | 2025-01-25 | David Anderson |
 | [TS1000 ZEBRA JOYSTICK / TIMEX SINCLAIR 1510 CARTRIDGE PLAYER](../threads/t/ts1000-zebra-joystick-timex-sinclair-1510-cartridge-player-7490.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7490) | 2025-01-01 | Luis D'Ardis. |
@@ -328,4 +329,3 @@ What most clearly separates the recent era is that **eBay finds now routinely be
 | Z88 accessory For Sale (too) | [1 💬](https://ts2068.groups.io/g/main/message/7184) | 2024-10-09 | Paul Holmgren |
 | [For SALE Sinclair Digital Watch Kit (Hotz dram I'm gonna get rich)](../threads/t/for-sale-sinclair-digital-watch-kit-hotz-dram-i-m-gonna-get--7181.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7181) | 2024-10-09 | Paul Holmgren |
 | [Timex 16k Ram modules on ShopGoodWill](../threads/t/timex-16k-ram-modules-on-shopgoodwill-1004065.md) | [1 💬](https://archive.org/details/ts2068messages) | 2019-09-24 | bob099 |
-| [I owns.....](../threads/t/i-owns-1000987.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-07-14 | Stephen Wenzler |

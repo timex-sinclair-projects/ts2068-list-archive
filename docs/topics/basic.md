@@ -210,8 +210,8 @@ A distinct sub-project, almost entirely modern-era, is **putting BASIC programs 
 | [TS2068 Version of 10 PRINT CHR$(205.5+RND(1)); : GOTO 10](../threads/t/ts2068-version-of-10-print-chr-205-5-rnd-1-goto-10-1379.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/1379) | 2022-05-03 | Adam Trionfo |
 | [Cassette Mic port for programming sound on TS1000](../threads/t/cassette-mic-port-for-programming-sound-on-ts1000-7932.md) | [2 💬](https://ts2068.groups.io/g/main/message/7932) | 2025-04-06 | Michael Hart |
 | [Can You Recommend Good BASIC Games for the TS2068?](../threads/t/can-you-recommend-good-basic-games-for-the-ts2068-1001656.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-02-14 | Adam Trionfo |
-| [New T/S Programms -- Any Ideas](../threads/t/new-t-s-programms-any-ideas-1000025.md) | [2 💬](https://archive.org/details/ts2068messages) | 2002-05-13 | David Solly |
 | [there's Gold in them there archives](../threads/t/there-s-gold-in-them-there-archives-7515.md) | [2 💬](https://ts2068.groups.io/g/main/message/7515) | 2025-01-07 | Paul Holmgren |
+| [New T/S Programms -- Any Ideas](../threads/t/new-t-s-programms-any-ideas-1000025.md) | [2 💬](https://archive.org/details/ts2068messages) | 2002-05-13 | David Solly |
 | [USR command for TS 1510](../threads/t/usr-command-for-ts-1510-1001300.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-06-22 | george.orr1 |
 | ZX Destroyer | [1 💬](https://ts2068.groups.io/g/main/message/3326) | 2023-04-26 | larry lorenson |
 | Eightyone program | [1 💬](https://ts2068.groups.io/g/main/message/3245) | 2023-04-22 | larry lorenson |

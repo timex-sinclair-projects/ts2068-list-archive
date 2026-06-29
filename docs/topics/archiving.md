@@ -68,9 +68,9 @@ The community has also begun building second-order projects on top of the archiv
 | ⭐ [High resolution scans of SYNC available](../threads/t/high-resolution-scans-of-sync-available-8858.md) | [7 💬](https://ts2068.groups.io/g/main/message/8858) | 2025-12-29 | David Anderson |
 | ⭐ [Timex literature and software preservation project?](../threads/t/timex-literature-and-software-preservation-project-1001353.md) | [7 💬](https://archive.org/details/ts2068messages) | 2007-08-31 | zxbruno |
 | ⭐ [New software archive location](../threads/t/new-software-archive-location-3590.md) | [7 💬](https://ts2068.groups.io/g/main/message/3590) | 2023-06-04 | David Anderson |
+| ⭐ [Digitizing T/S 2068 & ZX Spectrum Documentation](../threads/t/digitizing-t-s-2068-zx-spectrum-documentation-1000947.md) | [6 💬](https://archive.org/details/ts2068messages) | 2006-05-04 | hatulzabad |
 | ⭐ [Help needed to prepare JPGs before creating PDFs](../threads/t/help-needed-to-prepare-jpgs-before-creating-pdfs-1002497.md) | [6 💬](https://archive.org/details/ts2068messages) | 2009-11-11 | zxbruno |
 | ⭐ [A breakthrough!](../threads/t/a-breakthrough-3936.md) | [6 💬](https://ts2068.groups.io/g/main/message/3936) | 2023-06-30 | David Anderson |
-| ⭐ [Digitizing T/S 2068 & ZX Spectrum Documentation](../threads/t/digitizing-t-s-2068-zx-spectrum-documentation-1000947.md) | [6 💬](https://archive.org/details/ts2068messages) | 2006-05-04 | hatulzabad |
 | ⭐ [Example of using Audacity](../threads/t/example-of-using-audacity-2548.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/2548) | 2023-01-19 | Richard Burt |
 | ⭐ [tape2tap utility and Warajevo tape to tap utility -- help needed](../threads/t/tape2tap-utility-and-warajevo-tape-to-tap-utility-help-neede-1003187.md) | [5 💬](https://archive.org/details/ts2068messages) | 2012-03-13 | hatulzabad |
 | ⭐ [I give you Space War and Star Trek](../threads/t/i-give-you-space-war-and-star-trek-2239.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/2239) | 2022-10-27 | David Anderson |

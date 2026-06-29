@@ -177,6 +177,7 @@ Open problems and forward-looking ideas: there is still no good 3D-printed cartr
 | [Manic Miner 64K Cart](../threads/t/manic-miner-64k-cart-630.md) | [2 💬](https://ts2068.groups.io/g/main/message/630) | 2022-01-06 | Adam Trionfo |
 | [Could these kind of cartridges be developped for the TS2068?](../threads/t/could-these-kind-of-cartridges-be-developped-for-the-ts2068-1001333.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-08-05 | zxbruno |
 | [TS1510 cartridges.](../threads/t/ts1510-cartridges-7131.md) | [2 💬](https://ts2068.groups.io/g/main/message/7131) | 2024-10-26 | RichJ |
+| [TS2068 Cartridge Board](../threads/t/ts2068-cartridge-board-1004001.md) | [1 💬](https://archive.org/details/ts2068messages) | 2018-07-06 | alhartman6 |
 | [Another option of Timex cartridge](../threads/t/another-option-of-timex-cartridge-1000952.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-04-25 | Jarek Adamski |
 | Manual for Ray Kingsley’s Hot-Z 2068 | [1 💬](https://ts2068.groups.io/g/main/message/3319) | 2023-04-25 | David Anderson |
 | [TS-2068 Cartridge Boards...](../threads/t/ts-2068-cartridge-boards-1003797.md) | [1 💬](https://archive.org/details/ts2068messages) | 2015-11-10 | alhartman6 |
@@ -203,7 +204,6 @@ Open problems and forward-looking ideas: there is still no good 3D-printed cartr
 | [Custom cartridge](../threads/t/custom-cartridge-1001382.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-10-12 | zxbruno |
 | TS1500 cartridge systems | [1 💬](https://ts2068.groups.io/g/main/message/7463) | 2024-12-19 | RichJ |
 | I need a ZX Spectrum Emulator ROM | [1 💬](https://ts2068.groups.io/g/main/message/12) | 2020-10-27 | aelfstangard |
-| [TS2068 Cartridge Board](../threads/t/ts2068-cartridge-board-1004001.md) | [1 💬](https://archive.org/details/ts2068messages) | 2018-07-06 | alhartman6 |
 | [New Aquisition](../threads/t/new-aquisition-9355.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/9355) | 2026-05-12 | Floppy Days Podcast - Ra |
 | [Timex Meeting Agenda (Mon., Oct. 3, 2022)?](../threads/t/timex-meeting-agenda-mon-oct-3-2022-2063.md) | [5 💬](https://ts2068.groups.io/g/main/message/2063) | 2022-10-02 | qwertyfan2000 |
 | [Trade](../threads/t/trade-457.md) | [3 💬](https://ts2068.groups.io/g/main/message/457) | 2021-11-11 | Bobby Avi |

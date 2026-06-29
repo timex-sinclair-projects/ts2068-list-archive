@@ -251,13 +251,14 @@ Smaller projects round it out and show the group's range. **Tim H** restored a Z
 | [ZX keyboard beeper](../threads/t/zx-keyboard-beeper-1391.md) | [2 💬](https://ts2068.groups.io/g/main/message/1391) | 2022-05-05 | Jeff Mazur |
 | [RC2014 Pro - Homebrew Z80 Computer Kit](../threads/t/rc2014-pro-homebrew-z80-computer-kit-4384.md) | [2 💬](https://ts2068.groups.io/g/main/message/4384) | 2023-09-27 | John Mobley |
 | [FPGA Board Blurb](../threads/t/fpga-board-blurb-3829.md) | [2 💬](https://ts2068.groups.io/g/main/message/3829) | 2023-06-19 | JEFFREY L BURRELL |
+| Zx81Nu info | [1 💬](https://ts2068.groups.io/g/main/message/7130) | 2024-10-03 | RichJ |
+| [TS2068 Cartridge Board](../threads/t/ts2068-cartridge-board-1004001.md) | [1 💬](https://archive.org/details/ts2068messages) | 2018-07-06 | alhartman6 |
 | S-100 connection | [1 💬](https://ts2068.groups.io/g/main/message/9524) | 2026-06-29 | David Anderson |
 | [Network interface on 8251 USART](../threads/t/network-interface-on-8251-usart-1000938.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-04-05 | Jarek Adamski |
 | [ZX1541 - new schematics and description, etc...](../threads/t/zx1541-new-schematics-and-description-etc-1000937.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-24 | Jarek Adamski |
 | [NTSC beta tester wanted](../threads/t/ntsc-beta-tester-wanted-1000928.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-11 | Andrew Owen |
 | [Build a Microcomputer-Controlled Robot by B.C. Taylor](../threads/t/build-a-microcomputer-controlled-robot-by-b-c-taylor-1003824.md) | [1 💬](https://archive.org/details/ts2068messages) | 2015-12-08 | des.1950 |
 | [TS-2068 Cartridge Boards...](../threads/t/ts-2068-cartridge-boards-1003797.md) | [1 💬](https://archive.org/details/ts2068messages) | 2015-11-10 | alhartman6 |
-| [TS2068 Cartridge Board](../threads/t/ts2068-cartridge-board-1004001.md) | [1 💬](https://archive.org/details/ts2068messages) | 2018-07-06 | alhartman6 |
 | [TSPico beta testing and ZX81+38 clone](../threads/t/tspico-beta-testing-and-zx81-38-clone-6639.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/6639) | 2024-06-12 | RichJ |
 | [Bus splitter - request for comments.](../threads/t/bus-splitter-request-for-comments-1000644.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-03-23 | Jarek Adamski |
 | [ZX Spectrum Laptop](../threads/t/zx-spectrum-laptop-1003344.md) | [1 💬](https://archive.org/details/ts2068messages) | 2012-08-20 | pxx1_2000_32724 |
@@ -278,8 +279,8 @@ Smaller projects round it out and show the group's range. **Tim H** restored a Z
 | [I'M ALIVE ;) (TS audio output)](../threads/t/i-m-alive-ts-audio-output-1002561.md) | [1 💬](https://archive.org/details/ts2068messages) | 2010-03-04 | MISTER BEEP |
 | [ebay: Byteback module....](../threads/t/ebay-byteback-module-1000059.md) | [1 💬](https://archive.org/details/ts2068messages) | 2002-06-17 | Louis Florit |
 | [FPGA Stuff](../threads/t/fpga-stuff-1000486.md) | [1 💬](https://archive.org/details/ts2068messages) | 2004-07-26 | Jeff |
-| [Audio Card](../threads/t/audio-card-1000483.md) | [1 💬](https://archive.org/details/ts2068messages) | 2004-07-24 | Jeff |
 | [24 Bit Addressing Concept Maybe](../threads/t/24-bit-addressing-concept-maybe-5040.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/5040) | 2023-11-30 | Michael A. Druckenmiller |
+| [Audio Card](../threads/t/audio-card-1000483.md) | [1 💬](https://archive.org/details/ts2068messages) | 2004-07-24 | Jeff |
 | [Where to submit hardware to be made?](../threads/t/where-to-submit-hardware-to-be-made-1002118.md) | [1 💬](https://archive.org/details/ts2068messages) | 2009-03-23 | zxbruno |
 | TS2068 update opinion | [1 💬](https://ts2068.groups.io/g/main/message/8013) | 2025-05-05 | Jay M |
 | 3D printed cases | [1 💬](https://ts2068.groups.io/g/main/message/4119) | 2023-08-13 | Floppy Days Podcast - Ra |
@@ -290,7 +291,6 @@ Smaller projects round it out and show the group's range. **Tim H** restored a Z
 | TS1500 cartridge systems | [1 💬](https://ts2068.groups.io/g/main/message/7463) | 2024-12-19 | RichJ |
 | ZX Spectrum single-board computer with a built-in keyboard and display | [1 💬](https://ts2068.groups.io/g/main/message/7336) | 2024-11-21 | peyton.bratton |
 | Amplifying the AY-3-8912 through jack | [1 💬](https://ts2068.groups.io/g/main/message/7239) | 2024-10-22 | Fabrizio |
-| Zx81Nu info | [1 💬](https://ts2068.groups.io/g/main/message/7130) | 2024-10-03 | RichJ |
 | [Timex Sinclair Online User Group Meeting Sunday, Oct 15](../threads/t/timex-sinclair-online-user-group-meeting-sunday-oct-15-4442.md) | [5 💬](https://ts2068.groups.io/g/main/message/4442) | 2023-10-24 | David Anderson |
 | [Computer Kits; was: RE: Average age of group members‏](../threads/t/computer-kits-was-re-average-age-of-group-members-1001638.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-11 | Adam Trionfo |
 | [zx81NU PCB](../threads/t/zx81nu-pcb-7270.md) | [2 💬](https://ts2068.groups.io/g/main/message/7270) | 2024-10-29 | RichJ |

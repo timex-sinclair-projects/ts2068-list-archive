@@ -4,7 +4,7 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 
 ## Machines
 
-- [TS2068 / TC2068](ts2068.md) — 508 threads
+- [TS2068 / TC2068](ts2068.md) — 509 threads
 - [TS1000 / ZX81 / TS1500](ts1000-zx81.md) — 259 threads
 - [ZX Spectrum](zx-spectrum.md) — 152 threads
 - [Timex Computer (European: TC2048/3256)](timex-computer-euro.md) — 57 threads
@@ -31,10 +31,10 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 ## Software
 
 - [BASIC programming](basic.md) — 208 threads
-- [Machine code, Z80 & assemblers](machine-code.md) — 134 threads
+- [Machine code, Z80 & assemblers](machine-code.md) — 135 threads
 - [CP/M](cpm.md) — 15 threads
 - [Games](games.md) — 169 threads
-- [Utilities & applications](utilities.md) — 128 threads
+- [Utilities & applications](utilities.md) — 129 threads
 - [Spectrum emulation & software](spectrum-emulation.md) — 153 threads
 
 ## Archiving & Media

@@ -45,8 +45,8 @@ The ROM disassembly is the era's flagship original work. David started it in 202
 | ⭐ [rare schematic](../threads/t/rare-schematic-1002935.md) | [9 💬](https://archive.org/details/ts2068messages) | 2011-08-11 | sssteve5 |
 | ⭐ [Creating Arcade Games on Your TS 2068 Book???](../threads/t/creating-arcade-games-on-your-ts-2068-book-1001558.md) | [8 💬](https://archive.org/details/ts2068messages) | 2008-01-09 | M. Emrah Oral |
 | ⭐ [Timex literature and software preservation project?](../threads/t/timex-literature-and-software-preservation-project-1001353.md) | [7 💬](https://archive.org/details/ts2068messages) | 2007-08-31 | zxbruno |
-| ⭐ [1000 and 2068 Character Cheatsheet](../threads/t/1000-and-2068-character-cheatsheet-2771.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/2771) | 2023-02-08 | Ryan Gray |
 | ⭐ [Digitizing T/S 2068 & ZX Spectrum Documentation](../threads/t/digitizing-t-s-2068-zx-spectrum-documentation-1000947.md) | [6 💬](https://archive.org/details/ts2068messages) | 2006-05-04 | hatulzabad |
+| ⭐ [1000 and 2068 Character Cheatsheet](../threads/t/1000-and-2068-character-cheatsheet-2771.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/2771) | 2023-02-08 | Ryan Gray |
 | ⭐ [Old ROM vs. New ROM on ZX81/Timex 1000?](../threads/t/old-rom-vs-new-rom-on-zx81-timex-1000-3204.md) | [5 💬](https://ts2068.groups.io/g/main/message/3204) | 2023-04-20 | Adam Trionfo |
 | ⭐ [ts 1500 schematic](../threads/t/ts-1500-schematic-1003149.md) | [5 💬](https://archive.org/details/ts2068messages) | 2011-12-29 | Billiam |
 | ⭐ [TS2068 tech manual (complete) temporary download](../threads/t/ts2068-tech-manual-complete-temporary-download-1003036.md) | [5 💬](https://archive.org/details/ts2068messages) | 2011-09-30 | cheveron |

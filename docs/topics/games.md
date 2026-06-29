@@ -159,8 +159,8 @@ Genuinely native-mode 2068 games remain rare, and Adam's perennial question "is 
 | [FORTRESS OF ZORLAC (COMING SOON!)](../threads/t/fortress-of-zorlac-coming-soon-1000805.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-11-15 | museonet |
 | [ANOTHER NEW ZX81 PROGRAM!](../threads/t/another-new-zx81-program-1000792.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-10-31 | zx81ab |
 | ["OODUNNIT" for ZX81 and TIMEX 1000](../threads/t/oodunnit-for-zx81-and-timex-1000-1000789.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-10-14 | zx81ab |
-| [ABQ Timex Meetup - August 3, 2024](../threads/t/abq-timex-meetup-august-3-2024-6892.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/6892) | 2024-08-04 | Adam Trionfo |
 | ["IZXOLA",  THE NEW ZX81 GAME...](../threads/t/izxola-the-new-zx81-game-1000788.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-10-03 | zx81ab |
+| [ABQ Timex Meetup - August 3, 2024](../threads/t/abq-timex-meetup-august-3-2024-6892.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/6892) | 2024-08-04 | Adam Trionfo |
 | [more games for sinclairs!](../threads/t/more-games-for-sinclairs-1000778.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-09-15 | mataron_a_kevin |
 | [tested up games](../threads/t/tested-up-games-1003545.md) | [1 💬](https://archive.org/details/ts2068messages) | 2014-01-25 | nikighost |
 | ["MARSLANDER" for ZX81 and TIMEX 1000](../threads/t/marslander-for-zx81-and-timex-1000-1000693.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-05-31 | zx81ab |

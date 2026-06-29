@@ -60,8 +60,8 @@ A throughline worth noting is that the group has also been documenting how the o
 | ⭐ [High resolution scans of SYNC available](../threads/t/high-resolution-scans-of-sync-available-8858.md) | [7 💬](https://ts2068.groups.io/g/main/message/8858) | 2025-12-29 | David Anderson |
 | ⭐ [ZX81 Floating Point Calculator](../threads/t/zx81-floating-point-calculator-1835.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/1835) | 2022-08-11 | Ryan Gray |
 | ⭐ [Timex literature and software preservation project?](../threads/t/timex-literature-and-software-preservation-project-1001353.md) | [7 💬](https://archive.org/details/ts2068messages) | 2007-08-31 | zxbruno |
-| ⭐ [Help needed to prepare JPGs before creating PDFs](../threads/t/help-needed-to-prepare-jpgs-before-creating-pdfs-1002497.md) | [6 💬](https://archive.org/details/ts2068messages) | 2009-11-11 | zxbruno |
 | ⭐ [Digitizing T/S 2068 & ZX Spectrum Documentation](../threads/t/digitizing-t-s-2068-zx-spectrum-documentation-1000947.md) | [6 💬](https://archive.org/details/ts2068messages) | 2006-05-04 | hatulzabad |
+| ⭐ [Help needed to prepare JPGs before creating PDFs](../threads/t/help-needed-to-prepare-jpgs-before-creating-pdfs-1002497.md) | [6 💬](https://archive.org/details/ts2068messages) | 2009-11-11 | zxbruno |
 | ⭐ [Lattice of Coincidence](../threads/t/lattice-of-coincidence-5847.md) | [5 💬](https://ts2068.groups.io/g/main/message/5847) | 2024-02-05 | David Anderson |
 | ⭐ [Another book being scanned](../threads/t/another-book-being-scanned-1002632.md) | [5 💬](https://archive.org/details/ts2068messages) | 2010-04-09 | zxbruno |
 | ⭐ [MTERM manuals](../threads/t/mterm-manuals-472.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/472) | 2021-12-10 | François Lanciault |
@@ -204,8 +204,8 @@ A throughline worth noting is that the group has also been documenting how the o
 | [ZX81/TS1000,  WHAT'S NEW !](../threads/t/zx81-ts1000-what-s-new-1001094.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-11-22 | zx81ab |
 | [What's New at TimexSinclair.com?](../threads/t/what-s-new-at-timexsinclair-com-3373.md) | [2 💬](https://ts2068.groups.io/g/main/message/3373) | 2023-05-03 | David Anderson |
 | [ZX81,  THE MARCH PROGRAM...](../threads/t/zx81-the-march-program-1000926.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-08 | zx81ab |
-| [JULY 2006.  ZX81 NEWS](../threads/t/july-2006-zx81-news-1000985.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-07-10 | zx81ab |
 | [THE JANUARY ZX81 PROGRAM](../threads/t/the-january-zx81-program-1000872.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-01-02 | zx81ab |
+| [JULY 2006.  ZX81 NEWS](../threads/t/july-2006-zx81-news-1000985.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-07-10 | zx81ab |
 | Digit Magazine 1984 | [1 💬](https://ts2068.groups.io/g/main/message/8891) | 2026-01-01 | Richard Rowland |
 | Timex holiday card | [1 💬](https://ts2068.groups.io/g/main/message/8849) | 2025-12-20 | larry lorenson |
 | Z-Term 64 Manual Scan? | [1 💬](https://ts2068.groups.io/g/main/message/6116) | 2024-02-20 | Adam Trionfo |
