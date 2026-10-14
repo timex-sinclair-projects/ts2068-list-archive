@@ -2,8 +2,10 @@
 """
 Transcribe the backlog of Timex/Sinclair Zoom user-group meetings with whisper.cpp.
 
-Source : /Volumes/TS1000/Zoom/<YYYY-MM-DD HH.MM.SS  Title>/  (one folder per meeting;
-         audio is audio_only.m4a or audioNNN.m4a, else extracted from the mp4)
+Source : one or more folders of <YYYY-MM-DD HH.MM.SS  Title>/ meeting dirs — by default
+         ~/Documents/Zoom (fresh recordings) and /Volumes/TS1000/Zoom (archive); override
+         with TS_ZOOM_DIR (os.pathsep-separated). Audio is audio_only.m4a / audioNNN.m4a,
+         else extracted from the mp4.
 Output : data/meetings/<YYYY-MM-DD>-<slug>.{vtt,txt,meta.json}
 Engine : whisper-cli (Homebrew whisper-cpp), model ggml-large-v3-turbo, Metal-accelerated.
          Chosen over faster-whisper because this venv is on Python 3.14 (no wheels yet).
@@ -21,7 +23,12 @@ usual mis-hearings ("Wespi" not "Westby", "PicoVideo" not "Eco Video").
 import os, re, sys, json, subprocess, tempfile, time, argparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ZOOM = os.environ.get("TS_ZOOM_DIR", "/Volumes/TS1000/Zoom")
+# Zoom recordings are read from one or more source folders. New meetings usually land in
+# ~/Documents/Zoom (where they're edited before YouTube upload); the TS1000 disk holds the
+# archived backlog. Override with TS_ZOOM_DIR as an os.pathsep-separated list of folders.
+_ENV_DIRS = os.environ.get("TS_ZOOM_DIR")
+ZOOM_DIRS = (_ENV_DIRS.split(os.pathsep) if _ENV_DIRS
+             else [os.path.expanduser("~/Documents/Zoom"), "/Volumes/TS1000/Zoom"])
 OUT = os.path.join(ROOT, "data", "meetings")
 MODEL = os.environ.get("TS_WHISPER_MODEL",
                        os.path.expanduser("~/.cache/whisper-cpp/ggml-large-v3-turbo.bin"))
@@ -77,26 +84,35 @@ def pick_audio(folder):
 
 
 def build_plan():
-    if not os.path.isdir(ZOOM):
-        sys.exit(f"Zoom source not found: {ZOOM}  (is the TS1000 disk mounted? set TS_ZOOM_DIR)")
-    folders = [d for d in os.listdir(ZOOM)
-               if os.path.isdir(os.path.join(ZOOM, d)) and not d.startswith(".")]
-    plan = []
-    for d in folders:
-        info = parse_folder(d)
-        if not info:
-            continue
-        info["folder"] = os.path.join(ZOOM, d)
-        plan.append(info)
+    dirs = [d for d in ZOOM_DIRS if os.path.isdir(d)]
+    if not dirs:
+        sys.exit("No Zoom source folder found. Looked in:\n  " + "\n  ".join(ZOOM_DIRS) +
+                 "\n(mount the TS1000 disk, create ~/Documents/Zoom, or set TS_ZOOM_DIR)")
+    raw = []
+    for zdir in dirs:
+        for d in sorted(os.listdir(zdir)):
+            full = os.path.join(zdir, d)
+            if not os.path.isdir(full) or d.startswith("."):
+                continue
+            info = parse_folder(d)
+            if not info:
+                continue
+            info["folder"] = full
+            raw.append(info)
     # disambiguate same (date, slug) by appending the time
     from collections import Counter
-    key = Counter((p["date"], p["slug"]) for p in plan)
-    for p in plan:
+    key = Counter((p["date"], p["slug"]) for p in raw)
+    for p in raw:
         base = f"{p['date']}-{p['slug']}"
         if key[(p["date"], p["slug"])] > 1 and p["hhmm"]:
             base += f"-{p['hhmm']}"
         p["base"] = base
-    plan.sort(key=lambda p: (p["date"], p["hhmm"]), reverse=True)  # newest first
+    # the same meeting may sit in both the staging folder and the archive — keep one per
+    # base (first wins; dirs are scanned in ZOOM_DIRS order, so ~/Documents/Zoom wins).
+    seen = {}
+    for p in raw:
+        seen.setdefault(p["base"], p)
+    plan = sorted(seen.values(), key=lambda p: (p["date"], p["hhmm"]), reverse=True)
     return plan
 
 

@@ -21,13 +21,14 @@ log(){ echo "[$(date '+%F %T')] $*"; }
 
 log "===== Sunday refresh starting ====="
 
-ZOOM="${TS_ZOOM_DIR:-/Volumes/TS1000/Zoom}"
-if [ -d "$ZOOM" ]; then
-  log "transcribe + summarize new Zoom meetings (source: $ZOOM)"
+# Sources: ~/Documents/Zoom (fresh recordings) + /Volumes/TS1000/Zoom (archive); see
+# build/transcribe_meetings.py (override with TS_ZOOM_DIR). Run if either is present.
+if [ -d "$HOME/Documents/Zoom" ] || [ -d /Volumes/TS1000/Zoom ]; then
+  log "transcribe + summarize new Zoom meetings"
   caffeinate -i "$PY" build/transcribe_meetings.py || log "transcription had issues (continuing)"
   bash build/summarize_meetings.sh                  || log "summarize had issues (continuing)"
 else
-  log "TS1000 Zoom drive not mounted ($ZOOM) — skipping meeting transcription"
+  log "no Zoom source (~/Documents/Zoom or /Volumes/TS1000/Zoom) — skipping transcription"
 fi
 
 log "standard refresh (new list mail -> classify -> build -> deploy)"
