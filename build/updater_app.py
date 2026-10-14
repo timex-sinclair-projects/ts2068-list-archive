@@ -20,11 +20,12 @@ from tkinter import messagebox
 from ui_kit import (BG, FG, SUB, ACCENT, ACCENT_HOVER, PANEL, PANEL_FG, SUBTLE, SUBTLE_HOVER,
                     LINK, LINK_HOVER, BORDER, OK, WARN, ERR,
                     FlatButton, DarkScrollbar, Segmented)
-from editors import ProjectsEditor, TopicsEditor
+from editors import ProjectsEditor, TopicsEditor, ProposalsEditor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT = os.path.join(ROOT, "build", "refresh_local.sh")
 RECLASSIFY = os.path.join(ROOT, "build", "reclassify_all.sh")
+PROPOSE = os.path.join(ROOT, "build", "propose_projects.sh")
 SITE = "https://timex-sinclair-projects.github.io/ts2068-list-archive/"
 
 
@@ -47,17 +48,20 @@ class Updater:
 
         tabs = tk.Frame(root, bg=BG)
         tabs.pack(fill="x", padx=18, pady=(8, 4))
-        self.tabbar = Segmented(tabs, ["Run", "Projects", "Topics"], command=self._show_tab)
+        self.tabbar = Segmented(tabs, ["Run", "Projects", "Topics", "Proposals"], command=self._show_tab)
         self.tabbar.pack(side="left")
 
-        # Content area: three views swapped in/out.
+        # Content area: views swapped in/out.
         self.content = tk.Frame(root, bg=BG)
         self.content.pack(fill="both", expand=True, padx=18, pady=(4, 6))
         self.run_view = tk.Frame(self.content, bg=BG)
         self._build_run_view(self.run_view)
         self.projects_view = self._make_editor(ProjectsEditor)
         self.topics_view = self._make_editor(TopicsEditor)
-        self._views = {"Run": self.run_view, "Projects": self.projects_view, "Topics": self.topics_view}
+        self.proposals_view = self._make_editor(
+            ProposalsEditor, on_project_added=lambda: getattr(self.projects_view, "reload", lambda: None)())
+        self._views = {"Run": self.run_view, "Projects": self.projects_view,
+                       "Topics": self.topics_view, "Proposals": self.proposals_view}
         self._show_tab("Run")
 
         foot = tk.Frame(root, bg=BG)
@@ -69,9 +73,9 @@ class Updater:
 
         root.after(120, self._drain)
 
-    def _make_editor(self, cls):
+    def _make_editor(self, cls, **kw):
         try:
-            return cls(self.content, ROOT)
+            return cls(self.content, ROOT, **kw)
         except Exception as e:                          # never let an editor break the app
             f = tk.Frame(self.content, bg=BG)
             tk.Label(f, text=f"{cls.__name__} unavailable:\n{e}", bg=BG, fg=ERR,
@@ -83,6 +87,8 @@ class Updater:
             v.pack_forget()
         self._views[name].pack(fill="both", expand=True)
         self.tabbar.set(name)
+        if name == "Proposals" and hasattr(self.proposals_view, "reload"):
+            self.proposals_view.reload()                # pick up any newly-scanned proposals
 
     # ---- Run view -------------------------------------------------------------
     def _build_run_view(self, parent):
@@ -95,6 +101,10 @@ class Updater:
                                       bg=SUBTLE, fg=PANEL_FG, hover=SUBTLE_HOVER,
                                       font=("Helvetica Neue", 14))
         self.reclass_btn.pack(side="left", padx=(8, 0))
+        self.propose_btn = FlatButton(bar, "⌕  Find new projects", self.start_propose,
+                                      bg=SUBTLE, fg=PANEL_FG, hover=SUBTLE_HOVER,
+                                      font=("Helvetica Neue", 14))
+        self.propose_btn.pack(side="left", padx=(8, 0))
         self.stop_btn = FlatButton(bar, "Stop", self.stop,
                                    bg=SUBTLE, fg=PANEL_FG, hover=SUBTLE_HOVER,
                                    font=("Helvetica Neue", 14))
@@ -130,6 +140,8 @@ class Updater:
                          f"Project: {ROOT}\n")
         if not os.path.exists(RECLASSIFY):
             self.reclass_btn.set_enabled(False)
+        if not os.path.exists(PROPOSE):
+            self.propose_btn.set_enabled(False)
 
     def _link(self, parent, text, cmd):
         lbl = tk.Label(parent, text=text, bg=BG, fg=LINK,
@@ -167,13 +179,20 @@ class Updater:
             return
         self._start(RECLASSIFY, "full re-classify")
 
-    def _start(self, script, label):
+    def start_propose(self):
+        if self.proc:
+            return
+        self._start(PROPOSE, "find new projects", args=["--recent", "30"])
+
+    def _start(self, script, label, args=None):
         if self.proc:
             return
         self._script = script
+        self._args = args or []
         self._show_tab("Run")
         self.btn.set_enabled(False)
         self.reclass_btn.set_enabled(False)
+        self.propose_btn.set_enabled(False)
         self.stop_btn.set_enabled(True)
         self._set("Running…", WARN)
         self.log.configure(state="normal"); self.log.delete("1.0", "end"); self.log.configure(state="disabled")
@@ -186,7 +205,7 @@ class Updater:
             env = dict(os.environ)
             env["PATH"] = (os.path.expanduser("~/.local/bin") + ":/opt/homebrew/bin:"
                            "/usr/local/bin:/usr/bin:/bin:" + env.get("PATH", ""))
-            self.proc = subprocess.Popen(["/bin/bash", self._script], cwd=ROOT, env=env,
+            self.proc = subprocess.Popen(["/bin/bash", self._script, *self._args], cwd=ROOT, env=env,
                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
             for line in self.proc.stdout:
                 self.q.put(("log", line))
@@ -221,15 +240,22 @@ class Updater:
     def _finish(self, code):
         self.btn.set_enabled(True)
         self.reclass_btn.set_enabled(os.path.exists(RECLASSIFY))
+        self.propose_btn.set_enabled(os.path.exists(PROPOSE))
         self.stop_btn.set_enabled(False)
+        was_propose = getattr(self, "_script", None) == PROPOSE
         ts = datetime.datetime.now().strftime("%a %H:%M")
         if code == 0:
             self._set("Done ✓", OK)
-            self._append(f"\n✓ Update complete — site deployed.\n")
+            if was_propose:
+                if hasattr(self.proposals_view, "reload"):
+                    self.proposals_view.reload()
+                self._append("\n✓ Scan complete — see the Proposals tab for candidates.\n")
+            else:
+                self._append("\n✓ Update complete — site deployed.\n")
             self.last.config(text=f"Last run: {ts} · success")
         else:
             self._set("Failed ✗", ERR)
-            self._append(f"\n✗ Update failed (exit {code}). See the log above.\n")
+            self._append(f"\n✗ Failed (exit {code}). See the log above.\n")
             self.last.config(text=f"Last run: {ts} · failed (exit {code})")
 
 

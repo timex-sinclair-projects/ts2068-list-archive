@@ -127,6 +127,17 @@ class ProjectsEditor(tk.Frame):
         self.f_review = _row(b, "Review note (optional — shows a 'needs confirmation' banner)",
                              dark_entry(b))
 
+    def reload(self):
+        """Re-read projects.json from disk (e.g. after a proposal is accepted)."""
+        try:
+            self.doc = json.load(open(self.path))
+            self.projects = self.doc.setdefault("projects", [])
+        except Exception:
+            return
+        self.current = None
+        if hasattr(self, "listbox"):
+            self._refresh_list()
+
     # ---- data <-> widgets -----------------------------------------------------
     def _refresh_list(self, keep=None):
         self.listbox.delete(0, "end")
@@ -426,3 +437,156 @@ class TopicsEditor(tk.Frame):
         if added or removed:
             msg += "  ⚠ Taxonomy changed — run a Full re-classify to apply."
         self.status.show(msg, WARN if (added or removed) else OK)
+
+
+class ProposalsEditor(tk.Frame):
+    """Review proposed new projects (data/project_proposals.json, written by the scan).
+    Accept → appends a seeded record to projects.json (refine it in the Projects tab);
+    Dismiss → marks it so the scan won't resurface it. Never auto-edits projects.json
+    except on an explicit Accept."""
+
+    def __init__(self, parent, root_dir, on_project_added=None):
+        super().__init__(parent, bg=BG)
+        self.root_dir = root_dir
+        self.path = os.path.join(root_dir, "data", "project_proposals.json")
+        self.projects_path = os.path.join(root_dir, "data", "projects.json")
+        self.on_project_added = on_project_added
+        self.current = None
+        self._build()
+        self.reload()
+
+    def _build(self):
+        self.grid_columnconfigure(1, weight=1)
+        self.grid_rowconfigure(0, weight=1)
+        left = tk.Frame(self, bg=BG, width=260)
+        left.grid(row=0, column=0, sticky="nsew", padx=(0, 14))
+        left.grid_propagate(False)
+        field_label(left, "Proposed projects (pending)").pack(fill="x", pady=(0, 4))
+        self.listbox = dark_listbox(left, exportselection=False)
+        self.listbox.pack(fill="both", expand=True)
+        self.listbox.bind("<<ListboxSelect>>", self._on_select)
+        tk.Label(left, text="From the weekly scan + backlog scan.\nSee the Run tab to scan now.",
+                 bg=BG, fg=SUB, font=("Helvetica Neue", 10), justify="left").pack(fill="x", pady=(8, 0))
+
+        right = tk.Frame(self, bg=BG)
+        right.grid(row=0, column=1, sticky="nsew")
+        form = ScrollFrame(right); form.pack(fill="both", expand=True)
+        self.body = form.body
+        actions = tk.Frame(right, bg=BG); actions.pack(fill="x", pady=(8, 0))
+        self.accept_btn = FlatButton(actions, "✓ Accept → add to Projects", self._accept,
+                                     bg=ACCENT, fg="white", hover=ACCENT_HOVER,
+                                     font=("Helvetica Neue", 13, "bold"))
+        self.accept_btn.pack(side="left")
+        self.dismiss_btn = FlatButton(actions, "✕ Dismiss", self._dismiss,
+                                      bg=SUBTLE, fg="#f3b0b0", hover=DANGER_HOVER,
+                                      font=("Helvetica Neue", 13))
+        self.dismiss_btn.pack(side="left", padx=(8, 0))
+        self.status = _Status(right)
+
+    def reload(self):
+        for w in self.body.winfo_children():
+            w.destroy()
+        self.pending = []
+        self.doc = {"proposals": []}
+        if os.path.exists(self.path):
+            try:
+                self.doc = json.load(open(self.path))
+            except Exception as e:
+                self.status.show(f"Could not read proposals: {e}", ERR)
+        self.pending = [p for p in self.doc.get("proposals", []) if p.get("status") == "pending"]
+        self.listbox.delete(0, "end")
+        for p in self.pending:
+            mark = {"high": "●", "med": "◐", "low": "○"}.get(p.get("confidence"), "·")
+            self.listbox.insert("end", f"{mark}  {p.get('name', p.get('slug'))}")
+        self.current = None
+        self._show_placeholder()
+        self._set_actions(False)
+
+    def _set_actions(self, on):
+        self.accept_btn.set_enabled(on)
+        self.dismiss_btn.set_enabled(on)
+
+    def _show_placeholder(self):
+        for w in self.body.winfo_children():
+            w.destroy()
+        if self.pending:
+            msg = "Select a proposal on the left to review it."
+        else:
+            msg = ("No pending proposals.\n\nThe weekly Sunday job and the backlog scan write "
+                   "candidates here. To scan now, use the Run tab’s “Find new projects”.")
+        tk.Label(self.body, text=msg, bg=BG, fg=SUB, font=("Helvetica Neue", 12),
+                 justify="left", wraplength=520, anchor="w").pack(fill="x", padx=2, pady=10)
+
+    def _field(self, label, value):
+        field_label(self.body, label).pack(fill="x", padx=2, pady=(10, 1))
+        tk.Label(self.body, text=value or "—", bg=BG, fg=FG, font=("Helvetica Neue", 12),
+                 justify="left", wraplength=520, anchor="w").pack(fill="x", padx=2)
+
+    def _on_select(self, _=None):
+        sel = self.listbox.curselection()
+        if not sel:
+            return
+        self.current = sel[0]
+        p = self.pending[self.current]
+        for w in self.body.winfo_children():
+            w.destroy()
+        self._field("Name", p.get("name"))
+        self._field("Proposed slug", p.get("slug"))
+        self._field("Kind", p.get("kind"))
+        self._field("Confidence", p.get("confidence"))
+        self._field("Summary", p.get("summary"))
+        self._field("Owners", ", ".join(p.get("owners", [])))
+        self._field("Why (rationale)", p.get("rationale"))
+        self._field("Evidence — threads", ", ".join(f"#{n}" for n in p.get("threads", [])))
+        self._field("Evidence — meetings", ", ".join(p.get("meetings", [])))
+        self._field("First seen", p.get("first_seen"))
+        self._set_actions(True)
+
+    def _mark(self, status):
+        """Set the current proposal's status in the on-disk file and refresh."""
+        p = self.pending[self.current]
+        for x in self.doc.get("proposals", []):
+            if x.get("slug") == p.get("slug"):
+                x["status"] = status
+        _write_json(self.path, self.doc)
+
+    def _accept(self):
+        if self.current is None:
+            return
+        p = self.pending[self.current]
+        try:
+            doc = json.load(open(self.projects_path))
+        except Exception as e:
+            self.status.show(f"Could not read projects.json: {e}", ERR)
+            return
+        if any(pr.get("slug") == p.get("slug") for pr in doc.get("projects", [])):
+            self.status.show(f"A project with slug “{p.get('slug')}” already exists.", ERR)
+            return
+        doc.setdefault("projects", []).append({
+            "slug": p.get("slug", ""), "name": p.get("name", ""),
+            "kind": p.get("kind", "project"), "owners": p.get("owners", []),
+            "status": "active", "summary": p.get("summary", ""), "description": "",
+            "topics": [], "links": [], "threads": p.get("threads", []),
+            "meetings": p.get("meetings", []), "started": "", "last_activity": "",
+            "review": f"Accepted from a scan proposal ({p.get('first_seen','')}) — confirm details.",
+        })
+        doc["updated"] = datetime.date.today().isoformat()
+        try:
+            _write_json(self.projects_path, doc)
+        except Exception as e:
+            self.status.show(f"Write failed: {e}", ERR)
+            return
+        self._mark("accepted")
+        name = p.get("name")
+        self.reload()
+        self.status.show(f"Added “{name}” to projects.json — open the Projects tab to refine & save.", OK)
+        if self.on_project_added:
+            self.on_project_added()
+
+    def _dismiss(self):
+        if self.current is None:
+            return
+        name = self.pending[self.current].get("name")
+        self._mark("dismissed")
+        self.reload()
+        self.status.show(f"Dismissed “{name}” — the scan won’t resurface it.", WARN)
