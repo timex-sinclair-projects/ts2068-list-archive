@@ -1,0 +1,1298 @@
+ do this computer recording i guess we are i guess j i guess jamie's note taker started this all
+ right anyway regardless um all right today is uh labor day thank you thank you union reps for
+ having today off um it is monday september 7th and um we have surprisingly or not a full house
+ um all many of the usual suspects are here uh some of whom have been extremely active
+ in the past few weeks so um i'm going to kick it off by asking charlie to talk about
+ this new ROM that he's been working on for the 2068.
+ Yeah, so what do you want me to actually talk about, David?
+ Well, okay, what was your idea?
+ How did this come about for you?
+ How did this come about?
+ So many years ago in college, I had taken a course
+ and we'd written a small operating system.
+ And so I'd always been fascinated by the idea of it.
+ And so I wanted to do something like that for the 2068
+ where I would actually have a kernel and all the pieces there for it
+ and just see what I could actually build out from it.
+ So that's kind of how it came about.
+ Okay.
+ And what was your development process?
+ Because you kind of cranked it out.
+ You went from sort of announcing this on the list to, what, a week, week and a half later?
+ Yeah, so I was working on some of the ideas, and then I realized, like, of course, like
+ anyone else, I could use AI to help me with some of that.
+ And so I started using Claude first to do some of the work for it, and then I ran some
+ roadblocks to that.
+ So I was using Codex to back up that work, and then I was reviewing what was going on
+ and kind of figuring out how to move each step forward
+ and how we were going to arrange everything in the ROM.
+ And like I did the one thing where I used the whole extended ROM
+ in the Pacific bank because I didn't know that's not where you didn't put things.
+ And just basically trying to figure out how to make everything work together
+ and to get something that would look like a structured basic
+ that would have a full screen editor
+ and to figure out all the features that I could kind of fit into the space we had.
+ And, I mean, did you, when you started working with Claude and Codex, did you give either of them, what kind of references did you give them so that it would know, you know, what's my environment?
+ So I gave a lot of references as far as like the, of course, the hardware, that was easy to do, what I was working with.
+ I described what the process of what the kernel would look like, so I would know the pieces that I was building off of.
+ And that's what I worked the most in because I wanted to make sure that the kernel would be able to move over to other projects.
+ So like right now, just for my own craziness, I also have a fourth that I've written, a ROM that runs fourth that uses the same kernel and was built off the same idea that I already had in place.
+ So I could basically say, OK, let's take all the structure that I've built here, everything that works there.
+ And all I want to simply do is I want to change that over to that's running fourth instead of basic.
+ And then, yes, I'm sorry.
+ Well, no, okay, so I'm just curious because Ryan and I were talking before the meeting started about some ideas that he was working through in terms of the original, you know, OS.
+ And one of the things that Timex programmers did was wrote some code to probe if the expansion bus was there.
+ And if it was, it would sort of enumerate through the devices, the RAM and the disk drives and whatever.
+ And it would put them in this thing called the SysCon table, the system configuration table, which I'm going to guess you don't have in yours.
+ No.
+ Yeah.
+ I mean, there's a lot of things that I don't have because I didn't know that that's how things were supposed to be done.
+ I mean, I was reading through your book at the same time.
+ And so I would use that as references when I would run into something that I was like, okay, I know this has to be hard coded, like, in that it has to look exactly like this.
+ But if I didn't know, I just didn't do it.
+ I'll be darned.
+ That's awesome.
+ That's awesome.
+ And you got it to work.
+ I mean, yeah.
+ So like I said, a lot of it was from a place of ignorance.
+ that's how i got there and then like i said because all i was wanting to basically see is
+ something that looked like you know i had a ql i loved my ql i wanted something that kind of
+ looked like what i was used to with my ql programming environment but obviously i couldn't
+ do the window thing that we'd have in ql but i wanted the language to look similar yeah so that
+ was the idea behind the language design that's awesome that's awesome and so uh when as as a as
+ a fellow fourth lover when when will we see the fourth so the fourth is actually sitting out on
+ github right now it's public um it's it's in a completely workable state i haven't done all the
+ testing on it that i won't but i was also using it as a jumping off point for another project that
+ i'm working on right now because i saw a lot of things from the fourth project that i really liked
+ as far as the speed and as far as I'd started in the basic project when I realized I was running
+ out of space for keywords to add to basic I wrote a real quick down and dirty interface to add in
+ new keywords but there were a lot of limitations on how those had to behave so I wanted something
+ like that where I basically had a library for basic like you have in fourth and so I could go
+ in and I could add an external keyword that would go into the library and behave just like any other
+ keyword in the system. Wow. And so I started that off as a proof of concept. And now it's moved a
+ little bit further than proof of concept. That's craziness. So a fourth eBasic.
+ Fourth basic. Yeah. I tried initially doing, I took my fourth kernel and I was like, what would
+ it take for me to do a translation with a kernel where I would type in stuff in the editor that
+ would look like basic and then it would convert it to fourth and run it. And so I did that as also
+ a proof of concept and i can get it to work but there was so much overhead in that process that
+ i'm like okay that's not going to work with the hardware i have like it's just going to be too
+ slow so let me look at another way of doing this yeah um okay so one of the classic problems
+ challenges with the 2068 basic is that um when you do a go to or a go sub you know it starts at
+ the at the very first or the bottom of memory i guess and and sort of you know counts its way up
+ until it finds your line number does your um how does your basic handle that the jumping to a
+ since i don't have line numbers what i'm looking for is a label and i have a label table where i'm
+ going to find where those labels are oh and so that's why there's a label function like even
+ where you can go in and delete out a label so if you needed a whole section to be removed
+ but once again i was trying to mimic what i saw on uh super basic which is on the ql
+ yeah yeah you i i i sense that tim swenson's ears keep perking up every time you say ql
+ okay
+ uh if you don't remember tim tim uh is is also a ql person just a little bit
+ um tim tim was the newsletter editor for the cats uh the dc area uh user group
+ tim did you had a ql at that point right when you were at cats
+ you're muted tim
+ i say that one's a question again did you have a ql when you were in dc oh yeah yeah i mean it was
+ my main computer from 86 until 98 and and so the the charlie the reason i mentioned is because tim
+ has also like he did uh uh an email newsletter for the ql for a long time like i feel like
+ across 10 years almost does that sound about right tim joel hackers journal last about 10 years
+ i also still doing the sms q zine yeah for since 2015 i think now but it comes out like
+ that one can like once a year whenever i you know get around to doing it yeah so um
+ so we're not all you know 2068 1000 here we do talk about the ql once in a while
+ and where are our quebec uh our quebec person here is still here he's also a big qler
+ who's that francois oh francois yeah that's right that's right the the ql um triad now
+ question did you hear me first yes yeah okay question for charlie so i understand that
+ your new basic interpreter is integer only as of now have you do some benchmark
+ compared to the normal basic it should be faster yeah i have i have not um like i said
+ More of this was to basically see if I could do it, and then it became my jumping off point over to fourth, and now I'm working on this crazy hybrid idea.
+ So, more of it was just me having – I used to program all the time.
+ When I retired, I stopped programming, and so when I got back into it, I was just kind of hyperactive about it.
+ That's the best way to put it.
+ And something I read also in the various emails is that if you ever do a version with floating point arithmetics,
+ it would be larger and would probably only fit on the Pico version of it.
+ Is that it?
+ I mean, that was my idea with that.
+ So the whole reason why I started working on this hybrid was when I wrote the fourth that I have, it has both integer and floating point.
+ And so all of that fits on the home ROM.
+ I didn't have to use any of the X ROM for that.
+ So that's why I was like, okay, what was I able to do here and what of that can I bring over to the basic environment?
+ So that was kind of the idea of this hybrid idea that I'm working on right now.
+ That's really, that's really fantastic.
+ Okay, so how far along do you feel like you are on your, your hybrid one?
+ So my hybrid one is I'm in phases.
+ And so I'm at the phase where I'm getting ready to all the underpinning parts written.
+ And now I have to wire up basically the hardware part of it.
+ So that's where I am right now.
+ And that will be kind of the last piece of wiring up the hardware.
+ And then I can actually see how much of this actually works.
+ That's crazy.
+ That's awesome.
+ That's awesome.
+ And this is what?
+ Keeping you off the streets, right?
+ It does keep me off the streets.
+ It does.
+ And it also gives me during the day when I'm like, like I hiked all weekend.
+ while i was hiking the whole time i was running ideas and code through my head on how to do
+ something yes that's not how that's supposed to work well it does for me because that's relaxing
+ and yet that's how that's exactly what happens the curse of an engineer right
+ that's awesome um yeah so i can post the link to the fourth rom if you want to look at it
+ yeah yeah i'd love to play with it well you know and you know who i'm going to ask next is uh is
+ joseph because you know as soon as you post it i'll ask him to you know make it available
+ in ts run so we can play with it
+ cool well charlie that's awesome um is it is it i i'm gonna guess that this this kind of
+ programming is a little more uh fun relaxing than uh programming for for work oh much more
+ fun and relaxing much more fun and relaxing than that cool uh did you you know so i was talking to
+ ryan a long time ago about this about um i feel like most of us you know sort of went through this
+ period where the the only kind of you know sort of contact that we had was through email right
+ and um one of the things that that um you know ryan said about you know about
+ you know the the timex period in his life as it were was that you know he felt like that was sort
+ of you know in the past and there would be like maybe one or two people he could talk to who sort
+ of graphed the idea but you know wouldn't share the level of enthusiasm right yes oh ryan i see
+ you came off mic so you want to i'm gonna say that for me the feeling was without this it was
+ just going to be
+ like a past life no one else
+ knew about in a way
+ that you'd never talk about it again.
+ You know,
+ like maybe I used to be an agent or something.
+ What's that show? Anyway,
+ that
+ yeah, it wouldn't, it would
+ it would fade because you wouldn't access
+ it. There's the other thing too
+ is that
+ at some point you just be like, was that
+ something I ever did?
+ you know but it turned out you know there was a strong memory
+ and and so charlie i want to you know sort of put that that same question because for me you know
+ everybody let me see here let me look at the names almost everybody who's in here today
+ um i have come across most of these folks through some kind of newsletter right like um
+ like charlie i saw you in the triangle newsletter and um the roy um i saw multiple times in um
+ some infarious newsletters um but you know when i started doing all of this stuff especially when
+ because i started with the website right i was like you know i'm going to archive this stuff
+ i'm going to archive all these newsletters and these uh magazines and whatever i can get my hands
+ on which turned out to be more than i really imagined um and and to me success would have been
+ was was three people found this you know interesting slash useful right um but then you
+ know the the pandemic hit and stewart's like well let's do a zoom and that turned into you know its
+ whole thing which is where we are today and um you know i get to hang out with all these people who
+ i would have never met in real life right and as as my wife calls it my nerd herd
+ uh which you know which i love uh i love getting to hang out with y'all um and like ryan said you
+ know it's not a thing in the past it is like now there's just all kinds of stuff going on that that
+ um i don't know i feel like if if we had not a means to get together you know the synergies you
+ know the talking to each other and and that kind of stuff might not have happened as much i mean
+ what's your what's your experience how do you how do you feel i mean i know having the group
+ finding the group and following the group for a long time before i ever came onto a zoom call
+ was kind of what reinvigorated my love for the machine and my experiences that i had
+ And, you know, the image that's behind you, I used to have cut out from the Timex newspaper thing that they sent out at one point.
+ Yeah.
+ And literally, it was like a childhood dream to have that set up.
+ Yeah.
+ Yeah.
+ So, you know, that always stuck with me because that was really what started.
+ That was part of my passion of getting started.
+ And then that's what led me to going to the Sinclair QL, which is what got me through college, which then started me working full time in I.T.
+ So, you know, I look at this with fondness and I also look at it amazement at what it could do and the potential that it had.
+ And I just always wanted to see, like, well, I know it could do more and I'd like to see it do more.
+ Yeah, absolutely. And the things that, I mean, the things that people did with it back in the, you know, back in the 80s were pretty amazing to me, right?
+ Like, you know, Stuart, you know, had a little, he took the Votrax speech chip and, you know, built a board for it.
+ And you could get a speech synthesizer from Stuart.
+ He took the Koala pad and some A to D converters.
+ And one of his programmers wrote, you know, a little drawing program, kind of like MacDraw, except, you know, for the 2068.
+ There was a group of folks in Michigan,
+ Michigan, smug, Milwaukee.
+ I'm sorry, up in Milwaukee,
+ who designed a circuit board
+ that you connected your VCR or your video camera to,
+ and you could digitize like, you know,
+ at, I think, four bits worth of color to,
+ was it four?
+ anyway very low resolution and very low bit resolution um but you know that that's what it
+ did that's that that was its memory um but you know and then of course the the disrupt systems
+ the printer all that other kind of jazz right and then um you know all the stuff that that
+ y'all are doing uh today it's just uh just crazy to me
+ um joseph now it's my segue to you joseph
+ yeah hello hey you've you've been a little busy and that's not that's not me being busy
+ it's uh it's a lot of agents being busy as well i just need to make sure that they are
+ not making complete mess um so you uh you did the thing that i have thought about for a really long
+ time which was a 2068 emulator in in the browser um and you know have gone from the very the very
+ basic to you know you you uh you gave the people who want scan lines scan lines um and then you
+ know i i did a little pull request to see about getting hooked up to archive.org and you know
+ what a week later it's hooked up to archive.org and you got charlie's you know charlie's new
+ rama in there that people can play with without having to do anything except go to a browser
+ talk about talk about employing agents yeah well the the emulator was kind of like self-contained
+ work that is relatively nicely specified even though the the information is scattered all over
+ the place and maybe it's actually much harder for people to find all the pieces and uh yeah sift
+ through everything than for agents to just work on that right and check each other so yeah the
+ main impulse was because just uh just following with all the developments with all the new uh
+ changes that uh that charlie and john and were posting right and and uh downloading the file
+ and realizing that the emulator is on the other computer right and and uh and then googling things
+ like uh what's the online ts 2016 emulator and google saying oh there is no one like that you can
+ emulate spectrum right so yeah that was kind of the the first impulse how hard it can be right
+ so i started mostly mostly more on the like hands-on the agents were kind of like for
+ researching and so on but at some point uh you you get like more freedom and the structure is
+ maybe sounder like where where you you know that if something is going really bad you can just
+ replace the whole thing right so it's it's kind of when whenever i started with agents right away
+ it's just throw away code because at some point even agents cannot make sense of it so it's uh
+ it's better to basically be at least on top of it
+ at some like higher level architecture.
+ And I think that the emulator now is in the state
+ that it's kind of like if agent does something
+ really nonsensical, it's kind of easy to catch
+ and just either manually do
+ or tell another agent to fix it.
+ It's actually, I was at this,
+ that was probably first project that i employed three different uh like claude codex and grog
+ oh wow okay yeah because they have completely different strengths yeah it it seems that uh that
+ for example grog is the fastest one so if i if i and and probably cheapest one and and not so bad
+ now with the 4.6 so if i want something like iterate on quickly i i do do for example with
+ grok and and look and it also doesn't do a bad job of the the generated code when then i want some
+ deeper deeper code reviews for example i ask usually claude and then then ask codex to review
+ fixes that claw does so yeah it it's it's pretty interesting if if you if you find the strengths
+ for a particular project because they are different for different projects it seems
+ to actually utilize like what works the best and what uh which agents can can check the other
+ agents the best so it's it's been yeah going in circles and at some point i had to like just stop
+ and do everything manually like check because uh because of all the creeping like global scope in
+ modules in javascript modules and all um like the hidden dependencies that started complicating the
+ design and like all the race conditions where a lot of things are loading or initializing and
+ and you you meanwhile you load some card and whenever some race condition like that is found
+ usually the quickest and worst probably possible fix is applied by agents so uh yeah these things
+ these things take some manual work still but it seems that even the size of the project is still
+ relatively small like in i think the browser loads under 100 kilobytes of code like with
+ resources with everything with roms actually okay which is not probably even google page now
+ did you it sounds like you might have sort of built up a library a reference library for your
+ ai agents to use but i have some some pair projects usually agents files that i i take
+ from other projects and just like initialize project with code style from this one with
+ with the requirements for this from this project and so on and combine them i don't publish those
+ because they they reference like things that are not public but yeah oh but i meant on the on the
+ 2068 side because uh how did you get it to how did you get the agents to understand you know the
+ weird vagaries of the 2068 yeah that was that was actually tricky because they were still keeping
+ defaulting for the spectrum like in in many many ways and i just had to had to like point this is
+ the most probably false like what you what you're just proposing and doing everything not just
+ asking to do something about doing everything in plan mode and actually checking that they are not
+ diverging from from like citing references from zx spectrum hardware and so on and and really
+ keeping it and i think there are some really good parsable technical manuals in in pdf which
+ which agents can read pretty well and for example uh doing like really relatively accurate colors for
+ for timex was was probably the hardest part to make agents do right because they are like oh
+ you have dark like bright black but but timex has only black right and i'm like
+ okay look at the technical manual at the page right and it actually in the end it agreed that
+ that like oh okay based on this uh you are right that in the circuit it actually uh connected this
+ resistor and increased the brightness so yeah i will change the colors and yeah so it's sometimes
+ it's uh tricky to to but it's it's mostly like checking and uh repeating and and giving more
+ pointers if they uh because us uh who said that because a lot of people compare agents to like
+ junior developers or interns or i think that's that's completely wrong uh because now the agents
+ can do way more than any intern ever can however as i think dan north was i heard it from from him
+ the first that it's more like contractors the you when you when you use agents it's like asking for
+ a contractor extremely capable and completely doesn't care about the project right like hands
+ over working thing and when you ask again you get a different contractor right so yeah i think that
+ that's probably the most uh and yeah the result looks like that right if you if you ask to do
+ something it does something if you if you really insist that it's wrong it just over does something
+ and then like in in the in the direction too much right it just okay i will i will show you
+ what you want really if i put it in the extreme right um hello hello joseph hi this is christavo
+ i'm present i work in the team that created ts pico my responsibility was the development
+ the rom the operating system with the tpi command a long time ago and in this time
+ Congratulations for your emulator to the new project. Related to this, I have a quick question.
+ Because 10 years ago, approximately, I write a debugger, an emulator for the Timex Sinclair
+ from the SCLD and all the machine memory mapper and also the bank system. Okay. It's completely
+ including the FDD3 in software. But I remember I created a program multi-thread right in C,
+ low level in Windows. And one of the main topic that I try to solve with more and more time is
+ related to the refresh rate of the screen. I don't know how you could support this on the browser
+ because if I use approximately 10 threads for different process, interrupt, CPU, screen refresh,
+ keyboard or whatever how you can do this on on a browser normally the browser is more slower than
+ the the real program running in on the cpu i don't know your experience i never programmed browser
+ yeah it's it's a uh it's kind of uh the the machines that we have even in browser it's running
+ like uh many more orders of magnitude faster than the hardware so so it's just about about like
+ having good um good reference for uh how basically you time it with this with the browser
+ refresh because there's there's like animation loop in browser that uh that give you call every
+ 60th of a second every yeah basically 60 hertz which which luckily corresponds to the ntsc so
+ so it's not fighting like the 50 hertz like zx spectrum emulators and so on and then there is
+ like independent uh basically running of the instructions with like super speed right and
+ you you basically just run something to render and the rest you you can you can basically just take
+ take a break right that is actually used for like store bloating with emulating hardware
+ tape and so on nice so yeah so so in browser you basically just wait for the refresh when
+ the browser will is about to paint something you run one frame like five 58 000 t cycles plus
+ right and and actually it's more complicated than that because you need to if as this emulator is
+ if you want to be clock exact on changing colors and uh and sound and so on you actually need to
+ remember exactly the clock cycle when when the things were for example written into ay or
+ uli auli was changed to produce the sound impulse right or the border color was changed or when when
+ when the beam the original beam right was uh tracing the screen when you change the attribute
+ it actually exactly at that that moment behaves as as a real hardware but you don't need to do it in
+ in exactly real time as as the emulation goes you just do it super fast for that frame and then you
+ can wait and uh yeah the turbo loading as i mentioned is is exactly this you it detects like
+ that like the pattern that okay the the program is running load routine it's like pulling uli in
+ ula in some some like a periodic rate that that is not like pulling keyboard even though it's the
+ same board and it actually starts the tape which is like basically starting producing pulses from
+ these attacks or tap tape file and uh exactly with the clock cycles it it puts on that ula port
+ the ones or zeros from the tape and and because it can do it so fast it can actually just do it
+ in sync and do 100 frame actually currently it's running 100 frames per one frame yeah and renders
+ just the last frame so so it's 100 times faster if you do turbo load and it's it's not like
+ hacking rom or anything it's it really emulates the hardware uh ula read so yes in the real
+ machine you have a limited speed if you use the port the keyboard port to sample it's impossible
+ to use at the full speed of the CPU.
+ Yeah, we have a limit for the ULA.
+ Yeah.
+ Yeah, there are a lot of hardware limits
+ that we are free from, right?
+ Because we can completely adjust how fast something runs.
+ And the language in the browser use any special HTML?
+ No, use Java or--
+ So it uses normal JavaScript, like whatever.
+ but the apis are actually using everything like for special api for uh for rendering it's actually
+ using web geo too for uh even applying the filters if you see the crt filter it's actually rendering
+ like not square dots but uh but it it does like rounded dots so every every pixel is a rounded
+ dot and they blend together so it kind of emulates a crt but really good crt right
+ and it it emulates like sinusoid bumps for for scan lines uh well actually that's um that's done
+ by the blending dots that that are limited in their reach and blend together um then also because
+ if you have really good resolution monitor with sub pixel resolution it it uses that as well for
+ for uh for the scan lines and so on so it it doesn't look like non-integer scaling
+ um the with the crt disabled it actually does integer scaling only so it does one pixel two
+ pixels for uh three pixels four pixels and so on only so it it uh scales in jumps uh to to not have
+ like distorted graphics um the so so it uses like the basically gpu right api for rendering for
+ sound it uses another api which is actually using one special thread on background that just just
+ runs and mixes the sound from ula and from ay emulated clock accurately right it it just mixes
+ those channels together and separates if you enable stereo and feeds it to to the south system on the
+ system in the that browser is using um there is like file api that for loading from local
+ and there are a lot of like these these like browser apis that you need in order to do something
+ like this right like gaming style uh programming with sound and graphics and and and still be very
+ efficient because just rendering all the pixels if you do it for example using like 2d canvas
+ without acceleration and so on would be probably prohibitively expensive to to reach like the
+ turbo load speeds and so on am i am i correct that ordinarily it would repaint the entire line for
+ each cursor advance that's what definitely spectrum did because the longer line the the slower it was
+ it was jumping between the keywords and characters yeah yeah okay okay i'm trying to get to the point
+ where this this line needs a cursor i did i didn't remember this program has not a cursor a semicolon
+ that this program is uh ridiculously packed into one uh line well that that's the optimization you
+ were talking about right because if there is a lot of commands on one line the go to and goes to
+ statement can skip the entire line because the beginning of the line has length so so if you
+ have like a huge line it it advances by skipping it over and reads whether it's the label or the
+ line it it's jumping to instead of going through and jumping small lines and linear search yeah
+ all right i'm going to stop sharing my editing of this screen
+ The reason I was running this is because I like this demo.
+ It shows--
+ It exists a poke in the ROM.
+ You can solve this issue.
+ I don't remember, because one part is the delay for 20,000
+ loops for-- I don't remember.
+ It's in the low part.
+ Oh, you're talking about the cursor movement?
+ Yes, yes.
+ Yeah, yeah.
+ And also the delete.
+ You press delete, you go to delete, not delete, delete, not delete.
+ This problem happened with the extra delay added in the Timex.
+ If you delete this loop, it works fine.
+ So, Joseph, part of the reason I asked about teaching your agents about the 2068
+ is because i um put together a folder on my computer of all these things like the um the
+ two rom disassemblies um the technical manual all sorts of other stuff and then um i think john um
+ said something a meeting or two back and i shared the link to that i put it up on on github
+ um i'm gonna drop that link in the chat um so this is useful you know because everything's
+ almost everything in there is in markdown there's a couple original pdfs but um it's useful for
+ you know when you're arguing with claude or codex or grok about how you know how the 2068 goes
+ yeah definitely uh the yeah the the things that i had to basically uh
+ check that that it it doesn't lie about and it doesn't just take it from some some other emulator
+ open source right yeah which yeah yeah it it would be it would be good but one of my actually
+ goals was that instead of having specific specification that is kind of stated not
+ verifiable i would have in the end a pretty good run runnable specification which is the emulator
+ itself right and if if there is like any issue and so on it can be fixed and it can be then checked
+ against the running instance and if if the like license is permissible and so on for people to
+ use it may be actually easier for agents to to take the the code instead of trying to decipher
+ the diagrams and and the notes in in the pdfs last question your emulator support 64k of ram in on doc
+ it it does yeah you can you can see that i tried all the doc files that were published recently
+ like the animations and like the boeing ball and so on and the berserk and i think the animation was
+ at least 64k that that's working well berserk i think is also bigger but i don't see 64k of ram
+ right it has both emulating rom and ram it can do okay yeah i will use this if supported to test my
+ cpm version for 2068 it would be interesting because if it if you find bug i can i can address
+ it i i don't know how to run run your things so i could not test everything yeah okay now many
+ Animulators on the web does not support 64K of RAM on dock.
+ Yeah, this has RAM or RAM as a flag in the cartridge.
+ Okay, great.
+ That is a feature that I need.
+ Yeah, you can try it.
+ Let me know, if anything.
+ Okay, thank you.
+ That's pretty fascinating.
+ That's pretty cool.
+ Speaking of 64K animation cartridges, John.
+ Hi, guys.
+ You also have been a little busy?
+ A little bit.
+ A little bit.
+ Catching up on a few things.
+ Yeah.
+ So talk to us about those.
+ So, yeah.
+ So I guess the first one that came out in this cycle
+ is the Berserk cartridge, as Joseph mentioned.
+ And by the way, just props to both Charlie and Joseph
+ for their awesome projects.
+ They're really useful.
+ I have TS Run embedded in a couple of places now.
+ So fabulous.
+ So, yeah.
+ So, again, I kind of became convinced
+ that Berserk would be a good candidate
+ it for just a direct conversion since the original arcade game was v80 based and uh of course then
+ there was the challenge of the the speech side of things yeah and so i uh kind of proceeded with uh
+ you know experimenting with that starting really from just kind of analyzing uh sad painter's
+ original code, which turned out to be a one-bit implementation, and then making my way through
+ doing some implementations of the AY four-bit DAC implementations and, you know, starting
+ to make those into something and, you know, kind of quickly discovering just all the challenges
+ and making that happen with trying to keep timing at 5 kilohertz,
+ which was a challenge, trying to do all the game mechanics
+ while that was going on between sample slices and so on.
+ And I was making some progress and then started to explore a little bit,
+ starting from some of the ideas with the audio to AY project,
+ which were designed to take, you know,
+ WAV files and convert them into AY samples and so on.
+ And didn't work out real well for speech.
+ And so that, you know, led to this other project,
+ which, you know, I implemented for the Berserk game,
+ which was essentially to convert AY into a series of, you know, combination of samples,
+ which basically fit the harmonics of the square waves of the AY generator to the original audio
+ and did a, you know, a halfway decent, let's say, job at reproducing that on the AY chip.
+ And so finally got to a point where that was usable and then could play the AY data at essentially 60 hertz playback of those AY parameters and then have enough time for all the game mechanics and so on in between.
+ And so that became a much easier job to get all that converted.
+ And so that was mostly Codex doing that arcade conversion.
+ Of course, there are some pieces of hardware that were more challenging.
+ And in fact, that port is still not 100% complete, but it's at least playable now.
+ So the original arcade hardware had hardware collision detection.
+ so that's something that's not not in the original code and uh and of course hardware
+ speech generation and so those kind of pieces are are kind of independently implemented and then
+ the everything runs on the extended color mode so that hardware is a little bit different as well
+ so but uh that you know and and ended up going through a couple different cycles and finally
+ Finally ended up having it regenerate the screen refreshes using exclusive or to update the player and robots so that you wouldn't get this kind of constant flickering, which was caused by it just constantly redrawing each redrawing and erasing each object.
+ And so once it went to exclusive or redraw where it's basically just changing the pixels that need to change for the next frame, then that kind of cleared up all of that, all of those artifacts.
+ So it eventually got to something that was pretty playable, and the sound effects were reproducing pretty well, and so it seemed like a good time to make a release of that in its current form, since it was reasonably playable.
+ As Adam pointed out, still a few things missing from it, but at least a good first pass.
+ Yeah, right.
+ That makes sense.
+ um yeah and so you get to you know all charlie joseph and and john you all get to a really good
+ point about um you know we have these these amazing tools that can you know help us get stuff
+ done do things that you know we would have been really difficult to do or taken a long time uh in
+ the past and might have you know um might have been too daunting for some of us um you know as
+ you were talking about the sample rate uh issue with ay and harmonics and stuff i was thinking
+ about how the ay's volume um bits uh that the the response is um is not linear it's it's
+ logarithmic so um you know that kind of affects uh what you can do you know with it and you know
+ that would affect the harmonics and you know you could you could sit there and work it out
+ on the computer you know just sort of by trial and error you could you could you know figure out
+ that that um that there was probably some sort of math going on you know and work out the harmonics
+ you know on paper or i guess in a spreadsheet or whatever but uh you know it would take weeks i
+ feel like you know back in back in the olden times as it were yeah yeah clearly we're doing
+ things now that we would not be doing to this level so but that's you know that's that's great
+ kind of lets us expand what's possible extender reach and then we can bring it back to that bring
+ back to the physical hardware i mean you know you're working on that that little um you know
+ cartridge to use the pico rom which is yes you know it's that's a fantastic mechanism because
+ it's got that usb port you know right on the rom chip uh you can you know develop on your pc and
+ have it plugged in i keep looking off to my left because that's where my 2068 is um uh you know
+ you can plug it into your into your you know uh into that that um that usb port uh while it's
+ sitting in your in your 2068 and download shit live and then you know right have a go which is
+ just uh you know yeah i iterate right the speed and the ease of the iteration i think back to um
+ It was a guy, Stan Lemke, who did a bunch of really, really cool shit that, you know, when I started doing the archiving, it would not have occurred to me.
+ So anyway, Stan wrote a series of programs called Pixel Print.
+ And it was like from Pixel Print Plus to Pro to something else, Publisher maybe.
+ and the you know sort of in the middle point it became a desktop publishing program and supported
+ a bunch of fonts and uh headline stuff you know banners whatever uh you could do sophisticated
+ layouts with this pixel print program um and uh you know that in and of itself that he was able to
+ to do this was pretty amazing he used uh he used that novel soft time machine basic compiler to
+ you know compile his basic code and make it run faster the thing i mean a that's mind-blowing
+ right that you would you know do this and you would do it right on the 2068 you know he had
+ to type all this stuff in right um i found out you know as i'm scanning newsletters like i came
+ i came across one that was sort of late uh you know in his development cycle like i think he'd
+ already gotten up to the to the near final version um which might have been called pixel print
+ publisher or something um and it was at that point that he bought a disk system i was like
+ what you did all of this work on tape for years and you are now you know just now whatever whatever
+ year that was 89 90 or something like that just now buying a disc system i was like oh the the
+ the hardships that we that we endured back then or or you know the luxury that we have now
+ you know i think about what you do john i think about what joseph's doing
+ charlie what you're doing what you know what everybody who's you know uh doing stuff and
+ the speed and the ease of because i mean you know to write anything in machine language
+ for the 2068 means uh many moments of mystery when you go to run it and it doesn't and you
+ have no clue why because there's no there's no monitor there's no boot you know romlo you know
+ there's nothing you know and so you then have to go back and look at your machine code and you know
+ by hand and try to step through it and you know all of that is bypassed
+ maybe i would i would probably say that it's not that uh it now can program because we could
+ program like but that it actually enables for example me to actually finish something right
+ because i i like to program something and then i get distracted and start like oh in order to
+ to finish this i i should probably do something else first right and and um i i think that it's
+ probably like what what you said maybe a bit about uh oh how would i do the harmonics and so on and
+ i don't think it's as extreme as doing like a discrete fourier transform on a paper right
+ but but you would probably like say oh now i need to do a program to to actually do a four-year
+ transform for all these things and how to combine different waveforms that i've available and then
+ like oh and and i i see that john probably uh got into that route that he actually created a whole
+ set of audio utils right but if you would do yes if you would do it by hand it's like it would take
+ a lot of time and by the time you are and you are finished you probably would not have energy to
+ continue it berserk right yes exactly and that this is probably that you can you can do throw
+ away code that that actually solves your problem before that you could do it as well and but it
+ would probably lead to, to you actually to get your interest somewhere else.
+ Right.
+ So this is that it's not, uh, probably that you are carrying.
+ Yeah, exactly.
+ I was, I was going to say a couple of things.
+ So, so, uh, yeah, so I have, I have released that a Y to S or speech to
+ a Y as its own project now, which came from the preserve work.
+ And then there is actually an embedded demo using your TS run on that project page, which just kind of demonstrates all the different codecs with a few different samples that kind of lets you see the different qualities for each implementation and so on.
+ So that's all runnable from within the browser from the GitHub page for that project.
+ So it's and the other interesting thing that is buried in there, which is something that Codex came up with, is an original paper that talks about this harmonics plus noise speech implementation.
+ So it's basically a specific paper that was kind of made to order for this, you know, this project essentially from, you know, years and years ago, basically.
+ So which was just incredible that, you know, it came up with that and then just kind of implemented it from from that knowledge, essentially.
+ So something that would have would have taken forever to find and do and figure out with all these tools.
+ Right. Right.
+ okay can i maybe just ask a bit about this um because the i think that you are doing all per
+ channel right john you just basically like take one channel and do all the analysis and playback
+ on that one channel is it right so no so there you can actually select one two or three channels
+ and so it will do its best combination and and actually if you if you take a look at that demo
+ you'll see it actually has the one, two, and three channel implementations.
+ And you'll see the one channel, you essentially just get tones.
+ And then, you know, once you add, I think it's probably a couple of sets of tones from two channels
+ and then the noise source from the third channel.
+ And by that point, you're getting a more, at least a more reasonable representation of the original audio.
+ It's still, of course, not perfect.
+ i mean we're still dealing with compromises here but uh yeah my point was comparisons yes sorry
+ digitized yeah yeah right yeah my point was that uh that ts 2068 has actually all the channels
+ mixed together right so you can kind of use them as uh like all the waveforms and so on you basically
+ add them and and it it creates completely uh different uh sound when it's mixed than is
+ possible on per channel one one thing that uh that the emulator has it has the stereo button
+ and you should probably keep it off when you're using these tricks because i was doing for example
+ the sampled if you remember that the the tyrol corp sample that adam sent that one was actually
+ experimented done that that instead of the the logarithmic scale of the volume changing because
+ that's it's it's very convenient for making sure volume is like scaled properly to human ears right
+ but if you use it as a waveform it's an asymmetric right the on one one half you have
+ a jump of like two level states and on the bottom half you have like the remaining 14 right and and
+ so it's it's really bad um in in reproducing sample music for that reason or in full range
+ you can use maybe smaller range and so on but what i did was combining those into four sample
+ in linear so you basically say like what combinations of abc channels produce like linear
+ the closest to the linear scale between zero and and 15 and in that case i i did very low
+ frequency because the sample was long and memory is short right and so on and i didn't know
+ compression but i think that maybe for for those short samples i would like to see the comparison
+ actually if if you employ if you intended to do anything like that because i think that it has
+ more potential for for just one sample playback to have this linear scale or linearized by by
+ combining channels then uh then trying to fit it on the logarithmic scale um in the in the volume
+ envelope right yeah so so if you consider something like that yeah sure yeah the the
+ tools make it very easy. You know, with the command line, you can generate a test cartridge
+ using this, what is called the TS-2068 Audio Lab program. And so it'll combine all those
+ samples into an executable with all the different codec options, essentially, so you can kind
+ of step through and see what they are. The Speech2AY also, of course, uses this, uses
+ essentially look up table to do that logarithmic scaling but yeah it would be interesting if you
+ have this this kind of linear mode uh to you know write some code that exploits that i suppose
+ cool that yeah that's cool that's all cool um i want to show up go ahead i was going to mention
+ so you were talking about us using like modern computers to do stuff on the older on these
+ systems and i was just thinking like you know when nine tiles was developing the roms at the time
+ they weren't developing them on the hardware the hardware didn't exist yet so they were using pdp
+ 11s yeah doing all their development on a pdp 11 using a cross compiler and then that's how they're
+ actually getting the rom created so they were doing you know at the time would have been a
+ similar idea they're using something much more advanced than what they were aiming for but they
+ were using that to get to where they were going and and the guys same thing with bill gates on uh
+ on the um uh basic yeah his the original basic for the altair it was it was developed on an
+ simulator running on a i think it was a pdp actually so and um the the guys at uh at timex
+ had a um they had two machines in particular uh they had a vax that they could um write code on
+ and you know cross compile shit um and then they also had one of those uh zilog uh development
+ systems that
+ they would work on.
+ And the
+ Z8000?
+ No, no.
+ MDS
+ box. I don't remember the exact part
+ number, but it's a big blue
+ thing.
+ I think I have one of those.
+ About yay big.
+ Takes eight inch discs.
+ That's what they used.
+ And then there's a sort of
+ funny story we had will column on quite a while back and will um will wrote some code that is in
+ the 2068 rom but what he's um did more work on was the 1500 rom he's the person responsible for
+ the changes to support the cartridge and that sort of jazz um so when they got the uh the mds
+ system, you know, and they're setting it up and
+ I guess he was maybe the youngest
+ and most limber, so they made him crawl under the desk and do the
+ extension cord plugging in, right? So he gets down on there
+ and he's plugging the shit in and they go to turn it on and it doesn't
+ turn on. And so they send him back down under the desk and it turns out
+ he had plugged the extension cord into itself, which of course
+ prevents it from turning on um but yeah yeah they had you know like like you guys were saying you
+ know uh of course i did not you know recall having access to a vax system when i was you know
+ you didn't have a vax next to your uh you know i i i had in my office at one point a pdp 1173 that
+ you know had been this is when i worked at a college and like it had been some machine that
+ got abandoned and so i was like i'll turn this on one day i never turned it on of course
+ um hey jeff did you end up going to vcf southeast i did i did how'd that go
+ it went it it was uh let's see i'm gonna show you a picture okay i did have to i did turn on
+ screen sharing oh yeah i'm i'm locked out oh you should be able to i thought i turned it on
+ uh oh wait a minute why did it okay try now
+ oh no it is it is set for all participants okay i'm getting a nothing but an exclamation point
+ maybe i have a uh well i'm gonna say that that's uh that's definitely a case of pepsack
+ pepsack the problem exists between the chair and the keyboard oh yeah it's probably a mac
+ permissions thing or something um let's see let me if i mail it to you you can share it right
+ Because it's
+ 2026, right?
+ Yeah. Just make sure you use the right amount of postage.
+ Right. If it were 1996, you'd put it on a floppy
+ and mail him the floppy, and we wouldn't be doing it until next
+ meeting. Which email? David, which email? Send it to
+ factus10 at gmail.com.
+ That'll get here the quickest, probably.
+ Oh, my Lord.
+ So, um...
+ All right, there it is.
+ So, yes, I went, and the picture will be shown momentarily.
+ Okay.
+ It was a pretty good show.
+ The venue changed, and we were not in one of the hotel ballroom things.
+ we were in the uh larger convention center very much like midwest will be so we had a much bigger
+ space we have a pretty good turnout okay lots of lots of visitors uh the booth was great you'll see
+ the conspicuous thing missing i'm gonna i'm gonna share the thing um and i'm gonna well you go ahead
+ tell us what we're yeah is this thing enough yep well so um mine is everything the chrome emco
+ underneath the uh 50th anniversary zilog poster um is 50th birthday i should say or anniversary
+ uh that's where my that was the next guy over's booth but the rest of it there is mine and you've
+ got everything from that's the from right to left that's the mtx 512 then you've got the ql then
+ you've got the poser uh spectrum it's got a harlequin board in it oh okay the key keyboard
+ then the 2068 and then next to it was the the zx81 with the memo tech keyboard and hiding
+ underneath there wearing black this this time is the modem oh yeah we had telephone service
+ and i with the original uh modem software i was able to get mostly online there's a lot of issues
+ with uppercase lowercase kind of stuff like that my terminal program which was full ascii and 52
+ by 24 characters almost worked uh there's a there's a weird thing with 300 baud modems and
+ modern modems and uh modern modems puts out a little blip that says i'm digital you can talk
+ to me digitally and it leaks through the 300 baud carrier detect filter and so you get a little
+ glitch that looks like a carrier detect but it's not a carrier detect okay and if you connect based
+ on that then it goes all bonkers and so i was never so i learned that after the show so had
+ limited success but i did get uh it was online i was running uh there's a the guy that was hosting
+ it had a bitewater basic server so i was running bitewater on the zx81 which is pretty cool um and
+ then on the upper shelf is was the static stuff that's the zx80 some boxes yeah um the 1500 and
+ the two printers and so forth and the ql stuff so yeah it was pretty cool it's pretty cool the uh
+ the thing that's missing is the the large purple thing in front of it should have been covered up
+ by your banner yeah which is the one thing that i left in my apartment i had every other screw and
+ wire and thing that because i was like if i used it i put it in a box and brought it with
+ so everything was great and then i went to go because i bought even and i'll bring these to
+ chicago but i bought these uh cool little table hanger upper things and put holes in them so that
+ we can hold the uh the um banner on the table okay cool and those didn't i'm going to put the
+ banner and there was no banner so um so that sucked but i i want to have a moment of jealousy
+ here um tell me about your your memotech uh the 512 yeah that uh the picture on the top right if
+ you're not familiar with this machine so it's metal of course memotech was a big um peripheral
+ maker uh you can see the ram pack there on the just to the left of the 1500 that's from memotech
+ Yep, yep, they're right there.
+ They were big on the keyboard.
+ Yep.
+ But eventually they made it like, hey, we can just make the whole computer.
+ So they made the 512, and it made an appearance.
+ And the picture on the top right on the top shelf is weird science.
+ That's right.
+ Behind Kelly LeBrock is Anthony Michael Hall, and I forgot the other guy's name.
+ Elon Mitchell Smith.
+ Oh, well, there you go.
+ I'll tell you how I know that.
+ But go ahead.
+ They're feeding in the data to make the perfect woman or whatever.
+ Anyway, it's a 512.
+ They had the floppy disk expansion unit on it.
+ I do not have that.
+ And, in fact, I don't have – I've done the least amount of work to that machine.
+ You can see the weird power supply that I've built.
+ Is that the brick in the back?
+ Yeah, it's like two transformers, one in series with another.
+ and i i have to load uh right in front of that is a little audio amplifier that connects between my
+ iphone and the earphone jack because i actually load off of tape okay um so fighter was actually
+ loaded off of tape um with the whole three minute four or five minute loading cycle kind of thing
+ but yeah it's a weird it's a weird machine uh the two buttons to the left and right of the space bar
+ you want to avoid carefully
+ because if you hit them both at the same time,
+ it's a reset.
+ Oh, okay.
+ One of the guys in my user group,
+ in the Timex Sinclair user group,
+ Atsu, back in the day,
+ had a memotech
+ and he would bring it to the meetings
+ and we kind of goofed around with it here and there.
+ So we actually, back in the day,
+ also had a memo tech in our atomic sinclair uh meetings there were there were a few people who
+ bought them you know uh like like your your person mostly yeah i think they i think they had a version
+ of it that made like a video wall or something oh i don't know sure like several of them chained
+ together each one with a screen or something like that wow that's cool yeah so it was it was a good
+ show it was uh of course right in the middle building the house in fact i'm like a week away
+ from the house being finished so it was uh it was i couldn't believe that i was doing that at the
+ time that i was doing it like everything and going on at once but but it was fun it's always fun i
+ love i love the show i'm looking forward to this weekend as well yeah um so yeah so um
+ jeff you'll be there joe's going to be there mogli is going to be there of course
+ yeah i'm in a hotel in lafayette at the moment on my way there oh okay in chicago tomorrow
+ okay yeah yeah you are part of the the chaos yes i'm gonna bring my uh i'll bring my um
+ oh what is this where's it it was on the three pile it used to be at the last uh atlanta code
+ meeting uh used to be selling zip up play pens with that were machine washable or something but
+ now through a little bit of reprogramming you get to see claire was in the computer oh my god
+ though he wasn't actually bothered about computers but the zx80 had been a modest success
+ in brewing public a hot wired uh youtube video that's amazing anyway so i'm gonna do uh water
+ slide decals for the for those those are placeholders but so i was thinking about
+ throwing that in the suitcase as well yeah that's awesome and it's pretty awesome i was gonna bring
+ a zx81 if there's i don't know what i didn't coordinate very well at all with anybody for
+ table space or anything interest suggested series we have uh 24 feet of space so i think we have
+ we have enough for uh for folks uh joe's bringing a raft of stuff um all sorts of craziness
+ um i'm trying to oh and carl is going to be there um
+ hey john are you gonna come i i live you're in town you better be there you better be there
+ it's like in your backyard right nice it might be 20 miles away i don't know
+ okay okay and that can be an hour and a half by chicago right that's true
+ yeah those of you flying in you know enjoy it
+ thanks well i i have to figure out a route around the deaf that is the 90 going through
+ chicago well so 294 um if you're coming from parts south and or east yeah um 294 is basically
+ will take you up through that area or to that area on a diagonal they are still
+ constructing slash deconstructing parts of it but that's gotten a lot better like most of it is done
+ most of it is okay at this point and there's just some bits towards the northern end
+ um where it's a little bit iffy if you decide you really want to go around everything
+ um then you'll want to have your easy pass and you can take 80 west to 355 north and basically
+ 355 north outside of rush hour is usually very clean and very easy
+ and we'll take you all the way up there and then you kind of cut back uh
+ i think i don't even remember if you need to get on 90 at that point
+ because it's very
+ close to where 355
+ slash
+ 290 intersects
+ 355 becomes
+ 290 at a certain point
+ and 290 is the thing that goes up and
+ crosses 90 and the Renaissance
+ is like very close to that if I
+ remember
+ and you can stop
+ at Ikea if you go up 355
+ by the mall there
+ if you really need Swedish
+ meatballs yes that is
+ for a dollar why not i mean uh-huh they have good swedish meatballs i'm i am honestly saying
+ that that is a possible and they are to be like five dollars or two dollars
+ that chocolate is pretty good yes yes right and you know in case we need a bookshelf to display
+ stuff with, you know,
+ that can be assembled on the spot
+ with one
+ hex wrench.
+ And you'll
+ only have three screws left over.
+ That's right.
+ Hopefully they're not structural.
+ They're all for the wall-mounting safety kit, the no-tip kit.
+ That shit.
+ Let it fall over.
+ Let it fall over.
+ Yeah, so we should have a good time
+ this weekend.
+ And obviously, I'll be bringing all sorts of junk.
+ I'm not going to give away Joe's surprise, but he made a nifty little thing that I think y'all will enjoy seeing.
+ And then Joe has also restored some of the stuff.
+ John sent me a bunch of stuff from Bob Swoger's estate.
+ And one of those things that one of the things that that John sent was this custom ZX81 that someone made.
+ They took the they took the motherboard out and made a keyboard case out of three eighths inch plexiglass and these ridiculous push button switchers that you should be able to get at Radio Shack.
+ that, you know, they're fine
+ if you just need to push it once in a while.
+ If you're going to be using it for a keyboard,
+ you have to be insane.
+ That's what this person uses.
+ I know those buttons.
+ I know those buttons.
+ Right, they're utterly terrible.
+ Little red and black ones, right?
+ Yeah, yeah, yeah.
+ Yeah, so, and what's fascinating about,
+ among the things fascinating about this keyboard
+ is that there's only three rows of keys
+ and there's a little toggle switch over on the right
+ to switch between the top row of letters
+ and the row of numbers you know not on like an asr yeah yeah shift switch a numeric shift switch
+ uh it's got these two grab handles on it you know from like a rack mount thing this is just the most
+ bizarre piece of equipment and thank you joe for for fixing it up and bringing it to show because
+ it is it is hilarious but also to me it's like um you know it is the the the nae plus ultra of
+ people taking this you know this little tiny thing and customizing it to to what they want
+ right i mean whoever built this thing also put in a um a signal level monitor using this uh this
+ chip used like again radio shack all the parts came from radio shack um it was it's a little uh
+ vu meter chip and then there's a little uh like eight bar led you know the solid bar oh yeah the
+ bar graph bar graph module yes with the with the driver right because you had to have blinking
+ lights in the 80s exactly exactly so you know fantastic um i mean you know most people would
+ put or put a useful keyboard on theirs but you know more power to whoever built this thing
+ and then there's this handwritten sort of legend that goes on it as well it's
+ it is a thing of beauty or or something um so yeah um
+ all right i've hit upon all the things except hey paul you there
+ i don't know paul let me see if i can see paul yeah oh there you are okay um so paul for those
+ of you who don't know and that might not be you know people in here but people on on the youtubers
+ um paul a very long time ago uh paul was a couple of things paul was the mad programmer
+ um i have discovered this through archiving software that paul was the mad programmer
+ um paul also with uh frank davis had a company called mechanical affinity and you could you
+ know order all manner of things um paul you were also at one point the snug librarian were you also
+ the ql librarian too i can't remember yeah quanta sub librarian for the u.s yeah right so paul you
+ did a few things um and you sent me an email this past week maybe a week and a half ago uh that frank
+ davis had passed away in july i think it was july
+ so um not everybody is as well read as i am so talk to us a little bit about frank mechanical
+ affinity the um were you involved when he and carol were publishing update too yes some okay
+ i believe i had some submissions in that so so how is it for instance how is the you and paul
+ matt frank matt rather how did you and frank meet uh at the 86 cincinnati fest that frank put
+ together yeah and and shortly after that he decided we needed a local user group
+ So I joined that
+ The Indiana Sinclair
+ Indiana Sinclair Users Group
+ Okay
+ And we
+ Got that off and running
+ Had a decent membership
+ And
+ He started publishing a little newsletter
+ So there were a few things I had in that
+ How is it that you guys
+ Decided to go into business
+ What was the
+ What prompted you to do that?
+ I think it was when Tom Bent reached out.
+ No, we were doing that before Tom Bent reached out.
+ Oh, a small part of my motivation
+ is we had a vaporware vendor just outside of Indianapolis.
+ And I was disappointed to discover that
+ Even though they advertised, they didn't do anything.
+ What was it that they were advertising?
+ Do you remember?
+ Pardon?
+ Do you remember what they were advertising?
+ Timex software.
+ Okay.
+ Okay.
+ So for like the 1000 or the 2068 or whatever?
+ That was back in the 1000 days.
+ Okay.
+ Okay.
+ And they advertised in print.
+ But when you went to get in touch with them, it turned out that nobody was home.
+ Oh.
+ okay so what was the name of that company uh that was a long time ago and i don't remember
+ i was so disappointed i checked all the advertising too
+ okay but it was it was near you somewhere in indiana
+ yeah it was just north of uh indianapolis okay the suburb okay all right um so
+ And I told Frank that my previous extracurricular activities was putting
+ things together.
+ Assembling things.
+ So inside the day, we're going to do, you know, 87.
+ So I said, look, I know how to do all that stuff.
+ I'll help.
+ So you were the soldering guy?
+ Pardon?
+ You were the soldering guy, the guy who soldered things?
+ Yeah, well, I did that, too.
+ Okay.
+ Okay.
+ But, you know, it really got kicked off when Tom Bent decided to sell out.
+ Okay.
+ And he reached out and offered it to Frank and I.
+ And when you say it, what was it that Tom was offering?
+ Mostly QL.
+ Oh, Tom was selling a lot of QLs or something?
+ He had a good inventory.
+ Okay.
+ Okay.
+ We even received some of the QLs in their original shipping boxes of 20.
+ Wow.
+ Wow.
+ Okay.
+ So the boxing that the QLs were sold in was separate.
+ Interesting.
+ Interesting.
+ Okay.
+ So when Samsung sold the computer parts, they were 20 in a box with styrofoam positioners.
+ Okay.
+ But we got everything lock, stock, and barrel because Tom, I don't know if he lost his job with ComSat or what.
+ We didn't ask.
+ You just bought his inventory.
+ Yeah.
+ Interesting.
+ We just bought his inventory.
+ And then a little later on, there was a company in Maryland, well, Rhode Island, actually, that liquidated their old computer system.
+ And offered us all the QLs that they were using.
+ And who was that?
+ Was that English Micro?
+ No, a place called Maryland Wirebelts.
+ They were using them in an industrial operation.
+ Oh, my God.
+ Okay.
+ How bizarre.
+ So Frank and I took my minivan, and we drove to Rhode Island
+ and waited in the morning until they opened up and then loaded up the van
+ and paid them what they accepted for the stuff,
+ and hi-ho, back home we went.
+ How did you even find out about that?
+ Did they reach out to you?
+ Oh, CompuServe, of course.
+ Right.
+ That was the big way back then.
+ Yeah, yeah, yeah, for sure.
+ I do remember that, yeah.
+ I mean, it wasn't cheap, but, you know, whatever.
+ My mom didn't like me running up the CompuServe bill.
+ well that's true i uh i had the flat rate plan i think okay and so how long were you and frank um
+ you know doing business as mechanical affinity uh 91 or 92 i believe wow okay and uh did did
+ just you know the orders fall off enough that it wasn't worth your time or it was it had fallen
+ off a lot and that's why frank branched out into the atari or the amiga rather okay and he was
+ doing the publications do you know the timex publications he was doing on desktop uh on the
+ ql oh wow okay very cool because we were offered a discount price at the uh 87 show from uh a1 or
+ plus okay they made us a sweetheart deal wow wow um and frank was also uh some kind of postal
+ worker according to the obituary yes he was post off he ran a route a rural route it was also an
+ inspector so a little busy i mean you know delivering a rural route that's that's going
+ to take up a little bit of time okay trained uh new carriers okay okay probably learned to drive a
+ left-hand drive car from the right seat like all the new old guys do that was part of it
+ you've never seen that david no sitting in the right hand seat they got the left hand on the
+ wheel and their left foot on the gas and the brake and they're putting mail out on the with
+ the right hand oh jesus that oh yeah i asked him if he was going to get to keep his jeep when he
+ retired oh man yeah he said no they wouldn't let him wow wow yeah well and and frank wasn't that
+ old when he passed away unfortunately that's too bad okay um well thank you paul uh carl i see you
+ just jumped on yeah i keep forgetting about these damn things and i'm like oh yeah i say
+ reminders carl yeah you do you do and i'm just busy doing other things and i just remembered
+ oh yeah the time experience today and it's still on so let me hop on um are you you're coming to
+ vcf right vcf yeah okay yeah and when do you when are you getting there do you know
+ i get in there i think around four o'clock on friday okay i don't like the same thing last time
+ so i'll get my car and you know the the convention place isn't too far from the airport so okay
+ and what are you going to bring um what do you want to show what are you going to show off this
+ year yeah i don't know i don't know if i'm going to bring too much i if i can get the thing you
+ know my my 1060 thing to work i'm working on that a little bit this week so i i don't expect to
+ really get that thing up and running too much but um you know my thing more this time is i kind of
+ wanted to you know enjoy the show more than be stuck at the table um so yeah i won't really i
+ don't really plan on bringing anything i know mogli i've got his 1500s so i'll bring those but
+ that's not to show off obviously but well you can show them off well yeah yeah i mean i mean you'll
+ have you'll have the uh you know stort might be interested because you know it has those uh those
+ cc whatever composite mod boards in there um i know there's been some question on you know whether
+ those worked in the 1500 uh and and they do yeah i've got a uh tv that's that's got composite
+ of inputs with me uh that i'm bringing that's kind of extra as a backup for if an apple monitor
+ doesn't work um so yeah i mean you know we we might actually be able to put the 1500 out and
+ yeah put a tv on it and uh have people play with it or something yeah that'd be good that'd be good
+ because my i don't i have a 1500 i don't know if it works i haven't even plugged it in yet
+ well the other thing mowgli too is you wanted me to make or bring the or you wanted to buy the
+ the power supplies for me too so i'll bring i'll bring the power supplies with me
+ okay you know just the modern switching power supply to i don't know if you had the power
+ supplies with these right you probably don't uh well the one the one does because it's the
+ suitcase one it oh okay had the whole complete suitcase thing um but uh and like i picked up a
+ couple of the power supplies you recommended for the 2068 to make sure that my 2068s actually run
+ uh reasonably well but i didn't pick up the 1500 power supplies at the time so it's just easiest
+ if i buy them from you if you're willing to bring them along yeah yeah i'll bring them along sure no
+ problem okay and i'll have extra power supplies too so i've got a few extra i'm bringing i don't
+ and i don't know who else bought uh that 1526 thing uh what's his name was made making i've
+ got one i'm bringing it don sent me one okay okay yeah yeah so actually let's bring mine let's hook
+ that up to your to your 1500 that'll be perfect right cool so um what else i don't know i think
+ store said he's going uh talk to him and i think he talked to you david yeah so i don't know he's
+ bringing anything but um uh and he's going to be bringing some open spans oh okay because he's
+ been building those and so right those to play with yeah yeah that'll be nice to see um i don't
+ know where we are with a case oh go ahead i was going to interject so the one thing i should
+ mention is if we want to do a dinner uh friday night's probably the only night i would be
+ available okay for some kind of a dinner the saturday thing the auction thing is going to go
+ forever oh well it's going to end at seven officially but then we have to hand out everything
+ and stuff and i'm involved in all that and so uh me getting out before like nine o'clock on
+ saturday is almost unlikely okay but friday night i have i would have flexibility and friday friday
+ is the traditional exhibitor dinner night anyway right it is i believe oh cool because friday
+ friday days is set up usually you're encouraged to set up all your stuff during the day on friday
+ Right. So you're not doing it on Saturday. The docs are only available on Friday. The docs will not be available Saturday or, you know, Sunday until end of show.
+ do y'all have and we can get david uh well we we can talk about it but and in email too but um
+ do y'all have any preferences or uh thoughts about where you'd like to go i like the i like
+ the idea of friday because like you said locally we can get in at a more reasonable hour because
+ we were i don't remember what time it was but it was it was late or it was late and we were
+ we were hodgepodged over a bunch of different tables too so yep yep and so and there'll be
+ fewer of us um but we still should uh try to figure something out and make a reservation
+ um do you have any any thoughts mogli let's see you come off you um so i don't have specific
+ thoughts i'm not that familiar with the schaumburg area since we just kind of
+ have started doing that the last couple of years okay um so but there's like a whole
+ ton of places around that area um and so i hear i hear ikea has really good swedish meatballs
+ i i am down with that if you want to do that i have not had swedish meatballs in a very long
+ time and last time i hear menus it is yeah last time i had to go to sweden to get them so
+ there's a there's a Weber uh Weber grill restaurant Weber whatever uh that's in Schaumburg
+ also it's really good but it's kind of expensive so Weber like the like the grill the grill people
+ okay those are actually they cook on Weber grills in the in the kitchen it's yeah they're they're
+ all over Chicago actually oh there's another one down in uh Lombard by the Yorktown mall
+ um and i that area i'm more familiar with but um that's quite a ways away from where we are
+ okay yeah there's got to be lots of stuff near that um whatever thing that because that's near
+ the what is it wood woodfield or something the mall field is the big mall yeah so that's a
+ multi-plot mall yeah there's got to be restaurants all over the place up there i just can't think of
+ anything off the top of my head yeah there's there's a um um what's the chinese place the
+ iron chinese place pf chang's pf chang's panda i've been to the pf chang's there in the mall a
+ couple of times um i think that's the only restaurant in the mall i've been to yeah but
+ the around the periphery of the mall there's yeah other places okay there's a ton of stuff there
+ okay i'll um i'll make a make up a list tomorrow and send it out to the email list everybody here
+ is on the email list i think i found out about this meeting okay right assuming that's where
+ you send your meeting invites that's how i found out about this meeting okay okay um
+ and i'll email each of you directly that i know is coming as well and we'll i'll just like put
+ together a little google thing with links off to the various restaurants that i find
+ um but yeah reasonable reasonable proximity and like i said too i'm gonna have my own car so you
+ know i can take a couple people okay i don't know who else is gonna bring a car or you know how
+ that's going to work out but i'm i'm renting a car myself as well i'm doing probably the exact
+ same probably going to be in line behind you because i land at four o'clock on friday also
+ yeah yeah let's be honest yeah okay and it looks like the weather is going to be good for this so
+ that's good look we might have a little rain on sunday i think but i mean the show will be over
+ by then anyway not like we had last time where i think saturday we had a big old rainstorm
+ oh yeah yeah it was a huge rainstorm that uh yeah that's saturday i remember
+ okay okay we'll get it nailed down and um in a day or two and i'll hopefully i'll only pick
+ places that accept reservations because uh just sort of off the top of my head i feel like there's
+ going to be at least 10 of us yeah and it's a probably on friday night it is a good idea
+ to have a reservation ahead of time yep it just will be yeah yeah and do we know who all's going
+ i mean 10 of us has not too many mogli you carl jeff stewart david green john are you going to
+ be down there on friday joe is joe is your son coming um probably not okay um i he may help me
+ set up but that'll probably be about it okay i could be there but i'm on a vegan diet oh dear
+ okay you're not the only one i i'm pretty much pescatarian now that's what my kids tell me
+ it john are you also a linux user yes i'm a linux user okay just making sure
+ are you gonna ask if he's wearing sandals next no no but those are the two things
+ you know both linux users and vegan users will vegan people will tell you
+ i i i joke john my my brother-in-law's vegan so you know uh but you know
+ but you're okay with any linux users okay yeah yeah yeah absolutely yeah i'm 100 okay
+ finding linux users so i've been on linux now almost 15 years exclusively on my desktop at home
+ so but you still need meat right oh you betcha well you're in california so well that could be
+ either way i suppose but wait if you're if you're a if you're a linux user what what's your kernel
+ What was your first kernel?
+ I don't remember what the kernel, because I don't care about that.
+ I used L-Ubuntu from the beginning.
+ I think it was like 15 or something.
+ But I'm actually a Unix guy that does Lins, because Unix isn't around anymore.
+ And I cut my teeth on Sunilus 3.5.
+ Okay.
+ And I've used a variety of them over the years as admin or supporting the products,
+ or you name it, I probably touched it.
+ I think, David, that Linux is probably two, I think.
+ I think what you meant is Arch Linux users.
+ Well, it used to be, yeah, it used to be just Linux users.
+ And now Omachi, right?
+ Yeah, right.
+ The new thing.
+ I think my first was either, I think it was Yggdrasil or Slackware.
+ I still have a Toshiba 5100 that is running Slackware 3.0.
+ Oh, my gosh.
+ Yeah.
+ Comes on 1,000 disks.
+ I forget how many 3.5-inch floppies it was, but it was a lot of them, yes.
+ It was a lot.
+ You never have enough 3.5-inch floppies.
+ That's just happening.
+ The fun part is I actually was installing Linux back when it came on 5.25-inch floppies.
+ And there were a lot of those, too.
+ There were a lot of those.
+ And it didn't do that quite that much back in those days.
+ Yes.
+ I don't have Linux on 5.25, but I do have a version of Minix on 5.25.
+ Wow.
+ Ah, okay.
+ Somebody posted sometimes years ago, I think, or at least talked about it, of taking Minix
+ and then they implemented and created the diffs to run Minix on a QoL.
+ Heard a tale of it, never actually seen it.
+ It was somebody over in Germany, I think, that did that.
+ Probably something that was posted on MouseNet.
+ I watched, speaking of Minix, I watched an interesting YouTube thing,
+ and you've got to take it with a grain of salt because I don't know if this is true or not,
+ but ostensibly, because of the licensing for Minix, Intel used Minix and modified it,
+ And it is the core operating system for the system management function on every Intel CPU.
+ So when you start up any, according to this YouTube thing, when you start up any Intel CPU, the boot sequence that runs the system management stuff, that's actually a Minix code that's running.
+ wasn't um wasn't the boot rom uh for uh slow laris machines uh wasn't that fourth it was fourth
+ yes yeah at least the sun four i can't remember the sun three but the sun four is definitely
+ um i also found out that if you had a serial terminal connected to your son
+ I think it was three or four.
+ As the only head, if you turned off the monitor on that,
+ or turned that off, it actually caused the machine
+ to go to single user mode.
+ Because I'm like, oh, I'll just turn this.
+ You don't need this monitor on or, you know,
+ attached keyboard monitor.
+ I'll just turn it off.
+ Hey, where'd everything go?
+ So we'll have to leave it on, leave it on.
+ The ROM monitor monitors certain things on suns.
+ And one of them is whether the keyboard device is there,
+ whether the screen device is there, and if not, it drops to the TTY
+ and it causes certain interrupts to happen if the system is running at the time.
+ Yeah, because I think out of some four, kind of hit me with the model number.
+ But, yeah, it's got the...
+ I'm bringing a Spark 10 to VCF Midwest in part because I'm bringing the Sun graphics tower, and that was kind of the last machine, one of the few machines that would at least deal with the graphics tower.
+ And like Solaris 2.4 is the last version that dealt with the graphics tower.
+ But it's like one of the largest graphics cards you will ever see.
+ so um the sun force i had had no graphics card the sun threes i had had the probably the built-in
+ one because we each one of them came with us the big night big uh monitor for the monochrome
+ under most circumstances no actually this was color yeah they had color options but those were
+ those were not frequent um so the ones we bought for the pentagon i used to i had my own on my on
+ my desk kind of sun three east flash 260 rack mounted oh yeah okay yeah 260 was a big beast
+ that was a full rack size with right right everything else was in the office each office
+ had a two tower system running applix's alice to run the entire office it was the server for the
+ office so we had 30 40 of those puppies running around the building to help manage something like
+ that? Woof.
+ If you actually find one, let me know.
+ I'd like one.
+ Speaking of that, I actually ran across
+ a guy at the
+ West Coast VCF
+ who, so
+ the competitor in the
+ Pentagon for Office Automation was Xerox.
+ A lot of controllers were big Xerox
+ users, and they used Viewpoint,
+ which is the
+ document format slash operating
+ system slash whatever for the xerox and my task was to try and find a way to convert that over to
+ something else i couldn't i even called park and dug around a bit but it turns out later that they
+ actually implemented viewpoint on solaris on sun systems and he actually had one uh at this thing
+ like yeah i heard about that but i tried to find it no one knew anything about it and that was my
+ task to try and find a way of porting stuff from the xerox to something else and never couldn't get
+ it done so it was interesting so bring back old memories but the important question tim is did you
+ have a zx81 emulator running on the sun machine no but i did get a ql emulator running under irix
+ because that's what i had the time at work i was at sgi and the guy that wrote the original
+ uqlx helped me compile it to irix
+ so and then when i did the work of converting all the documents
+ for turbo that simon goodwin gave me to text files and reworking it i did on irix because
+ that's i had the time that's could potentially have a few free moments at work i work on those
+ documents and doing little conversion stuff and pulling in all the the funny codes that he had
+ He wrote in some other computer,
+ but just gave me these really weird ASCII files
+ with built-in codes that I had to strip out and process.
+ But you got a useful machine to run on the hardware.
+ Oh, yeah, yeah.
+ I don't know if I did do any exact same with emulators.
+ No, I don't think I did.
+ So I did play with the ones that ran on DOS a bit
+ when I had some DOS systems.
+ Yeah, yeah.
+ so do you still have the ql emulator that runs on irix no no that i think when i left sgi or they
+ left that machine i left that that there but it should be pretty this was old uqlx not sq sq ulx
+ but q uqlx and this is talking 2000 so it's pretty basic uh emulator but it worked that was
+ the main thing hey peyton do you know what time are you guys getting there on friday
+ yeah i'll be in um actually thursday so okay we'll be pretty pretty available friday anytime
+ okay cool all right i knew i was leaving somebody out of my my accounting
+ if the the wife follows along absolutely yes yes she's got to keep me in line of course whoever
+ well i mean my wife's going to be there so you know why not what's her what's her geek
+ tolerance level oh she's good pretty pretty high yeah she's good yeah she sat through dinner with
+ me or lunch with me so it's it's pretty high well i went to the ql event in portsmouth uk
+ in 2000 they actually organized a wives event so all the wives of the guys can go and do their
+ own thing while we're at the uh at the show yeah yeah well last year i wanted to ask two things
+ since mogli was still here you know last time you know i was a speaker right but then you know when
+ they when i got my badge they never they didn't give me the speaker thing and then they when i
+ went to look for one they were out so i'm thinking if i get one when i get my new badge i'm not a
+ speaker this time but maybe they can give me a speaker thing so i can put it on my i don't know
+ if it's going to be the same color it was last year but just as long as it says speaker on it
+ that would be kind of cool to add to my original badge for the badge from last year um yeah i mean
+ i can talk i think doug's the one in charge of those uh and i can talk to doug and just get an
+ extra speaker badge from him at some point yeah because i don't remind me go ahead about that over
+ the weekend okay because i don't think i even i didn't buy a table because i was just gonna you
+ know david was gonna handle that so i don't even think i'm gonna get an exhibitor one this time
+ but um because you know i i don't even did it did i even register i don't think there's any
+ registration other than buying a table right then you can register but in theory david could list
+ all of the people who were part of the table exhibit um because there's there's no there's
+ just a table fee there's no right there's no uh you know special admission for all of the people
+ you have working your table right probably listed just like everybody in the timex group
+ and everybody you know technically could have gotten a little exhibitor badge right because i
+ know last year you know ryan got an exhibitor badge and adam did even though they didn't
+ exhibit anything but i just told him i think i told him because we well they got them a different
+ time so i don't know how they got the exhibitor badge but i just remembered there wasn't any kind
+ of registration for that but you know since i got a table they're assuming you and you're an
+ exhibitor all right so and then i was a speaker so then you know i guess they just didn't put two
+ and two together because then like i said i think i went sunday and they're like oh we don't have
+ any more speaker um badge things anymore so yeah um yeah so we'll we'll see what happens but um i
+ can i can bug doug and see if uh he can go print some more or have some more printed at some point
+ if they run out of things um i mean in general i i can usually get them after the show as well
+ if you miss out on something that you really want you can let me know i can you know go and tell
+ them to go print me an extra couple of speaker badges or whatever yeah it's not you guys it's
+ not a huge deal i think they were yellow i can't if i remember i don't know what they're going to
+ be this year but it doesn't really matter what color it is it's just as long as it's the same
+ thing right i imagine the badges are going to be about the same i have no idea i'm i'm guessing
+ he's he's looking he's looking he's just looking for the ribbon that sticks on he's not yeah yes
+ right okay and so you know they like i said they didn't give me the speaker one but you know i
+ didn't think about it at the time but then i saw people running around you know with the speaker
+ one and i was a speaker so it's kind of a small little thing but hey i don't care what color it
+ is but like i said i'm going to get my badge friday and i'll probably ask the guys there
+ at the take you know at the bcf table uh they can give me the speaker one but they'll be like
+ well are you a speaker and i don't know they look that up or i could just say uh sure yeah i'm a
+ speaker this year but anyway we'll figure it out okay i mean if you really want to you can try that
+ But if you don't want to, you can just remind me and I'll go have, you know, get one from Doug.
+ Okay.
+ Okay.
+ Well, that'll work too.
+ At least last year was the official minder of all of the administrative duties.
+ Okay.
+ And the other thing I wanted to kind of talk about is, you know, we brought the 2060 last year, but we didn't have a case.
+ And I think, Joe, you know, you were working on a case for that.
+ Did we have a case for that this year?
+ Yeah.
+ Okay.
+ Yeah.
+ i was gonna say that'd be kind of nice to see that in a in a case oh yeah
+ awesome instead of just the board laying up on the yep display stand like we had last time which
+ was fine but just just like cool looks nice looks good that is that is pretty sharp yeah yeah
+ very cool
+ I saw
+ Charlie and Francois
+ come off mute
+ and I want to give you
+ I want to check with y'all
+ to see if you had anything
+ I just want to say that
+ I will be at the
+ Vintage Computer Festival
+ Montreal in November
+ nice
+ and I'll bring some
+ TS-2068 QLs, but the idea of my boot is to show the differences between a very powerful
+ industrial computer versus on computer so so you will see that the timex it was
+ quite slow compared to the the other computer that i will bring is is that the hp that you're
+ a show it's a new hp that i just bought this summer and that hp is i'm pretty sure the fastest
+ computer of 1982 so it's about compared to the slowest computer of 1982 well almost the slowest
+ i mean there might have been you know no no but just to give you an idea it's i made some benchmark
+ and compared to the the ibm pc that came out almost the same time or the the pc came out in
+ 81 and the xt in 83 so the that hp is 450 times faster than the the ibm pc so gives you an idea
+ So now it's going to be an interesting boot for sure.
+ Cool.
+ That being said, I will bring the Pico and everything that I have
+ also to show everyone what the Timex can do these days.
+ Same thing for the QL.
+ And especially for the QL, I'll bring a lot of stuff
+ that I'm sure nobody has
+ ever seen
+ like the
+ the Qlion card
+ that
+ only two or three people
+ have in the fuel
+ community
+ so
+ anyway so if anybody is in Montreal
+ it's November
+ 7 and 8
+ so
+ it'll be good
+ exposure you know because
+ you know have more time mixed up it's more of these events yeah because we have our own
+ vintage computer group in quebec and we have some small show here and then and when i brought
+ my timex and singular stuff nobody in else in the group has ever seen that
+ so i was very surprised when i look at the list of exhibitors for the november vintage computer
+ festival show there's another guy which will bring timex sinclair stuff and i said that's not
+ possible i thought i was the only one in quebec so now there's someone else maybe he's from ontario
+ do you know who it is yeah you can let me check andrew with a very strange name
+ okay it's andrew book book she she'll something like that
+ has anybody ever
+ B O C C
+ I will
+ pass it in the chat
+ okay
+ David can I
+ have a question
+ did you manage to actually do
+ any like presentation
+ with the Blade Runner stuff
+ i'm gonna so my my goal is to is to show that off this weekend so you will because i didn't know
+ that you combine it together yeah i've got a pico and i've got um it's going to load uh john's
+ uh slideshow and loop through that a couple times and then i'll have it load the blade runner
+ slideshow and loop through that a couple times and then i've got a couple other things i'm thinking
+ about um you know just the chain loading basically um hey needless to say that i would like to have
+ those slideshow also i will in november okay cool i will make those because i don't have andrew on
+ my list all right um yeah i had one more thing yeah i think john so um i i noticed i hadn't heard
+ any mention but albuquerque is giving a shot at a small retro computing fair this month
+ called the berkey bite fest on the 19th and 20th so just an fyi since i know there's some
+ albuquerque folks there are two here today um yeah usually you know for that kind of stuff i'm glad
+ you kind of brought it up a little bit earlier because i know adam sometimes will and i'm sure
+ ryan can attest to you know he'll send us a text message the day before an event and it's like oh
+ they're having an event tomorrow it's so and so and i'm like dude i i need more time you know if
+ i'm gonna do something like that at least give me a week or so wow remain to mention it but i kept
+ forgetting and of course then you know the local news will cover it after it's happened that they
+ do that with a couple of these cons lately like oh there was a great such and such of my oh that
+ sounds really cool oh it's already happened okay yeah i don't know if you could paste something
+ about that in the chat so i can go take a look at that i mean i can i guess listen back and
+ find out what you were saying john but yep yeah i'll i'll just i'll post it on the group since
+ we're out of time okay that's fine yeah that's fine thanks john uh charlie did you have any
+ parting shots i do not okay well i just want to make sure because i saw you come off i come off
+ earlier and then you know we didn't get back to you okay cool cool all right um well gentlemen i
+ will see some of you this weekend and i think let me just check the calendar here uh sunday started
+ first sunday was yesterday so the third sunday is the 20th okay cool um but i take it uh david uh
+ ingo's probably not going to make it right right he was he he texted me earlier today
+ and he was you know he was scrambling to try to figure it out but then he texted me later and
+ said logistics were were too too challenging unfortunately yeah okay that's too bad yeah
+ um oh okay yeah jeff jeff you have a very good point um i was i was initially
+ until you just said something i was only gonna bring one of each book but um i don't know yeah
+ i guess i'll bring whatever i've got well i didn't i forgot to buy uh forgot or whatever
+ didn't get to get a set last year so okay okay you're if you have space if you can bring another
+ i do yeah i'm driving i'm driving so it'll you know just pack it in the car cool all right
+ all right gentlemen see you see some of you in a week see some of you in two weeks
+ yep have a good one guys thanks see you

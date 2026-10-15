@@ -1,15 +1,60 @@
 {
-  "summary_md": "Cartridges have been one of the list's most durable subjects across both eras. In the Yahoo years (2001–2019) the group did the early archival and inventory work: Jack Boatwright's 2004 canonical list of the nine US TS2068 Command Cartridge titles plus the Insta-Load 'Casino I' — along with rarity ratings — became the de-facto catalog, and a parallel 2011 thread sorting Penetrator, VU-Calc and VU-File into 'exists / prototype-only / never released' cemented what was really out there. Richard Atkinson and Jarek Adamski did the foundational reverse-engineering of running a ZX Spectrum ROM in the TS2068 in 2006, including the EXROM patch and the famous 'insert a delay before any bank-switching after /RESET' finding that emulators didn't need but real hardware did — the same mechanics that still underpin modern Spectrum-on-2068 work. Eduardo Fuentes (2012) pointed everyone at the speccy.org cartridge-to-EPROM-adapter schematic, and Don Dindang's 2009 pinout for wiring a TS1510 dark-grey cart into a 2764 programmer was the first documented 'dump your own carts' recipe. Al Hartman's 2015 push to rescue Zebra's leftover OS-64 EPROMs onto Mark's universal cartridge board (the same Mark whose Color Computer board was the prior art) was the era's most ambitious reproduction effort.\n\nThe groups.io era (2020→present) has built directly on that base. The single biggest payoff is Carl Miles's TS1510 clone project — the realization of Bruno's 2009 dream — which produced work-alike interface and cartridge PCBs, then a redesigned, easier-to-assemble version with beveled connectors and a 512K cartridge, paired with Ryan Gray's p2ts1510 ROM-building utility. Carl has sold and donated batches at VCF and shipped them internationally (France via Google Translate); users like John Lech and Kevin Steinhaus confirm they work flawlessly on real TS1500/ZX81 hardware. On the TS2068 side, Jeff Burrell's BASIC-to-DCK conversion utility (PowerBASIC, then Python tapToCart) and Ryan Gray's QuickFont 'detect that I'm running as a cartridge' trick worked through the AROS quirks — PEEKs see RAM, not the ROM image, so there are no pre-initialized variables to lean on. Adam Trionfo's parallel disassembly of Q*Bert and Penetrator filled out the LROS side of the format byte-by-byte.\n\nHardware history that came out of the recent era but reached back to early Yahoo discussion: Carl Miles revealed that he built a TS2068 Diagnostic Cartridge with Art Colgate at S-TECH Automation (the same Art rumored on the Yahoo list to have had SCLD internals) and that Ray Kingsley burned the EPROMs — context the Yahoo-era posters speculated about but never confirmed. Mike Druckenmiller Sr. is reverse-engineering an unpopulated AERCO Universal Cartridge board (MEMREQ*, ROSCS*, BE*, RDB*, EXROM* routing) that the Yahoo era only ever mentioned in passing. The Larken cartridge — central to disk-system discussion in both eras — got fresh manuals and a working setup walkthrough via Adam asking for help, Neil C.'s 1770 socket repair, and Willie Jones's LET /P=O printer-interface incantation talked through on Zoom.\n\nOpen problems and forward-looking ideas: there is still no good 3D-printed cartridge shell for the TS2068 — the awkward non-cuboid cavity makes it hard, though David has ordered Joao's STL files via JLCPCB and Claudius offered OpenSCAD source. The TS-Pico increasingly absorbs the cartridge use-case: Ricardo Calcagno detailed how it remaps DOCK/EX-ROM banks on each /MREQ access (ROSCS access exposes all 64K of the selected block, EX-ROM access exposes only the upper half), and the team is actively working on loading cartridge ROMs — OS-64 as the proof-of-concept David asked for — into the DOCK bank from SD card. The 2068 Relay Board thread drifted into cartridge territory once Tim Horner noted Willie's program uses built-in 2068 bank switching (OUT 244,3) to swap the cart into the lower ROM — the same OUT 244,3 that becomes the canonical 'is this cartridge working?' diagnostic in the long Yahoo-era Penetrator-test thread.",
+  "summary_md": "The Yahoo-era threads pinned down what Timex actually shipped on cartridge. In 2004 Jack Boatwright rated TS2068 cart rarity (Pinball rarest, then Androids, Budgeteer and Casino I; Crazybugs and States & Capitals most common). He concluded that Vu-Calc and Vu-File carts never existed and Penetrator survived only as a prototype, although later posters did own working Penetrator carts. Andrew Owen noted that most Timex carts were re-licensed Spectrum titles renamed for the US market. Jarek Adamski's standard first test for a dead cart was OUT 244,3, which pages the DOCK bank into the lower ROM space. Dumping was solved with simple wiring adapters to a 2764 EPROM reader. In 2009 Bruno (zxbruno) published a TS1510 clone and Don Dindang posted the dark-grey 1510 cart-reading schematic. In 2012 Eduardo Fuentes offered a reader for TS2068 carts so a Penetrator ROM could be uploaded. Al Hartman's 2015 OS-64 thread aimed to turn leftover Zebra OS-64 EPROMs into new OS-64 and Spectrum-emulator cartridges on a community board, and Richard Atkinson's 2006 patches let a Spectrum 128 ROM boot with EXROM enabled.\n\nThe groups.io era turned this into hardware you can buy. Carl Miles built a TS1510 clone with a 256K flash holding all four 1510 cartridge ROMs (2024), then a redesigned interface and cart PCB ($40/$25), and later a 512K cart. Ryan Gray's p2ts1510 tool makes new ROM images from .P files. Jeffrey Burrell's tapToCart turned BASIC programs into AROS .DCK images after dissecting the States & Capitals DCK header. David Anderson's OS-64 and Twister carts prompted a 3D-printed shell effort using Joao's STL files and Claudius's OpenSCAD sources. The TS-Pico team (Ricardo Calcagno, Gustavo) explained how the Pico maps flash/SRAM blocks to /ROSCS, EXROM and HOME ROM accesses, and worked on loading cartridge ROMs such as OS-64 into the DOCK bank. Adam Trionfo disassembled the Q*Bert cart ROM, which was never released on tape. Mike Druckenmiller reverse-engineered the Aerco universal cartridge board. In 2026 Charlie Day's alpha replacement ROM/ExROM raised the question of whether EightyOne or FUSE models EXROM paging correctly.\n\nSeveral threads only drift into cartridges. The UnoDos FPGA thread is mainly about SD/DOS storage. The Larken threads come in because Larken DOS shipped on a cartridge. The 2006 \"ZX Spectrum ROM in TS2068\" and 2015 Twister threads are about ROM swaps. The Zebra warehouse, TS 2068 Games (Spectrum-ROM SNA/JLO files), relay-board, tsPico SD-save and New Mexico companies threads (Carl's S-TECH diagnostic cartridge) touch the topic only briefly.",
   "key_threads": [
-    {"num": 1000332, "title": "questions on TS2068 (and TS1500) carts", "why": "Yahoo-era canonical list and rarity ratings (Jack Boatwright, 2004) — the inventory all later cart discussion built on."},
-    {"num": 1001052, "title": "ZX Spectrum ROM in TS2068", "why": "Foundational 2006 Yahoo-era thread: Richard Atkinson's EXROM patch and Jarek Adamski's post-/RESET bank-switching delay — still the canonical Spectrum-on-2068 reference."},
-    {"num": 1002322, "title": "TS1510 clone (Yahoo 2009)", "why": "Bruno's original announcement of a friend in California making TS1510 work-alikes — the seed that Carl Miles's modern project picks up fifteen years later."},
-    {"num": 5854, "title": "TS1510 on ebay", "why": "Carl Miles's first batch of TS1510 clone PCBs takes shape in this thread — the public birth of the project that becomes the cartridge story of the groups.io era."},
-    {"num": 7339, "title": "New batch of REDESIGNED TS1510 CLONE Interface and Cartridges", "why": "Carl ships the second-generation TS1510 clone with beveled cart connectors and a 512K cartridge, paired with Ryan Gray's p2ts1510 — the cartridges-for-the-1000-family problem solved."},
-    {"num": 2138, "title": "BASIC to cartidge", "why": "Jeff Burrell + Ryan Gray's Python tapToCart utility decodes the AROS header byte-by-byte; Ryan's QuickFont 'detect I'm a cart' trick documents the AROS-vs-RAM PEEK quirk that surprises everyone the first time."},
-    {"num": 1002940, "title": "Test for a non-working Cartridge?", "why": "OUT 244,3 becomes the canonical 'is this cart working?' diagnostic, and the thread doubles as Yahoo-era Penetrator / VU-Calc / VU-File existence inventory."},
-    {"num": 1003676, "title": "Zebra OS-64 Cartridge on Ebay", "why": "Al Hartman's 2015 push to rescue Zebra's leftover OS-64 EPROMs onto Mark's universal cartridge board — the era's most ambitious reproduction effort, and the source of the missing OS-64 manual scan."},
-    {"num": 4144, "title": "cartridge cases for the TS2068", "why": "Randy Kindig's question kicks off the still-unsolved 3D-printed cart shell problem — David orders Joao's STLs via JLCPCB, Claudius offers OpenSCAD source, the non-cuboid cavity remains awkward."},
-    {"num": 4981, "title": "Question about TS-Pico", "why": "Ricardo Calcagno's full /MREQ/ROSCS/EX-ROM bank-mapping walkthrough — clearest single explanation of the cart-bank machinery, and the foundation for the OS-64-from-SD work the Pico team is doing."}
+    {
+      "num": 2247,
+      "title": "questions on TS2068 (and TS1500) carts",
+      "why": "Jack Boatwright's rarity ratings and which TS2068 and TS1500 cartridge titles actually exist."
+    },
+    {
+      "num": 1737,
+      "title": "Test for a non-working Cartridge?",
+      "why": "OUT 244,3 test, the Timex cart inventory, Penetrator status, and the Pinball/ProPinball naming question."
+    },
+    {
+      "num": 1838,
+      "title": "TS1510 clone",
+      "why": "Bruno's 2009 TS1510 clone and the 2764-EPROM wiring used to dump 1510 cartridges."
+    },
+    {
+      "num": 1683,
+      "title": "TS Cartridge Rarity",
+      "why": "Eduardo Fuentes offers a cart-to-EPROM adapter so rare TS2068 carts like Penetrator can be dumped."
+    },
+    {
+      "num": 692,
+      "title": "TS1510 on ebay",
+      "why": "Carl Miles designs and ships a flash-based TS1510 clone holding all four cartridge ROMs."
+    },
+    {
+      "num": 140,
+      "title": "New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase...",
+      "why": "Redesigned 1510 clone boards, a 512K cart, and Ryan's p2ts1510 tool for making new ROMs."
+    },
+    {
+      "num": 1220,
+      "title": "BASIC to cartidge",
+      "why": "tapToCart: dissecting AROS/DCK headers and converting BASIC programs into dock cartridge images."
+    },
+    {
+      "num": 1605,
+      "title": "Zebra OS-64 Cartridge on Ebay...",
+      "why": "Plan to reuse leftover Zebra OS-64 EPROMs on new community cartridge boards."
+    },
+    {
+      "num": 1226,
+      "title": "Q*Bert on tape?",
+      "why": "Q*Bert existed only on cart; Adam Trionfo disassembles the ROM."
+    },
+    {
+      "num": 920,
+      "title": "cartridge cases for the TS2068",
+      "why": "Community effort to 3D-print TS2068 cartridge shells for new PCBs."
+    },
+    {
+      "num": 835,
+      "title": "Question about TS-Pico",
+      "why": "How the TS-Pico maps ROM, EXROM and DOCK accesses, and plans to load cart ROMs like OS-64."
+    }
   ]
 }

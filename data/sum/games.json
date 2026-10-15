@@ -1,45 +1,55 @@
 {
-  "summary_md": "Defining and preserving the TS2068 game canon has been a through-line for the group across both eras. Back on the Yahoo list in 2008, Adam Trionfo opened the foundational \"Best Exclusive TS 2068 Titles\" thread asking what truly belonged to the 2068 (not just a Spectrum port) — surfacing Hungry Horace, Vu-3D and Flight Simulator, pointing to Paulo Leite's 2068 Treasures site, and tracking cheveron's then-in-progress official Timex archive at World of Spectrum. That cataloguing impulse carried directly into the groups.io era: Adam's recurring archival projects — digitizing Dan Tandberg's *Starblasters* and *Timeblasters* (Calliope Software), getting *Creative Games for the Timex Sinclair 2068* scanned via Louis Florit and uploaded by David to archive.org, archiving JRC's *Diamond Mike* (whose author John Coffey later joined the group), and the *Q*Bert* investigation that confirmed the cartridge was never released on tape — extended the same project with a much heavier disassembly arm (dz80 + LUA scripts, EightyOne debugger, Ryan Gray's and Tim Swenson's `.P`-file listing utilities). A recurring technical finding: many \"BASIC\" type-ins are mostly Z80 ML (Timeblasters held ~4K of machine code).\n\nGetting Spectrum/2068 games to actually run on real hardware is the other long arc. The Yahoo era established the basic moves: in 2015 Don's Twister board (with a Spectrum ROM and an SE BASIC jumper) gave 2068 owners a clean path to running Spectrum software; Eduardo Fuentes diagnosed the 2068's mis-matched black/bright-black quirk in 2017 (a hardware-side ULA design difference that subtly breaks the look of Manic Miner, Jet Set Willy, Terra Cresta, etc.), and pointed to the Argentinian Valente Computacion digitization effort. The groups.io era inherits and extends all of this with the Pico, divMMC and FUSE-based workflows. The richest practical thread is the multi-week effort to convert *The Crown* to TAP/TZX for the Pico: FUSE auto-adjusts parameters mid-file and loads marginal WAVs far better than standalone tzx tools, MERGE-instead-of-LOAD defeats autorun ON ERR traps, an Oliger lets you break and resave on real hardware, and Ryan Gray documented concatenating tap/tzx files (`cat`, `copy /b`, `tzxmerge`) to repeat levels. Greg Skuza's batch of \"2068 games\" turned out to be exactly what the Yahoo-era Twister thread predicted — Spectrum programs lightly modified for AY sound and a 2068 joystick port, still needing the Spectrum ROM — with Johnny Red explaining the HOME/EXROM paging that makes those conversions fiddly.\n\nGenuinely native-mode 2068 games remain rare, and Adam's perennial question \"is there anything that uses the real 2068?\" got its clearest answer in the RPGs thread: almost nothing was written for native mode, so the practical paths are 100%-BASIC Spectrum type-ins (which run as-is) or cross-compiling with z88dk. Bright spots are notable when they appear: François Lanciault's *Tetris* (which Adam used as the test case for learning to save BASIC+ML together), *Hi-Color Hero* exercising Timex high-color mode, the *Elite* saga (defeated by Lenslock copy protection until Adam found the un-protected version on the *Supreme Challenge* compilation, with a later tangent into the \"Goat Soup\" procedural universe generator), and modern homebrew — Eduardo Fuentes' fully-translated, Redcode-94-compliant *Core War* (Batcode) for the 2068, Greg Bennett's ZXWordle for the ZX81, and David's AI-assisted Retro Pixel Converter / PixelPaste image tools that grew out of a thread about Shaun McClure's *A Guide to TS 1000/1500 Games* book.",
+  "summary_md": "Games talk on the Yahoo list was mostly nostalgia and cataloguing. In 2008 Adam Trionfo asked for the best *exclusive* TS 2068 titles. Mark Scheck named Hungry Horace, the VU-3D cartridge and Flight Simulator, Paulo Leite pointed to his \"2068 Treasures\" site, and cheveron previewed the official Timex archive being built on World of Spectrum. In 2017 Adam loaded Penetrator on real hardware from a WAV file played on an old iPhone. That thread drifted into colour calibration: Eduardo Fuentes explained that the 2068's BRIGHT attribute also affects black, unlike the Spectrum, which is why games like Manic Miner and Terra Cresta show dark boxes around sprites. Eduardo also pointed to an Argentinian effort digitizing 70-80 Valente Computacion tapes. The 2015 \"new user\" and \"Twister w/ ROM\" threads touched on games only through the need for a Spectrum ROM to run Spectrum titles.\n\nThe groups.io era turned to archiving and reviving specific games. Adam disassembled the Q*Bert cartridge (never released on tape) and commented its UDGs. He typed in and archived Dan Tandberg's Calliope Software titles: Starblasters from Sync, and a Timeblasters disassembly helped by Larry Lorenson. Dan later handed Adam five more Calliope tapes and wrote a letter about the software. Adam also archived John Coffey's Boulder Dash-like \"Diamond Mike\", found it too fast to finish even with a joystick under FUSE, and John Coffey later joined the list. David Anderson converted \"The Crown\" from WAV to TAP/TZX for the tsPico. Ryan Gray rebuilt the multi-level tape with repeated level blocks after load and level-transition problems. Adam eventually got Elite running in Spectrum mode using the LensLock-free \"Supreme Challenge\" compilation. Greg Skuza shared old 2068-adapted Spectrum snapshots (AY sound, 2068 joystick port, some in JLO format); David and Johnny Red explained these assume a 2068 fitted with a Spectrum ROM. Eduardo ported and translated a Spanish Core War / Redcode 94 implementation, Greg Bennett wrote ZXWordle (ZX81), and Louis Florit scanned Robert Maunder's \"Creative Games for the Timex Sinclair 2068\" for archive.org.\n\nSeveral threads here are only loosely about games: the 84-message modems/VoIP thread (which ended on Infocom titles on the Magnum BBS), the Zeus/monitor thread that became a Tetris save-with-ML question, the ROM-disassembly announcement that slid into Grimm's Fairy Trails on the ZX81, the Christmas demos thread (Tygrys's Polish carols demo and CRT dithering), the RPG and text-adventure book threads, Adam's dig through the 25 TS 2068 titles in the 1983 Sears Wish Book (22 found, 3 unreleased), and the 2026 \"Guide to TS 1000/1500 Games\" book review that turned into David's retro-pixel-converter app.",
   "key_threads": [
     {
-      "num": 1001429,
+      "num": 1843,
       "title": "Best Exclusive TS 2068 Titles",
-      "why": "Yahoo-era (2008-09) foundational thread that first tried to define the TS2068-exclusive canon across cart/tape/utility/app/demo, and surfaced Paulo Leite's 2068 Treasures site and cheveron's planned World of Spectrum Timex archive — the cataloguing instinct that the modern archiving work directly inherits."
+      "why": "Yahoo-era survey of members' favourite 2068-only games and early archive sites."
     },
     {
-      "num": 1003902,
-      "title": "Inspired to Play the 2068",
-      "why": "Yahoo-era (2017) thread where Adam returns to the 2068, demonstrates the loading-from-WAV-on-iPhone workflow (Penetrator), and Eduardo Fuentes points to the Argentinian Valente Computacion digitization effort and pins down the 2068's mis-matched black/bright-black hardware quirk that still shows up in modern color-conversion discussions."
-    },
-    {
-      "num": 5436,
-      "title": "Help me fix a file in The Crown?",
-      "why": "Richest practical groups.io thread on WAV-to-TAP/TZX conversion for the Pico: FUSE vs standalone tools, MERGE-instead-of-LOAD for autorun games, Oliger break-and-resave on real hardware, and Ryan's recipes for concatenating tap files to repeat levels."
-    },
-    {
-      "num": 2011,
+      "num": 1226,
       "title": "Q*Bert on tape?",
-      "why": "Confirms the 2068 Q*Bert cartridge was never released on tape and grows into Adam's deep disassembly of the cartridge ROM, including UDG graphics extraction — the archetypal modern-era 'preserve + understand' workflow."
+      "why": "Confirms Q*Bert was cartridge-only and documents Adam's commented disassembly."
     },
     {
-      "num": 4733,
-      "title": "RPGs on T/S 2068?",
-      "why": "Captures the consensus answer to the perennial native-mode-games question that goes back to the Yahoo era: almost nothing native exists, so use 100%-BASIC Spectrum type-ins or cross-compile with z88dk."
+      "num": 1033,
+      "title": "Archived \"Starblasters\" by Dan Tandberg",
+      "why": "Type-in archiving of a Calliope game, plus Dan Tandberg's tapes and letter."
     },
     {
-      "num": 876,
+      "num": 1056,
+      "title": "Archiving \"Timeblasters\" by Calliope Software",
+      "why": "Tape archiving and Z80 disassembly of Tandberg's Timeblasters."
+    },
+    {
+      "num": 748,
+      "title": "\"Diamond Mike\" for T/S 2068 Archived",
+      "why": "An American-made 2068 arcade game is archived and played; its author John Coffey joins the list."
+    },
+    {
+      "num": 778,
+      "title": "Help me fix a file in The Crown?",
+      "why": "Practical WAV-to-TAP/TZX recovery of a multi-level game for the tsPico."
+    },
+    {
+      "num": 877,
       "title": "Elite?",
-      "why": "The Elite saga across two years: defeated by Lenslock copy protection on real hardware until Adam found the un-protected version on the Supreme Challenge compilation, with a later deep dive into the Goat Soup procedural universe generator."
+      "why": "Long effort to run Elite on a 2068 in Spectrum mode, solved with a LensLock-free release."
     },
     {
-      "num": 5990,
-      "title": "TS 2068 GAMES (Greg Skuza's batch)",
-      "why": "Clarifies that most circulating '2068 games' are Spectrum programs lightly modified for AY sound and the 2068 joystick port but still need the Spectrum ROM — exactly the setup the Yahoo-era Twister-board thread (#1003604) was enabling a decade earlier — with Johnny Red explaining the HOME/EXROM paging."
+      "num": 728,
+      "title": "TS 2068 GAMES",
+      "why": "2068-adapted Spectrum game snapshots and why they need a Spectrum ROM."
     },
     {
-      "num": 3900,
+      "num": 1580,
+      "title": "Inspired to Play the 2068",
+      "why": "Loading games from WAV on real hardware, and the 2068's BRIGHT-black colour difference."
+    },
+    {
+      "num": 939,
       "title": "Core War",
-      "why": "Eduardo Fuentes' new homebrew Batcode — a fully-translated, Redcode-94-compliant Core War implementation for the 2068 — one of the rare genuinely new native-platform programs from the modern era."
+      "why": "Eduardo Fuentes's translated, Redcode 94-compliant Core War for the 2068."
     }
   ]
 }

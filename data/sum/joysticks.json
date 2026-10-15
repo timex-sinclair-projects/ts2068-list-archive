@@ -1,13 +1,60 @@
 {
-  "summary_md": "Across both eras of the list, the foundational answer the group kept arriving at is that the TS2068's built-in twin joystick ports are *not* Kempston — they're a Timex-specific design read through the AY-8912 sound chip, even though the connectors are standard DB9 wired for Atari 2600-style 5-switch sticks. That technical baseline was nailed down in the Yahoo era (Mister Beep's 2010 \"TS2068 JOYSTICK ports?\" thread is the canonical reference, with Fred pointing at the AY and Darrell S. posting a full pin-by-pin table), and it has been re-explained to every newcomer since. A direct consequence — discussed in both eras — is that unmodified Spectrum games can't talk to the 2068's ports without a Kempston-style interface or a 'twister' adapter, which is why the rarely-seen TS2090 Command Stick interface (a Timex-Portugal-branded Kempston, as Al Hartman noted in 2012) keeps coming up as a 'holy grail' item on eBay and Etsy.\n\nCompatibility with real hardware was largely an empirical exercise. In the groups.io era Adam Trionfo and Carl Miles worked through what does and doesn't plug in safely — Atari 2600 sticks are fine, Atari 7800 sticks turn out to be fine too (verified by Adam after a long pause, using his Edladdin Supreme 78 on a Boulder Dash clone), but the 2068 has no paddle support and many Spectrum cart ports simply don't bother to read the 2068 ports. Carl's short STICK(n,n) BASIC tester from the Feb 2025 ABQ meeting became the group's standard diagnostic for a flaky port, and Kevin Steinhaus's earlier 'Nice Joystick tester' (by Ariel from Portugal, posted to the PD-catalog thread) does the same job while also probing a Kempston interface.\n\nThe ZX81/TS1000 side is messier because, as Claudius reminded the list, there was never a single joystick standard — period articles in SYNC and Sinc-Link describe several incompatible schemes, and David's site collects them. Modern consensus on the groups.io side has settled on the ZX-Pand / progjoy (JOY81) approach: GAL-based programmable joysticks that let you remap each direction to whatever keys a given program expects, sidestepping the old 5/6/7/8 vs. cursor-keys problem. Larry Lorenson surfaced the JOY81 design from sinclairzxworld in 2025, and Carl Miles immediately rolled it into his new TS1068 PCB alongside ZX-Wespi video — a nice example of the recent-era hardware projects directly absorbing solutions the Yahoo-era community had only been able to wish for.\n\nA recurring side-thread, also bridging both eras, is what *else* you can do with the joystick port. As far back as 2003 (Yahoo), aralbrec and Alvin noticed that the 2068's connector exposes +5V, ground, strobe and five data lines — enough, in principle, to drive a mouse with a small PIC; Yarek Adamski sketched an 8251A+MAX232 design in the same thread. That idea kept resurfacing: Bruno Florindo's 2024 question about the Velesoft PS/2/USB mouse interface, Joao Encarnado's 2023 experiment reading serial data through port 502 on the AY, and David's reminder in 2023 that Stewart Newfeld's adapted Wico Trackballs are the only 'custom' TS controllers anyone can actually remember seeing.",
+  "summary_md": "The core technical fact was settled on the Yahoo list in 2010. MISTER BEEP noticed that, unlike the TC2048's built-in Kempston port, the TS2068's two 9-pin joystick ports are **not** Kempston. Fred explained they use a Timex-specific scheme read through the AY sound chip, so Spectrum games need hacked versions or a Twister board plus a Kempston interface. Darrell S posted the full pinout: pins 1-4 for directions, pin 6 for fire, pin 7 +5V, pin 8 read strobe, pin 9 ground, all active-low. Other Yahoo threads covered the TS2090 Command Stick and joystick interface. In 2012 Rod H asked whether the TS2090 was the \"holy grail\" of Timex hardware. Jack Boatwright ranked the TS1510 cartridge player higher, and Al Hartman noted that Zebra sold the sticks to the end and that the TS2090 adapter is essentially a Timex Portugal-branded Kempston interface. As early as 2003, Alvin Albrecht and Jarek Adamski (Yarek) were sketching how a PC mouse could be wired to the 2068 joystick connector or turned into Kempston-mouse port data.\n\nIn the groups.io era the practical answers became \"any Atari 2600-style stick works.\" Carl Miles mapped the Atari and Timex pinouts, and Adam Trionfo confirmed that his Edladdin Atari 7800 controller and a Hyperkin Trooper work safely. Adam also told Stano Hrda that the 2068 cannot use paddles, and that a Spectrum port like his Montezuma's Revenge cartridge may simply not support the 2068 port. Kevin Steinhaus translated a Portuguese joystick tester that checks both TS2068 ports and Kempston. Carl debugged a \"LEFT always pressed\" fault on Adam's machine with a short `STICK` test program (after Adam caught a typo in it). On the Spectrum-compatibility side, David Anderson added built-in Kempston to the Twister board, Kevin wired Kempston onto an RGB-to-HDMI adapter, and David pointed out that ZX-VGA-JOY needs a Twister and only handles Spectrum video, recommending Jeff Burrell's PicoVideo instead. Collectors tracked Command Sticks on eBay and Etsy; one sold for $81 in 2022 and another listed at $100 in 2025.\n\nRelated threads covered ZX81/TS1000 joysticks: Zebra's adaptor, competing port standards (per Claudius), ZXpand+ key mapping, and Larry Lorenson's GAL-based programmable JOY81, which Carl integrated into his TS1068 board. In 2024 Bruno Florindo revived the mouse question, and in 2026 Jon's ZXDesk port prompted talk of a Commodore 1351 adapter (usable only in joystick mode) and Wico trackballs. Several threads only drifted into joysticks: zxbruno's 2009 Zebra Graphics Designer preservation dispute (which included a Polish article on importing Quickshot joysticks), a serial-card thread asking whether the AY joystick ports could do bit-banged serial (no: they are input-only behind diodes), the Multi-Draw manual and PD-catalog threads, Zoom meeting topic lists, the ABQ user-group meeting report, and the BackBit thread where Ryan Gray mapped a Genesis pad to keys in FUSE for Q*Bert.",
   "key_threads": [
-    {"num": 1002586, "title": "TS2068 JOYSTICK ports?", "why": "Yahoo-era canonical answer: the 2068's ports are not Kempston — they're Timex-specific, read via the AY chip — with Darrell S.'s full DB9 pinout. Every later compatibility question traces back to this."},
-    {"num": 1003242, "title": "TS2090 joystick on ebay", "why": "Yahoo-era identification of the TS2090 Command Stick interface as a Timex-Portugal-branded Kempston (Al Hartman), and the start of its 'holy grail' reputation that recurs in 2024-25 eBay/Etsy posts."},
-    {"num": 1000158, "title": "Hello (2068 joystick connector as expansion bus)", "why": "Earliest recorded observation (2003) that the 2068 joystick port exposes +5V/GND/strobe/5 data lines — enough to drive a mouse. Seed of every later 'repurpose the joystick port' idea, including Joao Encarnado's 2023 serial-via-AY experiment."},
-    {"num": 62, "title": "Atari 7800 Controller on T/S 2068?", "why": "Groups.io-era empirical compatibility check with Carl Miles's full multi-machine Atari pinout table, and Adam Trionfo's eventual confirmation that the Edladdin Supreme 78 7800 stick is safe to use on a real 2068."},
-    {"num": 1120, "title": "TS2068 Joystick Compatibility", "why": "Concise restatement of the rules for newcomers: 2068 takes 2600-style sticks, no paddles, and Spectrum ports of games (e.g. Montezuma's Revenge cart) usually don't read the 2068's ports at all."},
-    {"num": 3025, "title": "ZX81 Joystick Plans?", "why": "Best summary of the ZX81/TS1000 mess — David's pointer to the SYNC/Sinc-Link archive of competing schemes, Claudius's note that there was never one standard, and the early mention of ZX-Pand as the modern remedy."},
-    {"num": 704, "title": "T/S 2068 PD Software Catalog? (Nice Joystick tester)", "why": "Branches into Kevin Steinhaus's posting of Ariel's joystick-test program that probes 2068 Port 1, Port 2, and Kempston — the de facto community diagnostic before Carl's later STICK() one-liner."},
-    {"num": 8166, "title": "programmable joystick", "why": "Most recent (2025) culmination: Larry surfaces the JOY81/progjoy GAL-based programmable joystick from sinclairzxworld and Carl integrates it directly into his new TS1068 PCB — a modern-era hardware project answering a decades-old ZX81 compatibility problem."}
+    {
+      "num": 1806,
+      "title": "TS2068 JOYSTICK ports?",
+      "why": "Establishes that the TS2068 ports are AY-based rather than Kempston, and gives the full pinout."
+    },
+    {
+      "num": 1690,
+      "title": "TS2090 joystick on ebay",
+      "why": "How rare the TS2090 is, and Al Hartman's note that its adapter is a rebadged Kempston."
+    },
+    {
+      "num": 2316,
+      "title": "Hello",
+      "why": "2003 discussion of wiring a mouse to the 2068 joystick connector."
+    },
+    {
+      "num": 752,
+      "title": "The Timex 1000 isn't a 2068",
+      "why": "Atari/Timex pinout comparison confirming Atari 7800 controllers are safe on the 2068."
+    },
+    {
+      "num": 1392,
+      "title": "TS2068 Joystick Compatibility",
+      "why": "Atari 2600 sticks work, paddles do not, and Spectrum ports may ignore the 2068 port."
+    },
+    {
+      "num": 422,
+      "title": "ABQ User Group Meeting - Sat. Feb. 1, 2025",
+      "why": "Hands-on joystick-port troubleshooting with a STICK test program."
+    },
+    {
+      "num": 1448,
+      "title": "T/S 2068 PD Software Catalog?",
+      "why": "Ends with a translated joystick tester covering both TS2068 ports and Kempston."
+    },
+    {
+      "num": 973,
+      "title": "TS2068 Serial Port Cards - Busted",
+      "why": "Explains why the AY-based joystick ports are input-only."
+    },
+    {
+      "num": 1099,
+      "title": "ZX81 Joystick Plans?",
+      "why": "Overview of ZX81/TS1000 joystick standards and add-ons."
+    },
+    {
+      "num": 331,
+      "title": "programmable joystick",
+      "why": "The GAL-based programmable JOY81, now built into Carl's TS1068 board."
+    },
+    {
+      "num": 8,
+      "title": "2068 mouse was ZXDesk 2068 port",
+      "why": "Latest discussion of mouse and trackball options through the joystick port."
+    }
   ]
 }

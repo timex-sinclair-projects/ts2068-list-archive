@@ -1,15 +1,55 @@
 {
-  "summary_md": "Software preservation is the single most active throughline in the group, and the community has converged on a settled toolchain. Capture a clean WAV (a shoebox deck with a TONE control, the Realistic Minisette-9, or the TS2020 itself; Carl Miles is the standing reference here), clean up in Audacity, then run it through tzxtools (tzxwav / tzxplay / tzxmerge) or — when standalone tools choke — load the WAV in FUSE, whose adaptive algorithm rescues files nothing else will. The Fort Worth Timex Users Group's tape-header utility, run alongside FUSE, extracts auto-start lines and code addresses for re-saving. The Yahoo years relied on MakeTZX/PlayTZX/WinTZX 2.33, Warajevo, and the Lunter Z80 emulator's tape2tap. Two hard cases got their own tools: Martin Vindahl's frequency-based zx81-dat-tape-reader (looks for 3.2 kHz instead of amplitude) cracks ZX81 WAVs the rest can't, and Leandro Radel's tape2wav reverses opaque TZX blobs back to WAVs that tzxwav can then re-encode. A cross-cutting hardware lesson Ariel Ranieri keeps repeating: the TS2068's EAR jack is half-deaf, so loading from a phone or PC almost always needs a powered speaker in-line.\n\nThe preservation effort has a clean two-era arc. In the Yahoo years (2001–2019) Bruno (zxbruno) and Andrew Owen did the heavy lifting: Bruno chased authors and publishers for explicit permission and uploaded relentlessly; Andrew Owen consolidated everything into the World of Spectrum Timex archive, then dumped the full set into the group's files area in 2010 when WoS stalled — including new Interface II→Timex cart conversions. He even *recreated* never-released or lost carts (Swordfight, Penetrator, Budgeter, VU-File, VU-Calc) by snapshotting loaded state into DCK images. The single most consequential Yahoo-era thread was 2015–17's Copyright Status discussion, where Bruno got Timex (via Mr. Lou) to declare in writing that any documentation marked 'copyright Timex/Timex Computer Company' is public domain, and to confirm no Timex source code or warehouse stash survived the early-2000s facilities move.\n\nThe groups.io era (2020→) is broader and more hardware-complete. David Anderson scans books and newsletters straight to archive.org (TS Color Graphics, The Timex Sinclair 2068 Explored, OHTSUG newsletters, Creative Games for the TS2068, his own 2023 TS2068 ROM Disassembly book) and works through bulk lots — CATS user-group library tapes 8 and 9, Bob Swoger's QED, Sprites 2068, Tech-Draw, PC-Draw, Zebra material, Quicksilver Spectrum-to-2068 conversions. Adam Trionfo opened an *author-direct* recovery track: after writing to Dan Tandberg he drove to Dan's garage sale and walked out with five Calliope Software tapes (Mazeball, Metagraphics, Starblasters, two Timeblasters versions), then archived, disassembled and documented them. Rampager is the one Calliope title still hunted. Adam's flagship Library Tape Archiving project, started 2022 from Ryan Gray's loaned tapes, is still going in 2026 — Michael Hart staged the FW-TSUG-II WAVs on Drive in May. The era's emotional centerpiece is Jack Boatwright, a Yahoo-era surplus-hardware lifeline since 2002, who lost most of his saved collection in a 2024 garage fire and shipped the survivors (tapes, disks, Hot-Z ROMs, an extensive John Oliger collection, a -02 prototype 2068 board) to David in six boxes.\n\nThe community has also begun building second-order projects on top of the archive: David's WordPress catalog plugin that uses Claude to auto-describe ~1,000 archived 2068 programs from their BASIC source (rendered in a deliberately retro shareware-catalog style); Tim Swenson's ports of Cauldwell's Spectrum games to the 2068 once source archives were in reach; and a longer conversation about whether an actual American Timex museum is feasible (Tim's hard-won perspective from running two local history museums: founder-control and stewardship matter more than the collection). Several threads in this topic drifted in from elsewhere — the long Modems-and-VoIP thread becomes an archiving thread once the discussion turns to making TZX files from captured BBS audio, and the Speech Synthesizer demo thread is here because Adam recorded the demo as a preservation artifact.",
+  "summary_md": "Tape preservation is the group's most sustained hands-on activity, and the groups.io era settled on a practical toolchain: record a raw WAV, clean it in Audacity if needed, then convert with tzxtools (tzxwav/tzxplay/tzxmerge) or older tools like MakeTZX 2.33 and WinTZX. Ryan Gray's repeated advice is that FUSE's adaptive loader rescues WAVs the standalone converters can't, and he runs the Fort Worth group's tape-header utility alongside it to recover auto-start lines and code addresses. Leandro Radel's tape2wav turned opaque TZX blobs back into WAVs that tzxwav could re-encode, and David Anderson started naming files to the TOSEC standard. For ZX81/TS1000 tapes, Larry Lorenson introduced Martin Vindahl's frequency-based zx81-dat-tape-reader (it looks for 3.2 kHz rather than amplitude), Joe VandeZande got it running for a pile of tapes, and EightyOne's WAV viewer and the ZX81 Tape Converter covered the rest. On playback, Ariel Ranieri pointed out that the TS2068 EAR input is \"a bit deaf\" and needs a powered speaker in-line when loading from a phone. Carl Miles recommended Type I \"Normal Position\" tape and a shoebox deck with a TONE control, such as the Radio Shack Minisette-9.\n\nThe big projects were mostly collection rescues. Adam Trionfo digitized Ryan's late-1980s T/S 2068 Library Tape. Michael Hart later posted the FW-TSUG-II WAVs. David digitized CATS library tapes 8 and 9 and PC-DRAW, worked through Zebra tapes (Tech-Draw, Sprites 2068, Bob Swoger's QED) and took in boxes of tapes and Oliger hardware that Jack Boatwright salvaged after a garage fire. Adam's Calliope Software series (Dan Tandberg's Starblasters typed in from SYNC, Timeblasters in two versions, Metagraphics, plus the search for Rampager) combined tape archiving, archive.org uploads, author contact and Z80 disassembly. The Crown thread shows the hard cases: an auto-running BASIC program with ON ERR, R Tape errors on real hardware, and a multi-level game whose level tape had to be repeated by concatenating TAP files.\n\nBook and paper preservation ran alongside the tapes: David's archive.org uploads (Timex Sinclair Color Graphics, The TS 2068 Explored, OHTSUG newsletters), Louis Florit's scan of Creative Games for the Timex Sinclair 2068, and in 2026 David's retro-style catalog of nearly 1,000 documented 2068 programs. The only Yahoo-era thread in this set is the 2008 Zebra Systems warehouse clear-out (Betamax videos and a list of rare hardware and tapes). Several threads only drifted into archiving: the Modems/VoIP thread (a side discussion on making TZX files from WAVs), the Speech Synthesizer demo recording, the image-converter thread, HAM radio (Spanish radio broadcasts of Spectrum programs), Grimm's Fairy Trails (which began as the ROM disassembly announcement), and the American-museum discussion.",
   "key_threads": [
-    {"num": 1003796, "title": "Copyright Status of 2068 ROMs", "why": "Yahoo-era 2015–17 thread where Bruno gets Timex to declare all copyright-Timex documentation public domain and confirm no source/warehouse survived the early-2000s move — the legal foundation everything since rests on."},
-    {"num": 1002737, "title": "Timex Archive uploaded", "why": "Andrew Owen's 2010 dump of the entire WoS Timex archive (plus his new Interface II→Timex cart conversions) into the group's files area after the WoS project stalled — the Yahoo era's consolidation moment."},
-    {"num": 1002988, "title": "missing carts recreated", "why": "Andrew Owen's 2011 reconstructions of carts that were never released or are lost (Swordfight, Penetrator, Budgeter, VU-File, VU-Calc) via DCK snapshots — preservation by recreation, not just digitization."},
-    {"num": 2347, "title": "T/S 2068 Library Tape Archiving Process", "why": "Adam's flagship groups.io-era project, started 2022 from Ryan's loaned library tape and still active in 2026 (FW-TSUG-II WAVs now staged on Drive by Michael Hart) — best single thread for the modern workflow."},
-    {"num": 3129, "title": "Archiving 'Timeblasters' by Calliope Software", "why": "Exemplar of the author-direct recovery model: Adam writes to Dan Tandberg, walks out of his garage sale with five Calliope tapes, then archives + disassembles them — work impossible in the Yahoo years when Dan was uncontacted."},
-    {"num": 3424, "title": "A plethora of programs", "why": "David's 2023 bulk-archiving weekend pulling Tech-Draw, Sprites 2068, Bob Swoger's QED and Zebra material off purchased tapes — also where Ryan introduces tape2wav as the rescue path when tzxtools can't decode a WAV."},
-    {"num": 5436, "title": "Help me fix a file in The Crown?", "why": "Multi-day deep dive on why FUSE will load a WAV that standalone tools choke on (its adaptive algorithm), with Ryan documenting the Audacity-then-FUSE-then-tape-header-utility rescue workflow that's become standard."},
-    {"num": 2784, "title": "zx81 tape recovery", "why": "Larry's discovery of Martin Vindahl's zx81-dat-tape-reader (frequency-based, 3.2 kHz detection instead of amplitude) — the tool that unlocks the otherwise unrecoverable ZX81 WAV case."},
-    {"num": 6541, "title": "From Eric Johnson, by way of Jack Boatwright", "why": "Jack — a Yahoo-era surplus-hardware lifeline since 2002 — loses most of his saved collection to a 2024 garage fire and ships the survivors (tapes, Oliger hardware, a -02 prototype 2068 board) to David. Clearest cross-era continuity thread."},
-    {"num": 9137, "title": "A work in progress software catalog", "why": "2026 second-order use of the archive: David's WordPress plugin auto-describes ~1,000 archived 2068 programs from their BASIC source and renders them as a retro shareware catalog — what preservation enables once it's done."}
+    {
+      "num": 65,
+      "title": "T/S 2068 Library Tape Archiving Process",
+      "why": "Long-running worked example of digitizing a 1980s club library tape, which Michael Hart picked up again in 2026 with the FW-TSUG-II WAVs."
+    },
+    {
+      "num": 778,
+      "title": "Help me fix a file in The Crown?",
+      "why": "Hard-case recovery: ON ERR autorun, R Tape errors, FUSE versus Zesarux, and TAP/TZX concatenation for level tapes."
+    },
+    {
+      "num": 1048,
+      "title": "A plethora of programs",
+      "why": "David's Zebra tape haul (Tech-Draw, Sprites 2068, QED) and Ryan's tape2wav-then-tzxwav round-trip, plus the move to TOSEC naming."
+    },
+    {
+      "num": 1164,
+      "title": "A couple tapes for you to play around with",
+      "why": "CATS library tapes 8 and 9 and PC-DRAW digitized and converted with MakeTZX 2.33 and WinTZX."
+    },
+    {
+      "num": 607,
+      "title": "zx81 tape recovery",
+      "why": "Introduces the frequency-based zx81-dat-tape-reader for ZX81 WAVs and documents getting it running."
+    },
+    {
+      "num": 1056,
+      "title": "Archiving \"Timeblasters\" by Calliope Software",
+      "why": "Tape archiving plus Z80 disassembly of a Dan Tandberg TS1000 game."
+    },
+    {
+      "num": 926,
+      "title": "Archiving \"Metagraphics\" by Calliope Software",
+      "why": "ZX81 WAVs uploaded to archive.org, with a discussion of which tools produce ZX81 TZX files."
+    },
+    {
+      "num": 1154,
+      "title": "Adventures in .tap and .tzx",
+      "why": "Troubleshooting loading TAP/TZX from a phone into a real 2068; the deaf EAR input needs a powered speaker."
+    },
+    {
+      "num": 1403,
+      "title": "Blank Tape Recommendations?; was: Graphics One Liner - Archiving Interest?",
+      "why": "Practical advice on blank cassettes, tape types and recorders with TONE controls for archiving."
+    },
+    {
+      "num": 647,
+      "title": "From Eric Johnson, by way of Jack Boatwright",
+      "why": "Jack Boatwright's fire-salvaged tapes and hardware reach David for archiving."
+    }
   ]
 }

@@ -1,0 +1,1344 @@
+ This meeting is being recorded.
+ Oh, Polly, you've got to...
+ Maybe it'll stop in a second.
+ Oh, Spotlight for me. There we go. Cool.
+ Alright. Today is Sunday, June 21st.
+ Happy Father's Day to, you know, those people who have
+ children that have bought them terrible ties today.
+ Whatever it is that, you know, your children have bought you.
+ And I know that there are a couple of fathers, a couple of fathers here.
+ Just before we started, Tim showed us new occupants of his house, little floppy-eared, four-legged rabbits, because I was saying that I was going down some silly rabbit holes over the past day or two.
+ so we'll start with that uh uh over the past let me think about this over the past
+ month and a half maybe or two months ish um
+ we have the we the people working on the tsp code the tsp code team as it were
+ um have been trying to get the latest version uh ready to to be able to test and get it to work
+ on um on everybody's hardware and one of the things that um ricardo and i talked about at vcf
+ east was um implementing gustavo's protocol on both ports and what this means is gustavo wrote
+ the software for the TSPCO
+ that runs on the 2068 side.
+ He wrote this protocol a long time ago,
+ the TPI protocol.
+ And the way that Gustavo wrote it,
+ it wants to use two ports.
+ Port 15 is a control port,
+ And port 14 is where the data goes back and forth between the PICO board and the 2068.
+ And when Ricardo started, he had a hard time figuring out how to get the PICO to talk on both of those ports.
+ And so I used Claude, and Claude proposed a solution that turned out to work.
+ So, cool.
+ That led to using Claude to do a bunch of other things to try to figure out issues.
+ And as it turned out, there was a lot of work getting that protocol working on the Pico side.
+ But it does work.
+ And so that entire branch of exploration is on GitHub right now.
+ If Ryan yesterday was trying to do something, one of the things that that branch will do now is if you upload a basic, you know, Timex Sinclair basic program up to GitHub, and it's a plain text file, but it, you know, ends with .bas.
+ Zmakebase, which is this really cool Python script that can take a text file of Sinclair Basic,
+ and it'll compile it into a TAP file that you can then load in your 2068,
+ or as it was originally written into your Spectrum.
+ Zmakebase is now running on that GitHub environment, so you upload a basic file in text, and it will compile that into a TAP file.
+ But Ryan's test suite program isn't just a single program, it's a program, but there's also a bunch of other files within his TAP file that the test suite uses.
+ And so we were talking about a week or two ago about this.
+ And the question was, well, how do we do this?
+ And I said, you know, I'll go ask Claude.
+ Just, you know, let me know how you want it configured.
+ And Ryan forged ahead and tried to, you know, get GitHub to run a Unix command with pipes in it and et cetera.
+ And it kind of, you know, got upset and choked.
+ So he emails me about this, and I wrote him back, and I said, yeah, I didn't expect that to work on the first try, and that I would, you know, look into it.
+ But that I was, I was at that moment, this was yesterday, working through the idea of a Pascal compiler.
+ And now there's a Pascal for the Spectrum called HiSoft Pascal, and it got ported to the 2068.
+ So there's a 2068 specific version of HiSoft Pascal.
+ And David Solly, who sometimes joins us, has written a number of articles that were like in Sir Clive Alive, the newsletter, and other newsletters.
+ And he's a big, big fan of Pascal for running it on the 2068.
+ And he used it with his Larkin disk system.
+ And so I was thinking about this because I had just finished getting,
+ again, working with Claude, getting a fourth to run on the 2068.
+ Unfortunately, Adam is not here to make fun of me for my love of fourth.
+ So I thought, you know, after getting the fourth running, I was like, oh, well, what about a Pascal?
+ Because Timex, if you dig deep enough into their documentation, one of the things that it's like buried super, super deep in the specification for cartridges.
+ There's two kinds of cartridges and a language cartridge, a language ROM operating system, I think was what it says, LROS versus AROS.
+ And AROS is an application and that would be like the states and capitals cartridge is an AROS.
+ And OS64, the 64 column cartridge that Zebra made, that's an LROS.
+ So buried deep in one of the documents about how to make cartridges that Timex produced was the idea that they were going to bring out a Pascal and a logo for the Timex, right?
+ And this is the LROS has this option to specify which of these languages it was going to be.
+ So I was like, cool. What if we had that Pascal that Timex never did?
+ So, I opened Claude. I fed Claude documentation about HiSoft Pascal. I fed it the HiSoft Pascal tap file, which it opened, decompiles, looks at how HiSoft implements Pascal.
+ and i said in my initial um query to claude was you know can we make can we make a cartridge out
+ of this and make it an lros that replaces the um um the timex rom and uh so it does all this work
+ and it points out to me that replacing the timex rom means having to bring in all the routines all
+ the things that Timex ROM does
+ into this cartridge. And instead
+ it would be better to
+ put
+ Pascal
+ into the Pascal
+ interpreter itself
+ or compiler rather, into
+ a cartridge
+ and then use all the routines
+ that exist in the 268. It's like, cool, well then
+ at that point, we don't really need a cartridge, do we?
+ But I also wanted it to work with
+ And there's a point here in getting to it. I also wanted it to work with the Pico, the TSPico, right? And a long time ago, Ricardo and Ryan and we were having a meeting and I had mentioned my thought of what if we used the TSPico to replace the floating point calculator routines that are built into Sinclair's run.
+ So there's this whole set of routines that do math built in.
+ It's like a little calculator sub-module within the Sinclair ROM.
+ And they all run off of restart 28, if I recall correctly.
+ In order to use them, you push a couple values into a stack.
+ You call restart 28.
+ It pulls the things off.
+ it does the, you know, the simple math, like the plus, the minus, the division, but it also does
+ the complex math, you know, the cosines and the, you know, all the craziness, right? And
+ especially with the complex math, it's not super fast. This is a known little, you know,
+ sort of slow spot in the Sinclair ROM. So my thought was, we implement all of that stuff
+ over on the TSPCO, and instead of, you know, the Z80 doing all these calculations, it just
+ sends the data to the PICO. The PICO does the math and sends it back. And, you know, I gave this
+ to Claude as an example of how the Pico could be involved in Pascal.
+ And so it immediately, you know, saw the value of that and said, you know, proposed to me
+ a couple solutions.
+ One is a Pascal that runs entirely on the 2068, but has, you know, the various limitations
+ like, you know, the Pascal compiler takes up a certain amount of memory, which leaves
+ you only a certain amount of memory for your Pascal program. Or you can move all of that heavy
+ lifting to the Pico and use the 2068 as a front end, where it's an editor and that's where you
+ issue the commands and stuff, but all of the compilation takes place on the Pico. And so as
+ a proof of concept it proposed implementing my idea of the moving the calculator stuff off to
+ the pico to test first this is the rabbit hole that i i mentioned to ryan so i wrote some code
+ i have yet to test to run this code because i need to run it on a physical pico and i've just
+ been using Fuse, the Fuse emulator so far. Anyway, point being, exploring Pascal, Pascal might run
+ on the Pico versus being, you know, because we already have a compiler, HiSoft Pascal, that runs
+ on the 2068, and it would be TSPicoAware, so it would, you know, know about the commands, and it
+ would use the underlying communication structure to do its magic.
+ So that was one rabbit hole that I was exploring.
+ And then the other sort of nonsense that I got into my head this morning was,
+ oh, what about a video game?
+ And I didn't have any video game in mind.
+ um i just was like you know give me some give me some proposals and it gave me a couple ideas and
+ one of which was uh you know and and i wanted to use you know the features of the 2068 so one of
+ the proposals it gave me was a side-scrolling shooter like defender the video game defender
+ But using the Timex high color mode, which is higher resolution than the spectrum can do and has less of the color clash problem that the spectrum has.
+ And for the folks who don't know what that means, color in Sinclair Basic works this way.
+ You can put whatever you want on the pixel layer, and the pixel layer for the spectrum is 256 by 192.
+ You can specify the color for a given pixel, except that colors are at a 32 by 24 block arrangement.
+ So you have to be super, super careful about where you put your colors and where you put your pixels because you end up with something called color clash on the spectrum.
+ So the colors are super blocky.
+ The pixels can be, you know, high resolution.
+ If you want to do black and white, cool, no problem.
+ You start introducing colors, you start getting these really weird blocks of colors, right?
+ So Timex, one of the things that they did with the SCLD was added some color, high-res color modes.
+ And one of those is this 8 by 1.
+ So you still have that block size where it's 8 pixels wide, but it's only 1 pixel high.
+ And so you get this really nice color resolution.
+ me let me switch to sharing my screen so here's a few here's his fuse this is the program that
+ i've been futzing around with with claude today and this white blob by the way i i i refined what
+ it had suggested and said let's do uh defender meets chop lifter so you've got little you know
+ white people at the bottom that you're supposed to pick up with your spaceship this oh i got this
+ white blob uh i i don't know what this white blob is supposed to be it claims that this is a spaceship
+ it's also oh i'm gonna have to tell it whoops um i asked her to put a ts in the middle of the
+ spaceship which uh works in one direction when you are moving off to the right but i don't know
+ if you can see this when you flip and move off to the left it becomes a a 2t uh you know and it does
+ this cool side scrolling stuff and you can see uh you know you can see like in the ground especially
+ um the oops let me move down there we go oh and there's there's base there's the whole base i'm
+ to move down and it's going to automatically pick up the people as I go past them. There should be
+ one more person. Oh no, I must have picked them all up. And maybe I've deposited them too. I don't
+ know. Uh, this is, you know, early on in the development process, but this is a Claude's idea
+ of a video game um i told it about the uh the um using a udg with a uh checkerboard pattern
+ to get additional colors so you'll see the very base of the ground is green but you know
+ just above that it's that you know dotted uh so you get a slightly darker-esque green
+ anyway this is the this is the silliest rabbit hole
+ that i have gone down thus far with um with my pal clod anyway
+ uh i thought y'all might enjoy that uh ridiculousness yeah it kind of looks like
+ the original 1930s flash gordon spaceship really okay yeah so if you bring up uh original flash
+ gordon spaceship or doctor okay let me look yeah it's a 1930s 1940s style uh spaceship
+ the kind of round can with a couple of engines on it and a pointy nose
+ i'm just doing a google right now but yeah i mean so okay just so you understand like so part
+ of the font that you would run into at this point say you complete this program at this point it's
+ pretty much technically uncopyrightable and again we've got these things coming from different
+ places with where the ai is pulling in stuff from other places that you know it's there's a question
+ of whether the ai is violating anybody's copyright in actually generating this and things like that
+ So, I mean, as an academic exercise, no problem playing with the AI and stuff like that, but you need to understand that if you're going to make a product and sell it at this point, if you go to this level with AI generating things for you, you are likely to run into problems sooner or later.
+ Yeah, yeah, yeah.
+ that kind of thing and so exactly to your to your point um locally i i see all sorts of uh you know
+ software out there that folks have written using various ai tools and yeah i wonder you know how
+ well that's going to stand up when somebody you know decides to decides to sue basically
+ and say you might have to look for the sneaky compu serve gag where everything posted on a
+ CompuServe belonged to CompuServe.
+ I do remember that weird copyright message that they had, yes.
+ Yes.
+ So, anyway.
+ Yeah, and frankly, Mowgli, I don't think I have come up with anything
+ that would be considered an original idea thus far.
+ Well, yeah, I'm just saying I like to put this caveat in
+ whenever people start talking about ai because it's something you have to remember when you're
+ working with ai yeah one of the things that um one of the things that i have especially noticed
+ is that and this should be you know comes no surprise to anybody who's worked with with ai
+ is that it is its knowledge is broad uh but but super shallow you know it's it's like this
+ extremely fine layer of water
+ across everything.
+ And I, you know, when it comes to
+ like working with it for work,
+ work, I spend a lot of time
+ being the actual expert
+ telling it, no, that's actually
+ not how this thing works.
+ Anyway.
+ I
+ uh um uh anyway uh yes um there's a there's a fig fourth now available for the 2068 and it
+ runs as a cartridge so if you are the single only other person who likes fourth uh like me
+ um you can you can play with that i see tim shaking his head clearly tim is not a fourth
+ aficionado. And when I say
+ aficionado, I know
+ about this much
+ about Forth right now.
+ So I'm considering the learning
+ experience. This is my opportunity.
+ Since
+ we have
+ Jeff Burrell
+ and I don't know
+ is
+ oh shoot
+ we had somebody new for a second
+ but it looks like they dropped away
+ I was hoping
+ Jeff, the other Jeff
+ might come
+ I signed up for
+ three
+ tables worth
+ of footage
+ at VCF Midwest
+ which they're doing it
+ in in eight foot increments this year so i signed up for 24 feet worth of tablage um which will uh
+ i think give us plenty of room for the folks like like i know jeff um
+ jeff vet is coming um and he wants to show stuff and um carl miles is coming and he wants to show
+ his stuff and um i don't know if ingo's gonna come but i'm sure uh ingo um
+ ingo will have something to send me that i can put out on the table and we can show off his
+ his stuff uh so let me put that out there by the way if you have a thing project you know program
+ a physical object whatever and you would like um me to try to show it off somehow rep it at vcf
+ midwest absolutely uh just you know um let me know uh send me you know send me a note email
+ whatever um and we'll we'll coordinate we'll figure it out and uh i'll figure out how to get
+ that to um you know how to get to vcf midwest you know get the hardware to run it whatever
+ anyway
+ that was
+ those are the ridiculous things that I've been working on
+ how about
+ y'all
+ I see Greg
+ can I put you on the spot and ask you about
+ your programs that you've been
+ working on for the past
+ year plus
+ I think
+ like your
+ your
+ I've forgotten the name of that
+ five-word, five-letter word puzzle game
+ that you were working on?
+ Wordle?
+ Thank you, Wordle, yes.
+ I don't know, Greg's muted.
+ I wonder if Greg's even...
+ Greg may have joined and is just not listening to us.
+ Hey, Joe, how's the restoration
+ to that that that train wreck of a 1000 i sent you i haven't gotten to that one yet i started on
+ the the easier one the one with the orange wires all over on the keyboard oh those really funky
+ key switches yeah so i started on that and um it needed some well the keyboard the membrane
+ keyboard of course is completely rotted away so it's a total lost cause as soon as you touch the
+ the ribbons they start cracking and falling apart so i concentrated on basically taking that
+ keyboard apart and rewiring it because there were so many bad solder joints and and shorting out
+ wires that i could never actually get anything to work because it was constantly shorting out i said
+ okay scrap this we'll start all over so i've rewired that and made a connection and uh kind
+ I glued the case back together because there was a broken post so maybe by the time I get back home
+ I'll be able to screw that all together and that will be one completely done and then that one
+ that's full of clear lucite I dug around in my random stuff and found an old monitor like a very
+ early LCD monitor that they had completely smoked but it had a relatively thick lucite
+ uh light distribution panel yeah that i'll be able to cut up and replace those two broken side
+ pieces so oh my gosh yeah so i was gonna 3d print something for that but i think i'm gonna build it
+ out of that other piece of loose tight so it looks kind of like it was originally so that's
+ my next next one i'll get to that one and then like uh three other zx81 boards just basically
+ pulled the chips out clean the sockets put them back in and they just worked so i made sure that
+ they had you know uh composite mods done on them and they're you know ready to go i was thinking
+ making them as demo machines for whatever we want to hook to them like that voice box oh yeah i could
+ make that say some you know welcome to the you know welcome to the um you know computer fest or
+ whatever you wanted to say give me give me some phrases and i'll try to uh program them up so that
+ it can say those things and people can just hit one or two or three buttons and and it'll say
+ three or four different phrases cool okay yeah awesome yeah so um um almost nobody knows this
+ uh uh when bob swoger died john um
+ john his last name is now escaping me uh his widow uh called on the the folks in the
+ at that point the timex the the chicago area timex user group had long since dissolved
+ um and bob swoker was was super super active in um all of these user groups in uh chicago
+ the timex one in particular he was the moving force behind getting the um sir clive alive
+ newsletter started and then you know helping push it keeping keeping it going for 12-ish years
+ um anyway when he died uh um one of his friends his wife called in folks and
+ clean out the attic and etc she wanted she wanted to reclaim her home apparently
+ um so john went over and he got a bunch of stuff and he sent a bunch of stuff to me one of which
+ was this um 81 slash 1000 that somebody had taken out of its case and built a kind of
+ wedge-shaped
+ lucite
+ case. It was a quarter-inch thick
+ lucite. They'd cut these
+ giant, thick
+ pieces of plastic and
+ glued them together with whatever the magic glue
+ is you use on lucite.
+ Had built a little
+ tape
+ signal monitor,
+ but one of those LED
+ level things like you used to see in
+ Tick Players a long time ago.
+ built one of those, and it was inside the case, put these big silver handles on the front so you
+ could pick this thing up like it was some giant piece of rack equipment, and then inexplicitly
+ made a keyboard out of those really terrible Radio Shack push buttons that you used to be able
+ to get. And those push buttons are fine if all you need to do is push that button once in a while
+ as a keyboard incredibly torturous and then the whoever this person was they made uh this little
+ strips of paper that went in between the rows to tell you remind them what the keys were that didn't
+ so anyway over the course of 40 plus years this thing kind of fell apart and broke whatever
+ so i sent it to joe and joe's restoring it i'm going to be bringing it to you know vcf midwest
+ and other other shows as an example of the kind of or level of craziness that some of us used to
+ engage in um you know back in the day we would you know felt free to just re-home recase our
+ our computers into you know creative uh creations even if uh the end result especially in the
+ keyboard, was not actually an improvement over the existing Sinclair keyboard. So this will be
+ a thing of beauty and puzzlement. Hey, Jeff Burrell. I see you're off mute.
+ are you there jeff hello uh jeff mike asked me an email a couple days ago did we have an agenda
+ and i was like no not really but he wanted to know um he wanted to know where where we are on the
+ 2016 um minnesota all right
+ i've got too many too many balls in the air so i'm gonna have to get cracking here um so at any
+ rate this is the version three of the board um as you can see there's still some components that
+ need to be mounted on it um and uh i expect this will be the final version and i'll i'm going to
+ get around to working on this uh probably in the next couple of weeks uh one thing one thing i've
+ been working on is another board that i've designed which is a a small smaller board cheaper board for
+ doing much the same thing as the 2060 uh i'm in the process right now of getting some youtube
+ tutorials on how to write cores for this board that will directly transfer over to the 2060 board
+ and unfortunately feature creep is well it's more like feature gallop um so i've been finding things
+ that were acceptable when i was the only one writing cores and doing this stuff
+ but i'm gonna i need more documentation i need to simplicate things and you know just
+ so that's i've got if you've seen the dog from up it's like squirrel so
+ so what you're saying is you are an unhindered engineer uh unrestricted by by project scope
+ by uh you know project managers and day and david you well know just how dangerous that is
+ i i may be slightly familiar with that the charm is open loop
+ yeah bang bang controller style
+ so that's why i'm oh go ahead david i was gonna say the 2060 board um they they sent it to you
+ with uh with the little um um extra bits i noticed yeah so uh i they would do that since
+ they're mounting uh surface mount on both sides oh right okay that makes sense yeah they have to
+ fit that into their pick and place and into their um reflow oven uh standard racks so that's why
+ come that way very cool very cool um yeah and you know on the software side uh we're trying to wrap
+ up that update for the pico itself and then um ricardo and uh uh ryan and all the other people
+ who wish to write the software for the 2060 can engage in that.
+ Hey, Greg, you say you're available now.
+ Can you hear me?
+ We can.
+ Did your children release you?
+ Yeah, pretty much.
+ So it was, yeah, so, so yeah, I've got, I unfortunately won't be able to make it to the Chicago show this year, but I'll, I'll be in a remote village in Alaska.
+ So.
+ Is that an improvement?
+ I don't know.
+ Okay.
+ It's different, but yeah, I, I might have some stuff I can send so someone can be showing.
+ um i had to discover this past week i've been working on that that music video thing with the
+ chris cv and the biggest problem is and it's been it's been it's just been on the scenes it's been
+ dragging on forever but uh one of the biggest problems is i really would like it to play the
+ music and it's been driving me crazy and then i had an epiphany last week and that i've got a
+ zxband plus the joystick port can behave as a serial port uh with but it's only a five volt
+ serial port so i ordered a cheap yellow display arduino the other day so i'll have it it has a
+ speaker it can play mp3s and has serial but it uses a 3.3 volt serial connection so i had to
+ order some hardware to convert between 3.3 and 5 volt but in theory i should be able to have it
+ you can hit the zx81 it will trigger the music to play from the arduino and get the lyrics to show
+ up at the same time oh my god that's my goal to try to have that if i get that done maybe i'll
+ send one up for you guys to show oh my god that would be hilarious wow i don't know why this has
+ been on it's why i keep playing with this but it just um that's that's crazy greg and and yeah
+ yeah that was pretty pretty entertaining to see uh last year when you when you had your little
+ setup yeah but you have to sync it up and everything that's what the only problem is
+ arduino and i have it's only going to be mono audio but we'll worry about getting a new jack
+ to make it stereo well you know um there's this there's this module that oh wait a minute wait a
+ minute um greg the open spanned i was about to said about to go and say there's this um i2c
+ dac module uda 1334 and the only reason i know about it is because jeff burrell um has picked
+ it for the 2060 and it's stereo and um the open spand which is this newer version of the zx
+ expand uses that module and i have and we can we can trigger uh playback yeah oh well yeah okay
+ awesome yeah i didn't even think about that greg i'll build you one of these and send it your way
+ You're using a, like a 1,000 and not a 1,500, right?
+ I have 1,000.
+ I have a 1,500.
+ Okay.
+ All right.
+ I mean, most of the stuff I do on the emulator, plus I do a lot of stuff on my Mr.
+ The FPGA.
+ Don Campbell is also working on, he's actually working on a revision to this board.
+ I can't remember what changes he's making, but he pointed out that the joystick port needs to be a different orientation than the default for the 1500.
+ So I just recently got a 1500.
+ I can test that out as well.
+ But I'll build you one and send it to you, and you can try that out.
+ I would love that.
+ That would be awesome.
+ Yeah.
+ And you don't have to pay it out of your pocket.
+ tell me what it costs for the parts and everything and i'll pay for it yeah yeah well no worries
+ we'll get we'll figure it out um but yeah for the you know the the 81 1000 folks um this open span
+ is dirt cheap i think i ordered like 50 of these these circuit boards and i have 20-ish of the pico
+ that it uses is this little this is a the newer um pico chip the rp 2350 and it's got uh you
+ probably can't see it in the video but it's got two rows of of um headers here uh two rows of of
+ holes for headers rather um kind of like the one that that um jeff found for to use for the 2060
+ module and also what's what i what i really appreciated about this design the z expand
+ is um is long and low uh and you can 3d print a case for it that makes it look like a um
+ like a memotech model yeah yeah um but but it depends on uh uh a through
+ needing a needing a socket with uh with deep tails and you can't get the way you used to do
+ this a long time ago was you'd buy a socket that was a wire wrap socket which had really long tails
+ really nice long tails and you you know you put it through your circuit board and then you would
+ have a little uh bit of circuit board that looked like the edge connector of the 81 and so you you
+ know you'd put that in uh uh perpendicular to your circuit board you'd solder those tails and it would
+ create you know an extension slot and uh the folks who designed this designed it to be both plugged
+ directly into the back of a uh of a 20 uh 1000 or 81 um so you can you can solder in an edge
+ connector directly here but also they put uh they put a little edge connector here
+ so that you can um plug it into a um um an expansion bus so if you have a an expansion
+ bus for your 81 slash 1000 with you know sockets you can just plug it in that way kind of a kind
+ of cool thing um nice little design all right greg so yeah get your you greg you your timeline is um
+ end of august okay the show in chicago is the 13th and the 14th of september or so
+ yeah there's a slight possibility i can fly back from i'll be flying back from alaska i could route
+ it through there i can get my flight maybe catch the last day but we'll see yeah i'm just i'm not
+ going to touch the alaska thing anymore i know i'm sorry no it's it's it you know more power to you
+ whatever whatever you you enjoy about uh you know going to i mean i'm sure alaska's fine
+ in the summer with flies and other you know having spent summers in the adirondacks with
+ black flies i'm sure alaska's even better well i'll be in the backwoods with some indigenous
+ people for a big indigenous celebration so maybe i'll eat some bear in your name or something
+ there you go there you go cool cool um hey peyton i'm curious to know if you have been working on
+ that amazing 3d design um you did for the 2068 if you've done any more work your video
+ went away and you're still off mic i don't know i'm here oh you're there okay no unfortunately i
+ not had really any time to work on that uh model but i'm hoping to get back to it and potentially
+ have it uh you know fixed up sometime before vcf okay cool cool oh were you were you gonna be coming
+ to to vcf in yes sweet certainly will be there sweet um yeah you know uh uh
+ vcf is is huge and uh very um
+ for you know oh it'll be bigger this year it'll be bigger this year right exactly and for you know
+ old hardware nerds it's it's great because you get to see all sorts of craziness that like you
+ only read about in bite magazine right um and even older um uh but you know half of that to me is
+ also getting to hang out with my timex pals and harassing harassing mogli i'm just looking forward
+ to the malort shops again yeah maybe oh you guys really partied what's that mogli you guys really
+ partied when i wasn't around you well we'll get you involved yeah well i mean again the the big
+ problem is i'm gonna be busy most of friday and saturday yeah that tends to take out most of the
+ weekend as it were so but you are are you gonna try to have like a table where you well like you
+ did last year we at least have your stuff showing yeah well i'm gonna have two tables or at least i
+ signed up for two tables okay cool so um what i'm gonna have i have no idea at this point i have some
+ ideas of of interesting and weird stuff uh and the rest of it we'll we'll see uh what me and
+ my friend jim get done by by september basically
+ cool cool um i'll see if i can work a timex sinclair of some sort into it
+ well you've got that you've got that desk that that timex desk uh yeah well the desk is sort of
+ portable but yeah i mean it's it would be a possibility although the other thing is it's
+ small enough it's kind of a pain to work into the way they have their table situations uh unless i
+ got them well i could say i'd take a six foot and an eight foot table and then that leaves two foot
+ for the desk which would be enough or i don't know we'll see how big physically is this thing
+ oh the desk is pretty small i mean it's the guy hand built it okay uh so it's um if you ever saw
+ those terminal desks from the 1970s uh or like the 1980s that are basically just a flat table
+ and then like kind of a u a c-shaped frame that holds the table up he built something roughly
+ about that size so i would i would say it's like probably close to two feet wide um maybe a hair
+ over and probably not quite two feet deep and things like that um we did we did rebuild the
+ uh entire electricity feed to it because uh my friend looked at it and said yeah no we're not
+ turning that on um so uh so it has been rehabilitated uh effectively made less dangerous
+ made less dangerous and less likely to cause
+ fire
+ this reminds me
+ of one of the things that
+ I sent Joe
+ that came from John
+ who's now here, John Mark Mobley
+ came from Bob
+ via John
+ and that is this
+ highly
+ customized 1000
+ And whoever customized their 1,000, they did what's called this dead bug approach where you take the ICs that you're going to use and you glue them topside down to the circuit board so that the legs stick up like a dead bug.
+ And in this, you know, then most people sort of fold those over so that the legs are actually horizontal.
+ And this one 1000 that is now in Joe's possession has lots of that on it, with just wires going all over the place.
+ And of course, there's no documentation whatsoever, so we have no clue what these things do.
+ maybe joe will figure that out before uh before the unix uh time clock runs out in 2032
+ maybe there's a nerdy reference maybe uh i thought the time clock runs out in 2038
+ oh is it 2038 i'm sorry see i think it's 2038 yeah yeah
+ hey carl hey guys how you doing doing all right are you relaxed busy uh yeah
+ yeah one of those things speaking of mogli now that i'm seeing mogli there you know i still got
+ your two 1500s you know and they're pretty much uh done okay so i don't know if you yeah i can
+ Well, and I definitely should bring the suitcase again.
+ The suitcase is always fun.
+ So, okay.
+ Yeah, so I don't know if you want me to ship those back to you or just wait till...
+ If you're coming to VCF, that's fine.
+ If you want to get rid of them, I'll happily pay for shipping and all that stuff.
+ Just let me know.
+ But either way, you can send me an email and let me know how you want to do it.
+ I'm good either way.
+ Okay.
+ yeah i just didn't want you to think i was holding on to him for some kind of princely
+ ransom oh i'm i'm not worried yeah i'm not no not worried about that at all but they're working
+ good in fact i still got to pay stewart god dang that reminds me see i hate when he does stuff like
+ that because i knew this was going to happen that uh it was like at the very end of the year and he
+ didn't want me to pay him because of the taxes and then i forgot to pay him and uh you know so i owe
+ him money but uh yeah i mean it's not a big deal i'm sure but still but we had to get those little
+ uh composite uh boards from them that's what i needed and that's uh so they they have good
+ composite out of them now so plus what do we do on those god it's been a while we put new keyboard
+ membranes in there yeah that's right and so all that's good carl um yeah i was just i was just
+ wondering about that because somebody had somebody had posted i think on facebook that they tried to
+ put a composite mod on their 1500 and i think um i think it turned out the way that that turned out
+ for me when i tried to do one of those simple transistor based composite mods it's it's like
+ super low contrast it's bizarre right it's dark but the so it sounds like the the little module
+ that um that's that uh stewart sells works yep do you have to do anything special
+ not that i recall i may i may open one of the ones back up just to take the pictures make sure
+ i don't know that i took pictures like it's been a while so but i'll do that and then uh but i don't
+ recall it being anything special it's just like basically putting into like a 1000 and and you
+ get decent contrast out of it oh yeah it looks beautiful okay okay all right cool yeah the
+ transistor mod is just yeah you're right it needs another follower transit or something in there to
+ boost it or something but yeah it's and i didn't want to go through that so these things were already
+ built and i know you know i've put in like like half a dozen of them or more now now so uh you
+ know yeah they work they work good yeah um so i i recently bought another 1500 because
+ at vcf east it dawned on me that i was like oh i only have you know 81s 1000s 2068 and you know
+ I didn't have this thing to even sit on the table, right?
+ I'd given all my 1500s away to, you know, to people.
+ I mean, at one point I had like three.
+ Personally, I had no interest in the 1500.
+ But, you know, when you're showing these things,
+ all of a sudden it's like, oh, wait a minute.
+ People probably want to see this thing.
+ So I bought one off of eBay and I've done nothing with it.
+ I haven't even opened it.
+ I haven't even powered it up yet to see if it works.
+ Um, but yeah, one of the, one of the first things I'm going to, I'm going to get a hold
+ of Stuart then and get one of his modules and, yeah, and do that mod.
+ Cool.
+ Okay, good.
+ And I remember, uh, too, that, uh, what's his name?
+ David, uh, I can't remember his last.
+ La Finis.
+ Yes.
+ Yes.
+ So he sent me a, uh, he sent me his board, his 2068 board.
+ And apparently the story behind this was he had plugged the div MMC into the 2068,
+ of course, directly spectrum, right.
+ which is a spectrum bus uh device and uh i don't know he must have done work on it because you know
+ pretty much most everything was socketed in there he lifted some traces so he had some
+ you know bodge wires going around to fix that and so he sent me the board i took a look at it
+ and it's an interesting failure mode it'll you know kind of boots up and you see
+ you know you actually see the copyright symbols down on the bottom which is interesting and
+ But there's those three blocks, you know, typically that you get, you know, three horizontal blocks that are across the screen at certain places, right?
+ Which obviously line up to some RAM addresses, right, that it's using for the video RAM.
+ Yeah.
+ And it can't clear those, right?
+ So it can't, that's the problem, is it can't clear those for some reason.
+ It can't write to them or whatever.
+ And so, yeah, it'll just crash again, right?
+ And it'll just keep cycling.
+ you'll see the copyright symbols those three blocks and then it kind of crashes and it does
+ it over and over and over again and i did find one ttl chip pad the one 245 but that really just
+ buffers the bus um it doesn't really go into anything of any significance inside the 268 the
+ other one does of course that one uh multiplexes the uh address lines to the video memory right
+ for the sdl yeah that one if that was bad it probably wouldn't even work but anyway uh swapped
+ that out but it like i said didn't do anything because it doesn't really go to any major signals
+ it just buffers stuff onto the on the bus on the expansion bus so eventually you know i talked to
+ him and said well it's you want me to pull the scld off you know and i can throw it into my mule
+ machine that uh you know i guess i kind of got from ryan you know it was one of his machines but
+ you know i put all the everything socketed in it right even the scld that's kind of the intention
+ i had with that machine if i ever got a machine that had a suspected bad scld i could you know
+ hot air it off of there and put it into this machine and that's what we did
+ and yeah it's uh it's the scld it does the same thing in the uh the test machine
+ so i don't know what happened to it it's i might ask him if i can keep that because it's like kind
+ of a nice failure mode uh but um it's obviously has something to do with the writing to the video
+ memory i think because it can obviously write to some of it because it clears that because you can
+ see the copyright symbol so i mean the machine's kind of working it's not like it's just dead
+ obviously it wouldn't show copyright symbols if if it wasn't working at all but um uh you know
+ then i put the my spectrum diagnostic cartridge on it that i you know i built that board for i still
+ got to work on that but anyway uh and that actually works you know i can hear the beeping
+ i can't really see the video too much because like i said it's got video ram problems but you
+ know it beeps beeps beep you know like it don't normally does and um but that has its own romp
+ right so i think what's happening is is it can't clear the video area ram properly so then it
+ starts booting and it starts to set up the system variables and then it starts using them and then
+ crashes because they're they're effed up they're they're random you know and then that and then
+ just starts that cycle over and over again so it does work you know like i said so part part of the
+ scld is bad it's probably the video ram writing maybe or reading or i don't know what it is but
+ uh it's not all of the scld that's bad in fact about you know a thermal you know i ran a thermal
+ camera over it and uh even the scld didn't even get hot you know it's not even you know a lot of
+ times when chips fail they they get hot um but this doesn't even get warm so interesting so
+ interestingly enough there's a guy antonio and where is he um well he's in europe somewhere
+ i i can't remember um but he he messaged me on on facebook quite often and he um
+ he has designed an scld replacement for the tc 2068 um and and you know has got it successfully
+ built as a board and tested it in his in you know several tc 2068s um got it all all debugged and
+ working and he ordered a uh ts 2068 i does he have it by now the last update i had from him
+ was that uh uh it was sitting in customs he paid a lot a lot of money for the for this 2068 um
+ he didn't he didn't give me an opportunity to say hey let me find you a machine
+ he just went off and got one on ebay um but yeah his goal is to take his work that he's done for
+ the tc and move it over to the to the ts so uh there's a there's a distinct possibility that
+ we'll have at some point in the not too distant future a drop-in replacement and by drop-in i
+ I mean, you know, you have to do what you did, Carl, hot air the SCLD off.
+ And I think he does the same thing, puts in a socket and then puts his thing into the socket.
+ Yeah, because I'd mention that to David because that's kind of why I bring this up is because I know he was doing that.
+ They proved that it worked over there.
+ Yeah, this is an entirely different guy from the Lode CX.
+ Oh, really?
+ Yeah, yeah, yeah.
+ Okay.
+ Yeah, yeah.
+ And, I mean, you know, very enthusiastic, very – part of what I may be, you know, interpreting here is just language differences.
+ Like, English is not his first language, you know.
+ But, yeah, he posts about his work on Facebook and, you know, messages me about it a lot.
+ And, you know, he's making decent progress.
+ So, like I said, I expect that we would see some, you know, something from him by the end of this year or next year.
+ Okay.
+ Which would be totally crazy.
+ Put it in his ear that, you know, we have a, we actually have a machine that could use that.
+ We have machines that this could apply to, yes.
+ Yeah, I know the one that they did in Portugal, that's, you know, the PAL 2068 SCOD is different pinouts.
+ right obviously there that has things on it that we don't in our and ours so i don't know
+ what he's doing if he's making a pin for pin replacement or if it's going okay yeah pin for
+ pin so drop in replacement okay yeah i'll let david know too because you know he was like well
+ you know i've got another 2068 that i could use maybe some parts of this one on but i'm like you
+ know maybe if that's going to happen then we can you know i can find another socket and put it on
+ yours and uh fix the one lifted pin that i i don't know why that lifted but you know hey 40 year old
+ printed circuit board you get what you get um and um so yeah i'd like to try something you know
+ we've kind of gone down the route of you know maybe somebody has some of those scld chips that
+ you know i know that the one cat's place i think group actually bought some of them but you know i
+ i can't believe that people would have actually used those all up but maybe this is the first
+ time i've had a machine with a bona fide bad scld in it you know what i mean and i've worked on a
+ lot of machines and um you know they've never had a bad scld but then again i don't think anybody
+ plugged a spectrum peripheral into it and uh and lived to tell the tale there so yeah i don't know
+ um so it's been a while since you've you've joined us carl and one of the things that um
+ and and you're the you're the you're part of the reason here um one of the things that uh i worked
+ on uh ryan had this idea um of somehow mining the groups.io messages for uh you know threads that
+ people you know answers to sort of common questions or projects that people have worked
+ on that kind of jazz right um like for instance you know ryan uh did a deep dive into the def fn
+ and what you can do with that and um you know and so he built his own little page for himself
+ where he started listing these things out and a month ago uh he and i were talking and he said well
+ you know could we do that with the entirety of the the groups.io which i did and then turned into
+ this web page and now i have this little script that i run on my computer once a week that just
+ picks up the new email and you know looks and says is this uh an update to an existing thing
+ is it a new thing you know where does it fit you know into the puzzle right um and both uh adam
+ and i when the yahoo groups went down there was an option to download that entire archive and we
+ both did and i grabbed i grabbed it and put um apparently i put two copies up on archive.org i
+ don't i don't know what i was thinking but um so i grabbed that and ran that through my you know
+ uh my not me claude uh code magic um and so as of like two weeks ago i had this web page
+ um that documents all of our email traffic on these two lists going back to 2000 and let me
+ just share my screen real quick here and so uh i shared that with uh with ryan showed him you know
+ what it looked like and stuff um and i'll put this i think i've you know what i've added this um
+ i've added this url to my footer in my signature in um in groups.io
+ so it's it's definitely going out there um but yeah as over the course of
+ 25 years years yeah yeah 2001 september 30th so we're coming up on on yeah 24 years um
+ uh 13 000 messages which is kind of crazy um and so it's it's got this like you go here you go to
+ this browse topics page and it's picked up on you know uh things like uh doing the cartridges and
+ floppy disk systems this ts1510 um page describes um yeah describes that that work
+ that you've had you and and and ryan and adam you know um so there's there's like links into
+ to the threads in groups.io for instance if it's groups.io uh if it's yahoo it links to the archive
+ page for that um right so you know people come and ask questions about you know composite mods
+ all the time or whatever and so that's there as well um so that's that's topics then there's this
+ separate projects page and it you know tries to sort through stuff that um you know folks have
+ talked about on on the list like for instance a while back oh actually starting in 2009 uh jeff
+ burrell you know has um been been using fpgas to uh you know experiment with uh you know
+ re-implementing the 2068 expanding the 2068 in some way uh so that goes back to the yahoo group
+ um right and then here's your you know your cartridge thing as a right as a project page
+ right um and then there's like here's brian's uh deaf fn uh uh page and um since bill we talked so
+ much about bill miller you know with tom's not with him's you know rescue effort of the bill
+ miller collection which is now a capitalized proper noun thing um that has its own uh its own its own
+ page interesting this is really cool but what it did not pick up because you have not really talked
+ too much about this in the um in the groups.io is the thing that is behind you on your screen
+ the 1068 right that has largely been discussed in the zoom meetings and uh and so you know in
+ every time i every time i show this to ryan he's like yeah but what about this other stuff
+ and so the last time he said that was yeah but what about the zoom meetings so um it's gone
+ through 109 zoom recordings so a we've had more than 100 and i think jeff feta called us out on
+ this why didn't we have a you know a 100 meeting celebration because didn't really realize now
+ we've been doing this for you know so many so long now that we've had we have a more than 190
+ 109 of these things i'll do it at 128 there we go thank you awesome
+ um so uh it used um on the mac there's a thing called uh whisper which uh does
+ um speech to text and it used whisper to make a transcript of all of those meeting recordings
+ and then it did that same sort of you know what projects did they talk about who were the people
+ so i had to like you know give the list of names um of people so that it would you know get our
+ names uh you know reasonably correct uh and be able to make you know that cross connection right
+ And so, like I said, your 1068 project, as far as groups.io, doesn't really exist.
+ But it exists in the Zoom meetings, 25 meetings.
+ And you can go to each one and see, you know, like you started talking about this in May of 2023, essentially.
+ interesting and i wonder what it's because i don't even think i thought of the 1068 back then
+ but hey you know maybe it was something along those lines i guess yeah it somehow fits into
+ the right massive overall thread right uh you know like this uh this 10 1560 right bus module
+ that you've talked about you know you're you're um taking us uh uh the cd 2000 yeah that that
+ is that brazilian i forgot is there's a thing from brazil the i think serenzi was still portugal
+ i think okay yeah yeah the the 2000 and making it look like a 2000 prototype right um but yeah
+ it's so it's cool it makes it you know draws the connections um interesting it points out that you
+ don't have a github carl yeah i need to do that that would make it easier to uh because i think
+ what's his name too um oh i was looking at ebay or i have stuff for the 1510 you know saved on
+ ebay so when one comes up i kind of get a notice about it and i see he's selling a uh and you know
+ i don't have any problem with it but he's selling basically my boards inside a 3d printed case
+ right that uh that uh simulate and then you got what's his name that made a 1510 replica
+ yeah don right yeah uh crawford i saw that somebody made a 1510 replica and is making
+ cartridges it'll fit into the into the upper slot there and uh you know so that's that's awesome
+ that people are taking that even further you know it's not something that i had thought of ever
+ doing that you know my idea was just you know let's get a board working and then let's expand
+ on the four cartridges that we know timex made right because who cares about well i'm not saying
+ who cares about them obviously people care about them but you know that's that was our stepping
+ stones to actually figuring out or you know ryan's stepping stones i should say because he did the
+ software side of that but you know figuring out how we can cartrify cartridgeify you know regular
+ software so i mean because i don't think too many people really want to load stuff by tape these
+ days anymore so i mean sure there's some nostalgia to it but after you get a couple of uh tape read
+ errors after spending five minutes loading 3d monster maze it gets a little old and i just want
+ it loaded and i want it now you know that's the way we are now right i want it now so i'm glad to
+ see that uh you know that's it's kind of spurred on some some further development because that's
+ i mean it's really cool that it looks like a 1510 cartridge player but you can put i think
+ basically my cartridge i think he modified my circuitry so that it would fit in there and it
+ would work with a because i i guess realistically you can make a cartridge case right a 3d printed
+ case and actually put a you know a big eprom in there whatever and then it would look like
+ a 1510 cartridge but it would have the 30 some game well at least the four games right i think
+ he went with the four game version because you get to the 32 version you need to you need the
+ switches yeah and there's no place for that on there so well if i recall from what don said
+ about the design that he and david spinet are working on um all of the smarts lives on the 1510
+ board itself um because he pointed you know he said exactly what you said you can't
+ make a cartridge with uh you know a 3d printed enclosure that will also let you put a you know
+ any problem in there right right um and so what he's doing is making uh a pcb that'll go in a
+ cartridge that is essentially the switch it selects which of the things on you know from the
+ the that is actually in the main board beneath uh is going to run interesting yeah well the other
+ thing i kind of thought of too is well you know this is way to vent is you could have its own it
+ could have its own os on it right so it would take over the rom in the 1500 and it would just
+ bring up a menu of the games that are in the cartridge right and then you'd pick a cartridge
+ and then it would somehow remember that
+ and then kick into the 1500 OS, right?
+ And then load the cartridge that you had selected
+ from previously selecting it.
+ So that way you wouldn't have to put switches
+ in the 1510 unit itself, you know,
+ it would all be software driven.
+ But again, that's the pie in the sky.
+ But I mean, that's certainly something that could be done.
+ Yeah, and not too difficult.
+ Same thing with the 268.
+ imagine if somebody made a multi cart or i'm sure there's probably a multi cart out there for the
+ 2068 so you could have multiple cartridge games or programs on a single cartridge right but you
+ know it gets down to how do you select which one you want that's uh you know easy way is to switch
+ into the displays um but certainly could be done you know program how do they say it
+ programmatically so it would just require a little bit more uh well a lot more technical
+ you know to actually take over the 1500 and display video of a menu system but
+ yeah could be done yeah how is your 1068 are you have you been able to pick that up
+ recently i'm gonna have some time here so yeah i'm gonna look back at that like i said that kind
+ of is i was working on that uh what i call it the 1560 yeah you know the whole expansion thing
+ where all of that stuff was you just plug it into the 1000 and you have all of that capability
+ but a lot of the a lot of the technology you know that's in that 1560 obviously is in the 1068
+ right like the joysticks the sound chip the all that stuff is they they're shared so i was kind
+ of hoping if i could get the 15 the 1560 working you know looks like we're down to memory the memory
+ thing i i'm gonna have to visit that that's really what's i think hanging us up and the kilos that
+ stuff you know i don't know what uh what um ingo has done you know because i you know when we were
+ at the last vcf you know i gave him three boards and all the parts and stuff like that so he could
+ make his own and then somebody else got involved got involved with it and i think ingo might have
+ sent him aboard and some parts for him to make yeah jay monday yeah so that he can kind of help
+ uh push this along but uh you know but now that i'm you know things are starting to shake out and
+ i'm having more time i'm gonna revisit that hopefully you know in the next couple of weeks
+ and start kind of banging out what the hell's going on there but it looks like it's a memory
+ you know because i know the joystick stuff works because that already worked in the previous
+ prototype um it's just a memory i think i kind of went way high in the sky with that right with
+ 512k chip and being able to yeah you select it with the jumpers but eventually i want to be able
+ to do that through software right but anyway one step at a time it doesn't work as it is right now
+ so you know there's obviously problems with it so uh because i think i had the m1 i think it's
+ around the m1 and the m1 not stuff is not working right anyway we'll we'll get to it but yeah yeah
+ it's definitely on my list because i want to get that going cool cool all right well i'll run this
+ meeting through uh uh through the through the chat and um it'll you know they're through the
+ scripts and it'll add it to that web page okay cool yeah yeah nameplate scripts uh-oh i don't know
+ um greg
+ maybe greg i um
+ i took that design and had it printed as a sticker
+ um but i don't think that what i made was the same size as the original i think i made smaller ones
+ um so um let me go look uh yeah the other thing too is i know i think i posted the file
+ up on groups.io maybe the ai has has done that but i i have a file that i made timex sinclair
+ 2068 2050 when that you know there's there's a whole page of them of different model numbers
+ because you know there's some of them that aren't even uh you know never produced right like a 2080
+ uh you know i made stuff like that because you have to you know benangle the digits around to
+ make it look right but anyway i know that those i made those now you could print them out on a
+ on a sticker but what i did is i just print them out on paper and then i use like packing tape
+ uh and go over it so it gives it kind of the shiny uh because the packing tape's kind of shiny
+ yeah uh i give it so it gives it it protects it for one thing because it's paper so if it gets wet
+ it won't really shouldn't really hurt it um and then on the back side i put you know like the
+ scotch double-sided tape that you can buy anywhere uh and then just you know trim it so that it'll
+ fit in there so that way if it sits it's on a sheet you can print it any size you want right
+ you can blow it up you can shrink it down but the dimensions of it are pretty much like the timex
+ logo so i mean you know it's not like too tall it's not too skinny it's not too what you know
+ it's i kind of mimicked it after the original i think the 2068 label because i have a lot of
+ 2068s that I got from Art Colgate right that they were you know he bought those secondhand
+ from Timex or whatever and they they all pulled off the uh you know anything that said Timex on
+ it they had to get rid of I guess so they pulled all the labels off they scratched out the Timex
+ on the on the serial number label they did all this stuff to get rid of anything that's at Timex
+ even on the cartridge door unfortunately they they ground out where it said Timex on the cartridge
+ door so it's kind of ground into the plastic a little bit there but anyway that's kind of was
+ the inspiration of making those is because i didn't have any of the original ones because they
+ they pulled them all off and uh but there's a there is a little file and if you can't find it
+ let me know i'll post it out there but yeah i got it i got it hang on i'm gonna put it in the chat
+ i think well you could share it too if you opened it up but yeah that way you'll see that way you'll
+ see all the different um uh model numbers so here's that message and then can i zoom in on this
+ uh i don't see that i can zoom in but you can download it and so yeah yeah there's a whole
+ there's 2020 2040 2060 2070 2080 2090 20 yeah they kind of repeat yeah 2030 i'll get printed
+ it on sticky paper and stick them on top of each other yeah i'll get the depth yeah yeah yeah yeah
+ so there's a 2048 you know which we never had a 2048 but you know you have to go in there and you
+ have to pixel manipulate all that stuff so that it looks identical to the fonts that timex were
+ using back then yeah yeah yeah and then carl you did some something similar to what i did which
+ um i went in um um you know design program and like pulled in grid lines in order to get all of
+ the numbers i just i went through and did all the numbers and then constructed you know once i had
+ the numbers i was able to to construct the various right the variations but no what i did here yeah
+ what i did here is i actually pulled in i scanned in a label a real one yeah yeah yeah so that way
+ I got the colors. Yeah, that's why I got the colors.
+ So it got the colors pretty much right from whatever the original emblem was.
+ Oh, that's not zooming.
+ Well, you could download it and then you could probably open it there.
+ Yeah, let me do that.
+ It's a small little file.
+ Let me stop sharing.
+ It's just a JPEG.
+ Yeah, I'll go download this.
+ I've got to reset my diamond large print reader's digest.
+ Yeah, but anytime I need a label like that, that's the file I use.
+ And I'll shrink it if it's, you know, like on the micro drives, the 2065s, you know, they're a smaller label.
+ So I'd shrink it down, you know, and see how that looked.
+ And anyway, you know, you can play with that file to get exactly, I think, what you're looking for.
+ Yeah.
+ Is this, so this is a JPEG.
+ Oh, let me show you, let me show this because you can see that you can see that you actually did scan it.
+ Sorry, I got to find Zoom again.
+ There we go.
+ because you can see the artifacts you can see the
+ the texture the texture of the silver right and the texture of the of the blue yeah it's a scanned
+ original scan of a 2068 label i think it's what i used yeah and then i just went in there with
+ paint or whatever and you know pixel manipulated the the numbers so that they would be exactly
+ what timex would have done if they wow you need to save your jpegs to this no compression
+ yeah i don't know what i did you know i did this years and years and years ago so i don't know what
+ the hell you don't think you have but it still looks pretty damn good yeah given that it's going
+ to be so infinitesimally small in reality i don't think compression is going to be that big right
+ oh man wow that's crazy carl cool i completely forgot that you did that yeah interesting
+ um that's why like i said i i needed those labels too because like i said i have a bunch
+ of machines that they peel them off yeah yeah so this is one of the things that um
+ like i'm still tuning this uh this archiving indexing script and this is one of the things
+ that uh that i need to do is tell it explicitly pull this you know even though there's like you
+ this was just one email message for from you and then there's like a little separate thread that
+ just has four messages you know in the in the grand scheme of 13 000 messages that's like you
+ know a tiny drop right right um and yet this is the kind of thing that i want to pull out and and
+ have you know um have it pull out and preserve on on that projects page and just call it done
+ or whatever but right just so that well you know it's like i said i i kind of just made it for me
+ actually back in that day but you know i mean i i obviously knew it was going to be something that
+ people could use that's why i posted it yeah hey thanks yeah greg you could print that on um
+ on card stock which will be a little thicker and then double-sided sticky tape the back of it
+ yeah i'll give it a try and see how it looks yeah i mean they you know avery makes sticker
+ things you can print out on too right that are sticky um and they kind of make them glossy they
+ make a matte however you kind of want it but that's just kind of how i do it as i just print
+ out a regular paper and then i put a packing tape over it and then you know push it down to make
+ sure you don't have any bubbles or anything in it so it looks but it gives it that shiny reflective
+ you know and being packing tape it kind of brings out the colors a little more you know when you put
+ tape on something like that it's glossy yeah yeah and you push it down and it really brings
+ brings the colors it makes the colors pop a little bit and then yeah just double-sided
+ plus that way you can trim it you know so maybe it's a little too wide and i might have made them
+ that way i don't know but you know at least you can trim the edges the ends uh not so much the
+ top and the bottom because that should be matching but hey you may need to trim that too
+ but you know that way you can print it a little bit bigger and shrink you know
+ the options are endless there well and these are all i mean i don't know i mean let me look at my
+ 1500 here that's roughly the same size the 1500 one i think on the on the machines themselves they
+ were all the same size like even the 1000 even the 1000 but you know the the one for the um the
+ ram pack oh it's tiny it's like an eighth of an inch tall or something right right it's very very
+ small you're right and i don't think i made any 1000 ones in there i think they're all 2000 stuff
+ So, yeah, I never really had the need for a sticker, like a emblem on the 1000 machines.
+ It was those 2068s, like I said, that they got pulled off.
+ Yeah.
+ But I think you're right.
+ I think from what I remember, all the dimensions, even on the 1000 to the 1500 to the 2068 on the machines, they're all the same, as far as I recall.
+ But you're right.
+ On the RAM pack, it's a tiny little thing.
+ And on the joystick, it's a sticker that they stuck on the side of the joystick.
+ So it's quite a bit bigger.
+ I don't even think it says 2090 on it.
+ It just says Timex Sinclair.
+ We just know it's a 2090 because I think it was on the packaging and stuff like that.
+ But it's nowhere that I recall on the joystick at all.
+ It just says Timex Sinclair Command Stick or something like that.
+ That's a good point.
+ That's a good point.
+ I wonder, I don't recall off the top of my head either.
+ I even think like the 1510 cartridge player, you know,
+ I think the sticker on that's the same size as the machines.
+ You know, anything that's kind of big enough where they could make it that size,
+ I think they did.
+ Yeah.
+ Looking at the pictures that I have of the 20, oh, the 2090,
+ it has this weird
+ I'll share this
+ it's just a sticker
+ sticker on the side that kind of sticks
+ the two halves together well I mean it's
+ screwed together but you have to
+ cut that every time I've taken them apart
+ you have to cut through the middle of that where the seam is
+ yep yep yep
+ because it goes right over that seam
+ yeah see it doesn't say 2090 anywhere
+ on there no it's just Timex and
+ Claire well and the Timex is white
+ on here right yeah
+ which i've never never paid any attention to but yeah looks like that one actually is cut
+ it does cut it to open it yeah yeah oh that one maybe not but and it's interesting to have two
+ lines there too here cut here uh yeah this is a this is a oh super yeah this is probably from
+ a catalog based on that picture i think and eric that looks like it i don't know if it's been cut
+ or if it's just looks like it's been cut yeah worn out but most of the time you have to get inside
+ those things i guess you don't have to cut it i know i've just you know taking the screws out and
+ you can fold it open right and it'll see those are cut too yep and that's just what most people
+ do is that way you know you don't f up the label yeah um not that we probably i couldn't probably
+ scan that in or somebody could make that too and make a whole new label at the right size for that
+ but anyway and the cartridge player oh it does say 1510 on it it does yeah and i think and i think
+ the size of it is like like on the 26th you know any other machines the dimensions of the nameplate
+ are the same yeah it's big enough that they could put it on there yeah there we go that's a bigger
+ picture yeah i just never made any in the in the 1000 series but it can easily be done interesting
+ okay see weird conversations when i get on here
+ you missed the the the silliness of you know the first half of the meeting oh okay that's okay
+ um cool i'll watch it later yeah yeah um frankly i am looking forward to i got my keycaps from
+ ingo and a lot of people got their keycaps from ingo uh jay monday posted a video on youtube
+ about them he did a little you know did the whole unboxing or i guess
+ un-enveloping opening envelope i don't know um and uh uh you know he did that but i'm looking
+ forward to um having something to put those on because i really want to put i really want
+ you know ingo's bigger you know his kilo zed thing right uh with that that full-size keyboard
+ and then I want your 1068 inside.
+ Right.
+ Because, you know, you've got, I mean, I'm looking at the circuit board now
+ and you've got all the things.
+ Pretty much, pretty much, right.
+ I mean, all the things that most people would want, you know, other than color.
+ Yeah, yeah, yeah.
+ Yeah.
+ Yeah, I'm not going to suggest you talk to Paul about.
+ well we had thought about that initially that you know maybe right that he could give us you know
+ access to the chips and we could make a fab up a pc board where we would put his chip on there
+ so basically you'd get a chroma 81 inside you know inside yours kilos that but you know that's
+ that's down the road i don't even know if he would want to entertain something like that i don't
+ see why he wouldn't but you know still no i've been trying to dig to track one down forever
+ unfortunately yeah my fpga has it so i can do color but i've been trying to track one of those
+ boards down forever yeah you got to get on his waiting list and i have a chrome 81 i have a
+ chrome 80 and i was thinking of getting his he's got a spectrum one too a spectra spectra or
+ something like that i think he makes but yeah he only makes them very very sporadically so
+ yeah you don't get on his waiting list and you probably will never get one unless you get a third
+ and what so you have one carl what is the what's the magic in it well it's kind of like you know
+ same thing that jeff does it's a cpld or an fpga in there but it uh basically adds all these
+ capability sound more ram you know color obviously and cartridge port so you can put
+ And the cartridge ports that he makes is obviously mimicked after the interface 2, right, for the Spectrum.
+ The Spectrum 1, okay.
+ Right.
+ So that's the cartridges that he makes.
+ But you can make them work in the Chrome 81.
+ Same thing with the Chrome 80, right, which is the GX80 version.
+ And, I mean, he's got a good web page on it, too, if you're interested.
+ But like I said, they're not generally for sale.
+ because he makes them in batches and then you know he might not make them again for another year
+ it seems you know i'm sure he's a busy guy too but you know he's not like making those every
+ month it takes quite a while for him to you know get everything together and make that's why you
+ know if you want one definitely email him and get on the list that way when he does make a batch
+ whenever that is at least you'll get notified about it and they're not really particularly
+ cheap either um you know he's in britain too so that's uh you know you gotta pay conversion
+ pounds and all that but you know i think it was i want to say i mean it wasn't particularly
+ expensive maybe 150 bucks us 150 to 200 dollars i mean it's not a particular i tell you pay
+ shipping and stuff i was thinking it was around 200 yeah yeah and i bought some extra stuff with
+ it because it gives you like an extra cartridge or uh you know he can have add-ons when he makes
+ them so um you know it's definitely a cool uh you know i didn't play with it too much but uh i kind
+ of just wanted to get one when i could and i'll play with it eventually but you know it is nice
+ that he and he makes the colorized versions of software right so if you wanted a colorized
+ version of monster 3d 3d monster mage for instance he has it on his website
+ yeah yeah he's so not you know i guess and he kind of tells you how you can do it yourself
+ yeah you can patch you can you can patch an executable with it which just wants it to the
+ to the characters right when i was playing with that i needed it not on a character basis but by
+ you know position on screen so right right i've done it both ways and it's a neat little box you
+ know i mean the 81 and the 80 i don't know if the spectra is the same i think it is the case
+ that he puts them in i think they're all the same because they have the cartridge door
+ they have the cutouts for the i think a joystick port like i said that's another thing that's
+ included the joystick port and dip switch settings and all that stuff is in this 3d printed case that
+ ships it to you and you know it's a fully pretty much a turnkey product in my opinion you know it's
+ not just a board hanging off the back like like my cartridge adapter thing is it's a fully baked
+ product like a real commercial product i don't know yeah i don't know if you have a picture of
+ it dave or i you know i'm sure i'll bring the web page up let's see that's um people can kind
+ get an idea of what it looks like
+ anyway. Yeah.
+ Fruitcake. Yep.
+ Okay.
+ There we go. Alright.
+ So here's the
+ webpage on Paul
+ Pharaoh's website.
+ Yep. That's inside of it.
+ Oh, yeah. Oh, this looks like
+ a Xilinx.
+ Can I make this any bigger? Oh, yeah.
+ There we go.
+ Yeah, so it's a Xilinx FPGA.
+ I see what you mean by joystick, RS-230, SCART.
+ Oh, boy.
+ That's hilarious.
+ I mean, you know, SCART's really popular, and that's a nice...
+ Wow, that's a nice 3D-printed case.
+ Yeah, yeah.
+ The little hinge is...
+ Yep, the hinge comes on there.
+ And I think if you scroll down, it may show the cartridges that go in there.
+ Oh, let's see here.
+ Oh, there's nothing there, but there's a page where it shows the cartridges,
+ and they're 3D-printed, and they fit in there, too, but...
+ i will i will say that scart is actually really kind of a useful idea yeah um and there's lots
+ of scart to hdmi adapters out there so yeah yeah that's the whole principle is that basically the
+ tv has an interface called scart and you choose what you want to plug into it by buying the
+ appropriate uh connector uh interface so i mean i i have a uh a uh composite video to to scart
+ adapter uh because whenever i'm in a hotel over in europe uh i'm gonna want to watch my own video
+ my own dvds and basically i just use a portable dvd player and a scart adapter for it yeah
+ here's that rum cartridge you were talking about carl yeah yeah it looks nice
+ yeah um i had a i had a sony monitor that may have also been a tv but it had a scart um
+ interface this is you know well and scart also has multiple signals right it has composite some
+ of them have composite it has rgb uh you know so it's kind of a multi well yeah the connector
+ itself is a tap to a whole bunch of different kinds of signals and it's a matter of what adapter
+ you get and plug into it as to what signals of it you're using right and of course it depends on
+ what the original device is because it may not even put out some of those signals you know it
+ may not put out rgb but it has the composite so scart would still work but the rgb obviously
+ wouldn't and yeah here you can see some of the colorizations that he's this is crazy like this
+ color 49er um or whatever this this rush is look at those those are these unfortunately these
+ images are not clickable but right um wow wow it's a it's a it's a nice device to get but like
+ i said he i'm sure if you go to it like to order it it says yeah you got to get on his waiting list
+ availability i think yeah yeah in production available soon yeah so you definitely want to get
+ on the waiting list if you want to get one and he's got like i said the 80 the chroma 80
+ which is an 81 or an 80 version of it and um yeah i think you have to go further up even higher
+ oh so how many more how many more times uh than the uh zx81 cpu uh how much more power do you
+ think the uh add-on board has than the cpu itself there's a chroma 80 um uh three
+ you might be underselling it a little there yeah and this one comes in a white case which is kind
+ of cool oh yeah look at that yeah i don't need well you would want to match i mean come on yeah
+ of course exactly wouldn't you want an off-white case like a little bit yellowed white
+ well i mean you you have to put it in the sun for an appropriate length of time in order to
+ adjust the color oh yeah yeah to what your zx80 actually is but you know that blue is that a push
+ button yeah that blue push button that's pretty close to the um the zx80 blue that was yeah you
+ know on the keyboard yeah yeah see if there's a i'm just clicking here because oh shoot i thought
+ you would have a picture of the keyboard but no all right interesting and then like i said he has
+ the spectrum version too i think it's called the spectra but what would that what would be the
+ purpose of that other than cartridges because i'm just cartridges but it has you know i think
+ joystick ports built in where's the spectra yeah there's an interface okay so let's see
+ um i think the tv via scart produce rgb got it so that's that's a big yeah that's kind of like
+ your hdmi you know yeah that's a big feature yeah the spectra did not have the spectrum did not have
+ rgb out although the later ones did the later ones did yeah
+ uh okay so as a joystick oh 64 colors oh interesting and oh wow extra display modes
+ extra resolution
+ and then as you were saying
+ joystick
+ RS-232
+ you can use
+ those interface 2 ROM
+ cartridges
+ override
+ the built-in ROM
+ what oh there we go
+ I was going to say what no case
+ yeah it's the same case I think
+ as the
+ I don't know what that is
+ This is an adapter board.
+ Pass-through, maybe?
+ It says it's an adapter for the spectrum plus 2A and plus 3.
+ Oh, okay, yeah.
+ I don't know what the differences are there,
+ but clearly there's something involving a jumper and involving a...
+ It says D, I'm assuming that's a diode, but it's got a pinout.
+ Yeah, I think there's a little bit of a pin difference.
+ Yeah, I think the pinouts are a little different on those.
+ oh hello okay oh wow you mouse over it and you get the original image yeah that's an improvement
+ in terms of color uh depth and resolution for the spectrum wow like i don't have one of those
+ but uh obviously i was thinking about getting one but uh you know just to get the whole gamut
+ of what he has but of course one of the examples is a dalek
+ interesting okay what's availability on that one same thing it's probably gonna be the same thing
+ oh hello uh he's got some for the oh okay not bad interface i assume that means he has some
+ yeah there's a price there probably there's a price there yeah yeah i just don't think those
+ are as popular i think as uh chromas are yeah by now carl yeah yeah 72 pounds what is it probably
+ like 110 bucks or something like that so yeah probably somewhere in that neighborhood yeah
+ yeah yeah um hey tim i want to check with you anything you want to update on
+ Oh, and Jeff
+ You go, Tim
+ No, I actually don't have anything really to update on
+ Okay
+ 70 pounds is $92
+ as of today
+ Oh, okay
+ That's a bargain
+ And 29 cents, actually
+ Right, yeah
+ Jeff Coleman
+ You've been home
+ from VCF
+ southwest yes okay and um you picked up a box of or multiple boxes of stuff one large box full of
+ stuff yeah so i got the stuff out to joe and ryan oh okay cool cool um do you want to
+ talk about uh um further distribution of stuff or what um there was some interest in the 2068
+ because it seemed to be it worked um the keys the legends are kind of coming off or whatever but
+ operationally it looked like it's working fine but the gentleman was in england and then after
+ looking at the pricing for shipping it and uh import taxes and stuff like that i guess he chose not to
+ requested it so yeah I still got that the ZX81 I can't remember I don't think it had any video at
+ all and then the TS 1000 I think had just a solid screen the cursor never came up I think
+ I don't have my notes in front of me and then there's a boxed printer was it 2040
+ and a ge um tape recorder and then what was it like 10 bucks maybe something like that and then
+ it looks like a modem for the zedx 81 but i'm not positive i didn't open it yet but it's got the
+ uh phone cable connection in the back and um looks like it's like i guess an encased modem or
+ something so um okay uh was there anything in the paperwork about who the original owner was
+ there could have been i've still well that's one bummer about getting back from vcf my
+ windows 7 machine died and that's what my printer or my my scanner's hooked up to because it doesn't
+ compatible with 10 11 so i haven't pulled back out the paperwork because i wanted to scan it
+ and just see if there's some sort of original owner stuff in there.
+ But no, I haven't looked through all the paperwork yet.
+ I just wanted to know if maybe I've known them
+ because they were a member of Cats years ago.
+ Right, right.
+ Oh, that's right.
+ This came, there was something to indicate that this was a Cats person, right?
+ Mm-hmm.
+ Originally, yeah, something from the late 80s, which is when I was there.
+ So it would be nice to know if it's someone I recognize.
+ Yeah.
+ You sure there's no S-C-L-D chips hanging out in that box?
+ We're pretty sure.
+ I didn't see any of those unless they're in the modem-looking thing,
+ and it's kind of preserving them so they don't get stolen.
+ I don't know, but yeah.
+ Well, and Jeff, the person that you bought this from, where did they come from?
+ Do you recall?
+ I can't remember.
+ He's like an eBay seller, and he said,
+ Hey, I know you've got the Timex Sinclair table here.
+ You know, and I would just rather make a deal for your club, kind of get that into your thing,
+ or go to good homes if we can work out a deal, rather than, you know, putting up on eBay or whatever.
+ And that's why I was working with you and Tim to kind of at least get the stuff in the community.
+ So, yeah.
+ Okay.
+ Well, so the reason I ask you, because you are in Louisiana, VCF Southwest was in Texas.
+ Joan Keeley was a pretty active person.
+ She was a 2068 owner.
+ She might have had other systems, but she really liked her 2068.
+ And she was a Katz.
+ She was a member of many user groups, but she was a member of Katz.
+ Okay.
+ Remember correctly?
+ She was in Bracketville, Texas.
+ Yeah, yeah.
+ She was somewhere.
+ Yeah, I remember exactly where that is, Texas, but...
+ So I was in Del Rio, and to get to San Antonio,
+ to get to Bracketville, I remember commenting to her
+ that the only thing that Bracketville was known for
+ was the speed trap.
+ If you were going from Del Rio to San Antonio,
+ they would say, slow down Bracketville.
+ They really enforced that speed limit.
+ That's pretty funny.
+ So yeah, I mean, it could be somebody like Joan,
+ um you know that that um there's some other folks in texas but she was
+ she was uh you know had signed up to be a member for a lot of groups just in order to get their
+ newsletters um and then she would you know write them you know she would write them and say i've
+ written this program here put it in your newsletter she like she belonged to the um
+ um the sinkas group out of um out of um not binghamton somewhere near endicott it was it
+ was uh uh new york rather that is uh there were a lot of ibm folks because uh there was a big
+ ibm um presence in endicott new york uh so she was part of that group because i've seen her show
+ up on in their newsletter and on their user group tapes her programs she's still with us or no she
+ passed away a few years back i can't remember i saw her obituary somewhere um yeah unfortunately
+ um yeah mike's mike's mike asked if anybody built a color sin 81 um
+ So if you were a person who read Sync Magazine, Sync Magazine published an article in one of its later issues for this board that you could expand your 1000 with.
+ and it had the ti 9918 uh video chip the same one used in the in the ti computer
+ and the same one used in the coleco atom
+ msx and and the coleco vision and the atom they're the same thing yeah yeah yeah thank you greg
+ um so this guy uh dan roy uh designed this thing and he was not an engineer i talked to him
+ um a number of years ago and he worked someplace i can't remember what he's where he said he worked
+ but he worked someplace that had a lot of engineers and um uh so he got you know basically
+ his friends at work to help him uh design the singing it had some kind of sound interface memory
+ um stuff and uh let me just let me just bring up the page for this so um unfortunately
+ um one of the problems with his project is that it came out
+ roughly the same time as the um as the um
+ 2000 oh the article was published in no came out before the 2000 article was published in july
+ the july august 83 issue of uh of sync i'm just bringing it trying to bring it up right now um
+ no not chat share uh and it's going to take me a second that's deeper into the article
+ and you can see some schematics here come on oh that's robotics whoops
+ all right let's go forward then part of the problem with archive.org is you can specify
+ a page and it thinks the way the paging numbers happens on archive it gets messed up anyway so
+ this is dan's article about his thing and um comp usa not the not the store that we used to have
+ but this this company that sold some uh sinclair stuff they were going to um manufacture this okay
+ so it was i'm gonna go to single page mode here and zoom in so we can actually see the text right
+ okay so um the the the video features of the 9918a uh joystick port um i think when he said
+ unlimited character sets he's probably talking about features of the uh the 81 um
+ i'm trying to think did he talk about other features here let me scroll down because there's
+ a picture um sort of a a schematic and the way that the way that he implemented this was the way
+ that a lot of this sort of thing was implemented with um you know in this case it was rem statements
+ so he extended the basic to you know have read data restore for instance
+ and that was contained in a rom and somewhere down here is a block diagram there it is of the board
+ okay um so one of these probably this one this block this blob with that's labeled 12
+ that's probably the video chip um these uh slot one two three four five and six were um
+ card edge connectors and up further up in his in the article he mentions that you would have been
+ able to buy the uh experimenter cards from radio shack and plug them into those into those slots
+ i think yeah here we go there's a there's a schematic um and you can see a lot of buffering
+ there's that that video chip and on the next page should be there's the ram chips that you need the
+ the four RAM chips that you need for this design.
+ Oh, yeah, and he used RadioShack's analog joysticks,
+ not Atari joysticks, which uses switches,
+ which would have been interesting.
+ So it had to have a D-to-A converter somehow.
+ Yep, yep, exactly.
+ Or A-to-D converter.
+ And this uses the same sound chip.
+ i think that's the same sound chip that's either the same sound chip that was in the
+ the ti computer or it's the sound chip that you used to be able to buy from radio shack at about
+ the same time uh that's 76 489 i don't remember what the features are of that sound chip uh so
+ yeah anyway um this article was published in um in sync he called called it the color sin 81 i'm
+ going to go back one page to it and uh let me click on this link okay shoot this is not taking
+ me where i wanted to go let me go to companies because comp usa it didn't show a pcb for it
+ assume they sold one right right exactly uh comp usa here we go there's the color stint 81 and
+ okay so sync 36 page four let's go to that issue and make that full screen so this would be
+ three issues before the end of sync this is the end of 1983 and so here's
+ what's that you sure i thought i think kind of in the beginning of 84 they pretty much
+ got out of it but the there was uh issue four number one and then four number two was the last
+ issue okay that makes sense this is the november december right 83 issue right and so you can see
+ here coming soon colors in 81 watch their ads for details um and then you know of course they did not
+ come out with it um who was asking if somebody built that did did you did you built it no i did
+ not no no no i know you probably didn't but did somebody actually the guy the guy who designed it
+ uh dan roy uh built one and he said that he if i recall correctly when i talked to him he
+ the article said you could you know order uh some pcbs from him i think that he said that he sold a
+ few pcbs to people um so you know maybe be out there but they're definitely going to be rarer
+ than hen's teeth yeah well i mean the schematics there so you get thrown in
+ to a pcb software and you can make your own pcb but still well and the the thing is um you'd need
+ software and also um john oliger and fred knackbauer did a similar thing a couple years later
+ they design uh john designed a two-board um interface with the uh the 9918
+ um and then fred wrote the um fred wrote the rom extensions for it so that you could you know plug
+ this in the back of your your 1000 and use the 9918 as your video output you know with all the
+ color and everything and it just like worked you know the way the way the way that fred rewrote the
+ rewrote the rom it just worked what was the name of that one uh that was the jl
+ sorry i remember there's also one called color works that was advertised all over oh yeah that's
+ right that's right i don't know if that ever came out or if anybody ever got one
+ oh i forgot about that i mean it would be interesting to build it just for a nostalgia
+ purpose but like you said we would need the rom or the e-prom content you know for that for dan's
+ yeah and yeah without that it's like unless somebody's you know uh archived that somewhere
+ which i doubt no yeah i asked dan he said it was long gone um bummer so it's really no point
+ making it one of his moves yeah yeah um we have reached oh my god it's four o'clock that's so
+ quick um actually real quick you as you were scrolling through this stuff you guys see that
+ uh advertisement for that uh piece of plastic hardware the time works yes yeah did somebody
+ have one somebody showed one of those yeah the plastic let me spotlight you tim there you go
+ hold on a sec tim okay there we go oh my god how big is this
+ looks pretty good size oh okay so it's bigger than you oh that's huge
+ uh what two and two feet maybe yeah okay well design was put the monitor on yeah here right
+ cassettes went here
+ and it actually has a
+ thing for
+ Is that power?
+ There's a power switch on it too.
+ Yeah, on and off. What's on the bottom?
+ Is it just hollow?
+ Oh wow. That is a huge piece
+ of plastic.
+ Yeah, I have no idea what it costs to make.
+ Exactly.
+ It was in the Bill Miller collection. So far no one wanted one.
+ So I still have it.
+ Everybody wants one.
+ You know what, Tim?
+ Maybe that would be an amusing thing to take around to the VCFs.
+ Yeah, that would be good for displays.
+ Yeah.
+ Tim, I'll reach out to you.
+ Yeah, because it's got a little thing on the back where you plug in, I guess, the regular power adapter.
+ Right.
+ So basically, look at the back.
+ It plugs in here.
+ Oh, yeah.
+ It feeds across. Here's your switch.
+ Yeah.
+ And then it feeds out to be then run into the 1000 or 681.
+ I wonder where you're supposed to put your tape player, though.
+ No idea, but the siding here, is this where you said, a number of cassettes?
+ Yeah.
+ It holds the cassettes.
+ Well, you had to add.
+ Most important cassettes.
+ You had to add up, so.
+ And the monitor, I'm guessing the flat spot here is where the monitor sits.
+ Yeah.
+ the tv hopefully not a heavy one a small portable so hang on trying to get to that ad was it was
+ that the second magazine first right here here we go okay let me zoom out a little bit so we can
+ see oh yeah yeah your five most important cassettes that's hilarious uh we went right
+ past that okay yeah so there's the control center and your 13 inch black and white tv
+ okay so shows how is it the important part is it has room for the ram expansion exactly yeah
+ and there is a cutout for from taking the uh ram expansion for the printer
+ there's a cutout on the right see where i saw when you held it up that there was a hole on that side
+ of it underneath
+ so yeah there's room to run
+ cables out that. And there's also a small
+ hole in the bottom like where the ventilation
+ of the 1000 is
+ so it's ventilated
+ That's interesting with the
+ RAM pack right there
+ because the RAM pack
+ has to plug into the printer interface
+ thing because it has a pass-through
+ the RAM pack doesn't have a pass-through
+ so I mean it would even be deeper
+ it would even be deeper than you would
+ expect. Yeah
+ 30 bucks
+ one also actually might hope
+ that they arranged
+ it so that it holds the RAM pack
+ steady on the back of your
+ 1000 or ZX81
+ it is 9.5 inches deep
+ 9.5 inches deep
+ yeah
+ about 6 and 3
+ 3 quarters inches wide
+ it accommodates all
+ brands of all kinds
+ around packs that's what it says yeah it has the cassette player on the left does it have a does
+ it show yeah it doesn't really show cable going out that way to connect to the cassette player
+ no there isn't one on the left hand side there's no cutout for any audio cables what about in the
+ in the pocket where the
+ so there is a
+ so where the power comes in
+ okay
+ where the power comes in
+ there's a hole right here
+ I was also going to mention the one
+ this is the
+ where I'm assuming the ventilation is
+ the breather
+ on the side there's nothing at all
+ where the tape player is
+ on the back
+ on the back I noticed a big cut out
+ I mean it would be kind of like an expansion thing
+ but obviously the computer isn't
+ back that far.
+ Yeah, I don't know.
+ It would be almost nothing to just drill a little hole
+ in the one side for your audio
+ cables. So it would be easily adaptable.
+ That's crazy.
+ That's crazy.
+ Well, Dustin's been sitting outside
+ for a couple years now.
+ I had to knock off the spider webs.
+ I did notice
+ that ad and I was thinking, somebody
+ has one of those, I know.
+ i've got it now so it's tens now yeah okay tim well maybe it'll be david's so he can i'll reach
+ out to you i'm getting rid of stuff cool um oh let me just look at the calendar here real quick
+ go ahead what was it paul time yeah yeah um okay so monday july 6th is our next meeting
+ uh interesting okay and then two weeks later is the third sunday so
+ because monday uh okay anyway all right so yeah monday july 6th is our next meeting and um
+ there's a guy uh david stevenson who has written a version of xevious for the 81
+ uh that looks really cool and i've seen a video of somebody playing it on youtube
+ david um wrote a really nice lunar lander a couple years back he also does hardware projects
+ and um one of the cool things that he did um a number of years ago was a um
+ a keyboard module for the 81 that was wired similarly to the memo tech and you could order
+ from him the the the circuit boards that in like the assembled module um so the keyboard you know
+ and the key switches and the key caps and it came with those stick-on labels that you can get from
+ um uh for keyboard is the name of the company uh the stick-on labels there's uh this set that they
+ sell that has uh the 80 the 81 and the spectrum and then there was a little module that plugs into
+ the back of your 81 slash 1000 that has the interfacing for it um i'm trying to remember
+ if i think on the keyboard itself he had a arduino nano it might have been on the interface board
+ um and that that would let it act as a usb uh keyboard and then you could order a 3d printed
+ um contraption that this fit into to make it look nice as well uh so anyway david's
+ going to join us july 6th so we'll talk about xevious and all the other kinds of craziness
+ that he's been working on he is in did he say he was in australia i think he's in australia
+ so it'll be the middle of the day for him right i offered him sunday and he said no that's a no-go
+ whatever time this is in australia time was a no-go for him uh he said he said the the
+ monday was was much better tuesday for him um so that's that's what we're talking about uh on the
+ agenda for for the sixth so yeah i think australia is roughly 12 hours apart so yeah yeah this would
+ would be a no go yeah yeah yeah on that note um gentlemen you know those of you in countries that
+ celebrate father's day and you know have children go enjoy your terrible tie or whatever it is that
+ your uh children have given you because you know timex sinclair accessories are are are harder for
+ your children to find for you oh a timex sinclair tie that should be there oh my god oh yeah i'm
+ sure you can work on that i am you know what i i am now tempted to go see if that's a possibility
+ clothing line i think they can print anything so but yeah yeah yeah if they make t-shirts maybe
+ they make ties, too.
+ Yeah, yeah.
+ Pretty sure they could print it on a tie.
+ Yep.
+ All right, cool.
+ Talk to you guys in two weeks-ish.
+ Yep.
+ Right.
+ Right.

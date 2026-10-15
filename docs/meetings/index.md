@@ -1,9 +1,17 @@
 # Meeting Recaps
 
-Summaries of the **109** Timex/Sinclair Online User Group meetings (monthly Zoom calls). Each recap captures the project updates, technical answers, demos, and announcements from that meeting. *(Full recordings/transcripts are kept in the group's private archive.)*
+Summaries of the **117** Timex/Sinclair Online User Group meetings (monthly Zoom calls). Each recap captures the project updates, technical answers, demos, and announcements from that meeting. *(Full recordings/transcripts are kept in the group's private archive.)*
 
 ## 2026
 
+- **[October 5, 2026 — TSU Meeting MONDAY](2026-10-05-tsu-meeting-monday.md)** — John demoed TSWrite, a GEOS-inspired proportional WYSIWYG word processor for the TS2068 with images, ECM/hi-res views and RTF import/export  ·  TS-Pico, Openspand
+- **[September 20, 2026 — TSU Meeting SUNDAY](2026-09-20-tsu-meeting-sunday.md)** — VCF Midwest recap: three tables of TS gear, mods and restorations; the group plans to return next year with better project signage  ·  FPGA "Advanced 2068", Openspand, TS1510 Cartridge Interface Clone, TS-Pico
+- **[September 7, 2026 — TSU Meeting MONDAY](2026-09-07-tsu-meeting-monday.md)** — Charlie's new structured-BASIC replacement ROM for the TS2068, plus a public Forth ROM on the same kernel  ·  TS-Pico, Openspand, "1068" — Enhanced TS1000
+- **[August 23, 2026 — TSU Meeting SUNDAY](2026-08-23-tsu-meeting-sunday.md)** — John ported Spectrum Elite to a 64K TS2068 cartridge with AI help and built an ECM delta video codec  ·  Openspand, TS-Pico, Retro pixel converter, TS1510 Cartridge Interface Clone
+- **[August 3, 2026 — TSU Meeting MONDAY](2026-08-03-tsu-meeting-monday.md)** — KiloZed: free checkerboard replacement keycaps shipped to backers; new hot-swap keyboard PCB and ZX-Wespi carrier board fit in the case  ·  ZX-Wespi / Wespi-Nano, Openspand, "1068" — Enhanced TS1000, TS-Pico
+- **[July 19, 2026 — TSU Meeting SUNDAY](2026-07-19-tsu-meeting-sunday.md)** — John's high-colour (8x1 attribute) image viewer and slideshow with machine-code wipes, running on a real 2068 from the TS-Pico  ·  Retro pixel converter, TS-Pico, FPGA "Advanced 2068"
+- **[July 6, 2026 — TSU Meeting MONDAY](2026-07-06-tsu-meeting-monday.md)** — Guest David Stevenson walked through how his ZX81 Xevious works: triple-buffered display files and RLE-packed levels, all in 16K
+- **[June 21, 2026 — TSU Meeting SUNDAY](2026-06-21-tsu-meeting-sunday.md)** — TS-Pico: Gustavo's two-port TPI protocol now works on the Pico, and GitHub builds TAP files from .bas source with zmakebas  ·  TS-Pico, FPGA "Advanced 2068", "1068" — Enhanced TS1000, Openspand
 - **[June 1, 2026 — TSU Meeting MONDAY](2026-06-01-tsu-meeting-monday.md)** — Bill Miller fund used at VCF Southwest to rescue another walk-up Timex donation for preservation  ·  TS-Pico, The Bill Miller Collection, Library Tape Archiving Process
 - **[May 17, 2026 — TSU Meeting SUNDAY](2026-05-17-tsu-meeting-sunday.md)**  [:material-youtube:](https://youtu.be/rDwrsaWKnp4) — Jeff Burrell: 2060 BEU rev-2 in testers' hands, rev-3 to fab in June, first boards back late fall/winter  ·  FPGA "Advanced 2068", TS-Pico
 - **[May 4, 2026 — TSU Meeting MONDAY](2026-05-04-tsu-meeting-monday.md)**  [:material-youtube:](https://youtu.be/OZ9f7Bxzb9U) — David unboxed a Spain-ordered Ngo (ZX Spectrum Next clone) live on camera and compared it to the 2068.  ·  TS-Pico, ZX-Wespi / Wespi-Nano

@@ -1,20 +1,60 @@
 {
-  "summary_md": "The catch-all TS2068/TC2068 channel keeps returning to the same structural facts: the US **TS2068** is a Spectrum cousin rather than a clone (buffered buses, shifted /INT timing, non-standard AY ports, EXROM bank-switching, the SCLD's hi-res / 64-column / extra-colour modes), and the Portuguese **TC2068** is the cleaner board that fixed many of the US flaws. Joao Encarnado (\"Johnny Red\") reminds people in both eras that Timex USA quit but the Portuguese subsidiary kept iterating, and Polish hobbyists later bolted 128K compatibility onto the TC line (#1001052, #6932). The deepest dive on running unmodified Spectrum software is the 2006 \"ZX Spectrum ROM in TS2068\" marathon (#1001052), where Richard Atkinson and Jarek Adamski work out the **EXROM patches** that let a patched Spectrum 128 ROM coexist with EXROM-enabled boot, plus the /RESET-vs-latch race on port #7FFD that requires a software delay on real hardware.\n\nThe modern hardware story is dominated by **Carl Miles's repair work**. His multi-machine repair log (#5242) — diagnosing Ian's bodged board and bringing both of Ryan Gray's dead 2068s back, including one re-purposed as a permanent troubleshooting donor — is the most detailed teardown of TS2068 failure modes in the archive: lifted memory traces, dead Z80s, six-of-six bad RAMs, and the practical limits of how many desolder cycles a 1980s PCB tolerates. Jeff K's still-unanswered ask for a **TS2068 diagnostic cartridge** (could the TS Pico autoboot one?) feeds directly into Josef Jelinek's 2024 \"Any TS 2068 main PCB updates?\" thread (#6932), where Claudius posts a WIP redesigned schematic and Don Dindang's **Timex-Harlequin-2048** clone (home + EXROM, DOCK still missing) becomes the live reference design — with Claudius flagging that matching real TMX timing requires honoring the 15-T-state /INT shift (14321 vs Spectrum's 14336) or top-border-effect demos crash. Video quality is the other perennial: every new owner discovers the **noisy composite output**, and \"vbtinfo\"'s 2009 fix — a dedicated 7805 powering the SCLD (U3) directly to bypass the switching supply's ripple — is the canonical mod (#1001405); David Anderson's RGB-to-HDMI adapter (#530) and Don Dindang's twister board with selectable ROM are the modern equivalents.\n\nSoftware talk on the catch-all channel covers what's actually **exclusive to the 2068** versus ported. Adam Trionfo's poll (#1001429) settles on Vu-3D/Vu-Calc carts, Flight Simulator, and Hungry Horace as the short list, with Paulo Leite's 2068 Treasures site and the World of Spectrum Timex archive (Andrew Owen / cheveron) as the surviving catalogs. **Diamond Mike** by John Coffey was archived by David and tested by Adam on real hardware — the verdict is the game plays too fast even on a 2068, one life only, graphics garble after a few rounds (#3368); the kicker is that Coffey himself later joined the group. The Tad Painter **Speech Synthesizer** got a working recording from Adam after the library-loads-first trick (#1321 — drifted later into ZX Spectrum beeper music). \"Elite\" gets played via the Twister board / Spectrum ROM, with LensLock copy-protection the real obstacle until Adam finds the un-protected Beau-Jolly \"Supreme Challenge\" compilation (#876). The honest RPG answer (#4733): essentially none in native mode — use a 100%-BASIC Spectrum type-in, or z88dk to port C.\n\nA community-and-collections sub-thread runs through the recent era: the **Bill Miller Collection** dispersal (#4564), Stano Hrda's 2022 **Bratislava demos** that auto-detect US vs Portuguese AY ports and open into Adam's reading of Svelch's *Gaming the Iron Curtain* (#1098), and the 2009 \"Timex wants to talk to us\" thread (#1002258) where Bruno's contact with Timex's SVP of Technology promised answers about the TS3068, BEU 16MB plans, and unit-production numbers — the great unfinished business of the list. Tim H and Ryan Gray's TS2068 typeface project (#6907 — drifted half into ZX81 motherboard chatter) and David's AI-coded **Retro Pixel Converter / PixelPaste** image tools (#9261) are the current expressions of the same impulse. Drift cases: #4355 (\"Hello!\" / Paul DeMelto) is a new-member welcome that drifted into hardware-procurement coordination; #128 (#8924, \"Why people stuck with their Timex\") is a reflection thread driven by David's reading of period *Computer Shopper* articles.",
+  "summary_md": "The general TS2068 threads mostly cover what the machine is like to own, repair, and use. The Yahoo-era consensus about its weaknesses was blunt. Adam Trionfo, Bill Loguidice, and others agreed the composite video is the noisiest of any system they'd used, and \"Hello, new user here\" (2015) confirmed this was a known problem. In 2009 Vsevolod (vbtinfo) traced it to the internal 5V switching supply bleeding into the SCLD (U3), and fixed it by feeding U3 from its own 7805 regulator. That mod, plus a later power-supply mod by Rowokii, went into the Yahoo Files area alongside manuals such as the Zeus Z80 Assembler and the 128K interface rev C. Johnny Red explained that the TS2068 isolates its buses with buffers where the Spectrum and TC use resistors. Richard Atkinson and Jarek Adamski worked out patches and a reset-timing delay for running Spectrum 128 ROMs on a TS2068, the delay being needed because the 7FFD latch comes out of reset after the Z80. In the groups.io era, David Anderson's RGB adapter feeding an HDMI monitor (Adam's EM12A) replaced fiddling with the composite output. Adam used Eduardo Fuentes's colortest.tzx to show how far off the composite colours are.\n\nRepair know-how mostly comes from Carl Miles. In December 2023 he wrote up repairs to Ian's machine and Ryan Gray's two machines: all six DRAMs and the Z80 replaced, sockets added, and Ryan's 30-year-old donor board turned into an all-socketed test machine. Josef Jelinek's 2024 call for a cleaned-up main PCB led to Claudius's WIP replacement schematic and Don Dindang's Timex-Harlequin-2048 clone, which runs TS2068 home and EXROM from a 27256 but doesn't support DOCK banking yet. Claudius pointed out that real TC2048/2068 /INT timing is 15 T-states earlier than on the Spectrum, which matters for border-effect demos. Johnny Red noted that the Portuguese TC2068 had already reworked the board.\n\nSoftware and history threads round out the picture. The 2008 \"Best Exclusive TS 2068 Titles\" poll turned up native favourites (Vu-3D, Flight Simulator, Hungry Horace) and Paulo Leite's 2068 Treasures site, and Andrew Owen (cheveron) previewed the official Timex archive on World of Spectrum. Bruno (zxbruno) offered native 2068 tapes such as Multi-Draw and Tech-Draw Junior as TZX files and scanned The Best of Sum. In 2009 Bruno was contacted by Timex's Senior VP of Technology, and the group drew up questions about production numbers, the BEU, and the rumoured TS3068. In 2012, an estate dispersal led to the TS cartridge rarity discussion, with Eduardo offering a reader for dumping cartridge EPROMs. The groups.io years added Adam's recording of Tad Painter's software Speech Synthesizer and the archiving of John Coffey's native Boulder Dash-style Diamond Mike (Coffey later joined the group). Adam got a Lenslock-free Elite (from the Supreme Challenge compilation) running via the Spectrum ROM. Slovak demos ported by Stano Hrda's friend auto-detect TS2068 vs TC2048 AY ports. Late threads cover David's Retro Pixel Converter image tool with TS2068 modes, debugged by Josef, and why owners stayed with Timex machines so long: cost, and time already invested in learning the system.\n\nSeveral large threads only drift here. The Bill Miller collection (169 msgs) is mainly a Bay Area estate dispersal that Tim Swenson coordinated over Zoom, with a side recipe from Carl for TS1000-to-TS1500 conversions. \"Hello!\" is mostly about a TS1000 for a new artist member. The \"ZX Spectrum ROM in TS2068\" thread opened as a collection giveaway. The ZX81/TS1000 motherboard thread is half about the TS2068 typeface repo, and the \"New file uploaded\" thread is just Yahoo notifications.",
   "key_threads": [
-    {"num": 1001052, "title": "ZX Spectrum ROM in TS2068", "why": "Atkinson and Adamski's EXROM patches plus the /RESET vs #7FFD-latch race — the canonical 2006 deep dive on running Spectrum software on real US hardware."},
-    {"num": 5242, "title": "TS2068 Repairs Dec 2023 — Ian's Machine and Ryan's two TS2068 machines", "why": "Carl Miles's detailed multi-machine repair log — the archive's best teardown of real 2068 failure modes (memory chips, Z80, lifted traces) and the donor-machine reuse story."},
-    {"num": 6932, "title": "Any TS 2068 main PCB updates?", "why": "Josef Jelinek opens the modern PCB-replacement conversation; Claudius posts a WIP redesign and Don Dindang's Timex-Harlequin-2048 becomes the reference clone, with the critical /INT timing tradeoff between Spectrum and TMX behavior."},
-    {"num": 1001405, "title": "Video Blurry; was: TS 2068 - Sound/Hissing Problem", "why": "Where 'vbtinfo' arrives at the canonical composite-noise fix — a dedicated 7805 powering the SCLD directly to bypass switching-supply ripple."},
-    {"num": 530, "title": "My New 2068 Toys/RGB Monitor Adapter Works", "why": "David's RGB-to-HDMI adapter validated against Eduardo Fuentes's colortest.tzx — the modern alternative to fixing the composite output, with EM12A/EM12B monitor specifics."},
-    {"num": 4564, "title": "Bill Miller Collection (started as Bay Area Timex Sinclair)", "why": "Nick Schroeder's deceased-collector dispersal coordinated by Tim Swenson; the thread becomes a memorial to Miller and a reflection on un-tracked-down community members."},
-    {"num": 1098, "title": "Demos for the TS2068 from Bratislava — Central Europe", "why": "Stano Hrda's commissioned Spectrum demos auto-detecting US TS2068 vs Portuguese TC2048 AY ports — best recent example of European cross-pollination, drifting into Svelch's Iron Curtain history."},
-    {"num": 3368, "title": "\"Diamond Mike\" for T/S 2068 Archived", "why": "David's archive + Adam's real-hardware vs emulator testing of John Coffey's 2068-exclusive game — with the bonus that Coffey himself eventually joined the list."},
-    {"num": 1321, "title": "Demo Recording of Speech Synthesizer (2068)", "why": "Adam's working recording of Tad Painter's software speech synthesizer — figuring out the library-load order and applying a software low-pass filter to clean up the output."},
-    {"num": 876, "title": "Elite?", "why": "The years-long Elite-on-2068 quest — LensLock the real obstacle, Beau-Jolly 'Supreme Challenge' the un-protected version, and the txtelite.c 'Goat Soup' generator surfacing the math behind the game."},
-    {"num": 1001429, "title": "Best Exclusive TS 2068 Titles", "why": "The poll that settles the canonical 2068-exclusives short list — Vu-3D/Vu-Calc, Flight Simulator, Hungry Horace — and surfaces Paulo Leite's 2068 Treasures and the WoS Timex archive."},
-    {"num": 1002258, "title": "Timex wants to talk to us", "why": "Bruno's contact with Timex's SVP of Technology — the unfinished business of the list, with open questions about the TS3068, BEU 16MB, and production numbers."},
-    {"num": 6907, "title": "TS2068 typeface (drifted to ZX81 / TS1000 Motherboard)", "why": "Tim H and Ryan Gray publish a pixel-accurate 2068 font plus a rounder FontStruct variant on GitHub; thread drifts into Brett Hallen's modified US ZX81 and motherboard archaeology."},
-    {"num": 9261, "title": "That Guide to Games book and a new fun toy (Image conversion app)", "why": "David's AI-coded Retro Pixel Converter / PixelPaste — current expression of the community's image-conversion-for-2068 tradition, with Josef Jelinek's bug reports tightening the color math."},
-    {"num": 4355, "title": "Hello! (Paul DeMelto intro)", "why": "New-member welcome that drifts into community-coordinated hardware procurement — Jeff B offering to do an internal memory mod, David sourcing parts."}
+    {
+      "num": 1826,
+      "title": "Video Blurry; was: TS 2068 - Sound/Hissing Problem",
+      "why": "Diagnoses the TS2068's noisy video and gives vbtinfo's 7805-to-SCLD fix."
+    },
+    {
+      "num": 2046,
+      "title": "ZX Spectrum ROM in TS2068",
+      "why": "Bus-buffer differences from the Spectrum, plus Richard Atkinson's and Jarek Adamski's patches and reset-delay notes for running Spectrum 128 ROMs."
+    },
+    {
+      "num": 781,
+      "title": "TS2068 Repairs Dec 2023 -- Ian's Machine and Ryan's two TS2068 machines",
+      "why": "Carl Miles's detailed repair logs: DRAM/Z80 replacement, socketing, and building a test machine."
+    },
+    {
+      "num": 576,
+      "title": "Any TS 2068 main PCB updates?",
+      "why": "Replacement-board ideas, Don Dindang's Harlequin-2048 clone with TS2068 ROM support, and the /INT timing difference on Timex machines."
+    },
+    {
+      "num": 646,
+      "title": "My New 2068 Toys/RGB Monitor Adapter Works - Hooray!",
+      "why": "David's RGB adapter feeding an HDMI monitor, compared with composite using colortest.tzx."
+    },
+    {
+      "num": 1848,
+      "title": "Timex wants to talk to us",
+      "why": "A Timex executive contacts the group in 2009, and members draw up history questions (BEU, TS3068, production numbers)."
+    },
+    {
+      "num": 1843,
+      "title": "Best Exclusive TS 2068 Titles",
+      "why": "Members name the best native 2068 software, and the WoS Timex archive is announced."
+    },
+    {
+      "num": 748,
+      "title": "\"Diamond Mike\" for T/S 2068 Archived",
+      "why": "Archiving a rare native 2068 arcade game, and its author John Coffey joining the group."
+    },
+    {
+      "num": 669,
+      "title": "Demo Recording of Speech Synthesizer (2068)",
+      "why": "Gets Tad Painter's software speech synthesizer running and recorded."
+    },
+    {
+      "num": 877,
+      "title": "Elite?",
+      "why": "Getting Elite to run on a 2068 through the Spectrum ROM by using a Lenslock-free release."
+    },
+    {
+      "num": 164,
+      "title": "Why people stuck with their Timex computers for so long",
+      "why": "Recollections of why owners kept their Timex machines through the 1980s."
+    }
   ]
 }

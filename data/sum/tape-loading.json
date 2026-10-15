@@ -1,13 +1,55 @@
 {
-  "summary_md": "Tape preservation has been a steady concern of the community across both eras. Back in the Yahoo era the conversation was mostly about *what to save and how to send it around*: people with original Timex cassettes (e.g. the TS2050 cassette with the TS1000 Smart Terminal) would offer to record sides for others to convert, but were often blocked by lacking audio input or knowing only `.p` and a nascent `.tzx` spec that emulators barely supported. Practical advice was mundane — record mono, push the sample rate up, MP3 was good enough — but the impulse to archive was already there.\n\nIn the groups.io era a real pipeline emerged. Adam Trionfo's library-tape archiving (Ryan Gray's T/S 2068 Library Tape, the Calliope `Metagraphics` cassette, CATS library tapes, the Fort Worth TSUG-II tapes) set the pattern: record both sides as raw WAV, post them to archive.org, then let the tool wizards (Ryan Gray especially) convert. The toolchain the group has settled on is a chain of fallbacks — `tzxtools` (`tzxwav`, `tzxplay`, `tzxmerge`), `ZX81 Tape Converter` for `.p`/`.tzx`, mvindahl's frequency-based `zx81-dat-tape-reader` (3.2 kHz detection rather than amplitude) for marginal ZX81 tapes, leiradel's `tape2wav` to round-trip a `.tzx` that won't play, and FUSE's load-then-Save-As as the last resort when nothing else will read the audio. Jack Boatwright's 2024 garage fire turned into a major late-era preservation push when he shipped what survived to David for recovery.\n\nA second strand is *loading on real hardware*. The TS2068 is famously \"deaf\" on its EAR jack, and the group's collective wisdom — watch border colors for the leader tone, max the source volume, use a mono cable, and sometimes drive it through a powered speaker — gets repeated to every new owner. The TS2020 cassette recorder's special sauce is its TONE control; the Radio Shack Minisette-9 and various GE Silver Signature units are the recognized clones. Blank-tape sourcing (thrift stores, estate sales, bulk erasers, Type I \"normal position\") got worked out around 2022.\n\nFinally, the TS-Pico has quietly displaced tape for day-to-day use: load TAP/TZX from SD on real iron, with debugging threads like \"Help me fix a file in The Crown?\" showing how the community now stitches WAV → TZX → TAP and tests on emulator and Pico in parallel. Tape itself has become a *source format* to be rescued, not the working medium — except for the occasional reel-to-reel novelty build.",
+  "summary_md": "Getting a TS2068 to load from tape, or from a phone or PC standing in for a tape deck, is the most common newcomer question, and the group's answers have settled down. The 2068's EAR input is \"a bit deaf\": Ariel Ranieri advises putting a powered speaker between the audio source and the EAR jack. Jon recommends starting a tape at about 3/4 volume and adjusting in roughly 5% steps, using the border stripes as a level meter (aim for equal white and black bands during data). A mono cable helps, and Greg Skuza explained that plugging a mono plug into a stereo output can starve the signal. Ryan Gray and Carl Miles decoded what the border colours mean: hiss shows no stripes, any sound gives red/cyan stripes, and the leader tone gives thin bars. For decks, Carl recommends a shoebox recorder with a TONE control. The Radio Shack Realistic Minisette-9 and GE 3-5361 are close relatives of the TS2020, and Richard Burt's Simpson-Sears 20543 is another lookalike, though Richard now uses a MAXduino. Normal-position (Type I) tapes such as TDK D are the right blanks. Newcomer threads from 2023–24 (Adventures in .tap and .tzx, New proud TS2068 owner, Found a Timex Sinclair 2068) all follow this pattern, and many of those owners ended up on the TS-Pico, which loads TAPs from an SD card's /TAP folder.\n\nThe other half of the topic is converting tapes into archive files. In the Yahoo era, zxbruno gathered WAV/MP3 captures from members for conversion to TZX, as with the 2009 hunt for the TS1000 Smart Terminal side of the TS2050 cassette. Fred noted that ZX81/TS1000 programs go to .P files rather than TZX, and Oscar Koepke suggested mono, high-bitrate MP3 captures. In the groups.io era the toolchain grew: MakeTZX 2.33 and WinTZX (CATS library tapes 8 and 9), tzxtools tzxwav/tzxmerge, leiradel's tape2wav for TZX files with embedded audio, and FUSE's adaptive loader as the last resort. Ryan's working method in The Crown thread was to massage the audio in Audacity until FUSE loads it, then re-save using a header-reading utility. For ZX81/TS1000 tapes, Martin Vindahl's zx81-dat-tape-reader (which detects the 3.2 kHz frequency rather than amplitude) eventually let Joe VandeZande archive a pile of tapes. ZX81 Tape Converter, EightyOne's WAV loader and tape2wav fill the remaining gaps. In 2026, John Stroebel showed how EightyOne can record a TS2068 SAVE to WAV or play audio straight into a real machine.\n\nLong-running archiving projects include Ryan's 1980s T/S 2068 Library Tape and the Fort Worth TSUG material (2022–26, with Michael Hart posting FW-TSUG-II WAVs), Dan Tandberg's Metagraphics, and David Anderson's Zebra batch (Tech-Draw, Sprites 2068, QED). Jack Boatwright's fire-salvaged boxes in 2024 also produced many unarchived tapes. Several threads only drifted in: a TS1500 LOAD \"\" fault that turned out to be 2000-series audio being fed to a 1000-series machine, ZX81 SAVE levels too low (Larry Lorenson's transistor-buffer fix), the divMMC thread, the VCF Midwest 2025 photo thread, and a Hot-Z breakpoint sidebar inside the TS-Pico tape thread.",
   "key_threads": [
-    {"num": 1002173, "title": "Those who have the cassette that came with the TS2050", "why": "2009 Yahoo-era thread — earliest concrete archive request in the dump: preserve the TS1000 Smart Terminal side of the TS2050 cassette. Shows the era's bottleneck (no audio in, `.p` vs nascent `.tzx`) and the cross-border community pulling together."},
-    {"num": 2347, "title": "T/S 2068 Library Tape Archiving Process", "why": "Flagship modern archiving thread (64 msgs, 2022-2026). Adam's end-to-end account of capturing Ryan Gray's Fort Worth TSUG library tape — raw WAVs to archive.org, troubleshooting bad blocks with TZXTools, recovering programs like Tank that gave loading errors back in the 1980s."},
-    {"num": 5436, "title": "Help me fix a file in The Crown?", "why": "Concrete modern debugging walkthrough: David and Ryan dissect why FUSE loads a BASIC block that nothing else will, demonstrate `tzxmerge`/cat for stacking levels, and show how to make a multi-level game work from the Pico. The canonical \"how the group fixes a stubborn tape\" thread."},
-    {"num": 2784, "title": "zx81 tape recovery", "why": "Introduces mvindahl's frequency-based (3.2 kHz) `zx81-dat-tape-reader` for ZX81 audio that amplitude-based tools choke on. The thread also shows the group helping a non-programmer get Node.js running so he can chew through his tape pile."},
-    {"num": 6328, "title": "New proud TS2068 owner (and unable to load a program)", "why": "The canonical loading-troubleshooting playbook the group now hands new owners — Jon's incremental-volume method, Ryan's border-color reading (white → alternating → leader stripes), and the recommendation to just buy a Pico if you only need to *use* the machine."},
-    {"num": 6247, "title": "Timex/Sinclair 2020 Cassette Recorder clones", "why": "Captures the community knowledge about *which physical recorders work*: the Minisette-9, GE Silver Signature 3-5361, and why TS2020-like TONE control matters. Also folds in Carl's first-hand history of Art Colgate's TS2068 milling-machine shop in Albuquerque."},
-    {"num": 6541, "title": "From Eric Johnson, by way of Jack Boatwright", "why": "2024 Jack Boatwright garage-fire event — surviving tapes, disks, Oliger hardware and prototype boards shipped to David for recovery. A landmark late-era preservation moment and the source of much of what's been archived since."},
-    {"num": 2628, "title": "A couple tapes for you to play around with", "why": "David digitizes the CATS user-group library tapes (#8 and #9) plus PC-DRAW — exactly the kind of user-group library Adam had been asking after for years, finally crossing into the archive."}
+    {
+      "num": 696,
+      "title": "New proud TS2068 owner (and unable to load a program)",
+      "why": "The clearest how-to on volume levels and reading border stripes when loading from tape."
+    },
+    {
+      "num": 1154,
+      "title": "Adventures in .tap and .tzx",
+      "why": "Loading TAP/TZX from a phone, which settled that the 2068 is 'a bit deaf' and needs a powered speaker."
+    },
+    {
+      "num": 1403,
+      "title": "Blank Tape Recommendations?; was: Graphics One Liner - Archiving Interest?",
+      "why": "Advice on cassette types, shoebox decks with TONE controls, and the Minisette-9."
+    },
+    {
+      "num": 778,
+      "title": "Help me fix a file in The Crown?",
+      "why": "A worked example of rescuing a stubborn tape with FUSE, header utilities and tzxtools, and of concatenating TAPs."
+    },
+    {
+      "num": 65,
+      "title": "T/S 2068 Library Tape Archiving Process",
+      "why": "A four-year effort to recover 1980s library and FW-TSUG tapes from raw WAVs."
+    },
+    {
+      "num": 607,
+      "title": "zx81 tape recovery",
+      "why": "Introduces the frequency-based zx81-dat-tape-reader and how members got it running."
+    },
+    {
+      "num": 1164,
+      "title": "A couple tapes for you to play around with",
+      "why": "CATS library tapes 8 and 9 converted with MakeTZX/WinTZX and loaded on real hardware."
+    },
+    {
+      "num": 706,
+      "title": "Timex/Sinclair 2020 Cassette Recorder clones",
+      "why": "Lists the decks that are relatives of the TS2020 (Minisette-9, GE 3-5361, Sears 20543) and MAXduino as a replacement."
+    },
+    {
+      "num": 1048,
+      "title": "A plethora of programs",
+      "why": "The tape2wav → tzxwav round-trip for TZX files with embedded audio, and the Zebra tape batch."
+    },
+    {
+      "num": 24,
+      "title": "Emulators",
+      "why": "Saving from emulators to WAV and feeding EightyOne audio directly into a real machine."
+    }
   ]
 }

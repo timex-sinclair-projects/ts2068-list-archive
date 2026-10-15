@@ -1,8 +1,10 @@
 # Emulators
 
-**12 messages** · 2023-04-24 → 2025-06-24 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3299)
+**17 messages** · 2023-04-24 → 2026-08-20 · [Open thread on groups.io](https://ts2068.groups.io/g/main/message/3299)
 
-**Participants:** Timothy Swenson, Paul Anderson, David Anderson, larry lorenson, Michael A. Druckenmiller Sr, Adam Trionfo, tuciacarvalho
+**Participants:** John Stroebel via groups.io, Timothy Swenson, David Anderson, Paul Anderson, larry lorenson, Michael A. Druckenmiller Sr, Adam Trionfo, tuciacarvalho
+
+**Attachments in thread:** 5
 
 ## Messages
 
@@ -20,6 +22,21 @@
 | [8249](https://ts2068.groups.io/g/main/message/8249) | Mon, 23 Jun 2025 | Paul Anderson | Re: [TS2068] Emulators |
 | [8250](https://ts2068.groups.io/g/main/message/8250) | Mon, 23 Jun 2025 | David Anderson | Re: [TS2068] Emulators |
 | [8255](https://ts2068.groups.io/g/main/message/8255) | Tue, 24 Jun 2025 | tuciacarvalho | Re: Emulators |
+| [9704](https://ts2068.groups.io/g/main/message/9704) | Thu, 20 Aug 2026 | John Stroebel via groups.io | Re: [TS2068] Emulators 📎2 |
+| [9705](https://ts2068.groups.io/g/main/message/9705) | Thu, 20 Aug 2026 | John Stroebel via groups.io | Re: [TS2068] Emulators |
+| [9706](https://ts2068.groups.io/g/main/message/9706) | Thu, 20 Aug 2026 | David Anderson | Re: [TS2068] Emulators |
+| [9707](https://ts2068.groups.io/g/main/message/9707) | Thu, 20 Aug 2026 | John Stroebel via groups.io | Re: [TS2068] Emulators 📎2 |
+| [9708](https://ts2068.groups.io/g/main/message/9708) | Thu, 20 Aug 2026 | John Stroebel via groups.io | Re: [TS2068] Emulators 📎1 |
+
+## Attachments
+
+View/download on the original groups.io message (group membership required).
+
+- [mceclip0.png](https://ts2068.groups.io/g/main/message/9704) — image/png, 41 KB (groups.io #9704)
+- [mceclip1.png](https://ts2068.groups.io/g/main/message/9704) — image/png, 6 KB (groups.io #9704)
+- [mceclip0.png](https://ts2068.groups.io/g/main/message/9707) — image/png, 32 KB (groups.io #9707)
+- [mceclip2.png](https://ts2068.groups.io/g/main/message/9707) — image/png, 7 KB (groups.io #9707)
+- [mceclip0.png](https://ts2068.groups.io/g/main/message/9708) — image/png, 14 KB (groups.io #9708)
 
 > ⚠️ = groups.io message number interpolated near a deleted message; may be off by 1–2. All others are exact.
 

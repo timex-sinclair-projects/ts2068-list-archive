@@ -43,9 +43,9 @@ The **TS3068** thread (#6200) is the definitive list pointer to Billy Skyrme's 1
 | ⭐ [Timex Connection video](../threads/t/timex-connection-video-3880.md) | [8 💬](https://ts2068.groups.io/g/main/message/3880) | 2023-06-23 | David Anderson |
 | ⭐ [Timex goodies](../threads/t/timex-goodies-223.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/223) | 2021-07-08 | David Anderson |
 | ⭐ [Billy Skyrme (from Timex) on the TS2068 and TS3068](../threads/t/billy-skyrme-from-timex-on-the-ts2068-and-ts3068-6200.md) | [4 💬](https://ts2068.groups.io/g/main/message/6200) | 2024-02-27 | David Anderson |
+| ⭐ [Timex Sinclair 2000 Picture and News from "Creative Computing" (April  1983)](../threads/t/timex-sinclair-2000-picture-and-news-from-creative-computing-1004059.md) 📎 | [3 💬](https://archive.org/details/ts2068messages) | 2019-10-17 | Adam Trionfo |
 | ⭐ [Unfinished Spectrum ROM](../threads/t/unfinished-spectrum-rom-8259.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/8259) | 2025-06-25 | Ryan Gray |
 | ⭐ [Timex design patents](../threads/t/timex-design-patents-224.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/224) | 2021-07-07 | David Anderson |
-| ⭐ [Timex Sinclair 2000 Picture and News from "Creative Computing" (April  1983)](../threads/t/timex-sinclair-2000-picture-and-news-from-creative-computing-1004059.md) 📎 | [3 💬](https://archive.org/details/ts2068messages) | 2019-10-17 | Adam Trionfo |
 | ⭐ A "behind the scenes" view of TS 2068 development | [1 💬](https://ts2068.groups.io/g/main/message/8796) | 2025-11-29 | David Anderson |
 | ⭐ Timex 2000 Prototype Reproduction Video: Part 1 | [1 💬](https://ts2068.groups.io/g/main/message/6893) | 2024-08-04 | Adam Trionfo |
 | [The "What If" T/S 2068 Question?](../threads/t/the-what-if-t-s-2068-question-7864.md) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/7864) | 2025-03-31 | Thomas Hynes |
@@ -57,9 +57,9 @@ The **TS3068** thread (#6200) is the definitive list pointer to Billy Skyrme's 1
 | [Anyone seen my Timex Sinclair 2065 Microdrive?](../threads/t/anyone-seen-my-timex-sinclair-2065-microdrive-5779.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/5779) | 2024-01-28 | Carl Miles |
 | [A mystery from the Bill Miller collection](../threads/t/a-mystery-from-the-bill-miller-collection-4654.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/4654) | 2023-11-01 | David Anderson |
 | [New (and old) stuff for your TS computer(s)](../threads/t/new-and-old-stuff-for-your-ts-computer-s-4387.md) | [6 💬](https://ts2068.groups.io/g/main/message/4387) | 2023-09-29 | David Anderson |
-| [Bell/TS2000 system](../threads/t/bell-ts2000-system-482.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/482) | 2021-11-23 | Claudius |
 | [One Per Desk Computer/Telecommunications Terminal](../threads/t/one-per-desk-computer-telecommunications-terminal-5418.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/5418) | 2024-01-02 | Adam Trionfo |
+| [Bell/TS2000 system](../threads/t/bell-ts2000-system-482.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/482) | 2021-11-23 | Claudius |
+| [TS 2000 image](../threads/t/ts-2000-image-5431.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/5431) | 2024-01-02 | David Anderson |
 | Timex 1000 POS/Kiosk? | [1 💬](https://ts2068.groups.io/g/main/message/5093) | 2023-12-05 | Adam Trionfo |
 | [More Timex obscurity](../threads/t/more-timex-obscurity-1003728.md) | [1 💬](https://archive.org/details/ts2068messages) | 2015-08-16 | david |
-| [TS 2000 image](../threads/t/ts-2000-image-5431.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/5431) | 2024-01-02 | David Anderson |
 | [BOXED science of Cambridge mk 14](../threads/t/boxed-science-of-cambridge-mk-14-5292.md) | [3 💬](https://ts2068.groups.io/g/main/message/5292) | 2023-12-21 | Luis D'Ardis. |

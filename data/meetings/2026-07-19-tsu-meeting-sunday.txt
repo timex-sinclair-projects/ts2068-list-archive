@@ -1,0 +1,1550 @@
+ all right it is uh sunday july 19th um we have small crowd but i expect that i'll expand
+ um i don't have we have john's he extended i'll let john talk about that in a minute
+ but um we have john's um really cool extended mode viewer thingy that he worked on
+ that i'm going to ask john to talk about and i'll do a screen share if uh if john's not capable of
+ doing that um and then the other thing that i sort of stumbled across this morning was this bizarre
+ uh i don't know it's just utterly bizarre coincidence um so there was a guy
+ uh who wrote a couple articles for the toronto um uh user group newsletter uh let me just bring up
+ that first article where is it here it is cool all right guy named lou champagne and he wrote
+ this article about using building a uh there's two of them actually uh building a um midi interface
+ for your 81 your zx81 and i thought huh that's um you know that's that's an interesting
+ challenge um and i um i mean you know the he uses the one of the sort of tradition
+ traditional methods this uh motorola 6850 i think it's an acia but i don't remember
+ perfectly um but it was popular for doing midi interfacing back in the day and i remember
+ you know i emailed oh yeah i guessed right acia um i emailed lou a while back and said hey you
+ know did you write these articles are you the same lou you know i found this guy you know on the
+ internet and he wrote me back and said yeah that's me and he you know he didn't really say anything
+ beyond that right and i didn't think too much of it at the time uh he now has this company where he
+ services uh electronic doodads having to do with radiation anyway this morning i'm reading reddit
+ and um one of the reddits that i subscribe to is called vintage obscura which you know people post
+ obscure weird music you know from from the past right and somebody posted this thing
+ let's see if i can actually get to it um let's see lou champagne system right somebody posted this
+ one day ago and i'm like lou champagne that rings a bell you know and especially the toronto part
+ right so uh i go i go digging it's the same guy okay i did not know that he had this record that
+ came out in 84 was kind of popular in in the toronto area he was a one man guitar synthesizer
+ solo act and as they say here he was also an electronic whiz and designed and built a lot of
+ his gear himself and so you know i i put two and two together and you know it's the same it's the
+ same guy where is this thing here we go and uh so here's his record up on up on um band camp
+ and she can also go watch it on youtube um and i thought wow that's just that's just utterly bizarre
+ and somewhere i don't remember where one of the pages that i've stumbled across talks about how
+ he used his cx81 or 2068 to do his uh his music stuff and i thought wow that's just utterly uh
+ utterly crazy um so i might try to get lou to come talk to us about what kind of crazy uh human
+ being he is or was um and and play his music of course that will get us a copyright strike with
+ youtube but whatever it is what it is uh anyway i think i turned off spotlight hey john
+ hey dude let's talk about your program
+ so sure um yeah go ahead no no i was gonna say give us give us the story what
+ you know, the genesis and the, you know, the trials and tribulations and et cetera.
+ Sure. Well, yeah. I mean, you know, starting with your, your viewer program and, and the
+ spectrum one that kind of led up to that and, and a couple of the conversion programs that could
+ do these conversions to the Timex high color mode, extended color mode, but there didn't really seem
+ to be a great way to to look at those on an actual machine and so i started digging around a little
+ bit and had had seen quite a few references to it and and really your uh your ts 2068 machine
+ code book was kind of the the the real uh thread that got that started i think and so i went back
+ through the uh the uh uh lloyd dredger articles yeah yes okay and so there was an example in there
+ that was that was a good start and i started uh started to try and play with that and and worked
+ out that there were apparently some ocr errors in the published version in your book unfortunately
+ But I went back to the original archive.org source and got those ironed out and started playing with switching to that mode and started working on getting a viewer program going with the help of ChatGPT and eventually Quad.
+ And so it really didn't take too long to get something going initially, at least in Fuse emulation.
+ And then that's when I started to try and actually get that going on a real machine with the Pico that I started to run into some issues.
+ so but uh that's uh that's another story but uh so anyway yeah so now you know there's a this
+ version this latest version has got the viewer implemented as well as uh so yeah it looks like
+ you've got the basic version running on fuse there yeah and uh so that you know allows uh showing the
+ images and also implement some wipes since I was a little bit frustrated by the loading
+ artifacts and so on.
+ So there were a few steps to get all of that working, one of which was implementing a reversal
+ of the order of saving attributes first and then the image data so that the screen wouldn't
+ get obscured by the text of the attributes if that were loaded second yeah yeah that's a classic
+ problem right and so uh so once that was going then uh then you know just to minimize the artifacts
+ and kind of make it a a clean load particularly on a on a slow loading machine then the idea was to
+ black out the attributes load in the attributes into a buffer uh in in ram and then load in the
+ image which would then result in black image display and then you can copy the image attributes
+ back to the attribute file area and then at that point it seemed very obvious that that that method
+ would actually allow for implementing some really basic animated wipes
+ to gradually reveal the attributes in a few different ways,
+ like left to right or right to left wipe,
+ or curtains opening from the center,
+ or some vertical blinds kind of thing.
+ So that turned out to be just really super easy
+ to have Claude implement once that structure was in place,
+ So it really becomes very easy to implement all kinds of things, I'm sure, at that point.
+ So then that, you know, that kind of led to an obvious idea of implementing a TSPCO version that just kind of loads lots of different images and displays them with random wipes displayed and so on.
+ So that's kind of where that stands at the moment.
+ Yeah, I've noticed a couple different wipes as I've been sort of going through different screens here.
+ I saw the, there was one right there, a slightly different wipe.
+ Wow.
+ This is pretty amazing to me in terms of just like the amount of color that you can get, you know, in that high color mode.
+ Yeah, yeah. And, you know, I was doing a little bit of research on kind of the state of things when the 2068 was released.
+ And really, this was about the top of the line as far as color resolution goes for pretty much any micro at that point.
+ The MSX and TI-994A apparently matched it and might have even had a superior palette.
+ But, you know, yeah, this was actually fairly amazing for the time.
+ Yeah.
+ Very impressive.
+ Very cool.
+ um and i i think i showed the crown image um because i remember you guys talking about that on
+ um on on the list you came up with a new new intro screen for the crown which is um for those
+ who don't know is this cute little adventure game for for the 2068. wow that's really nice john
+ that's really really really impressive um can you send me uh the the ocr corrections if you
+ don't mind sometime yes and i'll i'll fix that up and you know fortunately that's a print on
+ demand book so it's really easy to fix oh yeah that makes sense there's not 20 000 copies sitting
+ out there i want a new one um i can send you one of the five copies in my basement
+ hey greg what are you up to um well i got him my esp32 board with the audio
+ for the for the camouflage stuff yeah so i could test it i was actually playing with it
+ this morning this is this is what came um this guy here it's got a touch screen it's got an all
+ in one thing it's cool it's like 20 bucks for the thing but i have it set up so that now it was
+ touch screen so i just modified the it's a demo utility that came with it but i just modified it
+ So now that I can send events, if I can go to my screen here, let's see, I can send through serial port now.
+ So I can trigger the audio now remotely, and with my ZXPand+, it can send serial messages.
+ So now I can trigger the audio on and off.
+ It's just duplicating the touch screen event through Serial.
+ And that's a little ESP32 device with an LCD screen.
+ Yeah, they call them CYD, cheap yellow display.
+ I was going to ask you about that, as if you had heard about that.
+ This one is actually a cheap black display.
+ It's got a mic.
+ It's got a capacitive instead of a resistive screen.
+ But it's mostly the same thing.
+ but yeah it's got the esp32 it's got wi-fi bluetooth it's got a uart it's got just a few
+ free gpio pins because you're using it for all the other equipment yeah it's got the touch screens
+ either it'll be compatible you can get them without touchscreen as well
+ you'll use a few less gpio pins if you do that but but yeah it's just an all-in-one device it's
+ pretty awesome and pretty fast it's dual core this one has steam megs of flash space so that's
+ really cool that's really cool nice yeah i've seen lots of projects for that but you know like you
+ said the cheap yellow display that yeah so so that's what that's what i've been playing with
+ lately cool i i just got in the boards that'll convert between 3.3 and 5 volts for the ttl
+ because the zx band uses a 5 volt serial out yeah and this uses 3.3 so
+ so i have the board i just need to write the adapter now oh okay so some somebody sells a
+ board specifically for the cheap yellow display or the esp32 no no they're just generic boards
+ for ttl you can get them okay for serial so if you're going from 3.3 to 5 or 5 to 3.3 they're
+ bi-directional on the stuff or even if you're going with standard serial which can work 9 to 12
+ volts or something that name so otherwise you'll burn things up so you have to have something in
+ there to correct for that i'm not a hardware guy so i'm a software guy uh yeah we've we've heard
+ that um we heard the exact opposite from um uh jeff burrell he's not a software guy he's a hard work
+ very cool very cool um how about you tim have you been up to anything sorry i didn't mean to
+ pull you from the background there no that's so i'm using our meeting to continue scanning that uh
+ view calc all 300 and 400 pages i'm not page 217 right now it's just it's gonna be a slog so
+ anyhow oh i did post that view calc uh definitive guide to view calc x81 version uh well i'll get
+ to a 268 version i'm not too sure i just kind of did a deep dive i had had those books on view
+ i was reading and started digging a bit more and playing with it and so to do that uh working on
+ some just a simple assembly language program that I ran into issues which caused me to think well
+ how best to really troubleshoot Z80 assembly stuff because it's not really easy you can't you know
+ ending a print statement isn't very easy uh you know so I then started working on a document to
+ to document for myself how to troubleshoot Z80 stuff things to look out for and I have like
+ I harp on the same thing probably numerous times where it's like always watch your registers they're
+ not variables so you make a rom call don't expect the registers not to change and i've done that
+ numerous times where oh let's do this and like why is this working oh because in the rom call
+ it mucked with those registers and so i should push them first and then we're popping and then
+ i'm good so yeah yeah so that's something i'm working on i'll eventually get going i may pass
+ it out for ask people for you know some assistance or other additional comments or anything but
+ whether people will or not i don't know so with your um your your guide that you did for uh
+ view calc and then you have this you know as you said 300 and some odd page book
+ for view calc and then there's another book that um uh i think the other book might be view calc
+ and view file but i can't remember off the top of my head yes that's the one i've got and i've
+ read and that one is archived yeah the guy that wrote this one on barlean so the one i have now
+ i'm scanning is for the spectrum slash 26 date he wrote one for the 1000 i can't find a copy i've
+ checked ebay i checked amazon no one seems to have a copy for sale of that one i'd like to get a hold
+ of that one uh but his uh spectrum one is it's all ascii text there's no grass whatsoever
+ uh and he's definitely a believer of tell them what you're going to tell them tell them and tell
+ them what you told them because he has the same thing over and over and over again
+ so the part that baffles me is i i just got a an auction on ebay that i i um i bid on because it had
+ a
+ it had a
+ a
+ keyer interface
+ for ham radio
+ for doing Morse code
+ so it had a keyer interface
+ for the 81 slash 1000
+ but it also had a bunch of other documents
+ and one of the things in there was this
+ envelope from Timex
+ and the person who had all this
+ stuff wrote
+ and I don't know if he found
+ the documentation that came with view calc to be insufficient or or what but they sent him uh
+ this photocopied documentation which i don't know if it was you know maybe the original
+ what they had written and as they had not yet been typeset version or something and it's only
+ like eight or nine pages so what i'm getting at is how how does one go from you know the official
+ documentation is eight or nine pages to 300 and some odd pages about you know this program that
+ is not nearly as powerful as visicalc let's put it that way well what i like about this one is that
+ he's got lots and lots of examples okay he talked about uh you know how to use it i mean it's not
+ really a manual as much as just a ton of examples and having come from visicalc initially i learned
+ years ago did lotus one two three then all the other spreadsheets uh for i worked at uh timeshare
+ back in college all i really did was all uh loads one two three spreadsheets for just that was my
+ primary thing that i did um and then you think oh i need to do a summary so i'm gonna i need a
+ summary function oh it doesn't have that darn i can't do summaries i know you know totals um
+ but you can by having a running total going on uh you have like column a would be your numbers
+ column b will be your running total and then at the finally at the very bottom you'll get that
+ sum of the whole column could you done it one at a time kind of thing so it's just a different way
+ of doing it that i wasn't even used to so i read it in this other book i'm like oh so he's got some
+ really good examples of how you can take a fairly weak spreadsheet program and actually do a variety
+ spreadsheets. I mean, there's just a ton
+ of examples in this guide.
+ The problem is, and he talks about
+ well, I don't know if you can see this particular
+ page
+ but it is a step
+ by step
+ if you want to do this
+ press each key step by step
+ symbol shift thing, yes
+ symbol shift comma
+ I4
+ and it just walks you through every single
+ keystroke that you have to do
+ to do it.
+ So if you're a complete idiot, you can figure out exactly what keystrokes to do
+ to get the spreadsheet going.
+ So it makes for very verbose.
+ Also, if you look at it, notice it's all just dashed.
+ So these are top lines equal signs.
+ There's not a single bit of graph within this.
+ It's all pure ASCII.
+ That's insane.
+ Some of it is turned sideways.
+ Some of it is, you know, regular.
+ Vertical, okay.
+ Right, but very verbose, very well detailed.
+ If you can't reproduce these spreadsheets
+ by his instructions, you've got to be a complete idiot
+ because it is one to do every single step.
+ And, of course, if you've got a spreadsheet
+ that's decent size, it takes a lot to do them.
+ Yeah.
+ Oh, that's insane.
+ Okay, okay.
+ That's how he can take a nine-page manual
+ and then convert it with examples to over 400 pages.
+ Well, you know, there is an audience for whom those, you know,
+ these are the keys you press, especially back then.
+ There was a large audience for that.
+ And granted that, I mean, this guy also did spreadsheets for all other,
+ I mean, he was a spreadsheet guy.
+ He just wasn't a Sinclair guy.
+ He was a spreadsheet guy.
+ And he wrote at least four or five other books on spreadsheets for other,
+ other platforms.
+ Give me one second.
+ So say here was, he's also done.
+ Where is his?
+ Cause it actually has somewhere all the other books he's written.
+ And there were four, like the model one, the Apple.
+ Give me one second.
+ Let's see here.
+ Okay.
+ Introduction to super calc.
+ For the Osborne, introduction to VisiCalc for Apple and IBM,
+ introduction to VisiCalc for the TSA Model 2 and 16,
+ VisiCalc spreadsheet for the Model 3, Tandy Model 3,
+ and then spreadsheet on the color computer.
+ So he did, you know, SuperCalc, VisiCalc, and ViewCalc.
+ So definitely the spreadsheet guy.
+ I'm sure he probably used the same examples in most of them
+ and just converted them, but...
+ Yeah.
+ Yeah, yeah.
+ I'd love to get the one for the 1,000.
+ That would be kind of fun to look at,
+ see what his examples were like.
+ What could he do with that limited version of VueCalc?
+ Very cool, Tim.
+ Very cool.
+ And there's a lot more I could have done with VueCalc that I didn't,
+ such as pulling the data out and exporting it to a file
+ and then using some sort of utility on a host OS
+ to then process the spreadsheet to convert to something else.
+ So you can convert a VueCalc spreadsheet
+ to, say, Abacus or VisiCalc or something else
+ or a CSV file that it's imported to somewhere else,
+ including the formulas because the formulas are stored.
+ So everything in VisiCalc is one big string array,
+ one big string chopped up into bits,
+ and the first bit is what's in the cells,
+ and the last chunk is the formulas, I believe,
+ for what's in the cells.
+ So it's a matter of just getting it and processing it
+ and figuring out how it all works.
+ but the patterns yeah rebuilding it into a csv file or you know that has some other spreadsheet
+ you can then import that's crazy that's really crazy um hey john keep keep that on i'm gonna
+ spotlight you because john is this your um it looks like you're showing us a camera view or
+ phone view of your screen so is this a real 2068 versus the fuse that i i demoed that's right oh my
+ god the yeah the wipes are nice the wipes are in machine language yes they are okay and
+ oh my gosh
+ that's so
+ so that's the two colors of blue
+ but also mixed
+ huh
+ I
+ okay I'm
+ John this is
+ this is what uh what resolution is this 256 by 192 or so yes that's right but then the attribute
+ thing is that is that the eight by one or yes that's the eight by one mode but how is it that
+ like for instance right there in the middle of venus's face there's a single pixel of red
+ right how is it that you get that how did you get any of these single pixels in that eight by one
+ mode that's a it's it's a good question i think uh a good combination of those backgrounds but uh
+ i mean is this um are you using a
+ comment you said a combination of the backgrounds i mean that
+ level of color is not what i would have expected out of this mode
+ i still have some questions too yeah with with some of the some of the blockier attributes
+ yeah are still there so yeah it's you know for the most part doing its job well with the
+ with the retro pixel converter uh dithering yeah no it really is i mean this is to me this is
+ astounding yeah that is just something else
+ tell me what this is this looks like uh what's a yeah blue marble oh okay got it right okay
+ And this one has some blockiness from the conversion right there, which I tried to work on, and so I'm curious on that particular one, what's going on with the dithering and so on.
+ And this is just an insane level of color to me.
+ I mean, if you had told me two years ago that we would be looking at images this high resolution, this high color usage on the 2068, I would have said, no way.
+ That's just not.
+ I'm still having a hard time wrapping my head around this.
+ I guess I just don't understand that mode very much at all.
+ i will let down a little thing to sort of scratch the surface on it
+ wow wow
+ and this is uh this is running on from the pico right it is so the loading's pretty snappy
+ because you're you're black it is and and yeah and there's a delay right there's an
+ eight second delay per image but that doesn't really include the loading piece of it so yeah
+ even that seems pretty small
+ it could be optimized to show even quicker
+ yeah
+ wow
+ wow
+ good lord
+ that's just amazing
+ you know of course next
+ the thing is to turn this into a video game right
+ absolutely yeah I was intrigued
+ but I finally watched the
+ the video from last month
+ with you playing with the
+ extended color mode game programming and so yeah that that seems intriguing for sure
+ oh and i know i know you know next to nothing about that um actually it's it's joseph who has
+ done i think a tremendous amount of uh improvement to that program um over the past i don't know
+ whatever it is, two, three months now.
+ It's just, he's taken it way, way beyond, you know,
+ what little I know and what little I could direct Claude to do
+ with, you know, all sorts of stuff.
+ It's really fantastic.
+ Wow.
+ Good Lord.
+ john this is mesmerizing sorry sorry the distraction no no it's really fantastic it's
+ just really really uh uh i i can't get over it i'm i'm just really i'm gonna go back to this i i
+ you know like you said i mean i'm familiar with the ti color modes and you know the msx has the
+ same because it's the same video chip you know and um you know the only other real comparison
+ is the commodore which has um i don't know it's got some similar color depth graphics challenges
+ the the 64 um you know the radio shot color computer just has got super limited palette
+ um but even so they did some amazing stuff but and and especially the coco 3 which has a higher
+ resolution higher color modes sort of similar to this um but yeah i mean
+ i i almost don't believe it
+ it's just really really off really really nifty this is like john i'm gonna be running
+ in this demo i'm gonna have to run this demo at uh vcf midwest i'm gonna have to set up a machine
+ just to do this demo and then another one that people can play with because this is
+ yeah add your own images it's so yeah yeah yeah how much time did you spend optimizing these
+ images did you have to futz with them a lot or what i i did tweak yeah i i did uh you know
+ So the default settings, I think, are a little off, really.
+ It's raising the saturation, increasing contrast and gamma a bit on most of them,
+ just to kind of really make them pop and get rid of the background artifacts and that kind of thing.
+ So, yeah, there are definitely some tweaking involved to get the best out of it.
+ All right.
+ yeah for instance that well i mean even this one the the you have not just two colors
+ in close but the throughout the edge of the butterfly wings here there's so much color within
+ close proximity i guess on the right hand side you can start to see that eight by one those those
+ sort of long um horizontal one of those things where it it helps to stand you know five feet
+ further back than oh yeah normally it really starts to blend in well well and that uh that
+ you know is the 81 slash 1000 mode that uh joseph added it you know yeah if you stand far enough
+ back stuff stuff really does work out it's you you can upload some some images and get out some
+ reasonably recognizable stuff uh it's hilarious but this is wow wow
+ wow
+ greg somehow you need to you need to bring this to the uh to the 81 or bring or bring um
+ chris seavey's uh program to the 2068
+ well the the that wouldn't come into the 2068 it's happening already okay but as far as that
+ i actually have some ideas with the graphic stuff with the zx81 uh if i use it the if you use the
+ chroma 81 it has a uh where you can do change the color by scan line oh really yes it has an option
+ in there when i was digging through all the documentation and so if i use that along with
+ udgs i could take an image and i i could do it an 88 by 88 image not a great high resolution
+ but i can i should be able to figure out the closest colors on a eight by one line basis
+ and uh and real-time redefine um the characters yeah the graphics so that it's just an idea i've
+ had been run through my mind i still haven't run any tests with it yet but speaking of the chroma
+ 81. Um, I've talked about, um, um, hang on. His name is now escaping me.
+ Oh, is it a Greg or is it a Gary? Shoot.
+ Uh, okay. Let me see if I can find it on my website. I think his name begins with an H.
+ his last name begins with an h uh greg harder yeah greg harder okay so greg harder
+ is this guy who you know he's he's like us he's been around forever um and he and fred knackbauer
+ um worked together to um write programs that built on wilf richter's wrx 16 high resolution
+ code like they wrote a thing called um uh what was it called oh s ram uh high-res
+ yeah extended basic right um which took that you know that that high-res stuff that wr that um
+ Wolf came up with and put some stuff, put code in the 8 to 16K block, and then you could
+ do high-res graphics.
+ Fred also used that same technique to write an 80-column terminal program for the 81 slash
+ 1000.
+ But anyway, Greg, Greg's pretty active on the Sinclair ZX World forums.
+ And he also has a YouTube channel where he posts, you know, he does, writes all these demos.
+ He uses, I think he uses SZ81 or just 81, the program 81.
+ I'm just going to try to find this.
+ tanberg that's it i want this he wrote a um a modified version of dan tanberg's um
+ i don't know sideways sideways shooter game for the the 81
+ um and he modified it to use chroma 81 stuff all right now i've found greg's channel let me just uh
+ let me just put greg's channel on screen where's my share button all right so here's greg's channel
+ and oh starfighter no time blasters that's dan's uh so dan tanberg wrote this game called
+ time blasters for the um 81 i think he's if i recall correctly he sold it on uh tape
+ so yeah greg uses sc81 for a lot of his stuff and one of the things that he does is
+ a lot of high resolution things using both wrx16 routines so this took dan's black and white
+ program and converted it to color and part of the part of the reason i find this amusing is that dan
+ is part of the albuquerque uh uh contingent even if he's not active adam adam has actually met dan
+ um so he he converted it to chroma 81 uh and you'll see that in just a second here we go side
+ scrolling uh using you know user defined graphics obviously uh the laser is um i mean you know for
+ the 81-1000 it's it's a reasonably sized you'll see it here as it blasts one of the ufos it's a bit
+ much it's not a very refined laser but then again it's not a very refined graphics computer
+ but i thought this is insanity that uh you know greg is this is a month ago that greg posted this
+ thing um that he's still doing this but if you want to see some of his um some of his you know
+ crazier stuff go to his channel um i'll post this link in the in the email but he takes you know
+ like these these games and runs them through uh chroma 81 um here's some examples of stuff that he
+ has um this uses the right 81 plus expand which the sz81 emulates pretty well
+ and you'll see this is uh this is going to be a 256 by 192
+ here it comes a level of of graphics for the 81/1000
+ he's you know one of these guys that just keeps pushing and pushing the hardware you know long
+ long after many people have you know decided i'm not gonna plus with this anymore this is
+ greg's thing greg's thing is the 81 1000. and i tried to uh i tried to get him to come join us
+ and apparently he does not have a good internet connection um last time
+ last time i talked to him he said that he goes down to his library to upload his videos
+ well get him a bus pass and go to the library for the meetings yep
+ maybe i should reach out to his library and get permission from the library first
+ yeah anyway um it would be nice if greg or someone else could take
+ and do a nice tutorial how to do the wrx oh my god yeah i got the book by what's it um
+ That one?
+ Johann's book, yeah.
+ It's written in English, but I can't figure it out.
+ He doesn't have a good writing style to say A, B, C, D, E.
+ He's kind of like, well, let's talk about A.
+ Oh, let's talk about D for a second.
+ Oh, then we've got an F.
+ And then we get to B.
+ He kind of jumps all over the place and doesn't really have.
+ But I think he also talks about how there's a couple different ways, you know,
+ one way to cook this so let me tell you all three at once and it's not a very easy book to understand
+ well and and if you look at the z88dk i mean i'm a c guy but uh you you can look at the assembly
+ that they're using for all this wrx support uh if you look at the z88dk um the source
+ either they'll have the the the functions the the assembly source for the c calls are in there
+ but it sounds like it sounds like and i i'm not going to disagree with you tim
+ a 362 page uh tutorial on how to do wrx would not be uh rejected
+ right but at the same time you got to keep it simple um he talks a lot about um well he only
+ uses one particular assembler so which is no longer supported uh it uses sjadm i think whatever it was
+ but there's a new one called the plus anyhow it's like just give me a simple um way to do it i mean
+ wolf has a nice tutorial but it's like oh we're going to combine this basic you know it's old
+ school. I want something written entirely in assembly that I can compile using a cross-assembler
+ like Pasmo and just give me how to do a simple user-defining, just one single user-defining
+ graphic on the screen. That's it. That's all I want to know how to do. And then, you know,
+ then use that as an example. Then you can expand upon that, but start there. Or, okay, let's just
+ plot a point. Let's do one, you know, routine just plots a point and unplots a point. And then
+ And you can, you know, simple, simple,
+ then work your way up in building bricks.
+ Yeah, primitives.
+ Like you just said, the most basic stuff.
+ Real simple, but I think he goes into,
+ here's a whole game.
+ No, no, no, I just want to know how to do one little thing.
+ Just one little thing.
+ Just draw this.
+ And so I'll look at some of the source code.
+ I may even look at, like, how the software farm did it,
+ but if I can find some of them.
+ I think I found one of their software,
+ because they use pseudo-high-res,
+ where you're using unmodified and going and getting different parts of the ROM
+ to get the graphics.
+ Yeah, yeah.
+ On my to-do list to learn how to do those high-res stuff.
+ Nice.
+ At least do a tutorial on how to do it so I understand it,
+ and then maybe others might.
+ The other guys seem to know it, already know it,
+ and don't want to document it.
+ That, yes. And that's exactly why I, you know, sometimes I end up doing that kind of thing, writing a tutorial, so that I can understand it. If I can understand it and I can write it, then I can explain it to others. Yeah, I hear you on that.
+ The best way to learn something is to document it.
+ Because then you understand where your gaps of knowledge are.
+ And you learn to go back and fill those in.
+ Hence why I've done things over the years where I'm not an expert at it, but I'm going to document it because I'm trying to learn about it.
+ Like I did that ZX beta tracker manual just to learn about it and then learn more and document it.
+ Hopefully others have used it.
+ I don't know.
+ But it was useful for me.
+ and and as a did you did you actually write anything in i mean like any little tunes in
+ the tracker no it's one of the things where uh creating the tool can be more fun than using the
+ tool yeah yeah well and that's the reason i ask is because you know trackers are real popular
+ among a certain group of people who you know make music and there's you know there's the stuff that
+ runs on computers like the you know whatever that that amiga tracker program was called and uh you
+ know then it came to the st and and all these other computers and um there are now hardware
+ trackers like there's a device called the m8 which is sort of handheld um and it's got you know
+ a weird arrangement of keys and it's a it's a tracker and there's a i've seen a number of those
+ that uh you could i think people do demos where yeah they could do different things and they can
+ do loops and bring things together yeah and the thing that that you know just um every time i
+ look at it i'm like this is a spreadsheet for music this is i want to compose music in visicalc
+ you know uh kind of world view and it's like okay right but looking at the zx beta it was
+ some trackers are not really they're so low level that it's not easy to use or come up with new
+ sounds because you've got all these different options uh so i looked at like maybe going and
+ find some other other tunes and then seeing okay that looks interesting sound let me go look at
+ that how do they create that there's a lot of work to do more on doing a tutorial for zx beta on okay
+ here's how the program works how to really create those sounds using that tool so many different
+ features okay what if i do tweak this over that what's it do what's this do what's that do
+ of course you can't put sounds into a book right right so right and uh you know on the
+ atari and spectrum uh and sort of the msx side there is the whole programming the ay chip
+ part and you know it's not just taking advantage of the features of the chip itself it's sending
+ data at you know such a high rate to the chip that you are in essence creating new effects
+ And, you know, people do amazing shit with it.
+ I think what's on my to-do list right now,
+ one of the things is how to address the AY chip via assembly.
+ That's going to be interesting to try.
+ I still got a bunch of stuff that I'm working on right now,
+ but that's my to-do list.
+ You mean like on the 81?
+ Yeah.
+ Yeah, through like the Zonix version?
+ Yeah, just how do you...
+ Yeah.
+ How is it going one level lower than the tracker?
+ How is the tracker doing this?
+ Yeah.
+ or the players doing this very nice yeah yeah that'd be cool we'll see i still got a bunch of
+ stuff i'm working on and keep coming with more things that i'm pulling back from the back burner
+ and so yep yep totally my list grows every day it feels not enough time off from work
+ to be retired
+ yeah
+ yeah cool
+ um
+ hey Ryan
+ hey there Ryan
+ I don't know if you're there because I can't see you
+ there you are
+ can you hear me?
+ yeah we can hear you now
+ oh I'm having trouble with my
+ new bluetooth speaker
+ oh really?
+ is it like gurgling or something
+ no it just keeps
+ going to like super high volume
+ oh
+ and you can't control it from
+ the iPad you can control it from its
+ button
+ which is
+ not great because it's a Bose
+ it's supposed to be good
+ how was your world Ryan
+ Good. We've been busy last week, so I haven't gotten to a whole lot.
+ I did have a thought or a question on that high-res mode stuff.
+ You know, we keep coming back to this mode and it always, you know, oh, it looks great, you know,
+ but it's like, here's this thing you can't really use, right?
+ Because, yeah, he's using it,
+ but unless we're always going to program in machine code,
+ and so my question has always been,
+ what would it take, much like the OS-64 cartridge,
+ yeah kind of completed the using 64 column mode what would it take to
+ have a modified rung that in this mode handled the drawing obviously you're not going to extend
+ basic to address potentially address micro address the color attributes but at least if
+ you did the drawing it would handle it correctly in that mode because you're not in a high res
+ mode here in that color mode so so extended they have to redo the attribute part calculations
+ yeah well and you mean like the the draw command and the line command and the plot and etc so
+ because those are those all um work with just one the single display file mode and if you if you if
+ you try to bring in like the the two display files the the 512 it doesn't none of those work like you
+ said um yeah this one is the same resolution so you're not redoing all the pixel stuff
+ you're you're hooking into where the attribute stuff is is calculated
+ um and then saying oh well if we're cutting across we then get to do eight
+ attribute calculations instead of one i guess it potentially could be
+ much slower but i mean if it was all going to not ever be practical why was it ever you put in
+ but i guess only for machine code right right for you know games in machine code
+ maybe that's the answer is that you know
+ you write a machine or at least something that compiles well yeah
+ greg does c88dk address this mode do you know i don't think it has anything with
+ the 2068 that i've really i know um alvin wrote a 2068 library for z88 a long time ago yeah i i
+ i mean i haven't followed it that much like i'd have to look but okay because i'm mainly dealing
+ with the 681
+ yeah that's intriguing
+ Ryan
+ I suppose some of those compilers
+ are just going to
+ call the existing
+ routines
+ when they compile right they just say well
+ here's what the basic ultimately calls
+ and it'll just call the normal
+ res routines
+ so I don't know
+ what it would take
+ I mean yeah I guess you could just
+ I guess that would be
+ a first try is to go into
+ the compilers
+ right and then
+ say okay
+ make that
+ check for the mode and then if it's in the other
+ if it's in the high color mode
+ it goes
+ to this other routine or maybe
+ you have some way of signaling
+ that
+ compile time
+ for video mode, but
+ it goes to another
+ routine that you have to then
+ insert that yourself and
+ write, but then that can become
+ potentially
+ the basis of
+ potentially a modified
+ ROM, I suppose.
+ Yeah.
+ But then you have to go figure out
+ okay, where would you intercept the...
+ You'd have to go and intercept the attribute stuff
+ and have it check the mode and branch, I guess.
+ Mm-hmm.
+ But it seems like that would be potentially much easier
+ than high-res mode.
+ Hmm.
+ Because then...
+ And especially for basic, right?
+ wouldn't necessarily at first you could just the basic wouldn't care it just say well i just get
+ less attribute clash right but you're still only addressing the color as you normally would and
+ character printing would work the same it would be the you're coloring the whole cell but if you're
+ drawing lines and pixels though those would attempt those attempt to draw but then that color attribute
+ clash happens on the back end and so here then the draw command would get to
+ the attribute part and it would say oh but I'm in a high color mode so I can do
+ less of the attribute clash and perhaps you could utilize some of the code
+ there only you'd just be doing it in one row of eight pixels as far as
+ calculated determining the color attributes and then then your programs would just look a little
+ better but they don't have a way of addressing that higher color yet and then maybe that could
+ come later yeah yeah i guess you'd only really need it um well the first one would just be like
+ if you wanted for some reason to print a character with a bunch of different colors in each
+ of the eight rows of pixels but so that's why i don't think you would necessarily need to do that
+ to modify the basic well you just modify the color attribute calculation that might be pretty
+ tractable and um these john these are 12k files i noticed the tap files are 12k yes yeah attributes
+ are the same size as the image data six six nine twelve bytes 69 12 roughly yeah yeah yeah whatever
+ that number is okay okay so basically two display files interesting
+ i mean it's not yeah brian i think you're on the right track here i don't think it's undoable
+ it's just i mean you'll you'll have the the constraints of less ram for your program but
+ and again you know the 2068 has 37 38k free when you turn the thing on so you know losing 6k is not
+ terrible right um and i guess the other thing would be is that then you know the screen string
+ thing has not was never extended of course yeah so you because aren't those two discontinuous
+ parts of memory is that correct yes two different sections yeah i noticed john use a use a low
+ am I thinking of somebody else's
+ code? Sorry, I may be thinking of someone else's.
+ I may be thinking of
+ this code from Stan Lemke
+ that I was just looking at, where he had
+ he was using
+ three display files, actually, but he would
+ save one using
+ the screen command, save the second
+ using a code
+ command, but with
+ the right size
+ for display file 2, I think.
+ yeah yeah similar similar to my ts anim program to do animation where you have to load you know
+ copy copy data around the different different areas too okay okay yeah not but i mean ryan you
+ know if you're fixing if you're fixing um the plotting you know the drawing commands you could
+ fix the screen command you could say this is uh like you said mode detection and then i guess it
+ could you could say okay just looks at the current mode and if you use screen string in the load or
+ save it'll just have to do the two parts and load them in different portions of memory yeah
+ just trying to find the uh
+ high color mode memory map or the i guess the dual display
+ oh here we go
+ i guess i didn't
+ do it for the high color mode so
+ does it just put the the attributes in the display file too is that how it's doing
+ because obviously the pixels only need the same size as a normal screen so i'm guessing that the
+ pixels go in display file one area and the attributes occupy display file two area
+ good question uh just gonna look at the source since the attributes occupy the same as the
+ pixel memory um
+ so that's interesting because then
+ here we go
+ I don't think that they show that detail.
+ What I'm just thinking is that if you were in dual screen mode for high color,
+ not dual screen mode for high color, but that memory map generally, right?
+ Assuming it puts the pixels in display file one,
+ then the attributes where it would put the screen in display file two,
+ I was just going to say, just looking at the assembly, the image location is 4,000 hex
+ and attributes is 6,000 hex.
+ Okay, yeah, 6,000 is display file to pixel area in high res mode.
+ So, yeah, that must be then the attribute.
+ So what that means is that both display files have their, what you would call your low-res attribute area unused, right?
+ There's going to be a 768-byte block that was for normal resolution color after the pixel area.
+ And OS64 takes advantage of that in high-res mode, you have basically the same thing.
+ you're using the two pixel areas pixels but the color is monochrome so it doesn't use the attribute
+ areas and so what the os64 cartridge did was uh i forget which one i think it's the first one
+ uh the main display file yeah i think it's the main display file mode
+ where is that
+ no I think
+ no I think it is
+ the second display file
+ anyway they use
+ they use those areas
+ okay for stuff
+ um and i think one of those areas because it's exactly 768 bytes they copy the wrong font into
+ there and set the font pointer there as i recall and so you could just you automatically had
+ a user definable font ready to go you could just load stuff into there
+ um so you could do something similar and then have
+ um you know that second i guess that first one looks like they used
+ that
+ custom copy driver
+ and
+ FDDRS
+ 232 driver
+ they stuck it in that spot
+ it would be interesting
+ that if you could get this going
+ you could have this where it
+ runs in this mode
+ although
+ I suppose you'd have to keep
+ flipping back for some programs
+ some actual
+ 2068 programs I guess
+ would probably break
+ until you restart it in normal mode
+ I suppose
+ because they want the regular display file
+ well I mean the regular display
+ file is in the
+ right area
+ so that that would be interesting the regular display files in the right area
+ the attributes are not yeah so if you did a load screen string you'd have to also modify the rom
+ potentially to detect the mode and say hey when you get to the attributes
+ switch to copying them to the high res area but if the length is custom the length is normal then
+ just replicate
+ the attributes eight
+ times, you know,
+ but stuff it over there.
+ Right, right. And then
+ I guess you have to do the same thing
+ on a save screen
+ string, detect
+ the mode and say, okay,
+ which attributes, which mode
+ are we talking about? And then go to the different
+ handle the attributes differently.
+ But if you did that,
+ a lot of things might just work
+ if they don't care particularly about
+ the memory map you know or look at things that you know do some peaks that would have moved
+ something like that and then yeah so i think there's some interesting possibilities
+ that you could just as you say you'd lose some you lose 6k ram but you'd have this
+ uh machine that with uh you know some more color resolution but that you could use them
+ you would just use normally
+ and your drawings would just have less of the attribute class unless you really love that
+ right which i know something to do um tom you asked would using monochrome be easier in the
+ extended modes can you can tom can you ask the pipe is in high res mode you have to yeah yeah
+ um i don't know that i don't know that the extended mode
+ i mean if you're not using color then there's not much reason to use the extended mode because what
+ What it does is add color depth.
+ It doesn't adjust resolution.
+ Unless, Tom, you're thinking about the 64-column mode.
+ Okay, that's what I thought.
+ Okay.
+ I mean, what Ryan was just talking about,
+ especially with in terms of um updating the the drawing commands you know line plot draw
+ i don't remember what move does um anyway you know updating those things to actually work in that
+ 64 column that 512 mode um as as well that would seem like to me you know a natural extension that
+ you if you're if you're going after the extended color mode and fixing the plotting drawing
+ commands in basic to work with that you might as well do the um basic 64 for the timex computer 26
+ has high res mode monochrome okay john is there a disassembly available for that somewhere do you
+ think uh i i'm sorry for which exactly oh not you john john johnny redd is saying that um
+ there's a basic 64 uh was it a cartridge uh no disassembly okay i can't remember if this was a
+ cartridge or a tape software okay yeah there's a basic 64 for the Timex computer
+ 2068 the Portuguese 2068 that has high-res monochrome mode and Johnny
+ red is saying that that could be uh useful for figuring out how to bring that 64 column plus you
+ know these other features to the timex sinclair 2068. yeah does the basic 64 do the high color mode
+ i don't think so i know it does the 64 columns but i don't think it does
+ um i don't think that's the high color mode
+ just monochrome johnny says okay yeah the high res mode is a monochrome one right right
+ i see carl you joined us yep um so you guys you guys are all talking about this so a couple
+ things come to my mind is the first thing is you know these old machines right they they didn't
+ have dedicated video memory right obviously they used the they shared the video memory right with
+ the rest of the system ram yeah and uh you know so that that could be a potential uh fpga
+ modification where we pull out the video rams i mean rams like well some rams really expensive
+ these days but you know that kind of ram um you know we could separate it out have our own video
+ ram you know the video circuitry would not share the ram anymore that's one thing um
+ Um, the other thing is, um, maybe a Pico or some kind of glue logic interface logic that
+ would, um, basically interface with like a video card, you know, um, cause I mean, you
+ can get a VGA video card or hell even maybe a modern, uh, PCI video card.
+ And so as you type things, well, I mean, not as you type, but you know, it kind of either
+ it looks at the video RAM or maybe it just doesn't even care about that it just uh you know looks at
+ the commands that are putting stuff into the video RAM and then it and then it translates it and puts
+ it into you know uh the standard VGA you know interface or a you know PCI interface or whatever
+ because you know you go back to the IBM days right you had a video card in those machines
+ and uh obviously the video cards had their own ram right it didn't share any ram on the ibm
+ um or the pc architecture i should say not necessarily ibm but um you know so i mean
+ there's probably plenty of code there that's well understood to interface to a you know either an isa
+ or a, you know, I don't want to go with the Vista local bus,
+ but, you know, I mean, AGP or PCI, you know,
+ their code is mature in there for that machine.
+ So it just had to be something that you would have to, you know,
+ run on a Pico or something like that to translate it into a PCI Express layout
+ where, you know, hey, you could, you know,
+ It would just draw the video from whatever the 206 was putting out.
+ You bring up a good point, Carl.
+ The Pico video that Jeff designed, and I'm going to ask Jeff to talk about this,
+ has extended color options.
+ He implemented ULA+, which adds color depth, not resolution depth, but color depth.
+ and and some other stuff uh in the in the pico video which yeah it does exactly the the similar
+ sorts of things to what you're saying there carl you know have a have a pico do it hey jeff
+ yeah can you can you hear me yeah okay uh yeah the pico video card um has all of the standard
+ ts2068 modes it does do um ula plus uh it's been a while since i've looked at the code i think it
+ will even do ula plus in 64 column mode so in that respect you know you you get a little bit
+ more color depth uh to get to what carl is saying i guess the question here is um
+ does it make sense to add some firmware routines in the pico video code that would
+ allow you to do line drawing or circle drawing higher level commands
+ yeah and then have them somehow accessible from basic in the 2068 mode which is what
+ ryan's getting at right yeah oh you mean well oh you mean like reader input they would implement
+ them by redirecting or calling the pico video yeah now that would only work uh on the pico video
+ output but um you know you could write to an io port or you know or something that would allow you
+ to send a relatively high-level command
+ for doing line drawing and things like that.
+ You could even do flood fills and whatever else.
+ I'd have to look at that.
+ Right now, the Pico video code is running pretty tight
+ and pretty hard in order to make sure
+ it catches the bus properly, but it's doable.
+ And as it stands right now, you can, like I said,
+ use uh the 64 column mode uh in in monochrome or if you wanted to get fancy you could probably do
+ like halftone i'm not sure if there are enough pixels to to make any anything complex but you
+ could get kind of gray scale out of it yeah and i guess kind of what i was thinking is you know
+ we could actually take advantage of the of a modern or so much so-called modern video card
+ in the 2068 so i mean you could boot up to 2068 and it would um um i don't know the pico would
+ kind of see it booting up and then kind of shift it into i don't know super vga mode i mean obviously
+ you wouldn't be able to see the video out of the 2068 anymore right or whatever video it would put
+ out would be you know probably garbage but i mean you're not going to really use that as the monitor
+ anyway if something in that kind of setup right you're going to be using the video output of the
+ of the pico video card or whatever other card you're going to be using um so you can kind of
+ basically um make the video circuitry in the 2068 really irrelevant you know i'm saying because
+ that's not what you're really going to be i mean not make it irrelevant it's still there so if you
+ don't have this hooked up obviously it's going to still use it but i mean if you have the pico
+ video card hooked up then it will obviously be you're going to be using that as your video output
+ device instead of the 2068 directly and then that way you can you know go to super vga mode maybe
+ even 1024 by 768 and you know that there may be some software interpolation there but you know
+ that way you know you could realize the full color you know 256 colors you know it's just an idea i
+ don't really know how that will be implemented especially with the existing basic commands
+ um you know they might have to be some kind of hook there where it'll see that you're doing that
+ kind of command and then it'll it'll enhance it right you you'll it'll use the enhanced kind of
+ basic command for that so you can yeah poked and into all these higher resolution modes and have a
+ lot more colors and obviously it's going to have to you know hardware is going to have to match
+ with the software obviously but hey that's kind of a you know we're kind of already getting in
+ into that kind of realm right jeff so i mean you know it may not be a bad idea that way you can
+ kind of not even use your Pico video card to do the video will get a get a cheap video card
+ uh you know even like a PCI Express video card I mean that thing would just blow oh no you don't
+ want PCI Express oh that's that's a very non-trivial um interface spec okay here that the problem I
+ have with all of this is that if you want to do anything like uh 800 by 600 or 1024 by 768
+ that's an awful lot of stuff to be moving around with a three point uh uh what is it 3.528 megahertz
+ z80 um uh and you know if you want to use those kinds of of resolutions you you really need um
+ of a video processor out there that would handle all of that stuff and just send high level commands
+ and that's why i've stuck primarily with you know the standard timex video modes because
+ There just aren't enough clock cycles to do anything other than maybe put up static images, but anything for gaming, I think, would just be a mess.
+ Now, to get to your point about maybe having better color depth, that's something that we can definitely, you know, is definitely possible.
+ But again, it's a matter of, you know, how many bytes are you going to have to move around in order to get that?
+ Because we're doing, yeah, we're doing 60, there's 6144 bytes to do a standard, uh, a standard, uh, 2068 screen.
+ Um, so, uh, if you were, uh, you'd have to have move eight times that much, if you wanted to have 256 color depth.
+ That's like 48 K or ish.
+ Yeah, I think the, I don't know.
+ I think you're right there.
+ I think, yeah, you could probably come up with a scheme for DVDs, colors,
+ but it'll just put a burden on, yeah, it'll be in the video card memory,
+ but inevitably that info has to get there, and that's just more information,
+ especially if you're trying to store it somewhere else to then put it there
+ or how you get all that color info in
+ through all the existing inputs.
+ Plus then, yeah, if you're moving more pixels,
+ that's what makes sense that, okay,
+ we basically intercept, we really,
+ you know, you go into the existing draw commands
+ and basically those are just redirecting now.
+ Um, and I guess if you did a complete job, then nothing is left addressing the standard video memory.
+ Um, in theory, that could be repurposed.
+ That would be a nice little machine code area, perhaps, or something like that.
+ But, um, we also talked about how then, well, if you're not using it for video RAM for screen generation, you know, it'd be nice to not have the memory contention anymore.
+ in that area that would speed things up plus offloading all the drawing and stuff
+ would speed things up the only thing i think would suffer unless you did something would be
+ things that read the old video memory
+ expecting screen things to be there but really the i'm sure there's exceptions but probably the
+ the main thing would be this the screen string function and that can easily be redirected to
+ the off-board video memory to go because well all that does is character recognition right so
+ you could do something to satisfy redo that basic but i think you would want to keep
+ the the basic accessibility and so then if all the video commands are offloaded such as such that
+ they're quick um that would make a lot of sense but if yeah if it started needing a lot more memory
+ just to store the resources to send the video card that could get a little well and that's
+ kind of where the first point was was if you separate the video ram or the video area into
+ its own ram and then you kind of make that as a default as far as the system is concerned when
+ it's using these commands right if it writes to a address that's within the standard video ram area
+ then it's going to get direct access to that but it's it's separate from the you know what the
+ kind of it's sort of like a pseudo bank switching right the video ram is is is a separate entity
+ but it's bank switched right it because it's got to be bank switched in and out depending on if
+ you're trying to access the video area but it sounds like you'd only do that if you're
+ going to have the z80 then draw into that video ram well even the standard routines put stuff into
+ the into the video ram right but i think where we were kind of talking ourselves into was actually
+ having the off-board
+ hardware do the drawing
+ into the video RAM
+ and then to make things
+ go quicker, especially when you've got the
+ resolution much higher, because
+ if you had higher resolution
+ and the regular
+ computer's drawing the pixels, there's more
+ pixels to draw, and it's just going to go half
+ as fast for more.
+ Yeah.
+ Go ahead.
+ Yeah, I was just going to say, one of
+ the models that you could do
+ something really neat with would be if you were to use the video generation to smooth scroll through
+ a larger than screen background, then you could implement some side-scrolling games where the
+ Z80 is just concentrating on drawing the characters mostly. So you could definitely do something
+ interesting with that. Well, we could also introduce stuff like the hardware can look at
+ the udgs and implement some sprites with some additional
+ with you know command syntax to say what to do with them either that or we could we could glue
+ in um you know get a commodore video processor out of commodore 64 and glue it in there
+ nobody wants that crap carl has anyone looked at just like just having redefinable
+ 16 color palette but being able to change it per scan line you could do some pretty complex stuff
+ without using hardly any extra memory and wouldn't have to modify too much uh yeah that's
+ with the with the extended colors i'd just like to be able to remap which of the eight colors
+ we are using because that's what i mean if you change the color palette dynamically
+ or whatever you could get as many colors as you want essentially just yeah yeah if you're an
+ atari 2600 that's how that works that's exactly how it works and we do that with the atari
+ computer saying is that i don't find cyan and magenta very useful that's all i'm saying
+ yeah but that's just that's just a lookup table you could you should be able to pick any 16 colors
+ you want and well yes it sounds easy why don't we have it i don't know and that's because
+ the video generation hardware was easier to do by just setting the primary color bits
+ to do the palette switch that would have taken more circuitry
+ and memory, you know, more round.
+ Right, but if we're talking stepping out of the 2068 hardware,
+ then more things become possible.
+ I mean, I think even on a Pico,
+ you'd be able to monitor scan lines and switch in a new palette.
+ Right now, if I'm not mistaken,
+ And the Pico video board, I haven't looked at it for so long.
+ I think it's using three bits per color.
+ It might be two bits.
+ I'd have to look at the design.
+ But at any rate, yeah, you could do something like that.
+ Jeff, is the fact that it's running a 2040 Pico board, is that limiting?
+ I mean, you said that the code's pretty tight and stuff right now.
+ What if it was a 2350, the Pico 2?
+ Yeah, there are actually two issues with regard to the 2040, and that is RAM space.
+ We're using 32K of RAM just for the video memory.
+ oh, I'm sorry, 16K of RAM for the video memory.
+ So there might be enough RAM in a 2040.
+ You could squeeze some more out of the 2040,
+ but I think a 2350 would be the better option.
+ If for no other reason,
+ there's a couple extra GDPIOs in there.
+ So the short answer is, yeah,
+ it'd be better to do it on a 2350,
+ but it might be worthwhile
+ seeing what we could squeeze out of the
+ 2040 since people already have it.
+ Yeah, good point.
+ And it's not difficult
+ to reprogram. I mean,
+ you just need to download
+ a UF2 and
+ boom, you're done.
+ Yeah, yeah.
+ But
+ you're not a software guy, Jeff.
+ No, I'm not.
+ shut up david you and i are going to have to talk about this later well though uh uh greg um
+ greg was showing off uh this little display that he had before you joined us um that's a variant of
+ what they call the cheap yellow display which is this uh it's called that because the circuit board
+ on the original ones was yellow but it's a display and it's an esp32 device and um
+ uh you know it's all wired up so that you can just do all kinds of craziness with it
+ um but greg said that he was not a hardware guy
+ and so you know of course reminded me that you're not a software guy
+ um yeah there's always a little crossover but yeah man
+ yeah and it all you know
+ Remember the famous quote, if you're serious about hardware, you want to do your own software.
+ Shut up.
+ Well, I was going to say, too, you could, you know, if you, let's say you have the display file in the Timex and you could put whatever you wanted in there, right?
+ Like I said, the output of the 2068 would be garbage.
+ But, you know, to something else that is looking at that video or that, you know, that RAM area, I mean, you can redefine exactly what you want to put in there.
+ You know, because, you know, it's just my idea that, you know, you've got all this RAM area, you know, and if you're going to be in that same resolution or a higher resolution, you know, if you use two display files, you could, and then say you wanted to put, you know, you don't have to put the characters in there.
+ you know what i'm saying you don't have to put the character in the ram you can put whatever
+ you know eight bit by you know what is a character uh well eight by eight yeah yeah yeah so you can
+ put basically eight bytes of information in there and then something outboard would decode that
+ depending on what you wanted it to do right as long as you understood you know both sides of it
+ you know what you're putting into the ram and what the video decoder is going to decode out of that
+ then you know you could use the timex routines uh but you know or not necessarily timex routines
+ but you can you know your own routines to put whatever into the ram and then it would create
+ whatever video that you wanted out of that like i said if you hooked the 2068 up and actually saw
+ what the screen was doing it'd probably be total garbage but to the video processor or whatever
+ it's looking at that ram it's going to create probably a either more colors or maybe even more
+ resolution or maybe even both yeah i mean all this is blue sky stuff and i like exploring the uh
+ the outer boundaries of what's impossible um the only uh the thing is if we actually start to
+ think about developing hardware for this we're going to need to come up with a feature set that
+ that we can nail down so i mean first of all what are we trying to do um the the pico video already
+ has an 80 column text mode with i mean true 80 column text mode with with uh attributes uh so
+ that that covers part of what people have always wanted but you know what are we trying to do with
+ all of the extra color depth
+ and possibly expanded resolution?
+ And, you know, that's a rhetorical question.
+ Yeah.
+ Well, I think 80 columns probably would be
+ the holy grail for at least the 2068, right?
+ I mean, 640 by 480 or, you know,
+ high resolutions is kind of pie in the sky, right?
+ There's not going to be any software
+ to really take advantage of that anyway.
+ But I would certainly think 80 column
+ um and um i'm sorry i'm sorry carl that's not meant that's not no no i know it was it was tom
+ imax 3d immersion experience right right but i think if we could have you know 80 columns with
+ 256 colors bit addressable you know i mean that i think would just cover the whole you know as far
+ as that machine to 268 is concerned well i think we need to think about how you would practically
+ use you can imagine all kinds of specs right but as i was saying earlier if it starts demanding
+ that you start using the z80 to push around a lot of data or the bus or whatever your limiting
+ factor is it's impractical well that's that's the point is it's like you're not really adding
+ more video ram you're just repurposing the video ram that you have right to do something you know
+ to to put data in there to a video processor outboard you know the pico video for instance
+ or whatever is going to process that information that's in that ram so you're not like adding more
+ ram you're not really adding more um you know you're not adding more overhead you're just
+ changing what you're putting into the existing ram that you have you see what i'm saying yeah
+ well for instance in that to get to your point carl the 80 column mode on the ts pico board right
+ now you know the you're if you look at it on the ts display uh it's going to be garbage because
+ you know you put in you put in a character code and then the board outputs the the necessary
+ character pixels so and that gets to what you were saying so right so i think you know there's
+ there's obviously some groundwork there already it's just like you know let's add some color
+ attributes right to it make sure it can have at least maybe 16 colors i don't know 32 colors uh
+ you know how many how many i don't really think we want 256 colors i think that's kind of really
+ now you're probably going to start chewing up the ram or you're going to need more ram or something
+ uh to cover all that data but um but i think 16 colors probably wouldn't i mean eight colors
+ would definitely be i think doable but 16 colors maybe bright and bright colors and non-bright
+ colors i don't know yeah that um i'm just thinking in terms of the existing routines once you get
+ outside of having eight colors with a bright and a flash um obviously you could probably repurpose
+ bright and flash bits um that i mean i'd be for repurposing the flash bit
+ but yeah that's not used much but um but you'd have to change a lot of stuff that interprets
+ all of that everywhere well again ula plus the ula plus capability uh in the extended uh cplds
+ which are extended uh um sclds and in the pico video does do that it it uses the bright and the
+ flash to give you um you know more colors you end up with in theory 256 colors because it's three
+ red three green and two blue uh so okay um
+ well then it's just a matter of you know how that how you wind up you so if you just say okay
+ i have that ability i've got ula possibility how do you actually use it well there are well uh if i
+ can jump in Ryan there are games already available that have either a um set up pallets for existing
+ games that were out in the you know 80s or games that uh people have written fairly recently that
+ use ULA plus natively so you know all of that infrastructure's in place okay so
+ So if you said, okay, let's say on the hardware level, we're just doing ULA+, then what would it take to make, you know, and there's games that will utilize it.
+ What would it take to be able to just use that normally then from BASIC?
+ If you followed that convention, would that fit in with what we've been talking about?
+ I think the answer to that is yes, Ryan.
+ What BASIC would need to be able to do would be to load the ULA plus pallet.
+ There might be a basic command that references a data statement or something to do that.
+ But then it would be up to the programmer to make sure that they're using it as required.
+ But I might just have to translate things into inserting flash and bright attributes.
+ True.
+ Okay.
+ um well again the other the other thing that you might want to do ryan if you know if you're
+ writing a dialect of basic to support ula plus would be to somehow make bright and flash i mean
+ if you use bright and flash fine but you might want to have another command that would allow you
+ to load a ula plus color as just you know as is well yeah okay yeah if i didn't modify anything
+ i guess if i had a ula plus oh okay yeah i'd have to use bright flash
+ but i'm thinking like yeah if you modify the the basic a little bit
+ you could have you could alter it such that you know you could just give the the larger color back
+ true potentially those would pass through the syntax checking and all that
+ Oh, yeah, good point. Yeah.
+ Right, and once you do that kind of thing, you could also do potentially other stuff where, in terms of like, you know, extended syntaxes, for example.
+ Yeah, I guess the question there is, how much mileage do you get out of modifying BASIC, given Sinclair BASIC's lightning-fast speed?
+ Well, that goes back to the early discussion.
+ You're offloading all the drawing stuff to an external hardware that can do it much faster.
+ okay that creates the the motivation say okay yeah if i if i can add all these
+ high color high-res stuff and all it does is make it even slower well no i'm not going to do that
+ um because you'd have to always program machine code which you know you could do
+ but if your base to me a really useful thing would be make the basic faster
+ and uh yeah if you're offloading all the drawing to an external video generator
+ but then it's compatible with ula plus in terms of how you direct it through the basic for example
+ um or at least in capability right maybe maybe i'll alter the basic slightly so that yeah i can
+ give larger color values or something maybe maybe that's not that hard right okay um you know i just
+ go in there and say well when it checks the value for a valid value now it's probably gonna be a lot
+ more complicated than that because those are all obviously packed into a bite with particular bits
+ so there may be a bit more involved um but i'm thinking that you know david will remember and
+ You were probably there, too, with some early discussions of offloading the math as another.
+ Between those, if you offload the math and the video stuff, how much speed could you pick up?
+ Plus, if you dispense with the regular drawing and math routines, how much more ROM do you pick up to add in some other things?
+ that you might need.
+ Certainly if I have to go do something,
+ I'm going to need a few bytes here and there.
+ So the more of that I can get rid of
+ to make room for this other code,
+ that would be great.
+ Yeah, then the only question is,
+ how much backward compatibility do you want
+ with this particular BASIC?
+ And if you're willing to just,
+ If you're willing to say, we don't care, then everything becomes a lot easier.
+ Well, I mean, what would be practical?
+ I mean, most, you know, it's very, just like, you know, I could, I could invoke, well, it's very compatible with Sinclair Basic, you know, in terms of the 2068, right?
+ Oh, it's very compatible in terms of Basic.
+ But most things went outside of BASIC and were instantly incompatible.
+ So I could see how we could make the BASIC part backwards compatible to a BASIC program.
+ But of course, immediately, someone's going to load up, you know, pick your game, and it's going to not work.
+ So, you know, I think you might have to do something like,
+ well, all of those you're going to load in, say, the normal mode, right,
+ which acts normally.
+ And this is where being able to swap in ROMs becomes rather nice.
+ You say, well, where are we going to put not only twice the ROM
+ because I've got to have the normal one that takes up all the ROM area,
+ And I've got to have all this new stuff that's its own thing.
+ And it's like, well, exactly.
+ So, you know, we've got virtual, we can do that with the TSP Co.
+ I can just say, hey, swap in this ROM for this stuff, okay, and it, you know, the basic works the same, but you have, now you have, it's, you know,
+ you can have it run in the high color mode and then all the basic commands do it work exactly
+ the same except now there's less attribute class because it's using high color high color mode
+ um but you don't have to worry about anything else sure your machine go programs won't work there
+ but they don't need that mode they they're designed to work in normal mode um and
+ anyway that's that's kind of what my thinking is is that and the other thing to say would be is
+ that well you know we're talking about 2068 here right you're already broken all your compatibility
+ with the spectrum right it's that you know to me we either go lean into that and just keep going
+ Or you do the other thing where I thought, hey, why don't we just go back and extend the spectrum with a few basic commands and then you don't have all the other ROM incompatibility nonsense.
+ No, and you bring up a good point, Brian, especially with the TS Pico, it's not either or, it could be either and, because you could swap out whatever ROM, you could swap out the standard 2068 ROM for whatever ROM you wanted that had whatever capabilities you wanted, and you could maintain as much backward compatibility as you wished.
+ And you could do it through, right?
+ If nothing else, even, I mean, Pico could do it, obviously.
+ But you could do it regular hardware-wise by just making an L-Ross cartridge.
+ Yeah, yeah, yeah.
+ Right?
+ So, I mean, the Pico could do it without having to insert a cartridge in the dock bank, right?
+ It'd just swap out the ROM, boom.
+ But you could do it that way, too.
+ i mean that's yeah but you're instead instead of inserting a spectrum rom card you're inserting this
+ modified rom card so you could do it on real hardware that way yeah but we've got the pico
+ so i think we we can do much more more than that the pico could even do things like i don't know
+ potentially look at maybe you can look at these modes and swap the rom out automatically in some
+ cases or even stuff like that i don't know what well and uh it's been brought up before and that
+ is uh if the new basic could send um bike code off to the pico and have it do all of the heavy
+ lifting there yeah um you know then then you could leverage its speed so yeah i mean there are a lot
+ of things there are a lot of ways that we could speed things up and give more capability to the
+ 2068 fairly straightforwardly yeah the the things i was thinking of that i know we've talked about
+ before are you offload the math and you off offload and now we're talking about offloading
+ the video drawing and but also and this is i you'd have to speak to this jeff is
+ making the video RAM
+ non-contended?
+ If you just wanted to sit
+ in the TS Pico
+ or the TS Video, yeah.
+ Trivial.
+ Absolutely.
+ You mean the contention?
+ Well, if you...
+ There are two issues with contention.
+ The first is the TS Pico
+ could be modified
+ in such a way that you
+ um you know that it's not it doesn't contend the problem is inside the 2068 hardware anytime
+ that you talk to that lower 16k of ram uh you get contention you know whatever you do even if it's
+ code yeah so even if you weren't using the video there if you're using the other part of the ram
+ for for code yeah yeah it runs just a hair slower i don't lower i don't know is it is
+ significant enough to worry about or you know well i mean it it chews up um it's got to chew
+ up a fair amount of time i haven't haven't looked at the timing but you know it has to read out a
+ line of uh video in real time so um i i would imagine it slows it down a fair amount which is
+ one reason why i never understood why timax or why timax put the system variables in low ram
+ uh it you know every time you access a system variable you end up in contended ram
+ i think we were talking about this for that specifically in the context of where
+ you're replacing the whole computer basically you're redoing it yeah yeah right because to do
+ it on the on the actual hardware i guess you're talking about because i don't think that's a thing
+ you can bank switch your way out of, right?
+ Right.
+ No, I don't think it is.
+ The SELD is designed to run that way.
+ Well, I mean, for example,
+ if you switch out those chunks,
+ the hardware is still there doing its thing,
+ but could you switch in other RAM?
+ Well, you bring up a question that I don't have an answer for.
+ So, for instance, in the 2068 as it sits right now,
+ if you swap in XROM, are you, well, no, that's not contended
+ because that's not in ROM space.
+ It's chunk three that's the problem.
+ Yeah, chunks three and four.
+ I don't know the answer to that.
+ I don't know if you bank switch in using the, no.
+ There's nothing in the banking scheme that would prevent contention from happening.
+ Yeah, it's built into the SDLD.
+ Yeah, you're right.
+ I guess what you're saying is the RAM that I'm not using via bank switching still would get contention that would halt the processor.
+ Is that what you're saying?
+ Yeah.
+ At least when the video circuitry is reading the RAM or writing to the RAM, that's the problem.
+ And like I said, that's hard baked into the SELD.
+ So you'd have to redesign the SELD to, you know, basically have its own RAM, right?
+ If you don't want any contention, give it.
+ I'm wondering, here's the thing.
+ If we're off-boarding all the video memory and we're going to give up, you know, preserving the internal pixel picture in the video RAM,
+ itself okay and we could we one can we with a say a modified pico i just maybe well whatever um
+ say you could bank switch it in some of the pico ram into that chunk or two chunks i guess it is
+ Is there a trace you could cut or whatever on the board that would just make the SCLD never see the video ramp?
+ Okay.
+ Because the SCLD addresses and data lines are unique to that lower 16K, right?
+ The data lines go into the SCLD.
+ They don't go directly to the data bus, right?
+ The SCLD circuitry internally switches between the two.
+ The address lines even probably aren't directly connected either.
+ So there's nothing you can do to separate that
+ other than a hardware redesign, right?
+ Okay.
+ It doesn't matter what you put on the outside
+ because like the Pico video card is part of it.
+ I know, right, Jeff?
+ It scans that RAM area.
+ It's replicating.
+ Right.
+ So I mean, it sees the commands to write to it and replicates the writes, correct?
+ Right.
+ Right.
+ Correct.
+ Now, it depends on how much surgery you want and how well this would work.
+ The way that the SCLD stops the Z80 is that it effectively halts the clock at a high state for however long the SCLD needs access to the RAM.
+ The only way to get around that without re-engineering the SCLD would be to just cut the clock line to the CPU and feed it a clock that doesn't get hiccuped.
+ But that's something not for the faint of heart.
+ Well, okay.
+ I mean, either that or maybe dual port RAM.
+ But, you know, that way you can kind of control externally what addresses the RAM.
+ But anyway, again, it's some kind of hardware change.
+ Yeah.
+ Okay.
+ And just from the standpoint of, you know, like working on what's-his-name's machine, you know, where his SCOD is bad.
+ I won't say the whole thing's bad because it does work.
+ machine does work but there's some when he plugged in that thing to the bus it fried something in the
+ sod related to the video generation because it does generate video but it can't seem to clear
+ or write to some of the video ram because it always stays blocked out when you boot up but
+ you can still see the copyright symbol so it's obviously you know it can write to some of it
+ you know I'm saying it's just some of it it can't and um well I guess my ideas my my my point is is
+ if we could actually have a recreation of the SELD and I know David mentioned somebody else has
+ already kind of done that yeah yeah and and um I mean I don't know how how much Jeff understands
+ the scld internals and i wish i had that schematic uh that ncr gave to art because that was the whole
+ schematic of the internals of that thing and uh that's kind of how i wrote some of my diagnostic
+ routines to check the scld but you know i mean if we could recreate the scld and create a you know
+ a drop-in replacement that would be nice because i mean i don't think it happens often but uh you
+ You know, like I said, this is the first time I've had a machine where the actual SCLD is somewhat faulty.
+ And it could use a replacement.
+ But anyway.
+ Well, I know we did talk before, or I know I asked the question before, which was.
+ If you.
+ I'm trying to remember all the things that the SCLD controls or does.
+ It does the video RAM.
+ It controls the clock for the Z80.
+ The keyboard scanning is done through the SCLD.
+ And I think the signal for the ear, the tape load and save goes through the SCLD, but I'm not positive.
+ yeah it does everything it does everything that the spectrum ula would do right because it's
+ basically the same thing it's just they added you know the extra video video modes um it also does
+ the clock generation and the io stuff for the sound chip right that wasn't part of the original
+ spectrum ula it does because it creates its own clock and the clock output goes directly to the
+ to the sound chip right plus it has its uh the io and stuff is already built into the sld to control
+ the sound chips so that that's kind of added in there but you know stuff like that i think is more
+ trivial right i mean i think the whole thing at this point is probably pretty trivial what's
+ actually in there the question i would ask before was as as we were you know when when jeff did the
+ the peak of video it was like you're removing the video out of there you don't need it for video
+ yeah necessarily obviously it's still hooked in there doing it um but the thought that i had back
+ then was well as you remove the jobs of the scld you know how hard would it be to just get rid of
+ all of its jobs um well i mean if you get rid of the video portion because there's the it's a
+ hybrid analog digital circuit in there to do the video because it outputs it it doesn't output
+ digital video it outputs uh y uv yeah to the modulator but if you get rid of that then it's
+ basically just uh keyboard scanning and some io uh like carl said io uh decoding for keyboard and
+ for the um the sound chip and things like that so uh at that point would that make it a lot easier
+ to a clone.
+ Yeah, it would.
+ It would also eliminate the contention issue.
+ For sure.
+ Yeah.
+ I'm thinking like, you know, you have this other, this alternate
+ replacement, the one that you could have that it's for a fully
+ functional one, like Carl's talking
+ about, but then we had this other one
+ that basically just modifies that if you're going to do it then it modifies how it works so that we
+ can then do other things it's a good point basically get it out of the way
+ yeah because i mean the you know on the one hand you're kind of limited by the footprint and the
+ pad and the and the signal lines right that are already on the 2068 board so i mean if you had
+ a replacement and it wasn't just a chip right it was actually a chip on a board that had extra
+ circuitry right say like it had its own video ram on board or maybe it has the whole ram for the
+ whole system right you don't even use the dynamic ram anymore you're using some kind of you know
+ static ram or hell even maybe flash memory if it can stand the rights and stuff like that you know
+ that's kind of what i'm thinking is if you wanted to expand the scld well then it would have to be
+ on its own kind of carrier board that you would plug into the 2068 board but then again at that
+ point you might just consider making a whole new board that we don't have to plug into well that's
+ what i was originally thinking is well i guess jeff you know back that was basically in the 2068
+ idea was like if you redo it could you have a make some changes like that so that you don't
+ have contention and we can do these other things with the ROM right well and and all of my designs
+ i'm using with the exception of pico video but i'm using dual port static ram in the fpga so that's
+ not an issue but uh to get to your point carl then the question is um could a 2350 properly
+ programmed do all of that yeah because right now all the pico video is is basically
+ a 2350 with a vga DAC on board um and uh and the necessary level shifters so
+ yeah that's kind of the other thing is you know um
+ i mean in order to maintain backward compatibility i don't know if the board needs to be that full
+ size but obviously you have the cartridge port right that's a physical location so the you have
+ to have some kind of pc board that would go there so you could plug cartridges in joystick ports are
+ physical location you know what i'm saying so i don't know if it needs to be that big of a board
+ like the original 2068s board or could it maybe be little modular boards you know that kind of
+ you know, again, and cover up those ports. Right. Um, but then like you said,
+ the whole thing may be actually being run in a Pico.
+ Well, I'm thinking the CPL, the SELD could possibly fit in a Pico.
+ Right. You know, and, uh, it may be,
+ it may have to be a little larger than the SELD on the board now, but.
+ Right. Good point. Yeah.
+ I mean, the problem is you still need level shifters and some other things.
+ Yeah, but those level shifters can be pretty small.
+ I mean, like you said, the board would be bigger than the current SCLD, but there's probably some way to...
+ And the only reason I'm kind of shying away from a board that big is just the cost.
+ When you start making a board that big, they get expensive.
+ The 2068 board, you mean?
+ Yeah.
+ Well, look at the 2060 board.
+ That's a big board.
+ real real estate wise but um carl i i have i honestly i don't remember how much i paid for it
+ but um i bought a replacement atari 800 xl board from you know somebody on atari the atari age
+ forums it was definitely under a hundred dollars i feel like it might have been in the 60 range
+ you know it was it was impulse purchase price point um is this just a board it's just the board
+ it's just a board you you have to populate it yourself um but but you know you're absolutely
+ correct about the the modular thing it would be less expensive to uh you know have one um
+ sort of core board that everything's on and then you know fly out joystick ports and switch and
+ and um expansion slot and uh um cartridge or i mean or i mean if the board is simple enough
+ where it's like a two-layer board probably a board even the original size of the 268 is not
+ going to be that expensive right it's just when you start getting into four layers six layer
+ you know stuff like that where it's going to be you know I haven't tried to make a now that I've
+ got a couple boards out I kind of was going to take some measurements and kind of just throw
+ that into like JLCPCB and say well how much would a board of this size cost you know just not even
+ have anything on it I mean I don't even have traces on it just the board itself you know how much
+ cost would that be yeah Carl I can tell you from experience that the difference between a two-layer
+ board saying a four-layer board is not 2x it's maybe at at worst uh 50 and i think it's typically
+ down around 25 it's dirty yeah yeah and i think and i and i think a board that big if we're going
+ to make an original board that would fit into the case uh it probably would need to be to our would
+ have it would be easy to make it two-layer right yeah but okay you're talking to uh you know an x
+ medical hardware guy um i i love ground planes and i love power planes right right well i mean
+ the original 2068 boards two layer i i can't see that being a four layer so i mean you know and a
+ pico is what a 40 pin package or you know a dip package or yeah what is it yeah so i mean you know
+ you could just at that point you might as well just go with the surface mount yeah right right
+ Just get the Pico chip itself and be done with it.
+ Because that's $0.50.
+ Right.
+ So, I mean, even then, I still think that we would have enough real estate where we could make it two-layer.
+ But you're right.
+ I mean, yeah, going four-layer, and especially they have the deals now, I think even six-layer, you know, they give you for a pretty damn nice price.
+ But, you know, that kind of would go towards, again, an in-board replacement, you know, an in-situ replacement that gets rid of boards that have a bad SELD, right?
+ Okay, your bad SELD, you can't get that anymore. It doesn't matter how much money you have, right?
+ Well, here's a whole board that you can get, right, that replaces the SELD, and it's not going to break the bank.
+ you know i don't know how much it's going to cost but it's certainly well i guess the main point is
+ it would be a obtainium right you could actually get it as opposed to you know finding an scld chip
+ somewhere on unless you find a you know i hate taking a i hate taking one off of a another board
+ because if it's working just leave it on that board fix the board you know don't yeah and it's
+ And there's not a there's not a small chance that in removing it, you'll damage it.
+ Right. Right. I know I got lucky with not really damaging more.
+ But like I said, the SOD still works.
+ And obviously there's, you know, there's blocks of pieces in there. Right.
+ It's not just everything's relying on everything.
+ So, like I said, some of the video portion is not working. Right.
+ But the machine does work and boot, you know, I can make sounds with it.
+ And, you know, you can push the keys on the keyboard and you get the key click.
+ So, I mean, parts of it are working.
+ It's just probably the most important part, which is the video generation, is some of it's not working right there.
+ Yeah.
+ I guess the major question, Carl, is what are we trying to do?
+ If you're trying to, you know, keep old cases populated, yeah, that's a viable option.
+ And on the other hand, if you're trying to keep the old hardware working, then, you know, replacement SCLD is the way to go.
+ Yeah, I don't know.
+ I mean, I'm sure we could probably, it would require effort, obviously, but we could get a replacement SCLD, right?
+ Either a CPLD or something that would be a pin-to-pin swap out.
+ But the thing is, is all the 268s, that thing is suttered down.
+ so uh you know not everybody's gonna have the skills to pull that off and not even i pulled a
+ trace you know on on what's his name okay so i guess what you're really talking about is
+ you know i replaced the scld with a lot less effort by just unscrewing the board putting
+ new board in yes right right plus it plus it's modern you know it'll be more you know you can
+ have less shit on it and yeah but we could also you could also if in order to sort of sweeten that
+ right we could you could also have like some tweaks right certainly um you know the the sound
+ output is also more unified and already fired for stereo and all these other do right you could
+ have hdmi output well i don't know about hdmi but you know you what does the pico have on it i don't
+ think the pico has vga vga okay so at least you get a vga out but there there is a there is a dvi
+ uh pico library which is basically htmi minus licensing and minus audio yeah but uh that that
+ requires um that requires both cores to really make that work but i mean you know if you're going
+ for it you know or yeah you know an fpga like like you know and so now fair enough so if you
+ made that you know so i don't know i guess that's another noodling to do yet but like i can imagine
+ then that this board isn't completely full oh no oh no no you've got you've got real estate you
+ good you know so so you just have you know like what carl say is like you know maybe it's sort of
+ like you know i'm thinking like these things that you stick the what is it the pico or whatever
+ version that emulates a spectrum inside a spectrum case but it's just this little
+ l-shaped circuit board or something there's still plenty of room yeah that kind of thing
+ you design it such that okay there's like a like you could add on i don't know tsp code or whatever
+ right kind of stuff but that's the other that's the other thing that kind of you could do this
+ okay so we're making a 2068 for modernize it with uh you know basically to replace the sdld well
+ once we come up with that circuitry why not just shrink it and then you could put a new
+ a spectrum case like a 48k rubber key case or you could put it into a spectrum plus case right
+ you see i'm saying because uh that board is so prevalent right that that size right that form
+ factor i mean of course there are bigger boards with the with the amstrad you know when they took
+ over they made their own boards but you know we could even go to that that you know we could even
+ make boards for that you know i'm saying because once you get the basic design whatever you put
+ into the pico is whatever you put into the pico i mean it can emulate any of those machines
+ you just need to as we said before though the spectrum market for spectrum emulators and
+ spectrum add-on boards is is already saturated so you know but this is better than a spectrum board
+ yeah exactly i mean we could put you know we could put sound on it we could put you know what
+ you know the point is is once we came up with the basic design uh you know we could probably make it
+ into whatever form factor we needed it to be right and still use the same basic design right um so
+ it would yeah it would basically because i you know the 268 mark it's not going to be that great
+ i'm sure there would be a few of those that would get you know put put to use mainly among us but
+ You know, anybody outside of us, I don't think is going to necessarily do that.
+ And plus, you know, I think we're getting maybe further along with 3D printed shells of a 2068 case, you know, to replace that.
+ So, you know, if we make the board the same size as the original and we make a 3D printed case the same size as the original, then we can, you know, potentially have that machine, you know, all new.
+ You know, and then, like I said, back port, not back port it, but, you know, design another form factor board with the same circuitry to go into a spectrum or an Amstrad or hell, you could even probably put it into a Commodore 64 case if you wanted that keyboard.
+ You know, we could have.
+ Exactly.
+ But anyway, but anyway.
+ Well, OK, then then I will bring up one question.
+ What does this give us that emulation on a PC wouldn't?
+ And let's assume that you could emulate on a PC and add the kind of expansion ideas that we have.
+ Well, I think, you know, emulation has its place, and I get it.
+ But I think a lot of people, especially the younger generation that's coming in, they're kind of getting more into physicality.
+ right so i think it'd be nice to have the actual unit you know that we had back in the 80s that
+ you would have bought uh you know being able to hold it and use it uh on your modern tv obviously
+ uh you know i think that would have some appeal it's just like the you know i think like with
+ downloading and spotify you know a lot of the younger generation is getting sick and tired of
+ that they want to actually own the music right so they're going out and buying cds and tapes and
+ shit like that now so they can actually have the physical you know they own it they don't just
+ i guess kind of rent it right from the from the so that's kind of you know i mean we're not going
+ to get rich off of any of this sure but uh what you know if that's what the intention was
+ That was promised money.
+ That's why I'm doing this.
+ You bet.
+ Well, that's probably a misnomer then on your part.
+ Let me throw in one thing.
+ You brought up the physicality, right?
+ So one of the ideas I had for just different configurations of things was, you know, one was just, hey, it might be kind of cool.
+ You know, yeah, you got the emulators, but if you could use the emulator with the real old keyboards, that old feel, if you wanted to, that'd be kind of cool.
+ There's ways of like, you know, you put the hardware or whatever inside and it makes a USB keyboard out of it so that you can use it in the emulator.
+ And a variation of that I thought was like, well, gee, you know, as long as it's made, you know, since a Raspberry Pi sometimes can be pretty small, I guess as long as it's not a ZX81 or something, you could probably just put the Raspberry Pi inside the old case and it'd be kind of funny and then wire up the keyboard to be for the emulator.
+ but then it would just be my raspberry pi inside the vintage computer but i'd have my order i had
+ that running to my hdmi monitor and it'd have usb plugs and i'd plug in my regular keyboard
+ but it'd just be coming out of my retro box right but if i fired up the emulator i could go to the
+ actual retro keyboard and put that as an input so that was one of the variations right you bring
+ up a good point because you have all of the
+ legends and everything on the original keyboard.
+ You're not going to ever get that on a
+ modern keyboard.
+ Harold, you actually bring up a really good point.
+ I bought
+ an Ngo,
+ which is a
+ variation of the next.
+ But the guy who
+ sells it, designed it, whatever,
+ uses
+ laser-cut
+ plexiglass or acrylic
+ or whatever to create the case.
+ Right. And it's it's it's angular.
+ It's kind of bread, you know, C64 bread box shape almost.
+ But he's got he's got a really nice keyboard and he did legends.
+ I don't know how he did it, but, you know, he's got.
+ Beautiful, legended keys.
+ And, you know, now we know through Ingo's efforts with Loic there and the 3D keycap project that we can.
+ generate keycaps so i mean it could be you know here's a board that you can drop into your dead
+ 2068 but it also could be here's a board plus all these other parts and you can you know create your
+ own funky little 2068 as well right well you know and obviously we could have a port that would just
+ like a usb port that would actually no matter what board we put into it it would still any other
+ keyboard yeah right it would output the keyboard to usb so that you could you could actually just
+ use it as a usb keyboard if you wanted to because i don't see the point of making just a little board
+ that i mean there's a point to it i guess to making a little board that just makes it a usb
+ keyboard and you're getting rid of all the guts of it right um but i would say well why don't we
+ just make a new board that does that in addition to like i say replacing the scld because that's
+ the only thing we can't change that okay go ahead have you looked at the c64 ultimate and looked
+ inside of it it's it uses a usb keyboard but it also has the pins for the original
+ c64 keyboard interesting okay and so you can you can put in a new board you can use it with a
+ different keyboard it just does everything um they actually put all their guts on a separate
+ daughter board on the c64 ultimate if you open it up so all of the ports and all that stuff are one
+ board yeah you could theoretically upgrade all of the the real guts and leave all the other stuff
+ behind i think it's pretty ingenious design if you look at it that's really cool um
+ would y'all like to continue this conversation on the first monday of august yeah we're kind of
+ um august 3rd 9 p.m be there we can we can look literally we can continue this conversation i mean
+ to me this is very interesting and i love i love thinking about this and uh um you know well you
+ Because I don't really, I haven't kept up too much on Jeff's stuff, but I do remember you talking about the 2680E, right, which is kind of basically, from what I gathered, was like a replacement for the whole 2068 hardware, right, with modern design?
+ It can be, yeah.
+ Okay, so I mean, I guess some of the hardware work is a lot of the way done, I guess that's my question.
+ Jeff just designed a really, really flexible thing in that 2680.
+ I guess maybe what I'll do is since I got a couple of the boards out, I'll actually go and take some detailed measurements of that board and throw it into a PC layout program and see if I can get that mocked up.
+ That way, at least we would have a board layout.
+ And then, of course, you can put whatever the hell you want onto it because there's so much real estate.
+ I think we're not going to be really worried about that.
+ But at least we would have a board and see how much that's going to cost, you know, for five or 10 or 20 or however many of those.
+ That's kind of where I would want it to go because, like I said, since I can't fix what's-his-name's board, it's kind of a waste now, right?
+ his kind of i mean yeah he's gonna probably he said he's gonna use parts out of it to fix other
+ ones but uh you know it'd be nice just to be able to throw in a new board into his case and then
+ have it work right so that's kind of what i've thought about you know if we could do something
+ like that and just replace the scld with modern but you know add enhanced capability like you said
+ thing i would add to that carl is the earlier comment about you know something to put in your
+ dead 2068 was that is the only thing i think makes a dead 2068 because i gave you a dead
+ computer and you thinking that you'd use parts and then you made the computer work again so
+ aside from the 20 the cld dying i don't think well out outside other than outside our group i
+ suppose you get but i don't think you get you know dead 2068s really right so and then you couple
+ that with when i went to mine just to tweak a thing i found that the plastics were on the yes
+ right right yeah well my idea is plugging in another board because right it'll it'll just
+ crumble yes and as far as that concerned that's why i was kind of hoping you know we'd get further
+ along with the 3d printed cases but regardless of that uh i don't want to just replace a dead
+ 2068 with and bring it back alive again i would rather you know if we're going to be using the
+ pico in there let's give it all this extra capability too if we're going to be doing that
+ right you know let's make it into much more than what it originally was even though you're putting
+ a board into the old case and i don't think that's where we can pick up that discussion is
+ are we talking about just taking the 2060 idea and integrating it into this basically right
+ that you just it's possible yeah that way you don't need a 2060 expansion right it would all
+ kind of be in inside the unit itself all that feature set and work it just gets integrated
+ into a board you could put inside as one variant of yeah a lot of what you described carl is
+ exactly what jeff has built out both in the 2060 and his he's made a smaller version um right yeah
+ well you know mike because i obviously the 2060 would be awesome to have just from an aesthetic
+ standpoint of plugging your 2068 into something that we were promised to have back in 80s but i
+ mean realistically couldn't we throw all that inside a new board now and just have it all in
+ the same case of course we could right i'm sure we could um so like i said does it make what what
+ is the i mean i would love to get a 2060 eventually but you know i think if we kind of combine the
+ the engineering there and get all that inside i think that would just make the 2068 more valuable
+ in and of itself right without having any kind of expansion on it at all yeah you know well that's
+ well david i know you want to uh get out of here soon but the the short answer to you carl is yeah
+ um the 2060 was designed as a peripheral board through the 2068 however right it was also
+ designed so that it could be a standalone uh and there would be a relatively
+ simple series of modifications to the board
+ that would allow it to plug into a 2068 case.
+ Yeah, yeah, Jeff's been ahead of us the entire time.
+ He's just been waiting for us to catch up.
+ Well, you know, obviously you get rid of the expansion bus,
+ the ports, right?
+ No, no, no, Jeff's got it.
+ He's got the expansion bus.
+ Well, you couldn't put that into a 2068.
+ There'd be no place to plug in the cards.
+ oh no uh i have the the standard the standard edge edge connector it doesn't have the vertical
+ slots on right so from the outside it would look like a 2068 okay okay sort of kind of and so it
+ kind of you know somebody mentioned i'll just design a whole new system and that's kind of
+ what this would be right because you could throw whatever roms you wanted into the pico so it could
+ be a spectrum if you wanted it to be it could be i mean you'd have to write the rom for it but it
+ could be a you know 128 and you know that's the other kind of thing you know maybe can we can make
+ it into a you know a spectrum 128k well it right it has as a as its core it has an fpga that that's
+ where all that's where all the work gets done really and you know i i kind of jokingly will
+ say to jeffrey once in a while so you can turn it into an apple too and that's not it's not
+ inaccurate you know you could turn it into an apple too you could turn it into a zx81
+ yeah exactly yeah you know if you wanted to so that's kind of the the other thing is like i said
+ once we get the board design you can at least you have a case and a keyboard to use it with
+ yeah yeah and uh that's you know then you have a complete system kind of like the old days where
+ you know everything was in a bread bin or in that form factor right yeah because i know hp we just
+ came out with the i don't know what the hell do we call it the keyboard pc but it's basically a
+ it's just basically a laptop keyboard uh or you know the a standalone keyboard but they put the
+ whole pc into it again yeah you know kind of like back in the old days and it's very thin and i guess
+ you can throw a battery in it whatever but you know we're kind of getting back there
+ you know uh instead of having this box off to the side that runs everything and so let's just put
+ anyway yeah i know we're kind of getting way on but anyway it's good discussion i guess no this is
+ great this is fantastic um yeah let's i mean like i said jeff is ahead of us he's just been sort of
+ i think waiting for us to catch up in terms of ideas seriously because you know he
+ his design is is super super flexible and you know he's probably being a little modest here but
+ it would not be difficult to take what he's done for the 2060 rejigger it physically to add you
+ know joystick ports to even put the cartridge port in because it's the cartridge port is just a
+ variation of the um of the edge connector you know physically uh the hardest part would be
+ sourcing cartridge port connectors i mean i happen to have like 15 or something but beyond that
+ we we'd have to do some digging are those an oddball size it's a weird thing yeah it's the
+ right angle plus the uh plus the key is built in i mean the key isn't it's not a huge issue but
+ plus you'd have that would be for people who wanted to plug it in because you would have
+ virtual you'd have virtual exactly ryan you'd have virtual cartridge because you'd have the
+ pico built in yeah yeah all that stuff well i guess what i'll do is i'll you know over the week
+ here is i'll see if i can get a pretty detailed mock-up of the original 268 board there may be
+ something somewhere in one of the technical documents about that anyway and then i can
+ forward that to jeff and say well you know here's your real estate that you have to work with uh
+ here's the port locations and all that kind of stuff and then you know maybe he can look at it
+ and cram all his hardware into that space or that size you can land a c-130 on it yeah exactly so
+ carl i'll do you one better i have a bear 2068 board and i will scan it i'll scan the physical
+ board because i have a giant scanner too yeah i do too but i don't have a bare 26a board so yeah
+ you're you're ahead of me on that yeah yeah the the thing that thing that would be needed would
+ be the mechanical well the dimensions and the positions of all of the mounting holes and things
+ right yeah i can i can do that i can i can scan that for you okay cool well send that to me as
+ well so i can throw it into the pcb thing too anyway absolutely yeah i'll get it to you this
+ week i'll send it out to the list this week cool all right gentlemen go do something else all right
