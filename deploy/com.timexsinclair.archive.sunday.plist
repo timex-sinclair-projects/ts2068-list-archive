@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Weekly SUNDAY refresh of the TS2068 archive + new-project scan. Local time (DST-safe).
+     Runs build/sunday_refresh.sh: Zoom transcription (if a source is present) + the standard
+     refresh + a scan for untracked community projects (-> data/project_proposals.json).
+     Install: cp deploy/com.timexsinclair.archive.sunday.plist ~/Library/LaunchAgents/
+              launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.timexsinclair.archive.sunday.plist
+     Run now: launchctl kickstart -k gui/$(id -u)/com.timexsinclair.archive.sunday
+     Logs:    /Users/david/Projects/TS2068 Group/data/refresh.log -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.timexsinclair.archive.sunday</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/david/Projects/TS2068 Group/build/sunday_refresh.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key><integer>0</integer>
+    <key>Hour</key><integer>7</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/david/Projects/TS2068 Group/data/refresh.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/david/Projects/TS2068 Group/data/refresh.log</string>
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>
