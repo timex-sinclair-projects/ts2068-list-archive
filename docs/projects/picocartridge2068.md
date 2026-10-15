@@ -1,6 +1,6 @@
 # PicoCartridge2068
 
-🔧 Project · 🟢 Active · 2026-08
+🔧 Project · 🟢 Active · **Owner:** Jon Becker · 2026-08
 
 *Compact USB-programmable RP2040 cartridge for the TS2068, derived from NF6X and PicoROM designs.*
 

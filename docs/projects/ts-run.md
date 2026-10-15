@@ -1,6 +1,6 @@
 # TS Run browser emulator
 
-🔧 Project · 🟢 Active · **Owner:** Joseph · 2026-09 → 2026-10
+🔧 Project · 🟢 Active · **Owner:** Josef Jelinek · 2026-09 → 2026-10
 
 *Joseph's browser-based TS2068 emulator with archive.org loading, CRT filters, accurate AY sound, turbo load and dock RAM support.*
 
@@ -9,7 +9,7 @@
 
 ## Links
 
-- _No external links yet._
+- [GitHub — TSRun](https://github.com/josef-jelinek/TSRun)
 
 ## About
 

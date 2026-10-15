@@ -9,7 +9,7 @@
 
 ## Links
 
-- _No external links yet._
+- [GitHub — zmakebas-plus](https://github.com/timex-sinclair-projects/zmakebas-plus)
 
 ## About
 

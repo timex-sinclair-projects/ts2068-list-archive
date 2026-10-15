@@ -1,6 +1,6 @@
 # SCLD Video Delta Codec
 
-🔧 Project · 🟢 Active
+🔧 Project · 🟢 Active · **Owner:** Jon Becker
 
 *SCLD-aware extended-colour video codec and encoder producing TS2068 video cartridges (Juggler, Boing).*
 
@@ -9,7 +9,7 @@
 
 ## Links
 
-- _No external links yet._
+- [GitHub — TSVideoCodec](https://github.com/jon0x0/TSVideoCodec)
 
 ## Related discussions
 

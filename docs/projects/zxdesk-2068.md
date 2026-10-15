@@ -1,6 +1,6 @@
 # ZXDesk 2068 Port
 
-🔧 Project · 🟢 Active · **Owner:** Jon
+🔧 Project · 🟢 Active · **Owner:** Jon Becker
 
 *Port of the GEOS-like ZXDesk desktop environment to the TS2068, with mouse/trackball support.*
 
@@ -9,7 +9,7 @@
 
 ## Links
 
-- _No external links yet._
+- [Based on (ZX Spectrum) — mindbox77/zxdesk](https://github.com/mindbox77/zxdesk)
 
 ## Related discussions
 

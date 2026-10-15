@@ -1,6 +1,6 @@
 # TSWrite word processor
 
-🔧 Project · 🟢 Active · **Owner:** John · 2026-09 → 2026-10
+🔧 Project · 🟢 Active · **Owner:** Jon Becker · 2026-09 → 2026-10
 
 *John's GEOS-inspired proportional-font WYSIWYG word processor cartridge for the TS2068 with ECM/hi-res views, image import and RTF round-trip.*
 
@@ -9,7 +9,7 @@
 
 ## Links
 
-- _No external links yet._
+- [GitHub — TSWriter](https://github.com/jon0x0/TSWriter)
 
 ## About
 

@@ -1,6 +1,6 @@
 # TS2068 Diagnostic Lab Cartridge
 
-🔧 Project · 🟢 Active · **Owner:** Jon · 2022-10 → 2026-10
+🔧 Project · 🟢 Active · **Owner:** Jon Becker · 2022-10 → 2026-10
 
 *Diagnostic cartridge for the TS2068 with guided full test, RAM and bank-switching checks.*
 

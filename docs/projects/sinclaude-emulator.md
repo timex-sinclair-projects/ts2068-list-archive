@@ -1,6 +1,6 @@
 # Sinclaude
 
-🔧 Project · 🟢 Active
+🔧 Project · 🟢 Active · **Owner:** Andy Rosa
 
 *Browser-based ZX81/Spectrum/Z80 emulator co-written with Claude, published on GitHub*
 
@@ -9,7 +9,7 @@
 
 ## Links
 
-- _No external links yet._
+- [GitHub — Sinclaude](https://github.com/andyrosa/Sinclaude)
 
 ## Related discussions
 

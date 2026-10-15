@@ -1,6 +1,6 @@
 # Leap ROM (structured BASIC / Forth replacement ROM)
 
-🔧 Project · 🟢 Active · **Owner:** Charlie · 2026-08 → 2026-10
+🔧 Project · 🟢 Active · **Owner:** Charlie Day · 2026-08 → 2026-10
 
 *Charlie's replacement TS2068 ROM on a reusable kernel: label-based SuperBASIC-style BASIC, Forth ROM, v2 with in-ROM compiler and bytecode VM.*
 
@@ -9,7 +9,8 @@
 
 ## Links
 
-- _No external links yet._
+- [GitHub — 2068-Leap](https://github.com/nchiker/2068-Leap)
+- [GitHub — 2068-Leap-Preview (public builds)](https://github.com/nchiker/2068-Leap-Preview)
 
 ## About
 

@@ -20,13 +20,13 @@ A curated tracker of the hardware builds, software tools, reference knowledge, a
   Willie Jones's reproductions of the JLO/Oliger floppy disk interface and printer boards for the TS2068, sold as kits/group orders. · _2023-08 → 2025-08_
 - **[KiloZed](kilozed.md)** 🟢 Active  
   Kilozed hardware exhibited at VCF Midwest 2025 alongside TS1068 and TS1510 clone · _2023-07 → 2026-08_
-- **[Leap ROM (structured BASIC / Forth replacement ROM)](leap-rom.md)** 🟢 Active — Charlie  
+- **[Leap ROM (structured BASIC / Forth replacement ROM)](leap-rom.md)** 🟢 Active — Charlie Day  
   Charlie's replacement TS2068 ROM on a reusable kernel: label-based SuperBASIC-style BASIC, Forth ROM, v2 with in-ROM compiler and bytecode VM. · _2026-08 → 2026-10_
 - **[Openspand](openspand.md)** 🟢 Active  
   Replacement for the ZXPand+
 - **[Pico Video Board (TS2068 VGA + audio)](pico-video-board.md)** 🟢 Active — Jeff Burrell  
   Jeff Burrell's RP2040 Pico-based VGA and audio output board for the TS2068, with a 3D-printed case. · _2023-07 → 2024-04_
-- **[PicoCartridge2068](picocartridge2068.md)** 🟢 Active  
+- **[PicoCartridge2068](picocartridge2068.md)** 🟢 Active — Jon Becker  
   Compact USB-programmable RP2040 cartridge for the TS2068, derived from NF6X and PicoROM designs. · _2026-08_
 - **[QuickFont 2068 Font Editor](quickfont-2068.md)** 🟢 Active — Ryan  
   Ryan's TS2068 font editor in BASIC with machine-code additions, iterated through v2.4. · _2022-06 → 2024-02_
@@ -34,9 +34,9 @@ A curated tracker of the hardware builds, software tools, reference knowledge, a
   Cooperative design of a 64K RAM expansion PCB enabling real CP/M to run on the TS2068.
 - **[Retro pixel converter](retro-pixel-converter.md)** 🟢 Active — David Anderson, Josef Jelinek  
   A web app to convert images to ZX Spectrum, TS 2068, TS 1000 and other formats.
-- **[SCLD Video Delta Codec](scld-video-codec.md)** 🟢 Active  
+- **[SCLD Video Delta Codec](scld-video-codec.md)** 🟢 Active — Jon Becker  
   SCLD-aware extended-colour video codec and encoder producing TS2068 video cartridges (Juggler, Boing).
-- **[Sinclaude](sinclaude-emulator.md)** 🟢 Active  
+- **[Sinclaude](sinclaude-emulator.md)** 🟢 Active — Andy Rosa  
   Browser-based ZX81/Spectrum/Z80 emulator co-written with Claude, published on GitHub
 - **[Super2068](super2068.md)** 🟢 Active  
   Clean-room replacement TS2068 ROM with QL SuperBASIC-style BASIC.
@@ -44,7 +44,7 @@ A curated tracker of the hardware builds, software tools, reference knowledge, a
   Converting an Argentine CZ2000 into a replica of the unreleased Timex TS2000 prototype, documented in a video series.
 - **[Timex 2050 Modem to RS-232 Serial Conversion](ts2050-modem-serial-conversion.md)** 🟢 Active  
   Converting acquired Timex 2050 modems into RS-232 serial ports and TS-Pico-compatible boards.
-- **[TS Run browser emulator](ts-run.md)** 🟢 Active — Joseph  
+- **[TS Run browser emulator](ts-run.md)** 🟢 Active — Josef Jelinek  
   Joseph's browser-based TS2068 emulator with archive.org loading, CRT filters, accurate AY sound, turbo load and dock RAM support. · _2026-09 → 2026-10_
 - **[TS-Pico](ts-pico.md)** 🟢 Active  
   A Raspberry Pi Pico–based mass-storage / interface cartridge for the TS2068 — load and save programs from an SD card, no tapes required. The most-discussed modern peripheral on the list. · _2022-11 → 2025-12_
@@ -54,13 +54,13 @@ A curated tracker of the hardware builds, software tools, reference knowledge, a
   A modern, redesigned reproduction of the Timex/Sinclair 1510 Command Cartridge interface (and compatible cartridge PCBs) for the TS1000/TS1500/ZX81 line, produced in small community batches. · _2024-02 → 2026-03_
 - **[TS1560 Bus Expansion Unit](ts1560-bus-expansion-unit.md)** 🟢 Active  
   Bus expansion board for the ZX81/TS1000/TS1500 combining TS1510-style cartridge slots, programmable joystick, 64K RAM and modern interfaces.
-- **[TS2068 Diagnostic Lab Cartridge](ts2068-diagnostic-lab.md)** 🟢 Active — Jon  
+- **[TS2068 Diagnostic Lab Cartridge](ts2068-diagnostic-lab.md)** 🟢 Active — Jon Becker  
   Diagnostic cartridge for the TS2068 with guided full test, RAM and bank-switching checks. · _2022-10 → 2026-10_
 - **[TS2068 RGB Video Output (YUV→RGB + full-color effort)](yuv-to-rgb-converter.md)** 🟢 Active  
   Community effort to get true RGB/full-color video from the TS2068 — BRIGHT-signal extraction and MC1377/TMS-RGB exploration, realized as a built, group-buy YUV-to-RGB converter PCB.
 - **[TSAnim — T/S 2068 Full-Motion Video Player](tsanim.md)** 🟢 Active  
   AI-assisted Z80 animation/video player for the TS2068, grown out of AI-assisted assembly experiments. · _2024-12 → 2025-01_
-- **[TSWrite word processor](tswrite.md)** 🟢 Active — John  
+- **[TSWrite word processor](tswrite.md)** 🟢 Active — Jon Becker  
   John's GEOS-inspired proportional-font WYSIWYG word processor cartridge for the TS2068 with ECM/hi-res views, image import and RTF round-trip. · _2026-09 → 2026-10_
 - **[zmakebas+](zmakebas-plus.md)** 🟢 Active  
   Extended zmakebas BASIC-to-tape tool adding LKDOS and JLO (Oliger) disk syntax support. · _2022-06 → 2026-09_
@@ -68,7 +68,7 @@ A curated tracker of the hardware builds, software tools, reference knowledge, a
   A board that replaces the RF modulator on ZX81/TS1000-class machines to provide a clean modern video output; discussed and adopted by list members (Wespi-Nano is the smaller revision). · _2023-02 → 2025-11_
 - **[ZX81+38 Clone Build](zx81-plus-38-clone.md)** 🟢 Active  
   Community builds of the ZX81+38 clone PCB, with schematic errata, ROM wiring, static-RAM and keyboard fixes.
-- **[ZXDesk 2068 Port](zxdesk-2068.md)** 🟢 Active — Jon  
+- **[ZXDesk 2068 Port](zxdesk-2068.md)** 🟢 Active — Jon Becker  
   Port of the GEOS-like ZXDesk desktop environment to the TS2068, with mouse/trackball support.
 - **[ZXzine](zxzine.md)** 🟢 Active — Tim Swenson  
   Tim's electronics zine about the Timex/Sinclair and Sinclair computers.
