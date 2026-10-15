@@ -1320,10 +1320,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#all-threads-185" class="md-nav__link">
+  <a href="#all-threads-189" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All threads (185)
+        All threads (189)
       
     </span>
   </a>
@@ -1349,25 +1349,25 @@
 
 <h1 id="repair-restoration">Repair &amp; restoration</h1>
 <p><em>Repair and restoration — power supplies, capacitors, keyboard membranes, dead machines, diagnostics, recapping.</em></p>
-<p><strong>185 threads · 1388 messages · 2002-11-12 → 2026-06-08</strong></p>
-<p>Repair and restoration is one of the most active threads on the list across both eras, but the cast and tooling changed dramatically. In the Yahoo era (2001–2019) the resident diagnostician was Eduardo Fuentes in Argentina, and the entire fault tree the group still uses for a dead 2068 was first laid out by him: suspect a faulty UA78L12 regulator near the video modulator or a bad LM1889 in the modulator box for missing video; piggy-back a known-good 4416 onto U12/U13 (8000–BFFF) or U17/U18 (C000–FFFF) to isolate bad upper RAM; turn the machine on and feel each lower-RAM chip with a fingertip — the hot one is the culprit. The other defining Yahoo-era contribution came from vbtinfo (Vsevolod) in 2008–2009: scoping the +5V rail he found small switching pulses leaking from the internal SMPS into U3 (the SCLD), proved it was a design flaw rather than a fault, and published the mod that adds a Radio Shack 7805 to power the SCLD directly off the pad near pin 43 (lifting the original jumper to C67). That mod is the direct ancestor of every modern 'clean up the 2068 video' recipe.</p>
-<p>In the groups.io era (2020→) the bench work moved to Carl Miles in New Mexico, who functions as the group's de-facto repair shop — diagnosing and reviving dead machines mailed in by Ryan Gray, Ian, the Bill Miller collection, and others, and posting step-by-step narratives. Carl's flagship 2023–24 thread on Ian's and Ryan's two TS2068s walks the standard fault tree at length: a working 'parts' TS2068 painted up; Ryan's original 1983 machine getting all six memory chips and the Z80 replaced; the long-dead 30-year donor unit rebuilt into a working test mule, with Carl bodge-wiring sockets onto all the chip positions for future swap-testing. The parallel ZX Spectrum 48K thread treats Bill Miller's A&amp;J-Microdrive-converted Spectrum as a separate exercise: Carl maps every electrolytic, hands the table back for sign-off before recapping, accidentally shorts the -5V rail while probing, and ends up with a noticeably-cleaner-than-stock video — plus a vDrive ZX demo where CATalog timing turns out to match a real Microdrive.</p>
-<p>Power supplies are the single most-discussed failure mode in both eras. The Yahoo archive carries the reprinted UPDATE Jan. '89 warning blaming voltage-regulator failures for roughly 150,000 abandoned TS-2068s, and the groups.io consensus is built on top of it: move to a modern switching brick, replace the original 5V switching regulator with an R-78E5 drop-in (which also kills the audio hiss Vsevolod first traced to SMPS noise), and use Jameco #191652 (15VDC 1A) as the canonical replacement adapter. A live caution in both eras: peripherals like the ZX Printer, Interface 1 and Microdrives pull the unregulated 9V line directly, and the internal DC-DC converter derives +12V/-12V/-5V from it, so higher unloaded voltage from a modern adapter matters. The TS1500/TS1000 ULA story closed a long-running gap with vretrodesign's VLA81 drop-in replacement (Patrick Leclerc surfaces the link in Carlos Nunez's TS1000-help thread).</p>
-<p>Carl's TS1000→TS1500 conversion project sits adjacent to repair: RAM upgrade to 16K, 7805 swap for a switching regulator, composite mod on the TV output, TS1500 ROM in the existing socket (optional unless you want TS1510 cart auto-run), and the silver/gray paint scheme to match the TS1500/TS2068 family — Krylon Short Cuts from Hobby Lobby, masking carefully around the white jack lettering and FCC label. Frederic Freakazoid's recap-and-improve-video project on four TS2068s ('Regarding Improving Stock Video') walks through David's blog recipe and Carl's TS2050 painting thread runs the same paint-and-rebadge playbook on a cracked-in-two modem case. Still-open hard problems carried forward: sourcing the custom TS2068 SCLD (no modern equivalent; the CATS newsletter lead on ~100 spares via Mark Fisher is the current best hope, found while Carl was researching the TS2050-to-RS232 conversion); the lack of a dedicated 2068 diagnostic cartridge (a TS-Pico autoboot diag is the workaround Jeff K suggested); and the open question from Josef Jelinek's 'Any TS2068 PCB updates?' thread of whether a faithful 2068 clone (Claudius's WiP board, Don Dindang's Harlequin-2048) should match the TC2048/2068 /INT timing — shifted 15 T-states from Spectrum, which is what makes top-border demos crash on real Portuguese hardware. A characteristic groups.io-era detail: repair has become social. The ABQ in-person meetings double as a repair bench (Carl examines Adam's ZX8-CCB composite mod live on May 13, 2023 and finds the NAND gates 'too hot to touch' / dead), and Carl's narrative posts effectively serve as the documentation the machines never had when they were new.</p>
+<p><strong>189 threads · 1409 messages · 2002-11-12 → 2026-10-14</strong></p>
+<p>Repair talk in the Yahoo era (2001–2019) was mostly remote diagnosis by a few knowledgeable regulars. When a TS2068 showed a black screen but still answered a BEEP (2013's TS 2068 Video Problem), Eduardo Fuentes worked through the likely causes: the UA78L12 regulator, the LM1889 inside the modulator can, and the upper 4416 RAMs (U12/U13 for 8000–BFFF, U17/U18 for C000–FFFF). His test for a suspect RAM was to piggyback a known-good chip on it. The thread that became the standard fix for the noisy picture was 2008–09's Video Blurry. Richard Atkinson traced the noise to the internal 5V switching supply, and Vsevolod (vbtinfo) cured it by feeding the SCLD (U3) from its own 7805 regulator. That idea later became the R-78E5 / 7805 swap in David Anderson's how-to-fix-2068-video-output article, which Frederic Freakazoid worked through in 2022's Regarding Improving Stock Video. David also explained that the 2068's audio hiss comes from the op-amp built into the switching-regulator chip, not from the AY chip. 2011's Test for a non-working Cartridge started with Jarek Adamski suggesting <code>OUT 244,3</code> and quickly turned into an inventory of Timex Command Cartridges.</p>
+<p>In the groups.io era (2020 onward) Carl Miles became the group's de facto repair bench. He brought exile_in_paradise's dead TS2068 back to life in 2021 (A sad day… / A glorious day!) and wrote up detailed case notes: Ian's machine and Ryan Gray's two TS2068s in Dec 2023 (all six RAMs and the Z80 replaced; Ryan's 30-year-old donor machine was rebuilt as a test unit), and the Bill Miller collection ZX Spectrum 48K in 2024 (diag cart, DC-DC converter rails, cap table, NTSC crystal and vDrive experiments). For Randy Kindig's Toasted TS2068, which showed bars on screen after overheating at VCFMW 18, Carl explained that a working display only proves the SCLD and power rails are alive. If no code runs, the suspects are the crystal, CPU, ROM/EXROM, RAM, or a shorted bus. Mike Druckenmiller added that a bent socket pin can cause an intermittent death. Power was a recurring theme. Neil C. reposted a Jan 1989 UPDATE warning that the 5V 1A regulator gets overloaded by add-ons, and in 2022's Power Supply Replacement Adam Trionfo's divMMC boot hangs led to recommendations for a replacement 15V brick (Jameco 191652) and upgraded regulators.</p>
+<p>On recapping, the 2025 Alternate T/S 2068 thread settled into a measured position. Carl LCR-tested the 40-year-old Samyoung electrolytics in Adam's machine, found them all realistically good (only C41 and C60 marginal), and doesn't routinely replace them. In 2026 he followed up with a TS1500 whose C20 really did need replacing. 2024's Any TS 2068 main PCB updates? looked at replacement boards instead: Joao Encarnado pointed to the Portuguese TC2068 redesign, Claudius shared a work-in-progress replacement schematic, and Don Dindang offered a Harlequin-style TC2048 clone PCB. Claudius noted that its /INT timing doesn't match real Timex machines.</p>
+<p>Several threads only drifted into repair. These include ZX81/TS1000 help threads (a failed ULA replaced with a vRetro VLA81; ZX81 keyboard membranes from RWAP and ZX Renew; John Mobley's ZX80 that turned out to be a UHF TV-tuning problem), the ABQ meeting thread (a dead ZX8-CCB composite mod), a 2068 sound fault fixed with a new AY chip or Retroleum speaker, TS2040 print darkness depending on line voltage, and Carl's Argentine CZ2000/CZ1500 teardowns.</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="../../threads/t/video-blurry-was-ts-2068-sound-hissing-problem-1001405/">Video Blurry / Video fix for TS2068</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — Vsevolod scopes the +5V rail, proves SMPS noise into the SCLD is a <em>design flaw</em> not a fault, and publishes the Radio Shack 7805 mod that powers the SCLD directly off the pad near pin 43 — the direct ancestor of every later 'clean up 2068 video' recipe.</li>
-<li><a href="../../threads/t/ts2068-repairs-dec-2023-ian-s-machine-and-ryan-s-two-ts2068--5242/">TS2068 Repairs Dec 2023 -- Ian's and Ryan's TS2068s</a> (<a href="https://ts2068.groups.io/g/main/message/5242">#5242 on groups.io</a>) — Carl's flagship repair narrative — sockets on every position, six memory chips and the Z80 replaced in Ryan's original 1983 machine, the 30-year dead donor rebuilt into a working test mule. The canonical groups.io-era repair thread.</li>
-<li><a href="../../threads/t/zx-spectrum-48k-repair-jan-2024-ryan-got-a-zx-spectrum-48k-f-5525/">ZX Spectrum 48K Repair (Bill Miller Collection)</a> (<a href="https://ts2068.groups.io/g/main/message/5525">#5525 on groups.io</a>) — Carl recaps an A&amp;J-Microdrive-converted Spectrum, accidentally shorts the -5V rail while probing, and ends up with measurably cleaner video — plus a vDrive ZX demo where the SD-card CATalog turns out to match a real Microdrive's timing.</li>
-<li><a href="../../threads/t/regarding-improving-stock-video-1953/">Regarding Improving Stock Video</a> (<a href="https://ts2068.groups.io/g/main/message/1953">#1953 on groups.io</a>) — Frederic Freakazoid recaps four TS2068s following David's blog recipe — the canonical 'I have a working 2068 and want to make it better' workflow, with David debugging the 15V-into-pin-5 trace question over weeks.</li>
-<li><a href="../../threads/t/t-s-2068-power-supply-replacement-773/">T/S 2068 Power Supply Replacement</a> (<a href="https://ts2068.groups.io/g/main/message/773">#773 on groups.io</a>) — Adam asks for a beefier supply after his divMMC hangs the 2068 mid-boot; Richard Burt names Jameco #191652 (15VDC 1A) as the TTSUG-blessed answer; Carl explains the original SMPS topology so newcomers can understand why a 'bigger cap' isn't the fix.</li>
-<li><a href="../../threads/t/ts1000-ts1500-conversion-project-5664/">TS1000 -&gt; TS1500 Conversion Project</a> (<a href="https://ts2068.groups.io/g/main/message/5664">#5664 on groups.io</a>) — Carl's recipe in one place: 16K RAM upgrade, 7805→switching, composite mod, TS1500 ROM, silver/gray Krylon Short Cuts paint with masking around the white jack lettering and FCC label. The community 'modernize a TS1000' canon.</li>
-<li><a href="../../threads/t/potential-source-for-the-ts2068-scld-chip-5478/">Potential source for the TS2068 SCLD Chip?</a> (<a href="https://ts2068.groups.io/g/main/message/5478">#5478 on groups.io</a>) — Carl finds a CATS newsletter mention of ~100 SCLD spares purchased for future repair while researching the TS2050-to-RS232 conversion — the still-open SCLD-sourcing problem and its best current lead.</li>
-<li><a href="../../threads/t/any-ts-2068-main-pcb-updates-6932/">Any TS 2068 main PCB updates?</a> (<a href="https://ts2068.groups.io/g/main/message/6932">#6932 on groups.io</a>) — Josef Jelinek's question opens the modern-clone-board debate — Claudius's WiP redesign, Don Dindang's Timex-Harlequin-2048 fork that adds TS2068 home/ext ROM but no DOCK yet, and Claudius flagging the /INT timing 15 T-state shift that crashes top-border demos on real Portuguese hardware.</li>
-<li><a href="../../threads/t/slightly-off-topic-ts1000-help-6651/">Slightly off topic… TS1000 Help</a> (<a href="https://ts2068.groups.io/g/main/message/6651">#6651 on groups.io</a>) — Carlos Nunez can't tell if his TS1000 works; Patrick Leclerc surfaces vretrodesign's VLA81 ZX81 ULA drop-in replacement — closes a long-running ZX81-family ULA-sourcing gap.</li>
-<li><a href="../../threads/t/i-got-my-spectrum-divmmc-today-639/">I Got My Spectrum divMMC Today!</a> (<a href="https://ts2068.groups.io/g/main/message/639">#639 on groups.io</a>) — Drift-into-repair: Adam's divMMC boots intermittently, and Neil C. surfaces the 1989 UPDATE article warning that 5V 1A regulators were speced for 2040 printer + dock carts, not modern peripherals — explains exactly why every modern interface pushes the original supply over the edge.</li>
+<li><a href="../../threads/t/looking-for-ts-1000-user-manual-clarification-and-correction-781/">TS2068 Repairs Dec 2023 -- Ian's Machine and Ryan's two TS2068 machines</a> (<a href="https://ts2068.groups.io/g/main/message/781">#781 on groups.io</a>) — Carl Miles's step-by-step repair logs: replaced RAMs and Z80, socketing, and turning a donor 2068 into a test machine.</li>
+<li><a href="../../threads/t/ts2068-music-maker-was-thank-you-tim-swenson-736/">ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Collection...</a> (<a href="https://ts2068.groups.io/g/main/message/736">#736 on groups.io</a>) — The longest repair thread: diagnosing a dead Spectrum with a diag cart, DC-DC rail checks, a cap table and a crystal swap.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/905">Toasted TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/905">#905 on groups.io</a>) — A clear reasoning chain for a 2068 that shows a display but runs no code, from SCLD and power rails to the CPU, ROM, RAM and bus.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1826">Video Blurry; was: TS 2068 - Sound/Hissing Problem</a> (<a href="https://ts2068.groups.io/g/main/message/1826">#1826 on groups.io</a>) — Yahoo-era thread that traced composite noise to the switching supply and fixed it with a separate 7805 feeding the SCLD.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1655">TS 2068 Video Problem</a> (<a href="https://ts2068.groups.io/g/main/message/1655">#1655 on groups.io</a>) — Eduardo Fuentes's black-screen checklist: UA78L12, LM1889, upper 4416 RAMs, and the piggyback test.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/169">My Alternate T/S 2068 Computer - Recapping?</a> (<a href="https://ts2068.groups.io/g/main/message/169">#169 on groups.io</a>) — Carl's LCR measurements of original Samyoung caps support his view that a routine recap isn't usually needed.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1429">T/S 2068 Power Supply Replacement</a> (<a href="https://ts2068.groups.io/g/main/message/1429">#1429 on groups.io</a>) — Replacement 15V bricks and the 2068's underpowered regulators when running divMMC-era peripherals.</li>
+<li><a href="../../threads/t/a-program-modified-by-willie-1163/">Regarding Improving Stock Video</a> (<a href="https://ts2068.groups.io/g/main/message/1163">#1163 on groups.io</a>) — A hands-on walkthrough of the R-78E5 regulator and video mod, plus where the audio hiss comes from.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1498">A sad day...</a> (<a href="https://ts2068.groups.io/g/main/message/1498">#1498 on groups.io</a>) — A dead 2068 that brought Carl Miles forward as the group's repair resource and led to the HDMI/RGB upgrade discussion.</li>
+<li><a href="../../threads/t/larken-256k-ramdisk-576/">Any TS 2068 main PCB updates?</a> (<a href="https://ts2068.groups.io/g/main/message/576">#576 on groups.io</a>) — Replacement-board ideas, the TC2068 redesign, and the /INT timing gap in a TC2048 clone.</li>
 </ul>
-<h2 id="all-threads-185">All threads (185)</h2>
+<h2 id="all-threads-189">All threads (189)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
 <table>
 <thead>
@@ -1536,6 +1536,12 @@
 <td>andy</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/ts1500-refirb-9883/">TS1500 refirb</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9883">11 💬</a></td>
+<td>2026-09-29</td>
+<td>Joe VandeZande</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/help-with-t-s-2068-repair-6608/">Help with T/S 2068 Repair</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/6608">11 💬</a></td>
 <td>2024-05-30</td>
@@ -1602,27 +1608,27 @@
 <td>Jarek Adamski</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/ts2068-r69-value-in-composite-video-output-circuit-4013/">TS2068: R69 value in composite video output circuit?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4013">8 💬</a></td>
-<td>2023-08-24</td>
-<td>Brett Hallen</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/ts1500-and-16k-ram-pack-3517/">TS1500 and 16k RAM pack</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3517">8 💬</a></td>
 <td>2023-05-16</td>
 <td>Ryan Gray</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/ts2040-thermal-printer-schematic-4004/">TS2040 Thermal Printer Schematic</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4004">7 💬</a></td>
-<td>2023-07-12</td>
-<td>Michael A. Druckenmiller</td>
+<td>⭐ <a href="../../threads/t/ts2068-r69-value-in-composite-video-output-circuit-4013/">TS2068: R69 value in composite video output circuit?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4013">8 💬</a></td>
+<td>2023-08-24</td>
+<td>Brett Hallen</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/battery-powering-a-ts2068-3467/">Battery powering a TS2068?</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/3467">7 💬</a></td>
 <td>2023-05-12</td>
+<td>Michael A. Druckenmiller</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts2040-thermal-printer-schematic-4004/">TS2040 Thermal Printer Schematic</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4004">7 💬</a></td>
+<td>2023-07-12</td>
 <td>Michael A. Druckenmiller</td>
 </tr>
 <tr>
@@ -1642,6 +1648,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/295">6 💬</a></td>
 <td>2021-09-02</td>
 <td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts2068-diagnostic-lab-cartridge-9958/">TS2068 Diagnostic Lab cartridge</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9958">5 💬</a></td>
+<td>2026-10-14</td>
+<td>Jon</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/s-video-composite-video-color-fix-1004023/">S-Video / Composite Video Color Fix..</a> 📎</td>
@@ -1666,6 +1678,18 @@
 <td><a href="https://archive.org/details/ts2068messages">5 💬</a></td>
 <td>2008-01-07</td>
 <td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/sinistar-arcade-game-cartridge-port-for-the-ts2068-9934/">Sinistar arcade game cartridge port for the TS2068</a> <a href="https://ts2068.groups.io/g/main/message/9979">↳ #9979</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9934">4 💬</a></td>
+<td>2026-10-13</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/a-happy-day-58/">A happy day!</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/58">4 💬</a></td>
+<td>2021-05-21</td>
+<td>exile_in_paradise</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/new-replacement-faceplates-keyboard-overlays-1004041/">New Replacement Faceplates / Keyboard Overlays</a></td>
@@ -1710,12 +1734,6 @@
 <td>kirk</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/a-happy-day-58/">A happy day!</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/58">4 💬</a></td>
-<td>2021-05-21</td>
-<td>exile_in_paradise</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/defective-2068-9431/">Defective 2068</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/9431">3 💬</a></td>
 <td>2026-05-27</td>
@@ -1750,6 +1768,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/7557">3 💬</a></td>
 <td>2025-01-20</td>
 <td>Christian Mann</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/mahjongg-zx81-38-clone-no-delete-fix-7135/">Mahjongg ZX81+38 clone "NO DELETE" fix!</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7135">2 💬</a></td>
+<td>2024-10-04</td>
+<td>RichJ</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/ts1500-composite-video-output-3012/">TS1500 composite video output</a> 📎</td>
@@ -1788,9 +1812,9 @@
 <td>Ricardo Calcagno</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/mahjongg-zx81-38-clone-no-delete-fix-7135/">Mahjongg ZX81+38 clone "NO DELETE" fix!</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7135">2 💬</a></td>
-<td>2024-10-04</td>
+<td>⭐ update regarding ZX81+38 problems</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7175">1 💬</a></td>
+<td>2024-10-09</td>
 <td>RichJ</td>
 </tr>
 <tr>
@@ -1842,12 +1866,6 @@
 <td>Ricardo Calcagno</td>
 </tr>
 <tr>
-<td>⭐ update regarding ZX81+38 problems</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7175">1 💬</a></td>
-<td>2024-10-09</td>
-<td>RichJ</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/a-sad-day-23/">A sad day...</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/23">21 💬</a></td>
 <td>2021-11-03</td>
@@ -1878,16 +1896,16 @@
 <td>chapas</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/potential-source-for-the-ts2068-scld-chip-5478/">Potential source for the TS2068 SCLD Chip?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5478">14 💬</a></td>
-<td>2024-01-05</td>
-<td>David Anderson</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/cambridge-z88-7166/">Cambridge Z88</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7166">14 💬</a></td>
 <td>2024-10-12</td>
 <td>Greg Skuza</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/potential-source-for-the-ts2068-scld-chip-5478/">Potential source for the TS2068 SCLD Chip?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5478">14 💬</a></td>
+<td>2024-01-05</td>
+<td>David Anderson</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/well-i-finally-added-the-z88-to-my-collection-7053/">Well I finally added the Z88 to my collection...</a> 📎</td>
@@ -1932,6 +1950,12 @@
 <td>Richard Burt</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/arrived-timex-sinclair-2068-with-an-issue-7114/">Arrived: Timex Sinclair 2068 - with an issue</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7114">10 💬</a></td>
+<td>2024-10-05</td>
+<td>Thomas Hynes</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/ts-2068-cga-monitor-no-bright-1001809/">TS 2068 --&gt; CGA monitor. No BRIGHT ?</a> <a href="../../threads/t/ts-2068-cga-monitor-no-bright-1001809/">↳</a></td>
 <td><a href="https://archive.org/details/ts2068messages">10 💬</a></td>
 <td>2008-04-18</td>
@@ -1942,12 +1966,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/7913">10 💬</a></td>
 <td>2025-04-07</td>
 <td>Timothy Swenson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/arrived-timex-sinclair-2068-with-an-issue-7114/">Arrived: Timex Sinclair 2068 - with an issue</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7114">10 💬</a></td>
-<td>2024-10-05</td>
-<td>Thomas Hynes</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/2068-video-problem-1003623/">2068 video problem</a> 📎</td>
@@ -1962,12 +1980,6 @@
 <td>Willie Jones</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/solder-pad-problem-1001614/">Solder pad problem</a></td>
-<td><a href="https://archive.org/details/ts2068messages">8 💬</a></td>
-<td>2008-01-11</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/this-is-just-turning-into-a-comedy-of-errors-7153/">This is just turning into a comedy of errors</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/7153">8 💬</a></td>
 <td>2024-10-07</td>
@@ -1978,6 +1990,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/7142">8 💬</a></td>
 <td>2024-10-06</td>
 <td>Thomas Hynes</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/solder-pad-problem-1001614/">Solder pad problem</a></td>
+<td><a href="https://archive.org/details/ts2068messages">8 💬</a></td>
+<td>2008-01-11</td>
+<td>Adam Trionfo</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/compatible-low-profille-keyboard-for-ts1000-keycaps-9308/">Compatible low profille keyboard for TS1000 keycaps?</a> 📎</td>
@@ -2010,6 +2028,12 @@
 <td>Paulo Leite</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/ts1500-165/">TS1500</a> <a href="https://ts2068.groups.io/g/main/message/178">↳ #178</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/165">6 💬</a></td>
+<td>2021-07-01</td>
+<td>toyer1</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/timex-1000-weird-motherboard-wire-2515/">Timex 1000 Weird Motherboard Wire</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/2515">6 💬</a></td>
 <td>2022-12-20</td>
@@ -2032,12 +2056,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/7977">6 💬</a></td>
 <td>2025-04-28</td>
 <td>Christian Mann</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/ts1500-165/">TS1500</a> <a href="https://ts2068.groups.io/g/main/message/178">↳ #178</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/165">6 💬</a></td>
-<td>2021-07-01</td>
-<td>toyer1</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/memory-chips-1000903/">Memory chips</a></td>
@@ -2220,16 +2238,16 @@
 <td>beanz991</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/wow-9460/">Wow</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9460">2 💬</a></td>
-<td>2026-06-02</td>
-<td>RichJ</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/replacement-for-l2-9482/">Replacement for L2</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/9482">2 💬</a></td>
 <td>2026-06-08</td>
 <td>David Laffineuse</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/wow-9460/">Wow</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9460">2 💬</a></td>
+<td>2026-06-02</td>
+<td>RichJ</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/ts2068-has-sound-but-no-beep-1003845/">TS2068 has sound but no beep</a></td>
@@ -2334,6 +2352,12 @@
 <td>David Anderson</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/extra-powersupply-1001144/">Extra powersupply</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2006-11-27</td>
+<td>Tony</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/ts2068-in-need-of-repair-1000779/">TS2068 in Need of Repair</a></td>
 <td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
 <td>2005-09-14</td>
@@ -2400,12 +2424,6 @@
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/extra-powersupply-1001144/">Extra powersupply</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-11-27</td>
-<td>Tony</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/old-hardware-5654/">old hardware</a> <a href="https://ts2068.groups.io/g/main/message/6466">↳ #6466</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/5654">9 💬</a></td>
 <td>2024-04-11</td>
@@ -2428,6 +2446,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/4458">3 💬</a></td>
 <td>2023-10-20</td>
 <td>JEFFREY L BURRELL</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/okay-3rd-time-is-a-power-supply-7154/">Okay 3rd time is a Power Supply</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7154">2 💬</a></td>
+<td>2024-10-06</td>
+<td>Thomas Hynes</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/bad-2068-9454/">Bad 2068?!</a></td>
@@ -2454,10 +2478,10 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/okay-3rd-time-is-a-power-supply-7154/">Okay 3rd time is a Power Supply</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7154">2 💬</a></td>
-<td>2024-10-06</td>
-<td>Thomas Hynes</td>
+<td>2068 repair help</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9980">1 💬</a></td>
+<td>2026-10-13</td>
+<td>Retro Dreamstate via gro</td>
 </tr>
 <tr>
 <td>Great</td>

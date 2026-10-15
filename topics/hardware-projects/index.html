@@ -1320,10 +1320,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#all-threads-263" class="md-nav__link">
+  <a href="#all-threads-268" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All threads (263)
+        All threads (268)
       
     </span>
   </a>
@@ -1349,29 +1349,26 @@
 
 <h1 id="hardware-projects-new-boards">Hardware projects &amp; new boards</h1>
 <p><em>DIY hardware projects and newly-made boards — PCB/KiCad/Gerber, CPLD/FPGA/GAL, expansion and interface boards.</em></p>
-<p><strong>263 threads · 2229 messages · 2002-06-17 → 2026-06-29</strong></p>
-<p>Hardware projects is one of the most generative corners of the list, with clear continuity across both eras. The <strong>Yahoo years (2001-2019)</strong> were dominated by single-builder hacks and one-off EPROM swaps; the <strong>groups.io era (2020 onward)</strong> turned that same DIY energy into cheap small-batch PCB fabrication (JLCPCB / PCBWay, roughly $4-7 for five boards) and shared <strong>KiCad / EasyEDA / Gerber</strong> projects. The clearest cross-era thread is the <strong>switchable HOME ROM mod</strong>: Richard Garrod-Atkinson documented it on his blog in 2013 (burn Spectrum and TS2068 ROM images to EPROMs, drop them into the HOME and EX ROM sockets, repurpose the channel 2/3 switch as a ROM-select) and offered the mod as a paid service to the list (#1003508) — that exact mechanism is what David Anderson's modern <strong>Spectrum-ROM switcher</strong> generalizes, and what Carl Miles is now integrating into his TS2068 Interface 1 / Microdrive clone (#8607). A 2014 Yahoo-era query about getting a <strong>Spectranet</strong> adapter for the 2068 ("the project page isn't under proper maintenance") sat unresolved and reappears in the recent era as part of the broader push to make the TS2068 a first-class peer of the ZX Spectrum hardware ecosystem.</p>
-<p>Recurring tradecraft circulates freely: order oversized 80/100-pin edge connectors and cut them down, 3D-print keyways and glue them in, clone and re-route EasyEDA/KiCad projects collaboratively, and design around the fact that <strong>27C256 EPROMs are now "unobtanium"</strong> (David had to redesign his Twister board around a different ROM for exactly this reason, #640). David Anderson is the de-facto batching/distribution hub, ordering runs of boards and 3D-printed parts on behalf of the group. A persistent background concern — and one that already had a 1989 <em>UPDATE</em> magazine warning behind it — is the TS2068's marginal <strong>5V 1-amp regulator</strong>, which struggles once Twister boards, divMMCs, and other modern peripherals are hung off the expansion bus (#699).</p>
-<p>The flagship success story is <strong>Carl Miles's TS1510 Command Cartridge Player clone</strong>, which began as David's eBay listing of an original and turned into a fully built, documented, redesigned, and sold product (#5854). The community reverse-engineered the obscure 1510, Carl spun fresh PCBs and programmed a 256K flash with the four original cart ROMs, <strong>Ryan Gray wrote the <code>p2ts1510</code> utility</strong> to generate cartridge ROM files, and the v2 redesign added beveled cartridge connectors and a <strong>512K cartridge</strong> (#7339, #7631); boards now ship at cost ($40 interface, $25 cart) to buyers internationally and have appeared at VCF. That momentum carried into Carl's <strong>TS1000 to TS1500 conversion project</strong> (using genuine TS1500 ROMs Alan supplied, so 1510 carts auto-run as a real TS1500 would, #5664), and his 2025 <strong>TS2068 Interface Zero board</strong> that combines a clone of the ZX Interface 1 ULA+ROM with <strong>Wes Brzozowski's SINCUS v3n5 Interface Zero</strong> network/RS-232 circuitry plus David's Spectrum-ROM switcher — though Jeff Burrell flagged that the IF1 ROM places system variables where they collide with TS2068 ones, likely requiring a reworked IF1 ROM (#8608). <strong>FPGA / CPLD work</strong> is the other major axis: <strong>Jeff Burrell's TS2068 FPGA emulator</strong> underpins both a proposed video-upgrade board (mirroring VRAM writes out to VGA, with room for <strong>ULAplus</strong>, #306) and his <strong>UnoDos / esxDOS</strong> SD-storage experiments (#874), where the consensus design suggestion was to reuse the Interface 1 / Microdrive command syntax (François Lanciault's public-domain <strong>Interface1bis</strong> precedent). Several people independently tackled CP/M-capable memory boards: <strong>Eduardo Fuentes</strong> designed a Larken-RamDisk-inspired expansion that maps RAM across the full 0-64K in 8K chunks (the ULA always reads display from HOME RAM, sidestepping the video-RAM problem) with port-7 bank switching for up to ~560K, paired with <strong>Gustavo Pane's CP/M 2.2</strong> implementation matching the original Timex floppy format (40T SS DD / 80T DS DD, 16x256-byte sectors, #4074, #4100). Reproduction main boards were debated too — <strong>Don Dindang's Timex-Harlequin-2048</strong> clone supports home+ext ROM but not yet DOCK banking, and <strong>Claudius</strong> raised the sharp open question of whether a "perfect" Timex clone should replicate the real TC2048/2068 /INT timing (shifted 15 T-states from the Spectrum's 14336, which crashes top-border demos) or just match Spectrum timing (#6932, #6971).</p>
-<p>Smaller projects round it out and show the group's range. <strong>Tim H</strong> restored a ZX Printer (3D-printed drive belt) and drove it from an Arduino Mega via a custom ZX edge-connector shield (#1912). A newsletter-scanning thread drifted into collaboratively routing a KiCad PCB for the <strong>Timex video digitizer</strong> described in SMUG, with Willie Jones learning board layout under Tim H's mentorship and the design shrunk to fit a 100x100 mm budget panel (#1654, #1799). Willie's request for a <strong>2068 relay board</strong> produced two routed EasyEDA designs from David — original prototype and a simpler 74x688/HCT redesign — with Jim Stephens's <em>Powerful Projects with Your Timex/Sinclair</em> (an early-1980s book the Yahoo era treated as gospel) cited as the standard if error-prone reference (#1589, #1637). <strong>Jon</strong> designed a resin-3D-printed <strong>TS Pico enclosure</strong> styled after the TS2068 case, sized to slot 1 of the expansion board, with David proposing a sprayed-and-painted batch (#5213); <strong>Joao</strong>'s OpenSCAD/STL printable 2068 cartridge shells (kicked off by a Randy Kindig / Adam Trionfo "why isn't there one?" question) closed a long-standing gap (#4144). The <strong>TS2068 typeface</strong> repo on GitHub fixes a 1-pixel m/w width difference from Spectrum fonts that Tim H spotted, with Ryan Gray contributing a softer rounded variant (#6907). Carl's <strong>TS2050 modem refurbishment + serial conversion</strong> thread (spanning two years) keeps producing usable BBS-capable serial ports for real hardware — the canonical answer being to just tap the <strong>8251's RX/TX pins 3 and 19</strong>, no need to disconnect the pulse-dial circuit (#5417, #9033). The <strong>Timex Computer 3256 prototype</strong> thread drifts in here as the imagined "what an upgraded 2068 would have looked like in 1986" reference point that hardware designers keep circling back to (#5103).</p>
+<p><strong>268 threads · 2255 messages · 2002-06-17 → 2026-10-09</strong></p>
+<p>DIY hardware is mostly a groups.io-era story, but the Yahoo list laid the groundwork. Its 2005 "Digest Number 261" thread was mostly nostalgia and emulator talk, with Jeff Burrell explaining that Sinclair's tokenized keyboard saved ROM space. Between 2013 and 2019 the "Switchable ROM modification" thread covered Richard Atkinson's mod, which uses the channel 2/3 switch to choose between Spectrum and TS2068 ROMs, plus Spectranet questions and where to buy Twister boards and joystick cards. These were the first modern Spectrum-compatibility add-ons many members bought.</p>
+<p>From 2021 a steady pipeline of new boards appeared. Jeff Burrell proposed an FPGA video upgrade board that mirrors video-RAM writes out to VGA; it fed into his FPGA work booting the 2068 with UnoDos/esxDOS and a 1MB SRAM. François Lanciault urged reusing Interface 1 syntax, as his Interface 1bis had done. David Anderson's Twister board gained built-in Kempston, and the divMMC thread raised the 2068's weak 5V regulator as a real limit on stacking add-ons. Tim Horner (Tim H) and Willie Jones routed a 100x100mm KiCad/EasyEDA board reviving a Timex video digitizer from old newsletters. David and Tim H also designed Willie's 2068 relay board (74x688 decoding with HCT logic). Eduardo Fuentes designed a Larken-inspired RAM expansion that maps all 64K in 8K chunks for real CP/M, with Gustavo Pane writing a CP/M 2.2 BIOS and Claudius taking on the PCB. ChazzMan began re-laying out the Larken 256K RAMdisk. Other projects included 3D-printed cartridge shells from Joao's STL files (ordered via JLCPCB), Jon's resin tsPico enclosure, and Tim H's Arduino-driven ZX Printer.</p>
+<p>Carl Miles has been the most prolific builder. He made a TS1510 cartridge-player clone with flash ROM and, with Ryan Gray's p2ts1510 tool, redesigned interface and cartridge PCBs (including a 512K cart) that sold to members in several countries. He also did a TS1000-to-TS1500 conversion using real TS1500 ROMs, restored and converted TS2050 modems to serial (David confirmed a TTL adapter can tap the 8251's RX/TX pins directly), and in 2025 built the "Interface Zero" board: an Interface 1 clone with a Spectrum ROM switcher for Microdrives. Jeff warned that IF1 system variables collide with the 2068's. In the 2024 main-PCB thread, Josef Jelinek asked about a cleaner 2068 motherboard. Johnny Red noted that the Portuguese TC2068 already fixed much of this. Don Dindang offered his Harlequin-based TC2048 clone, which supports 2068 HOME/EXROM but not DOCK yet, and Claudius flagged its /INT timing, which is 15 T-states off from real Timex hardware.</p>
+<p>Several threads only drifted here: the Timeblasters disassembly (whose stray message was a Dual Bus DMA comment), the Timex 3256 prototype / "Timex IIGS" daydreaming, the renumber-program thread, Tim H's TS2068 typeface work that merged into a ZX81 motherboard-origins discussion, and Yahoo digest chatter.</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="https://archive.org/details/ts2068messages">Switchable Timex Sinclair 2068 ROM modification</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — Yahoo-era (2013) precursor: Richard Garrod-Atkinson's blog-documented EPROM-in-HOME/EX-ROM mod with the channel 2/3 switch repurposed as a Spectrum/TS2068 ROM select — conceptual ancestor of David's modern Spectrum-ROM switcher and Carl's IF1/Microdrive clone integration.</li>
-<li><a href="../../threads/t/ts1510-on-ebay-5854/">TS1510 on ebay (becomes Carl Miles's TS1510 clone)</a> (<a href="https://ts2068.groups.io/g/main/message/5854">#5854 on groups.io</a>) — An eBay listing turned into the group's flagship hardware project — Carl Miles's built-up, documented, redesigned-and-sold TS1510 cartridge-player clone, with Ryan Gray's p2ts1510 ROM-creation utility.</li>
-<li><a href="../../threads/t/new-batch-of-redesigned-ts1510-clone-interface-and-cartridge-7339/">New batch of REDESIGNED TS1510 CLONE Interface and Cartridges</a> (<a href="https://ts2068.groups.io/g/main/message/7339">#7339 on groups.io</a>) — The v2 redesign with beveled connectors and 512K cartridge — proof the TS1510 project has matured from prototype to repeatable small batches shipped internationally (France, NJ, VCF).</li>
-<li><a href="../../threads/t/first-steps-in-getting-microdrives-running-on-a-ts2068-8607/">First steps in getting Microdrives running on a TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/8607">#8607 on groups.io</a>) — Carl's 2025 TS2068 Interface Zero board (IF1 ULA+ROM + Brzozowski's SINCUS Interface Zero + David's Spectrum-ROM switcher) — with Jeff Burrell flagging the IF1-vs-TS2068 system-variable collision that frames the work still to do.</li>
-<li><a href="../../threads/t/unodos-and-the-ts2068-874/">UnoDos and the TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/874">#874 on groups.io</a>) — Jeff Burrell's FPGA dev-board work booting the 2068 as a Spectrum with UnoDos / esxDos ROMs in the correct memory map — also where François Lanciault makes the case for reusing Interface 1 / Microdrive command syntax for SD storage.</li>
-<li><a href="../../threads/t/video-upgrade-board-for-ts2068-306/">Video Upgrade Board for TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/306">#306 on groups.io</a>) — Jeff Burrell's FPGA-mirrored-VRAM video upgrade (VGA out, LROS/AROS-compliant boot ROM, room for ULAplus) — the architectural sketch the later FPGA work builds on, with ZX-VGA-JOY/ZX-HD/Spectrum-SE-on-Uno prior art mapped out.</li>
-<li><a href="../../threads/t/real-cp-m-on-ts-2068-4074/">Real CP/M on TS-2068</a> (<a href="https://ts2068.groups.io/g/main/message/4074">#4074 on groups.io</a>) — Eduardo Fuentes's 8K-banked memory board for a clean 0-64K plain-RAM window (ULA always reads display from HOME RAM, so video survives) paired with Gustavo Pane's CP/M 2.2 implementation matching the original Timex floppy format.</li>
-<li><a href="../../threads/t/any-ts-2068-main-pcb-updates-6932/">Any TS 2068 main PCB updates?</a> (<a href="https://ts2068.groups.io/g/main/message/6932">#6932 on groups.io</a>) — Josef Jelinek's call for a cleaner 2068 main PCB, Claudius's WiP redesign, Don Dindang's Harlequin-derived TC2048 clone, and Claudius's catch of the 15-T-state /INT offset that breaks border demos on real Timex hardware — the 'do we want a perfect Timex clone?' open question.</li>
-<li><a href="../../threads/t/timex-2050-modem-and-serial-port-conversion-5417/">Timex 2050 Modem and Serial Port Conversion</a> (<a href="https://ts2068.groups.io/g/main/message/5417">#5417 on groups.io</a>) — Two-year arc of converting the 2050 modem to RS232 — Carl's case-repaint and proper TIMEX label work, plus the canonical 'just tap 8251 pins 3 and 19' answer from David.</li>
-<li><a href="../../threads/t/larken-256k-ramdisk-576/">Larken 256K RamDisk</a> (<a href="https://ts2068.groups.io/g/main/message/576">#576 on groups.io</a>) — Long reverse-engineering thread on the Larken — Neil C.'s screenshots from Eric Johnson's collection, then ChazzMan trying to reconcile the schematic's 'no order' A0-A14 labels with a buildable double-sided PCB (answer: wire straight through).</li>
-<li><a href="../../threads/t/2068-relay-board-1589/">2068 relay board</a> (<a href="https://ts2068.groups.io/g/main/message/1589">#1589 on groups.io</a>) — Willie Jones's request that turned into two routed EasyEDA boards from David (original prototype and a simpler 74x688/HCT redesign) — illustrates how the group does collaborative hardware, with Jim Stephens's Powerful Projects book as the standard reference.</li>
-<li><a href="../../threads/t/timex-digitizer-was-even-more-newsletters-featuring-willie-j-1654/">Timex Digitizer (Willie Jones / Tim H)</a> (<a href="https://ts2068.groups.io/g/main/message/1654">#1654 on groups.io</a>) — Recreating the SMUG-newsletter digitizer in KiCad: Tim H schematic, Willie Jones routing as apprenticeship in PCB layout, shrunk to a 100x100 mm budget panel — preservation by re-fab.</li>
-<li><a href="../../threads/t/ts-pico-enclosure-5213/">TS Pico Enclosure</a> (<a href="https://ts2068.groups.io/g/main/message/5213">#5213 on groups.io</a>) — Jon's resin-3D-printed TS Pico enclosure styled after the 2068's case, sized to slot 1 of the expansion board, with David proposing a sprayed-and-painted batch — clear example of the community productizing each other's work.</li>
-<li><a href="../../threads/t/printing-from-arduino-to-a-zx-printer-1912/">Printing from Arduino to a ZX Printer</a> (<a href="https://ts2068.groups.io/g/main/message/1912">#1912 on groups.io</a>) — Tim H restores a ZX Printer with a 3D-printed belt and drives it from an Arduino Mega via a custom ZX edge-connector shield — small but emblematic of the group's range.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1340">Video Upgrade Board for TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/1340">#1340 on groups.io</a>) — Jeff Burrell's FPGA video board proposal and the design debate around it.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1282">UnoDos and the TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/1282">#1282 on groups.io</a>) — An FPGA board boots the 2068 with UnoDos/esxDOS; the thread also discusses SD-card command syntax.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/682">Real CP/M on TS-2068</a> (<a href="https://ts2068.groups.io/g/main/message/682">#682 on groups.io</a>) — Eduardo's full-64K RAM expansion for CP/M, with Gustavo's CP/M 2.2 BIOS and Claudius on the PCB.</li>
+<li><a href="../../threads/t/interesting-ebay-auction-1308/">2068 relay board</a> (<a href="https://ts2068.groups.io/g/main/message/1308">#1308 on groups.io</a>) — A community-designed I/O relay board, from Willie's request to routed EasyEDA PCBs.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1301">Timex Digitizer was: Even more newsletters, featuring Willie Jones!</a> (<a href="https://ts2068.groups.io/g/main/message/1301">#1301 on groups.io</a>) — Reviving a newsletter-era video digitizer as a new KiCad PCB.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/692">TS1510 on ebay</a> (<a href="https://ts2068.groups.io/g/main/message/692">#692 on groups.io</a>) — Origin of Carl Miles's TS1510 cartridge-player clone.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/140">New batch of REDESIGNED TS1510 CLONE Interface and Cartridges for purchase...</a> (<a href="https://ts2068.groups.io/g/main/message/140">#140 on groups.io</a>) — Redesigned TS1510 clone boards and the 512K cartridge go on sale.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/154">Timex 2050 Modem and Serial Port Conversion</a> (<a href="https://ts2068.groups.io/g/main/message/154">#154 on groups.io</a>) — Restoring TS2050 modems and converting them to serial ports.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/210">First steps in getting Microdrives running on a TS2068...</a> (<a href="https://ts2068.groups.io/g/main/message/210">#210 on groups.io</a>) — Carl's Interface Zero / IF1 clone board, and the system-variable conflict Jeff raised.</li>
+<li><a href="../../threads/t/larken-256k-ramdisk-576/">Any TS 2068 main PCB updates?</a> (<a href="https://ts2068.groups.io/g/main/message/576">#576 on groups.io</a>) — A cleaner 2068 motherboard, Don's Harlequin TC2048 clone, and the /INT timing issue.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1562">Switchable Timex Sinclair 2068 ROM modification</a> (<a href="https://ts2068.groups.io/g/main/message/1562">#1562 on groups.io</a>) — Yahoo-era dual-ROM mod and early Twister/joystick-card sourcing.</li>
 </ul>
-<h2 id="all-threads-263">All threads (263)</h2>
+<h2 id="all-threads-268">All threads (268)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
 <table>
 <thead>
@@ -1504,6 +1501,12 @@
 <td>Adam Trionfo</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/new-mexico-timex-companies-was-rom-code-calls-in-the-2068-2770/">New Mexico Timex Companies; was: ROM code calls in the 2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2770">22 💬</a></td>
+<td>2023-05-19</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/ts2068-twister-boards-1002527/">TS2068 twister boards</a></td>
 <td><a href="https://archive.org/details/ts2068messages">22 💬</a></td>
 <td>2011-01-21</td>
@@ -1514,12 +1517,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/3762">22 💬</a></td>
 <td>2023-06-20</td>
 <td>Michael A. Druckenmiller</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/new-mexico-timex-companies-was-rom-code-calls-in-the-2068-2770/">New Mexico Timex Companies; was: ROM code calls in the 2068</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2770">22 💬</a></td>
-<td>2023-05-19</td>
-<td>Adam Trionfo</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/ts2068-sound-issue-5733/">TS2068 Sound Issue</a> <a href="https://ts2068.groups.io/g/main/message/5771">↳ #5771</a> 📎</td>
@@ -1558,6 +1555,12 @@
 <td>Carl Miles</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/video-board-update-3253/">Video Board Update</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3253">16 💬</a></td>
+<td>2023-05-16</td>
+<td>JEFFREY L BURRELL</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/ts-pico-interface-2304/">TS Pico interface</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/2304">16 💬</a></td>
 <td>2022-11-25</td>
@@ -1588,12 +1591,6 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/video-board-update-3253/">Video Board Update</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3253">16 💬</a></td>
-<td>2023-05-16</td>
-<td>JEFFREY L BURRELL</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/sinclair-zx80-and-the-chroma80-6152/">Sinclair ZX80 and the Chroma80</a> <a href="https://ts2068.groups.io/g/main/message/6224">↳ #6224</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/6152">15 💬</a></td>
 <td>2024-03-30</td>
@@ -1622,6 +1619,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/1773">13 💬</a></td>
 <td>2022-07-17</td>
 <td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/working-ts2068-vu-3d-cartridge-dck-file-9609/">Working TS2068 VU-3D Cartridge .dck file</a> <a href="https://ts2068.groups.io/g/main/message/9742">↳ #9742</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9609">12 💬</a></td>
+<td>2026-08-25</td>
+<td>Jon</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/fpga-ts2068-1003800/">FPGA TS2068</a></td>
@@ -1660,22 +1663,40 @@
 <td>cheveron</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/hardware-help-2852/">Hardware help?</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/2852">10 💬</a></td>
-<td>2023-02-25</td>
-<td>David Anderson</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/wifi-modem-for-ts-2068-via-joystick-port-7205/">Wifi modem for TS-2068 via joystick port</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7205">10 💬</a></td>
 <td>2024-10-23</td>
 <td>Ricardo Calcagno</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/introducing-super2068-9656/">Introducing Super2068</a> <a href="https://ts2068.groups.io/g/main/message/9657">↳ #9657</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9656">10 💬</a></td>
+<td>2026-08-15</td>
+<td>Charlie Day</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/timex-2068-cartridges-home-made-ones-too-1000944/">Timex 2068 cartridges... home made ones too</a></td>
 <td><a href="https://archive.org/details/ts2068messages">10 💬</a></td>
 <td>2006-05-15</td>
 <td>M. Emrah Oral</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/hardware-help-2852/">Hardware help?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/2852">10 💬</a></td>
+<td>2023-02-25</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/fujinet-7204/">FuJinet</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7204">9 💬</a></td>
+<td>2024-10-15</td>
+<td>Floppy Days Podcast - Ra</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts-2068-128k-1003565/">TS-2068 128K</a></td>
+<td><a href="https://archive.org/details/ts2068messages">9 💬</a></td>
+<td>2019-08-03</td>
+<td>fuentesea</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/request-twister-board-feedback-1003054/">Request: Twister board feedback</a></td>
@@ -1720,18 +1741,6 @@
 <td>Jarek Adamski</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/fujinet-7204/">FuJinet</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7204">9 💬</a></td>
-<td>2024-10-15</td>
-<td>Floppy Days Podcast - Ra</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/ts-2068-128k-1003565/">TS-2068 128K</a></td>
-<td><a href="https://archive.org/details/ts2068messages">9 💬</a></td>
-<td>2019-08-03</td>
-<td>fuentesea</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/ts2068-and-arduino-1003062/">TS2068 and arduino</a></td>
 <td><a href="https://archive.org/details/ts2068messages">8 💬</a></td>
 <td>2014-12-29</td>
@@ -1768,6 +1777,12 @@
 <td>Adam Trionfo</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/proposal-for-fpga-based-advanced-2068-51/">Proposal for FPGA based advanced 2068</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/51">7 💬</a></td>
+<td>2021-05-15</td>
+<td>jburrell7</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/yamaha-sound-from-speaker-or-tv-1003913/">Yamaha Sound from Speaker or TV</a> 📎</td>
 <td><a href="https://archive.org/details/ts2068messages">7 💬</a></td>
 <td>2017-04-04</td>
@@ -1798,10 +1813,10 @@
 <td>larry lorenson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/proposal-for-fpga-based-advanced-2068-51/">Proposal for FPGA based advanced 2068</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/51">7 💬</a></td>
-<td>2021-05-15</td>
-<td>jburrell7</td>
+<td>⭐ <a href="../../threads/t/ts2068-cartridge-boards-somethings-wrong-3111/">TS2068 Cartridge Boards - Somethings Wrong</a> <a href="https://ts2068.groups.io/g/main/message/3507">↳ #3507</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3111">6 💬</a></td>
+<td>2023-05-15</td>
+<td>David Anderson</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/hybrid-2068-spectrum-48k-rom-mod-1003549/">Hybrid 2068/spectrum 48k rom mod</a></td>
@@ -1858,12 +1873,6 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/ts2068-cartridge-boards-somethings-wrong-3111/">TS2068 Cartridge Boards - Somethings Wrong</a> <a href="https://ts2068.groups.io/g/main/message/3507">↳ #3507</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3111">6 💬</a></td>
-<td>2023-05-15</td>
-<td>David Anderson</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/ts2068-simple-upgrade-512kb-ram-128kb-perom-1000751/">TS2068 simple upgrade: 512kB RAM, 128kB PEROM</a></td>
 <td><a href="https://archive.org/details/ts2068messages">5 💬</a></td>
 <td>2005-08-14</td>
@@ -1880,6 +1889,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/7278">5 💬</a></td>
 <td>2024-11-11</td>
 <td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/new-replacement-faceplates-keyboard-overlays-1004041/">New Replacement Faceplates / Keyboard Overlays</a></td>
+<td><a href="https://archive.org/details/ts2068messages">4 💬</a></td>
+<td>2019-02-14</td>
+<td>Rich M</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/rom-cartridge-address-decoding-1003730/">ROM Cartridge Address Decoding</a></td>
@@ -1966,12 +1981,6 @@
 <td>Carl Miles</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/new-replacement-faceplates-keyboard-overlays-1004041/">New Replacement Faceplates / Keyboard Overlays</a></td>
-<td><a href="https://archive.org/details/ts2068messages">4 💬</a></td>
-<td>2019-02-14</td>
-<td>Rich M</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/modified-openspand-sneek-peak-9471/">Modified Openspand - Sneek Peak</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9471">3 💬</a></td>
 <td>2026-06-05</td>
@@ -2026,6 +2035,12 @@
 <td>JEFFREY L BURRELL</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/mahjongg-zx81-38-clone-no-delete-fix-7135/">Mahjongg ZX81+38 clone "NO DELETE" fix!</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7135">2 💬</a></td>
+<td>2024-10-04</td>
+<td>RichJ</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/spectrum-1-chip-ide-interface-2068-1000775/">Spectrum 1-chip IDE interface &lt;--&gt; 2068?</a></td>
 <td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
 <td>2005-09-12</td>
@@ -2068,9 +2083,15 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/mahjongg-zx81-38-clone-no-delete-fix-7135/">Mahjongg ZX81+38 clone "NO DELETE" fix!</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7135">2 💬</a></td>
-<td>2024-10-04</td>
+<td>⭐ Old TS1000 and ZX81 digital back porch generator</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9942">1 💬</a></td>
+<td>2026-10-09</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td>⭐ update regarding ZX81+38 problems</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7175">1 💬</a></td>
+<td>2024-10-09</td>
 <td>RichJ</td>
 </tr>
 <tr>
@@ -2092,6 +2113,12 @@
 <td>larry lorenson</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/picocartridge2068-9659/">PicoCartridge2068</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9659">1 💬</a></td>
+<td>2026-08-13</td>
+<td>Jon</td>
+</tr>
+<tr>
 <td>⭐ ZX81 replica PCBs</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7837">1 💬</a></td>
 <td>2025-03-17</td>
@@ -2107,12 +2134,6 @@
 <td>⭐ <a href="../../threads/t/update-zx81nu-systems-7538/">Update ZX81NU systems</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7538">1 💬</a></td>
 <td>2025-01-18</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td>⭐ update regarding ZX81+38 problems</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7175">1 💬</a></td>
-<td>2024-10-09</td>
 <td>RichJ</td>
 </tr>
 <tr>
@@ -2158,6 +2179,12 @@
 <td>Michael A. Druckenmiller</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/random-hardware-3274/">Random hardware</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3274">13 💬</a></td>
+<td>2023-05-10</td>
+<td>Michael A. Druckenmiller</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/well-i-finally-added-the-z88-to-my-collection-7053/">Well I finally added the Z88 to my collection...</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7053">13 💬</a></td>
 <td>2024-09-26</td>
@@ -2168,12 +2195,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/9397">13 💬</a></td>
 <td>2026-06-01</td>
 <td>Michael Hart</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/random-hardware-3274/">Random hardware</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3274">13 💬</a></td>
-<td>2023-05-10</td>
-<td>Michael A. Druckenmiller</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/need-additional-moderators-1002854/">Need additional moderators</a> <a href="../../threads/t/need-additional-moderators-1002854/">↳</a></td>
@@ -2410,6 +2431,18 @@
 <td>Phoebus R. Dokos</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/zx80-badge-for-vcf-7235/">ZX80 badge for VCF</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7235">4 💬</a></td>
+<td>2024-10-20</td>
+<td>Lee Hart</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/universal-memory-cartridge-board-1000968/">Universal Memory Cartridge Board</a></td>
+<td><a href="https://archive.org/details/ts2068messages">4 💬</a></td>
+<td>2006-07-19</td>
+<td>Jarek Adamski</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/call-for-topics-and-questions-sunday-mar-19-meeting-2989/">Call for topics and questions: Sunday, Mar 19 meeting</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/2989">4 💬</a></td>
 <td>2023-03-16</td>
@@ -2480,18 +2513,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/573">4 💬</a></td>
 <td>2021-12-21</td>
 <td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx80-badge-for-vcf-7235/">ZX80 badge for VCF</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7235">4 💬</a></td>
-<td>2024-10-20</td>
-<td>Lee Hart</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/universal-memory-cartridge-board-1000968/">Universal Memory Cartridge Board</a></td>
-<td><a href="https://archive.org/details/ts2068messages">4 💬</a></td>
-<td>2006-07-19</td>
-<td>Jarek Adamski</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/zx81nu-zx81-clone-7118/">ZX81NU ZX81 clone</a></td>
@@ -2668,6 +2689,12 @@
 <td>Jeff Mazur</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/256k-memory-expansion-9564/">256K Memory Expansion</a> <a href="https://ts2068.groups.io/g/main/message/9566">↳ #9566</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9564">2 💬</a></td>
+<td>2026-07-14</td>
+<td>Gus Lahoski</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/rc2014-pro-homebrew-z80-computer-kit-4384/">RC2014 Pro - Homebrew Z80 Computer Kit</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/4384">2 💬</a></td>
 <td>2023-09-27</td>
@@ -2678,6 +2705,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/3829">2 💬</a></td>
 <td>2023-06-19</td>
 <td>JEFFREY L BURRELL</td>
+</tr>
+<tr>
+<td>Amplifying the AY-3-8912 through jack</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7239">1 💬</a></td>
+<td>2024-10-22</td>
+<td>Fabrizio</td>
 </tr>
 <tr>
 <td>Zx81Nu info</td>
@@ -2842,22 +2875,10 @@
 <td>Louis Florit</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/fpga-stuff-1000486/">FPGA Stuff</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2004-07-26</td>
-<td>Jeff</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/24-bit-addressing-concept-maybe-5040/">24 Bit Addressing Concept Maybe</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/5040">1 💬</a></td>
 <td>2023-11-30</td>
 <td>Michael A. Druckenmiller</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/audio-card-1000483/">Audio Card</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2004-07-24</td>
-<td>Jeff</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/where-to-submit-hardware-to-be-made-1002118/">Where to submit hardware to be made?</a></td>
@@ -2896,6 +2917,18 @@
 <td>Michael A. Druckenmiller</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/fpga-stuff-1000486/">FPGA Stuff</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2004-07-26</td>
+<td>Jeff</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/audio-card-1000483/">Audio Card</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2004-07-24</td>
+<td>Jeff</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/ts1510-new-system-and-info-on-the-zx81nu-build-pcb-i-sent-to-7497/">TS1510 new system and info on the ZX81NU build PCB I sent to you.</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7497">1 💬</a></td>
 <td>2025-01-03</td>
@@ -2912,12 +2945,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/7336">1 💬</a></td>
 <td>2024-11-21</td>
 <td>peyton.bratton</td>
-</tr>
-<tr>
-<td>Amplifying the AY-3-8912 through jack</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7239">1 💬</a></td>
-<td>2024-10-22</td>
-<td>Fabrizio</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/timex-sinclair-online-user-group-meeting-sunday-oct-15-4442/">Timex Sinclair Online User Group Meeting Sunday, Oct 15</a></td>

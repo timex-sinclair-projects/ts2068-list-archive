@@ -1320,10 +1320,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#all-threads-140" class="md-nav__link">
+  <a href="#all-threads-142" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All threads (140)
+        All threads (142)
       
     </span>
   </a>
@@ -1349,23 +1349,26 @@
 
 <h1 id="disk-floppy-systems-larken-aerco-oliger">Disk &amp; floppy systems (Larken, AERCO, Oliger)</h1>
 <p><em>Floppy/disk systems and interfaces — Larken, AERCO, Oliger, Zebra FDD, disk drives and their DOSes.</em></p>
-<p><strong>140 threads · 1025 messages · 2002-11-01 → 2026-06-02</strong></p>
-<p>Across both eras the list has mapped out a surprisingly crowded T/S 2068 disk-system landscape: Larken, AERCO, John Oliger (JLO), and the Timex Portugal FDD3000 (also sold as the Zebra disk drive and cloned in Poland as the Unipolbrit FDD/FDD6000). Yahoo-era threads from 2008-2012 nailed down the basic taxonomy — that Larken's DOS shipped as a cartridge in four matching versions (L3 for Larken, R3 for Ramex, O3 for Oliger, A3 for AERCO), that the FDD3000 was really a complete Z80 computer in its own right with two RS-232 ports and a paged ROM in the tiny `TI' interface, and that CP/M for the 2068 ran on the FDD3000 drive itself rather than the host. Members like Don Dindang, Al Hartman, and zniedzwiedz were the ones who first sorted the silver/three-box → FDD3000 → Unipolbrit lineage out, mostly in response to eBay finds and listserv hardware questions.</p>
-<p>The Yahoo years also produced the first preservation and reverse-engineering pushes. Luke Perry's 2008 giveaway of 60+ 5.25" JLO disks kicked off a thread where zxbruno walked through using <code>cpdread' plus John Elliot's purpose-built</code>Timex2Pl3' to convert FDD3000 disks to ZX Spectrum +3 format. In 2011-12 pxx1_2000_32724 (Neil) and Rod H worked through populating a bare Larken 256K RAMdisk board out of Eric Johnson's leftover stock, and Eduardo Fuentes began redrawing the JLO printer/cartridge/bus-expander PCBs in EagleCAD — pausing to try to track John Oliger down for permission before publishing. A lot of that early documentation also arrived as PDFs uploaded by hatulzabad to the Yahoo Files area (the Larken Disk Menu article, the Zeus 2068 manual, Misc. Hardware scans) — much of which now lives on archive.org under timexsinclair.com's curation.</p>
-<p>In the groups.io era (2020-present) those threads were picked up and largely finished. Willie Jones successfully cloned the full JLO disk system — A board, B board, expansion, and printer interface — and started selling sets to members like Carl Miles and RichJ; Neil C. and ChazzMan separately reverse-engineered the Larken 256K RAMdisk to the point of laying out a new double-sided PCB, with David Anderson explaining the <code>no-order' A0-A14 schematic convention. Adam Trionfo's 2023 "how do I even start with Larken?" thread pulled together the modern starter answer: there is no Larken emulation, DOS comes on a cartridge, and Larken DOS will drive a Larken, Oliger, or AERCO controller. David and Eduardo Fuentes then reverse-engineered the Oliger DOS directory structure (cylinder = C*2+offset, side flag where 0xFF is a buggy 1) well enough to identify the mystery</code>PD6.IMG' as Oliger Disk Manager.</p>
-<p>For the FDD3000/Zebra line, Claudius (2021) identified three TI ROM variants — black-button TC2048, silver-button TC2068, and all-silver TS2068 — noting that every TS2068 ROM image floating around is corrupted, so a fresh dump is still wanted. In 2022 David Anderson and Joe Vandezande used a Greaseweazle plus CPCDiskXP to image the Zebra/FDD3000 3" disks and uploaded both DSK images and raw track files to archive.org, with Joao Encarnado's <code>TOMATO' utility used to round-trip TOS disks into .TAP. And the most recent thread (Oct-Nov 2025) has Carl Miles fabricating an Interface 1 clone PCB that combines a real IF1 ULA/ROM with Wes Brzozowski's</code>Interface Zero' circuitry from SINCUS v3 n5 and David's Spectrum-ROM switcher — the first serious attempt to actually get ZX Microdrives running off a 2068, which had been a recurring wish since the Yahoo days.</p>
+<p><strong>142 threads · 1038 messages · 2002-11-01 → 2026-09-16</strong></p>
+<p>The list has spent two decades mapping the crowded T/S 2068 disk landscape: Larken, AERCO, John Oliger (JLO), Ramex, and the Timex Portugal FDD3000 family (sold in the US as the Zebra disk system and cloned in Poland as the Unipolbrit FDD/FDD6000). Yahoo-era threads settled the basics. Jack Boatwright listed the four Larken DOS cartridges (L3 for Larken, R3 for Ramex, O3 for Oliger, A3 for AERCO). Al Hartman and zniedzwiedz traced the Timex lineage from the silver three-box system (drive, controller, power supply) to the single-case FDD3000 with a 64K controller, and Don Dindang pointed out that a 2010 eBay "Larken" listing was really an AERCO system (Luis Alberto D'Ardis won it). Luke Perry gave away 60+ 5.25" JLO disks in 2008, which prompted zxbruno to explain imaging FDD3000 disks with cpdread and John Elliot's Timex2Pl3 converter for +3 format. In 2011-12 Neil (pxx1_2000_32724) and Rod H populated a bare Larken 256K RAMdisk board from Eric Johnson's leftover stock. Eduardo Fuentes started redrawing the JLO printer, cartridge and bus-expander PCBs in EagleCAD, but held off publishing until John Oliger could be reached for permission.</p>
+<p>The groups.io era moved from identifying hardware to preserving it. Neil C. got both a Larken and an Oliger system running after replacing a 1770 controller chip, with help from Richard Burt, Paulo Leite and Willie Jones. Claudius and Carl Miles identified the Timex "TI" interface variants (black/black for TC2048, black/silver for TC2068, silver for TS2068) and noted that every TS2068 TI ROM dump in circulation is corrupt. In late 2022 David Anderson imaged Joe Vandezande's Zebra 3" disks with CPCDiskXP and a Greaseweazle and posted them to archive.org; Johnny Red (Joao Encarnado) suggested the TOMATO tool and converted a Q-Bert clone that then ran on real hardware. In 2023 David worked out the JLO DOS directory format, with Eduardo identifying the side-flag quirk and the Oliger Disk Manager. David also confirmed that no Larken emulation exists (only FUSE emulates the FDD3000) and posted the Larken manuals on archive.org. In the CP/M thread, David, Gustavo Pane and Johnny Red explained that FDD3000 CP/M runs on the drive unit itself, which is a full Z80 computer with two RS-232 ports, while the paged ROM lives in the small TI interface.</p>
+<p>The newest arc is reproduction hardware. Willie Jones cloned the JLO A/B disk boards, expansion bus and an improved printer board. RichJ reviewed a complete Willie-built JLO system favorably in 2024, though Goteks still would not work with it. ChazzMan began a PCB re-layout of the Larken RAMdisk. Carl Miles's 2025 "Interface Zero" board puts an Interface 1 clone and a Spectrum ROM switcher on the 2068 to bring up Microdrives; Jeff Burrell warned that IF1 system variables conflict with TS2068 ones.</p>
+<p>Several threads in this cluster only drifted into disk talk: Yahoo file-upload notices (which included a Larken Disk Menu article), the Zeus/monitor/Tetris thread (which ended on Interface 1bis), the 2008 "average age" and "one big mistake Timex made" threads (DivIDE and CP/M asides), the 2007 Spectrum-128-vs-2068 newcomer questions (which turned up John Oliger's old mailing address), and Lon Hildreth's TS2060/TS2070 Microdrive documents.</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="https://archive.org/details/ts2068messages">Timex Drives</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — 2010 thread where Don Dindang, Al Hartman, and zniedzwiedz first work out the FDD3000 lineage — Timex Portugal three-box silver original → FDD3000 metal-case 64K controller → Zebra (US import) → Unipolbrit FDD/FDD6000 (Poland) — and explain that a TS2068 needs both the TI interface and a twister board to use these drives.</li>
-<li><a href="https://archive.org/details/ts2068messages">Oliger Public Domain disks</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — 2008 rescue of Luke Perry's 60+ 5.25" JLO disks — the thread where zxbruno walks through the canonical Yahoo-era imaging chain: <code>cpdread' to pull disk images on a PC, then John Elliot's custom-built</code>Timex2Pl3' utility to convert Timex FDD3000 disks to ZX Spectrum +3 format.</li>
-<li><a href="https://archive.org/details/ts2068messages">Larken Ramdisk</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — 2011-12 thread where Neil and Rod H reconstruct how to populate a bare Larken 256K RAMdisk PCB from Eric Johnson's leftover parts — including the resistor-pack pinout, which 32Kx8 SRAMs interchange, and which Larken DOS cartridge (L3) to boot it from. Sets up the reverse-engineering Neil finally completes a decade later.</li>
-<li><a href="../../threads/t/jlo-disk-system-1003379/">JLO Disk System</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — 2012 thread where Eduardo Fuentes starts redrawing the JLO printer, user-cartridge, bus-expander, and Disk A/B boards in EagleCAD from bare PCBs, explicitly waiting on contact with John Oliger before publishing — the start of the JLO-clone project that Willie Jones eventually delivers in the groups.io era.</li>
-<li><a href="../../threads/t/mystery-interface-unable-to-identify-379/">Mystery Interface - Unable to Identify</a> (<a href="https://ts2068.groups.io/g/main/message/379">#379 on groups.io</a>) — Identifies a silver Timex `TI' interface as the FDD3000 controller (Timex M-397) and lays out the three ROM variants Claudius documented: black-button for TC2048, silver-button for TC2068, all-silver for TS2068 — with the note that every circulating TS2068 ROM image is corrupted, so a clean dump is still wanted.</li>
-<li><a href="../../threads/t/larken-256k-ramdisk-576/">Larken 256K RamDisk</a> (<a href="https://ts2068.groups.io/g/main/message/576">#576 on groups.io</a>) — Modern continuation of the Yahoo-era RAMdisk reverse-engineering: Neil C. shares scanned articles, ChazzMan lays out a new double-sided PCB, and David Anderson explains the unconventional `no-order' A0-A14 mapping on the original schematic — recommending straight-through addressing for buildability.</li>
-<li><a href="../../threads/t/zebra-fdd-3-sk-images-2274/">Zebra FDD 3" disk images</a> (<a href="https://ts2068.groups.io/g/main/message/2274">#2274 on groups.io</a>) — David Anderson and Joe Vandezande image the surviving Zebra/FDD3000 3" disks with a Greaseweazle + CPCDiskXP, upload both DSK and raw track files to archive.org, and the thread becomes the practical guide for round-tripping TOS disks (including Joao Encarnado's `TOMATO' to convert to .TAP and run on Fuse / real hardware).</li>
-<li><a href="../../threads/t/first-steps-in-getting-microdrives-running-on-a-ts2068-8607/">First steps in getting Microdrives running on a TS2068...</a> (<a href="https://ts2068.groups.io/g/main/message/8607">#8607 on groups.io</a>) — 2025 thread where Carl Miles fabricates an Interface 1 clone PCB combining a real IF1 ULA/ROM, Wes Brzozowski's `Interface Zero' circuitry from SINCUS v3 n5, and David Anderson's Spectrum-ROM switcher — the first serious modern attempt at running ZX Microdrives on a TS2068, addressing the IF1/TS system-variable conflict Jeff Burrell flagged.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1666">Larken Ramdisk</a> (<a href="https://ts2068.groups.io/g/main/message/1666">#1666 on groups.io</a>) — Yahoo-era build of a bare Larken 256K RAMdisk board; includes Jack Boatwright's list of the L3/R3/O3/A3 Larken DOS cartridges.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1802">Timex Drives</a> (<a href="https://ts2068.groups.io/g/main/message/1802">#1802 on groups.io</a>) — Lays out the Timex Portugal / Zebra / FDD3000 / Unipolbrit lineage and what a 2068 needs to use the drives.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1876">Oliger Public Domain disks</a> (<a href="https://ts2068.groups.io/g/main/message/1876">#1876 on groups.io</a>) — Luke Perry's JLO disk giveaway and zxbruno's cpdread + Timex2Pl3 method for preserving FDD3000 disks.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1665">JLO Disk System</a> (<a href="https://ts2068.groups.io/g/main/message/1665">#1665 on groups.io</a>) — Eduardo Fuentes's EagleCAD redraw of the JLO boards, held back until John Oliger could give permission.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1459">Larken System Software</a> (<a href="https://ts2068.groups.io/g/main/message/1459">#1459 on groups.io</a>) — Neil C. and others bring Larken and Oliger systems back to life and look for the Larken system disk.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1200">Zebra FDD 3” sk images</a> (<a href="https://ts2068.groups.io/g/main/message/1200">#1200 on groups.io</a>) — Greaseweazle/CPCDiskXP imaging of Zebra FDD disks, posted to archive.org, plus extraction tools.</li>
+<li><a href="../../threads/t/what-makes-z80-special-1218/">Mystery Interface- Unable to Identify</a> (<a href="https://ts2068.groups.io/g/main/message/1218">#1218 on groups.io</a>) — Identifies the FDD3000 TI interface variants and finds that the TS2068 TI ROM dumps are corrupt.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/911">Math help, please :)</a> (<a href="https://ts2068.groups.io/g/main/message/911">#911 on groups.io</a>) — Reverse-engineering the JLO DOS directory-entry format.</li>
+<li><a href="../../threads/t/t-s-2068-review-from-965/">CP/M source available for the T/S2068?!</a> (<a href="https://ts2068.groups.io/g/main/message/965">#965 on groups.io</a>) — Explains that FDD3000 CP/M runs on the drive unit, which has its own Z80 and RS-232 ports.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/565">JLO Disk Boards &amp; Printer Board</a> (<a href="https://ts2068.groups.io/g/main/message/565">#565 on groups.io</a>) — Willie Jones's cloned JLO disk, expansion and improved printer boards.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/512">My review of the Willie Jones 2068 JLO disk system clone</a> (<a href="https://ts2068.groups.io/g/main/message/512">#512 on groups.io</a>) — A user's hands-on review of a complete reproduction JLO system.</li>
 </ul>
-<h2 id="all-threads-140">All threads (140)</h2>
+<h2 id="all-threads-142">All threads (142)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
 <table>
 <thead>
@@ -1426,16 +1429,16 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/math-help-please-4222/">Math help, please :)</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/4222">19 💬</a></td>
-<td>2023-09-05</td>
-<td>David Anderson</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/my-review-of-the-willie-jones-2068-jlo-disk-system-clone-7242/">My review of the Willie Jones 2068 JLO disk system clone</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/7242">19 💬</a></td>
 <td>2024-10-27</td>
 <td>RichJ</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/math-help-please-4222/">Math help, please :)</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/4222">19 💬</a></td>
+<td>2023-09-05</td>
+<td>David Anderson</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/zx-spectrum-128k-vs-ts2068-1001186/">ZX Spectrum 128K vs TS2068</a></td>
@@ -1478,6 +1481,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/384">14 💬</a></td>
 <td>2022-01-28</td>
 <td>Willie Jones</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/does-anyone-have-the-rom-for-larken-lkdos-9848/">Does anyone have the ROM for Larken LKDOS?</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9848">11 💬</a></td>
+<td>2026-09-16</td>
+<td>Tim H</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/fdd-zebra-technical-manual-1003271/">FDD Zebra Technical manual</a></td>
@@ -1582,6 +1591,12 @@
 <td>David Anderson</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/jlo-disk-extensions-support-added-to-zmakebas-9700/">JLO Disk extensions support added to zmakebas+</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9700">2 💬</a></td>
+<td>2026-08-20</td>
+<td>Tim H</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/a-bit-of-emulated-microdrive-fun-3041/">A bit of emulated Microdrive fun</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3041">2 💬</a></td>
 <td>2023-03-25</td>
@@ -1660,16 +1675,16 @@
 <td>Jack Boatwright</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-dec-5082/">Reminder: Timex/Sinclair Online User Group Meeting Monday Dec 4</a> <a href="https://ts2068.groups.io/g/main/message/5091">↳ #5091</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/5082">11 💬</a></td>
-<td>2023-12-06</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/brother-can-you-spare-a-disk-drive-3396/">Brother, can you spare a disk drive?</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3396">11 💬</a></td>
 <td>2023-05-11</td>
 <td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/reminder-timex-sinclair-online-user-group-meeting-monday-dec-5082/">Reminder: Timex/Sinclair Online User Group Meeting Monday Dec 4</a> <a href="https://ts2068.groups.io/g/main/message/5091">↳ #5091</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/5082">11 💬</a></td>
+<td>2023-12-06</td>
+<td>Adam Trionfo</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/vcfsw-timex-sinclair-documentation-and-hardware-9441/">VCFSW - Timex/Sinclair documentation and hardware</a></td>
@@ -1798,6 +1813,12 @@
 <td>David Anderson</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/interesting-stuff-on-ftp-nvg-ntnu-no-3554/">Interesting stuff on ftp.nvg.ntnu.no</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3554">4 💬</a></td>
+<td>2023-05-18</td>
+<td>David Anderson</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/dsk-files-1000771/">dsk files</a></td>
 <td><a href="https://archive.org/details/ts2068messages">4 💬</a></td>
 <td>2005-09-13</td>
@@ -1852,10 +1873,22 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/interesting-stuff-on-ftp-nvg-ntnu-no-3554/">Interesting stuff on ftp.nvg.ntnu.no</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3554">4 💬</a></td>
-<td>2023-05-18</td>
-<td>David Anderson</td>
+<td><a href="../../threads/t/2068-7-game-cartridge-3527/">2068 7 Game Cartridge</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3527">3 💬</a></td>
+<td>2023-05-16</td>
+<td>Willie Jones</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/connector-cable-for-larken-drives-1000964/">Connector cable for LARKEN drives</a></td>
+<td><a href="https://archive.org/details/ts2068messages">3 💬</a></td>
+<td>2006-06-25</td>
+<td>hatulzabad</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/a-j-microwaffer-cartridges-7132/">A&amp;J Microwaffer Cartridges</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7132">3 💬</a></td>
+<td>2024-10-04</td>
+<td>Thomas Hynes</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/interface-1-and-1000591/">interface 1 and</a></td>
@@ -1918,22 +1951,28 @@
 <td>Neil</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/2068-7-game-cartridge-3527/">2068 7 Game Cartridge</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3527">3 💬</a></td>
-<td>2023-05-16</td>
-<td>Willie Jones</td>
+<td><a href="../../threads/t/ts1510-cartridges-7131/">TS1510 cartridges.</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7131">2 💬</a></td>
+<td>2024-10-26</td>
+<td>RichJ</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/connector-cable-for-larken-drives-1000964/">Connector cable for LARKEN drives</a></td>
-<td><a href="https://archive.org/details/ts2068messages">3 💬</a></td>
-<td>2006-06-25</td>
-<td>hatulzabad</td>
+<td><a href="../../threads/t/os64-1001121/">OS64?</a></td>
+<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
+<td>2006-11-27</td>
+<td>William McBrine</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/a-j-microwaffer-cartridges-7132/">A&amp;J Microwaffer Cartridges</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7132">3 💬</a></td>
-<td>2024-10-04</td>
-<td>Thomas Hynes</td>
+<td><a href="../../threads/t/eightone-emulator-1001043/">Eightone emulator</a></td>
+<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
+<td>2006-10-13</td>
+<td>Stephen Wenzler</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/larken-fdd-1001019/">LarKen FDD</a></td>
+<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
+<td>2006-08-02</td>
+<td>grey_six</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/timex-fdd-or-zebra-va-2-tos-1003765/">Timex FDD or ZEBRA VA.2 TOS.</a></td>
@@ -2038,28 +2077,16 @@
 <td>John Von Draugr</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/ts1510-cartridges-7131/">TS1510 cartridges.</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7131">2 💬</a></td>
-<td>2024-10-26</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/os64-1001121/">OS64?</a></td>
-<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
+<td><a href="../../threads/t/os64-1001120/">OS64?</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
 <td>2006-11-27</td>
-<td>William McBrine</td>
+<td>Al Hartman</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/eightone-emulator-1001043/">Eightone emulator</a></td>
-<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
-<td>2006-10-13</td>
-<td>Stephen Wenzler</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/larken-fdd-1001019/">LarKen FDD</a></td>
-<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
-<td>2006-08-02</td>
-<td>grey_six</td>
+<td>JLO disk system review addendum</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7243">1 💬</a></td>
+<td>2024-10-24</td>
+<td>RichJ</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/zx1541-new-schematics-and-description-etc-1000937/">ZX1541 - new schematics and description, etc...</a></td>
@@ -2162,18 +2189,6 @@
 <td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
 <td>2007-06-04</td>
 <td>George Orr</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/os64-1001120/">OS64?</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-11-27</td>
-<td>Al Hartman</td>
-</tr>
-<tr>
-<td>JLO disk system review addendum</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7243">1 💬</a></td>
-<td>2024-10-24</td>
-<td>RichJ</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/oy-anutter-strange-old-piece-6169/">Oy, anutter strange Old piece</a></td>

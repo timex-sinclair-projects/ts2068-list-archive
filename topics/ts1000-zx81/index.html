@@ -1320,10 +1320,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#all-threads-259" class="md-nav__link">
+  <a href="#all-threads-262" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All threads (259)
+        All threads (262)
       
     </span>
   </a>
@@ -1349,26 +1349,26 @@
 
 <h1 id="ts1000-zx81-ts1500">TS1000 / ZX81 / TS1500</h1>
 <p><em>TS1000, ZX81, and TS1500 — the 1K/16K Sinclair machines and Timex equivalents.</em></p>
-<p><strong>259 threads · 1524 messages · 2002-10-27 → 2026-06-29</strong></p>
-<p>TS1000 / ZX81 / TS1500 discussion on the list spans both archive eras and splits into three durable streams: <strong>hardware repair and modification</strong>, <strong>software preservation</strong>, and <strong>clone / international-variant cataloging</strong>. On the repair side, the group has converged on a working playbook for the most common dead-1000 symptoms — start with the <strong>ULA</strong> (V Retro Design's <strong>VLA81</strong> replacement from vretrodesign.com is the go-to source, #6651, #6659), check the <strong>RF modulator</strong> path (NTSC VHF channel 2/3 vs. the UK ASTEC UHF unit), and only then suspect the ROM or 4116 DRAMs. Carl Miles' recapping survey on a TS1500 found only one really bad cap (C20 on the cost-reduced 2-chip-RAM design, #8979), while Patrick Leclerc and Claudius walked Carlos Nunez through the canonical "is my screen black / static / K-cursor?" diagnostic flow (#6651). For keyboards, RWAP and ZX Renew membranes are the standard answer, with tactile-keyboard kits as the upgrade (#1956). Carl's <strong>TS1000-to-TS1500 conversion project</strong> drops original TS1500 ROM chips into a TS1000 PCB so the TS1510 cartridge adapter auto-runs (#5664), but he warns the result still uses the TS1000 ULA rather than the TS1500 SCLD, so a 16K RAM pack still disables internal RAM the TS1000 way. International variants get equally careful treatment: Carl's teardown of an Argentine <strong>Czerweny CZ2000 and CZ1500</strong> (#6736, #6737) documents that the CZ2000 uses a ZX Spectrum Issue 6A PCB with a 6C001E-7 PAL ULA but a US-style VHF modulator for PAL-Nc (3.582056 MHz subcarrier), and <strong>Joao Diogo Ramos</strong>' canonical correction is that there is no "TC1500" — all TS1500s were assembled in Portugal, while Sinclair-branded machines came out of Dundee, Scotland (#6159, #6751).</p>
-<p>Tape preservation for the 1K/16K machines is its own technical sub-discipline because <strong>.tap/.tzx workflows that work for the 2068 don't directly work for the TS1000</strong>. The community settled on a stack: record the cassette as WAV, feed it through <strong>EightyOne</strong> (which can export .tzx) or the <strong>ZX81 Tape Converter</strong> Java tool from zx81stuff.org.uk, and fall back to Martin Vindahl's <code>zx81-dat-tape-reader</code> Node.js tool — which detects the 3.2 kHz frequency rather than amplitude — for marginal tapes (#2784, #6790). Adam Trionfo's archiving of Dan Tandberg's <strong>Calliope Software</strong> library (Starblasters, Metagraphics, Mazeball) became the proving ground: Starblasters was the first game Adam ever typed in on a real Timex 1000 using Ryan Gray's loaned keyboard overlay (#3061), and Ryan posted an updated <code>.p</code> file with the line-830 correction. Ryan also ported <code>p2txt</code> and <code>hex2rem</code> to Turbo C++ 3.0 so they'd work with modern Unix-line-ending source (#3265), and Dan Tandberg himself wrote in to bless the preservation work and donate a fresh box of tapes (#3549). The open question — which emulators actually consume .tzx for the ZX81 — surfaced again as recently as #4182: <strong>ZEsarUX doesn't</strong>, but <strong>EightyOne</strong> does. The Yahoo-era flipside was a 2009 cease-and-desist from Al Hartman of Zebra Systems against zxbruno's Zebra Graphics Designer tape preservation (#1002351), context that explains why modern-era preservation work is careful to seek author blessing first.</p>
-<p>BASIC compatibility with the 2068 is asked about every couple of years and <strong>Ryan Gray's reply at #2711</strong> is the definitive group answer: TS1000 BASIC is essentially a subset of TS2068 BASIC with three real token-level differences — the "quote image" character vs. doubled quotes, <code>**</code> (up-arrow / symbol-shift H) vs. <code>^</code> for power, and inverse-letters-as-caps replaced by the INVERSE 1 attribute on the 2068. Tim Swenson adds that most TS1000 BASIC programs run unchanged on the 2068 and that even a fair amount of TS1000 assembly does too — RST $10 to print a character is the same on both (#2708, #4877). On the video-quality side, <strong>Paul Farrow</strong>'s Chroma81 / Chroma80 SCART interfaces (fruitcake.plus.com) give ZX80 / ZX81 / TS1000 / TS1500 owners a path to RGB color, and Carl built a Wilco2009 ZX80 clone using one, debugging it down to 74LS93 substitution and pixel-clock potentiometer tweaks (#6152, #6276). The original Sinclair / Timex US-market story gets settled in the Yahoo-era thread #1001208: the original ZX81 did sell in the US briefly before the TS1000, English Micro Connection advertised actual ZX Spectrums on the East Coast in 1982-3, and a $0.30 transistor-and-resistor circuit was enough to feed NTSC machines into modern displays.</p>
-<p>A few threads DRIFT into TS1000 territory rather than originating there. <strong>#1793</strong> (Zebra Graphics Designer preservation) is mostly a 2068-era preservation/copyright fight but drifts into a TS1500 hardware variant subthread (#1002408). <strong>#1298</strong> (David's archive.org book uploads) repeatedly drifts into ZX81/TS1000 books and the Ottawa-Hull TSUG newsletter. <strong>#151</strong> (TS Pico SD card issues) drifts into Tim Swenson's Hot-Z / Hi-Z debugger work on the TS1000 with Carl troubleshooting breakpoint behavior (#8852, #8857). <strong>#355</strong> is a typeface thread that drifts into Ryan's ZX81 motherboard provenance discussion — Issue 1 vs. Issue 3 hand-drawn traces, NTSC modulator placement, and the Dundee / England / UK molding labels (#7907). Recurring people across the topic: <strong>Carl Miles</strong> (clones, conversions, recapping), <strong>Ryan Gray</strong> (BASIC compatibility, tape tools, ZX81 motherboard history), <strong>Adam Trionfo</strong> (Calliope/Tandberg archiving, type-ins), <strong>Patrick Leclerc</strong> and <strong>Claudius</strong> (TS1000 repair advice), <strong>Joao Diogo Ramos</strong> (Portugal/Scotland manufacturing history), <strong>Paul Farrow</strong> (Chroma SCART interfaces), <strong>Tim Swenson</strong> (Hi-Z debugger, BASIC compatibility doc), <strong>zxbruno</strong> and <strong>Al Hartman</strong> (Yahoo-era preservation / copyright tension).</p>
+<p><strong>262 threads · 1542 messages · 2002-10-27 → 2026-10-09</strong></p>
+<p>The 1K/16K machines show up in the group mostly as a sideline to the 2068, but there's a steady stream of practical lore. Restoring a TS1000/ZX81 has a standard checklist. Use an RF-to-F-type adapter or a composite mod instead of the original TV/computer box. A solid black screen with no K cursor points to the ULA, and Patrick Leclerc recommended the VLA81 drop-in replacement from vretrodesign. For a broken keyboard, Tim H pointed to new ZX81 membranes from RWAP and ZX Renew, and to tactile replacements. Carl Miles built Adam Trionfo a working TS1000 with a composite mod and 16K of internal RAM. Claudius warned that expanding past 48K is impractical because of the ZX81 memory map, and that the Memotech 64K pack could fry a machine. A TS1500 LOAD"" problem came down to signal level and the reminder that 2000-series audio won't load on a 1000-series machine; the fix is to convert .p files with tape2wav. On the hardware-history side, Carl documented Argentine Czerweny CZ1500/CZ2000 boards (VHF modulators like the US TS1000, the cost-reduced two-RAM-chip CZ1500, a Spectrum Issue 6A board inside the CZ2000), and Joao Diogo Ramos established that every TS1500 was assembled in Portugal. Ryan Gray's US-market ZX81 is an Issue One board marked "made in England."</p>
+<p>Archiving TS1000 software has its own toolchain. Larry Lorenson brought in Martin Vindahl's frequency-based zx81-dat-tape-reader (it looks for 3.2 kHz rather than amplitude), and Joe VandeZande eventually got it running under Node/Electron. ZX81 Tape Converter and EightyOne handle WAV-to-.p/.tzx; EightyOne's Wave Loader and Tape Manager can also send audio straight to real hardware, as John Stroebel described in the 2026 Emulators thread. Adam Trionfo's 2023 run of Dan Tandberg/Calliope Software work produced a TZX of Starblasters (a type-in from Sync, later corrected by Ryan Gray) and an archive.org upload of the Metagraphics WAVs. Dan also handed over five original Calliope tapes and later wrote a letter about the software's history. Jimmy Ipock found an EPROM Timex store demonstrator board for the TS1000 (bar-graph and recipe demos) and recorded it running.</p>
+<p>Carl Miles also took on several build projects: a TS1000-to-TS1500 conversion using original TS1500 ROMs so that TS1510 cartridges auto-run, with a repainted case; a Wilco2009 ZX80 clone, where pixel-clock trimming with potentiometers fixed the video; and Paul Farrow's Chroma80/Chroma81 SCART interfaces. In the Yahoo era, a 2009 Zebra Systems thread had Al Hartman object to their Graphics Designer being posted without permission and offer cheap re-releases instead. The thread also touched on the Polish TC2048 import story. In 2007, "Other Sinclairs" established that the ZX81 was sold in the US before the TS1000 and that the TS1000 board can switch between PAL and NTSC.</p>
+<p>Several threads only drift into this topic: the book-scanning threads (mostly ZX81/TS1000 titles), the TS Pico tape thread (which turned into a discussion of Hi-Z/Hot-Z breakpoints on the 1000), the recapping thread (where Carl later measured the caps in Mowgli's TS1500s), "The Timex 1000 isn't a 2068" (Atari 7800 joysticks and video-art type-ins), the Z80 cross-assembler thread, the reel-to-reel cassette-player build, and the TS2068 typeface thread.</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="../../threads/t/slightly-off-topic-ts1000-help-6651/">Slightly off topic… TS1000 Help</a> (<a href="https://ts2068.groups.io/g/main/message/6651">#6651 on groups.io</a>) — Canonical dead-TS1000 troubleshooting thread — symptoms, RF-vs-composite advice, and V Retro Design's VLA81 ULA replacement as the standard known-good repair part.</li>
-<li><a href="../../threads/t/ts1000-ts1500-conversion-project-5664/">TS1000 -&gt; TS1500 Conversion Project</a> (<a href="https://ts2068.groups.io/g/main/message/5664">#5664 on groups.io</a>) — Carl Miles' worked conversion of TS1000 PCBs with original TS1500 ROM chips for TS1510 cartridge auto-run, with the ULA-vs-SCLD caveat spelled out.</li>
-<li><a href="../../threads/t/picked-these-up-recently-from-argentina-6736/">Picked these up recently from Argentina...</a> (<a href="https://ts2068.groups.io/g/main/message/6736">#6736 on groups.io</a>) — Carl's deep teardown of the Czerweny CZ2000 (Spectrum Issue 6A PCB, PAL-Nc subcarrier) and CZ1500, with JDR's TC1500 / Portugal-vs-Scotland manufacturing correction at #6751.</li>
-<li><a href="../../threads/t/zx81-tape-recovery-2784/">zx81 tape recovery</a> (<a href="https://ts2068.groups.io/g/main/message/2784">#2784 on groups.io</a>) — Anchors the modern TS1000 tape-archiving workflow around Martin Vindahl's 3.2 kHz-frequency-detection Node.js tool — the fallback when EightyOne can't decode a marginal cassette.</li>
-<li><a href="../../threads/t/archived-starblasters-by-dan-tandberg-3061/">Archived "Starblasters" by Dan Tandberg</a> (<a href="https://ts2068.groups.io/g/main/message/3061">#3061 on groups.io</a>) — Adam Trionfo's first real-hardware TS1000 type-in (from a 1983 Sync) with Ryan Gray's corrected .p file, and ultimately a letter from Dan Tandberg himself blessing the preservation work (#3549).</li>
-<li><a href="../../threads/t/archiving-metagraphics-by-calliope-software-3128/">Archiving "Metagraphics" by Calliope Software</a> (<a href="https://ts2068.groups.io/g/main/message/3128">#3128 on groups.io</a>) — Documents the full WAV → ZX81 Tape Converter / tzxtools / p2txt / hex2rem pipeline including Ryan's Turbo C++ 3.0 port, plus the unresolved question of which emulators load .tzx for the ZX81 (#4182).</li>
-<li><a href="../../threads/t/t-s-1000-and-t-s-2068-how-compatible-2707/">T/S 1000 and T/S 2068 - How Compatible?</a> (<a href="https://ts2068.groups.io/g/main/message/2707">#2707 on groups.io</a>) — Ryan Gray's #2711 reply is the definitive groups.io-era answer on TS1000 vs TS2068 BASIC token differences — quote image, ** vs ^, INVERSE attribute — and surfaced an unscanned Wiley quick-reference card.</li>
-<li><a href="../../threads/t/sinclair-zx80-and-the-chroma80-6152/">Sinclair ZX80 and the Chroma80</a> (<a href="https://ts2068.groups.io/g/main/message/6152">#6152 on groups.io</a>) — Paul Farrow's Chroma80/Chroma81/Spectra SCART interfaces give the 1K/16K machines real RGB output, and Carl's Wilco2009 ZX80 clone build doubles as a parts-substitution diary (74LS93, pixel-clock pots).</li>
-<li><a href="../../threads/t/other-sinclairs-1001208/">Other Sinclairs</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — Yahoo-era (2007) foundational Q&amp;A — NTSC/PAL jumper on the TS1000 motherboard, what Sinclair models actually shipped in the US, English Micro Connection's east-coast Spectrum ads, and Glen Goodwin's $0.30 transistor NTSC circuit.</li>
-<li><a href="../../threads/t/some-news-also-looking-for-zebra-systems-graphics-designer-1002351/">Some news. Also looking for Zebra Systems Graphics designer</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — Yahoo-era (2009) flashpoint where Al Hartman pushed back on zxbruno's preservation of Zebra Graphics Designer tapes — the copyright tension that modern preservation work has carefully avoided by seeking author blessing first.</li>
-<li><a href="../../threads/t/ts1000-keyboard-repair-options-1956/">TS1000 keyboard repair options?</a> (<a href="https://ts2068.groups.io/g/main/message/1956">#1956 on groups.io</a>) — Membrane-replacement sources (RWAP, ZX Renew) plus tactile-keyboard alternatives — the standard answer when a TS1000 mylar delaminates at the motherboard connector.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/722">TS1000 -&gt; TS1500 Conversion Project</a> (<a href="https://ts2068.groups.io/g/main/message/722">#722 on groups.io</a>) — Carl Miles's conversion using original TS1500 ROMs so that TS1510 cartridges auto-run on TS1000 boards.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/628">Slightly off topic… TS1000 Help</a> (<a href="https://ts2068.groups.io/g/main/message/628">#628 on groups.io</a>) — The standard TS1000 diagnostic path: RF adapter, a black screen meaning a bad ULA, the VLA81 replacement, and RAM expansion limits.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/607">zx81 tape recovery</a> (<a href="https://ts2068.groups.io/g/main/message/607">#607 on groups.io</a>) — Introduces the frequency-based zx81-dat-tape-reader and walks a member through getting it working.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1033">Archived "Starblasters" by Dan Tandberg</a> (<a href="https://ts2068.groups.io/g/main/message/1033">#1033 on groups.io</a>) — Adam's first archived TS1000 type-in, which led to direct contact with Calliope Software author Dan Tandberg.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/926">Archiving "Metagraphics" by Calliope Software</a> (<a href="https://ts2068.groups.io/g/main/message/926">#926 on groups.io</a>) — Documents the WAV-to-.p/.tzx workflow (ZX81 Tape Converter, EightyOne) for a hard-to-load commercial tape.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/614">Picked these up recently from Argentina...</a> (<a href="https://ts2068.groups.io/g/main/message/614">#614 on groups.io</a>) — Carl's teardown of the Czerweny CZ1500/CZ2000 and a discussion of where the TS1500 was made.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1267">TS1000 keyboard repair options?</a> (<a href="https://ts2068.groups.io/g/main/message/1267">#1267 on groups.io</a>) — Sources for replacement ZX81/TS1000 membranes and tactile keyboards, plus checking an internal 16K upgrade.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/925">Timex 1500 LOAD"" issue</a> (<a href="https://ts2068.groups.io/g/main/message/925">#925 on groups.io</a>) — Loading troubleshooting: signal level, and why 2000-series audio won't load on a 1000-series machine.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/680">Sinclair ZX80 and the Chroma80</a> (<a href="https://ts2068.groups.io/g/main/message/680">#680 on groups.io</a>) — Paul Farrow's Chroma80/81 interfaces and Carl's ZX80 clone build log.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1426">Timex Store Demonstrator for TS1000</a> (<a href="https://ts2068.groups.io/g/main/message/1426">#1426 on groups.io</a>) — Identifies and runs a rare in-store EPROM demo board for the TS1000.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/24">Emulators</a> (<a href="https://ts2068.groups.io/g/main/message/24">#24 on groups.io</a>) — EightyOne tips for getting programs from the emulator onto real ZX81/TS1000 hardware via WAV or direct audio.</li>
 </ul>
-<h2 id="all-threads-259">All threads (259)</h2>
+<h2 id="all-threads-262">All threads (262)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
 <table>
 <thead>
@@ -1441,6 +1441,12 @@
 <td>Carl Miles</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/emulators-3299/">Emulators</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3299">17 💬</a></td>
+<td>2026-08-20</td>
+<td>John Stroebel via groups</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/z80-cross-compiler-for-spectrum-ts-2068-1055/">Z80 Cross-Compiler for Spectrum/TS 2068?</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/1055">17 💬</a></td>
 <td>2023-11-18</td>
@@ -1507,28 +1513,28 @@
 <td>andy</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/emulators-3299/">Emulators</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3299">12 💬</a></td>
-<td>2025-06-24</td>
-<td>Timothy Swenson</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/the-timex-sinclair-1000-merchandising-display-7942/">The Timex/Sinclair 1000 Merchandising Display</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7942">12 💬</a></td>
 <td>2025-04-18</td>
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/ts1500-keyboard-membranes-1002485/">TS1500 Keyboard Membranes</a></td>
-<td><a href="https://archive.org/details/ts2068messages">11 💬</a></td>
-<td>2009-10-28</td>
-<td>Timex</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/wrx16-demo-3556/">WRX16 DEMO</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3556">11 💬</a></td>
 <td>2023-05-21</td>
 <td>Adam Trionfo</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts1500-refirb-9883/">TS1500 refirb</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9883">11 💬</a></td>
+<td>2026-09-29</td>
+<td>Joe VandeZande</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts1500-keyboard-membranes-1002485/">TS1500 Keyboard Membranes</a></td>
+<td><a href="https://archive.org/details/ts2068messages">11 💬</a></td>
+<td>2009-10-28</td>
+<td>Timex</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/timex-sinclair-1000-rf-out-to-tv-2470/">Timex/Sinclair 1000 RF out to TV</a> 📎</td>
@@ -1549,6 +1555,12 @@
 <td>Ryan Gray</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/ts1500-and-16k-ram-pack-3517/">TS1500 and 16k RAM pack</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3517">8 💬</a></td>
+<td>2023-05-16</td>
+<td>Ryan Gray</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/1000-1500-2068-font-6834/">1000, 1500, 2068 Font</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/6834">8 💬</a></td>
 <td>2026-06-23</td>
@@ -1565,12 +1577,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/3949">8 💬</a></td>
 <td>2023-07-03</td>
 <td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/ts1500-and-16k-ram-pack-3517/">TS1500 and 16k RAM pack</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3517">8 💬</a></td>
-<td>2023-05-16</td>
-<td>Ryan Gray</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/sinclair-zx81-assembly-language-8552/">Sinclair ZX81 Assembly Language</a></td>
@@ -1699,6 +1705,12 @@
 <td>Adam Trionfo</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/mahjongg-zx81-38-clone-no-delete-fix-7135/">Mahjongg ZX81+38 clone "NO DELETE" fix!</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7135">2 💬</a></td>
+<td>2024-10-04</td>
+<td>RichJ</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/follow-up-on-zx81-clone-project-6770/">follow up on ZX81 clone project</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/6770">2 💬</a></td>
 <td>2024-07-11</td>
@@ -1729,10 +1741,22 @@
 <td>Ryan Gray</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/mahjongg-zx81-38-clone-no-delete-fix-7135/">Mahjongg ZX81+38 clone "NO DELETE" fix!</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7135">2 💬</a></td>
-<td>2024-10-04</td>
+<td>⭐ Old TS1000 and ZX81 digital back porch generator</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9942">1 💬</a></td>
+<td>2026-10-09</td>
 <td>RichJ</td>
+</tr>
+<tr>
+<td>⭐ update regarding ZX81+38 problems</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7175">1 💬</a></td>
+<td>2024-10-09</td>
+<td>RichJ</td>
+</tr>
+<tr>
+<td>⭐ Sinclair BASIC Variables</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3413">1 💬</a></td>
+<td>2023-05-06</td>
+<td>John Mobley</td>
 </tr>
 <tr>
 <td>⭐ ZX81/TS1000 tape archive</td>
@@ -1811,18 +1835,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/7538">1 💬</a></td>
 <td>2025-01-18</td>
 <td>RichJ</td>
-</tr>
-<tr>
-<td>⭐ update regarding ZX81+38 problems</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7175">1 💬</a></td>
-<td>2024-10-09</td>
-<td>RichJ</td>
-</tr>
-<tr>
-<td>⭐ Sinclair BASIC Variables</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3413">1 💬</a></td>
-<td>2023-05-06</td>
-<td>John Mobley</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/hello-4355/">Hello!</a></td>
@@ -1987,6 +1999,12 @@
 <td>David Anderson</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/ts2068-ts-1000-basic-compatibly-1004054/">TS2068 / TS 1000 BASIC Compatibly</a></td>
+<td><a href="https://archive.org/details/ts2068messages">7 💬</a></td>
+<td>2019-09-11</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/zx81-joystick-plans-3025/">ZX81 Joystick Plans?</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/3025">7 💬</a></td>
 <td>2023-03-25</td>
@@ -2041,10 +2059,10 @@
 <td>Christian Mann</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/ts2068-ts-1000-basic-compatibly-1004054/">TS2068 / TS 1000 BASIC Compatibly</a></td>
-<td><a href="https://archive.org/details/ts2068messages">7 💬</a></td>
-<td>2019-09-11</td>
-<td>Adam Trionfo</td>
+<td><a href="../../threads/t/ts1500-165/">TS1500</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/165">6 💬</a></td>
+<td>2021-07-01</td>
+<td>toyer1</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/timex-1000-basic-type-in-help-3053/">Timex 1000 BASIC Type-In Help</a></td>
@@ -2119,22 +2137,16 @@
 <td>Jonathan Toy</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/ts1500-165/">TS1500</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/165">6 💬</a></td>
-<td>2021-07-01</td>
-<td>toyer1</td>
+<td><a href="../../threads/t/zx81-clone-saga-continues-6778/">ZX81 clone saga continues</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6778">5 💬</a></td>
+<td>2024-07-18</td>
+<td>RichJ</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/arctan-vs-cos-9220/">ARCTAN VS COS</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9220">5 💬</a></td>
 <td>2026-04-12</td>
 <td>Jungle Jim</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx81-clone-saga-continues-6778/">ZX81 clone saga continues</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6778">5 💬</a></td>
-<td>2024-07-18</td>
-<td>RichJ</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/dungeons-of-ymir-program-analysis-9231/">"Dungeons of Ymir" Program Analysis</a></td>
@@ -2203,6 +2215,12 @@
 <td>Adam Trionfo</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/zx80-badge-for-vcf-7235/">ZX80 badge for VCF</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7235">4 💬</a></td>
+<td>2024-10-20</td>
+<td>Lee Hart</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/composite-video-with-and-without-reverse-video-on-a-zx81-3209/">Composite Video with and without reverse video on a ZX81</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3209">4 💬</a></td>
 <td>2023-04-20</td>
@@ -2269,10 +2287,22 @@
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/zx80-badge-for-vcf-7235/">ZX80 badge for VCF</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7235">4 💬</a></td>
-<td>2024-10-20</td>
-<td>Lee Hart</td>
+<td><a href="../../threads/t/timex-1500-for-sale-in-portugal-3501/">Timex 1500 for Sale in Portugal?</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3501">3 💬</a></td>
+<td>2023-05-22</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/hi-res-on-t-s-1500-3558/">Hi-Res on T/S 1500</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3558">3 💬</a></td>
+<td>2023-05-19</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/anutter-for-sale-7231/">anutter 'For Sale'</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7231">3 💬</a></td>
+<td>2024-10-17</td>
+<td>Paul Holmgren</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/zx81nu-zx81-clone-7118/">ZX81NU ZX81 clone</a></td>
@@ -2377,22 +2407,10 @@
 <td>Jarek Adamski</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/timex-1500-for-sale-in-portugal-3501/">Timex 1500 for Sale in Portugal?</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3501">3 💬</a></td>
-<td>2023-05-22</td>
+<td><a href="../../threads/t/ts1000-keyboard-overlay-scan-3550/">TS1000 Keyboard Overlay Scan</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/3550">2 💬</a></td>
+<td>2023-05-16</td>
 <td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/hi-res-on-t-s-1500-3558/">Hi-Res on T/S 1500</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3558">3 💬</a></td>
-<td>2023-05-19</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/anutter-for-sale-7231/">anutter 'For Sale'</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7231">3 💬</a></td>
-<td>2024-10-17</td>
-<td>Paul Holmgren</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/bomb-the-zx81-1000974/">"BOMB" the ZX81...</a></td>
@@ -2503,10 +2521,22 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/ts1000-keyboard-overlay-scan-3550/">TS1000 Keyboard Overlay Scan</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/3550">2 💬</a></td>
-<td>2023-05-16</td>
-<td>Adam Trionfo</td>
+<td>A pair of videos about the 1500</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7224">1 💬</a></td>
+<td>2024-10-15</td>
+<td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/new-web-sites-and-new-programs-for-the-zx81-1001051/">NEW WEB SITES and NEW PROGRAMS for the ZX81</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2006-10-28</td>
+<td>zx81ab</td>
+</tr>
+<tr>
+<td>City Bomber</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9752">1 💬</a></td>
+<td>2026-08-25</td>
+<td>David Anderson</td>
 </tr>
 <tr>
 <td>Zx81Nu info</td>
@@ -2581,6 +2611,12 @@
 <td>zx81ab</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/the-zx81-is-alive-1000749/">THE ZX81 IS ALIVE...</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2005-08-11</td>
+<td>zx81ab</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/new-zx81-programs-1000736/">NEW ZX81 PROGRAMS</a></td>
 <td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
 <td>2005-07-08</td>
@@ -2603,6 +2639,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/2765">1 💬</a></td>
 <td>2023-01-30</td>
 <td>David Anderson</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/any-zx81-or-timex-1000-users-1000684/">Any ZX81 or TIMEX 1000 users?</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2005-05-13</td>
+<td>zx81ab</td>
 </tr>
 <tr>
 <td>Quicksilva ZX80/ZX81 Hardware</td>
@@ -2641,12 +2683,6 @@
 <td>zx81ab</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/the-zx81-is-alive-1000749/">THE ZX81 IS ALIVE...</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2005-08-11</td>
-<td>zx81ab</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/looking-for-ts-1000-user-manual-clarification-and-correction-781/">Looking for: TS 1000 - User Manual Clarification and Corrections PDF</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/781">1 💬</a></td>
 <td>2022-02-17</td>
@@ -2677,28 +2713,10 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/any-zx81-or-timex-1000-users-1000684/">Any ZX81 or TIMEX 1000 users?</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2005-05-13</td>
-<td>zx81ab</td>
-</tr>
-<tr>
 <td>A tape/video solution for the ZX81 that may apply to the 2068</td>
 <td><a href="https://ts2068.groups.io/g/main/message/258">1 💬</a></td>
 <td>2021-07-19</td>
 <td>David Anderson</td>
-</tr>
-<tr>
-<td>A pair of videos about the 1500</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7224">1 💬</a></td>
-<td>2024-10-15</td>
-<td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/new-web-sites-and-new-programs-for-the-zx81-1001051/">NEW WEB SITES and NEW PROGRAMS for the ZX81</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-10-28</td>
-<td>zx81ab</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/introduction-7051/">Introduction</a></td>
@@ -2743,16 +2761,16 @@
 <td>Luis Alberto D'Ardis</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/zx-zine-magazine-7586/">Zx Zine Magazine</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7586">4 💬</a></td>
-<td>2025-02-10</td>
-<td>SuperMikeNJ</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/free-zx81-ts-1000-cases-7091/">FREE ZX81 &amp; TS-1000 Cases</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7091">4 💬</a></td>
 <td>2024-10-03</td>
 <td>Code Surfer</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx-zine-magazine-7586/">Zx Zine Magazine</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7586">4 💬</a></td>
+<td>2025-02-10</td>
+<td>SuperMikeNJ</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/grimm-s-iry-trails-with-ts-1500-2767/">Grimm’s iry Trails with TS 1500</a></td>
@@ -2765,6 +2783,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/4458">3 💬</a></td>
 <td>2023-10-20</td>
 <td>JEFFREY L BURRELL</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx81-ts1000-what-s-new-1001094/">ZX81/TS1000,  WHAT'S NEW !</a></td>
+<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
+<td>2006-11-22</td>
+<td>zx81ab</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/looking-for-syntax-zx80-newsletter-volume-3-number-1-dated-j-1003886/">Looking for Syntax ZX80 newsletter volume 3, number 1 dated January 1982</a></td>
@@ -2785,9 +2809,39 @@
 <td>Mr para nada</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/zx81-ts1000-what-s-new-1001094/">ZX81/TS1000,  WHAT'S NEW !</a></td>
-<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
-<td>2006-11-22</td>
+<td><a href="../../threads/t/happy-new-year-zx81-ts1000-1001162/">Happy NEW Year ZX81 / TS1000!</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2006-12-11</td>
+<td>zx81ab</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx81-october-2006-1001026/">ZX81, OCTOBER 2006</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2006-10-02</td>
+<td>zx81ab</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx81-the-news-1001022/">ZX81,  the NEWS</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2006-08-29</td>
+<td>zx81ab</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx81-the-september-2006-news-1001021/">ZX81, the SEPTEMBER 2006 NEWS</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2006-08-10</td>
+<td>zx81ab</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/july-2006-zx81-news-1000985/">JULY 2006.  ZX81 NEWS</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2006-07-10</td>
+<td>zx81ab</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/zx81-news-1000981/">ZX81 NEWS</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2006-06-29</td>
 <td>zx81ab</td>
 </tr>
 <tr>
@@ -2896,42 +2950,6 @@
 <td><a href="../../threads/t/zx81-ts1000-feb-2007-the-news-1001228/">ZX81/TS1000, FEB 2007, THE NEWS</a></td>
 <td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
 <td>2007-02-07</td>
-<td>zx81ab</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/happy-new-year-zx81-ts1000-1001162/">Happy NEW Year ZX81 / TS1000!</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-12-11</td>
-<td>zx81ab</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx81-october-2006-1001026/">ZX81, OCTOBER 2006</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-10-02</td>
-<td>zx81ab</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx81-the-news-1001022/">ZX81,  the NEWS</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-08-29</td>
-<td>zx81ab</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx81-the-september-2006-news-1001021/">ZX81, the SEPTEMBER 2006 NEWS</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-08-10</td>
-<td>zx81ab</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/july-2006-zx81-news-1000985/">JULY 2006.  ZX81 NEWS</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-07-10</td>
-<td>zx81ab</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/zx81-news-1000981/">ZX81 NEWS</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-06-29</td>
 <td>zx81ab</td>
 </tr>
 </tbody>

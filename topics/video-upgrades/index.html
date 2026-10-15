@@ -1320,10 +1320,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#all-threads-143" class="md-nav__link">
+  <a href="#all-threads-148" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All threads (143)
+        All threads (148)
       
     </span>
   </a>
@@ -1349,24 +1349,25 @@
 
 <h1 id="video-upgrades-composite-rgb-hdmi">Video upgrades (composite, RGB, HDMI)</h1>
 <p><em>Video output and upgrades — composite, RGB, S-video, VGA, HDMI mods, monitors, PAL/NTSC issues.</em></p>
-<p><strong>143 threads · 1339 messages · 2002-08-05 → 2026-04-29</strong></p>
-<p>The TS2068's video output has been the group's longest-running engineering frustration, and the diagnosis is the same in both eras: the on-die switching power supply that feeds the SCLD injects pulses into the +5V rail, smearing the composite picture. Vsevolod posted the canonical Yahoo-era fix in 2009 — disconnect the jumper to U3 pin 43 and drive it from a dedicated 7805 — and that same recipe (now usually with an R-78E5 buck regulator drop-in, per David Anderson's blog/YouTube write-up) is exactly what newcomers are still being walked through on groups.io in 2022–2023. The audio hiss is a sibling problem from the same shared-die layout, not the AY chip.</p>
-<p>BRIGHT preservation is the other thread that spans both eras. Yahoo-era posters noted that the US TS2068 throws BRIGHT away on its RGB pads — unlike the Portuguese TC2068, which exposes full RGBI on the edge connector — and that BRIGHT on the TS even mis-affects black (visible in Manic Miner / Jet Set Willy). A 2021 groups.io Zoom-meeting thread between Eduardo Fuentes, Richard Atkinson, and David Anderson nailed down the theory (TS2068's Y signal differs from the Spectrum's, BRIGHT is multiplicative on Spectrum but additive/quirky on TS), and concluded the cleanest path is YUV→RGB conversion rather than tapping the SCLD's lossy RGB outs. That insight produced two concrete builds: the adapted tms-rgb.com YUV→RGB board (originally for TI VDPs, which share YUV out with the SCLD) and David's Pera-Putnik-based YUV→RGB PCB driving a Sega Genesis HDMI converter — both preserve BRIGHT through HDMI.</p>
-<p>The modern era added two paths the Yahoo group never had. Jeff Burrell's FPGA video-upgrade board (2021–22) snoops the expansion connector, mirrors writes to video RAM into FPGA memory, and outputs VGA — and grew into a broader board concept hosting AROS/LROS-compliant boot ROMs and even CP/M-3. In parallel, Alvaro Lopes at the Load ZX Museum reverse-engineered the SCLD onto a Xilinx CPLD as a drop-in replacement (announced 2023), with Claudius cataloguing the three SCLD variants (TS2068 PAL, TS2000, TC2068) and explaining why only the Portuguese parts expose Intensity — work that's foundational for any future clone or repair.</p>
-<p>For analog completeness, the 2009 NTSC Spectrum thread remains the reference for PAL/NTSC mechanics on Timex-Portugal hardware (Paulo Leite documented the TC2068 jumpers and 14.112 MHz crystal swap for 60 Hz), and Luis Antoniosi's 2015 S-video driver amp showed a middle-ground option before the modern era converged on RGB/HDMI. Across two decades the recipe has been remarkably stable: fix the SCLD's power first, then pick a video path — composite, S-video, RGB+HDMI, YUV→RGB+HDMI, or FPGA VGA — that fits the user's tolerance for soldering.</p>
+<p><strong>148 threads · 1378 messages · 2002-08-05 → 2026-10-12</strong></p>
+<p>The TS2068's bad picture is the reason this topic exists. In 2008 Adam Trionfo and Bill Loguidice agreed that every unit's composite output is noisy, and Richard Atkinson pointed at the internal switching power supply. In 2009 Vsevolod (vbtinfo) confirmed the cause: switching pulses on the +5V line reach the SCLD (U3). The fix was to power U3 from its own 7805 regulator, and the write-up went into the Yahoo Files area. In the groups.io era that became David Anderson's "how to fix 2068 video output" blog post and video, which swaps in an R-78E5 switching regulator and adds a 7812. Frederic Freakazoid's 2022 thread worked through the confusing parts: which trace to cut, pin 5 still getting 15V unless the pin is lifted, and a 4.82V rail. The Yahoo era also settled colour calibration. Eduardo Fuentes walked Adam through adjusting the internal colour pots, and explained that the TS2068's BRIGHT attribute also lightens black (unlike the Spectrum), a hardware quirk of the SCLD that makes Manic Miner sprites look boxed in. In 2015 Luis Antoniosi (CoCoDemus) built an S-video driver amp.</p>
+<p>The modern answer is to skip composite. David's RGB adapter feeding a Sega Genesis-style HDMI cable gives a rock-steady picture, as Carl Miles and Adam confirmed in 2021, but it loses the BRIGHT colours because the SCLD's RGB pins carry no intensity signal. Eduardo floated ways to recover BRIGHT (deriving it from the YUV signal, sampling with a CPLD, or a YUV-to-RGB adapter). Richard Atkinson explained how the TS2068's Y signal differs from the Spectrum's. In 2024 Carl finished David's prototype YUV-to-RGB board, based on Pera Putnik's and MSX designs, which keeps BRIGHT but means soldering to the LM1889 inputs. Jeffrey Burrell proposed an FPGA board that mirrors video RAM writes and outputs VGA. Others pointed to ZX-VGA-JOY, ZX-HD, ULAplus, and the ZX-Uno's 2068 configuration, and Claudius suggested TK-Pie. Adam used an FPGA VGA board, later replaced by the PicoVideo, which also has audio out, and found it makes OS-64's 64 columns readable. Claudius set out the SCLD variants. The Portuguese TC2068 exposes RGBI on the edge connector. The TS2068 PAL needs jumpers plus a 14.112MHz crystal for 60Hz, and the US TS2000 SCLD is 60Hz-only with no I line. Paulo Leite had converted a TC2068 to NTSC with two jumpers and a crystal swap. Load ZX Museum's Álvaro Lopes recreated the TC2048/2068 SCLD as a drop-in CPLD replacement.</p>
+<p>NTSC Spectrums were a recurring side question. In the 2009 "NTSC Spectrum" thread, Al Hartman's Sinclair-badged NTSC unit and English Micro Connection's US adverts were debated without resolution. In the 2024 Spectrum 48K repair thread, Carl showed NTSC colours from crystal changes. TS1000/ZX80 video comes up too: composite mods, the ZX8-CCB composite board in Adam's TS1000 that burned out, and VHF channel confusion with a ZX80.</p>
+<p>Several threads only drift here. They include the Spectrum ROM-in-TS2068 thread (one aside on TTL vs analogue RGB monitors), the 64-column and Timex documents thread, the ABQ meeting logs, the TS1000-to-TS1500 conversion, the switchable-ROM and Twister threads, the TS-Pico newcomer thread, the new TimexSinclair ROM alpha (ULAplus testing), and the Christmas chiptunes thread (audio out on the PicoVideo).</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="../../threads/t/video-blurry-was-ts-2068-sound-hissing-problem-1001405/">Video Blurry; was: TS 2068 - Sound/Hissing Problem</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — Yahoo-era root-cause diagnosis (2008–09): Vsevolod traces the noisy composite to switching pulses on +5V from the SCLD's on-die supply and posts the original 7805-on-U3 fix that the group still recommends today.</li>
-<li><a href="../../threads/t/ntsc-spectrum-1002185/">NTSC Spectrum</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — Yahoo-era reference for PAL/NTSC mechanics: Paulo Leite documents the TC2068's jumpers and 14.112 MHz crystal swap for 60 Hz operation, with Portuguese-vs-US SCLD differences.</li>
-<li><a href="../../threads/t/twister-w-rom-1003604/">S-video on TS2068 / Twister w/ ROM</a> (<a href="https://archive.org/details/ts2068messages">archive.org</a>) — Yahoo-era practical S-video driver amp by Luis Antoniosi (2015) — a middle ground between composite and full RGB that the group experimented with before HDMI converters became common.</li>
-<li><a href="../../threads/t/topics-for-next-timex-sinclair-zoom-meeting-end-of-july-242/">Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)</a> (<a href="https://ts2068.groups.io/g/main/message/242">#242 on groups.io</a>) — groups.io 2021 deep-dive between Eduardo Fuentes, Richard Atkinson, and David Anderson on why preserving BRIGHT requires YUV→RGB conversion, with the Spectrum-vs-TS2068 Y-signal math that grounds later builds.</li>
-<li><a href="../../threads/t/potential-full-color-video-solution-386/">Potential full color video solution</a> (<a href="https://ts2068.groups.io/g/main/message/386">#386 on groups.io</a>) — David Anderson surfaces tms-rgb.com (originally a TI VDP YUV→RGB board) as a candidate for the TS2068's SCLD YUV outputs — the first concrete modern path to RGB+BRIGHT.</li>
-<li><a href="../../threads/t/video-upgrade-board-for-ts2068-306/">Video Upgrade Board for TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/306">#306 on groups.io</a>) — Jeff Burrell's FPGA bus-snooping board that mirrors video RAM writes and outputs VGA, eventually broadened to host AROS/LROS ROMs and CP/M-3 — a fundamentally new digital-path option the Yahoo era did not have.</li>
-<li><a href="../../threads/t/regarding-improving-stock-video-1953/">Regarding Improving Stock Video</a> (<a href="https://ts2068.groups.io/g/main/message/1953">#1953 on groups.io</a>) — groups.io 2022 hands-on walkthrough of the R-78E5 + 7812 power-supply mod from David's blog (the same Vsevolod fix repackaged) — answers the practical 'where do I cut and solder' questions.</li>
-<li><a href="../../threads/t/interesting-announcements-from-last-night-s-load-zx-museum-l-4623/">Interesting announcements from last night's Load ZX Museum livestream</a> (<a href="https://ts2068.groups.io/g/main/message/4623">#4623 on groups.io</a>) — Alvaro Lopes' reverse-engineering of the SCLD onto a Xilinx CPLD as a drop-in replacement, with Claudius's authoritative breakdown of TS2068 / TS2000 / TC2068 SCLD pinout differences and which exposes BRIGHT.</li>
-<li><a href="../../threads/t/yuv-to-rgb-conversion-pcb-from-david-5594/">YUV to RGB conversion PCB from David</a> (<a href="https://ts2068.groups.io/g/main/message/5594">#5594 on groups.io</a>) — Working hardware prototype of the Pera-Putnik YUV→RGB circuit feeding a Sega Genesis HDMI adapter — preserves BRIGHT all the way to HDMI, the practical payoff of the 2021 BRIGHT-theory discussion.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1826">Video Blurry; was: TS 2068 - Sound/Hissing Problem</a> (<a href="https://ts2068.groups.io/g/main/message/1826">#1826 on groups.io</a>) — Identifies switching-supply noise on the SCLD's 5V line as the cause, and gives the 7805 fix.</li>
+<li><a href="../../threads/t/a-program-modified-by-willie-1163/">Regarding Improving Stock Video</a> (<a href="https://ts2068.groups.io/g/main/message/1163">#1163 on groups.io</a>) — Hands-on walkthrough of the power-supply/video mod from David's blog, including where to cut traces and the 15V pitfall.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1524">Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)</a> (<a href="https://ts2068.groups.io/g/main/message/1524">#1524 on groups.io</a>) — Eduardo's ideas for recovering BRIGHT on RGB, and Richard Atkinson on how the TS2068's Y signal differs from the Spectrum's.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1498">A sad day...</a> (<a href="https://ts2068.groups.io/g/main/message/1498">#1498 on groups.io</a>) — Carl compares the HDMI converter with composite and notes that BRIGHT is lost over RGB.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/771">YUV to RGB conversion PCB from David...</a> (<a href="https://ts2068.groups.io/g/main/message/771">#771 on groups.io</a>) — A prototype YUV-to-RGB board that preserves BRIGHT through HDMI conversion.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1340">Video Upgrade Board for TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/1340">#1340 on groups.io</a>) — An FPGA VGA board proposal, plus pointers to ZX-VGA-JOY, ZX-HD, ULAplus and the ZX-Uno.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/869">Interesting announcements from last night’s Load ZX Museum livestream</a> (<a href="https://ts2068.groups.io/g/main/message/869">#869 on groups.io</a>) — The CPLD SCLD recreation, and Claudius on RGBI/PAL/NTSC differences between SCLD variants.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/646">My New 2068 Toys/RGB Monitor Adapter Works - Hooray!</a> (<a href="https://ts2068.groups.io/g/main/message/646">#646 on groups.io</a>) — Real-world results of the RGB-to-HDMI adapter compared with composite colour accuracy.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1580">Inspired to Play the 2068</a> (<a href="https://ts2068.groups.io/g/main/message/1580">#1580 on groups.io</a>) — Calibrating the colour pots, and why the TS2068's BRIGHT black differs from the Spectrum's.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1844">NTSC Spectrum</a> (<a href="https://ts2068.groups.io/g/main/message/1844">#1844 on groups.io</a>) — The debate over whether NTSC Spectrums existed in the US, and converting a TC2068 to NTSC with jumpers and a crystal.</li>
 </ul>
-<h2 id="all-threads-143">All threads (143)</h2>
+<h2 id="all-threads-148">All threads (148)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
 <table>
 <thead>
@@ -1433,22 +1434,28 @@
 <td>M. Emrah Oral</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/my-new-2068-toys-rgb-monitor-adapter-works-hooray-530/">My New 2068 Toys/RGB Monitor Adapter Works - Hooray!</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/530">26 💬</a></td>
-<td>2024-05-17</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/switchable-timex-sinclair-2068-rom-modification-1003483/">Switchable Timex Sinclair 2068 ROM modification</a> <a href="../../threads/t/switchable-timex-sinclair-2068-rom-modification-1003483/">↳</a> 📎</td>
 <td><a href="https://archive.org/details/ts2068messages">26 💬</a></td>
 <td>2019-06-23</td>
 <td>Richard Atkinson</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/my-new-2068-toys-rgb-monitor-adapter-works-hooray-530/">My New 2068 Toys/RGB Monitor Adapter Works - Hooray!</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/530">26 💬</a></td>
+<td>2024-05-17</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/video-blurry-was-ts-2068-sound-hissing-problem-1001405/">Video Blurry; was: TS 2068 - Sound/Hissing Problem</a></td>
 <td><a href="https://archive.org/details/ts2068messages">24 💬</a></td>
 <td>2009-09-16</td>
 <td>Richard Atkinson</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/new-timexsinclair-rom-alpha-test-9721/">New TimexSinclair ROM - Alpha test</a> <a href="https://ts2068.groups.io/g/main/message/9757">↳ #9757</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9721">21 💬</a></td>
+<td>2026-08-27</td>
+<td>Charlie Day</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/inspired-to-play-the-2068-1003902/">Inspired to Play the 2068</a> <a href="../../threads/t/inspired-to-play-the-2068-1003902/">↳</a> 📎</td>
@@ -1481,16 +1488,16 @@
 <td>Carl Miles</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/potential-full-color-video-solution-386/">Potential full color video solution</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/386">16 💬</a></td>
-<td>2021-10-27</td>
-<td>David Anderson</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/video-board-update-3253/">Video Board Update</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3253">16 💬</a></td>
 <td>2023-05-16</td>
 <td>JEFFREY L BURRELL</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/potential-full-color-video-solution-386/">Potential full color video solution</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/386">16 💬</a></td>
+<td>2021-10-27</td>
+<td>David Anderson</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/ts-2068-video-problem-1003422/">TS 2068 Video Problem</a></td>
@@ -1523,16 +1530,16 @@
 <td>Φοίβος Ρ. Ντόκος</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/rgb-video-1001705/">RGB Video</a></td>
-<td><a href="https://archive.org/details/ts2068messages">13 💬</a></td>
-<td>2008-02-29</td>
-<td>Adam Trionfo</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/hello-and-s-video-mod-for-ts2068-1004008/">Hello and S-video mod for TS2068</a> 📎</td>
 <td><a href="https://archive.org/details/ts2068messages">13 💬</a></td>
 <td>2018-10-08</td>
 <td>rowokii</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/rgb-video-1001705/">RGB Video</a></td>
+<td><a href="https://archive.org/details/ts2068messages">13 💬</a></td>
+<td>2008-02-29</td>
+<td>Adam Trionfo</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/terminator-1000-batery-powered-timex-1000-6703/">Terminator 1000 - batery powered Timex 1000</a> 📎</td>
@@ -1551,6 +1558,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/4956">12 💬</a></td>
 <td>2023-11-22</td>
 <td>Carl Miles</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/ts1500-refirb-9883/">TS1500 refirb</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9883">11 💬</a></td>
+<td>2026-09-29</td>
+<td>Joe VandeZande</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/rgb-adapter-for-t-s-2068-1003205/">RGB Adapter for T/S 2068</a> 📎</td>
@@ -1769,6 +1782,12 @@
 <td>David Anderson</td>
 </tr>
 <tr>
+<td>⭐ Old TS1000 and ZX81 digital back porch generator</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9942">1 💬</a></td>
+<td>2026-10-09</td>
+<td>RichJ</td>
+</tr>
+<tr>
 <td>⭐ Z88DK Compiler Switches For Display Modes</td>
 <td><a href="https://ts2068.groups.io/g/main/message/3729">1 💬</a></td>
 <td>2023-06-05</td>
@@ -1811,22 +1830,28 @@
 <td>Floppy Days Podcast - Ra</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/ts-2068-cga-monitor-no-bright-1001809/">TS 2068 --&gt; CGA monitor. No BRIGHT ?</a></td>
-<td><a href="https://archive.org/details/ts2068messages">10 💬</a></td>
-<td>2008-04-18</td>
-<td>M. Emrah Oral</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/arrived-timex-sinclair-2068-with-an-issue-7114/">Arrived: Timex Sinclair 2068 - with an issue</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/7114">10 💬</a></td>
 <td>2024-10-05</td>
 <td>Thomas Hynes</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/ts-2068-cga-monitor-no-bright-1001809/">TS 2068 --&gt; CGA monitor. No BRIGHT ?</a></td>
+<td><a href="https://archive.org/details/ts2068messages">10 💬</a></td>
+<td>2008-04-18</td>
+<td>M. Emrah Oral</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/2068-video-problem-1003623/">2068 video problem</a> 📎</td>
 <td><a href="https://archive.org/details/ts2068messages">9 💬</a></td>
 <td>2015-04-27</td>
 <td>Bob Aviles</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/this-is-just-turning-into-a-comedy-of-errors-7153/">This is just turning into a comedy of errors</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7153">8 💬</a></td>
+<td>2024-10-07</td>
+<td>Thomas Hynes</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/ts2068-video-quality-1000717/">TS2068 video quality</a></td>
@@ -1857,12 +1882,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/705">8 💬</a></td>
 <td>2022-02-08</td>
 <td>David Anderson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/this-is-just-turning-into-a-comedy-of-errors-7153/">This is just turning into a comedy of errors</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7153">8 💬</a></td>
-<td>2024-10-07</td>
-<td>Thomas Hynes</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/testing-my-new-tspico-and-vga-video-cards-6687/">Testing my new TSPico and VGA video cards</a></td>
@@ -1931,6 +1950,18 @@
 <td>Jonathan Toy</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/ts2068-video-9946/">TS2068 Video</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/9946">5 💬</a></td>
+<td>2026-10-10</td>
+<td>David Green</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/vga-slot-in-timex-1001004/">VGA slot in Timex?</a></td>
+<td><a href="https://archive.org/details/ts2068messages">5 💬</a></td>
+<td>2006-07-29</td>
+<td>Jarek Adamski</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/presentation-and-other-stuff-1000549/">presentation and other stuff</a> <a href="../../threads/t/presentation-and-other-stuff-1000549/">↳</a></td>
 <td><a href="https://archive.org/details/ts2068messages">5 💬</a></td>
 <td>2004-12-06</td>
@@ -1953,12 +1984,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/8689">5 💬</a></td>
 <td>2025-10-30</td>
 <td>Adam Trionfo</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/vga-slot-in-timex-1001004/">VGA slot in Timex?</a></td>
-<td><a href="https://archive.org/details/ts2068messages">5 💬</a></td>
-<td>2006-07-29</td>
-<td>Jarek Adamski</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/terribly-fuzzy-and-black-and-white-video-1000893/">terribly fuzzy and black and white video..</a></td>
@@ -2021,6 +2046,12 @@
 <td>qwertyfan2000</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/hi-res-on-t-s-1500-3558/">Hi-Res on T/S 1500</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/3558">3 💬</a></td>
+<td>2023-05-19</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/hi-res-program-follow-up-9118/">Hi-res program follow-up</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9118">3 💬</a></td>
 <td>2026-03-25</td>
@@ -2057,10 +2088,10 @@
 <td>Adam Trionfo</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/hi-res-on-t-s-1500-3558/">Hi-Res on T/S 1500</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/3558">3 💬</a></td>
-<td>2023-05-19</td>
-<td>Adam Trionfo</td>
+<td><a href="../../threads/t/hello-and-s-video-mod-for-the-ts2068-1004006/">Hello and S-video mod for the TS2068</a></td>
+<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
+<td>2018-09-17</td>
+<td>Rob Kim</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/sound-via-tv-output-for-2068-1003921/">Sound Via TV Output for 2068?</a></td>
@@ -2121,12 +2152,6 @@
 <td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
 <td>2007-02-24</td>
 <td>John Von Draugr</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/hello-and-s-video-mod-for-the-ts2068-1004006/">Hello and S-video mod for the TS2068</a></td>
-<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
-<td>2018-09-17</td>
-<td>Rob Kim</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/bugg-er-ed-code-for-80x24-display-driver-needs-fixing-1000931/">bugg(er)ed code for 80x24 display driver needs fixing</a></td>
@@ -2211,6 +2236,12 @@
 <td><a href="https://ts2068.groups.io/g/main/message/9120">3 💬</a></td>
 <td>2026-03-24</td>
 <td>Gus Lahoski</td>
+</tr>
+<tr>
+<td>TS2068 Pico video</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9959">1 💬</a></td>
+<td>2026-10-12</td>
+<td>RichJ</td>
 </tr>
 <tr>
 <td>spectrum ROM</td>
