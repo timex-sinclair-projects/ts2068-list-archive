@@ -26,8 +26,12 @@ This effort is discussed mostly in the monthly Zoom meetings, so the mailing lis
 
 ## In the meetings
 
-Discussed in 25 meeting recaps:
+Discussed in 29 meeting recaps:
 
+- [September 7, 2026 — TSU Meeting MONDAY](../meetings/2026-09-07-tsu-meeting-monday.md)
+- [August 23, 2026 — TSU Meeting SUNDAY](../meetings/2026-08-23-tsu-meeting-sunday.md)
+- [August 3, 2026 — TSU Meeting MONDAY](../meetings/2026-08-03-tsu-meeting-monday.md)
+- [June 21, 2026 — TSU Meeting SUNDAY](../meetings/2026-06-21-tsu-meeting-sunday.md)
 - [April 26, 2026 — TSU Meeting SUNDAY](../meetings/2026-04-26-tsu-meeting-sunday.md)
 - [April 6, 2026 — TSU Meeting MONDAY](../meetings/2026-04-06-tsu-meeting-monday.md)
 - [March 2, 2026 — TSU Meeting MONDAY](../meetings/2026-03-02-tsu-meeting-monday.md)
@@ -49,10 +53,7 @@ Discussed in 25 meeting recaps:
 - [July 1, 2024 — TSU Meeting MONDAY](../meetings/2024-07-01-tsu-meeting-monday.md)
 - [June 23, 2024 — TSU Meeting SUNDAY](../meetings/2024-06-23-tsu-meeting-sunday.md)
 - [March 17, 2024 — TSU Meeting SUNDAY](../meetings/2024-03-17-tsu-meeting-sunday.md)
-- [February 5, 2024 — TSU Meeting MONDAY](../meetings/2024-02-05-tsu-meeting-monday.md)
-- [January 21, 2024 — TSU Meeting Sunday](../meetings/2024-01-21-tsu-meeting-sunday.md)
-- [November 19, 2023 — TSU Meeting SUNDAY](../meetings/2023-11-19-tsu-meeting-sunday.md)
-- [May 1, 2023 — TSU Meeting MONDAY](../meetings/2023-05-01-tsu-meeting-monday.md)
+- …and 4 more
 
 ---
 

@@ -26,8 +26,15 @@ The TS-Pico is the community's go-to modern storage interface for the TS2068: a 
 
 ## In the meetings
 
-Discussed in 54 meeting recaps:
+Discussed in 61 meeting recaps:
 
+- [October 5, 2026 — TSU Meeting MONDAY](../meetings/2026-10-05-tsu-meeting-monday.md)
+- [September 20, 2026 — TSU Meeting SUNDAY](../meetings/2026-09-20-tsu-meeting-sunday.md)
+- [September 7, 2026 — TSU Meeting MONDAY](../meetings/2026-09-07-tsu-meeting-monday.md)
+- [August 23, 2026 — TSU Meeting SUNDAY](../meetings/2026-08-23-tsu-meeting-sunday.md)
+- [August 3, 2026 — TSU Meeting MONDAY](../meetings/2026-08-03-tsu-meeting-monday.md)
+- [July 19, 2026 — TSU Meeting SUNDAY](../meetings/2026-07-19-tsu-meeting-sunday.md)
+- [June 21, 2026 — TSU Meeting SUNDAY](../meetings/2026-06-21-tsu-meeting-sunday.md)
 - [June 1, 2026 — TSU Meeting MONDAY](../meetings/2026-06-01-tsu-meeting-monday.md)
 - [May 17, 2026 — TSU Meeting SUNDAY](../meetings/2026-05-17-tsu-meeting-sunday.md)
 - [May 4, 2026 — TSU Meeting MONDAY](../meetings/2026-05-04-tsu-meeting-monday.md)
@@ -46,14 +53,7 @@ Discussed in 54 meeting recaps:
 - [July 7, 2025 — TSU Meeting MONDAY](../meetings/2025-07-07-tsu-meeting-monday.md)
 - [June 22, 2025 — TSU Meeting SUNDAY](../meetings/2025-06-22-tsu-meeting-sunday.md)
 - [May 18, 2025 — TSU Meeting SUNDAY](../meetings/2025-05-18-tsu-meeting-sunday.md)
-- [May 5, 2025 — TSU Meeting MONDAY](../meetings/2025-05-05-tsu-meeting-monday.md)
-- [April 13, 2025 — TSU Meeting SUNDAY](../meetings/2025-04-13-tsu-meeting-sunday.md)
-- [March 16, 2025 — TSU Meeting SUNDAY](../meetings/2025-03-16-tsu-meeting-sunday.md)
-- [March 3, 2025 — TSU Meeting MONDAY](../meetings/2025-03-03-tsu-meeting-monday.md)
-- [February 3, 2025 — TSU Meeting MONDAY](../meetings/2025-02-03-tsu-meeting-monday.md)
-- [January 19, 2025 — TSU Meeting SUNDAY](../meetings/2025-01-19-tsu-meeting-sunday.md)
-- [January 6, 2025 — TSU Meeting MONDAY](../meetings/2025-01-06-tsu-meeting-monday.md)
-- …and 29 more
+- …and 36 more
 
 ---
 

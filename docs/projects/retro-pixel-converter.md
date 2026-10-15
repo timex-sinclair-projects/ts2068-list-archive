@@ -10,4 +10,7 @@
 
 ## In the meetings
 
-_Not yet flagged in a meeting recap — the [meeting recaps](../meetings/index.md) are searchable for mentions._
+Discussed in 2 meeting recaps:
+
+- [August 23, 2026 — TSU Meeting SUNDAY](../meetings/2026-08-23-tsu-meeting-sunday.md)
+- [July 19, 2026 — TSU Meeting SUNDAY](../meetings/2026-07-19-tsu-meeting-sunday.md)

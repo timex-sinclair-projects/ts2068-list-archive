@@ -23,8 +23,10 @@ ZX-Wespi (and the smaller ZX-Wespi-Nano) replaces the aging RF modulator on Sinc
 
 ## In the meetings
 
-Discussed in 21 meeting recaps:
+Discussed in 23 meeting recaps:
 
+- [September 20, 2026 — TSU Meeting SUNDAY](../meetings/2026-09-20-tsu-meeting-sunday.md)
+- [August 3, 2026 — TSU Meeting MONDAY](../meetings/2026-08-03-tsu-meeting-monday.md)
 - [May 4, 2026 — TSU Meeting MONDAY](../meetings/2026-05-04-tsu-meeting-monday.md)
 - [February 2, 2026 — TSU Meeting MONDAY](../meetings/2026-02-02-tsu-meeting-monday.md)
 - [November 16, 2025 — TSU Meeting SUNDAY](../meetings/2025-11-16-tsu-meeting-sunday.md)

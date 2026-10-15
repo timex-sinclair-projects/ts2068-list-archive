@@ -19,8 +19,9 @@ When Bill Miller's large Timex/Sinclair collection became available, the group o
 
 ## In the meetings
 
-Discussed in 14 meeting recaps:
+Discussed in 15 meeting recaps:
 
+- [June 21, 2026 — TSU Meeting SUNDAY](../meetings/2026-06-21-tsu-meeting-sunday.md)
 - [June 1, 2026 — TSU Meeting MONDAY](../meetings/2026-06-01-tsu-meeting-monday.md)
 - [March 15, 2026 — TSU Meeting SUNDAY](../meetings/2026-03-15-tsu-meeting-sunday.md)
 - [February 22, 2026 — TSU Meeting SUNDAY](../meetings/2026-02-22-tsu-meeting-sunday.md)

@@ -27,8 +27,11 @@ The TS1510 was Timex's cartridge interface for the ZX81-class machines, and orig
 
 ## In the meetings
 
-Discussed in 28 meeting recaps:
+Discussed in 31 meeting recaps:
 
+- [September 20, 2026 — TSU Meeting SUNDAY](../meetings/2026-09-20-tsu-meeting-sunday.md)
+- [August 23, 2026 — TSU Meeting SUNDAY](../meetings/2026-08-23-tsu-meeting-sunday.md)
+- [June 21, 2026 — TSU Meeting SUNDAY](../meetings/2026-06-21-tsu-meeting-sunday.md)
 - [November 16, 2025 — TSU Meeting SUNDAY](../meetings/2025-11-16-tsu-meeting-sunday.md)
 - [November 3, 2025 — TSU Meeting MONDAY](../meetings/2025-11-03-tsu-meeting-monday.md)
 - [October 19, 2025 — TSU Meeting SUNDAY](../meetings/2025-10-19-tsu-meeting-sunday.md)
@@ -51,10 +54,7 @@ Discussed in 28 meeting recaps:
 - [April 21, 2024 — TSU Meeting SUNDAY](../meetings/2024-04-21-tsu-meeting-sunday.md)
 - [April 1, 2024 — TSU Meeting MONDAY](../meetings/2024-04-01-tsu-meeting-monday.md)
 - [March 17, 2024 — TSU Meeting SUNDAY](../meetings/2024-03-17-tsu-meeting-sunday.md)
-- [March 4, 2024 — TSU Meeting MONDAY](../meetings/2024-03-04-tsu-meeting-monday.md)
-- [February 18, 2024 — TSU Meeting SUNDAY](../meetings/2024-02-18-tsu-meeting-sunday.md)
-- [April 4, 2022 — Timex Sinclair User Group Meeting](../meetings/2022-04-04-timex-sinclair-user-group-meeting.md)
-- …and 3 more
+- …and 6 more
 
 ---
 
