@@ -190,3 +190,8 @@ On Jan 3, 2008 6:55 AM, Mark Scheck <[email]> wrote:
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Other retro computers](../../topics/other-retro.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Other retro computers](../../topics/other-retro.md)

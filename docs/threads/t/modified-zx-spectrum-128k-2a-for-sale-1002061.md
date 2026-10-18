@@ -22,3 +22,8 @@ http://cgi.ebay.com/ws/eBayISAPI.dll?ViewItem&item=230315465877
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)

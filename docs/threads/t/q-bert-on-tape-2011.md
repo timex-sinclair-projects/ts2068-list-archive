@@ -78,3 +78,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #2044](https://ts2068.groups.io/g/main/message/2044)) · [Games](../../topics/games.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #2240](https://ts2068.groups.io/g/main/message/2240))
+
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #2044](https://ts2068.groups.io/g/main/message/2044)) · [Games](../../topics/games.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #2240](https://ts2068.groups.io/g/main/message/2240))

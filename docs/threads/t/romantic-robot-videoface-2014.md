@@ -18,3 +18,8 @@
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

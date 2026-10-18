@@ -17,3 +17,8 @@
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

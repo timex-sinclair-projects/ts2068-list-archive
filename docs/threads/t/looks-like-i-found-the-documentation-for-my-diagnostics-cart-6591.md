@@ -33,3 +33,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Repair & restoration](../../topics/repair.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Repair & restoration](../../topics/repair.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -58,3 +58,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #9650](https://ts2068.groups.io/g/main/message/9650)) · [Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #9638](https://ts2068.groups.io/g/main/message/9638))
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #9650](https://ts2068.groups.io/g/main/message/9650)) · [Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md) ([↳ #9638](https://ts2068.groups.io/g/main/message/9638))

@@ -23,3 +23,8 @@
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md) ([↳ #8559](https://ts2068.groups.io/g/main/message/8559))
+
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md) ([↳ #8559](https://ts2068.groups.io/g/main/message/8559))

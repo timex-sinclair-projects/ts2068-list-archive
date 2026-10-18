@@ -40,3 +40,8 @@ http://www.sintech-shop.de/home/spectrum-products.htm
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md)

@@ -48,3 +48,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2919](https://ts2068.groups.io/g/main/message/2919)) · [Repair & restoration](../../topics/repair.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2919](https://ts2068.groups.io/g/main/message/2919)) · [Repair & restoration](../../topics/repair.md)

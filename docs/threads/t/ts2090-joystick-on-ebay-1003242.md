@@ -122,3 +122,8 @@ Boxed...sweet! ...1510 cart player ...hmmm....how rare is the ULA chip for the 2
 ## Indexed under
 
 [Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)
