@@ -1,6 +1,6 @@
 # Thread Index
 
-Every conversation across both eras of the list — **2,427 threads / 13,788 messages**. Use the search box (top right) to check whether a subject has come up before. Browse by year below.
+Every conversation across both eras of the list — **2,432 threads / 13,809 messages**. Use the search box (top right) to check whether a subject has come up before. Browse by year below.
 
 ## groups.io era (2020 → present)
 
@@ -8,7 +8,7 @@ Links open the original message on [ts2068.groups.io](https://ts2068.groups.io/g
 
 | Year | Threads |
 |------|---------|
-| [2026](2026.md) | 185 |
+| [2026](2026.md) | 190 |
 | [2025](2025.md) | 290 |
 | [2024](2024.md) | 317 |
 | [2023](2023.md) | 384 |

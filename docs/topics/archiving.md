@@ -60,10 +60,10 @@ Book and paper preservation ran alongside the tapes: David's archive.org uploads
 | ⭐ [missing carts recreated](../threads/t/missing-carts-recreated-1002987.md) | [11 💬](https://archive.org/details/ts2068messages) | 2011-08-15 | cheveron |
 | ⭐ [Where to download TS2068 programs?](../threads/t/where-to-download-ts2068-programs-1003822.md) | [10 💬](https://archive.org/details/ts2068messages) | 2015-12-23 | eebuckeye |
 | ⭐ [ZX Appeal newsletters - scanned](../threads/t/zx-appeal-newsletters-scanned-1002531.md) | [9 💬](https://archive.org/details/ts2068messages) | 2010-03-03 | zxbruno |
+| ⭐ [Type-In Program Suggestions (Master List?)](../threads/t/type-in-program-suggestions-master-list-185.md) | [8 💬](https://ts2068.groups.io/g/main/message/185) | 2021-07-02 | Adam Trionfo |
 | ⭐ [Ottawa-Hull usergroup newsletter indexed](../threads/t/ottawa-hull-usergroup-newsletter-indexed-135.md) | [8 💬](https://ts2068.groups.io/g/main/message/135) | 2021-07-01 | David Anderson |
 | ⭐ [Do T/S 2068-Exclusive Type-In Games Exist? ;was: "Sorting TimexSinclair.com Prog](../threads/t/do-t-s-2068-exclusive-type-in-games-exist-was-sorting-timexs-7072.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/7072) | 2024-09-27 | Adam Trionfo |
 | ⭐ [50 Timex programs uploaded to groups.yahoo.com/group/ts2068/files/Software/](../threads/t/50-timex-programs-uploaded-to-groups-yahoo-com-group-ts2068--1000799.md) | [8 💬](https://archive.org/details/ts2068messages) | 2005-12-11 | Andrew Owen |
-| ⭐ [Type-In Program Suggestions (Master List?)](../threads/t/type-in-program-suggestions-master-list-185.md) | [8 💬](https://ts2068.groups.io/g/main/message/185) | 2021-07-02 | Adam Trionfo |
 | ⭐ [High resolution scans of SYNC available](../threads/t/high-resolution-scans-of-sync-available-8858.md) | [7 💬](https://ts2068.groups.io/g/main/message/8858) | 2025-12-29 | David Anderson |
 | ⭐ [Timex literature and software preservation project?](../threads/t/timex-literature-and-software-preservation-project-1001353.md) | [7 💬](https://archive.org/details/ts2068messages) | 2007-08-31 | zxbruno |
 | ⭐ [New software archive location](../threads/t/new-software-archive-location-3590.md) | [7 💬](https://ts2068.groups.io/g/main/message/3590) | 2023-06-04 | David Anderson |
@@ -157,6 +157,7 @@ Book and paper preservation ran alongside the tapes: David's archive.org uploads
 | [TS-2068 /1000 Files (PDF's) of Hardware](../threads/t/ts-2068-1000-files-pdf-s-of-hardware-1001651.md) | [3 💬](https://archive.org/details/ts2068messages) | 2009-03-31 | Neil |
 | [Scanning Timex Books](../threads/t/scanning-timex-books-1001720.md) | [3 💬](https://archive.org/details/ts2068messages) | 2008-03-05 | Adam Trionfo |
 | [Using CDs for the TS computers.](../threads/t/using-cds-for-the-ts-computers-7908.md) | [3 💬](https://ts2068.groups.io/g/main/message/7908) | 2025-04-01 | Christian Mann |
+| [TS 1000 related video playlist on YouTube](../threads/t/ts-1000-related-video-playlist-on-youtube-3295.md) | [2 💬](https://ts2068.groups.io/g/main/message/3295) | 2023-05-22 | David Anderson |
 | ["Mathematically-Minded" Tape?](../threads/t/mathematically-minded-tape-3378.md) | [2 💬](https://ts2068.groups.io/g/main/message/3378) | 2023-05-03 | Adam Trionfo |
 | [Added new scanned magazines to Archive.org](../threads/t/added-new-scanned-magazines-to-archive-org-1003847.md) | [2 💬](https://archive.org/details/ts2068messages) | 2016-02-28 | david |
 | [Metagraphics and Timeblasters](../threads/t/metagraphics-and-timeblasters-3142.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/3142) | 2023-04-16 | David Anderson |
@@ -173,7 +174,7 @@ Book and paper preservation ran alongside the tapes: David's archive.org uploads
 | [Scanning Timex Books‏](../threads/t/scanning-timex-books-1001749.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-03-07 | Adam Trionfo |
 | [I found this old TS2068 tape...](../threads/t/i-found-this-old-ts2068-tape-1001335.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-08-07 | zxbruno |
 | [New books uploaded to archive.org](../threads/t/new-books-uploaded-to-archive-org-3641.md) | [2 💬](https://ts2068.groups.io/g/main/message/3641) | 2023-05-27 | David Anderson |
-| [TS 1000 related video playlist on YouTube](../threads/t/ts-1000-related-video-playlist-on-youtube-3295.md) | [2 💬](https://ts2068.groups.io/g/main/message/3295) | 2023-05-22 | David Anderson |
+| QZX Magazine | [1 💬](https://ts2068.groups.io/g/main/message/3604) | 2023-05-22 | Paul Anderson |
 | [Byte Power Tape Magazine (Fall 1987)](../threads/t/byte-power-tape-magazine-fall-1987-3440.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3440) | 2023-05-08 | Adam Trionfo |
 | convert p /tzx file to wav zx81 | [1 💬](https://ts2068.groups.io/g/main/message/3272) | 2023-04-23 | larry lorenson |
 | Calliope Software/Dan Tandberg Copyrighted Material | [1 💬](https://ts2068.groups.io/g/main/message/3161) | 2023-04-18 | Adam Trionfo |
@@ -193,7 +194,6 @@ Book and paper preservation ran alongside the tapes: David's archive.org uploads
 | ["Tantalizing Games" Book Cover Scans Uploaded](../threads/t/tantalizing-games-book-cover-scans-uploaded-1001696.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-02-22 | Adam Trionfo |
 | Andertone email list | [1 💬](https://ts2068.groups.io/g/main/message/3730) | 2023-06-06 | David Anderson |
 | [Data Expansion Forth Worth Newsletter, vol. 3, no. 9 (Audio Comments)](../threads/t/data-expansion-forth-worth-newsletter-vol-3-no-9-audio-comme-3653.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3653) | 2023-05-27 | Adam Trionfo |
-| QZX Magazine | [1 💬](https://ts2068.groups.io/g/main/message/3604) | 2023-05-22 | Paul Anderson |
 | [From a parallel universe](../threads/t/from-a-parallel-universe-2054.md) | [6 💬](https://ts2068.groups.io/g/main/message/2054) | 2022-10-02 | David Anderson |
 | [New files uploaded](../threads/t/new-files-uploaded-1002245.md) | [5 💬](https://archive.org/details/ts2068messages) | 2009-04-20 | hernyman2001 |
 | [www.timexsinclair.org: Time for a site upgrade?](../threads/t/www-timexsinclair-org-time-for-a-site-upgrade-1001336.md) | [3 💬](https://archive.org/details/ts2068messages) | 2007-08-07 | Louis Florit |

@@ -140,6 +140,7 @@ Several threads only drifted in, as cases of testing software in emulators: the 
 | [New TS2068 emulator in the browser!](../threads/t/new-ts2068-emulator-in-the-browser-9826.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/9826) | 2026-10-06 | Josef Jelinek |
 | [Loading programs into Fuse and Eightyone](../threads/t/loading-programs-into-fuse-and-eightyone-3337.md) | [5 💬](https://ts2068.groups.io/g/main/message/3337) | 2023-04-30 | larry lorenson |
 | [TS2068 Keyboard](../threads/t/ts2068-keyboard-7306.md) | [5 💬](https://ts2068.groups.io/g/main/message/7306) | 2024-11-15 | larry lorenson |
+| [Timex Computer 2068 Spectrum emulator](../threads/t/timex-computer-2068-spectrum-emulator-1001181.md) | [4 💬](https://archive.org/details/ts2068messages) | 2007-01-19 | Richard Atkinson |
 | [Interesting stuff on ftp.nvg.ntnu.no](../threads/t/interesting-stuff-on-ftp-nvg-ntnu-no-3554.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/3554) | 2023-05-18 | David Anderson |
 | [TS2068 ZX Emulator Cartridge](../threads/t/ts2068-zx-emulator-cartridge-1003756.md) | [4 💬](https://archive.org/details/ts2068messages) | 2015-09-27 | Rich M |
 | [dsk files](../threads/t/dsk-files-1000771.md) | [4 💬](https://archive.org/details/ts2068messages) | 2005-09-13 | mataron_a_kevin |
@@ -147,7 +148,6 @@ Several threads only drifted in, as cases of testing software in emulators: the 
 | [Emulator keyboard](../threads/t/emulator-keyboard-2209.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/2209) | 2022-10-25 | Ryan Gray |
 | [Notorious RPG](../threads/t/notorious-rpg-4920.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/4920) | 2023-11-20 | David Anderson |
 | [Best TS 2068 Emulator](../threads/t/best-ts-2068-emulator-1001383.md) | [4 💬](https://archive.org/details/ts2068messages) | 2007-12-07 | Adam Trionfo |
-| [Timex Computer 2068 Spectrum emulator](../threads/t/timex-computer-2068-spectrum-emulator-1001181.md) | [4 💬](https://archive.org/details/ts2068messages) | 2007-01-19 | Richard Atkinson |
 | [Keyword reference card v2](../threads/t/keyword-reference-card-v2-3504.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/3504) | 2023-05-22 | David Anderson |
 | [EMULATORS for ZX81 and TIMEX 1000/1500](../threads/t/emulators-for-zx81-and-timex-1000-1500-1000793.md) | [3 💬](https://archive.org/details/ts2068messages) | 2005-11-16 | zx81ab |
 | [Lots](../threads/t/lots-6860.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/6860) | 2024-08-09 | RichJ |

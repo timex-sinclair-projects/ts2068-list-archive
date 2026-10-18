@@ -60,9 +60,9 @@ From 2023 the 2050 itself became a project. Carl Miles showed a rare unit with a
 | [Spectrum Terminal](../threads/t/spectrum-terminal-5647.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/5647) | 2024-01-17 | Adam Trionfo |
 | [rtty](../threads/t/rtty-1003158.md) | [7 💬](https://archive.org/details/ts2068messages) | 2012-01-11 | Billiam |
 | [Westridge 2050 Modems](../threads/t/westridge-2050-modems-5823.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/5823) | 2024-02-26 | Paulo Leite |
+| [TS 2068 RS-232 output from joystick port details](../threads/t/ts-2068-rs-232-output-from-joystick-port-details-5677.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/5677) | 2024-01-17 | qwertyfan2000 |
 | [Using the TS2068 as a terminal to telehack... (through ts-pico?)](../threads/t/using-the-ts2068-as-a-terminal-to-telehack-through-ts-pico-8999.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/8999) | 2026-01-26 | David Anderson |
 | ["Z-Term 64" Terminal Program](../threads/t/z-term-64-terminal-program-5902.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/5902) | 2024-02-06 | Adam Trionfo |
-| [TS 2068 RS-232 output from joystick port details](../threads/t/ts-2068-rs-232-output-from-joystick-port-details-5677.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/5677) | 2024-01-17 | qwertyfan2000 |
 | [Byte-Back BB-1 or BB-68](../threads/t/byte-back-bb-1-or-bb-68-1003888.md) | [5 💬](https://archive.org/details/ts2068messages) | 2016-11-17 | Dan Schenk |
 | [RS232/wifi](../threads/t/rs232-wifi-573.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/573) | 2021-12-21 | David Anderson |
 | [Timex Sinclair and the internet](../threads/t/timex-sinclair-and-the-internet-1002021.md) | [4 💬](https://archive.org/details/ts2068messages) | 2008-12-13 | rockbobster2mars |

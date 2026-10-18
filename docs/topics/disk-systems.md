@@ -50,9 +50,9 @@ Several threads in this cluster only drifted into disk talk: Yahoo file-upload n
 | ⭐ [JLO Disk System](../threads/t/jlo-disk-system-1003379.md) 📎 | [15 💬](https://archive.org/details/ts2068messages) | 2012-11-22 | fuentesea |
 | ⭐ [JLO Disk Interface](../threads/t/jlo-disk-interface-384.md) 📎 | [14 💬](https://ts2068.groups.io/g/main/message/384) | 2022-01-28 | Willie Jones |
 | ⭐ [Does anyone have the ROM for Larken LKDOS?](../threads/t/does-anyone-have-the-rom-for-larken-lkdos-9848.md) 📎 | [11 💬](https://ts2068.groups.io/g/main/message/9848) | 2026-09-16 | Tim H |
+| ⭐ [512kB cartridge](../threads/t/512kb-cartridge-1001060.md) | [10 💬](https://archive.org/details/ts2068messages) | 2006-12-13 | Jarek Adamski |
 | ⭐ [FDD Zebra Technical manual](../threads/t/fdd-zebra-technical-manual-1003271.md) | [10 💬](https://archive.org/details/ts2068messages) | 2012-07-15 | pxx1_2000_32724 |
 | ⭐ [TS2068 disk drive systems](../threads/t/ts2068-disk-drive-systems-1001489.md) | [10 💬](https://archive.org/details/ts2068messages) | 2008-01-08 | Timex |
-| ⭐ [512kB cartridge](../threads/t/512kb-cartridge-1001060.md) | [10 💬](https://archive.org/details/ts2068messages) | 2006-12-13 | Jarek Adamski |
 | ⭐ [TCC cartridge and DivIDE 57c](../threads/t/tcc-cartridge-and-divide-57c-6925.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6925) | 2024-08-14 | RichJ |
 | ⭐ [Oliger board](../threads/t/oliger-board-1002815.md) | [7 💬](https://archive.org/details/ts2068messages) | 2011-07-28 | sssteve5 |
 | ⭐ [Larken Disk Interface Software](../threads/t/larken-disk-interface-software-1000764.md) | [6 💬](https://archive.org/details/ts2068messages) | 2005-11-13 | Paulo Leite |
@@ -171,6 +171,6 @@ Several threads in this cluster only drifted into disk talk: Yahoo file-upload n
 | [Larken Disk drive on Ebay](../threads/t/larken-disk-drive-on-ebay-1000121.md) | [3 💬](https://archive.org/details/ts2068messages) | 2002-11-01 | doidy34 |
 | [HOLY FRIPX](../threads/t/holy-fripx-7048.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7048) | 2024-09-21 | Paul Holmgren |
 | [Special Thanks to Jack Boatwright for the A&J Micro Drive Manual](../threads/t/special-thanks-to-jack-boatwright-for-the-a-j-micro-drive-ma-1633.md) | [2 💬](https://ts2068.groups.io/g/main/message/1633) | 2022-06-16 | Willie Jones |
+| LarKen Manual | [1 💬](https://ts2068.groups.io/g/main/message/3605) | 2023-05-22 | Paul Anderson |
 | JLO disk system | [1 💬](https://ts2068.groups.io/g/main/message/7046) | 2024-09-19 | RichJ |
 | [TS2068 disk drive systems‏](../threads/t/ts2068-disk-drive-systems-1001504.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-01-08 | Adam Trionfo |
-| LarKen Manual | [1 💬](https://ts2068.groups.io/g/main/message/3605) | 2023-05-22 | Paul Anderson |

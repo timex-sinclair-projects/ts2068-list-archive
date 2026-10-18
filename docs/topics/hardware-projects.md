@@ -154,8 +154,8 @@ Several threads only drifted here: the Timeblasters disassembly (whose stray mes
 | ⭐ Timex 2000 Prototype Reproduction Video: Part 1 | [1 💬](https://ts2068.groups.io/g/main/message/6893) | 2024-08-04 | Adam Trionfo |
 | ⭐ ZXIO V2 Experimenters Kit | [1 💬](https://ts2068.groups.io/g/main/message/6692) | 2024-06-25 | David Anderson |
 | ⭐ New batch of RESDESIGNED TS1510 CLONE External Eprom | [1 💬](https://ts2068.groups.io/g/main/message/9074) | 2026-03-12 | larry lorenson |
-| ⭐ [PicoCartridge2068](../threads/t/picocartridge2068-9659.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/9659) | 2026-08-13 | Jon |
 | ⭐ ZX81 replica PCBs | [1 💬](https://ts2068.groups.io/g/main/message/7837) | 2025-03-17 | Tim H |
+| ⭐ [PicoCartridge2068](../threads/t/picocartridge2068-9659.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/9659) | 2026-08-13 | Jon |
 | ⭐ ZX81/TIMEX-SINCLAIR 1000 Custom Mechanical Keyboard Prototype - Part 3 | [1 💬](https://ts2068.groups.io/g/main/message/3956) | 2023-07-03 | Adam Trionfo |
 | ⭐ [Update ZX81NU systems](../threads/t/update-zx81nu-systems-7538.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7538) | 2025-01-18 | RichJ |
 | [cartridge cases for the TS2068](../threads/t/cartridge-cases-for-the-ts2068-4144.md) 📎 | [26 💬](https://ts2068.groups.io/g/main/message/4144) | 2023-08-25 | David Anderson |
@@ -178,10 +178,10 @@ Several threads only drifted here: the Timeblasters disassembly (whose stray mes
 | [TS Online User Group Meeting Monday March 31⚠️](../threads/t/ts-online-user-group-meeting-monday-march-31-7856.md) [↳ #7871](https://ts2068.groups.io/g/main/message/7871) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/7856) | 2025-03-31 | David Anderson |
 | [3” disks to borrow?](../threads/t/3-disks-to-borrow-547.md) | [9 💬](https://ts2068.groups.io/g/main/message/547) | 2021-12-18 | Neil C. |
 | [T/S 2068 Type-In's](../threads/t/t-s-2068-type-in-s-20.md) [↳ #344](https://ts2068.groups.io/g/main/message/344) | [9 💬](https://ts2068.groups.io/g/main/message/20) | 2021-09-01 | JEFFREY L BURRELL |
+| [[SpecDrum] - Information](../threads/t/specdrum-information-1001173.md) | [8 💬](https://archive.org/details/ts2068messages) | 2006-12-14 | [CVN].Gitann0 |
 | [A little something I'm working on](../threads/t/a-little-something-i-m-working-on-9508.md) | [8 💬](https://ts2068.groups.io/g/main/message/9508) | 2026-06-29 | Luis Alberto D'Ardis |
 | [New Interface - Yet Again](../threads/t/new-interface-yet-again-1000437.md) | [8 💬](https://archive.org/details/ts2068messages) | 2004-07-19 | Jeff |
 | [Timex 2068 Relay board](../threads/t/timex-2068-relay-board-298.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/298) | 2021-08-13 | Willie Jones |
-| [[SpecDrum] - Information](../threads/t/specdrum-information-1001173.md) | [8 💬](https://archive.org/details/ts2068messages) | 2006-12-14 | [CVN].Gitann0 |
 | [Compatible low profille keyboard for TS1000 keycaps?](../threads/t/compatible-low-profille-keyboard-for-ts1000-keycaps-9308.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/9308) | 2026-04-25 | Michael Hart |
 | [Testing my new TSPico and VGA video cards](../threads/t/testing-my-new-tspico-and-vga-video-cards-6687.md) | [7 💬](https://ts2068.groups.io/g/main/message/6687) | 2024-06-26 | JEFFREY L BURRELL |
 | [rtty](../threads/t/rtty-1003158.md) | [7 💬](https://archive.org/details/ts2068messages) | 2012-01-11 | Billiam |
@@ -250,9 +250,9 @@ Several threads only drifted here: the Timeblasters disassembly (whose stray mes
 | [Sound Signal on P1 Connector](../threads/t/sound-signal-on-p1-connector-1002563.md) | [2 💬](https://archive.org/details/ts2068messages) | 2010-03-05 | Adam Trionfo |
 | [Spectrenstein Mk I](../threads/t/spectrenstein-mk-i-8332.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/8332) | 2025-07-21 | Christian Mann |
 | [ZX keyboard beeper](../threads/t/zx-keyboard-beeper-1391.md) | [2 💬](https://ts2068.groups.io/g/main/message/1391) | 2022-05-05 | Jeff Mazur |
-| [256K Memory Expansion](../threads/t/256k-memory-expansion-9564.md) [↳ #9566](https://ts2068.groups.io/g/main/message/9566) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9564) | 2026-07-14 | Gus Lahoski |
 | [RC2014 Pro - Homebrew Z80 Computer Kit](../threads/t/rc2014-pro-homebrew-z80-computer-kit-4384.md) | [2 💬](https://ts2068.groups.io/g/main/message/4384) | 2023-09-27 | John Mobley |
 | [FPGA Board Blurb](../threads/t/fpga-board-blurb-3829.md) | [2 💬](https://ts2068.groups.io/g/main/message/3829) | 2023-06-19 | JEFFREY L BURRELL |
+| [256K Memory Expansion](../threads/t/256k-memory-expansion-9564.md) [↳ #9566](https://ts2068.groups.io/g/main/message/9566) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9564) | 2026-07-14 | Gus Lahoski |
 | Amplifying the AY-3-8912 through jack | [1 💬](https://ts2068.groups.io/g/main/message/7239) | 2024-10-22 | Fabrizio |
 | Zx81Nu info | [1 💬](https://ts2068.groups.io/g/main/message/7130) | 2024-10-03 | RichJ |
 | [TS2068 Cartridge Board](../threads/t/ts2068-cartridge-board-1004001.md) | [1 💬](https://archive.org/details/ts2068messages) | 2018-07-06 | alhartman6 |
@@ -288,14 +288,14 @@ Several threads only drifted here: the Timeblasters disassembly (whose stray mes
 | Starting to design a TS1560 "Bus Expansion Unit" for the ZX81/TS1000/TS1500 | [1 💬](https://ts2068.groups.io/g/main/message/7740) | 2025-02-10 | larry lorenson |
 | Off Topic CP/M Freebie | [1 💬](https://ts2068.groups.io/g/main/message/678) | 2022-01-26 | JEFFREY L BURRELL |
 | 2023-06-27 Serial Port Update | [1 💬](https://ts2068.groups.io/g/main/message/3909) | 2023-06-27 | Michael A. Druckenmiller |
-| [FPGA Stuff](../threads/t/fpga-stuff-1000486.md) | [1 💬](https://archive.org/details/ts2068messages) | 2004-07-26 | Jeff |
-| [Audio Card](../threads/t/audio-card-1000483.md) | [1 💬](https://archive.org/details/ts2068messages) | 2004-07-24 | Jeff |
 | [TS1510 new system and info on the ZX81NU build PCB I sent to you.](../threads/t/ts1510-new-system-and-info-on-the-zx81nu-build-pcb-i-sent-to-7497.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7497) | 2025-01-03 | RichJ |
 | TS1500 cartridge systems | [1 💬](https://ts2068.groups.io/g/main/message/7463) | 2024-12-19 | RichJ |
+| [FPGA Stuff](../threads/t/fpga-stuff-1000486.md) | [1 💬](https://archive.org/details/ts2068messages) | 2004-07-26 | Jeff |
+| [Audio Card](../threads/t/audio-card-1000483.md) | [1 💬](https://archive.org/details/ts2068messages) | 2004-07-24 | Jeff |
 | ZX Spectrum single-board computer with a built-in keyboard and display | [1 💬](https://ts2068.groups.io/g/main/message/7336) | 2024-11-21 | peyton.bratton |
 | [Timex Sinclair Online User Group Meeting Sunday, Oct 15](../threads/t/timex-sinclair-online-user-group-meeting-sunday-oct-15-4442.md) | [5 💬](https://ts2068.groups.io/g/main/message/4442) | 2023-10-24 | David Anderson |
-| [Computer Kits; was: RE: Average age of group members‏](../threads/t/computer-kits-was-re-average-age-of-group-members-1001638.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-11 | Adam Trionfo |
 | [zx81NU PCB](../threads/t/zx81nu-pcb-7270.md) | [2 💬](https://ts2068.groups.io/g/main/message/7270) | 2024-10-29 | RichJ |
+| [Computer Kits; was: RE: Average age of group members‏](../threads/t/computer-kits-was-re-average-age-of-group-members-1001638.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-11 | Adam Trionfo |
 | To Carl | [1 💬](https://ts2068.groups.io/g/main/message/6629) | 2024-05-31 | RichJ |
 | Next group Zoom meeting: Sunday, Nov 19 | [1 💬](https://ts2068.groups.io/g/main/message/4812) | 2023-11-13 | David Anderson |
 | Reminder: Zoom meeting on Monday, Nov 6th | [1 💬](https://ts2068.groups.io/g/main/message/4645) | 2023-10-31 | David Anderson |

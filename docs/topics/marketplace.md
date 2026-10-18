@@ -91,8 +91,8 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [Out of Curiosity - TS 2068 Peripheral](../threads/t/out-of-curiosity-ts-2068-peripheral-7109.md) | [7 💬](https://ts2068.groups.io/g/main/message/7109) | 2024-10-02 | Thomas Hynes |
 | [Want a TS/TC 2068 or TC2048](../threads/t/want-a-ts-tc-2068-or-tc2048-1000795.md) | [7 💬](https://archive.org/details/ts2068messages) | 2005-11-29 | thesmog358 |
 | [Unloading 2068 stuff](../threads/t/unloading-2068-stuff-1003668.md) | [7 💬](https://archive.org/details/ts2068messages) | 2015-07-27 | Eduardo Fuentes |
-| [equipment.](../threads/t/equipment-1000042.md) | [7 💬](https://archive.org/details/ts2068messages) | 2002-06-11 | Luke Perry |
 | [Looking for TS2068 Twister Board](../threads/t/looking-for-ts2068-twister-board-1003585.md) | [7 💬](https://archive.org/details/ts2068messages) | 2014-07-03 | juanjosevelez |
+| [equipment.](../threads/t/equipment-1000042.md) | [7 💬](https://archive.org/details/ts2068messages) | 2002-06-11 | Luke Perry |
 | [tzxduino tape player emulator](../threads/t/tzxduino-tape-player-emulator-9105.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/9105) | 2026-04-05 | Scott Baker |
 | [TS1510 Clone from Carl](../threads/t/ts1510-clone-from-carl-6724.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6724) | 2024-07-05 | andy |
 | [Westridge 2050 Modems](../threads/t/westridge-2050-modems-5823.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/5823) | 2024-02-26 | Paulo Leite |
@@ -159,8 +159,8 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [Dumped Cartridges; was: Software prices‏](../threads/t/dumped-cartridges-was-software-prices-1001537.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-08 | Adam Trionfo |
 | [JLO Hard drive interface (Oliger Disk Interface)](../threads/t/jlo-hard-drive-interface-oliger-disk-interface-308.md) | [2 💬](https://ts2068.groups.io/g/main/message/308) | 2021-08-16 | Willie Jones |
 | Original ZX-81 US version w/shipping box on ebay | [1 💬](https://ts2068.groups.io/g/main/message/3363) | 2023-05-02 | Greg Bennett |
-| [ebay: Byteback module....](../threads/t/ebay-byteback-module-1000059.md) | [1 💬](https://archive.org/details/ts2068messages) | 2002-06-17 | Louis Florit |
 | [2068 eBay Auctions](../threads/t/2068-ebay-auctions-1000787.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-09-27 | bryankvines |
+| [ebay: Byteback module....](../threads/t/ebay-byteback-module-1000059.md) | [1 💬](https://archive.org/details/ts2068messages) | 2002-06-17 | Louis Florit |
 | Timex hardware and books mentioned on | [1 💬](https://ts2068.groups.io/g/main/message/6773) | 2024-07-12 | qwertyfan2000 |
 | Cassettes and Cartridges Archiving | [1 💬](https://ts2068.groups.io/g/main/message/2828) | 2023-02-16 | John Mobley |
 | [Need a LARKEN interface cable](../threads/t/need-a-larken-interface-cable-1003513.md) | [1 💬](https://archive.org/details/ts2068messages) | 2013-12-30 | Chatul he-Zibad |
@@ -209,6 +209,7 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [Free to a Good home in the U.S.](../threads/t/free-to-a-good-home-in-the-u-s-1001302.md) | [5 💬](https://archive.org/details/ts2068messages) | 2007-07-15 | Zane Lewis |
 | [Timex 2068 Twister board](../threads/t/timex-2068-twister-board-287.md) | [5 💬](https://ts2068.groups.io/g/main/message/287) | 2021-08-05 | Willie Jones |
 | [What happened to the Estate Items that were to be Sold?](../threads/t/what-happened-to-the-estate-items-that-were-to-be-sold-1001124.md) | [5 💬](https://archive.org/details/ts2068messages) | 2007-02-26 | Peter Lakatos |
+| [follow up to our zoom chat](../threads/t/follow-up-to-our-zoom-chat-181.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/181) | 2021-07-01 | David Anderson |
 | [FREE ZX81 & TS-1000 Cases](../threads/t/free-zx81-ts-1000-cases-7091.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7091) | 2024-10-03 | Code Surfer |
 | [BYTE-BACK MODEM @ EBAY](../threads/t/byte-back-modem-ebay-7080.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7080) | 2024-09-27 | Luis D'Ardis. |
 | [For collectors - Timex Sinclair Command Stick - quantity 2](../threads/t/for-collectors-timex-sinclair-command-stick-quantity-2-7075.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7075) | 2024-09-27 | Thomas Hynes |
@@ -220,7 +221,6 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [Timex 1500](../threads/t/timex-1500-983.md) | [4 💬](https://ts2068.groups.io/g/main/message/983) | 2022-03-11 | Jack Boatwright |
 | [New (old) stuff available at Andertone.com](../threads/t/new-old-stuff-available-at-andertone-com-4226.md) | [4 💬](https://ts2068.groups.io/g/main/message/4226) | 2023-08-30 | David Anderson |
 | [Another TS2090 Joystick up on eBay](../threads/t/another-ts2090-joystick-up-on-ebay-7570.md) | [4 💬](https://ts2068.groups.io/g/main/message/7570) | 2025-01-22 | Carl Miles |
-| [follow up to our zoom chat](../threads/t/follow-up-to-our-zoom-chat-181.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/181) | 2021-07-01 | David Anderson |
 | [How valueable is my working system...](../threads/t/how-valueable-is-my-working-system-1000995.md) | [3 💬](https://archive.org/details/ts2068messages) | 2006-07-16 | Stephen Wenzler |
 | [Urgent: VCF Midwest tables](../threads/t/urgent-vcf-midwest-tables-9464.md) | [3 💬](https://ts2068.groups.io/g/main/message/9464) | 2026-06-03 | David Anderson |
 | [Anyone in Florida near Redington Beach (33708)](../threads/t/anyone-in-florida-near-redington-beach-33708-9091.md) | [3 💬](https://ts2068.groups.io/g/main/message/9091) | 2026-03-17 | David Anderson |
@@ -241,6 +241,7 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [Trade](../threads/t/trade-446.md) | [3 💬](https://ts2068.groups.io/g/main/message/446) | 2021-11-09 | Bobby Avi |
 | [Zebra talker](../threads/t/zebra-talker-3755.md) | [3 💬](https://ts2068.groups.io/g/main/message/3755) | 2023-06-08 | Mark Scheck |
 | [Wish to Purchase a 2068](../threads/t/wish-to-purchase-a-2068-311.md) | [3 💬](https://ts2068.groups.io/g/main/message/311) | 2021-08-21 | JEFFREY L BURRELL |
+| [zx81NU PCB](../threads/t/zx81nu-pcb-7270.md) | [2 💬](https://ts2068.groups.io/g/main/message/7270) | 2024-10-29 | RichJ |
 | [Narrating cassette tape contents](../threads/t/narrating-cassette-tape-contents-3484.md) | [2 💬](https://ts2068.groups.io/g/main/message/3484) | 2023-05-10 | qwertyfan2000 |
 | [HOLY FRIPX](../threads/t/holy-fripx-7048.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7048) | 2024-09-21 | Paul Holmgren |
 | [Want To Buy 2068](../threads/t/want-to-buy-2068-1000742.md) | [2 💬](https://archive.org/details/ts2068messages) | 2005-09-09 | sgregoryboyd |
@@ -267,7 +268,6 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [Can someone help this person?](../threads/t/can-someone-help-this-person-7559.md) | [2 💬](https://ts2068.groups.io/g/main/message/7559) | 2025-01-20 | David Anderson |
 | [Fore Sail](../threads/t/fore-sail-7421.md) | [2 💬](https://ts2068.groups.io/g/main/message/7421) | 2024-12-08 | Paul Holmgren |
 | [The (Late) Eric's Sinclair items](../threads/t/the-late-eric-s-sinclair-items-1001223.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-02-26 | bowling00001 |
-| [zx81NU PCB](../threads/t/zx81nu-pcb-7270.md) | [2 💬](https://ts2068.groups.io/g/main/message/7270) | 2024-10-29 | RichJ |
 | TS2068 Pico video | [1 💬](https://ts2068.groups.io/g/main/message/9959) | 2026-10-12 | RichJ |
 | [my retro collection *UPDATE*](../threads/t/my-retro-collection-update-1001061.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-11-01 | proteanthread |
 | yet anutter 'Fore Sail' | [1 💬](https://ts2068.groups.io/g/main/message/7216) | 2024-10-14 | Paul Holmgren |

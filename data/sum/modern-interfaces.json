@@ -1,55 +1,55 @@
 {
-  "summary_md": "The modern-interface story is almost entirely a groups.io-era (2022→) arc, and it centers on the TS-Pico. Ricardo Calcagno (Argentina) introduced it in November 2022 as a Raspberry Pi Pico–based storage interface built specifically for the TS2068 rather than borrowed from the Spectrum world: LOAD/SAVE of BASIC and code to an SD card, external ROM switching and DOCK-cartridge emulation, with Gustavo Pane reworking the electronics and Johan (Dr Beep)'s PC-ZX interface as an inspiration. Commands live inside the LOAD/SAVE strings (`LOAD \"tpi:dir\"`, `LOAD \"tpi:game.tap\"`) so they never collide with Timex BASIC; Kevin later argued for shorter token-based syntax (Ryan Gray suggested the PI token or Microdrive-style keyword suffixes), and François Lanciault pointed at the Interface 1 syntax as precedent. Once units shipped in late 2023 the threads turn into a support desk: `Invalid I/O device` errors fixed by a `SAVE \"tpi:close\"` or re-made TAP files, the SD card needing a /TAP folder, firmware updates by dragging a UF2 file onto the Pico in BOOTSEL mode, user commands written in MicroPython via Thonny, and an EEPROM ROM revision from Gustavo that fixed a hi-res-mode bug François found (the reason Hi Color Hero failed on early Picos but runs on current ones). Jon designed a resin-printed TS-Pico enclosure that David Anderson offered to batch-produce, Jeff designed a shorter two-slot expansion board, and the PicoVideo board rounded out the kit.\n\nBefore the Pico, the path to SD storage ran through Spectrum hardware. In the Yahoo era M. Emrah Oral and Bill Loguidice drooled over the divIDE (2006–2008), imagining a 2068 boot menu that paged in Spectrum or 128K ROMs, while zxbruno's 2008 \"who can build hardware\" wish list and Alvin Albrecht's FPGA project hinted at what was missing. In 2022 Adam Trionfo plugged a divMMC into his 2068 through David's Twister board (Spectrum ROM + Kempston) and it \"just worked\", though boot freezes raised the TS2068's weak 5 V regulator as a power-budget concern. The cautionary counterpart is David Laffineuse's 2025 thread: plugging a divMMC Future straight into a 2068 without a Twister killed the Z80, RAM and traces, and the board ended up shipped to Carl Miles for repair in 2026.\n\nJeffrey Burrell's FPGA work is the other major thread: a 2021 proposal for a video upgrade board that mirrors video-RAM writes to an FPGA and outputs VGA (with Andrew Owen pointing at the ZX-Uno's 2068 core and the DerbyPro/esxDOS ROM set), and 2022's \"UnoDos and the TS2068\", where Jeff booted a 2068 with a Spectrum ROM plus UnoDos/esxDos compiled into an FPGA with 1 MB SRAM, then solicited opinions on command syntax. Later projects build on the Pico ecosystem: Jon's TSAnim double-buffered four-frame video player (Ricardo noted the Pico could in principle stream frames), and Josef Jelinek's 2026 ECM-mode loading-screen conversions that ask whether TS-Pico memory could preload images.\n\nSeveral threads only drifted in: the 2050 modem/serial conversion thread (a modern RS232–TTL adapter question on the 8251), the Raspberry Pi 4 ZX81-emulator thread (EightyOne under Wine vs. ZEsarUX), the Yahoo-era \"Silly question\" (Spectrum SE and the 2068 DELETE bug) and \"One big mistake Timex made\" debates, the Timex disk-systems overview, and side-tracks into Hot-Z breakpoints and TS2040 printer voltage that rode along in Pico threads.",
+  "summary_md": "Most of this topic is the TS-Pico. Ricardo Calcagno (Argentina) announced it in November 2022 as a storage solution for the TS2068, which never had an equivalent of the Spectrum's DivIDE or Dandanator. It connects the 2068 to a Raspberry Pi Pico for loading and saving BASIC and code from SD card, switching external ROMs and emulating cartridges. Gustavo Pane reworked the electronics, with schematics and Gerbers on GitHub. Ricardo said the idea drew on Dr Beep's PC-ZX interface, and by 2024 he counted about a dozen people on the TS-Pico dev team. Commands are embedded in LOAD/SAVE strings with a \"tpi:\" prefix, which Kevin compared to Commodore's LOAD \"$\",8. Ryan Gray suggested using the PI token or extended keywords instead. Ricardo explained how the Pico maps HOME ROM, EX-ROM and /ROSCS accesses onto 64K Flash/SRAM blocks. A custom Spectrum ROM ships with it, and mapping a cartridge ROM such as OS-64 into the DOCK bank was in progress. Jeff Burrell explained why MicroPython could only ever run on the Pico with the 2068 as a terminal. Jon designed a resin-printed TS Pico enclosure, and David Anderson planned a batch run.\n\nThe early-user threads record the common problems. \"J Invalid I/O device\" errors on LOAD \"tpi:...\" could be cleared with SAVE \"tpi:close\" after power-on. The directory is listed with LOAD \"tpi:dir\", not SAVE. The SD card needs a /TAP folder at its root, and Ricardo recommended a fast card such as a SanDisk V30. Firmware is updated by holding BOOTSEL and dragging a UF2 file onto the Pico, while custom commands mean writing MicroPython in Thonny. François Lanciault found an early ROM bug that broke high-resolution mode. Gustavo fixed it, and the fix explains why Hi Color Hero failed on some Picos and worked on others. Custom tape loaders and video streaming (raised in Jon's TSAnim thread, which David ran on a real 2068 with the Pico and PicoVideo board) were still on the to-do list.\n\nThe Spectrum route was the other path. Adam Trionfo plugged a divMMC into his 2068 through David's Twister board with a Spectrum ROM and got instant TAP/TZX loading and a working Kempston port, though it sometimes froze while booting. That thread turned to power: David looked at the divMMC's load, and Neil C. cited the January 1989 UPDATE warning that peripherals overload the 2068's 1 A regulator. In 2025 David Laffineuse plugged a divMMC Future straight into a 2068 without a Twister and killed the Z80 and RAM and blew traces; after replacing chips he sent the board to Carl Miles. Jeff Burrell built an FPGA setup that booted the 2068 as a Spectrum with UnoDos or esxDOS and 1 MB of SRAM. In the resulting syntax discussion, François proposed Interface 1 microdrive syntax, as Interface1bis used for eight SD \"drives\". Jeff's video upgrade board thread pointed to ZX-VGA-JOY, ZX-HD and the ZX-Uno's 2068 configuration.\n\nThe Yahoo-era threads show the same wish years earlier. M. Emrah Oral wanted a divIDE and argued (2008) that one with custom firmware could give the 2068 a Spectrum/2068/128 boot menu. zxbruno's 2008 hardware wish list drew Johnny Red's suggestion of CompactFlash over a hard disk. Mark Martin pointed to Alvin Albrecht's FPGA project with IDE. Several threads only drifted into the topic: the 2050 modem serial conversion (wiring an RS232-TTL adapter to the 8251), the disk-systems overview (FDD3000 in FUSE is the only emulated disk system), Josef Jelinek's loading-screen thread and a Raspberry Pi 4 emulator thread.",
   "key_threads": [
     {
-      "num": 1205,
+      "num": 1210,
       "title": "TS Pico interface",
-      "why": "Ricardo Calcagno's 2022 debut of the TS-Pico, a Raspberry Pi Pico storage/ROM/cartridge interface designed specifically for the TS2068, with Gustavo Pane joining on the hardware."
+      "why": "Ricardo Calcagno's original announcement of the TS-Pico, with Gustavo Pane's hardware rework and the schematics on GitHub."
     },
     {
-      "num": 835,
-      "title": "Question about TS-Pico",
-      "why": "Explains how the Pico remaps HOME/EX-ROM/DOCK banks and whether it can load alternate ROMs like OS-64, plus the MicroPython-on-2068 feasibility debate."
-    },
-    {
-      "num": 828,
+      "num": 833,
       "title": "Pico up and running, sort of",
-      "why": "First-shipment shakedown: `Invalid I/O device` errors, the `SAVE \"tpi:close\"` workaround, UF2 firmware updates, and plans for a two-slot expansion board."
+      "why": "First-user troubleshooting: Invalid I/O device errors, the SAVE \"tpi:close\" workaround, UF2 firmware updates and a planned 2-slot expansion board."
     },
     {
-      "num": 666,
-      "title": "tsPico sd card saves",
-      "why": "Detailed user-support thread on tpi: commands, SD card formatting, MicroPython user commands and the EEPROM revision fixing the hi-res bug."
+      "num": 840,
+      "title": "Question about TS-Pico",
+      "why": "How the Pico maps HOME, EX-ROM and DOCK memory, plans for loading OS-64 as a cartridge ROM, and why Python cannot run natively on the Z80."
     },
     {
-      "num": 700,
+      "num": 705,
       "title": "Shorter TS Pico Commands",
-      "why": "Design debate over the tpi: string syntax versus token/keyword extensions, with Gustavo Pane describing a planned multifunction serial/Centronics/Wi-Fi interface."
+      "why": "Debate over the tpi: command syntax and token alternatives, plus Gustavo Pane's plans for a multifunction serial/Centronics/Wi-Fi interface."
     },
     {
-      "num": 1450,
+      "num": 671,
+      "title": "tsPico sd card saves",
+      "why": "Corrected command sequence for SD saves and directories, MicroPython/Thonny for custom commands, and the EEPROM upgrade for the hi-res bug."
+    },
+    {
+      "num": 1455,
       "title": "I Got My Spectrum divMMC Today!",
-      "why": "Adam Trionfo runs a divMMC on a 2068 via David's Twister board, surfacing the Kempston port and 2068 power-regulator limits."
+      "why": "divMMC running on a 2068 through a Twister board with Spectrum ROM; Kempston port, boot freezes and power-supply load."
     },
     {
-      "num": 1282,
-      "title": "UnoDos and the TS2068",
-      "why": "Jeffrey Burrell's FPGA board booting a 2068 with a Spectrum ROM and UnoDos/esxDos, the main pre-Pico SD-storage experiment."
-    },
-    {
-      "num": 1340,
-      "title": "Video Upgrade Board for TS2068",
-      "why": "Jeff's FPGA VGA video-upgrade proposal, with pointers to ZX-HD, ZX-VGA-JOY and the ZX-Uno's 2068 core."
-    },
-    {
-      "num": 51,
+      "num": 56,
       "title": "Issue with a TS 2068",
-      "why": "Cautionary tale: a divMMC Future plugged in without a Twister destroyed a 2068's Z80, RAM and traces."
+      "why": "Cautionary case: a divMMC Future plugged in without a Twister damaged the Z80, RAM and traces."
     },
     {
-      "num": 1964,
-      "title": "One big mistake timex made...‏",
-      "why": "Yahoo-era discussion where Emrah Oral sketches a divIDE firmware giving the 2068 a Spectrum/128K boot menu and instant snapshot loading from CF."
+      "num": 1287,
+      "title": "UnoDos and the TS2068",
+      "why": "Jeff Burrell's FPGA board booting the 2068 with UnoDos or esxDOS, and the Interface 1 syntax suggestion for a new SD interface."
+    },
+    {
+      "num": 193,
+      "title": "Tape Programs on the TS Pico",
+      "why": "Loading multi-part TAP games on the Pico and SD card reliability problems."
+    },
+    {
+      "num": 1969,
+      "title": "One big mistake timex made...",
+      "why": "Yahoo-era proposal that a divIDE with custom firmware could give the 2068 a Spectrum/2068/128 boot menu."
     }
   ]
 }
