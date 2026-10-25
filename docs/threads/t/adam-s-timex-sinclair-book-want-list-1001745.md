@@ -33,3 +33,8 @@ http://www.windowslive.com/share.html?ocid=TXT_TAGHM_Wave2_sharelife_012008
 ## Indexed under
 
 [Books & manuals](../../topics/books.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Books & manuals](../../topics/books.md) · [For sale, wanted & collections](../../topics/marketplace.md)

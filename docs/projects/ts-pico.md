@@ -26,8 +26,9 @@ The TS-Pico is the community's go-to modern storage interface for the TS2068: a 
 
 ## In the meetings
 
-Discussed in 61 meeting recaps:
+Discussed in 62 meeting recaps:
 
+- [October 18, 2026 — TSU Meeting SUNDAY](../meetings/2026-10-18-tsu-meeting-sunday.md)
 - [October 5, 2026 — TSU Meeting MONDAY](../meetings/2026-10-05-tsu-meeting-monday.md)
 - [September 20, 2026 — TSU Meeting SUNDAY](../meetings/2026-09-20-tsu-meeting-sunday.md)
 - [September 7, 2026 — TSU Meeting MONDAY](../meetings/2026-09-07-tsu-meeting-monday.md)
@@ -52,8 +53,7 @@ Discussed in 61 meeting recaps:
 - [July 20, 2025 — TSU Meeting SUNDAY](../meetings/2025-07-20-tsu-meeting-sunday.md)
 - [July 7, 2025 — TSU Meeting MONDAY](../meetings/2025-07-07-tsu-meeting-monday.md)
 - [June 22, 2025 — TSU Meeting SUNDAY](../meetings/2025-06-22-tsu-meeting-sunday.md)
-- [May 18, 2025 — TSU Meeting SUNDAY](../meetings/2025-05-18-tsu-meeting-sunday.md)
-- …and 36 more
+- …and 37 more
 
 ---
 

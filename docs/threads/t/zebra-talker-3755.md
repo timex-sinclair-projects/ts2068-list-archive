@@ -17,3 +17,8 @@
 ## Indexed under
 
 [Utilities & applications](../../topics/utilities.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Utilities & applications](../../topics/utilities.md) · [For sale, wanted & collections](../../topics/marketplace.md)

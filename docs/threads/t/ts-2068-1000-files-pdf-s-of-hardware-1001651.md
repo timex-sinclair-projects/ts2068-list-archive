@@ -87,3 +87,8 @@ If I'm wrong, though, I would certainly welcome some evidence that the items wer
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)
+
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

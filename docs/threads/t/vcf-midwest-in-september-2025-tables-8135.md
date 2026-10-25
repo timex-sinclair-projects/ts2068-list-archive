@@ -26,3 +26,8 @@
 ## Indexed under
 
 [Prototypes & rarities](../../topics/prototypes.md) ([↳ #8151](https://ts2068.groups.io/g/main/message/8151)) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #8151](https://ts2068.groups.io/g/main/message/8151)) · [User group meetings & events](../../topics/meetings.md)
+
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) ([↳ #8151](https://ts2068.groups.io/g/main/message/8151)) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #8151](https://ts2068.groups.io/g/main/message/8151)) · [User group meetings & events](../../topics/meetings.md)

@@ -17,7 +17,9 @@ Joseph's browser-based TS2068 emulator with archive.org loading, CRT filters, ac
 
 ## In the meetings
 
-_Not yet flagged in a meeting recap — the [meeting recaps](../meetings/index.md) are searchable for mentions._
+Discussed in 1 meeting recap:
+
+- [October 18, 2026 — TSU Meeting SUNDAY](../meetings/2026-10-18-tsu-meeting-sunday.md)
 
 ---
 

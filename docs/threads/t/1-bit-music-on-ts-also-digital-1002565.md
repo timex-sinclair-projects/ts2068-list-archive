@@ -98,3 +98,8 @@ Yes I did. Also you can modify a TS2068 internally so that the AY is addressed b
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md)

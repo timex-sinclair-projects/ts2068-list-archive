@@ -290,3 +290,8 @@ So, a CGA monitor should work?
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md)

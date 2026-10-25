@@ -486,3 +486,8 @@ Date: Thursday, August 11, 2011, 7:07 PM
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) · [Books & manuals](../../topics/books.md)
+
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [Books & manuals](../../topics/books.md)

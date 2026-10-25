@@ -22,3 +22,8 @@ Before I scan and upload anything I thought I'd check.  Is it OK to upload such 
 ## Indexed under
 
 [Books & manuals](../../topics/books.md)
+
+
+## Indexed under
+
+[Books & manuals](../../topics/books.md)

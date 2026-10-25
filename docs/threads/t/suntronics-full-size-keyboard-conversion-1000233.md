@@ -44,3 +44,8 @@ L
 ## Indexed under
 
 [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

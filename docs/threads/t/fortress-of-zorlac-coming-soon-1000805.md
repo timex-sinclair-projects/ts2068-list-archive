@@ -81,3 +81,8 @@ HTTP_USER_AGENT: Mozilla/5.0 (LINUX; es-AR; rv:1.7.12) Firefox/1.0.7
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)
