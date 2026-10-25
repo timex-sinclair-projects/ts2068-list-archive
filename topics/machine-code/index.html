@@ -1320,10 +1320,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#all-threads-141" class="md-nav__link">
+  <a href="#all-threads-140" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All threads (141)
+        All threads (140)
       
     </span>
   </a>
@@ -1349,25 +1349,25 @@
 
 <h1 id="machine-code-z80-assemblers">Machine code, Z80 &amp; assemblers</h1>
 <p><em>Z80 machine code, assemblers, disassemblers, and low-level programming.</em></p>
-<p><strong>141 threads · 1388 messages · 2003-09-18 → 2026-09-14</strong></p>
-<p>Low-level work in the group is almost entirely a groups.io-era story, and much of it is reverse engineering. David Anderson spent two-plus years commenting the TS 2068 ROMs and in January 2023 published the most complete ROM disassembly yet (print via Amazon, PDF to archive.org), which became the standard reference alongside the SyncWare News ROM-call article and the function-dispatcher write-up. Adam Trionfo used disassembly as a way to learn the hardware: he worked through the Q<em>Bert cartridge ROM (the game was never released on tape, so the ROM was the only source) with heavily commented UDG tables, and disassembled Dan Tandberg's Calliope Software </em>Timeblasters* for the TS1000 with dz80 2.0 and Lua scripts, finding nearly 4K of Z80 code where Larry Lorenson had pegged it at $079-$E56. David also decoded John Oliger's disk DOS directory format byte by byte, with Eduardo Fuentes spotting that the FF side value is effectively a bug for 01 and identifying PD6.IMG as the Oliger Disk Manager.</p>
-<p>On tools, period software got a second look: Softsync's Zeus assembler and Ray Kingsley's Hot Z 2068 (Carl Miles and Tim Swenson later puzzled over Hot-Z/Hi-Z breakpoints only working in single-step mode), Calliope's <em>Rampager</em> monitor (still unarchived), the Time Machine BASIC compiler, and Syd Wyncoop's Z80 article series with its Hex Loader. Modern cross tools took over day to day: zmakebas plus Tim Swenson's tsmake pre-processor for 2068 tokens, Pasmo (Ryan Gray found ZX81 code needs <code>org $4082</code>), z88dk for C, and Ryan's zx81-utils and Tim's zx81list for listing .P files. Jeff Burrell's Python tapToCart converted BASIC/AROS programs into DCK cartridges, and Ryan reworked QuickFont v2.3 to detect cartridge mode and relocate its machine code.</p>
-<p>Practical recurring advice: protect machine code above RAMTOP with CLEAR (David's CLEAR 65019 let Bob Mitchell's FRAMES-driven Digital Clock run under other BASIC programs), and the 2068 has no bitwise operators, so either drop to machine code or use Ryan's <code>DEF FN b(n,x)</code> bit-test trick, which came up when Mike Druckenmiller polled 6850 serial status bits. The newest arc is Jon's AI-assisted demo coding: TSAnim's double-buffered four-frame player using the dual display files (about 8.3 fps), then in 2026 the TSVideoCodec 'SCLD Video Delta' codec producing extended-colour video as TAP or up-to-64K cartridge images with AY sound via audio2ay.</p>
-<p>Several threads only drifted here: the UnoDos/SD-interface thread (an FPGA-based SD project that also detoured into the Bally Astrocade and command-syntax debates), the relay-board thread (bitwise speedups in BASIC), a Christmas greetings thread that became a LOAD "" CODE-in-ZEsarUX question, the RPG thread (z88dk), the Richard Booth math-book thread (Time Machine testing), the New Mexico Timex companies thread, Tape Programs on the TS Pico (Hot-Z breakpoints), and Eduardo Fuentes' Redcode-94 Core War port.</p>
+<p><strong>140 threads · 1386 messages · 2003-09-18 → 2026-10-23</strong></p>
+<p>Machine code on the list mostly shows up inside other projects: archiving a game, building a cartridge, or chasing a hardware quirk. The longest strictly Z80 work is disassembly. David Anderson finished a commented disassembly of the TS 2068 ROMs in January 2023 and published it as a book, with PDFs promised for archive.org. Adam Trionfo disassembled the Q<em>Bert cartridge ROM and posted commented Z80 source, including notes on how the four-UDG Q</em>Bert sprite is laid out. He then took apart Dan Tandberg's "Timeblasters" for the TS1000 using dz80 2.0 with Lua scripts. Larry Lorenson found about 3,790 bytes of machine code there (079h-E56h), so most of the game is Z80 rather than BASIC. Both David and Adam said they disassemble mainly to learn how the hardware works. For ROM calls, Jeff K. (qwertyfan2000) was pointed to a SyncWare News article, the function-dispatcher article and the TS 2068 tech docs.</p>
+<p>On period tools, the group named Hot Z 2068 (Ray Kingsley) and Softsync's port of the Zeus assembler for the 2068. Lewis B. asked whether Crystal's Monitor was ever ported, and no 2068 version turned up. Syd Wyncoop's Z80 article series, with its "Hex Loader 2068", came up as a learning resource. Calliope's Rampager monitor/editor (sold through Robotec) is known only from a SYNC ad. Late in 2025, Tim Swenson and Carl Miles tried Hi-Z/Hot-Z breakpoints. Breakpoints only seem to work inside single-step mode, and Tim saw wrong addresses (EFFE instead of 4093). That question is still open. Modern tools mentioned include z88dk (C cross-compiler, from Eduardo Fuentes), Pasmo, zmakebas with Tim's tsmake pre-processor, and Ryan Gray's zx81-utils. On a ZX81 routine of Tim's, Ryan found that BASIC-callable code needed "org $4082". Michael Druckenmiller planned a tool that turns Z80 code into POKE lines for BASIC users.</p>
+<p>Getting machine code to live alongside BASIC was a recurring practical topic. Ryan Gray explained that code loaded with LOAD "" CODE has to go above a lowered RAMTOP, or into a large string whose address you look up, as Quickfont does. Joao Encarnado showed how to inject a binary into ZEsarUX through the debug menu and save it as a TAP. David's retype of Bob Mitchell's FRAMES-driven digital clock needed CLEAR 65019 so the ML routine (RANDOMIZE USR 65020) survives NEW. In the BASIC-to-cartridge thread, Jeff Burrell's Python tapToCart was asked to carry relocatable Z80 helpers. Ryan found that QuickFont's line-1 machine code isn't in RAM when it runs as a DCK, so he made v2.3 detect cartridge mode and POKE the code into high memory. Michael Druckenmiller's bit-test question (for a 6850 serial port) drew a machine-code offer from Eduardo. Ryan and Kevin answered in pure BASIC with DEF FN bit tests instead.</p>
+<p>Other threads drifted in from elsewhere. Eduardo dug through the Oliger DOS code to work out the directory format, and found that the side byte FF means the same as 01 (probably a bug). Ryan mapped where OS-64 puts its COPY and RS232 drivers in unused attribute memory. Eduardo wrote a Core War/Redcode-94 implementation. Jon built AI-assisted Z80 video players: first TSAnim, a double-buffered four-frame player running at about 8.3 fps, then TSVideoCodec, an SCLD-aware delta codec for extended color mode that outputs TAP or DCK files and has AY sound through audio2ay.</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="https://ts2068.groups.io/g/main/message/1143">Grimm’s Fairy Trails</a> (<a href="https://ts2068.groups.io/g/main/message/1143">#1143 on groups.io</a>) — Opens with David Anderson's announcement of the published TS 2068 ROM disassembly before drifting into ZX81 .P listing tools.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1226">Q*Bert on tape?</a> (<a href="https://ts2068.groups.io/g/main/message/1226">#1226 on groups.io</a>) — Adam Trionfo's commented Z80 disassembly of the Q*Bert cartridge ROM, including how to lay out UDG data.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1056">Archiving "Timeblasters" by Calliope Software</a> (<a href="https://ts2068.groups.io/g/main/message/1056">#1056 on groups.io</a>) — A worked disassembly of a TS1000 game with dz80 and Lua scripts, finding nearly 4K of machine code.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1117">Tetris for TS2068; was: Monitor And Dissembler TS2068?</a> (<a href="https://ts2068.groups.io/g/main/message/1117">#1117 on groups.io</a>) — Covers which assemblers and monitors existed for the 2068 (Zeus, Hot Z) and saving machine code alongside BASIC.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1220">BASIC to cartidge</a> (<a href="https://ts2068.groups.io/g/main/message/1220">#1220 on groups.io</a>) — Jeff Burrell's tapToCart tool for turning BASIC and machine code into DCK cartridge images, and QuickFont's cartridge relocation.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1065">Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) by Calliope Software</a> (<a href="https://ts2068.groups.io/g/main/message/1065">#1065 on groups.io</a>) — Discussion of disassemblers, BASIC-embedded machine code and the lost Rampager monitor.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/943">How to do Binary Comparison (BIT Test) in Timex Basic</a> (<a href="https://ts2068.groups.io/g/main/message/943">#943 on groups.io</a>) — Bit testing without bitwise operators: machine code versus Ryan Gray's DEF FN approach.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/911">Math help, please :)</a> (<a href="https://ts2068.groups.io/g/main/message/911">#911 on groups.io</a>) — Reverse engineering the Oliger DOS directory format, plus ZX81 assembly-to-BASIC parameter passing with Pasmo.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/468">TSAnim: Full motion video on the T/S 2068 (all 4 frames of it)</a> (<a href="https://ts2068.groups.io/g/main/message/468">#468 on groups.io</a>) — Jon's double-buffered dual-display-file animation player running at about 8.3 fps.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/27">TS2068 SCLD-aware video codec</a> (<a href="https://ts2068.groups.io/g/main/message/27">#27 on groups.io</a>) — The 2026 TSVideoCodec project: an SCLD-optimised delta video codec with AY sound, output as TAP or cartridge.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1150">Grimm's Fairy Trails</a> (<a href="https://ts2068.groups.io/g/main/message/1150">#1150 on groups.io</a>) — Starts with David Anderson's announcement of the finished, commented TS 2068 ROM disassembly book.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1233">Q*Bert on tape?</a> (<a href="https://ts2068.groups.io/g/main/message/1233">#1233 on groups.io</a>) — Adam Trionfo's disassembly of the Q*Bert cartridge, with commented Z80 source and UDG layout notes.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1063">Archiving "Timeblasters" by Calliope Software</a> (<a href="https://ts2068.groups.io/g/main/message/1063">#1063 on groups.io</a>) — A worked disassembly of a mostly-Z80 TS1000 game using dz80 with Lua scripts.</li>
+<li><a href="../../threads/t/giant-cassette-tape-recorder-1124/">Tetris for TS2068; was: Monitor And Dissembler TS2068?</a> (<a href="https://ts2068.groups.io/g/main/message/1124">#1124 on groups.io</a>) — Lists the period assemblers and monitors for the 2068 (Zeus, Hot Z) and covers saving ML along with BASIC.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1072">Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) by Calliope Software</a> (<a href="https://ts2068.groups.io/g/main/message/1072">#1072 on groups.io</a>) — Covers machine-code tool ideas and the hunt for Calliope's Rampager monitor.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/797">LOAD "" CODE with Zesarux</a> (<a href="https://ts2068.groups.io/g/main/message/797">#797 on groups.io</a>) — Practical rules for where loaded code can safely go (RAMTOP, string buffers) and how to build CODE TAPs.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1227">BASIC to cartidge</a> (<a href="https://ts2068.groups.io/g/main/message/1227">#1227 on groups.io</a>) — Jeff Burrell's tapToCart, and Ryan Gray's fix for running machine code from a DCK program.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/196">Tape Programs on the TS Pico</a> (<a href="https://ts2068.groups.io/g/main/message/196">#196 on groups.io</a>) — Ends with the unresolved Hot-Z/Hi-Z breakpoint behavior tested by Tim Swenson and Carl Miles.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1034">New Mexico Timex Companies; was: ROM code calls in the 2068</a> (<a href="https://ts2068.groups.io/g/main/message/1034">#1034 on groups.io</a>) — Starts with references for calling 2068 ROM routines from your own code.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/35">TS2068 SCLD-aware video codec</a> (<a href="https://ts2068.groups.io/g/main/message/35">#35 on groups.io</a>) — Jon's Z80 video decoder for extended color mode, with AY sound and cartridge output.</li>
 </ul>
-<h2 id="all-threads-141">All threads (141)</h2>
+<h2 id="all-threads-140">All threads (140)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
 <table>
 <thead>
@@ -1524,6 +1524,12 @@
 <td>Ryan Gray</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/ts2068-cartridge-based-cp-m-9732/">TS2068 Cartridge based CP/M</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9732">14 💬</a></td>
+<td>2026-10-23</td>
+<td>Ricardo Calcagno</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/z80-ts2068-emulator-overflow-half-carry-flags-2881/">Z80 TS2068 Emulator Overflow &amp; Half Carry Flags</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/2881">14 💬</a></td>
 <td>2023-05-13</td>
@@ -1594,12 +1600,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/3556">11 💬</a></td>
 <td>2023-05-21</td>
 <td>Adam Trionfo</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/looks-like-i-found-the-documentation-for-my-diagnostics-cart-6591/">Looks like I found the documentation for my Diagnostics Cartridge...</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6591">11 💬</a></td>
-<td>2024-05-28</td>
-<td>Carl Miles</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/ts-2068-extended-video-display-option-i-will-only-ask-once-b-8918/">TS 2068 Extended Video Display Option: I will only ask ONCE but I think I know t</a></td>
@@ -1722,12 +1722,6 @@
 <td>John Mobley</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/ts2068-cartridge-development-ai-skill-docs-faq-9732/">TS2068 Cartridge development AI skill / docs / FAQ</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/9732">5 💬</a></td>
-<td>2026-08-25</td>
-<td>Jon</td>
-</tr>
-<tr>
 <td>⭐ <a href="../../threads/t/old-rom-vs-new-rom-on-zx81-timex-1000-3204/">Old ROM vs. New ROM on ZX81/Timex 1000?</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/3204">5 💬</a></td>
 <td>2023-04-20</td>
@@ -1758,6 +1752,12 @@
 <td>Michael A. Druckenmiller</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/ts1000-rem-line-machine-code-in-ts2068-211/">ts1000 rem line Machine Code in ts2068?</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/211">4 💬</a></td>
+<td>2021-07-04</td>
+<td>Luis Alberto D'Ardis</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/ts2068-rom-disassembly-1000329/">TS2068 ROM Disassembly</a></td>
 <td><a href="https://archive.org/details/ts2068messages">4 💬</a></td>
 <td>2004-03-23</td>
@@ -1786,12 +1786,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/7473">4 💬</a></td>
 <td>2024-12-29</td>
 <td>Jon</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/ts1000-rem-line-machine-code-in-ts2068-211/">ts1000 rem line Machine Code in ts2068?</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/211">4 💬</a></td>
-<td>2021-07-04</td>
-<td>Luis Alberto D'Ardis</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/paper-on-converting-spectrum-assembly-to-t-s-2068-73/">Paper on Converting Spectrum assembly to T/S 2068</a></td>
@@ -1902,16 +1896,16 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td>⭐ <a href="../../threads/t/defadd-trick-7821/">DEFADD trick</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7821">1 💬</a></td>
-<td>2025-03-09</td>
-<td>Ryan Gray</td>
-</tr>
-<tr>
 <td>⭐ System Software Question STRMS &amp; CHANS</td>
 <td><a href="https://ts2068.groups.io/g/main/message/4211">1 💬</a></td>
 <td>2023-08-25</td>
 <td>Michael A. Druckenmiller</td>
+</tr>
+<tr>
+<td>⭐ <a href="../../threads/t/defadd-trick-7821/">DEFADD trick</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7821">1 💬</a></td>
+<td>2025-03-09</td>
+<td>Ryan Gray</td>
 </tr>
 <tr>
 <td>⭐ Timex/Sinclair emulators-Z-80 IM 2</td>

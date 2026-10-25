@@ -1349,22 +1349,23 @@
 
 <h1 id="repair-restoration">Repair &amp; restoration</h1>
 <p><em>Repair and restoration — power supplies, capacitors, keyboard membranes, dead machines, diagnostics, recapping.</em></p>
-<p><strong>190 threads · 1412 messages · 2002-11-12 → 2026-10-18</strong></p>
-<p>Most repair knowledge in the group comes from Carl Miles, who fixed Timex machines in the 1980s and wrote up his bench work in detail. His December 2023 thread on Ian's TS2068 and Ryan Gray's two machines covers socketed RAM, bodge wires, desoldering and, for Ryan's original 2068, replacing all six memory chips and the Z80. He also turned Ryan's 30-year-old donor 2068 into a test machine. The ZX Spectrum 48K from the Bill Miller collection was a longer case. It booted to black and white rectangles, the ZX Spectrum Diag Cart ran no tests, and a probe slip killed the -5V rail. Carl measured every electrolytic, and the thread ended up covering the 9V line that the ZX Printer, Interface 1 and Microdrives draw from the expansion bus. For Randy Kindig's "Toasted TS2068", which showed only bars on screen after overheating at VCFMW 18, Eduardo Fuentes suggested feeling the lower RAM chips for heat. Carl explained that a working display means the SCLD and power rails are fine and the CPU is not running code, which leaves the crystal, CPU, ROM/EXROM, upper RAM or a shorted bus as suspects. Michael Druckenmiller added a bent IC pin in a socket. For a 2013 black-screen 2068 that still beeped, Eduardo pointed to the UA78L12 regulator, the LM1889 in the modulator and the upper 4416 RAMs (U12/U13, U17/U18), and described testing by piggybacking a known-good chip.</p>
-<p>Power is the recurring weak point. Neil C. quoted a January 1989 UPDATE warning that the 5V 1A regulator was overloaded once peripherals were added, and Adam Trionfo's divMMC/Twister boot hangs led to a thread on replacing the 15V brick. Richard Burt used Jameco part 191652 (15VDC 1A), Carl explained the original supply's design, and Claudius advised two smaller filter capacitors over one large one. Video noise has the same root cause. In 2009 Vsevolod (vbtinfo) traced it to switching pulses on the +5V line reaching the SCLD (U3) and fed U3 from its own 7805. David Anderson's how-to-fix-2068-video-output article (R-78E5, 7812) was the basis of Frederic Freakazoid's 2022 recap of four machines, and David attributed the AY hiss to the op amp sharing a die with the switching regulator. On recapping, Carl's view is that the 2068's Samyoung electrolytics rarely fail. His LCR-meter readings of Adam's alternate 2068 found every cap good, with C41 and C60 marginal, and he only replaces caps that measure bad, such as C20 on one of Mowgli's TS1500s.</p>
-<p>Smaller fixes: John Lech's silent 2068 (AY chips from David's Andertone store, and Retroleum Spectrum speakers as replacements for the 45-ohm original), TS1000 membranes from RWAP and ZX Renew, a VLA81 ULA replacement for Carlos Nunez's TS1000, Adam's dead ZX8-CCB composite mod, and RichJ's point that TS2040 print darkness follows the 24VAC supply and line voltage. Several threads only drifted into repair: the cartridge-test thread (OUT 244,3) became a cartridge inventory, Josef Jelinek's PCB-update question became a discussion of clone boards, and the ABQ meeting, TS1000-to-TS1500 conversion, CZ2000 purchase and ZX80 TV-tuning threads each touch on fixes in passing.</p>
+<p><strong>190 threads · 1418 messages · 2002-11-12 → 2026-10-25</strong></p>
+<p>Most of the repair knowledge in the archive comes from Carl Miles, who fixed TS2068s professionally in the 1980s and has written up several long repair logs. In December 2023 he revived Ian's machine and Ryan Gray's original TS2068 (all six memory chips and the Z80 replaced and socketed), and turned Ryan's 30-year-old donor board into a test bench for other machines. That thread also covered desoldering technique and tools, including how many times a board can take rework and Larry Lorenson's clogging Tenma station. Jeff K noted there was no diagnostic cartridge for the 2068. Carl then found his own 1985 TS2068 diagnostic cartridge documentation (EXROM disassembly, owner's and technical manuals, handwritten notes); by 2026 Joao Encarnado was feeding the scans to Claude to reverse-engineer the code. Carl's January 2024 log on the Bill Miller Collection ZX Spectrum 48K covered a board that hung at boot and showed nothing on a diag cart, rail measurements (-5V and +12V from the DC-DC converter), capacitor tables, and a closing discussion of safe input voltage for 9V-powered peripherals.</p>
+<p>For dead or hung machines the group settled on a standard triage. Carl's reasoning in Randy Kindig's 'Toasted TS2068' thread: if bars show but no code runs, the SCLD and supplies are probably fine, and the suspects are the lower 16K RAM, crystal, CPU, ROM/EXROM, upper RAM or a shorted bus. Eduardo Fuentes suggested touching the RAM chips to find a hot one, and in the 2013 'no video' thread he pointed to the UA78L12 regulator, the LM1889 in the modulator box, or the upper 4416 RAMs (U12/13, U17/18), tested by piggybacking a known-good chip. Michael Druckenmiller warned that a bent IC pin in a socket can look fine and still fail intermittently. Adam Trionfo repeatedly asked for all this to be compiled into a TS2068 hardware-fixes FAQ, which remains an open request.</p>
+<p>Power is the most common theme. The 2068's internal 5V switching regulator causes both the video noise and the AY audio hiss. In 2009 vbtinfo (Vsevolod) fixed the noise by feeding U3 (SCLD) from a separate 7805 at the pad by pin 43/C67. Later threads (Frederic Freakazoid, with David Anderson) worked through the timexsinclair.com video fix using a 7812 and an R-78E5 replacement. Neil C. quoted a 1989 UPDATE warning that peripherals overload the 1A regulator. Adam's divMMC boot hangs led to a power supply replacement thread, where Richard Burt suggested Jameco 191652 (15VDC 1A) and Carl and Claudius explained the original brick. On recapping, Carl's LCR-meter tests of Adam's 40-year-old TS2068 found the SAMYOUNG electrolytics essentially all good, with C41 and C60 marginal. He does not routinely replace them. A TS1500 from Mowgli did have a failing C20.</p>
+<p>Some threads only touch repair in passing. These include the TS2068 sound issue (sourcing AY chips from David's store, the 45-ohm speaker vs 4/8-ohm replacements, a Retroleum Spectrum speaker), TS1000 help (a black screen leading to a VLA81 ULA replacement; a dead ZX8-CCB composite mod with overheating NAND gates), TS1000 keyboard membranes from RWAP and ZX Renew, Josef Jelinek's call for a cleaned-up 2068 PCB (Claudius's draft board and Don Dindang's Harlequin 2048 clone), and the TS2040 printer's print darkness depending on line voltage. Several high-count threads (the cartridge inventory, 'Digest Number 261', the ZX80 TV-tuning thread, the Argentina CZ2000/CZ1500 finds) drifted in from collecting or general chat.</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="https://ts2068.groups.io/g/main/message/786">TS2068 Repairs Dec 2023 -- Ian's Machine and Ryan's two TS2068 machines</a> (<a href="https://ts2068.groups.io/g/main/message/786">#786 on groups.io</a>) — Carl's step-by-step repairs: socketed RAM, bodge wires, all six RAMs and the Z80 replaced, and a donor turned test machine.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/741">ZX Spectrum 48K Repair - Jan 2024</a> (<a href="https://ts2068.groups.io/g/main/message/741">#741 on groups.io</a>) — Long diagnostic log covering the diag cart, rail measurements, a cap table, NTSC crystals and the 9V bus load from peripherals.</li>
-<li><a href="../../threads/t/i-know-a-couple-of-folks-were-looking-for-ts2068-cases-a-lit-910/">Toasted TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/910">#910 on groups.io</a>) — Fault-isolation reasoning for a machine that shows bars but runs no code, plus the bent-socket-pin lesson.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1660">TS 2068 Video Problem</a> (<a href="https://ts2068.groups.io/g/main/message/1660">#1660 on groups.io</a>) — Black screen with working sound, traced to the UA78L12, the LM1889 or the upper 4416 RAMs, with the piggyback test method.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1434">T/S 2068 Power Supply Replacement</a> (<a href="https://ts2068.groups.io/g/main/message/1434">#1434 on groups.io</a>) — Replacement 15V supplies (Jameco 191652), how the original brick works, and capacitor choice.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1831">Video Blurry; was: TS 2068 - Sound/Hissing Problem</a> (<a href="https://ts2068.groups.io/g/main/message/1831">#1831 on groups.io</a>) — Vsevolod's finding that switching noise on +5V reaches the SCLD, fixed with a dedicated 7805.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1168">Regarding Improving Stock Video</a> (<a href="https://ts2068.groups.io/g/main/message/1168">#1168 on groups.io</a>) — Hands-on recap and regulator mod of four 2068s using David's article, plus why the AY output hisses.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/174">My Alternate T/S 2068 Computer - Recapping?</a> (<a href="https://ts2068.groups.io/g/main/message/174">#174 on groups.io</a>) — Carl's LCR measurements show the original caps are mostly fine and argue against blanket recapping.</li>
-<li><a href="../../threads/t/legal-for-use-in-states-where-gambling-not-banned-on-sunday-763/">TS2068 Sound Issue</a> (<a href="https://ts2068.groups.io/g/main/message/763">#763 on groups.io</a>) — Diagnosing a silent 2068: AY chip and speaker sources and the 45-ohm speaker question.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1455">I Got My Spectrum divMMC Today!</a> (<a href="https://ts2068.groups.io/g/main/message/1455">#1455 on groups.io</a>) — divMMC boot hangs lead into the 1989 UPDATE warning about the overloaded 5V regulator.</li>
+<li><a href="../../threads/t/obstacle-run-788/">TS2068 Repairs Dec 2023 -- Ian's Machine and Ryan's two TS2068 machines</a> (<a href="https://ts2068.groups.io/g/main/message/788">#788 on groups.io</a>) — Carl Miles's detailed repair log replacing RAM and Z80 chips, plus discussion of desoldering practice and turning a donor board into a test machine.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/743">ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Collection...</a> (<a href="https://ts2068.groups.io/g/main/message/743">#743 on groups.io</a>) — A long step-by-step diagnosis of a hung Spectrum, covering rail voltages, capacitor measurements and peripheral 9V power concerns.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/912">Toasted TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/912">#912 on groups.io</a>) — It sets out the standard reasoning for a 2068 that shows bars but runs no code, listing the likely failed parts in order.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1662">TS 2068 Video Problem</a> (<a href="https://ts2068.groups.io/g/main/message/1662">#1662 on groups.io</a>) — Eduardo Fuentes's checklist for a black screen (UA78L12, LM1889, upper 4416 RAM) and the piggyback RAM test.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1833">Video Blurry; was: TS 2068 - Sound/Hissing Problem</a> (<a href="https://ts2068.groups.io/g/main/message/1833">#1833 on groups.io</a>) — It traced composite video noise to the internal switching supply and introduced the separate 7805 feed to the SCLD.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1436">T/S 2068 Power Supply Replacement</a> (<a href="https://ts2068.groups.io/g/main/message/1436">#1436 on groups.io</a>) — It covers replacement bricks (Jameco 191652), how the original supply is built, and regulator upgrades.</li>
+<li><a href="../../threads/t/stars-my-first-basic-graphics-test-program-177/">My Alternate T/S 2068 Computer - Recapping?</a> (<a href="https://ts2068.groups.io/g/main/message/177">#177 on groups.io</a>) — Carl's LCR-meter data showing that original 2068 capacitors are mostly still good, which argues against routine recapping.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/0">Looks like I found the documentation for my Diagnostics Cartridge...</a> (<a href="https://ts2068.groups.io/g/main/message/0">#0 on groups.io</a>) — Carl's 1985 TS2068 diagnostic cartridge source and manuals were recovered and later analyzed with AI.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1170">Regarding Improving Stock Video</a> (<a href="https://ts2068.groups.io/g/main/message/1170">#1170 on groups.io</a>) — A hands-on walkthrough of the 7812 and R-78E5 power and video mods, including where to cut traces and what rail voltages to expect.</li>
+<li><a href="../../threads/t/an-art-rogram-765/">TS2068 Sound Issue</a> (<a href="https://ts2068.groups.io/g/main/message/765">#765 on groups.io</a>) — It covers fixing a silent 2068 by sourcing AY chips and replacement speakers, and explains the 45-ohm speaker.</li>
 </ul>
 <h2 id="all-threads-190">All threads (190)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
@@ -1469,6 +1470,12 @@
 <td>Floppy Days Podcast - Ra</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/looks-like-i-found-the-documentation-for-my-diagnostics-cart-6591/">Looks like I found the documentation for my Diagnostics Cartridge...</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/6591">16 💬</a></td>
+<td>2026-10-25</td>
+<td>Carl Miles</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/picked-these-up-recently-from-argentina-6736/">Picked these up recently from Argentina...</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/6736">16 💬</a></td>
 <td>2024-07-09</td>
@@ -1545,12 +1552,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/6608">11 💬</a></td>
 <td>2024-05-30</td>
 <td>patrick.jl.leclerc</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/looks-like-i-found-the-documentation-for-my-diagnostics-cart-6591/">Looks like I found the documentation for my Diagnostics Cartridge...</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/6591">11 💬</a></td>
-<td>2024-05-28</td>
-<td>Carl Miles</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/t-s-video-board-monitor-questions-8706/">T/S Video Board/Monitor Questions</a></td>
@@ -2099,6 +2100,12 @@
 <td>Claudius</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/2068-repair-help-9980/">2068 repair help</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/9980">4 💬</a></td>
+<td>2026-10-19</td>
+<td>Retro Dreamstate via gro</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/terribly-fuzzy-and-black-and-white-video-1000893/">terribly fuzzy and black and white video..</a></td>
 <td><a href="https://archive.org/details/ts2068messages">4 💬</a></td>
 <td>2006-02-23</td>
@@ -2139,12 +2146,6 @@
 <td><a href="https://archive.org/details/ts2068messages">4 💬</a></td>
 <td>2007-10-03</td>
 <td>zxbruno</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/2068-repair-help-9980/">2068 repair help</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9980">3 💬</a></td>
-<td>2026-10-18</td>
-<td>Retro Dreamstate via gro</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/problem-with-power-supply-or-ts2068-1000832/">Problem with power supply or TS2068</a></td>
@@ -2357,16 +2358,16 @@
 <td>David Anderson</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/extra-powersupply-1001144/">Extra powersupply</a></td>
-<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
-<td>2006-11-27</td>
-<td>Tony</td>
-</tr>
-<tr>
 <td>TS2068 pico and video cards</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9985">1 💬</a></td>
 <td>2026-10-14</td>
 <td>RichJ</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/extra-powersupply-1001144/">Extra powersupply</a></td>
+<td><a href="https://archive.org/details/ts2068messages">1 💬</a></td>
+<td>2006-11-27</td>
+<td>Tony</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/ts2068-in-need-of-repair-1000779/">TS2068 in Need of Repair</a></td>

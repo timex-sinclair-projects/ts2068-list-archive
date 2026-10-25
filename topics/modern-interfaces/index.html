@@ -1320,10 +1320,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#all-threads-152" class="md-nav__link">
+  <a href="#all-threads-151" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All threads (152)
+        All threads (151)
       
     </span>
   </a>
@@ -1349,25 +1349,25 @@
 
 <h1 id="pico-modern-interfaces-unodos-etc">Pico / modern interfaces (UnoDos, etc.)</h1>
 <p><em>Modern interfaces and storage — UnoDos, Pico/RP2040 devices, divMMC/ZXMMC, SD-card solutions, USB adapters.</em></p>
-<p><strong>152 threads · 1108 messages · 2002-08-04 → 2026-10-18</strong></p>
-<p>Most of this topic is the TS-Pico. Ricardo Calcagno (Argentina) announced it in November 2022 as a storage solution for the TS2068, which never had an equivalent of the Spectrum's DivIDE or Dandanator. It connects the 2068 to a Raspberry Pi Pico for loading and saving BASIC and code from SD card, switching external ROMs and emulating cartridges. Gustavo Pane reworked the electronics, with schematics and Gerbers on GitHub. Ricardo said the idea drew on Dr Beep's PC-ZX interface, and by 2024 he counted about a dozen people on the TS-Pico dev team. Commands are embedded in LOAD/SAVE strings with a "tpi:" prefix, which Kevin compared to Commodore's LOAD "$",8. Ryan Gray suggested using the PI token or extended keywords instead. Ricardo explained how the Pico maps HOME ROM, EX-ROM and /ROSCS accesses onto 64K Flash/SRAM blocks. A custom Spectrum ROM ships with it, and mapping a cartridge ROM such as OS-64 into the DOCK bank was in progress. Jeff Burrell explained why MicroPython could only ever run on the Pico with the 2068 as a terminal. Jon designed a resin-printed TS Pico enclosure, and David Anderson planned a batch run.</p>
-<p>The early-user threads record the common problems. "J Invalid I/O device" errors on LOAD "tpi:..." could be cleared with SAVE "tpi:close" after power-on. The directory is listed with LOAD "tpi:dir", not SAVE. The SD card needs a /TAP folder at its root, and Ricardo recommended a fast card such as a SanDisk V30. Firmware is updated by holding BOOTSEL and dragging a UF2 file onto the Pico, while custom commands mean writing MicroPython in Thonny. François Lanciault found an early ROM bug that broke high-resolution mode. Gustavo fixed it, and the fix explains why Hi Color Hero failed on some Picos and worked on others. Custom tape loaders and video streaming (raised in Jon's TSAnim thread, which David ran on a real 2068 with the Pico and PicoVideo board) were still on the to-do list.</p>
-<p>The Spectrum route was the other path. Adam Trionfo plugged a divMMC into his 2068 through David's Twister board with a Spectrum ROM and got instant TAP/TZX loading and a working Kempston port, though it sometimes froze while booting. That thread turned to power: David looked at the divMMC's load, and Neil C. cited the January 1989 UPDATE warning that peripherals overload the 2068's 1 A regulator. In 2025 David Laffineuse plugged a divMMC Future straight into a 2068 without a Twister and killed the Z80 and RAM and blew traces; after replacing chips he sent the board to Carl Miles. Jeff Burrell built an FPGA setup that booted the 2068 as a Spectrum with UnoDos or esxDOS and 1 MB of SRAM. In the resulting syntax discussion, François proposed Interface 1 microdrive syntax, as Interface1bis used for eight SD "drives". Jeff's video upgrade board thread pointed to ZX-VGA-JOY, ZX-HD and the ZX-Uno's 2068 configuration.</p>
-<p>The Yahoo-era threads show the same wish years earlier. M. Emrah Oral wanted a divIDE and argued (2008) that one with custom firmware could give the 2068 a Spectrum/2068/128 boot menu. zxbruno's 2008 hardware wish list drew Johnny Red's suggestion of CompactFlash over a hard disk. Mark Martin pointed to Alvin Albrecht's FPGA project with IDE. Several threads only drifted into the topic: the 2050 modem serial conversion (wiring an RS232-TTL adapter to the 8251), the disk-systems overview (FDD3000 in FUSE is the only emulated disk system), Josef Jelinek's loading-screen thread and a Raspberry Pi 4 emulator thread.</p>
+<p><strong>151 threads · 1105 messages · 2002-08-04 → 2026-10-15</strong></p>
+<p>Modern storage on the 2068 started with Spectrum add-ons. In the Yahoo era (2006-2008) M. Emrah Oral was eager to get a divIDE and suggested custom firmware so a 2068 could boot as a Spectrum, a 2068 or a 128 and load snapshots from CF. Johnny Red recommended CF or IBM Microdrive over a 2.5-inch hard disk because they need no extra power supply. In 2022 Adam Trionfo plugged a divMMC into his 2068 through David Anderson's Twister board (Spectrum ROM plus Kempston) and found TAP and TZX files loaded instantly. They also saw intermittent boot freezes, which led into a discussion of how little headroom the 2068's 5V regulator has; Neil C. cited a January 1989 UPDATE warning about exactly that. In 2025 David Laffineuse plugged a divMMC Future straight into a 2068 with no Twister, which killed the Z80 and RAM, blew traces, and ended with the board going to Carl Miles for repair. Plugging Spectrum interfaces in without an adapter is the clearest warning in the topic.</p>
+<p>Jeffrey L. Burrell's 2021 video-upgrade proposal (an FPGA board that mirrors writes to video RAM and outputs VGA, with boot ROMs following the LROS/AROS convention) turned into a 2022 FPGA build that booted the 2068 with a Spectrum ROM plus UnoDos or esxDos, backed by 1MB of SRAM. Andrew Owen described the ZX-Uno side (DerbyPro ROMs, esxDOS, a 2068 machine configuration), and jonathan.devaal pointed to ZX-VGA-JOY and ZX-HD. Richard Burt asked for an SD system for the 2068 and TS1000/1500. François Lanciault suggested reusing the Interface 1 microdrive command syntax, as Interface1bis does.</p>
+<p>The TS-Pico, which Ricardo Calcagno (Argentina) announced in November 2022, became the community's main answer. It pairs a Raspberry Pi Pico with the 2068 bus to load and save BASIC and code from a /TAP folder on SD, switch ROMs and emulate cartridges. It serves /ROSCS, /EX-ROM and home-ROM accesses from selectable 64K flash/SRAM blocks, and ships with a customized Spectrum ROM; mapping OS-64 into the DOCK bank was in progress. Gustavo Pane revised the hardware. His design descends from a 1985 interface he used to store 2068 files on a CP/M machine's hard drive, and he plans a multifunction board with serial, Centronics and Wi-Fi tied to the BASIC channels. Commands are embedded in LOAD/SAVE strings (LOAD "tpi:dir", SAVE "tpi:close"). That keeps them compatible with the Timex FDD, though Kevin and Ryan Gray argued for shorter token-based syntax. Firmware updates use BOOTSEL plus a UF2 file, and custom commands are written in MicroPython with Thonny. Jon designed a resin-printed enclosure that David offered to batch-produce.</p>
+<p>Recurring support issues include "Invalid I/O device" on some TAPs, typically ones with custom loaders, plus confusion over the save syntax (RichJ), SD card quality (Paul Anderson), and an early ROM bug that broke high-res mode. Gustavo fixed that bug in later EEPROMs, and it explains Tim Swenson's report that Hi Color Hero would not run on a TS-Pico even though François got it working on a beta unit. Jon's TSAnim double-buffered video player ran on real hardware with the Pico and PicoVideo board. Ricardo noted that the Pico could stream frames fast enough, but the current design blocks overlapping SD fetches with transfers. Josef Jelinek's ECM loading-screen work brought up the Pico again as possible extra memory for preloading images. Open questions include broader custom-loader support, a full public release of the source and documentation, and the multifunction interface.</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="https://ts2068.groups.io/g/main/message/1210">TS Pico interface</a> (<a href="https://ts2068.groups.io/g/main/message/1210">#1210 on groups.io</a>) — Ricardo Calcagno's original announcement of the TS-Pico, with Gustavo Pane's hardware rework and the schematics on GitHub.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/833">Pico up and running, sort of</a> (<a href="https://ts2068.groups.io/g/main/message/833">#833 on groups.io</a>) — First-user troubleshooting: Invalid I/O device errors, the SAVE "tpi:close" workaround, UF2 firmware updates and a planned 2-slot expansion board.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/840">Question about TS-Pico</a> (<a href="https://ts2068.groups.io/g/main/message/840">#840 on groups.io</a>) — How the Pico maps HOME, EX-ROM and DOCK memory, plans for loading OS-64 as a cartridge ROM, and why Python cannot run natively on the Z80.</li>
-<li><a href="../../threads/t/online-user-group-meeting-feb-7-9pm-est-705/">Shorter TS Pico Commands</a> (<a href="https://ts2068.groups.io/g/main/message/705">#705 on groups.io</a>) — Debate over the tpi: command syntax and token alternatives, plus Gustavo Pane's plans for a multifunction serial/Centronics/Wi-Fi interface.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/671">tsPico sd card saves</a> (<a href="https://ts2068.groups.io/g/main/message/671">#671 on groups.io</a>) — Corrected command sequence for SD saves and directories, MicroPython/Thonny for custom commands, and the EEPROM upgrade for the hi-res bug.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1455">I Got My Spectrum divMMC Today!</a> (<a href="https://ts2068.groups.io/g/main/message/1455">#1455 on groups.io</a>) — divMMC running on a 2068 through a Twister board with Spectrum ROM; Kempston port, boot freezes and power-supply load.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/56">Issue with a TS 2068</a> (<a href="https://ts2068.groups.io/g/main/message/56">#56 on groups.io</a>) — Cautionary case: a divMMC Future plugged in without a Twister damaged the Z80, RAM and traces.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1287">UnoDos and the TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/1287">#1287 on groups.io</a>) — Jeff Burrell's FPGA board booting the 2068 with UnoDos or esxDOS, and the Interface 1 syntax suggestion for a new SD interface.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/193">Tape Programs on the TS Pico</a> (<a href="https://ts2068.groups.io/g/main/message/193">#193 on groups.io</a>) — Loading multi-part TAP games on the Pico and SD card reliability problems.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1969">One big mistake timex made...</a> (<a href="https://ts2068.groups.io/g/main/message/1969">#1969 on groups.io</a>) — Yahoo-era proposal that a divIDE with custom firmware could give the 2068 a Spectrum/2068/128 boot menu.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1289">UnoDos and the TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/1289">#1289 on groups.io</a>) — Jeff Burrell's FPGA board booting the 2068 with UnoDos/esxDos, and the debate over command syntax for a new SD interface.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1212">TS Pico interface</a> (<a href="https://ts2068.groups.io/g/main/message/1212">#1212 on groups.io</a>) — Ricardo Calcagno's announcement of the TS-Pico, the community's main modern storage interface.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/842">Question about TS-Pico</a> (<a href="https://ts2068.groups.io/g/main/message/842">#842 on groups.io</a>) — Explains how the TS-Pico maps ROM, EX-ROM and DOCK banks and covers the OS-64 and MicroPython-terminal ideas.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/707">Shorter TS Pico Commands</a> (<a href="https://ts2068.groups.io/g/main/message/707">#707 on groups.io</a>) — Design discussion of the tpi: command syntax and Gustavo Pane's background and multifunction interface plans.</li>
+<li><a href="../../threads/t/2050-modem-to-rs232-zebra-kit-673/">tsPico sd card saves</a> (<a href="https://ts2068.groups.io/g/main/message/673">#673 on groups.io</a>) — Practical troubleshooting of SD saves and directory commands, plus firmware and EEPROM upgrade notes.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/835">Pico up and running, sort of</a> (<a href="https://ts2068.groups.io/g/main/message/835">#835 on groups.io</a>) — Early user reports on the TS-Pico covering I/O errors, the UF2 update process and a shorter expansion board.</li>
+<li><a href="../../threads/t/missing-pages-from-t-s-2068-personal-color-tech-ref-manual-1457/">I Got My Spectrum divMMC Today!</a> (<a href="https://ts2068.groups.io/g/main/message/1457">#1457 on groups.io</a>) — Shows divMMC working on a 2068 through the Twister board, along with boot freezes and power-supply load concerns.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/59">Issue with a TS 2068</a> (<a href="https://ts2068.groups.io/g/main/message/59">#59 on groups.io</a>) — A cautionary case where a divMMC Future plugged in without a Twister damaged a 2068.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1347">Video Upgrade Board for TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/1347">#1347 on groups.io</a>) — Origin of the FPGA expansion-board concept and pointers to ZX-Uno, ZX-VGA-JOY and ZX-HD.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/476">TSAnim: Full motion video on the T/S 2068 (all 4 frames of it)</a> (<a href="https://ts2068.groups.io/g/main/message/476">#476 on groups.io</a>) — Tests the TS-Pico and PicoVideo with animation and covers the Pico's streaming limits.</li>
 </ul>
-<h2 id="all-threads-152">All threads (152)</h2>
+<h2 id="all-threads-151">All threads (151)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
 <table>
 <thead>
@@ -2034,12 +2034,6 @@
 <td>Thomas Hynes</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/2068-repair-help-9980/">2068 repair help</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/9980">3 💬</a></td>
-<td>2026-10-18</td>
-<td>Retro Dreamstate via gro</td>
-</tr>
-<tr>
 <td><a href="../../threads/t/a-few-questions-7177/">A Few Questions</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/7177">3 💬</a></td>
 <td>2024-10-09</td>
@@ -2262,6 +2256,12 @@
 <td>David Anderson</td>
 </tr>
 <tr>
+<td>Mutual Timex Hobby; was: Re: [TS-Pico] Problem .dck files</td>
+<td><a href="https://ts2068.groups.io/g/main/message/7300">1 💬</a></td>
+<td>2024-11-11</td>
+<td>Adam Trionfo</td>
+</tr>
+<tr>
 <td>TS2068 Pico video</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9959">1 💬</a></td>
 <td>2026-10-12</td>
@@ -2284,12 +2284,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/5226">1 💬</a></td>
 <td>2023-12-12</td>
 <td>Richard Burt</td>
-</tr>
-<tr>
-<td>Mutual Timex Hobby; was: Re: [TS-Pico] Problem .dck files</td>
-<td><a href="https://ts2068.groups.io/g/main/message/7300">1 💬</a></td>
-<td>2024-11-11</td>
-<td>Adam Trionfo</td>
 </tr>
 </tbody>
 </table>
