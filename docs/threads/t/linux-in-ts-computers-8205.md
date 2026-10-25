@@ -16,8 +16,3 @@
 ## Indexed under
 
 [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Other retro computers](../../topics/other-retro.md)

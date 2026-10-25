@@ -41,8 +41,3 @@
 ## Indexed under
 
 [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [User group meetings & events](../../topics/meetings.md) · [Other retro computers](../../topics/other-retro.md)

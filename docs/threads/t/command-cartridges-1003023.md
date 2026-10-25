@@ -21,8 +21,3 @@ Can anyone describe for me please the differences between the black cartridges a
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md)

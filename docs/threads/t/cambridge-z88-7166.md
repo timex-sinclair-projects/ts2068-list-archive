@@ -109,8 +109,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Prototypes & rarities](../../topics/prototypes.md) · [Repair & restoration](../../topics/repair.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md) ([↳ #7208](https://ts2068.groups.io/g/main/message/7208))
-
-
-## Indexed under
-
-[Prototypes & rarities](../../topics/prototypes.md) · [Repair & restoration](../../topics/repair.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md) ([↳ #7208](https://ts2068.groups.io/g/main/message/7208))

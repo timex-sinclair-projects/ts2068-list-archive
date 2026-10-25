@@ -1,60 +1,12 @@
-{
-  "summary_md": "The productivity and utility side of the TS2068 keeps coming back to 64-column text and to the Zebra Systems catalogue. In the Yahoo era, Al Hartman and William McBrine sorted out the word processors (2015): Tasword was a Spectrum port drawing 4-pixel-wide characters, MScript was what Al used because it supported the Zebra disk system, and the OS-64 cartridge looks more like MScript. The 2023 \"64 Column Mode Support\" thread followed David Anderson's scans of Timex internal documents. Gustavo Pane traced Carol Corcoran's 64-column routine to Appendix C of the technical manual (and to \"Basic 64\" in Portugal), noted that David Solly made the OS-64 version, and Ryan Gray mapped OS-64's memory use. OS-64 runs in monochrome high-res mode, so its print and FDD/RS-232 drivers and its fonts sit in the unused attribute areas of the two display files. Jay Carlson wrote a selective BASIC renumber utility while working in OS-64 on a Twister/HDMI setup, and Chris Nystrom recalled using their own Text Editor 2000 to print a full-width user-group newsletter in two halves on the TS2040.\n\nGraphics tools are the other big strand. In 2009 Al Hartman objected to Zebra's Graphics Designer being archived without Stewart Newfeld's permission and offered cheap legitimate copies instead. By 2023 David was archiving Zebra tapes himself (Tech-Draw, Sprites 2068, Bob Swoger's QED editor), and Adam Trionfo found that Tech-Draw needs the Zebra graphics interface and tablet. Ryan used leiradel's tape2wav to turn opaque TZX blobs back into WAVs that tzxtools could re-encode, and Joe VandeZande's Greaseweazle images of Zebra FDD 3-inch disks were extracted with Johnny Red's TOMATO and similar tools. For image conversion, the 2023 thread turned up img2spec/Spectrumizer and the ZX Spectrum Image Composer. By 2026 David's Retro Pixel Converter had TS2068 extended-colour and 64-column modes, debugged by Josef Jelinek, who then produced Blade Runner \"loading screens.\" Jon built TSVideoCodec, an SCLD-aware delta video codec that outputs .tap or DCK cartridge images with AY sound. François Lanciault's 1980s VU-3D AT-AT model and the Timex digitizer PCB revival (Tim H, Willie Jones) round out the graphics side.\n\nDeveloper utilities came up too. Jeffrey Burrell wrote tapToCart to put BASIC programs on AROS cartridges, Ryan adapted QuickFont v2.3 to detect when it is running from a DCK, and Carl Miles and Ryan's TS1510 clone cartridges use a p2ts1510 tool. Tim Swenson's tsmake preprocessor for zmakebas handles 2068-only tokens. David typed in Bob Mitchell's FRAMES-based Digital Clock, added CLEAR 65019 so it survives NEW, and wrote AdamPhone (tone dialling plus a clock). Adam got Tad Painter's software Speech Synthesizer running. Mike Druckenmiller and others discussed Dan Tandberg's Rampager monitor.\n\nMany threads here only drift into the topic. They include the Metagraphics and Timeblasters archiving threads (tape recovery more than utilities), the Yahoo file-upload notifications, the 2004 cartridge-rarity list (where VU-Calc and VU-File carts were judged nonexistent), the blank-tape recommendations thread, a Zoom meeting announcement, and the \"Guide to Games\" book thread, which turned into the image-converter discussion.",
-  "key_threads": [
-    {
-      "num": 832,
-      "title": "\"64 Column Mode Support\" from T/S BASIC; was: New Timex documents uploaded",
-      "why": "Traces the origins of the 64-column routine and OS-64, and maps where OS-64's drivers and fonts sit in memory."
-    },
-    {
-      "num": 1220,
-      "title": "BASIC to cartidge",
-      "why": "Jeffrey Burrell's tapToCart for turning BASIC into AROS DCK cartridges, with Ryan's QuickFont adaptation."
-    },
-    {
-      "num": 837,
-      "title": "T/S 2068 Image Converter Utility?",
-      "why": "Surveys image-to-SCREEN$ converters (img2spec, ZX Spectrum Image Composer) and how the results look on real hardware."
-    },
-    {
-      "num": 81,
-      "title": "That Guide to Games book and a new fun toy",
-      "why": "Introduction and debugging of David's Retro Pixel Converter with TS2068 modes."
-    },
-    {
-      "num": 27,
-      "title": "TS2068 SCLD-aware video codec",
-      "why": "Jon's TSVideoCodec: delta-encoded extended-colour video with AY sound on cartridge images."
-    },
-    {
-      "num": 1048,
-      "title": "A plethora of programs",
-      "why": "Archiving of Zebra Tech-Draw, Sprites 2068 and QED, plus the tape2wav/tzxtools recovery trick."
-    },
-    {
-      "num": 1200,
-      "title": "Zebra FDD 3” sk images",
-      "why": "Greaseweazle imaging of Zebra FDD disks and extracting programs from them."
-    },
-    {
-      "num": 854,
-      "title": "Renumber Programs",
-      "why": "A selective BASIC renumber utility and how Sinclair BASIC stores line numbers."
-    },
-    {
-      "num": 1111,
-      "title": "Clock program",
-      "why": "FRAMES-based digital clock utilities and the CLEAR/RAMTOP technique for keeping machine code resident."
-    },
-    {
-      "num": 1829,
-      "title": "Some news. Also looking for Zebra Systems Graphics designer",
-      "why": "Al Hartman's copyright objection over Zebra Graphics Designer and offer of legitimate re-releases."
-    },
-    {
-      "num": 1603,
-      "title": "Hello, new user here with some questions...",
-      "why": "Comparison of Tasword, MScript and the OS-64 64-column word processing options."
-    }
-  ]
-}
+{"summary_md":"Utility and application software comes up in the archive mostly through preservation work, not as one running discussion. In 2009 zxbruno tried to recover Zebra Systems' Graphic Designer and its graphics tapes. Al Hartman, one of its authors, objected to Zebra software being posted without Stewart Newfeld's permission and offered to sell copies himself (about $9.95 with manual, plus Car Sign Designer and some 2068 titles such as the Zeus Assembler). On groups.io David Anderson archived Zebra tapes including Tech-Draw and Sprites 2068, plus QED, an editor by Bob Swoger. Adam Trionfo found that Tech-Draw needs the Zebra Graphics Interface and graphics tablet, and nobody yet knows how to emulate that hardware. Joe Vandezande's Zebra FDD 3-inch disks were imaged with CPCDiskXP and a Greaseweazle. Johnny Red (Joao Encarnado) pointed to the TOMATO tool for pulling TOS disk contents into TAP files, and Gustavo pane posted a directory listing of the disk images.\n\nThe group built and refined many tools for getting programs onto the machine. Tim Swenson's tsmake script combined with zmakebas turns ASCII BASIC into TAP files by mapping the 2068-only tokens (SOUND, ON ERR, RESET, STICK, FREE). Jeff Burrell studied the AROS cartridge header in the States & Capitals DCK and wrote tapToCart, a Python BASIC-to-cartridge converter. Ryan Gray fixed a bug in it and used it to get QuickFont v2.3 running as a DCK, which meant moving its machine code because PEEKs see RAM rather than the cartridge. Ryan also updated p2txt and hex2rem, used tape2wav and tzxtools to clean up TZX archives, and wrote p2ts1510 to make ROM files for Carl Miles's TS1510 clone cartridges. Jay Carlson posted a renumber program that leaves chosen line ranges alone and tested it under OS-64, Spectrum and 2068 modes. Ryan explained the 5-byte floating-point numbers stored after CHR$ 14 in BASIC lines and mapped OS-64's memory: the print and FDDRS232 drivers and the fonts sit in the unused attribute areas of the two display files. Gustavo noted that Carol Corcoran's 64-column code appears in revised form in Appendix C of the technical manual.\n\nOther threads covered smaller utilities and the history of applications. David typed in Bob Mitchell's FRAMES-based Digital Clock and added CLEAR 65019 so the machine-code clock keeps running after NEW (restarted with RANDOMIZE USR 65020). He also shared AdamPhone, a pulse dialer with a phone directory and clock. Adam recorded the Speech Synthesizer (2068) demo by Tad Painter; it only runs with its speech library loaded, and a 1 kHz low-pass filter helped the sound. Chris Nystrom described his Text Editor 2000, which printed the left and right halves of a page on the narrow printer to be taped together. Adam archived Dan Tandberg's Metagraphics from Calliope Software, read with ZX81 Tape Converter despite errors; the Rampager monitor remains lost. Several threads drifted in from elsewhere: a newsletter-scanning post that became a digitizer PCB revival (Tim H and Willie Jones routing the board), a meeting notice that turned to François Lanciault's VU-3D AT-AT model, and a blank-tape thread.\n\nImage conversion became a large thread of its own. In 2023 Adam asked how to show his own pictures on a 2068. David pointed to img2spec/Spectrumizer, and Bruno Florindo mentioned a new ZX Spectrum Image Composer. In 2026 David released retro-pixel-converter (github.com/factus10/retro-pixel-converter) with 2068 modes. Josef Jelinek reported bugs: the 64-column mode had square pixels instead of 2:1, extended-color bright black was wrong, and colorDist had its weights swapped. Josef then used it to convert ECM loading screens such as R-Type and Blade Runner stills. Jon built TSVideoCodec (SVD, an SCLD-aware delta codec for extended color mode) that produces TAP or cartridge video demos with AY sound through audio2ay. Open questions are how these run on real hardware and in EightyOne, and whether more memory (for example TS Pico) would allow longer slideshows.","key_threads":[
+{"num":1227,"title":"BASIC to cartidge","why":"Jeff Burrell's tapToCart work showed how BASIC programs become AROS DCK cartridges, with Ryan Gray's fixes and the QuickFont adaptation."},
+{"num":844,"title":"T/S 2068 Image Converter Utility?","why":"Gathered the available SCREEN$ image converters and tested them on a real 2068."},
+{"num":89,"title":"That Guide to Games book and a new fun toy","why":"Introduced retro-pixel-converter with 2068 modes and Josef Jelinek's bug report on aspect ratio, ECM colors and color weighting."},
+{"num":35,"title":"TS2068 SCLD-aware video codec","why":"Jon's TSVideoCodec produces extended-color-mode video demos as TAP or cartridge images with AY sound."},
+{"num":839,"title":"\"64 Column Mode Support\" from T/S BASIC; was: New Timex documents uploaded","why":"Covers the history of the 64-column and OS-64 code and Ryan Gray's OS-64 memory map."},
+{"num":861,"title":"Renumber Programs","why":"Jay Carlson's selective BASIC renumber utility, plus an explanation of how Sinclair BASIC stores line numbers."},
+{"num":1055,"title":"A plethora of programs","why":"Archived Zebra Tech-Draw, Sprites 2068 and QED, and set out a TZX/WAV cleanup workflow using tape2wav and tzxtools."},
+{"num":1207,"title":"Zebra FDD 3” sk images","why":"Imaged the Zebra FDD disks and identified TOMATO for extracting TOS disk files."},
+{"num":1422,"title":"TS2068 Music Maker; was: Thank you, Tim Swenson!","why":"Set up zmakebas with tsmake as the group's standard way to turn text BASIC into TAP files."},
+{"num":1118,"title":"Clock program","why":"A FRAMES-based machine-code clock made to survive NEW using CLEAR, plus the AdamPhone dialer."}
+]}

@@ -68,8 +68,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) ([↳ #941](https://ts2068.groups.io/g/main/message/941)) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)
-
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) ([↳ #941](https://ts2068.groups.io/g/main/message/941)) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)

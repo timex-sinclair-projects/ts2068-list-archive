@@ -72,12 +72,12 @@ From 2023 the 2050 itself became a project. Carl Miles showed a rare unit with a
 | [Phone Line Simulators](../threads/t/phone-line-simulators-7005.md) | [3 💬](https://ts2068.groups.io/g/main/message/7005) | 2024-09-10 | SuperMikeNJ |
 | [Regarding the TS2050 and other Sinclair modems (Ethernet/TS2068)](../threads/t/regarding-the-ts2050-and-other-sinclair-modems-ethernet-ts20-1001341.md) | [3 💬](https://archive.org/details/ts2068messages) | 2007-08-08 | kb0oyz |
 | ["Sinclair Survival" and ""Across the Pond" Timex Columns](../threads/t/sinclair-survival-and-across-the-pond-timex-columns-6024.md) | [3 💬](https://ts2068.groups.io/g/main/message/6024) | 2024-02-13 | Adam Trionfo |
+| [VOIP](../threads/t/voip-1000648.md) | [2 💬](https://archive.org/details/ts2068messages) | 2005-04-09 | Eric Johnson |
 | [wifi modem is getting there](../threads/t/wifi-modem-is-getting-there-9960.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9960) | 2026-10-12 | ArcadeDanger Danger |
 | [115200bps in Timex FDD 3000?](../threads/t/115200bps-in-timex-fdd-3000-1000588.md) | [2 💬](https://archive.org/details/ts2068messages) | 2004-12-22 | Jarek Adamski |
 | [a bit of modem history](../threads/t/a-bit-of-modem-history-6371.md) | [2 💬](https://ts2068.groups.io/g/main/message/6371) | 2024-03-18 | Paul Holmgren |
 | [2050 Modem Boards](../threads/t/2050-modem-boards-1003024.md) | [2 💬](https://archive.org/details/ts2068messages) | 2011-08-24 | pxx1_2000_32724 |
 | [User Manual for Timex Sinclair 2050 Telecommunications Modem](../threads/t/user-manual-for-timex-sinclair-2050-telecommunications-modem-1001310.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-07-28 | george.orr1 |
-| [VOIP](../threads/t/voip-1000648.md) | [2 💬](https://archive.org/details/ts2068messages) | 2005-04-09 | Eric Johnson |
 | [Network interface on 8251 USART](../threads/t/network-interface-on-8251-usart-1000938.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-04-05 | Jarek Adamski |
 | [TS 2068 Twister and Z-Link](../threads/t/ts-2068-twister-and-z-link-1000063.md) | [1 💬](https://archive.org/details/ts2068messages) | 2002-07-20 | Abed Kahale |
 | ISTUG TS2068 BBS | [1 💬](https://ts2068.groups.io/g/main/message/7004) | 2024-09-10 | Adam Trionfo |

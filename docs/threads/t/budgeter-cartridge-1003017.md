@@ -21,8 +21,3 @@ Rick
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md)

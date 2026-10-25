@@ -32,8 +32,3 @@ Has anyone looked at or done anything with the material referenced above?
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [Books & manuals](../../topics/books.md)

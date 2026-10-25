@@ -45,8 +45,3 @@ You're still going to need to run the majority of them with a Spectrum ROM cart.
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md)

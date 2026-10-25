@@ -674,8 +674,3 @@ Al, could you please post pics of the NTSC Spectrum? Thanks.
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [Other retro computers](../../topics/other-retro.md)

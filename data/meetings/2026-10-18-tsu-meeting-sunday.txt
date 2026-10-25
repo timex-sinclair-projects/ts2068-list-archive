@@ -1,0 +1,1121 @@
+ this computer all right it is um the third sunday in october god it's the 18th and it's
+ already the third sunday um and we are gathered here today to talk about nerdiness as per usual
+ do we ever talk about anything else besides nerdiness um
+ um joseph i suspect you may have some uh updates you want to talk about um jeremiah
+ has has rejoined us after after going away to do more interesting things i suspect
+ um and the last time we heard from jeremiah he was working on a video game so i'm gonna
+ i'm going to ask jeremiah about that in just a second um i just want to say that uh uh i have
+ like many other folks here i have been abusing and misusing claude as much as possible and this
+ morning i was working on a project that um that needed some reference information about the bus
+ expansion unit that timex never put out and a number of years ago lon hildreth one of the timex
+ programmers uh had joined us and in that meeting he pulled out this big old box and he's like you
+ know pulling out these papers and showing us you know all these all these wonders that he had
+ thrown in a box when he you know when timex shut down and they just he put him in a closet and
+ didn't look at him and um he sent me that box quite a while ago and i scanned it all and sent
+ it back to him it's up on archive.org um there's some there's a bunch of really interesting um
+ memos internal memos from timex like there's one describing the the bus expansion unit sort of in
+ terms of what its features would be um but what was really really interesting was his handwritten
+ notebooks, right? So there's like this, there's this one spiral bound notebook that's up there
+ that has all of his notes about working on CPM, porting CPM to the 2068. And it's all
+ handwritten. And so a year or so ago, I sat down over a number of sessions and just typed it all
+ into, you know, a word processor of some sort
+ and converted it to a plain text document.
+ And that took quite a while.
+ So this is Z80 assembler or this is what you're talking about?
+ Yeah, it's all this machine.
+ Yeah, right.
+ It's all these notes about the machine, about, you know, CPM
+ and lots and lots of handwritten assembly code.
+ Yeah.
+ Yeah, yeah.
+ So you typed it, and it doesn't assemble to anything.
+ Well, it would assemble, but it doesn't do anything.
+ Right, right, because it's all snippets.
+ Sure, gotcha.
+ And it documents, you know, things like he was thinking about issues of, you know, how to do the 64-column screen that CPM would have wanted and that sort of thing.
+ Among other things that Lon had were the original, you know, this paper was called Green Bar back in the day, what was like 14-inch wide tractor-fed paper, right, printouts of some of the code examples that were in the back of the technical manual, right?
+ so there's a um then these were called the application something or rather library um
+ and these were things that you know that were meant to be distributed to people who wanted
+ to write software for the 2068 and how to do stuff right and um this one woman kind of like
+ the technical manual or uh yeah yeah it's it's it's the stuff that's in the back of the technical
+ manual okay um so this woman virginia corcoran had written a bunch of these routines one of them
+ was for displaying 40 columns of text another one's for displaying 80 columns of text
+ and both of those define a narrower um uh you know character uh set and then there was this one
+ for doing dual screen printing so you could you know you could tell the timex that you wanted two
+ two screen files the tool two display files that is and you could you know you could print on the
+ one display file and while the user is looking at that you could send print commands to the other
+ display file and have it all set up and then just you know flip a bit and it would you know show the
+ other one right um anyway there was um there was this other set of notes that lon had about the
+ bus expansion unit full of code you know again handwritten yeti assembly code and and i looked
+ at it this morning and i was like hmm this obviously is not going to ocr because it's just
+ pure handwriting right i mean there's like four pages of of type notes 90 pages in total right
+ so i i shared it with claude and i said you know can you transcribe this and um claude uses a vision
+ model versus um you know like archive.org uses an ocr uses ocr software to whisper i think it's
+ called the the vision model yeah i'm not sure um but it's how you know wait that's for audio
+ recordings i'm sorry it's it's how it can look at a picture right and figure out what's in the
+ picture right um and this works for text so 90 some odd pages of hand written notes just boom
+ like you know 40 minutes later i've got a markdown file of this stuff oh well if you could do that
+ can you do this other file uh so things that i thought i would never get to just because they
+ would be like you know so daunting of a task converting that that dual screen um um library
+ from green bar printout to actual code it did that um i had to do the 40 column and the 80 column
+ listings as well so in converting the dual screen thing you know it does it as as uh virginia typed
+ it and then it tells me and and then it tells me oh there's these bugs in it and i was like well
+ can you fix those and so it tells you there's bugs like miss miss like bugs in the code or
+ yeah yeah yeah like there's like uh there's a couple bugs in terms of uh if you do something
+ wrong it obliterates the display file um there's no boundary checking so if you send a value larger
+ than you know 250 or something like that it can go you know can go sideways so not only does it
+ not only did it build a tap file from the original source it built one that worked from the other
+ source and i'm like okay well now can you write an article on how to how to actually use this thing
+ and it did that as well um oh yeah yeah so all of this came out of uh all of this came out of
+ In the forthcoming update to the TS Pico software, among the things that I had Claude implement were cat, format, move, erase.
+ These are all, I'm looking at my keyboard, these are all the disk commands that appear under the number keys in the top row.
+ So when the update comes out, you'll be able to use the cat command to get a directory of whatever's on the tab card.
+ The other thing, and this was largely going to be for me, was I wanted it to implement, open, the open, the close, the print, the input, whatever.
+ Because what I wanted to be able to do was open a stream to a file on the SD card and, you know, write text to it and treat it like and also open a, you know, what we used to call a random access file with, you know, a fixed field length.
+ And then you can just, you know, sort of jump around and get things out because this all goes back to my love of databases, Adam.
+ I'm just waiting for you to poke fun at me on this.
+ One of the very first things I did when a friend of mine got his 2068, I went over to his house.
+ I'm playing with, I read the manual like, oh, cool.
+ It's got open and close and et cetera.
+ And I was already familiar with how to use those things on the Trash 80 and some of the other computers.
+ And so my very first thing was, I'm going to write a database.
+ Of course, open and close don't work on tape.
+ They don't, you know, they're broken in that sense.
+ So you'll get open and close in the forthcoming update to the Pico software.
+ um both for like straight straight text files where you just want to write something append
+ to it and keep going or for uh random access files or even for um um binary files so if you
+ want to be able to send any character to the file you can do that um yeah all of this came about out
+ of out of that oh no right sorry because so the thing was uh i was curious because i've read
+ articles about you know the people wrote in the past about how to do channels and streams these
+ are the two things involved in um in the uh using the open close etc and the let me see if i get
+ this right the channel is the um is the means uh so the the timex has three channels built in one
+ for the keyboard one for the screen and what's the third is the third for the
+ lower half of the screen I can't remember so you have like you have one
+ is K that's for the keyboard s is for the screen they had planned a bunch of
+ things like T for the micro drive etc and so the Pico implements an F
+ f channel for saving a file to the floppy to the to the sd card sorry and the d channel for getting
+ a directory uh getting data out of the directory so you could you know open the directory say show
+ me files of this type and it'll just send them back to you as and you can process them however
+ you want um so i've read articles about this but nothing really sort of explained and then how is
+ it that you actually write this code right and I was like hey how did you how did you Claude
+ figure this out um so I you know had it write me a little article on how channels and streams work
+ and how you write a channel code and it gives it gives a little example code for writing a channel
+ that acts as a uh a little ram uh ram buffer so you can you know write stuff to and from it
+ really cool shit um definitely using my uh claude subscription uh value today
+ and you muted yourself what you actually uh said reminded me of of similar thing uh that
+ because i mentioned at uh work like in a retro group that uh i i discovered this uh this
+ interesting book that i haven't seen before uh this was this one like ql quick assembly language
+ or quick machine language right and the the interesting part is that this book has just
+ introduction to like assembly language but from like half of the book there was just listing for
+ assembler and disassembler it starts like half of the book and it just by a basic listing for
+ singular ql and it goes like assembler disassembler right so you can basically just buy a book not
+ even have any software right and you can start doing a machine code and so on and i just mentioned
+ it like that that this is like really hardcore for people like that they don't know what what
+ they have now right because you not only have to have to program by hand but also you need to
+ program the program to program right so and uh and and one colleague was like oh yeah i i found a pdf
+ so let me scan it and uh and he was he put it some through through like cloth i think it was at the
+ time and he said yeah yeah he he managed to do all the things it was like weird basic right so
+ so he didn't know exactly but he managed to translate it to everything text and he said oh
+ and on the line 500 there is missing a basic command so okay and now and now it's on github
+ actually fixed right and i don't know if anybody tried that because it's kind of uh hardcore to
+ to use basic to compile assembly now on one machine where yeah you you probably don't need
+ to use it but it was interesting that that not only uh did the claude do what you asked but it
+ it like oh by the way you have you have mistakes there and it was cut off and yeah that so i get
+ get that all the time because i have this um i have this little uh thing in my plug-in in my
+ wordpress site that goes off to the cloud api and it sends um it'll send the uh the program code
+ and figure out you know what the program does what it you know based on the source code right
+ and it's basic or whatever and always it comes back with and here's the weird little quirks
+ about the programming right like you know it says go to this line number that line number doesn't
+ exist because you can do that in Sinclair
+ Basic and not have an error.
+ Or it'll say things like,
+ this variable is wrong, this variable
+ never gets used.
+ It's astounding
+ how it manages to pick this up.
+ I think we've
+ approached the point of
+ this stuff is effectively
+ magic. So David,
+ you have to kind of teach it though, right?
+ I haven't used Cloud yet. One of these days I'm going to.
+ So how long
+ does it take to get into
+ the to the mode that you're talking about well um for for somebody coming in now um john has built
+ uh he has a github repository for you know using ai to do this kind of work i have built a
+ repository just for the 2068 and i like i added these um the things that i was working on today
+ to that repository uh so that you can point claude at the repository and it contains the
+ technical manual written rewritten in uh sorry not rewritten um transcribed to markdown it contains
+ um disassemblies of the home and x-rom it's got all this kind of resources that would help you
+ know claude or you know another ai figure out or a person all those weird little yeah sure all
+ those weird little details about the 2068 in order to um you know in order to write code for it um
+ and and to you know to joseph's point you know claude doesn't do assembly it'll it'll write
+ directly in z80 you know and generate the bytecode directly i bet john has experienced that with the
+ code that he's had john you use codex right yeah i use both but yeah mostly codex for these projects
+ and and yes i've had it just write z80 code and giving me binaries directly without needing an
+ assembler before but but uh my workflows mostly have the assemblers integrated now yeah uh i saw
+ somebody post on um on facebook that they had written or rather you know they had worked with
+ claude to develop three zx81 programs and my first thought was well you should be using
+ you know 81 and your ai should be running you know all kinds of harness tests and
+ debugging your code directly before it even lands in your lap
+ but i don't see john strobel here today so i'll email john about that um anyway
+ yeah i think that uh just just small addition i think that we maybe overestimate what people do
+ with when programming because it seems that it's it's pretty nicely um teachable job for now the
+ the extreme like neural networks and the llm we use the transformers right and that that even in
+ areas where otherwise llm struggle like generate technical drawing of something right because it
+ knows how to generate like nice images that have a lot of freedom because it can assemble pieces
+ from basically denoising like different ideas together but if you give it like give me some
+ nice technical drawing it's actually much more efficient to do to to create a program that that
+ makes the drawing than the drawing itself and then iterate on that it's it's a it's really
+ expressive in code now that it a lot of things that you see like even the recently generated like
+ music clips with the claw generated it's usually generated as code not as animation for the music
+ so so you basically write let it write a program that that renders all the graphics interactively
+ and working on that interactively is much more efficient than working on some video like cut
+ this person because it's it's much harder problem to recognize on generated video what to do
+ Then to see in the code, oh, it generates this, and then change the code, right?
+ Do this, that stuff, yeah.
+ Yeah, and to your point, I've had Claude design a...
+ Actually, I'll talk about these two things, and then I'll let you guys have fun.
+ So I had Claude design a new version of the TSP Go that has a ESP32 device on the board, and that will run software called Zmodem, Z-I-modem, lets you, you know, connect to bulletin boards over the Wi-Fi to, you know, over the Internet, right?
+ So I needed a terminal program, so I, you know, had to write a terminal program as well.
+ And there was a bizarre moment where it was working on the terminal program, and I had referenced this other, you know, code session.
+ And it said, okay, I've discovered this bug.
+ Do you want me to message the other code session?
+ I was like, yes, go ahead.
+ I'm sure this is the first step to Skynet.
+ But what was really cool about designing the board was it initially tried to do a schematic.
+ And in one of the sessions, it tried to do an ASCII schematic, which is just a nightmare of an idea.
+ So it went back to just doing the net list.
+ And the net list is, you know, it's just this long mathematical list of here's the parts and the pins and how they're connected, which you then can dump into schematic software.
+ You can dump that into PCB layout software, which it did.
+ It went off and it downloaded FreeRouter and dumped it in, you know, gave the size of the board and FreeRouter, you know, did its best.
+ So then I opened yesterday, I think it was, I was like, well, what if we, because John, you asked about using the memory in the Pico board to have, you know, have it available for essentially extended memory.
+ And so I started that conversation.
+ I was like, well, can we do this?
+ And, you know, it started limiting, you know, describing some of the limitations that I
+ already knew, you know, would be a challenge.
+ So then I gave it the information about the bus expansion unit.
+ Oh, yeah, because it was trying to map it all through the dock.
+ And I'm like, wait a minute, you know, Timex planned to have up to 255 banks if you had
+ a bus expansion unit.
+ So that's where I gave it to the information about the Timex's plans for the bus expansion unit and as much reference information as I had.
+ And it looked at that and it said, yeah, OK, this is much better.
+ We'll use these two registers and map it through that.
+ And it's going to be, I think, like four megs of RAM or some ridiculous number.
+ And then it also looked at the Pico code and said, OK, and we'll, you know, we'll build channels so you can treat this as a RAM disk.
+ And I was like, well, yes, we also need to be able to just like retrieve and store a chunk of memory, you know, variable data, whatever.
+ So it's like, yeah, that can go through channels as well.
+ But it started, again, to try to design a board using ASCII schematics.
+ And this is not a thing, you know, that makes any sense with Raspberry Pi Pico chip, which has 40 IO lines.
+ So it immediately fell back to doing the net list.
+ And it just, like Joseph was saying, just maintains this in a piece of software.
+ the part of the challenge with that is if you make a change to the design it has to you know
+ update the net dust and then it has to regen the board so um uh you know there's a there's a bit
+ of a of a challenge right there because free router doesn't maintain the board wiring state
+ um anyway john i will share the mega memory doodad um get hub with you and you can start
+ filing issues about how you want it to work yes i yeah i have a couple of comments there so
+ so first of all the the thing i've been playing with in the last day is doing continuous video
+ streaming from tsp go and so i see the next generation software has some improvements that
+ that will be of help in this regard.
+ So far achieved 80 by 60 at about seven and a half frames per second
+ or doubled on-screen video.
+ So that's working smoothly.
+ And I've played with 160 by 120 and some issues.
+ But anyway, but it's kind of informed, you know,
+ what would be good to have for support for doing this
+ for next generation software.
+ And some of that is already in your next software,
+ I can see, and there may be a few things that I could maybe help suggest there.
+ Perfect. Excellent.
+ And then the other thing I was going to say is that just for my own, generally work purposes, I've trained a quad key CAD skill.
+ So quad for me is just generating key CAD files directly and manipulating those as desired.
+ And I've also written some auto routers with it for very specialized purposes.
+ But that's been quite successful.
+ So very well.
+ Yeah, Claude did offer to, you know, to use KiCat.
+ And I was like, oh, whatever.
+ I don't, you know, whatever floats your boat.
+ I mean, it's such a thing as real.
+ Yeah, yeah, exactly.
+ it's it's you know for me it's it's generally using python to do to uh to write these you know
+ kind of custom yeah uh modifications and so on and then and then you know i can just go into
+ keycat if i need it but generally it's just kind of doing all the work and i never have to touch
+ it at this point yeah yeah yeah one of the analyses i've i've seen people post is um you
+ know we've sort of entered the era of highly personal software where you know you have
+ something you want don you can generate that um you know however you want and that was that was
+ that made the it news uh in a sort of big way in the past two weeks with some guy who decided he
+ was tired of paying um uh paying money for adobe's products and had you know whichever ai it was that
+ he uh he uses basically cloned photoshop and etc i guess it's all all written in ruby or something
+ yeah i got a text message from john about that in this group and a few days ago and i had looked
+ into that and uh i was i was wondering like how close it was you know because if it was quote if
+ i had the old that old saying they look and feel like does that what is what does that mean is that
+ covered by intellectual property i was just wondering that yeah it's written it compiled
+ basically using reverse engineering tools uh into some some code that then it converted to rust and
+ and it's compiled now in rust these things uh it it has massive set of like tests and so on it's
+ it's kind of like it's gray area but it's it's based on the original basically not source code
+ but the executable which kind of maps to the source code in in a way so it's my impression
+ was that it was essentially a clean room re-implementation to the same interface spec
+ yeah but you reverse engineering no you first analyze everything that you can like to write
+ specs and so on and then basically get get oh and now implement this right that's the clean room
+ implementation it doesn't mean that it doesn't look at the at the original it's very gray with
+ the ai because normally like when you when you had clones of ibm pc with the bios right and so on
+ the clean room implementation was that you had a group of people writing spec for for all the
+ behavior that you had like all um this uh this procedure or this system call does this and so on
+ and then you have second room of people that never saw never touched the original uh basically the
+ compiled code and they they were just implementing the spec and that separated that but with with ai
+ when when the ai is doing both right kind of um tricky but yeah in order to to replicate the
+ functionality as close as it did it cannot do just like observe outside behavior so it needed
+ to some some reverse engineering and there are a lot of tools and you can see even i think from
+ the work uh that we saw simon that was doing the um ports of various things to to timex i think
+ yes now the page with like dozens of yeah i was looking at that yesterday and so on
+ it's usually done by like reverse engineering then doing it basically
+ doing it in some c language right and and then um then basically compiling that c language uh
+ back this is not like clean room implementation because this is not not aimed at anything like
+ adobe uh challenging right but it's it's similar similar process now the and you can see it in
+ in a lot of these current uh projects like a building game or mixing two games together
+ like you have mario in in something right and um all these uh or skating in call of duty or something
+ something like that so this is all reverse engineer right bringing it to some some source
+ source code and then compiling it merging it with the other projects so one of the things that i read
+ uh in the past week or so is what kind of what you're talking about joseph where you know people
+ have pointed their ai at a particular piece of software and asked it to in essence decompile
+ reverse engineer the code and the ai will do you know exactly what you said is um you know
+ look at it and try to get back i'm sorry the goal was to try to get back to
+ the source code whatever that happens to be right or something close and so what it does
+ is it goes through iterates um through uh you know its decompile and its implementation in
+ whatever language until its new implementation is byte identical to the source not necessarily
+ exactly what the person originally wrote but well not the source right but the but the binary
+ yeah yeah so the binary so it you know it right rewrites and rewrites and writes until it gets a
+ gets something that compiles that match that binary matches the thing you've asked it to copy
+ it's almost like that it usually like lifts the the machine code into some uh like intermediate
+ representation for example like what llbm uses right the the backend for compilers and then
+ it it tries to match the source code to to compile to this intermediate representation
+ because it's much more universal right it doesn't need to have all the optimizations applied like
+ for particular machine which are pretty pretty specific like and the intermediate code should
+ be usually in independent of like the architecture it's intel or arm or something like that and and
+ And then it's much easier to actually make a C program that compiles to this intermediate representation, right?
+ And we're just at the beginning of AI.
+ Yeah. And what Joseph described is exactly the kind of stuff where I've looked at these listings that Timex gave us in the technical manual and thought, oh, it would be nice to have this in a digital format.
+ but it is dozens and dozens of pages of in and especially in the manuals that have been archived
+ uh they were really poor photocopies that were sold so they're very hard to read um just a you
+ know a ton of typing and then i wouldn't even know if it worked and if it didn't work i i don't know
+ jack about machine language programs so you know i wouldn't be able to like figure out why it
+ didn't work you know I mean I can I could transcribe it it would take me days weeks whatever I mean I
+ have done that in the past I have spent an inordinate amount of time typing yeah I remember
+ that if it was basic program you kind of could debug it right but there were basic programs that
+ had just data sections like and numbers right yeah then you you were typing numbers and and
+ This was machine code often that compiled into some memory and ran like a small routine, right?
+ But there was no way how to debug that, right?
+ You would need to actually really read the machine code and disassemble if you were at the level of typing things from magazines, right?
+ If you had all the software for debugging and so on, that was a different level.
+ but that's not the experience of most of the kids
+ who were typing programs from magazines, right?
+ Yeah, yeah.
+ All right, so with that, Jeremiah,
+ it's good to see you again.
+ Good to be here.
+ When we last heard from you,
+ you were working on um porting a uh nintendo looking game to the 2068 well i was uh um making
+ a little small uh game teaching myself z80 assembly language and uh and putting this game
+ that looks kind of like dragon warrior um the idea was to uh to put together this uh this small game
+ And it has the, you know, the minimal thing I can do that has all these elements of an old style RPG game.
+ And then maybe if I can make that work, then something more ambitious, because, you know, we've got the TSP, we've got 512 kilobytes of RAM, we can store stuff, you know, save data and stuff.
+ So maybe later on something more ambitious, but right now the minimal thing.
+ Life kind of got in the way, fell by the wayside.
+ a few days ago something online probably somebody uh excited about the the latest specky next
+ shipping or something um reminded me hey i've got this thing i started i'd kind of like to go back
+ and start working on it and uh so the the last thing i had uh done with it i'd put together this
+ uh this uh basically the sound driver that i was really proud of myself for for being able to do
+ Hey, I can do these interrupts and have it 50 times, well, 60 times, I guess, on the TS2068, 60 times a second, update the AY and be playing music.
+ And so I came back to it and tried to compose a little 20-second tune for the background music, started making some new tiles and, you know, all the creative stuff that I'm not very good at to see if I can, you know, expand this out a little bit.
+ and make it a little bit more complete.
+ Cool.
+ It's funny that you say that
+ because I can remember the music
+ from like Dragon Warrior 2,
+ like the town music
+ and like when you encounter a monster
+ and like I remember that
+ and it's been a while.
+ Is this a well-known Nintendo game or something?
+ Yeah, it was actually probably better known in Japan
+ but in Japan it was called Dragon Quest
+ and um and then uh they've made the first four on the dragon or on the nests and then um they
+ started being made over for the playstation hmm okay yeah and i think the last one i played was
+ uh dragon quest seven i think on the dragon on the playstation 2 oh all right yeah and the first
+ one was uh it was actually it sold so poorly in in america that it was uh given away if you got
+ a subscription to um the nintendo magazine because it sold so poorly so they just gave it to you
+ that's how i got the first one and i was like oh i love this game so like where can uh where or when
+ or where can we see some preview of the of the game of your game jeremiah i think he believes
+ yeah i think oh yeah um i think last time i wasn't very good at being able to share my screen but
+ that you showed us you showed us um some pretty cool looking tile stuff if i recall correctly
+ last time also i think he posted something to the group as well oh okay yeah yeah post some images
+ to the list germany yeah sure yeah cool cool yeah i'm i'm actually more excited about seeing
+ things done like this than the conversions so because they are like now 30 or so conversions
+ for from zx spectrum or from homebrew zx spectrum games and it's it's just daunting to even try
+ because and so if there is some some actually effort put into some games
+ it's it's kind of more attractive i i would guess to try uh that reminded me of when john was
+ mentioning the crown and did the did the preview with the crazy intro screen with with the timex
+ high color mode and animation that this may be actually something like a start of jrpgs just
+ just converting the basic uh implementation into some more advanced assembly implementation
+ even though it's it's done like uh using agents like ai right it would be nice to if it has a
+ personal touch like oh let's let's do this and let's just make animations nicer let's add some
+ music right let's actually make the controls easier so so i i know if i'm fighting the end
+ that i'm finding fighting the far end right and stuff like that that's funny that you say that
+ because i did try that uh the crown game and that was the first monster i encountered was
+ i think it was called a giant ant or something like that i was like oh yeah yeah yeah it's it's
+ kind of it would be nice to see that um like the fight actually uh happening right because
+ i i don't know like uh you missed and missed right you missed you hit and it's like kind of
+ like okay i'm just meshing the a right before attack yeah yeah i agree with you that uh it
+ seems like it could be the basis for for something even more interesting so for sure
+ john can you um can you post a link to the um to the crown thing in the chat and the reason i mean
+ because i i saw john you you posted it to the um to the email list right if i didn't get to it until
+ the other day um and i launched it in the browser and i was like oh wow the what joseph just said
+ the intro is is not only you know the the sort of um what was that what was that uh that laser
+ disc video video game base um dragon slayer dragon slayer right the intro is like dragon slayer-esque
+ right um he john john a long time ago posted this this image that he had made for to replace the
+ really really crude graphics that came with the original crown i mean though the the drawing for
+ the original crown looks like looks like i did it um but worse or worse right yeah i did it right
+ handed um and when you were five years old yes exactly it's yeah it's got it's got a certain
+ charm to it and then this you know this very cool you know uh dragon slayer-esque uh image that john
+ did and so i was expecting you know john made it available through the web through a um through
+ ts run joseph's program and so i was expecting just you know that right but no you you pop it
+ open and it's this little animation that's why i want you to yeah i was shocked to see it was
+ animated right you've you've raised our expectations john we now want a full dragon slayer-esque
+ version of the crown oh cool i'm gonna i'm gonna bring this up uh now that he's well i don't know
+ if jeremiah's uh finished with his talking about his oh yeah yeah yeah did we run over you yeah
+ no i don't i don't have very much to report right now okay okay but you're having fun working on it
+ in a z80 using an assembler and you're that's what's important okay that's the yeah and that's
+ the best that's so cool um i'm looking for is there a full screen version oh there it is right
+ there button that says full screen okay cool uh let me let me share my screen
+ uh oh there it is i got so many windows open apparently uh so here's this
+ crazy animated intro
+ and you can see like for instance you know the the the individual letters there's one
+ what is this five frames john one for each letter i think it's actually eight frames eight frames
+ okay yeah because you can see each letter of the crown you know sort of highlight as if um
+ right uh and i suppose let's see here
+ but here's here's what the game itself looks like uh yeah kind of kind of um kind of roguelike
+ i think yeah right well i i did uh i did uh read the documentation that was came along with it and
+ it was talking about how um the generation of the dungeon was reprogrammed into machine language
+ because I guess it was originally in BASIC.
+ And so as you're watching the title screen,
+ it's generating the maze,
+ which I guess took a little while before.
+ I mean, I can't explain that.
+ Yeah, it used to take about 30 seconds.
+ And so now it's virtually instantaneous.
+ I actually originally had it working on that
+ as it was playing the animation.
+ And now it's so quick, it almost doesn't matter.
+ You can just do that for us.
+ He missed.
+ You weren't kidding, Joseph.
+ Wait, I'm trying to attack.
+ Oh, there we go.
+ I missed him.
+ Oh, sweet.
+ I'm better at this than I am at flying airplanes, apparently.
+ Oh, that's right from the last meeting.
+ Yeah.
+ So since then, I also had Codex generate a map of the entire, the first two levels anyway.
+ I didn't want to spoil it for the third for myself.
+ And that's another cool thing.
+ Adam, you might remember this a long time ago, what feels like a long time ago.
+ How old do you think I am?
+ What does that mean?
+ No, no, no.
+ A long time ago.
+ In terms of our meetings.
+ Okay.
+ Quite a while ago, we were talking about Lloyd Drager's machine language programming tutorial documents.
+ Oh, sure, sure.
+ And he had also written a war game called Conquest.
+ Oh, that I don't remember.
+ A simulation of tabletop war gaming.
+ And I had an ad for it.
+ Well, a few weeks back, I finally found it on one of the disks that had been preserved
+ and extracted all the various bits and, you know, asked Claude to do what with it.
+ I don't remember, but I was asking it to do something with it.
+ Did it work, in other words?
+ Well, maybe construct a manual because it didn't have the manual.
+ But it did that thing.
+ It looked at the source code, and it says, oh, by the way, it's broken in these ways.
+ And I was like, oh, well, can you fix those ways?
+ No, you shouldn't have it do that, because that's part of the charm of the original game.
+ Like when you get stuck, and you can't get past a certain point, you're like...
+ It was fundamentally broken.
+ Okay, all right.
+ So it went through a number of rounds of revision, but it went through and fixed all of the things
+ and made it work um um really well so you can actually play the game and then i had it write
+ a little manual to go along with it to tell you what the keys are and you know sort of how to try
+ to at least be good at it that's funny that you say that because last weekend uh and this weekend
+ uh ryan uh i was talking with my friend chris but the other day ryan was over and we were talking
+ about getting uh he was talking specifically about getting ventura publisher and you know not having
+ a manual for it this is back in the old days in like the 80s and he had to figure out how to use
+ it and um yeah and he did and i was like wow that's amazing so anyway yeah that's funny but
+ go ahead yeah go ahead i was just gonna say i was uh yeah why don't you finish your thought
+ well i was gonna say i used ventura publisher uh in the early 90s or something like that it ran on
+ a on an 88 machine um but one of the things that i remembered about it was its files were xml-esque
+ like it had you know markup within its files uh that you know looks looked like what became html
+ but i you know later on realized this was more closer to to xml um so you could do stuff you
+ could go in and edit the you know edit the file directly and and then it would you know change it
+ on the on the page when you opened it up again so it was a plain text file in other words parts of
+ it yeah yeah that's interesting that's really interesting because the modern versions of uh
+ excel and word are xml yeah that the open us open up is standard right yeah um
+ i wonder if that was the what initiated that
+ oh i bet on the microsoft side what initiated that was fear of loss of income
+ the precursor for xml and html actually html first was so-called sgml which was a huge language
+ that i think it came from ibm yeah and it was like one of those uh like super specification
+ that handled so many things and was actually good for nothing in particular so they took like
+ inspiration like the html right got inspiration from that and uh you can see that it's it's much
+ for freeform than than xml that it didn't have like the closing pairs and so on and the xml
+ is another subset that was completely like independent of html right and it got much
+ stricter and much much more error sensitive for for writing things and then you you they try to
+ merge it against in xhtml right which was failure so so now it's like still surviving in in html5
+ which which back backtracked right so in the sgml structure how to write things and xml is kind of
+ on on well it's it's basically recognized as a failed format for data right because but it still
+ sticks around because of so many software started to using it for for things like storing data in
+ documents because there was nothing that people knew about like alternatives right it was so
+ spread at some point so yeah so so this was like all originated in in one not so good format for
+ for particular things and and got stuck around until now yeah now it's being replaced by json
+ yeah that that will also not happen right because json is is a lot like uh oh we we took this uh
+ this approach to the very uh very extreme on the other side of the practicality for
+ the minimum minimum set of features that uh kind of interpolate between all other languages like
+ you have arrays maps and then a few primitives right but uh yeah people struggle to use json
+ for like big things and high performance things right and and even even with the current direction
+ of trying to do json parsers so fast that they use like simd on on processors and so on it still
+ struggles compared to just playing some binary data that is designed well so yeah it's kind of
+ again json is very popular because people don't know many alternatives so it sticks around and
+ It's very simple to understand, unlike XML, right, for example.
+ John, you were going to say something?
+ Yeah, I was just going to just add on the crowd again,
+ I guess Charlie isn't here,
+ but his Leap technology is kind of powering the speed up
+ of that implementation.
+ And so, you know, it's actually pretty impressive.
+ I mean, it's really this kind of hybrid system where you compile the byte code and then you interpret the byte code.
+ But really that alone is enough to get a very significant speed up.
+ So it was very useful and just sort of a relatively easy way to go at that point since all the source code was there.
+ It was just a matter of prompting to make it happen.
+ But the only thing is just having to essentially pull out his runtime piece of it to have the codex package it into a cartridge.
+ Yeah.
+ Ingo, do you want to talk about what's latest with your QOZ?
+ Sure.
+ Love to.
+ First, I'm going to start with a question to you, though.
+ Okay, go ahead.
+ Have you printed a case yet?
+ Of course I haven't.
+ I've been doing about 4,000 other things.
+ David.
+ I ordered the filament.
+ It's sitting in my kitchen waiting for me to take it to the basement.
+ Hey, you know what?
+ I know exactly what you're talking about.
+ I have so many things on my to-do list.
+ I don't know where to start.
+ work work has been just as crazy uh i think it's been like two months since i've joined one of these
+ zoom calls i think so yeah oh my gosh yeah it's scary anyway um and then i i saw that joe was on
+ but then he has his camera off and his mic off so i don't know if he's still with us or not
+ no i'm here i my connection isn't always really great and i found out that i get a much better
+ connection if i just leave my camera off oh gotcha gotcha um have you have you shared your
+ print with anybody besides me uh um no not really so just just for the group uh joe
+ is the first person other than my brother or myself to print a kiloset case and uh and joe
+ made some improvements uh on the supports because my brother and i were using the slicer
+ uh generated supports which are not always ideal and we've that's one of the things that we've been
+ kind of messing with is you know getting when you're 3d printing you want to get the highest
+ print speed and the best quality and you find some kind of point where those two lines intersect
+ because you can spend a very large amount of time
+ and a whole lot of filament to get a really good print
+ or you can optimize.
+ And I think Joe did a really good job
+ of optimizing supports
+ and still getting a good quality print.
+ Can you share yours with the group?
+ Do you have it?
+ I don't have them anywhere handy right now.
+ That's fine, that's fine.
+ But yeah, so there's that
+ And then we, after I sent the 3D models to Joe and to David, I also sent them to 3D Keycap.
+ So, Luik at 3D Keycap, he printed a couple of cases and he sent them to me with my shipment.
+ Let me switch.
+ Can you...
+ Let me just double check, but I believe...
+ Yeah, you should be able to share your screen.
+ Okay.
+ Actually, I'm going to switch cameras here.
+ I'm going to switch to my...
+ Actually, I'm going to turn off my background first, I think.
+ Let's see here.
+ Oops.
+ I always do that.
+ VFX settings, no background, and then go to my iPhone camera.
+ There we go.
+ There we go.
+ So this is...
+ Maybe you can highlight him.
+ Oh, sorry.
+ Yes.
+ Thank you.
+ So this is one of the cases that was printed by 3D KeyCab.
+ Now, they printed it flat, so it's got the, you can kind of see these.
+ Layer lines.
+ Cover up.
+ You can see the steps right here.
+ And that's just because, you know, your layers have a certain fixed height.
+ And, but I mean, this was printed pretty fast.
+ And this is using a T-E-T-G, which has got a little bit of a glossy finish to it.
+ You can kind of see some thinness of the walls here.
+ If I do it in a certain light, yeah, right there, you can kind of see it.
+ Did one in white and one in black.
+ I'm going to be working with him to see about, you know, getting them to print the Kilo Zed cases and make them available to people to buy for those that don't have the ways and means to build or to print their own.
+ My latest case, so now I finally, I finally got my own set of keycaps.
+ So these are the newest, latest, greatest keycaps.
+ And I've got the new badge inside the hatch here.
+ At first I looked at that and I was like,
+ what the hell is an ill-z or something?
+ I didn't even see the K.
+ I mean, it's so, let me go back to that.
+ Yeah, you know, in this light, it is kind of hard to tell, huh?
+ Oh, it doesn't.
+ I'm sure it's fine.
+ The K is actually just like the K cursor, right?
+ Sure, yeah.
+ In your TS-1000.
+ It's got the inverse video.
+ I ordered 10 sets for myself because I didn't participate in the Kickstarter.
+ So this is nine sets.
+ nine sets of keycaps looks like um they were sent by by lewick and uh along with that he also sent
+ me all the rejects so i want you guys to kind of see these were all bad uh that's good
+ these are all these want to reject actually i have a question like what is what does that mean
+ So anything that didn't pass QC, anything where the print consistency or issues with the ink or when we had, you know, problems with the file.
+ So like all these boxes here, I mean, you can see how thick these are, right?
+ He sent me a box with these two cases that he printed, the 10 sets that I ordered for myself, and all these rejects.
+ like you know if you want them and actually i have a ziploc bag of even more uh he he invested
+ quite a bit and he's definitely his his business is strict about quality and so i'm very happy
+ about that uh that they you know they're not just about sending something out and making a buck
+ it's that trust which i thought was really cool uh the other thing that's new that i can update
+ you guys on is some of you might remember this is my little proto board with a 30 take 32k ram
+ internal uh expansion and um this thing you know has all these little wires that have to attach
+ to different points on the motherboard.
+ This one for the M1.
+ These are for the additional address lines
+ that aren't on the memory socket on the motherboard
+ in order to address higher memory locations.
+ And what I've been working on is a...
+ Let me share my screen here.
+ there we go so what i did is i designed a internal memory expansion that piggybacks off the cpu
+ and
+ it requires using smd which i've never worked with before but basically uh the board
+ let's see if i stop sharing so i uh designed it i made a 3d print of the board just to
+ kind of check the headers and all that i got them from jlc pcb this is one of those boards
+ i then tried hand soldering one and uh and actually i think i have pictures i can show better
+ let me go back to sharing and where is my oh here we go photos so
+ yeah so here's me kind of checking out the fit of the header pins um and
+ this is it sitting in my main board or one of my one of my ts 1000s so you can see the way it
+ works is that to get access to all those address lines it's i'm jokingly calling this the dma board
+ for direct memory access even though it's not true dma it's just sitting right under the cpu
+ um and uh this way if i'm still testing i need to get a good one soldered and see if it works
+ but this way anybody that wants internal 32k ram without having to uh solder bodge wires
+ and you know change the socket here for the original memory they can just slip this in and
+ then plop the z80 on top of that and it's good to go so that's one option for the kilo zed
+ also messing around with uh a different version of keyboard cable connector that isn't as
+ time consuming um as crimping all those individual dupont cables um i'm looking at using idc
+ but yeah oh and this this is a fun one so my brother turned me on to uh these led noodles
+ and uh so the the badge i want the badge to light up and be the power on indication because everyone
+ said you need a power led in the case and i think that's lame everybody has a little power led i
+ think the badge should light up so i'm i've been playing around with that um i think i have some
+ yeah there's a close-up
+ and i think i even have a video let's see yeah here we go
+ it should play oh come on well yeah i always have problems with videos playing i gotta look at my
+ security settings um where is it was it no it really doesn't like you it doesn't what the
+ heck is going on here um wow okay i don't know see what's that you don't use vlc
+ oh video player very nice
+ yeah i actually have it um this is i'm just using my my photos app that comes with mac os
+ so yeah this is so this is what i want to have as the power on indication for the keto z case
+ um so that's that's gonna look like it's gonna light up the room that's what it might do
+ yeah right so and you're you're absolutely right adam i'm working on using different
+ filaments to produce you know to create more opacity uh because i have clear filament i also
+ have opaque white and it seems to work best with the opaque white um let's see here hang on have
+ you tried illuminating the lead from the side of or the edge of the plastic right that's that's one
+ of the other things right um so depending on how the extruder lays down the filament has a very
+ strong bearing on how light is basically passed through the
+ filament. And so if you do it in the axis of which it was laid
+ down, it'll work that way. But if you try to go perpendicular,
+ it will not work, it will not make it very well passed from
+ one layer to the next. So there's a bit of a timing trick on
+ that maybe for this like if you have some desktop cnc acrylic just piece of acrylic that would be
+ probably the use case right because i i just i just acquired a uh on facebook marketplace somebody
+ was giving away a cnc and uh a two trees uh cnc so that's that is one of the things i'm thinking
+ about doing as well thank you joseph um yeah either either 3d printing it uh with with fdm
+ or the other way to do that would be with resin printing um i think that might work as well
+ uh here's a picture of a shipment that came in uh what you see there is 25 keyboard pcbs
+ whole stack of them it weighs about as much as a brick it's my biggest jlc pcb order yet
+ uh i got i got 25 uh of the zx westby video video carrier boards and 25 of the keyboard pcbs
+ and then here are the five prototypes of the uh the memory piggyback uh
+ and some memory chips uh i got a new i got a microscope almost a year ago i never needed it
+ now i just started using it um so yeah here's here's the board which is some of the parts laying
+ on it and my microscope yeah here's kind of a close-up so this i tried doing this with flux
+ and a soldering iron the capacitors were easy but the the memory i see was very very tricky
+ um i think when i and when i tried testing it i think i have some some bad connections either
+ some bridging or some uh improper continuity or improper contact so i need to um these are the
+ keycaps that i finally got from from the week uh so i sent out i sent out uh a complete kilo zed
+ well except for the motherboard to uh j monday monday yeah and uh he should be getting that
+ i don't know in the next week or so depending on the postal service um and then
+ And David, you're getting a KiloZ carrier board.
+ Nice.
+ And Joe is getting the carrier board PCB and the keyboard PCB.
+ So I sent you guys the tracking information already.
+ And then, yeah, hopefully I sent some photos to Jay
+ for getting the carrier together, right?
+ So here's the fully assembled ZXOSP carrier board
+ with the video out.
+ I also just...
+ Let me stop sharing here.
+ Can I have a question for the case?
+ Just because it's pre-printed.
+ How big a printer bed area do you need for printing that case?
+ So here, I can give you an idea here.
+ Like, for example, would it fit on, let's say, Prusa, right?
+ So if you, for one thing, you know, when we print the case,
+ Ideally, you print it at an angle like this or some angle.
+ And what that does is it takes away these lines that come from the layer height, right?
+ So if you set it at some kind of an angle and print it at an angle, that also reduces the footprint that you need for the base plate, right?
+ And that's, I think you could get away with printing this.
+ So let's see, we were looking at 2, 3, 4, 5, 6, 7, 8, just over.
+ So if you're within like 10 inches, 10 by 2, 4, 6, 8.
+ 10 inches is already like pushing it past capabilities of the common printers, right?
+ because they are usually like 220 right and 10 inches is 254 right so right right yeah you need
+ to go just a little bit beyond that um the the size of the entire case was dictated by the size
+ of the original layout using mechanical key switches and so everything kind of worked around
+ that one idea like just just looking at this when when seeing like the top plate is three printed
+ uh it would not uh reduce the size because that's the frame around but uh there there are a lot of
+ projects that use like pcb because they are not that expensive i don't know for this size right
+ that maybe more but they actually can be pretty structural and you can have a lot of graphics
+ right you can have a lot of legends there because you just put like a pcb mask legends and so on on
+ it and it may look pretty nice because you can do even like some golden things right if you if
+ you care for that and it can be all kind of designs and you just you just so you're saying
+ a pcb instead of the plastic top so don't even print if you have flat things it's usually doesn't
+ look good 3d printed like if you have big flat thing right and it's tricky on like advanced
+ materials right like abs and so on because it always like warps and so on and it's it's usually
+ not even good to like for uh resin printing because they have much less um uh space in the
+ bed right and and they also like warp when they are big and flat and so so usually the pcb is like
+ cheap way to go for like flat things right like panels unless you have like acrylic that would
+ be also nice like acrylic right in that's a few people have brought up that suggestion i think
+ that's a great idea to have that top hatch be a clear acrylic and then you can see the main board
+ well for people that cannot like do like there's acrylic cutting and so on this pcb is basically
+ just like oh i'm ordering already keyboard pcb let's just order some pcb and and then just
+ cut the cut the case into few pieces that are actually structurally held together by the pcb
+ right so interesting yeah yeah see this is this is what's neat about doing this as an open source
+ project right uh we're we're now i think at the now that we've had other people printing the cases
+ uh i want to start releasing the files and making everything publicly available and have the
+ community make their tweaks and changes and you know uh really turn this into a community project
+ and and let other people have fun with it this all started just as a passion project with my
+ brother and i and uh we've had a lot of fun you know for the last three years now just messing
+ around with the case messing around with the keyboard messing around with this you know
+ integrating the zx westby and you know bringing in an internal memory mod and and uh and everybody's
+ been you know excited and having fun with this too so i can't wait to see what happens once
+ everything's out there you know see where this goes
+ so what jose is talking about is pretty popular in the synthesizer like the home built synthesizer
+ community this is a little noise module and the front panel is a circuit board it's actually uh
+ it's got two patterns on it on the back side it has a uh you might want to highlight yourself there
+ too okay it has a um spotlight for everyone okay on the back side where oops let me see you can
+ sort of see that there's uh that there's white there there's a little design that uh is um
+ nosferatu sort of and so the back side of the the unit here has all of the little uh presets but
+ even to more uh joseph's point is i have a i haven't built it yet but i have this um this
+ little unit it's going to be about this big and it's going to hold what are called uro rack
+ synthesizer modules and it is all pcbs and uh the pcbs uh they have in some places these
+ little uh little tongue uh things where they connect to each other and then that's where you
+ actually solder because there's there's spots on there big enough for you to solder the stuff
+ so you solder it together and that's what makes it structurally holding it's bizarre
+ but it was cheap it was cheaper than you know the other euro rack uh solutions
+ nice yeah cool um so you're making progress uh it sounds like at some point in the future ish
+ you'll have something where people can order something from you or someone yeah so i actually
+ already uh opened an account with tindy and created a tindy site but there's nothing on it
+ yet uh i i think the thing that's going to be ready for and i'm also working with luik at 3d
+ keycap uh to be able to offer either pre-built pre-tested keyboards with the keycaps and key
+ switches and everything with the pcb or offer people the pcb and a 3d printed bezel so that
+ they can get their own key switches or you know offer it as a kit we're in the middle of figuring
+ out production costs and then pricing and then we'll put that out i will also probably just offer
+ the pcbs on the findy site so people just want to solder everything together themselves and 3d
+ print their own bezels or any combination of the above, all this stuff will be released
+ and anybody can go and take whatever they want from it and change it, tweak it, modify
+ it and go directly to JLCPCB.
+ The only downside with that is that if you go to JLCPCB, you're paying all the shipping
+ and you're getting five no matter what.
+ The minimum is five, right?
+ I want to make it available so that anyone can just get a PCB,
+ whether it's the ZX Westby video carrier board or a keyboard PCB.
+ And hopefully if my testing is successful with the RAM piggyback to do that.
+ And so either in kit form or already assembled and tested.
+ a question for the for the keyboard uh you didn't uh you didn't add uh anti-ghosting
+ diodes for per key right i i think that's an overkill but for us yeah no they uh no yeah the
+ original it's basically still the original vx81 so it's the matrix that has one diode per row or
+ some right you have you have the uh it's uh what is it eight it's eight diodes yeah you have eight
+ diodes and then i think uh five resistors um yeah so because i i always like uh not on the
+ x81 probably that's that's on oracle but on the next spectrum i always hated that you when
+ whenever you press like one uh one row right like uh the joystick that is so zero to or one to five
+ and then six to zero or something whenever you press another key the entire row lights up right
+ because it suddenly like make connects the circuit and with the with the anti-ghosting diodes you
+ can actually even on zx spectrum still you can you can have every key registered because as it as it
+ reads it doesn't do any fake connections between um between those and and so i always wanted that
+ on keyboards but the text 81 uh it's like it probably doesn't make sense right because you
+ you don't use it with friends or something the same word so the uh one of one of the guys in our
+ group uh that i haven't seen in quite a while tim hasn't been around uh much yeah but uh he
+ he made uh and i'm sure i don't know if it was 100 his or if he you know uh took somebody else's
+ project and advanced it a little bit more. But one of the frustrations with the ZX81 keyboard
+ is how slow the computer is at reading the keyboard. And if you type fast enough,
+ you will lose keystrokes. And so he shared some plans with me, it was code and I think some
+ schematics for a keyboard buffer in which case you've got some microcontroller device that's
+ reading the keyboard and then buffering the keystrokes and then serving them up to the to
+ the z80 when it's ready to read the keyboard and thereby you lose the or you don't lose keystrokes
+ anymore right i just got to make sure your buffer is sufficiently large enough to to store those
+ those uh those keystrokes um and in that case right if you've now got a dedicated uh keyboard
+ matrix that isn't dependent on the hardware of the original motherboard you could do that right
+ you could add in your your ghosting anti-ghosting diodes and do whatever else right and also bring
+ in joysticks and all kinds of other things so um that's that's one of the things that's also kind
+ of on the to-do list uh because i think it would be nice to have uh that better typing experience
+ for people that are actually still coding on the original machine or want to code on the original
+ machine and not have to do this this is actually funny that that you said it because i was i was
+ just uh solving like um i don't know a few weeks ago the same thing because sinclairql actually
+ does that right it has this ipc the chip that reads the keyboard and it has buffer of seven
+ right and and um yeah you you basically read the the keys independently of this what cpu does right
+ however it has like different modes that the buffer is one thing but it also makes accessible
+ the matrix so so you can you can read either oh give me all the keys that are buffered or give
+ me for this row read all the columns that are pressed right so it's it's basically both ways
+ only i i had the bug that i didn't reset the the buffer so it was like uh the application was
+ reading only the the columns and after it reset the basic got flooded with the with the keystrokes
+ from the original original basically before the reset right from the use because it needs explicit
+ reset so so but in that case like if if you have programs that read the columns and rows i don't
+ know how can it even combine with the buffer right because it's suddenly you read you read several
+ keys at the same time by just uh like for this row give me how many columns right and ideally if
+ if you have wide enough uh like in theoretical case you would have as many columns as as you have
+ keys right so so you have all the bits set and that's how some some usb keyboards actually work
+ when when they transfer to this raw mode they they just have string of bits for all keys right
+ that's uh normally when usb has it transfers at most like uh eight keys or something like that
+ but then those are two different problems how many keys at the same time it registers and
+ and if it has the ghosting problem right and the ghosting problem still you need a
+ diode per key if you don't if you have multiple rows right in the matrix so it's all all kind
+ of combinations and it's really tricky to to do it even when you say oh i will just buffer things
+ but the reader side needs to do all the things again also smart way right yeah yeah it's i it's
+ fun it's interesting right you know playing with this kind of stuff and and in in our project it's
+ really just been about incremental improvements and taking a lot of the community improvements
+ over the years and implementing them in this in this case right uh around this keyboard to uh
+ basically give us what we wished we would have had back in 1982 um and uh you know it's it's been a
+ lot of fun i've learned a lot i've learned a lot about uh can you guys hear me yep can you hear me
+ yeah okay now we can so back in 1982 technically you could get uh all the things that's part of
+ kill is that great right kind of you get a keyboard and 32k yeah and but not in a nice way right i did
+ that i i i remember purchasing a keyboard with on it was an unencoded keyboard it had all the key
+ switches but there was no pcb on it and i remember soldering wires to it and trying to get that to
+ work with my zx81 and i remember it not working and right around that same time i discovered girls
+ and the computer ended up in a box the computer ended up in a box and i kind of started to pick
+ it up again when i was in college but then it just never i never had that and i had a nice uh
+ aluminum case for the for the keyboard it was oh did what was that sold back then too
+ or did that some you made yeah and i mean i think quite a few people did it i remember seeing
+ uh something you know i don't know if it was a radio electronics or some magazine
+ uh that talked about you know how you can kind of you know improve your keyboard uh
+ and that was one of the things that i was attempting to do you know but i
+ i must have done something wrong because it never worked and then i just gave up i gave up and
+ until now like i said other things became more interesting and and uh gave up on my computer
+ for a while right um and then i think the next the next computer i actually got was an
+ ibm at clone and i was programming in pascal and again the the zx81 just wasn't interesting
+ at that point um i really wish i would have kept it but i didn't but you got rid of all
+ all your original stuff yeah i like so many things right like my whole lp collection i got rid of
+ i gave it to a friend i'm switching to audio cassettes and then i got rid of my audio cassette
+ collection because i've switched to cds and you know like so many things right uh yeah i really
+ wish i would have kept a lot of that old stuff but now i'm now i'm buying all this stuff back on
+ money you pay i think that at that point you you had all things just just one thing always looked
+ wrong and that was keycaps right the legend because there are so many ways how people
+ were trying to do like print it in paper and wrap it or spray it or or write with pen and stuff but
+ nothing looked really good and now we have like the uv printers and so on which is which is low
+ efforts right basically for very yeah very much so the first the first ones that i did i did with
+ water transfer decals you know i uh i made a i made a file in inkscape a vector file
+ that i worked off of a photograph from the original membrane keyboard and i built that file
+ that SVG file and then I printed it onto water transfer decal paper and then cut them all one
+ by one and transferred them onto black keycaps and then sprayed it with a clear varnish so that
+ it wouldn't wear off so fast and I tried working with that company WASDE keyboard which went out
+ of business and they were using dye sublimation but they couldn't dye sublimate white onto black
+ so yeah this this venture now with uh 3d keycap and their ud printer has been i think the the
+ final truly you know i think uh quality solution to getting white on black keycap what was their
+ reason for like i mean you they give you only the good ones well they give you the bad ones too
+ apparently the 3d but what the how come they have so many rejects it seems how can they stay in
+ business if like so so in the very in the very beginning and this is actually still true to
+ today so 3d keycap just has one uv printer he purchased uh this printer used from somebody else
+ at the time he was mostly just uh actually printing keycaps with his uh resin printer
+ and fdm printers making custom keycaps and making custom keyboards he got his hands on this uv
+ printer and there was really i don't think he had real like manuals or documentation
+ no no time in the saddle with it no training uh and basically had to figure this thing out and
+ he's been working on it for years uh working out the kinks the bugs when the thing breaks down
+ figuring out how to fix it you know um the the inks themselves are tricky to work with i know
+ that he's made a lot of learning experience with uh just the white the white toner right and getting
+ that to the right consistency and um setting up his templates and all these other things
+ he's currently working on getting a higher quality higher production machine which is much
+ much more expensive but he's making that investment he's also hired more people
+ um you should check him out he's got custom applications now on his website where you can
+ design your own keycap sets uh which so for any of the other computers out there that don't already
+ have nice new keycaps you could technically go in there and like you know for a ColecoVision or
+ something uh design a whole new keyboard right and and do it right there on his website yeah yeah
+ sorry and uh so that that'll have software development time bringing in more personnel
+ getting a bigger better printer um he's working on working with the canadian government to get you
+ know uh like a subsidies to help with the initial investment in the in the bigger better machine
+ um so yeah i i uh i expect to see even greater things coming from them here in the next few
+ years uh but they've done a great job they've been great partners to work with
+ thank you yeah that's really cool wow um i just want to say like i had to step away for a minute
+ so i don't know if i missed anything but my dog was barking and then he wouldn't stop and i thought
+ maybe a package was being dropped off but instead ryan decided to come right got dropped off it's
+ just a couple of miles away so here you know yeah anyway i don't know why but here he is
+ so now we can fit together in the same room come over so it's all right i won't fight you
+ so next time we should bring a box of milk bone well he he wanted a thick shake but he already
+ drank it all so so anyway ryan's here so hello hello part of the what's next david two-thirds
+ of the the albuquerque contingent yeah that's correct yeah um so uh ingo's ingo's point about
+ the keycaps um reminded me of as i was testing some of the pico software i used um john's
+ sinistar port i hope i'm pronouncing that correctly um and it um it kept crashing on my 2068
+ and it turned out that it was the 2060 the 2068 not anything else that was the problem and um so i
+ pulled out a different one with the standard keyboard on it and you know it works just fine
+ um except that it has the standard keyboard on it which is really stiff um and
+ wow i forgot how how how stiff it is um i mean it hasn't gotten dirty over the years or something
+ or what i don't know i mean it's you you have to put a fair amount of effort to press some of these
+ keeping seems to me versus you know modern geek key switches right and you know some folks had
+ expressed interest in a replacement keyboard and so now i'm motivated to get on the stick
+ especially because louie can do custom keycaps and maybe put something together for folks who
+ like me prefer a softer keyboard not man enough to push the 2068 keys
+ it's almost like that it's almost like that you know because there's a couple keystrokes when
+ you're typing pico commands where you're like you know holding three keys at once and it's just you
+ know my fingers are all weak uh you know i should get a construction job so i can i can build up my
+ strength and um you know actually operate the keyboard like like someone else would then you
+ have to remember where the keys are you know so well and that's so that's why that's why um
+ i i was thinking you know the week is i can get ecaps because right now my keyboard is just
+ standard low profile keys and it has no markings on it so i go entirely by by muscle memory and
+ you know every once in a while i have to go look up a chart um and and somebody actually sent a
+ chart to the list the other day uh you know i have to go look up on a chart to see where is that
+ command right um and whoever said that i can't remember who sent that that that chart but they
+ have it in a google doc and you can just do command f instead of you know searching every
+ single row you just can do command f to get to the command it's it's wonderful um i use that a lot
+ And David, I don't know if you got a chance to revisit that 2068, but I added a feature to the diagnostic cartridge that does load testing and more closely replicates the Sinistar load, as well as detects data bus errors and various things that might be the issue.
+ going to i'm going to get back to that and see if i can't find out what's going on because it's a
+ super super weird error where just under certain conditions one bit of the data byte changes and
+ that throws off um i don't remember what the the um a jump or something like that
+ uh very strange i mean i could chalk it up to my custom keyboard but i mean really it shouldn't be
+ loading the the data bus any any more than the regular keyboard does so anyway um you know i did
+ find it interesting that the first way i saw sinistar and the only way i've seen it so far
+ was in that video that was uploaded to youtube just a few days after john had uploaded and
+ finished i don't know just finished it's not finished i guess but uh when it was uh uploaded
+ and it was already being used in a video of the 2068 and i was like wow that was fast
+ i was blown away too uh and that so that was uh um i think his name was mike he um uh he ordered
+ a pico and a pico video and he's in england and so you know i i sent it over to him and uh you
+ know he said oh yeah i'm gonna go um demonstrate this at the crash whatever so but and i'll be
+ making a video of this right and so he sent me a link to the video and it hadn't been published
+ publicly by the time that i clicked on it but then 10 minutes later somebody else posted it to the
+ group and you know it was live then and so i went and like watched it through you know part of the
+ part of the challenge of watching such a thing is you know are there going to be painful criticisms
+ in the video so of the tsp car you mean or something yeah yeah right this thing is a piece
+ of junk exactly right right um uh so you know i'm watching the video through and i'm like holy cow
+ that's john's uh port of cinestar so i mean based on that john i knew it worked and then you know
+ when i got to the point where i was like i want to pressure test you know some of the stuff i was
+ like i'll go get john's sim star i know that that uses crazy things oh yeah that was a bit of a
+ torture test it turned out i guess yeah yeah and so now i found my computer is somehow flawed and
+ i don't know what uh and uh anyway that's pretty cool it was really cool to see it in that video
+ and then um then mike posted a little clip of of the retro computer setups at the at that crash
+ uh event um i think he posted that to the to the group list but it's probably on youtube as well
+ i haven't seen that yet yeah the crash was a big magazine i guess in the 80s
+ like for the retro computers
+ I don't even know if it covered the game
+ systems but that's mostly
+ the ZX Spectrum
+ yeah and it's back I mean they put out
+ a like a little
+ digest size
+ I think it's about that I think it's a small one
+ every
+ so often I have no idea what the frequency is
+ but oh like in paper
+ yeah yeah it's glossy it's beautiful
+ you know but it you know covers the spectrum
+ so why would anybody interested
+ be interested in reading it
+ anyway um hey stuart did you want to give an update on the open span or anything
+ i know you've been doing some work
+ well
+ my goal is to get ultimately the cost of making them down they're extremely labor intensive
+ so there's two probable approaches have somebody sought at a mother than me preferably in some
+ Country where the wages are low or the other one is going high tech, which is much more interesting, which would be instead of buying this Olomix development board for approximately $11 and then needing two 40 pin.
+ actually you have to solder two headers female headers onto the motherboard 240 pin headers on
+ the motherboard and then 240 pin headers onto the um olamex that's a lot of it's like 10 minutes of
+ work just to solder that one part into place um also the the way the um the right angle expansion
+ is implemented right now is also labor intensive with the connectors so basically i wanted to do a
+ redesign and put all the rp 2350b parts on a board with the other components and and switch uh there's
+ some through hole resistors like four through hole resistors and a diode and no reason for them
+ not to be surface mount where they couldn't be put on by a pick and place machine somewhere in
+ China, most likely. So that's what I'd like to do. I have no prior experience with parts as small as
+ are typically used in any Raspberry Pi implementation. I mean, they're used in
+ O4, O2 parts, and I don't, you can't, obviously,
+ I have no experience hand-sounding them.
+ Plus, you can't really make, use larger parts.
+ It's an RF thing.
+ It's pushing high frequencies.
+ So the Olamex is open source, schematic-wise,
+ and it's not really diverging much from the original example
+ raspberry pi implementations from raspberry pi themselves so there's no intellectual property
+ issues particularly uh but that doesn't say it's not difficult so um uh as a matter of fact
+ the the pico has dual headers you know 40 pins doubled up and the second row is nothing but
+ ground. And there's very specific references to how those ground pins help the signals at that
+ high frequency succeed. So even take, you would think taking away some pins can only simplify
+ things RF wise, but who knows until you actually do it. So anyway, that's what I'd like to do.
+ and I'm definitely working towards that.
+ Yeah, basically I'd like to,
+ and also I ran into an issue with the,
+ I didn't realize the board uses a real-time clock module,
+ which I've used as a hobbyist in prior Arduino classes
+ and at the Makerspace.
+ And every time you see that real-time clock module
+ advertised on AliExpress where I bought them,
+ They're showing a 2032, a very common lithium battery in the holder.
+ Well, at any rate, I got an email back after I put a picture of this on a support website that I'm working on for the OpenSpan from Adam Klotzblicks,
+ who developed OpenSPAN and said, no way you can use that non-rechargeable battery in that real-time
+ clock module. You need a rechargeable battery because there's a charging circuit there,
+ which I never really knew. So you have two options. You can use a rechargeable battery,
+ Or you can clip a little diode off from the recharging circuit.
+ So anyway, that actually led to some work because I had shipped two with non-rechargeable batteries.
+ And as a matter of fact, Joe, if you're still on here, you are.
+ I mailed you a rechargeable battery and I mailed Carl a rechargeable battery.
+ And David, you'll be getting yours with some other stuff soon.
+ So anyway, it's technically a firehouse.
+ I don't think it's likely, but it's possible.
+ So anyway, that actually costs a bunch of work with documentation and mailing out some other things and whatever.
+ In reality, I also think to get the price down, maybe there shouldn't be a real-time clock in there.
+ Actually, this leads me to something else that's going on.
+ The reason I'm thinking the real-time clock is bad, or at least a battery backed up real-time clock is bad, is because if you put a lithium battery in something, you're supposed to slap these labels on them that there's a lithium battery in it.
+ I've been selling on eBay since 1999, and I have shipped probably 10% of my stuff to Europe.
+ Occasionally in Japan, in Australia.
+ But anyway, in the last month, starting in September, my international shipping from eBay is getting rejected with really semi-cryptic correspondence from eBay.
+ I shipped a ZX81 kit to the Netherlands and got a message back that the buyer is getting their money back.
+ I think I'm getting paid anyway, so I don't know how that could possibly work with no indication that they're shipping the kit back to me.
+ So I don't know whether the new European Union import regulations are worried that this 1983 CX81 is going to get diverted from the Netherlands to China and help them with their artificial intelligence projects.
+ We don't exactly know what's going on.
+ But three items, an open span was rejected, and you get this thing that it just couldn't, you know, whatever.
+ And in addition to that, I have notifications from eBay that I need to register some number for international shipping.
+ But in addition, the products that I sell must have a unique globally identifier on it, like a USP product code or something.
+ And my guess is that to simplify customs in the EU, they want to scan a barcode and it looks it up in a database and says, oh, that's a widget.
+ And we know what that is. And our database says that that's okay. Well, how am I going to get a universally identifiable code for 1983 ZX81 kit? Good luck on that issue.
+ Anyway, for the short term, I've stopped all international shipping, everything, even a book for now, just because I don't understand what's going on.
+ And it's been time consuming to contact three different clients and apologize, saying I don't even understand what's going on.
+ So anyway, it's taken some time away from the open spin.
+ It also leads me to think that it's maybe simpler to not have a battery in this product, just because you're supposed to label it accordingly. And I don't think that I mean, it hasn't traditionally been in any ZX81 projects, I get the idea, if you are a modern hobbyist, and you're playing with Arduinos and Raspberry Pis, you may very want to, you know, there's a
+ reasonable, you know, possibility that you may want to log data with accurate time. But I think
+ the number of people buying an open span who really care about the real time clock is near
+ zero. Plus the I2C bus is broken out on the open span. So there's no reason why you couldn't put
+ the same clock on the I2C bus. So some of my, some of the things that are kind of competing with
+ redesigning it or designing what to do with the clock.
+ I was going to actually implement the clock
+ instead of inside as a project on the I-squared C outside bus.
+ And I'm thinking of leaving it out just because it takes room
+ and it has that complication of labeling it.
+ I've also just discovered in making these by hand
+ that the case really hugs the shell really hugs the components and if i've discovered at least
+ three different components that if i have half a millimeter off you know uh that doesn't fit the
+ case doesn't close by half a millimeter off it's really hugging it's a it's a good design um but it
+ It has a lot of things in it.
+ I was thinking of kitting it.
+ It is an interesting thing.
+ But even if I did not in any great substantial way change the design,
+ the whole tolerances between the components that fit in the board
+ and the components are so minuscule that even a DB9 for the joystick connector,
+ I often have to correct the pin alignments because it won't get into the,
+ into the PC board and there was a really tight top unnecessarily tight
+ tolerances and, and definitely on the there's other,
+ other connections that, that, that, so I learned something about, you know,
+ obviously if somebody did this on an assembly line they'd figure it out,
+ They'd make the mistakes once and they'd tell the person next to them and they'd say, yeah, be triply careful that, you know, this thing really has to, you know, be exactly in place.
+ Anyway, so I've been learning a lot about it, and I think it's a great product because it supplies all the things I wanted from a ZX81 other than Ingo's product, really, or the tactile keyboards that I sell from Germany.
+ In other words, it doesn't solve the problem.
+ If you have a membrane keyboard, the keyboard is still not what you want to use.
+ But it stores, you know, files.
+ The display is good.
+ I've gone off in other tangents as a result of having this.
+ I bought a...
+ Let me interrupt you for a second because you don't have a question.
+ the output of the open span and um make some documentation for my website i decided that okay
+ i'll uh i want good quality on the video i don't want to put a camera on it so i got a video capture
+ card a usb video capture card from amazon for 15 bucks and it works great and i feed it into obs
+ studio and i captured a car you know the video for my computer and i make my videos and chat gpt
+ He is telling me how to be a better OBS studio user and how to optimize with my captures and how to how to do things in DaVinci Resolve for making videos.
+ So, you know, it's it's turning into quite a project just trying to write good documentation.
+ But anyway, I like the capture thing so much.
+ I thought I'd get some and make them, you know, sell them on eBay.
+ So they were only three and a half dollars for ones that look nearly identical.
+ You know, you see the same thing on AliExpress with no brand or five different brands in that case.
+ The plastic, you know, injection mold looks the same.
+ What's inside may or may not be the same.
+ At any rate, I hook another one up and the bottom three lines of the screen are like smearing, you know.
+ And my inquisitiveness is getting the best of me.
+ So this morning, I took out an oscilloscope.
+ I'm wondering, okay, what actually is the video coming out of OpenSpan?
+ I know it's because they reconstruct the video.
+ Is it PAL?
+ Is it NTSC?
+ Is it not close to either one?
+ Is it close or whatever?
+ And also there's an option to terminate the video with 75 ohms or not.
+ So anyway, this morning I got out of scope and I'm documenting and trying to figure out why are these captures defective?
+ Or should I even talk to chat GPT and design and capture?
+ You know, we know so much about that signal coming out of a ZX81. It's far less complicated than a real composite video. It doesn't have color. It doesn't have sound. These are two pieces of information on a normal video.
+ know um and we even know that it really doesn't even have a gray scale right we know the finite
+ number of characters coming out and that they're um black and these characters are made out of
+ black and white there hardly is a gray scale so it's not like you need a 12-bit a to d to capture
+ the selfies of what's coming out of there you probably could make an a to d with the three bits
+ and capture all the information.
+ It just has to be fair.
+ So, you know, I'm off into tangent land.
+ I wouldn't do a course,
+ hopefully steer enough of a straight course
+ to come out with a very cost-efficient board.
+ But anyway, that's how I spend my time.
+ I'm looking at scope traces in the other.
+ Yeah, that's crazy.
+ Any questions about OpenSpan?
+ Well, let me interrupt first because we're almost at time.
+ Our next meeting, by the way, is Monday the 2nd, which apparently is.
+ Oh, no, that's a different day.
+ But it's important to know that it comes after daylight savings time switches on Sunday the 1st.
+ So, you know, I don't know.
+ What's that?
+ Check your clocks before joining.
+ Exactly. Right. Right.
+ and hopefully you know various calendars whatever will switch automatically for you so that you know
+ i don't know join the join at nine join at ten see what happens
+ who knows i mean you know relatively speaking eastern standard time join join whatever is
+ appropriate for you but you know uh well i don't know didn't we have someone a couple meetings ago
+ who waited and waited for the to join a meeting and like they misunderstood when the meeting was
+ well so like five hours or something i set up i set up a little reminder on the on the groups.io
+ to send out a a thing and for the monday meetings i had it set correctly uh in terms of time zone
+ and stuff for the sunday meetings it was like set for pacific time or something and and i think
+ joseph tried to join it you know whatever 2 p.m pacific was you know six o'clock and yeah it was
+ me, I saw PDT, whatever, 2 p.m. PDT, right? Just connect and didn't start, host didn't
+ start a meeting. So I connected like 10 minutes later, didn't start a meeting.
+ I still didn't start the meeting. Yeah.
+ That's why David needs to give us all his personal phone number.
+ Sure. Yeah, I'll give you my personal phone.
+ happen to me zoom and i say what the hell's going on here
+ oh uh i have to go i think it was a sunday and uh i i send an email to uh dave and dave
+ said no mike it's next week oh boy yeah that's right you you were even you know you were ahead
+ of time okay i can't account for a full week i can fix a couple hours right i i would like to
+ uh add one thing before we wrap up the meeting to jeremiah and specifically i would like to see uh
+ some more work done in this dragon warrior type game because it is one of my favorite games and
+ you know being selfish i can do that so if you get some more work done that that'd be kind of neat
+ i'd try it out yeah jeremiah i'm not a video game player but i would love to see uh i would love to
+ to see your game.
+ And thank you, Stuart.
+ I got your book.
+ I used to
+ buy stuff back in the 80s.
+ Alright, gentlemen.
+ We've stuck the landing.
+ It is two minutes till four
+ according to my clock.
+ Who knows if it's accurate.
+ So, see you on the second.
+ Jeremiah, you don't have to finish your game by then, but, you know, if you want to.
+ Forget to work.
+ Yeah, yeah.
+ See you in the emails and the internets and enjoy the rest of your Sunday.
+ The Buffalo Bills play in a few minutes.
+ so you know let the yelling commence great to see you guys all right

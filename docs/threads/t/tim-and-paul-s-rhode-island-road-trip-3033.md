@@ -16,8 +16,3 @@
 ## Indexed under
 
 [Newsletters & documentation](../../topics/newsletters.md) · [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[Newsletters & documentation](../../topics/newsletters.md) · [Other retro computers](../../topics/other-retro.md)

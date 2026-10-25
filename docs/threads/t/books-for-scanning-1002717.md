@@ -74,8 +74,3 @@ Use Timex as the search term and search for books. As you can see, not much has 
 ## Indexed under
 
 [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Books & manuals](../../topics/books.md)

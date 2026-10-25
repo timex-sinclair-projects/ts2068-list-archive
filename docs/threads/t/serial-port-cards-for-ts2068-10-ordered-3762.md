@@ -73,8 +73,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

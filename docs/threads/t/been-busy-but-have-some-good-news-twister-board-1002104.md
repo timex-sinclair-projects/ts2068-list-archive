@@ -230,8 +230,3 @@ http://8bit.yarek.pl/computer/zx.ts2068/twister2.jpg
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[Hardware projects & new boards](../../topics/hardware-projects.md)

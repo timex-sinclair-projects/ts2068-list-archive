@@ -20,8 +20,3 @@ The gentleman has agreed that a small interview via e-mail would be the best way
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md)

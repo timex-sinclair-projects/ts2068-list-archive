@@ -367,8 +367,3 @@ Connect your 3" drive (set drive jumper to B) to PC, write image, connect it bac
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
-
-
-## Indexed under
-
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

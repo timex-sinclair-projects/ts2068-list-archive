@@ -25,8 +25,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)

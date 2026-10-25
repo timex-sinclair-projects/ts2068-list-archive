@@ -61,8 +61,8 @@ Software compatibility is a recurring stumbling block. TC2068 Spectrum emulator 
 | [TS2068 Description](../threads/t/ts2068-description-1000036.md) | [5 💬](https://archive.org/details/ts2068messages) | 2002-05-23 | Jack Boatwright |
 | [Timex of Portugal ex-employees VI Meeting](../threads/t/timex-of-portugal-ex-employees-vi-meeting-8188.md) | [5 💬](https://ts2068.groups.io/g/main/message/8188) | 2025-06-05 | Joao Encarnado |
 | [Timex Computer 2068 Spectrum emulator](../threads/t/timex-computer-2068-spectrum-emulator-1001181.md) | [4 💬](https://archive.org/details/ts2068messages) | 2007-01-19 | Richard Atkinson |
-| [My visit to Portugal](../threads/t/my-visit-to-portugal-9097.md) | [4 💬](https://ts2068.groups.io/g/main/message/9097) | 2026-03-20 | Gus Lahoski |
 | [Unipolbrit 2086...](../threads/t/unipolbrit-2086-1000204.md) | [4 💬](https://archive.org/details/ts2068messages) | 2003-03-24 | João Encarnado |
+| [My visit to Portugal](../threads/t/my-visit-to-portugal-9097.md) | [4 💬](https://ts2068.groups.io/g/main/message/9097) | 2026-03-20 | Gus Lahoski |
 | [The TS2068 In Britain](../threads/t/the-ts2068-in-britain-1002511.md) | [4 💬](https://archive.org/details/ts2068messages) | 2010-01-10 | Bill Loguidice |
 | [Hi group](../threads/t/hi-group-8326.md) | [4 💬](https://ts2068.groups.io/g/main/message/8326) | 2025-07-20 | Daniel Santos |
 | [Call for topics and questions: Sunday, Mar 19 meeting](../threads/t/call-for-topics-and-questions-sunday-mar-19-meeting-2989.md) | [4 💬](https://ts2068.groups.io/g/main/message/2989) | 2023-03-16 | David Anderson |
@@ -74,8 +74,8 @@ Software compatibility is a recurring stumbling block. TC2068 Spectrum emulator 
 | [found if anyone is collecting units - CZERWENY CZ2000](../threads/t/found-if-anyone-is-collecting-units-czerweny-cz2000-7124.md) | [3 💬](https://ts2068.groups.io/g/main/message/7124) | 2024-10-04 | Thomas Hynes |
 | [TC2048 rescued from old storage place](../threads/t/tc2048-rescued-from-old-storage-place-1002119.md) | [3 💬](https://archive.org/details/ts2068messages) | 2009-03-31 | zxbruno |
 | [A history of Timex in Portugal](../threads/t/a-history-of-timex-in-portugal-2804.md) | [3 💬](https://ts2068.groups.io/g/main/message/2804) | 2023-02-07 | Ryan Gray |
-| [The TENET network](../threads/t/the-tenet-network-7269.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7269) | 2024-10-29 | David Anderson |
 | [Nice article about the Load ZX Spectrum Museum](../threads/t/nice-article-about-the-load-zx-spectrum-museum-987.md) | [2 💬](https://ts2068.groups.io/g/main/message/987) | 2022-03-11 | David Anderson |
+| [The TENET network](../threads/t/the-tenet-network-7269.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7269) | 2024-10-29 | David Anderson |
 | [Unipolbrit 2068...](../threads/t/unipolbrit-2068-1000202.md) | [2 💬](https://archive.org/details/ts2068messages) | 2003-03-21 | Louis Florit |
 | [Timex Computer World - Website Announcement - YouTube Video...](../threads/t/timex-computer-world-website-announcement-youtube-video-5515.md) | [2 💬](https://ts2068.groups.io/g/main/message/5515) | 2024-01-07 | Carl Miles |
 | [(2) Some digital music for pure Timex 2048.](../threads/t/2-some-digital-music-for-pure-timex-2048-1002152.md) | [2 💬](https://archive.org/details/ts2068messages) | 2009-04-01 | Fghbdh Dfudytbutyubyt |

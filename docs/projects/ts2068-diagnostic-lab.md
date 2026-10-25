@@ -18,7 +18,7 @@ Diagnostic cartridge for the TS2068 with guided full test, RAM and bank-switchin
 ## Related discussions
 
 - [Diagnostic Cartridge for T/S 2068](../threads/t/diagnostic-cartridge-for-t-s-2068-2088.md) — 4 msg · 2022-10-14 · groups.io
-- [Looks like I found the documentation for my Diagnostics Cartridge...](../threads/t/looks-like-i-found-the-documentation-for-my-diagnostics-cart-6591.md) — 11 msg · 2024-05-28 · groups.io
+- [Looks like I found the documentation for my Diagnostics Cartridge...](../threads/t/looks-like-i-found-the-documentation-for-my-diagnostics-cart-6591.md) — 16 msg · 2026-10-25 · groups.io
 - [TS2068 Diagnostic Lab cartridge](../threads/t/ts2068-diagnostic-lab-cartridge-9958.md) — 5 msg · 2026-10-14 · groups.io
 
 ## In the meetings

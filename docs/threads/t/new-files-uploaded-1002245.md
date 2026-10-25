@@ -118,8 +118,3 @@ The files versions were made by some crackers working for little computer stores
 ## Indexed under
 
 [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
-
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -75,8 +75,8 @@ Several threads only drifted into games. Modems/VoIP ended on Infocom games on t
 | ⭐ [Bug fix for Timex/Sinclair 2068 States and Capitals cartridge](../threads/t/bug-fix-for-timex-sinclair-2068-states-and-capitals-cartridg-9135.md) | [3 💬](https://ts2068.groups.io/g/main/message/9135) | 2026-04-02 | qwertyfan2000 |
 | ⭐ [My first computer experience: Hangman (green screen terminal recreation with TS ](../threads/t/my-first-computer-experience-hangman-green-screen-terminal-r-9040.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/9040) | 2026-02-24 | Jon |
 | ⭐ [Prototype RPG - "Ten Minute Adventure"](../threads/t/prototype-rpg-ten-minute-adventure-7212.md) | [2 💬](https://ts2068.groups.io/g/main/message/7212) | 2024-10-13 | Jeremiah Stoddard |
-| ⭐ [Thief game in color](../threads/t/thief-game-in-color-8068.md) | [2 💬](https://ts2068.groups.io/g/main/message/8068) | 2025-05-18 | Ryan Gray |
 | ⭐ [New Timex-native AY demo - now with the TS2068 unique MULTICOLOR videomode](../threads/t/new-timex-native-ay-demo-now-with-the-ts2068-unique-multicol-1211.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/1211) | 2022-04-14 | Stano Hrda |
+| ⭐ [Thief game in color](../threads/t/thief-game-in-color-8068.md) | [2 💬](https://ts2068.groups.io/g/main/message/8068) | 2025-05-18 | Ryan Gray |
 | ⭐ Speech2ay / TS2068 Audio Lab demo: AY Speech / sound effects tools for the TS206 | [1 💬](https://ts2068.groups.io/g/main/message/9819) | 2026-09-04 | Jon |
 | ⭐ [One more TS1000 Hi Res Game](../threads/t/one-more-ts1000-hi-res-game-9378.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/9378) | 2026-05-15 | Don Crawford |
 | [Spectrum and Times Christmas Demos](../threads/t/spectrum-and-times-christmas-demos-5237.md) 📎 | [34 💬](https://ts2068.groups.io/g/main/message/5237) | 2023-12-24 | Adam Trionfo |
@@ -162,8 +162,8 @@ Several threads only drifted into games. Modems/VoIP ended on Infocom games on t
 | [Exploring T/S 2068 Games in Publication Order...?](../threads/t/exploring-t-s-2068-games-in-publication-order-490.md) | [2 💬](https://ts2068.groups.io/g/main/message/490) | 2021-11-30 | Adam Trionfo |
 | [Vintage Computing Christmas Challenge 2024](../threads/t/vintage-computing-christmas-challenge-2024-7424.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7424) | 2024-12-09 | qwertyfan2000 |
 | [30 Games for the Timex/Sinclair Computer Book](../threads/t/30-games-for-the-timex-sinclair-computer-book-3628.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/3628) | 2023-05-27 | Adam Trionfo |
-| My new website is finally online! | [1 💬](https://ts2068.groups.io/g/main/message/10015) | 2026-10-17 | Adam Trionfo |
 | [BASIC Program: The Sound of Breaking Glass](../threads/t/basic-program-the-sound-of-breaking-glass-200.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/200) | 2021-07-02 | Adam Trionfo |
+| My new website is finally online! | [1 💬](https://ts2068.groups.io/g/main/message/10015) | 2026-10-17 | Adam Trionfo |
 | City Bomber | [1 💬](https://ts2068.groups.io/g/main/message/9752) | 2026-08-25 | David Anderson |
 | [MLT format in ZXVGS](../threads/t/mlt-format-in-zxvgs-1000977.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-06-14 | Jarek Adamski |
 | [Horace Games on the T/S 2068](../threads/t/horace-games-on-the-t-s-2068-1003938.md) | [1 💬](https://archive.org/details/ts2068messages) | 2017-04-14 | Adam Trionfo |

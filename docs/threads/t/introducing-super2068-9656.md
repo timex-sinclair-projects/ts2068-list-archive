@@ -24,8 +24,3 @@
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) ([↳ #9661](https://ts2068.groups.io/g/main/message/9661)) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) ([↳ #9658](https://ts2068.groups.io/g/main/message/9658)) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #9662](https://ts2068.groups.io/g/main/message/9662)) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #9657](https://ts2068.groups.io/g/main/message/9657)) · [BASIC programming](../../topics/basic.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #9663](https://ts2068.groups.io/g/main/message/9663))
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) ([↳ #9661](https://ts2068.groups.io/g/main/message/9661)) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) ([↳ #9658](https://ts2068.groups.io/g/main/message/9658)) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #9662](https://ts2068.groups.io/g/main/message/9662)) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #9657](https://ts2068.groups.io/g/main/message/9657)) · [BASIC programming](../../topics/basic.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #9663](https://ts2068.groups.io/g/main/message/9663))

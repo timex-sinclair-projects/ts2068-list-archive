@@ -183,8 +183,3 @@ http://messenger.msn.click-url.com/go/onm00200471ave/direct/01/
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md)

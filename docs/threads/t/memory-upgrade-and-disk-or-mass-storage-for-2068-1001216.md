@@ -91,8 +91,3 @@ Jarek Adamski
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [RAM expansion & RAMdisk](../../topics/ram.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [RAM expansion & RAMdisk](../../topics/ram.md)

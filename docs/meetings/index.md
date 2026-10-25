@@ -1,9 +1,10 @@
 # Meeting Recaps
 
-Summaries of the **117** Timex/Sinclair Online User Group meetings (monthly Zoom calls). Each recap captures the project updates, technical answers, demos, and announcements from that meeting. *(Full recordings/transcripts are kept in the group's private archive.)*
+Summaries of the **118** Timex/Sinclair Online User Group meetings (monthly Zoom calls). Each recap captures the project updates, technical answers, demos, and announcements from that meeting. *(Full recordings/transcripts are kept in the group's private archive.)*
 
 ## 2026
 
+- **[October 18, 2026 — TSU Meeting SUNDAY](2026-10-18-tsu-meeting-sunday.md)** — Claude transcribed about 90 pages of Lon Hildreth's handwritten bus-expansion-unit notes and turned the tech manual's 40/80-column and dual-screen listings into working, bug-fixed TAP files  ·  TS-Pico, TS1560 Bus Expansion Unit, KiloZed, ZX-Wespi / Wespi-Nano
 - **[October 5, 2026 — TSU Meeting MONDAY](2026-10-05-tsu-meeting-monday.md)** — John demoed TSWrite, a GEOS-inspired proportional WYSIWYG word processor for the TS2068 with images, ECM/hi-res views and RTF import/export  ·  TS-Pico, Openspand
 - **[September 20, 2026 — TSU Meeting SUNDAY](2026-09-20-tsu-meeting-sunday.md)** — VCF Midwest recap: three tables of TS gear, mods and restorations; the group plans to return next year with better project signage  ·  FPGA "Advanced 2068", Openspand, TS1510 Cartridge Interface Clone, TS-Pico
 - **[September 7, 2026 — TSU Meeting MONDAY](2026-09-07-tsu-meeting-monday.md)** — Charlie's new structured-BASIC replacement ROM for the TS2068, plus a public Forth ROM on the same kernel  ·  TS-Pico, Openspand, "1068" — Enhanced TS1000

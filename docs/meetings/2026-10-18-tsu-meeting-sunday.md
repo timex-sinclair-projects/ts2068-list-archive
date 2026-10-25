@@ -1,0 +1,26 @@
+# TSU Meeting SUNDAY — October 18, 2026
+
+*David, Josef, Jeremiah, John, Ingo, Joe, Adam, Ryan, Stuart, Mike*
+
+David opened by describing how he used Claude's vision model to transcribe Timex programmer Lon Hildreth's handwritten notebooks, including about 90 pages of notes and Z80 code for the never-released bus expansion unit, scanned and posted on archive.org. Claude also converted Virginia Corcoran's green-bar printouts of the 40-column, 80-column and dual-screen routines from the back of the technical manual into working TAP files, found and fixed bugs in the dual-screen code (no bounds checking, display-file corruption) and wrote a how-to article. These resources are going into a 2068 reference repository for AI-assisted development. The next TS-Pico firmware adds CAT, FORMAT, MOVE and ERASE, plus working OPEN/CLOSE streams via new F (file) and D (directory) channels for text, random-access and binary files on the SD card. David also has a TS-Pico variant with an ESP32 for Wi-Fi BBS access (with a terminal program) in design, and a multi-megabyte RAM expansion that uses Timex's planned bus-expansion-unit bank registers and appears as a RAM disk through channels. John reported continuous video streaming from the TS-Pico at 80x60 and about 7.5 fps, and described generating KiCad files directly with Claude.
+
+Jeremiah is back on his Dragon Warrior-style RPG, a project for learning Z80. He has an interrupt-driven AY music driver running at 60 Hz, and he is composing background music and making new tiles. David demoed John's version of The Crown in TS Run: an animated, Dragon's Lair-style intro screen, with dungeon generation that once took about 30 seconds now nearly instant thanks to Charlie's Leap bytecode compiler, packaged as a cartridge. David also mentioned reviving Lloyd Drager's war game Conquest: Claude fixed its bugs and wrote a manual for it. John added a load test and data-bus error checks to the diagnostic cartridge to help track down a 2068 that crashes when running his Sinistar port. That port was shown on a 2068 with a TS-Pico at a Crash magazine event in England.
+
+Ingo gave a KiloZed update. Joe is the first outside builder to print a case, with better supports. 3D Keycap printed sample cases, and its UV-printed white-on-black keycaps are now in hand. Ingo is prototyping an SMD 32K RAM board that sits under the Z80 so no bodge wires are needed, trying IDC keyboard cables, and building a lit badge as the power indicator. He received 25 keyboard PCBs and 25 ZX-Wespi video carrier boards, plans to open-source all the files, and will sell PCBs and kits through Tindie. The group discussed using PCB or acrylic for flat case panels, anti-ghosting diodes, and a microcontroller keyboard buffer.
+
+Stuart covered OpenSpand. He plans to redesign it around an onboard RP2350B with SMD parts so it can be machine-assembled more cheaply. He learned that its RTC module needs a rechargeable battery and is considering dropping the battery-backed clock, which can instead go on the exposed I2C bus. New EU and eBay rules have halted his international shipping for now. He is also analyzing OpenSpand's video output on a scope to work out why cheap USB capture cards fail. The next meeting is Monday, November 2, after the daylight saving time change.
+
+## Highlights
+
+- Claude transcribed about 90 pages of Lon Hildreth's handwritten bus-expansion-unit notes and turned the tech manual's 40/80-column and dual-screen listings into working, bug-fixed TAP files
+- Next TS-Pico firmware adds CAT/FORMAT/MOVE/ERASE and working OPEN/CLOSE streams via new F and D channels
+- TS-Pico spin-offs: an ESP32 Wi-Fi/BBS variant and a multi-megabyte RAM expansion using Timex's planned bus-expansion-unit banking
+- The Crown runs in TS Run with an animated intro; Leap makes dungeon generation nearly instant (it once took about 30 seconds)
+- KiloZed: UV-printed keycaps arrived, a piggyback 32K RAM prototype is in testing, and the design files will be open-sourced with a Tindie store planned
+
+---
+
+**Projects discussed:** [TS-Pico](../projects/ts-pico.md) · [TS1560 Bus Expansion Unit](../projects/ts1560-bus-expansion-unit.md) · [KiloZed](../projects/kilozed.md) · [ZX-Wespi / Wespi-Nano](../projects/zx-wespi.md) · [Openspand](../projects/openspand.md) · [Leap ROM (structured BASIC / Forth replacement ROM)](../projects/leap-rom.md) · [TS Run browser emulator](../projects/ts-run.md) · [TS2068 Diagnostic Lab Cartridge](../projects/ts2068-diagnostic-lab.md) · [TS Software Catalog (AI-described BASIC programs)](../projects/ts-software-catalog.md)
+**Topics:** [Pico / modern interfaces (UnoDos, etc.)](../topics/modern-interfaces.md) · [Hardware projects & new boards](../topics/hardware-projects.md) · [TS1000 / ZX81 / TS1500](../topics/ts1000-zx81.md) · [Machine code, Z80 & assemblers](../topics/machine-code.md) · [Games](../topics/games.md) · [RAM expansion & RAMdisk](../topics/ram.md)
+
+> Summary generated from the meeting recording; the full transcript is kept in the group's private archive.

@@ -4,10 +4,10 @@ A searchable archive of the Timex/Sinclair 2068 community across both eras of th
 
 <div class="grid cards" markdown>
 
-- :material-forum: **13,809** messages
-- :material-comment-multiple: **2,432** threads
+- :material-forum: **13,832** messages
+- :material-comment-multiple: **2,434** threads
 - :material-video: **117** meeting recaps
-- :material-calendar: **2001-09-30 → 2026-10-18**
+- :material-calendar: **2001-09-30 → 2026-10-25**
 - :material-history: **876** Yahoo-era threads preserved
 
 </div>

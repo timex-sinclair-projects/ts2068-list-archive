@@ -832,8 +832,3 @@ We don't want to SEE the stuff. We want to BUY the stuff.
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[For sale, wanted & collections](../../topics/marketplace.md)

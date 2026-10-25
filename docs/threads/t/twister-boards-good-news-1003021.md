@@ -181,8 +181,3 @@ El 25/08/11 23:28, [email] escribió:
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
-
-
-## Indexed under
-
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

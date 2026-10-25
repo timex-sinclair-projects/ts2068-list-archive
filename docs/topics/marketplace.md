@@ -92,9 +92,9 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [Want a TS/TC 2068 or TC2048](../threads/t/want-a-ts-tc-2068-or-tc2048-1000795.md) | [7 💬](https://archive.org/details/ts2068messages) | 2005-11-29 | thesmog358 |
 | [Unloading 2068 stuff](../threads/t/unloading-2068-stuff-1003668.md) | [7 💬](https://archive.org/details/ts2068messages) | 2015-07-27 | Eduardo Fuentes |
 | [Looking for TS2068 Twister Board](../threads/t/looking-for-ts2068-twister-board-1003585.md) | [7 💬](https://archive.org/details/ts2068messages) | 2014-07-03 | juanjosevelez |
-| [equipment.](../threads/t/equipment-1000042.md) | [7 💬](https://archive.org/details/ts2068messages) | 2002-06-11 | Luke Perry |
 | [tzxduino tape player emulator](../threads/t/tzxduino-tape-player-emulator-9105.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/9105) | 2026-04-05 | Scott Baker |
 | [TS1510 Clone from Carl](../threads/t/ts1510-clone-from-carl-6724.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6724) | 2024-07-05 | andy |
+| [equipment.](../threads/t/equipment-1000042.md) | [7 💬](https://archive.org/details/ts2068messages) | 2002-06-11 | Luke Perry |
 | [Westridge 2050 Modems](../threads/t/westridge-2050-modems-5823.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/5823) | 2024-02-26 | Paulo Leite |
 | [TS1000 and ZX-81 stuff looking for a good home](../threads/t/ts1000-and-zx-81-stuff-looking-for-a-good-home-5354.md) | [7 💬](https://ts2068.groups.io/g/main/message/5354) | 2023-12-30 | wayjowhitney |
 | [Timex Computer Club card!](../threads/t/timex-computer-club-card-5187.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/5187) | 2023-12-11 | David Anderson |
@@ -268,6 +268,7 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [Can someone help this person?](../threads/t/can-someone-help-this-person-7559.md) | [2 💬](https://ts2068.groups.io/g/main/message/7559) | 2025-01-20 | David Anderson |
 | [Fore Sail](../threads/t/fore-sail-7421.md) | [2 💬](https://ts2068.groups.io/g/main/message/7421) | 2024-12-08 | Paul Holmgren |
 | [The (Late) Eric's Sinclair items](../threads/t/the-late-eric-s-sinclair-items-1001223.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-02-26 | bowling00001 |
+| New 2068. 1510 from Carl. | [1 💬](https://ts2068.groups.io/g/main/message/7298) | 2024-11-11 | RichJ |
 | TS2068 Pico video | [1 💬](https://ts2068.groups.io/g/main/message/9959) | 2026-10-12 | RichJ |
 | [my retro collection *UPDATE*](../threads/t/my-retro-collection-update-1001061.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-11-01 | proteanthread |
 | yet anutter 'Fore Sail' | [1 💬](https://ts2068.groups.io/g/main/message/7216) | 2024-10-14 | Paul Holmgren |
@@ -323,8 +324,7 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [TS1000 ZEBRA JOYSTICK / TIMEX SINCLAIR 1510 CARTRIDGE PLAYER](../threads/t/ts1000-zebra-joystick-timex-sinclair-1510-cartridge-player-7490.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7490) | 2025-01-01 | Luis D'Ardis. |
 | [TS2020 for sale - needs repair](../threads/t/ts2020-for-sale-needs-repair-1001318.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-07-31 | zxbruno |
 | [2 Timex Sinclair 2068s. For parts or to be repaired.](../threads/t/2-timex-sinclair-2068s-for-parts-or-to-be-repaired-1001317.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-07-31 | zxbruno |
-| [Multi-system video converter for sale](../threads/t/multi-system-video-converter-for-sale-1001313.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-07-30 | zxbruno |
 | JLO Eprom Programmer | [1 💬](https://ts2068.groups.io/g/main/message/374) | 2021-09-18 | Willie Jones |
+| [Multi-system video converter for sale](../threads/t/multi-system-video-converter-for-sale-1001313.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-07-30 | zxbruno |
 | [Sinclair ZX Spectrum 48K for sale](../threads/t/sinclair-zx-spectrum-48k-for-sale-1001311.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-07-28 | zxbruno |
 | ["Neil" was supposed to sell Eric's items (READ)](../threads/t/neil-was-supposed-to-sell-eric-s-items-read-1001224.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-01-28 | bowling00001 |
-| New 2068. 1510 from Carl. | [1 💬](https://ts2068.groups.io/g/main/message/7298) | 2024-11-11 | RichJ |

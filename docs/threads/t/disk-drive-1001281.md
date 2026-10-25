@@ -32,8 +32,3 @@ Get the free Yahoo! toolbar and rest assured with the added security of spyware 
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
-
-
-## Indexed under
-
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

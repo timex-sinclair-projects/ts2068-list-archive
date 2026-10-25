@@ -19,8 +19,3 @@
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md) · [Newsletters & documentation](../../topics/newsletters.md)
-
-
-## Indexed under
-
-[Printers & plotters](../../topics/printers.md) · [Newsletters & documentation](../../topics/newsletters.md)

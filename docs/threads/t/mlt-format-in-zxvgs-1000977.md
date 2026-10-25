@@ -40,8 +40,3 @@ Jarek Adamski
 ## Indexed under
 
 [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

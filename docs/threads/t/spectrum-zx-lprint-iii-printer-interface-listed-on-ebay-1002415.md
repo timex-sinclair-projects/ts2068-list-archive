@@ -46,8 +46,3 @@ That's a nice one. :) It's the first interface I got when my parents bought me m
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Printers & plotters](../../topics/printers.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Printers & plotters](../../topics/printers.md) · [For sale, wanted & collections](../../topics/marketplace.md)

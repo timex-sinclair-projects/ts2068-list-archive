@@ -165,8 +165,8 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | [Some newsletter scans](../threads/t/some-newsletter-scans-1002406.md) | [2 💬](https://archive.org/details/ts2068messages) | 2009-08-09 | zxbruno |
 | [Timex Abandons TS2000 Disk Drive; was: New Timex documents uploaded](../threads/t/timex-abandons-ts2000-disk-drive-was-new-timex-documents-upl-5011.md) | [2 💬](https://ts2068.groups.io/g/main/message/5011) | 2023-11-27 | Adam Trionfo |
 | [TS1500 features](../threads/t/ts1500-features-4869.md) | [2 💬](https://ts2068.groups.io/g/main/message/4869) | 2023-11-18 | Ryan Gray |
-| [gleanings from messing with newsletter archives](../threads/t/gleanings-from-messing-with-newsletter-archives-7682.md) | [2 💬](https://ts2068.groups.io/g/main/message/7682) | 2025-02-03 | Paul Holmgren |
 | [Latest meeting now on YouTube](../threads/t/latest-meeting-now-on-youtube-662.md) | [2 💬](https://ts2068.groups.io/g/main/message/662) | 2022-01-17 | David Anderson |
+| [gleanings from messing with newsletter archives](../threads/t/gleanings-from-messing-with-newsletter-archives-7682.md) | [2 💬](https://ts2068.groups.io/g/main/message/7682) | 2025-02-03 | Paul Holmgren |
 | [A parts inventory program by Rich Jelen](../threads/t/a-parts-inventory-program-by-rich-jelen-7587.md) | [2 💬](https://ts2068.groups.io/g/main/message/7587) | 2025-01-24 | David Anderson |
 | [there's Gold in them there archives](../threads/t/there-s-gold-in-them-there-archives-7515.md) | [2 💬](https://ts2068.groups.io/g/main/message/7515) | 2025-01-07 | Paul Holmgren |
 | [What’s ew at TimexSinclair.com](../threads/t/what-s-ew-at-timexsinclair-com-265.md) | [2 💬](https://ts2068.groups.io/g/main/message/265) | 2021-07-25 | David Anderson |
@@ -197,6 +197,7 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | [Zx Zine Magazine](../threads/t/zx-zine-magazine-7586.md) | [4 💬](https://ts2068.groups.io/g/main/message/7586) | 2025-02-10 | SuperMikeNJ |
 | [Who misses ads like this one?](../threads/t/who-misses-ads-like-this-one-7043.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/7043) | 2024-09-18 | David Anderson |
 | [TIMEXsinclair Showcase](../threads/t/timexsinclair-showcase-1000198.md) 📎 | [3 💬](https://archive.org/details/ts2068messages) | 2003-03-15 | Jack |
+| [SyncWare News](../threads/t/syncware-news-3609.md) | [2 💬](https://ts2068.groups.io/g/main/message/3609) | 2023-05-22 | Paul Anderson |
 | [ZX81/TS1000,  WHAT'S NEW !](../threads/t/zx81-ts1000-what-s-new-1001094.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-11-22 | zx81ab |
 | [What's New at TimexSinclair.com?](../threads/t/what-s-new-at-timexsinclair-com-3373.md) | [2 💬](https://ts2068.groups.io/g/main/message/3373) | 2023-05-03 | David Anderson |
 | [Looking for Syntax ZX80 newsletter volume 3, number 1 dated January 1982](../threads/t/looking-for-syntax-zx80-newsletter-volume-3-number-1-dated-j-1003886.md) | [2 💬](https://archive.org/details/ts2068messages) | 2016-11-06 | sarossell |
@@ -204,7 +205,6 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | [I need your help with a blog post for the TS site about VCFMW](../threads/t/i-need-your-help-with-a-blog-post-for-the-ts-site-about-vcfm-8538.md) | [2 💬](https://ts2068.groups.io/g/main/message/8538) | 2025-09-23 | David Anderson |
 | [Computes Gazzette](../threads/t/computes-gazzette-8330.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/8330) | 2025-07-21 | SuperMikeNJ |
 | [ZXzine “unboxing”](../threads/t/zxzine-unboxing-7603.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7603) | 2025-01-24 | David Anderson |
-| [SyncWare News](../threads/t/syncware-news-3609.md) | [2 💬](https://ts2068.groups.io/g/main/message/3609) | 2023-05-22 | Paul Anderson |
 | Quantum Levels | [1 💬](https://ts2068.groups.io/g/main/message/3607) | 2023-05-22 | Paul Anderson |
 | LarKen Manual | [1 💬](https://ts2068.groups.io/g/main/message/3605) | 2023-05-22 | Paul Anderson |
 | [ZX81, OCTOBER 2006](../threads/t/zx81-october-2006-1001026.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-10-02 | zx81ab |

@@ -17,8 +17,3 @@
 ## Indexed under
 
 [TS1510 cartridge interface](../../topics/ts1510.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[TS1510 cartridge interface](../../topics/ts1510.md) · [For sale, wanted & collections](../../topics/marketplace.md)

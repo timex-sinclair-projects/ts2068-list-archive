@@ -121,8 +121,3 @@ on 12/09/2002 18:10, Edwin Krampitz, Jr. <[email]> at
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md)
-
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md)

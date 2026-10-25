@@ -77,8 +77,3 @@ On Tue, Jun 10, 2014 at 2:07 PM, [email] [ts2068] <
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md)

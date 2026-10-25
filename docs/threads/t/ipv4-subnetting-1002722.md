@@ -281,8 +281,3 @@ Thank you all for the well wishes. I completed the practice exam and thought it 
 ## Indexed under
 
 [Modems, serial & RS-232](../../topics/modems-serial.md)
-
-
-## Indexed under
-
-[Modems, serial & RS-232](../../topics/modems-serial.md)

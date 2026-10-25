@@ -75,8 +75,3 @@ http://groups.yahoo.com/group/ts2068/
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[For sale, wanted & collections](../../topics/marketplace.md)

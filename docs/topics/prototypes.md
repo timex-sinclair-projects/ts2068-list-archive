@@ -41,9 +41,9 @@ The unreleased follow-ons rest mostly on documents. Lon Hildreth, a Timex progra
 | ⭐ [Timex Connection video](../threads/t/timex-connection-video-3880.md) | [8 💬](https://ts2068.groups.io/g/main/message/3880) | 2023-06-23 | David Anderson |
 | ⭐ [Timex goodies](../threads/t/timex-goodies-223.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/223) | 2021-07-08 | David Anderson |
 | ⭐ [Billy Skyrme (from Timex) on the TS2068 and TS3068](../threads/t/billy-skyrme-from-timex-on-the-ts2068-and-ts3068-6200.md) | [4 💬](https://ts2068.groups.io/g/main/message/6200) | 2024-02-27 | David Anderson |
+| ⭐ [Timex design patents](../threads/t/timex-design-patents-224.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/224) | 2021-07-07 | David Anderson |
 | ⭐ [Timex Sinclair 2000 Picture and News from "Creative Computing" (April  1983)](../threads/t/timex-sinclair-2000-picture-and-news-from-creative-computing-1004059.md) 📎 | [3 💬](https://archive.org/details/ts2068messages) | 2019-10-17 | Adam Trionfo |
 | ⭐ [Unfinished Spectrum ROM](../threads/t/unfinished-spectrum-rom-8259.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/8259) | 2025-06-25 | Ryan Gray |
-| ⭐ [Timex design patents](../threads/t/timex-design-patents-224.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/224) | 2021-07-07 | David Anderson |
 | ⭐ A "behind the scenes" view of TS 2068 development | [1 💬](https://ts2068.groups.io/g/main/message/8796) | 2025-11-29 | David Anderson |
 | ⭐ Timex 2000 Prototype Reproduction Video: Part 1 | [1 💬](https://ts2068.groups.io/g/main/message/6893) | 2024-08-04 | Adam Trionfo |
 | [The "What If" T/S 2068 Question?](../threads/t/the-what-if-t-s-2068-question-7864.md) 📎 | [20 💬](https://ts2068.groups.io/g/main/message/7864) | 2025-03-31 | Thomas Hynes |

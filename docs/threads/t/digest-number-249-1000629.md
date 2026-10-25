@@ -57,8 +57,3 @@ PS. Si alguien desea traducir este mensaje a Ingles, no problem !
 ## Indexed under
 
 [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[User group meetings & events](../../topics/meetings.md)

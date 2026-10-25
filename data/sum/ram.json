@@ -1,55 +1,12 @@
-{
-  "summary_md": "On the TS2068 the RAM-expansion story is really about the DOCK bank. As David Anderson explained in 2023, Timex's advertised 16 MB ceiling (256 banks of 64K under the bank-switching scheme, per Ryan Gray) never existed in practice, and Wes Brzozowski's articles explain why the planned scheme was flawed. Real-world expansions topped out around 256K and mapped into the DOCK, the Larken 256K RAMdisk above all. Back in 2006 the Yahoo-era list had to settle the basics: the 2068 has 64K of address space, not 64K of RAM, and 48K of it is RAM. In 2005 Jarek Adamski proposed a cheap internal 512K SRAM plus 128K PEROM upgrade using 74-series logic, with Larken-compatible top-32K DOCK paging and EXROM paging for ZXVGS, while Jeff Burrell argued for an Altera CPLD mapper with 8K-granular DOCK mapping that he had already prototyped. The 2014–2019 Yahoo thread on Don Dindang's TS-2068 128K interface, which implements Spectrum +2/+3 memory paging, came with Eduardo Fuentes's AY-enabled ROM adaptations.\n\nThe Larken RAMdisk ties the two eras together. In 2011–2012 Neil C. (pxx1) was building a bare Larken board from Eric Johnson's parts drawer with no documentation; Rod H supplied build tips (sockets for the SRAMs, a 10-pin resistor pack), and Jack Boatwright listed the Larken DOS cartridge variants (L3, R3, O3 and A3 for the Larken, Ramex, Oliger and Aerco interfaces). In 2021–2022 Neil restarted the effort on groups.io. David posted scans of the RAMdisk PCB, and ChazzMan began reverse-engineering it for a new double-sided PCB. David advised wiring the \"no order\" address lines straight through, and the team ran into pin mismatches in the decode logic. In 2023 Eduardo Fuentes built on the Larken design with a board that maps RAM across the whole 0–64K space in 8K chunks (the SCLD always displays from HOME RAM), with port-7 banking planned for up to 560K. The goal is real CP/M, which Gustavo Pane is implementing (CP/M 2.2 with the TPA in the 64K DOCK bank and the HOME bank as a CBIOS extension); Claudius joined in 2024 to design the hardware.\n\nThe groups.io era also turned up battery-backed and non-volatile memory. RichJ's search for Tom Woods's 32K/64K NVRAM board led David to point at archived manuals (including in Nite-Times News docs). Paul Holmgren recalled running Hot-Z from it and using it to move tape libraries onto JLO disks. David explained that DOCK cartridges are run-only, not a save target. A large share of this topic is the ZX81/TS1000/TS1500 side: Carl Miles on the TS1500's RAMRM line and the POKEs needed for the TS1016 pack, WRX hi-res needing static RAM (Larry Lorenson's WRX16 type-in from SyncWare News, SPONZY on a 16K-ROM zeddy), a dkTronics 64K pack that would not work, Memotech pack warnings, and Carl's planned TS1560 expansion with battery-backed 64K.\n\nSeveral threads only drifted in: the TS-Pico bank-mapping discussion, a mystery FDD3000 \"Timex Interface\" find that also turned up a Larken unit, the TS1000 keyboard and repair threads (because of a 16K upgrade check), the Yahoo-archive reminiscence prompted by the Larken scans, a VCF Southwest show-and-tell with OpenSpand and memory upgrades, a 2006 giveaway of 41256 DRAM chips that suited the QL better than the 2068, and RichJ's TCC cartridge and DivIDE/esxDOS questions.",
-  "key_threads": [
-    {
-      "num": 1312,
-      "title": "Larken 256K RamDisk",
-      "why": "groups.io-era effort by Neil C. and ChazzMan to document and reverse-engineer the Larken RAMdisk for a new PCB."
-    },
-    {
-      "num": 1666,
-      "title": "Larken Ramdisk",
-      "why": "Yahoo-era (2011–12) attempt to assemble a bare Larken board from Eric Johnson's parts, with build tips and the L3/R3/O3/A3 Larken DOS variants."
-    },
-    {
-      "num": 682,
-      "title": "Real CP/M on TS-2068",
-      "why": "Eduardo Fuentes's Larken-inspired board mapping RAM over the full 64K in 8K chunks, alongside Gustavo Pane's CP/M 2.2 implementation."
-    },
-    {
-      "num": 2142,
-      "title": "TS2068 simple upgrade: 512kB RAM, 128kB PEROM",
-      "why": "Jarek Adamski's 2005 internal 512K SRAM/PEROM design and Jeff Burrell's CPLD-mapper counter-proposal."
-    },
-    {
-      "num": 1560,
-      "title": "TS-2068 128K",
-      "why": "Don Dindang's interface adding Spectrum +2/+3-style 128K memory paging to the 2068, with Eduardo's AY-enabled ROMs."
-    },
-    {
-      "num": 861,
-      "title": "Good Morning and a strange question",
-      "why": "Explains the 16 MB marketing ceiling against the real 256K DOCK-mapped expansions, citing Wes Brzozowski's analysis."
-    },
-    {
-      "num": 586,
-      "title": "NVRAM PCB made by Tom Woods",
-      "why": "Gathers the archived documentation and users' memories of Tom Woods's battery-backed 32K/64K NVRAM board."
-    },
-    {
-      "num": 2096,
-      "title": "How's your memory?",
-      "why": "2006 Yahoo-era clarification that the 2068 has 64K of address space but 48K of RAM."
-    },
-    {
-      "num": 1036,
-      "title": "TS1500 and 16k RAM pack",
-      "why": "How the TS1500's RAMRM line and POKEs let a TS1016 pack coexist with internal RAM, plus WRX incompatibility of stock packs."
-    },
-    {
-      "num": 425,
-      "title": "Starting to design a TS1560 \"Bus Expansion Unit\" for the ZX81/TS1000/TS1500 - Brainstorming Ideas",
-      "why": "Carl Miles's modern expansion design with battery-backed 64K RAM, ROM-in-RAM and HRG space for the ZX81 family."
-    }
-  ]
-}
+{"summary_md":"The Larken 256K RAMdisk is the main RAM expansion the group has worked on. On the old Yahoo list in 2011-2012, Neil C. (posting as pxx1_2000_32724) built up a bare \"1/4 MEG RAM-DISK\" board found in Eric Johnson's parts. Rod H covered the practical details: components go on the smooth side, the board takes a 10-pin 1K-4.7K resistor pack, and 32K x 8 static RAM part numbers vary by maker, so it is best to socket them. Jack Boatwright explained the Larken DOS cartridges: L3 for the Larken interface, R3 for Ramex, O3 for Oliger and A3 for Aerco. In 2021-2022 Neil started a new groups.io thread on the RAMdisk. David Anderson posted PCB scans and a product page, and Claudius pointed to Jarek's documentation. ChazzMan began reverse-engineering the board for a reproduction. The schematic's \"no order\" address lines (A0-A14) were a known oddity, and David suggested wiring them straight through. The open problem was the decode logic, where the pin numbers on the schematic do not match the chip datasheets.\n\nOn the 2068 itself, several threads cleared up how much memory the machine really has. In 2006 William McBrine and others explained that it has 64K of address space but 48K of RAM, with ROM taking the rest. In 2023 David noted that real external expansions topped out at 256K mapped into the DOCK bank, not Timex's planned scheme. He pointed to Wes Brzozowski's articles on why that scheme was flawed. Ryan Gray worked out the arithmetic behind the manual's 16MB claim: 256 banks of 64K. Paul Holmgren recalled William Pederson of Wijup running 256K in 1987. Other designs in the record:\n\n- Don Dindang's 128K interface (2014) mapped memory like the Spectrum +2/+3, and Eduardo Fuentes adapted ROMs for it.\n- Eduardo's 2023 board for real CP/M maps RAM across the full 0-64K range in 8K chunks, with Larken-style port 7 bank switching planned. The ULA always displays from HOME RAM.\n- Gustavo Pane's CP/M 2.2 puts the TPA, CCP, BDOS and CBIOS in the 64K DOCK bank, with Claudius offering to do the hardware.\n- Tom Woods' battery-backed 32K/64K NVRAM cartridge, which RichJ asked about in 2024. David collected its manuals, and Paul Holmgren recalled using it heavily with Hot-Z.\n\nDavid also cautioned that the cartridge system is not a save/load mechanism. The TS-Pico, as Ricardo Calcagno described, already maps 64K Flash/SRAM blocks onto the HOME ROM, EX-ROM and DOCK selects.\n\nThe newest thread (October 2026) is David's \"RAM expansion for the 2068\" proposal. Jon replied with a \"Megabank\" roadmap covering REU-style DMA transfers, about 58% of bus time free of SCLD display activity, and graphics acceleration. David leaned toward a revised PicoVideo with large RAM that bypasses the on-board video, possibly with a second RP2350 driving the address lines. Jon noted that QMI-interfaced PSRAM could give the needed speed. The scope is still undecided.\n\nMany threads tagged here drifted in from the ZX81/TS1000/TS1500 side. Carl Miles explained that the TS1500 renamed RAMCS* to RAMRM, so a TS1016 pack sits at 4000-7FFF and internal RAM moves to 8000-BFFF. Standard packs are not WRX-compatible without modification. Greg Bennett and Joe VandeZande explained that WRX hi-res (from Wilf Rigter, whose 32K static RAM add-on was shared) needs static RAM and a pack mod, and that ZXpand+ has it built in. Claudius warned that going past 48K on a ZX81 is impractical and that the Memotech 64K pack could damage the machine. Martin \"Silo\" suggested a failed dkTronics 64K pack probably had a bad RAM chip. Carl's proposed TS1560 \"Bus Expansion Unit\" includes battery-backed 64K RAM with ROM-in-RAM and HRG regions. Several threads are only loosely on topic, including the Yahoo-archive, VCF and FDD3000 interface discussions.","key_threads":[
+{"num":1319,"title":"Larken 256K RamDisk","why":"The groups.io effort to document and reverse-engineer the Larken RAMdisk for a reproduction PCB, including the open questions about the address mapping and decode logic."},
+{"num":1673,"title":"Larken Ramdisk","why":"A 2011-2012 hands-on build of a bare Larken board, with assembly tips and the list of Larken DOS cartridge versions (L3/R3/O3/A3)."},
+{"num":689,"title":"Real CP/M on TS-2068","why":"Eduardo Fuentes' Larken-inspired board that maps RAM across the full 64K for real CP/M, plus Gustavo Pane's CP/M 2.2 memory layout."},
+{"num":2,"title":"RAM expansion for the 2068","why":"The current proposal for a large RAM expansion, comparing a Megabank DMA roadmap with a PicoVideo-based approach."},
+{"num":868,"title":"Good Morning and a strange question","why":"Explains the manual's 16MB claim, the real 256K DOCK-mapped limit, and Timex's flawed expansion scheme."},
+{"num":594,"title":"NVRAM PCB made by Tom Woods","why":"Collects the documentation and first-hand recollections for Tom Woods' battery-backed 32K/64K NVRAM cartridge."},
+{"num":1567,"title":"TS-2068 128K","why":"Don Dindang's 128K interface with Spectrum +2/+3 style memory mapping, and Eduardo's matching ROM work."},
+{"num":2103,"title":"How's your memory?","why":"Clarifies that the 2068 has 64K of address space but only 48K of RAM."},
+{"num":1043,"title":"TS1500 and 16k RAM pack","why":"Explains the TS1500 RAMRM change, the resulting memory map, and why standard packs do not work with WRX."},
+{"num":433,"title":"Starting to design a TS1560 \"Bus Expansion Unit\" for the ZX81/TS1000/TS1500 - Brainstorming Ideas","why":"Carl Miles' plan for a battery-backed 64K RAM expansion with ROM-in-RAM and HRG regions for the ZX81 family."}
+]}

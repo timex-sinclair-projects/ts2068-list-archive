@@ -20,8 +20,3 @@ well thought i might get it going but decided to forget it,sold some , here is w
 ## Indexed under
 
 [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)
