@@ -1320,10 +1320,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#all-threads-523" class="md-nav__link">
+  <a href="#all-threads-527" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All threads (523)
+        All threads (527)
       
     </span>
   </a>
@@ -1349,24 +1349,24 @@
 
 <h1 id="ts2068-tc2068">TS2068 / TC2068</h1>
 <p><em>General TS2068/TC2068 hardware, usage, and discussion of the flagship machine, when not better covered by a more specific topic.</em></p>
-<p><strong>523 threads · 3503 messages · 2001-09-30 → 2026-10-23</strong></p>
-<p>This catch-all topic for the TS2068/TC2068 has two recurring technical themes: the machine's poor video and how its hardware differs from the ZX Spectrum. People agreed that composite and RF output were noisy on every unit (Bill Loguidice, William McBrine). Richard Atkinson traced the problem to the internal 5V switching supply. In 2009 Vsevolod (vbtinfo) found that small switching pulses on the +5V line were disturbing U3, the SCLD. Their fix was to add a separate 7805 regulator that feeds U3 directly at the pad near pin 43 and C67. That mod, and Rowokii's later power-supply mod, went into the Yahoo files area. Years later Adam Trionfo got crystal-clear output from David Anderson's RGB adapter feeding a Sega Genesis-to-HDMI converter. Adam checked the colors with Eduardo Fuentes' colortest.tzx, and Carl Miles added background on RF.</p>
-<p>The Spectrum-compatibility work went deep. In the 2006 "ZX Spectrum ROM in TS2068" thread, which started as a collection giveaway, Johnny Red pointed out that the TS2068 isolates its buses with buffers where the Spectrum and TC machines use resistors. Richard Atkinson posted EXROM patches so the machine could boot a Spectrum 128 ROM. Jarek Adamski explained that bank-switch writes to port 7FFD need a delay after reset, because the 74LS176 latch comes out of reset after the Z80 while the SCLD is not reset at all. Later threads cover the Twister board with selectable ROM (sold by Don Dindang), the observation that a divMMC needs a ROM swap rather than the cartridge, and Al Hartman's OS-64 EPROM boards. In 2024 Josef Jelinek asked whether anyone had made a cleaned-up main PCB. Johnny Red noted that the Portuguese TC2068 was already a redesigned board, and Claudius shared a work-in-progress replacement schematic. Don Dindang's Timex-Harlequin-2048 clone supports the home ROM and EXROM from a 27256 but not DOCK memory yet. Claudius flagged that its /INT timing follows the Spectrum (14336 T-states) instead of the real Timex value (14321), which breaks top-border effects. That leaves an open question: should a clone be exactly Timex-accurate?</p>
-<p>Carl Miles documented the repair of TS2068s belonging to Ian and Ryan Gray in detail. The work included replacing all six memory chips and the Z80, fitting sockets, and turning a donor board into a test machine. Jeff K asked whether a diagnostic cartridge exists or could be run from a TS Pico. Tim H found that the TS2068 font's lowercase m and w are one pixel wider than the Spectrum's and published a pixel-accurate typeface, and Ryan made a rounded variant. Other threads covered preservation: the Bill Miller estate collection handled by Timothy Swenson, Bruno's tape and book archiving, Eduardo's cartridge-to-EPROM reader, Diamond Mike (whose author John Coffey later joined the group), and the Speech Synthesizer demo Adam recorded. They also covered software on the machine: Bratislava demos that autodetect TS2068 or Spectrum AY ports, Elite in Spectrum mode (copy protection was avoided by using the Supreme Challenge release), z88dk for new code, and Josef's bug reports on David's retro-pixel-converter. Several large threads are mostly social, including activity checks, the 2009 contact with a Timex executive, and why people kept their Timex machines.</p>
+<p><strong>527 threads · 3509 messages · 2001-09-30 → 2026-10-31</strong></p>
+<p>Poor video is the 2068 hardware complaint that comes up most. In 2008 Adam Trionfo found the composite picture hard to read. Bill Loguidice said every unit he had seen was noisy, and Richard Atkinson pointed to the internal power supply. In 2009 Vsevolod (vbtinfo) found the cause: switching pulses on the +5V line were reaching the SCLD (U3). His fix was a separate 7805 regulator feeding U3's pin 43 pad, and he uploaded the writeup with a later power-supply mod to the Yahoo files area. The modern answer is David Anderson's RGB adapter. In 2021 Adam found it gave correct colors on an HDMI monitor where composite colors shook and bled, which he checked with Eduardo Fuentes' colortest program. Carl Miles later explained RF input and CRT refresh. Carl's December 2023 repair log for Ian's and Ryan Gray's machines, which needed all six memory chips and the Z80 replaced, showed how fragile and heavily bodged the boards are. In 2024 Josef Jelinek asked whether anyone had redrawn the main PCB to match the schematic. Johnny Red (Joao Encarnado) pointed to the Portuguese TC2068 redesign and to Polish 128K updates. Claudius shared an unfinished replacement-board schematic, and Don Dindang offered his Harlequin-style TC2048 clone, which runs the 2068 HOME and EXROM but has no DOCK bank yet. Claudius noted that /INT on real TC2048/2068 hardware comes 15 T-states earlier than on the Spectrum, which matters for border effects.</p>
+<p>Much of the discussion is about what the 2068 can run and where its software came from. The 2006 Spectrum ROM thread covered the bus-buffer differences and Richard Atkinson's ROM patches. People in a 2015 newcomer thread recommended Al Hartman's OS-64 cartridge boards, noted that a divMMC needs a replaced ROM rather than a cartridge, and compared OS-64's 64-column text to MScript and Tasword. Lists of exclusive titles (Vu-3D, Flight Simulator, Diamond Mike by John Coffey, who later joined the group) were made alongside archiving by zxbruno, Paulo Leite and the WoS Timex archive. When Adam asked about RPGs, Tim Swenson pointed to Spectrum type-ins and Eduardo suggested z88dk. Other projects included Tim H's pixel-accurate TS2068 typeface (the m and w are one pixel wider than the Spectrum's) and Ryan's rounded variant. In 2026 David built a Retro Pixel Converter for 2068 screen modes, and Josef found bugs in its 64-column aspect ratio and color weighting.</p>
+<p>The topic also collects history and community threads. In 2009 a Timex senior VP got in touch, and Jack Boatwright drew up questions about production numbers, the BEU's 16MB and the TS3068. Bill Miller's collection was priced by the group over Zoom in 2023, with Tim writing down Bill's background. In 2026 a thread looked at why people kept their Timex machines so long: cost, as David saw in Computer Shopper, and the time already spent learning one system. Many threads only drifted here, including Yahoo file-upload notices, the speech synthesizer demo, the Bratislava demos, Elite, the 2017 "how active are users" thread, and a TS1000 newcomer thread.</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="https://ts2068.groups.io/g/main/message/1833">Video Blurry; was: TS 2068 - Sound/Hissing Problem</a> (<a href="https://ts2068.groups.io/g/main/message/1833">#1833 on groups.io</a>) — Traces the TS2068's noisy video to the internal 5V switcher and gives vbtinfo's fix of a separate 7805 regulator feeding the SCLD.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/2053">ZX Spectrum ROM in TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/2053">#2053 on groups.io</a>) — Covers the bus-buffer differences, Richard Atkinson's EXROM patches and Jarek Adamski's explanation of the reset-latch delay for running Spectrum 128 ROMs.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/584">Any TS 2068 main PCB updates?</a> (<a href="https://ts2068.groups.io/g/main/message/584">#584 on groups.io</a>) — Discusses PCB redesigns, the Harlequin-2048 clone with TS2068 ROM support, and the 15 T-state /INT timing difference on real Timex hardware.</li>
-<li><a href="../../threads/t/obstacle-run-788/">TS2068 Repairs Dec 2023 -- Ian's Machine and Ryan's two TS2068 machines</a> (<a href="https://ts2068.groups.io/g/main/message/788">#788 on groups.io</a>) — Carl Miles' detailed repair log of RAM and Z80 replacement, socketing, and the lack of a diagnostic cartridge.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/653">My New 2068 Toys/RGB Monitor Adapter Works - Hooray!</a> (<a href="https://ts2068.groups.io/g/main/message/653">#653 on groups.io</a>) — Shows that the RGB adapter plus an HDMI converter gives clean, color-accurate output compared with composite.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/399">ZX81 / TS1000 Motherboard</a> (<a href="https://ts2068.groups.io/g/main/message/399">#399 on groups.io</a>) — Starts with Tim H's discovery that the TS2068 font's m and w are wider than the Spectrum's, plus the typeface repo that came out of it.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1610">Hello, new user here with some questions...</a> (<a href="https://ts2068.groups.io/g/main/message/1610">#1610 on groups.io</a>) — Practical newcomer advice on video quality, OS-64 EPROM boards, divMMC needing a ROM swap, and 64-column word processors.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1690">TS Cartridge Rarity</a> (<a href="https://ts2068.groups.io/g/main/message/1690">#1690 on groups.io</a>) — Eduardo Fuentes' cartridge-to-EPROM reader for dumping rare TS2068 cartridge ROMs.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1324">Demos for the TS2068 from Bratislava - Central Europe</a> (<a href="https://ts2068.groups.io/g/main/message/1324">#1324 on groups.io</a>) — New demos ported to the TS2068 that autodetect TS2068 versus Spectrum-style AY ports.</li>
-<li><a href="../../threads/t/looking-for-ts-1000-user-manual-clarification-and-correction-781/">Bill Miller Collection</a> (<a href="https://ts2068.groups.io/g/main/message/781">#781 on groups.io</a>) — How a large estate collection was spread through the group, with Timothy Swenson recording Bill Miller's history.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1841">Video Blurry; was: TS 2068 - Sound/Hissing Problem</a> (<a href="https://ts2068.groups.io/g/main/message/1841">#1841 on groups.io</a>) — Identified switching noise on the +5V line reaching the SCLD as the cause of bad 2068 video, fixed with a dedicated 7805.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/661">My New 2068 Toys/RGB Monitor Adapter Works - Hooray!</a> (<a href="https://ts2068.groups.io/g/main/message/661">#661 on groups.io</a>) — Compares the RGB adapter's output on HDMI with composite, plus Carl's background on RF and CRT refresh.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/796">TS2068 Repairs Dec 2023 -- Ian's Machine and Ryan's two TS2068 machines</a> (<a href="https://ts2068.groups.io/g/main/message/796">#796 on groups.io</a>) — Carl Miles' detailed repair log, including replacing memory chips and the Z80 and turning a donor board into a test machine.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/592">Any TS 2068 main PCB updates?</a> (<a href="https://ts2068.groups.io/g/main/message/592">#592 on groups.io</a>) — Discussion of a cleaned-up or replacement 2068 board, the TC2068 lineage, Don Dindang's clone and the /INT timing difference.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/2061">ZX Spectrum ROM in TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/2061">#2061 on groups.io</a>) — How the 2068 differs from the Spectrum in hardware, and ROM patches to run Spectrum ROMs.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1618">Hello, new user here with some questions...</a> (<a href="https://ts2068.groups.io/g/main/message/1618">#1618 on groups.io</a>) — Newcomer advice on video, OS-64 cartridge boards, divMMC limits and 64-column word processors.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/407">ZX81 / TS1000 Motherboard</a> (<a href="https://ts2068.groups.io/g/main/message/407">#407 on groups.io</a>) — Tim H's pixel-accurate TS2068 typeface and Ryan's rounded variant (the thread later turns to ZX81 boards).</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1863">Timex wants to talk to us</a> (<a href="https://ts2068.groups.io/g/main/message/1863">#1863 on groups.io</a>) — Contact from a Timex senior VP and the group's questions about production, the BEU and the TS3068.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/789">Bill Miller Collection</a> (<a href="https://ts2068.groups.io/g/main/message/789">#789 on groups.io</a>) — The group's handling of a large estate collection and Tim Swenson's notes on Bill Miller.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/180">Why people stuck with their Timex computers for so long</a> (<a href="https://ts2068.groups.io/g/main/message/180">#180 on groups.io</a>) — A reflection on cost and the time invested in learning a system as reasons owners stayed with their Timex machines.</li>
 </ul>
-<h2 id="all-threads-523">All threads (523)</h2>
+<h2 id="all-threads-527">All threads (527)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
 <table>
 <thead>
@@ -2009,6 +2009,12 @@
 <td>zxspectrum128</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/new-developments-for-the-timex-sinclair-2068-leap-v2-1-leap--10074/">New Developments for the Timex Sinclair 2068: Leap V2.1, Leap-C, and Leap-IDE!</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/10074">2 💬</a></td>
+<td>2026-10-28</td>
+<td>Charlie Day</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/2068-leap-forth-9846/">2068-Leap-Forth</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/9846">2 💬</a></td>
 <td>2026-09-14</td>
@@ -2079,6 +2085,12 @@
 <td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
 <td>2013-04-27</td>
 <td>unbonnevie</td>
+</tr>
+<tr>
+<td>⭐ Expanded memory usage: 2068 AISkill updates and a look at the Spectrum 128 and C</td>
+<td><a href="https://ts2068.groups.io/g/main/message/10079">1 💬</a></td>
+<td>2026-10-29</td>
+<td>Jon</td>
 </tr>
 <tr>
 <td>⭐ 2068-Leap V2</td>
@@ -3179,6 +3191,18 @@
 <td>Rod H</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/pico-hardware-mods-for-enhanced-functionality-10080/">Pico hardware mods for enhanced functionality</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/10080">2 💬</a></td>
+<td>2026-10-31</td>
+<td>Ricardo Calcagno</td>
+</tr>
+<tr>
+<td><a href="../../threads/t/memory-upgrade-and-disk-or-mass-storage-for-2068-1001216/">Memory Upgrade and Disk or mass storage for 2068?</a></td>
+<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
+<td>2007-01-25</td>
+<td>John Von Draugr</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/os64-1001121/">OS64?</a></td>
 <td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
 <td>2006-11-27</td>
@@ -3437,10 +3461,10 @@
 <td>zxbruno</td>
 </tr>
 <tr>
-<td><a href="../../threads/t/memory-upgrade-and-disk-or-mass-storage-for-2068-1001216/">Memory Upgrade and Disk or mass storage for 2068?</a></td>
-<td><a href="https://archive.org/details/ts2068messages">2 💬</a></td>
-<td>2007-01-25</td>
-<td>John Von Draugr</td>
+<td>Timex Monitor Model number?</td>
+<td><a href="https://ts2068.groups.io/g/main/message/10071">1 💬</a></td>
+<td>2026-10-27</td>
+<td>Michael Hart</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/ts2068-hardwar-software-1001206/">TS2068 Hardwar &amp; Software</a></td>

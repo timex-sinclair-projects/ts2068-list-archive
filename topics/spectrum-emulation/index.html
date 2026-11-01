@@ -1320,10 +1320,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#all-threads-157" class="md-nav__link">
+  <a href="#all-threads-158" class="md-nav__link">
     <span class="md-ellipsis">
       
-        All threads (157)
+        All threads (158)
       
     </span>
   </a>
@@ -1349,25 +1349,24 @@
 
 <h1 id="spectrum-emulation-software">Spectrum emulation &amp; software</h1>
 <p><em>Emulation — running Spectrum software on TS hardware, running TS software in emulators (FUSE), and file formats.</em></p>
-<p><strong>157 threads · 1569 messages · 2002-05-28 → 2026-10-06</strong></p>
-<p>Running Spectrum software on the 2068 has two Yahoo-era roots. The first is the 2006 ZX Spectrum ROM in TS2068 thread, a long technical discussion of putting a real Spectrum ROM into the machine. Johnny Red (Joao Encarnado) pointed out that the remaining incompatibility is in hardware, not software: the TS2068 buffers its buses where the Spectrum and TC machines use resistors. Richard Atkinson posted EXROM patches so a Spectrum 128 ROM could boot on a 2068, and Jarek Adamski explained the reset-timing delay needed before writing to port #7FFD. In the second, 2013–19's Switchable ROM modification, Richard (rga24) documented and offered as a service a mod that puts Spectrum 48K and Timex ROMs on EPROMs selected by the channel 2/3 switch. Others pointed to the Twister board, Don Dindang's selectable-ROM board and joystick cards on sellmyretro. Two other threads touch the topic only in passing: the 2009 Zebra Graphics Designer thread (about preservation, where Al Hartman objected to Zebra software being posted) and 2017's How active are TS2068 users? (the Spectrum Next and Twister board).</p>
-<p>In the groups.io era the hardware path became the Twister board plus divMMC. Adam Trionfo's 2022 divMMC thread found that TAP/TZX files load instantly through a Spectrum ROM, with occasional boot hangs blamed on the 2068's weak 5V supply. The TS-Pico then took over, shipping a customized Spectrum ROM. In 2023's Question about TS-Pico, David Anderson and Ricardo Calcagno explained how it maps HOME ROM, EXROM and DOCK banks from flash, with OS-64 cartridge loading in the works. In TS 2068 GAMES, Greg Skuza's Z80/SNA/JLO game sets turned out to be Spectrum programs patched to use the 2068's AY ports and joystick under a Spectrum ROM. Johnny Red noted that snapshot loading is complicated by the 2068's paged 24K ROMs and extra system variables. Adam's long Elite saga ended in 2023 with the Lenslock-free Supreme Challenge release, which runs on the 2068 in Spectrum mode.</p>
-<p>On the emulator side, the group's toolkit is FUSE (Philip Kendall), ZEsarUX, EightyOne and Warajevo under DOSBox. In 2023's I need assistance, Jeff K described Warajevo as their primary 2068 emulator, and the thread ended with plans for Windows emulator guides. FUSE's adaptive tape loader is the last resort for difficult WAVs. In Help me fix a file in The Crown? (2024), Ryan Gray described massaging audio until FUSE loads it, then re-saving with the help of a header utility and tzxtools (tzxwav/tzxmerge), and he rebuilt The Crown's level tapes as concatenated TAPs. Format work included Zebra FDD 3-inch disk images (CPCDiskXP / Greaseweazle, with TOMATO converting TOS disks to TAP), leiradel's tape2wav for reversing TZX files, Ryan's zx81-utils for .P listings, and Interface 1bis working only in Warajevo. In 2026, Charlie Day's new TimexSinclair ROM alpha test exposed emulator differences: John Stroebel found EightyOne treats the EXROM as eight 8K banks where FUSE mirrors it, and ZEsarUX needed an EXROM patch.</p>
-<p>Several threads only drifted in, as cases of testing software in emulators: the Christmas-demo thread (Polish TC/2068 AY demos, plus CRT colour blending versus RGB), Demos from Bratislava (demos that auto-detect TS2068 or TC2048 AY ports), the Diamond Mike archive (too fast under ZEsarUX and FUSE), the image-converter thread (img2spec / SCREEN$ tools), Grimm's Fairy Trails (EightyOne for the ZX81), and LOAD "" CODE in ZEsarUX.</p>
+<p><strong>158 threads · 1574 messages · 2002-05-28 → 2026-10-28</strong></p>
+<p>Running Spectrum software on a real 2068 comes down to swapping in a Spectrum ROM, and the group has documented several ways to do it. In the 2006 "ZX Spectrum ROM in TS2068" thread, Johnny Red (Joao Encarnado) noted that the remaining incompatibility is in the hardware: the 2068 uses bus buffers where the Spectrum and TC machines use resistors. Richard Atkinson posted patches that let a Spectrum 128 ROM start with the EXROM enabled. Jarek Adamski explained that a delay is needed before writing to port 7FFD because the latch is still coming out of reset. Richard later offered a switchable-ROM modification that turns the channel 2/3 switch into a ROM selector. Don Dindang sold the Twister board with a selectable Spectrum ROM, and David Anderson later redesigned it with a built-in Kempston port. In 2022 Adam Trionfo found that a divMMC on a Twister board loaded TAP/TZX files instantly. It sometimes needed several restarts to boot, and Neil C. pointed to the 2068's overloaded 5V regulator as a likely cause. Adam eventually got Elite running from a version without Lenslock on the Supreme Challenge compilation. Greg Skuza found old game files converted for the 2068's AY sound and joysticks, and Tim Swenson and David identified them as Spectrum programs run under a Spectrum ROM. Johnny Red explained why Spectrum snapshots fail under the native ROMs: the HOME ROM and EXROM page in and out, and the 2068 has its own system variables. The TS-Pico ships with a customized Spectrum ROM, and David said the team was working on DOCK-mapped cartridge loading such as OS-64.</p>
+<p>For running 2068 software on a PC, members compared emulators. Jeff K relies on Warajevo under DOSBox and also uses Fuse, EightyOne and ZEsarUX. When newcomer Paul Anderson could not get Warajevo running in 2023, David offered to write emulator guides and cover Windows. Ryan Gray got the Interface 1bis DCK working only in Warajevo with its TSR, because Fuse reports no Microdrive and ZEsarUX rejects the DCK ID. Adam noticed that Diamond Mike was hard to control under both ZEsarUX and Fuse. Johnny Red showed how to load a raw binary through ZEsarUX's debug menu. In 2026 Charlie Day released an alpha replacement ROM with a full-screen editor, tested with Fuse on the command line. John Stroebel found that EightyOne and Fuse map the EXROM differently, and Charlie found that ZEsarUX's EXROM logic does not match the documented hardware.</p>
+<p>File formats and conversion are the third main subject. Tape-to-file work kept finding that FUSE loads damaged WAVs better than the standalone converters (The Crown, the library tape archiving project). Ryan found that leiradel's tape2wav can rescue TZX files with embedded audio, and he used tzxmerge to repeat level blocks. David imaged Zebra 3-inch FDD disks with CPCDiskXP and a Greaseweazle, and Johnny Red pointed to TOMATO for extracting TOS disks to TAP. Johnny also produced a Q-Bert clone that loaded cleanly on Adam's real 2068. For images, David pointed to img2spec, since any tool that makes a Spectrum SCREEN$ works on the 2068. Several threads only drifted here, including Zebra copyright arguments, Spectrum Christmas demos (Ryan explained the CRT artifact colors), Bratislava demos that autodetect the 2068 AY ports, and a ROM disassembly announcement that turned into EightyOne and zx81-utils talk.</p>
 <h2 id="key-threads">Key threads</h2>
 <ul>
-<li><a href="https://ts2068.groups.io/g/main/message/2046">ZX Spectrum ROM in TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/2046">#2046 on groups.io</a>) — The foundational Yahoo-era discussion of Spectrum ROMs in the 2068: bus buffering differences, Spectrum 128 EXROM patches and #7FFD reset timing.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1562">Switchable Timex Sinclair 2068 ROM modification</a> (<a href="https://ts2068.groups.io/g/main/message/1562">#1562 on groups.io</a>) — Documents the EPROM mod that uses the channel switch to select the Spectrum ROM, plus where to buy emulator ROMs and Twister boards.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1450">I Got My Spectrum divMMC Today!</a> (<a href="https://ts2068.groups.io/g/main/message/1450">#1450 on groups.io</a>) — The modern Spectrum-on-2068 setup (Twister board plus divMMC) and the power limits it runs into.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/835">Question about TS-Pico</a> (<a href="https://ts2068.groups.io/g/main/message/835">#835 on groups.io</a>) — How the TS-Pico maps a custom Spectrum ROM, EXROM and DOCK banks, and the plans for OS-64.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/778">Help me fix a file in The Crown?</a> (<a href="https://ts2068.groups.io/g/main/message/778">#778 on groups.io</a>) — A detailed case study of rescuing a tape through FUSE, tzxtools and TAP concatenation for the Pico.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1092">I need assistance</a> (<a href="https://ts2068.groups.io/g/main/message/1092">#1092 on groups.io</a>) — A survey of the group's emulators (Warajevo/DOSBox, FUSE, EightyOne, ZEsarUX) and the start of emulator guides.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/728">TS 2068 GAMES</a> (<a href="https://ts2068.groups.io/g/main/message/728">#728 on groups.io</a>) — Spectrum games patched for 2068 AY and joystick, and why snapshot loading is hard with the 2068's paged ROMs.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/16">New TimexSinclair ROM - Alpha test</a> (<a href="https://ts2068.groups.io/g/main/message/16">#16 on groups.io</a>) — A new ROM tested in FUSE, EightyOne and ZEsarUX, exposing differences in how each emulates the EXROM.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/877">Elite?</a> (<a href="https://ts2068.groups.io/g/main/message/877">#877 on groups.io</a>) — Getting Elite to run in Spectrum mode, which finally worked with the Lenslock-free Supreme Challenge release.</li>
-<li><a href="https://ts2068.groups.io/g/main/message/1200">Zebra FDD 3” sk images</a> (<a href="https://ts2068.groups.io/g/main/message/1200">#1200 on groups.io</a>) — Imaging and extracting Zebra FDD disks into formats emulators can load.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/2061">ZX Spectrum ROM in TS2068</a> (<a href="https://ts2068.groups.io/g/main/message/2061">#2061 on groups.io</a>) — The basic thread on putting Spectrum ROMs in a 2068, covering bus differences, Richard Atkinson's EXROM patches and Jarek Adamski's explanation of the reset delay.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1577">Switchable Timex Sinclair 2068 ROM modification</a> (<a href="https://ts2068.groups.io/g/main/message/1577">#1577 on groups.io</a>) — Richard's channel-switch ROM selector modification, plus where to get Spectrum ROM cartridges and Twister boards.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1465">I Got My Spectrum divMMC Today!</a> (<a href="https://ts2068.groups.io/g/main/message/1465">#1465 on groups.io</a>) — divMMC on a Twister board running Spectrum TAP/TZX files, the Kempston addition, and boot problems linked to the power supply.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/892">Elite?</a> (<a href="https://ts2068.groups.io/g/main/message/892">#892 on groups.io</a>) — A long effort to run Spectrum Elite on a 2068, solved with a version that has no Lenslock.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1107">I need assistance</a> (<a href="https://ts2068.groups.io/g/main/message/1107">#1107 on groups.io</a>) — A comparison of the emulators members use (Warajevo/DOSBox, Fuse, EightyOne, ZEsarUX) and the start of the emulator guides.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/33">New TimexSinclair ROM - Alpha test</a> (<a href="https://ts2068.groups.io/g/main/message/33">#33 on groups.io</a>) — Charlie Day's 2026 replacement ROM, which showed that EightyOne, Fuse and ZEsarUX each handle the EXROM differently.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/793">Help me fix a file in The Crown?</a> (<a href="https://ts2068.groups.io/g/main/message/793">#793 on groups.io</a>) — Converting a protected tape to TZX/TAP for the TS-Pico, where FUSE beat the standalone WAV converters.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/743">TS 2068 GAMES</a> (<a href="https://ts2068.groups.io/g/main/message/743">#743 on groups.io</a>) — Spectrum games modified for 2068 sound and joysticks, and why snapshots conflict with the native ROM paging.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1215">Zebra FDD 3” disk images</a> (<a href="https://ts2068.groups.io/g/main/message/1215">#1215 on groups.io</a>) — Imaging Zebra/Timex FDD disks and extracting programs to TAP for emulators.</li>
+<li><a href="https://ts2068.groups.io/g/main/message/1132">Tetris for TS2068; was: Monitor And Dissembler TS2068?</a> (<a href="https://ts2068.groups.io/g/main/message/1132">#1132 on groups.io</a>) — Saving machine code with BASIC across real hardware, divMMC and ZEsarUX, plus the Interface 1bis DCK in Warajevo.</li>
 </ul>
-<h2 id="all-threads-157">All threads (157)</h2>
+<h2 id="all-threads-158">All threads (158)</h2>
 <p>↳ marks a thread where this topic begins mid-conversation — the link jumps to the message where it starts.</p>
 <table>
 <thead>
@@ -1632,6 +1631,12 @@
 <td>David Anderson</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/tspico-personalities-proposal-and-tspico-spectrum128-and-tsp-10072/">TSPico personalities proposal and TSPico-Spectrum128 and TSPico-Spectrum128-SD m</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/10072">5 💬</a></td>
+<td>2026-10-28</td>
+<td>Jon</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/tape2tap-utility-and-warajevo-tape-to-tap-utility-help-neede-1003187/">tape2tap utility and Warajevo tape to tap utility -- help needed</a></td>
 <td><a href="https://archive.org/details/ts2068messages">5 💬</a></td>
 <td>2012-03-13</td>
@@ -1680,6 +1685,12 @@
 <td>qwertyfan2000</td>
 </tr>
 <tr>
+<td>⭐ <a href="../../threads/t/tapir-program-7309/">TAPir program</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7309">3 💬</a></td>
+<td>2024-11-15</td>
+<td>Ricardo Calcagno</td>
+</tr>
+<tr>
 <td>⭐ <a href="../../threads/t/paper-on-converting-spectrum-assembly-to-t-s-2068-73/">Paper on Converting Spectrum assembly to T/S 2068</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/73">3 💬</a></td>
 <td>2021-06-05</td>
@@ -1714,12 +1725,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/442">3 💬</a></td>
 <td>2021-11-08</td>
 <td>JEFFREY L BURRELL</td>
-</tr>
-<tr>
-<td>⭐ <a href="../../threads/t/tapir-program-7309/">TAPir program</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7309">3 💬</a></td>
-<td>2024-11-15</td>
-<td>Ricardo Calcagno</td>
 </tr>
 <tr>
 <td>⭐ <a href="../../threads/t/jlo-disk-extensions-support-added-to-zmakebas-9700/">JLO Disk extensions support added to zmakebas+</a></td>
@@ -2016,6 +2021,12 @@
 <td>JEFFREY L BURRELL</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/ts2068-keyboard-7306/">TS2068 Keyboard</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/7306">5 💬</a></td>
+<td>2024-11-15</td>
+<td>larry lorenson</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/new-ts2068-emulator-in-the-browser-9826/">New TS2068 emulator in the browser!</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/9826">5 💬</a></td>
 <td>2026-10-06</td>
@@ -2025,12 +2036,6 @@
 <td><a href="../../threads/t/loading-programs-into-fuse-and-eightyone-3337/">Loading programs into Fuse and Eightyone</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/3337">5 💬</a></td>
 <td>2023-04-30</td>
-<td>larry lorenson</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/ts2068-keyboard-7306/">TS2068 Keyboard</a></td>
-<td><a href="https://ts2068.groups.io/g/main/message/7306">5 💬</a></td>
-<td>2024-11-15</td>
 <td>larry lorenson</td>
 </tr>
 <tr>
