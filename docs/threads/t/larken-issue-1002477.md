@@ -33,3 +33,8 @@ Seems as though even if the cable is turned around on the drive, iself, the tell
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
+
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

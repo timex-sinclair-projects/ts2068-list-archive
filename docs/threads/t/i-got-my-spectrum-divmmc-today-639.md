@@ -52,3 +52,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md) ([↳ #698](https://ts2068.groups.io/g/main/message/698)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Repair & restoration](../../topics/repair.md) ([↳ #698](https://ts2068.groups.io/g/main/message/698)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

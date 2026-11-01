@@ -184,3 +184,8 @@ I have two of them. One displays color correctly while the other has the colors 
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)
+
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)

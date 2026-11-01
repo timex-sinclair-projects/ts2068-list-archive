@@ -18,3 +18,8 @@
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)

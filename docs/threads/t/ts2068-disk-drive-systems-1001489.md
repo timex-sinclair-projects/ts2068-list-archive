@@ -365,3 +365,8 @@ There comes a time to stop being angry.
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
+
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

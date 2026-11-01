@@ -803,3 +803,8 @@ Did the letters look similar to Tasword2?
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md)

@@ -18,3 +18,8 @@
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Books & manuals](../../topics/books.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Books & manuals](../../topics/books.md)

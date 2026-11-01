@@ -23,3 +23,8 @@ Can someone do one with a TS2068? 72K ought to be enough for everyone!
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md)

@@ -119,3 +119,8 @@ http://windowslive.com/Explore/hotmail?ocid=TXT_TAGLM_WL_hotmail_acq_speed_12200
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Modems, serial & RS-232](../../topics/modems-serial.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Modems, serial & RS-232](../../topics/modems-serial.md)

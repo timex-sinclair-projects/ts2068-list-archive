@@ -16,3 +16,8 @@
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)
+
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

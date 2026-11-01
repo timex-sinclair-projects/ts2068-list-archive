@@ -124,3 +124,8 @@ Thank you both for responding. I'll send pictures as soon as my wife is home and
 ## Indexed under
 
 [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

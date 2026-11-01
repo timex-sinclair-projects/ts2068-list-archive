@@ -268,3 +268,8 @@ An old TS guy.
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

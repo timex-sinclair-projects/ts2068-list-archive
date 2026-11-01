@@ -118,3 +118,8 @@ MB
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Joysticks & controllers](../../topics/joysticks.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Joysticks & controllers](../../topics/joysticks.md)

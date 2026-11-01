@@ -50,3 +50,8 @@ are one more step better. It is a more UNBELIEVABLE game.
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)

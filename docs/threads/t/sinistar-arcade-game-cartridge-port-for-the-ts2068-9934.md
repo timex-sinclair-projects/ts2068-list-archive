@@ -18,3 +18,8 @@
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #9954](https://ts2068.groups.io/g/main/message/9954)) · [Repair & restoration](../../topics/repair.md) ([↳ #9979](https://ts2068.groups.io/g/main/message/9979)) · [Games](../../topics/games.md)
+
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) ([↳ #9954](https://ts2068.groups.io/g/main/message/9954)) · [Repair & restoration](../../topics/repair.md) ([↳ #9979](https://ts2068.groups.io/g/main/message/9979)) · [Games](../../topics/games.md)

@@ -61,3 +61,8 @@ new ZX81 and Timex TS1000 programs will be coming to you.
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md)

@@ -77,3 +77,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Prototypes & rarities](../../topics/prototypes.md) ([↳ #5108](https://ts2068.groups.io/g/main/message/5108)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Other retro computers](../../topics/other-retro.md)
+
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Prototypes & rarities](../../topics/prototypes.md) ([↳ #5108](https://ts2068.groups.io/g/main/message/5108)) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Other retro computers](../../topics/other-retro.md)

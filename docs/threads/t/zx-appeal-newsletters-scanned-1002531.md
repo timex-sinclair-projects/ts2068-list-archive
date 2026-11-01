@@ -596,3 +596,8 @@ Version: 9.0.733 / Virus Database: 271.1.1/2720 - Release Date: 03/03/10
 ## Indexed under
 
 [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
+
+
+## Indexed under
+
+[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

@@ -36,3 +36,8 @@ Yeah... are you sure it's NTSC and not PAL?
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md)

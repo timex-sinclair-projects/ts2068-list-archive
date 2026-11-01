@@ -109,3 +109,8 @@ On 2 Jan 2014, at 12:56, Chatul he-Zibad <[email]> wrote:
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

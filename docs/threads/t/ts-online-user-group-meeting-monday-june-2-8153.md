@@ -26,3 +26,8 @@
 ## Indexed under
 
 [Repair & restoration](../../topics/repair.md) ([↳ #8312](https://ts2068.groups.io/g/main/message/8312)) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #8281](https://ts2068.groups.io/g/main/message/8281))
+
+
+## Indexed under
+
+[Repair & restoration](../../topics/repair.md) ([↳ #8312](https://ts2068.groups.io/g/main/message/8312)) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #8281](https://ts2068.groups.io/g/main/message/8281))

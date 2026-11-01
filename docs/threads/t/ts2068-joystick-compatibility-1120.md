@@ -16,3 +16,8 @@
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Joysticks & controllers](../../topics/joysticks.md)
+
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Joysticks & controllers](../../topics/joysticks.md)
