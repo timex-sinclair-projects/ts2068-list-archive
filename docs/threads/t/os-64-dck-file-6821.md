@@ -38,8 +38,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #6828](https://ts2068.groups.io/g/main/message/6828)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #6828](https://ts2068.groups.io/g/main/message/6828)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

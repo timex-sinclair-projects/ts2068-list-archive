@@ -26,8 +26,3 @@ http://go.microsoft.com/?linkid=9671356
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[For sale, wanted & collections](../../topics/marketplace.md)

@@ -94,11 +94,11 @@ Most of this topic came up inside other threads. Carl Miles found 1985 documenta
 | [Interview with Chris Smith, Author of ZX Spectrum ULA Book](../threads/t/interview-with-chris-smith-author-of-zx-spectrum-ula-book-2286.md) | [7 💬](https://ts2068.groups.io/g/main/message/2286) | 2022-11-19 | Adam Trionfo |
 | [Scanning books](../threads/t/scanning-books-1001750.md) | [7 💬](https://archive.org/details/ts2068messages) | 2008-03-07 | Adam Trionfo |
 | [I got the Book "Everything Timex/Sinclair" by David Anderson](../threads/t/i-got-the-book-everything-timex-sinclair-by-david-anderson-808.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/808) | 2022-02-20 | Adam Trionfo |
+| [books listed on the site](../threads/t/books-listed-on-the-site-3614.md) | [6 💬](https://ts2068.groups.io/g/main/message/3614) | 2023-05-25 | David Anderson |
 | [Feb 5 meeting call for topics](../threads/t/feb-5-meeting-call-for-topics-5725.md) [↳ #5744](https://ts2068.groups.io/g/main/message/5744) | [6 💬](https://ts2068.groups.io/g/main/message/5725) | 2024-02-02 | Adam Trionfo |
 | [T/S 2068 Review from](../threads/t/t-s-2068-review-from-965.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/965) | 2022-03-10 | Adam Trionfo |
 | [Adam's Timex Sinclair Book Want List](../threads/t/adam-s-timex-sinclair-book-want-list-1001698.md) | [6 💬](https://archive.org/details/ts2068messages) | 2008-03-04 | Adam Trionfo |
 | [Robots and Timex Computers](../threads/t/robots-and-timex-computers-7549.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/7549) | 2025-01-29 | Adam Trionfo |
-| [books listed on the site](../threads/t/books-listed-on-the-site-3614.md) | [6 💬](https://ts2068.groups.io/g/main/message/3614) | 2023-05-25 | David Anderson |
 | [Timex Sinclair User Group Meeting: Sunday, April 16](../threads/t/timex-sinclair-user-group-meeting-sunday-april-16-3067.md) | [5 💬](https://ts2068.groups.io/g/main/message/3067) | 2023-04-19 | David Anderson |
 | [TS 2068 Disassembly book archive.org link and saving programs without physical t](../threads/t/ts-2068-disassembly-book-archive-org-link-and-saving-program-2798.md) | [5 💬](https://ts2068.groups.io/g/main/message/2798) | 2023-02-07 | qwertyfan2000 |
 | [RPNZL Forth-like environment for 16K TS 1000/ZX-81 user manual - group purchase?](../threads/t/rpnzl-forth-like-environment-for-16k-ts-1000-zx-81-user-manu-2357.md) | [5 💬](https://ts2068.groups.io/g/main/message/2357) | 2022-11-19 | David Anderson |
@@ -119,7 +119,9 @@ Most of this topic came up inside other threads. Carl Miles found 1985 documenta
 | [TS-2068 /1000 Files (PDF's) of Hardware](../threads/t/ts-2068-1000-files-pdf-s-of-hardware-1001651.md) | [3 💬](https://archive.org/details/ts2068messages) | 2009-03-31 | Neil |
 | [Scanning Timex Books](../threads/t/scanning-timex-books-1001720.md) | [3 💬](https://archive.org/details/ts2068messages) | 2008-03-05 | Adam Trionfo |
 | [National Education Corp Tech Literacy Series](../threads/t/national-education-corp-tech-literacy-series-730.md) | [3 💬](https://ts2068.groups.io/g/main/message/730) | 2022-02-08 | David Anderson |
+| [30 Games for the Timex/Sinclair Computer Book](../threads/t/30-games-for-the-timex-sinclair-computer-book-3628.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/3628) | 2023-05-27 | Adam Trionfo |
 | [What’s ew at TimexSinclair.com](../threads/t/what-s-ew-at-timexsinclair-com-265.md) | [2 💬](https://ts2068.groups.io/g/main/message/265) | 2021-07-25 | David Anderson |
+| [What's new at TimexSinclair.com](../threads/t/what-s-new-at-timexsinclair-com-250.md) | [2 💬](https://ts2068.groups.io/g/main/message/250) | 2021-07-21 | David Anderson |
 | ["Mathematically-Minded" Tape?](../threads/t/mathematically-minded-tape-3378.md) | [2 💬](https://ts2068.groups.io/g/main/message/3378) | 2023-05-03 | Adam Trionfo |
 | [Procrustean](../threads/t/procrustean-9058.md) | [2 💬](https://ts2068.groups.io/g/main/message/9058) | 2026-03-03 | Ryan Gray |
 | [For those looking for a challenge](../threads/t/for-those-looking-for-a-challenge-6465.md) | [2 💬](https://ts2068.groups.io/g/main/message/6465) | 2024-04-12 | David Anderson |
@@ -133,8 +135,7 @@ Most of this topic came up inside other threads. Carl Miles found 1985 documenta
 | [Creating Arcade Games on Your TS 2068 Book](../threads/t/creating-arcade-games-on-your-ts-2068-book-1001532.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-08 | Adam Trionfo |
 | [User Manual for Timex Sinclair 2050 Telecommunications Modem](../threads/t/user-manual-for-timex-sinclair-2050-telecommunications-modem-1001310.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-07-28 | george.orr1 |
 | [New books uploaded to archive.org](../threads/t/new-books-uploaded-to-archive-org-3641.md) | [2 💬](https://ts2068.groups.io/g/main/message/3641) | 2023-05-27 | David Anderson |
-| [30 Games for the Timex/Sinclair Computer Book](../threads/t/30-games-for-the-timex-sinclair-computer-book-3628.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/3628) | 2023-05-27 | Adam Trionfo |
-| [What's new at TimexSinclair.com](../threads/t/what-s-new-at-timexsinclair-com-250.md) | [2 💬](https://ts2068.groups.io/g/main/message/250) | 2021-07-21 | David Anderson |
+| 32 Basic Programs for the Timex Sinclair Computer Book | [1 💬](https://ts2068.groups.io/g/main/message/3629) | 2023-05-26 | Adam Trionfo |
 | Manual for Ray Kingsley’s Hot-Z 2068 | [1 💬](https://ts2068.groups.io/g/main/message/3319) | 2023-04-25 | David Anderson |
 | Explaining computers 1982 | [1 💬](https://ts2068.groups.io/g/main/message/9486) | 2026-06-10 | David Anderson |
 | [Build a Microcomputer-Controlled Robot by B.C. Taylor](../threads/t/build-a-microcomputer-controlled-robot-by-b-c-taylor-1003824.md) | [1 💬](https://archive.org/details/ts2068messages) | 2015-12-08 | des.1950 |
@@ -155,7 +156,6 @@ Most of this topic came up inside other threads. Carl Miles found 1985 documenta
 | ["Freeway Frog" and ML Monitor (from Spectrum ML for Absolute  Beginner)](../threads/t/freeway-frog-and-ml-monitor-from-spectrum-ml-for-absolute-be-1001399.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-12-03 | Adam Trionfo |
 | [TS-2068 Basics and Beyond Book](../threads/t/ts-2068-basics-and-beyond-book-1001352.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-08-23 | Al Hartman |
 | [Timex FDD3 documentation](../threads/t/timex-fdd3-documentation-1001297.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-06-14 | Jarek Adamski |
-| 32 Basic Programs for the Timex Sinclair Computer Book | [1 💬](https://ts2068.groups.io/g/main/message/3629) | 2023-05-26 | Adam Trionfo |
 | [Book Nook Segment on Atari Show](../threads/t/book-nook-segment-on-atari-show-2587.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/2587) | 2023-01-02 | Adam Trionfo |
 | [Bruce Taylor/HENRY robot](../threads/t/bruce-taylor-henry-robot-7592.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/7592) | 2025-01-24 | David Anderson |
 | [Timex Sinclair 2068 Original Manual - Available](../threads/t/timex-sinclair-2068-original-manual-available-8903.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/8903) | 2026-01-10 | Thomas Hynes |
@@ -163,11 +163,11 @@ Most of this topic came up inside other threads. Carl Miles found 1985 documenta
 | [Anybody interested in Personal Printer Operating Manual?](../threads/t/anybody-interested-in-personal-printer-operating-manual-9224.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9224) | 2026-04-10 | Jungle Jim |
 | [ZX81 manual cover art](../threads/t/zx81-manual-cover-art-2815.md) | [2 💬](https://ts2068.groups.io/g/main/message/2815) | 2023-02-09 | Ryan Gray |
 | [Special Thanks to Jack Boatwright for the A&J Micro Drive Manual](../threads/t/special-thanks-to-jack-boatwright-for-the-a-j-micro-drive-ma-1633.md) | [2 💬](https://ts2068.groups.io/g/main/message/1633) | 2022-06-16 | Willie Jones |
+| [Saturn Death Introduction for Timex 1000](../threads/t/saturn-death-introduction-for-timex-1000-3645.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3645) | 2023-05-27 | Adam Trionfo |
+| Timex Books "Online" Indicator | [1 💬](https://ts2068.groups.io/g/main/message/3627) | 2023-05-26 | Adam Trionfo |
 | Z-Term 64 Manual Scan? | [1 💬](https://ts2068.groups.io/g/main/message/6116) | 2024-02-20 | Adam Trionfo |
 | PyThon learn programming stuff "Books" | [1 💬](https://ts2068.groups.io/g/main/message/8455) | 2025-09-09 | Paul Holmgren |
 | [Retro Christmas Gifts 2023?](../threads/t/retro-christmas-gifts-2023-5373.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/5373) | 2023-12-29 | Adam Trionfo |
 | [TS2068 Books on the Way](../threads/t/ts2068-books-on-the-way-1001655.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-02-02 | Adam Trionfo |
 | [Old West Shootout Introduction for Timex 1000](../threads/t/old-west-shootout-introduction-for-timex-1000-3649.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3649) | 2023-05-27 | Adam Trionfo |
 | [The Black Pearl Introduction for Timex 1000](../threads/t/the-black-pearl-introduction-for-timex-1000-3646.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3646) | 2023-05-27 | Adam Trionfo |
-| [Saturn Death Introduction for Timex 1000](../threads/t/saturn-death-introduction-for-timex-1000-3645.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3645) | 2023-05-27 | Adam Trionfo |
-| Timex Books "Online" Indicator | [1 💬](https://ts2068.groups.io/g/main/message/3627) | 2023-05-26 | Adam Trionfo |

@@ -110,8 +110,3 @@ Allison
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md)
-
-
-## Indexed under
-
-[Tape, cassette & loading](../../topics/tape-loading.md)

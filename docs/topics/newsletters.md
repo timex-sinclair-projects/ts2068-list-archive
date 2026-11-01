@@ -68,9 +68,9 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | ⭐ [Lattice of Coincidence](../threads/t/lattice-of-coincidence-5847.md) | [5 💬](https://ts2068.groups.io/g/main/message/5847) | 2024-02-05 | David Anderson |
 | ⭐ [Another book being scanned](../threads/t/another-book-being-scanned-1002632.md) | [5 💬](https://archive.org/details/ts2068messages) | 2010-04-09 | zxbruno |
 | ⭐ [MTERM manuals](../threads/t/mterm-manuals-472.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/472) | 2021-12-10 | François Lanciault |
+| ⭐ [TS 2068 keyword reference](../threads/t/ts-2068-keyword-reference-277.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/277) | 2021-08-03 | David Anderson |
 | ⭐ [Some issues of SyncWare News now available](../threads/t/some-issues-of-syncware-news-now-available-1003880.md) | [4 💬](https://archive.org/details/ts2068messages) | 2017-02-22 | david |
 | ⭐ [Spiders - Video Art from Synchro-Sette (Vol. 3, no. 2, Feb. 1984)](../threads/t/spiders-video-art-from-synchro-sette-vol-3-no-2-feb-1984-1566.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/1566) | 2022-06-09 | Adam Trionfo |
-| ⭐ [TS 2068 keyword reference](../threads/t/ts-2068-keyword-reference-277.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/277) | 2021-08-03 | David Anderson |
 | ⭐ [TS 2068 Schematic](../threads/t/ts-2068-schematic-6624.md) | [3 💬](https://ts2068.groups.io/g/main/message/6624) | 2024-05-30 | David Anderson |
 | ⭐ [New uploads to Archive.org](../threads/t/new-uploads-to-archive-org-1643.md) | [3 💬](https://ts2068.groups.io/g/main/message/1643) | 2022-06-19 | David Anderson |
 | ⭐ [New additions to archive.org](../threads/t/new-additions-to-archive-org-1440.md) | [3 💬](https://ts2068.groups.io/g/main/message/1440) | 2022-05-12 | David Anderson |
@@ -150,6 +150,8 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | [Guest Editorial from Dave Franson](../threads/t/guest-editorial-from-dave-franson-7736.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/7736) | 2025-02-10 | David Anderson |
 | [LIST user group newsletters?](../threads/t/list-user-group-newsletters-469.md) | [3 💬](https://ts2068.groups.io/g/main/message/469) | 2021-11-11 | David Anderson |
 | [Computer Shopper](../threads/t/computer-shopper-3774.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/3774) | 2023-06-11 | David Anderson |
+| [What’s ew at TimexSinclair.com](../threads/t/what-s-ew-at-timexsinclair-com-265.md) | [2 💬](https://ts2068.groups.io/g/main/message/265) | 2021-07-25 | David Anderson |
+| [What's new at TimexSinclair.com](../threads/t/what-s-new-at-timexsinclair-com-250.md) | [2 💬](https://ts2068.groups.io/g/main/message/250) | 2021-07-21 | David Anderson |
 | [Added new scanned magazines to Archive.org](../threads/t/added-new-scanned-magazines-to-archive-org-1003847.md) | [2 💬](https://archive.org/details/ts2068messages) | 2016-02-28 | david |
 | [Choose One of Three BASIC Type-In Programs for Adam to Type into BASIC](../threads/t/choose-one-of-three-basic-type-in-programs-for-adam-to-type--2812.md) | [2 💬](https://ts2068.groups.io/g/main/message/2812) | 2023-04-11 | Adam Trionfo |
 | [Tim and Paul’s Rhode Island Road Trip](../threads/t/tim-and-paul-s-rhode-island-road-trip-3033.md) | [2 💬](https://ts2068.groups.io/g/main/message/3033) | 2023-03-25 | David Anderson |
@@ -169,8 +171,6 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | [gleanings from messing with newsletter archives](../threads/t/gleanings-from-messing-with-newsletter-archives-7682.md) | [2 💬](https://ts2068.groups.io/g/main/message/7682) | 2025-02-03 | Paul Holmgren |
 | [A parts inventory program by Rich Jelen](../threads/t/a-parts-inventory-program-by-rich-jelen-7587.md) | [2 💬](https://ts2068.groups.io/g/main/message/7587) | 2025-01-24 | David Anderson |
 | [there's Gold in them there archives](../threads/t/there-s-gold-in-them-there-archives-7515.md) | [2 💬](https://ts2068.groups.io/g/main/message/7515) | 2025-01-07 | Paul Holmgren |
-| [What’s ew at TimexSinclair.com](../threads/t/what-s-ew-at-timexsinclair-com-265.md) | [2 💬](https://ts2068.groups.io/g/main/message/265) | 2021-07-25 | David Anderson |
-| [What's new at TimexSinclair.com](../threads/t/what-s-new-at-timexsinclair-com-250.md) | [2 💬](https://ts2068.groups.io/g/main/message/250) | 2021-07-21 | David Anderson |
 | QZX Magazine | [1 💬](https://ts2068.groups.io/g/main/message/3604) | 2023-05-22 | Paul Anderson |
 | [Byte Power Tape Magazine (Fall 1987)](../threads/t/byte-power-tape-magazine-fall-1987-3440.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3440) | 2023-05-08 | Adam Trionfo |
 | Timex 2068 article | [1 💬](https://ts2068.groups.io/g/main/message/7050) | 2024-09-24 | qwertyfan2000 |
@@ -205,6 +205,7 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | [I need your help with a blog post for the TS site about VCFMW](../threads/t/i-need-your-help-with-a-blog-post-for-the-ts-site-about-vcfm-8538.md) | [2 💬](https://ts2068.groups.io/g/main/message/8538) | 2025-09-23 | David Anderson |
 | [Computes Gazzette](../threads/t/computes-gazzette-8330.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/8330) | 2025-07-21 | SuperMikeNJ |
 | [ZXzine “unboxing”](../threads/t/zxzine-unboxing-7603.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7603) | 2025-01-24 | David Anderson |
+| [ZX81/TS1000, FEB 2007, THE NEWS](../threads/t/zx81-ts1000-feb-2007-the-news-1001228.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-02-07 | zx81ab |
 | Quantum Levels | [1 💬](https://ts2068.groups.io/g/main/message/3607) | 2023-05-22 | Paul Anderson |
 | LarKen Manual | [1 💬](https://ts2068.groups.io/g/main/message/3605) | 2023-05-22 | Paul Anderson |
 | [ZX81, OCTOBER 2006](../threads/t/zx81-october-2006-1001026.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-10-02 | zx81ab |
@@ -223,4 +224,3 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | [huge lot of t/s magazines and non working 2068](../threads/t/huge-lot-of-t-s-magazines-and-non-working-2068-1002704.md) | [1 💬](https://archive.org/details/ts2068messages) | 2010-05-29 | mwilliwood |
 | ZXzine | [1 💬](https://ts2068.groups.io/g/main/message/7630) | 2025-01-27 | Richard Burt |
 | Reminder: TS Online User Group Meeting Sunday January 19 | [1 💬](https://ts2068.groups.io/g/main/message/7531) | 2025-01-15 | David Anderson |
-| [ZX81/TS1000, FEB 2007, THE NEWS](../threads/t/zx81-ts1000-feb-2007-the-news-1001228.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-02-07 | zx81ab |

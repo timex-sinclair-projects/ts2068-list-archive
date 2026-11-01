@@ -53,10 +53,10 @@ The **software** side is mostly community-built: Stewart Newfeld's Banner Design
 | [Thought experiment - Interfacing a TS2040 Printer to something more modern?](../threads/t/thought-experiment-interfacing-a-ts2040-printer-to-something-1599.md) | [6 💬](https://ts2068.groups.io/g/main/message/1599) | 2022-06-16 | David Anderson |
 | [2026 TS Calendar](../threads/t/2026-ts-calendar-8907.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/8907) | 2026-01-07 | Ryan Gray |
 | [Sinclair spark printer, Ok with TS1000 ?](../threads/t/sinclair-spark-printer-ok-with-ts1000-1002115.md) | [6 💬](https://archive.org/details/ts2068messages) | 2009-03-24 | Francois Lanciault |
+| [Darker printing on the 2040](../threads/t/darker-printing-on-the-2040-1958.md) | [5 💬](https://ts2068.groups.io/g/main/message/1958) | 2022-09-07 | David Anderson |
 | [TS2040 printer power supply](../threads/t/ts2040-printer-power-supply-4345.md) | [5 💬](https://ts2068.groups.io/g/main/message/4345) | 2023-09-23 | Floppy Days Podcast - Ra |
 | [alphacom 32 Vs PC, Spanish message](../threads/t/alphacom-32-vs-pc-spanish-message-1000625.md) | [5 💬](https://archive.org/details/ts2068messages) | 2005-03-18 | Louis Florit |
 | [Timex 2040 printer - schematic wanted](../threads/t/timex-2040-printer-schematic-wanted-1884.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/1884) | 2022-08-23 | Claudius |
-| [Darker printing on the 2040](../threads/t/darker-printing-on-the-2040-1958.md) | [5 💬](https://ts2068.groups.io/g/main/message/1958) | 2022-09-07 | David Anderson |
 | [TS-Pico and 2040 printer?](../threads/t/ts-pico-and-2040-printer-6352.md) | [5 💬](https://ts2068.groups.io/g/main/message/6352) | 2024-03-15 | David Anderson |
 | [Printer Advice](../threads/t/printer-advice-9030.md) | [4 💬](https://ts2068.groups.io/g/main/message/9030) | 2026-02-11 | SuperMikeNJ |
 | [TS2040 paper?](../threads/t/ts2040-paper-1003511.md) | [4 💬](https://archive.org/details/ts2068messages) | 2014-01-11 | Rod H |

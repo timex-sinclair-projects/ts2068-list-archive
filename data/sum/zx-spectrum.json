@@ -1,55 +1,65 @@
 {
-  "summary_md": "For most of the group the Spectrum matters through the 2068's compatibility with it. Early answers were simple: you need the emulator cartridge or a Spectrum ROM. Adam Trionfo's Jarek Adamski cartridge switched over with OUT 244,3, and M. Emrah Oral's quick check was a 1982 Sinclair Research copyright line with no Timex line. Johnny Red noted that the gap is in hardware, not software: the 2068 buffers its buses where the Spectrum uses resistors. In 2006 Richard Atkinson and Jarek Adamski worked out patches for running Spectrum 128 ROMs in a 2068, including a reset delay before bank switching. Richard later documented a switchable 48K/2068 EPROM mod that reuses the channel 2/3 switch, and offered to fit it as a service. Pete Rittwage got the same result by burning a doubled TS2048 ROM into the home ROM socket. Carl Miles had used a piggybacked Spectrum ROM on a toggle switch since 1983. Don Dindang's Twister board, with a jumper for Spectrum ROM or OpenSE BASIC, became the common plug-in answer. The 2007 \"ZX Spectrum 128K vs TS2068\" debate came down to compatibility (the 128K) versus video modes (the 2068).\n\nThe NTSC Spectrum keeps coming back. In 2009 zxbruno, Jack Boatwright (who remembered English Micro Connection ads) and Al Hartman, who owned a Sinclair-badged NTSC unit, tried to pin down where these machines came from. Paulo Leite noted that the Portuguese TC2068 can be switched to NTSC with jumpers and a crystal. In 2026 the Ferranti Files video reopened the question. Jon found the Timex Dundee Spectrum schematic and the Spectrum 128 ULA design in the documents. David Anderson pointed to the Chile model, and Joao Diogo Ramos reported NTSC ULAs found with former Timex Portugal staff and NTSC Spectrums bought in Peru. Carl's teardown of an Argentine Czerweny CZ2000 found a Spectrum Issue 6A board, a 6C001E-7 PAL ULA, a PAL-Nc crystal and a VHF modulator.\n\nHands-on Spectrum work centres on Carl. He repaired the Bill Miller collection 48K, which booted to rectangles, by measuring rails and capacitors, and tested a vDrive ZX against real Microdrives. Greg Skuza asked about 14.3181MHz crystals for NTSC colour. Jon studied the ZX Interface 1 RS232 port for a Spectrum-mode serial board for the TS-Pico. On modern hardware, Greg Bennett, Jeff Burrell and Greg Skuza received Spectrum Next 2.0 units in 2024. Adam's 2025 \"Spectrum Next Availability?\" thread pointed to the N-Go, the specnext.com forum and Next Magazine. Carl pre-ordered Retro Games' The Spectrum, and Josef Jelinek found its keyboard membrane is not compatible with the original. Several threads only drifted here: the TS1000-to-TS1500 conversion, the C64 Ultimate thread (Josef on XBerry Pi and N-Go), old newsletters, the joystick-port WiFi modem, Charlie Day's Super2068 ROM, the retro-pixel-converter and \"What if Timex stayed in the market\" (SE Basic keyword entry).",
-  "key_threads": [
-    {
-      "num": 2051,
-      "title": "ZX Spectrum ROM in TS2068",
-      "why": "Technical groundwork for running Spectrum and Spectrum 128 ROMs on a 2068: bus differences, EXROM patches and the reset delay."
-    },
-    {
-      "num": 1567,
-      "title": "Switchable Timex Sinclair 2068 ROM modification",
-      "why": "Richard Atkinson's switchable Spectrum/2068 EPROM mod using the channel switch, and where to find emulator ROMs and Twister boards."
-    },
-    {
-      "num": 1845,
-      "title": "What Game Should I Try First With Spectrum Cartridge?",
-      "why": "Using Jarek Adamski's emulator cartridge: OUT 244,3, how to confirm Spectrum mode, and game suggestions."
-    },
-    {
-      "num": 2046,
-      "title": "ZX Spectrum 128K vs TS2068",
-      "why": "Newcomer questions on the emulator cart and disk drives, and the compatibility-versus-video-modes debate."
-    },
-    {
-      "num": 1849,
-      "title": "NTSC Spectrum",
-      "why": "Yahoo-era search for the origin of NTSC Spectrums, plus the TC2068 NTSC jumper conversion."
-    },
-    {
-      "num": 2,
-      "title": "Ferranti jackpot",
-      "why": "Ferranti documents with Timex Dundee schematics and the 128 ULA, and new evidence on NTSC Spectrums from Chile, Peru and Timex Portugal."
-    },
-    {
-      "num": 741,
-      "title": "ZX Spectrum 48K Repair - Jan 2024",
-      "why": "Carl's long repair log on a converted 48K from the Bill Miller collection, plus vDrive ZX Microdrive emulation."
-    },
-    {
-      "num": 603,
-      "title": "CZ2000 to TS2000 Prototype Conversion Project",
-      "why": "Teardown of the Argentine Spectrum-based CZ2000 (Issue 6A board, PAL-Nc) and its rebuild as a TS2000 look-alike."
-    },
-    {
-      "num": 702,
-      "title": "Investigating the Spectrum's RS232 Interface (ZX Interface 1)",
-      "why": "Jon's research into Interface 1-compatible serial for a Spectrum-mode TS-Pico expansion board."
-    },
-    {
-      "num": 178,
-      "title": "Spectrum Next Availability?",
-      "why": "How to get a Spectrum Next or N-Go today, and Next Magazine."
-    }
-  ]
+"summary_md": "Most Spectrum discussion here is about how close the 2068 can get to a real Spectrum, and the usual answer is a ROM swap. Early users relied on emulator cartridges. In 2008 Adam Trionfo got Jarek Adamski's cartridge into Spectrum mode with OUT 244,3, and M. Emrah Oral's quick test was that the startup screen shows only the 1982 Sinclair copyright. In 2013 Richard Atkinson documented a switchable mod that burns Spectrum and Timex images to EPROMs and uses the channel 2/3 switch to pick between them, and he offered to do it as a service. Pete Rittwage reported that a doubled-up TS2048 ROM in the home socket works with no trace cuts. Don Dindang's Twister board, around $28 in 2017 with a jumper for Spectrum ROM or SE Basic, became the common option. In the 2007 128K-versus-2068 debate, Paolo Ferraris said to pick the 128K for compatibility and an expanded 2068 for capability. Philip Kendall and Fred explained the timing limits: LDIR is slow and slowed further by memory contention, and the 2068 at 60Hz has about 58k T-states per frame.\n\nThe NTSC Spectrum keeps coming back. Al Hartman owned one labeled Sinclair. Jack Boatwright recalled English Micro Connection in Connecticut advertising Spectrums, and Peter Lakatos noted that the TS1000 board can switch between PAL and NTSC. In 2026 the Ferranti Files video (Happy Little Diodes) turned up a TS1000 ULA spec, a Timex Dundee issue 3 schematic and the Spectrum 128 ULA design, along with an NTSC Spectrum lined with silver shielding. David Anderson thought it was the model made for Chile, and Joao Diogo Ramos said NTSC ULAs had been found with former Timex Portugal staff, and that Timex Portugal likely handled the TS1000/1500 FCC work. Carl Miles opened an Argentine CZ2000, which turned out to be a Spectrum Issue 6A board with a PAL ULA and a 3.582056MHz PAL-Nc crystal, and began turning it into a replica TS2000 prototype.\n\nCarl also repaired a Spectrum 48K that Ryan Gray got from the Bill Miller collection. It started as a dead machine showing a pattern of rectangles and ended up working with a vDrive ZX Microdrive emulator. Carl noted that the ZX Printer, Interface 1 and Microdrives draw from the 9V line. Jon studied the ZX Interface 1 RS232 port as a model for a Spectrum-mode serial board for the TS-Pico. David said he lost interest in his Interface 1bis because it is not 2068-compatible. Modern hardware is a frequent side topic. Greg Bennett, Jeff Burrell and Greg Skuza received their Next 2.0 Kickstarter units in 2024, and Adam asked how to get a Next in 2025, with N-Go and Next Magazine suggested. Retro Games' The Spectrum arrived without North American sales, and Josef Jelinek confirmed its keyboard membrane will not fit an original. Several threads ended up here by drifting from something else. A C64 Ultimate thread turned into a comparison with the Next, XBerry Pi and N-Go. Charlie Day's Super2068 ROM, inspired by QL SuperBASIC, came from his time on the Next. Spectrum replacement ROMs such as SE Basic were offered as an answer to the keyword keyboard.",
+"key_threads": [
+{
+"num": 1577,
+"title": "Switchable Timex Sinclair 2068 ROM modification",
+"why": "Richard Atkinson's EPROM mod that switches between Spectrum and Timex ROMs with the channel 2/3 switch, and where to find emulator ROMs."
+},
+{
+"num": 1855,
+"title": "What Game Should I Try First With Spectrum Cartridge?",
+"why": "Using Jarek Adamski's emulator cartridge: OUT 244,3, a quick test for Spectrum mode, and starter games."
+},
+{
+"num": 1859,
+"title": "NTSC Spectrum",
+"why": "The long-running mystery of NTSC Spectrums in the US and how the TC2068 converts to 60Hz."
+},
+{
+"num": 14,
+"title": "Ferranti jackpot",
+"why": "Ferranti documents including Timex ULA specs and the Spectrum 128 ULA, and new evidence about where NTSC Spectrums came from."
+},
+{
+"num": 751,
+"title": "ZX Spectrum 48K Repair - Jan 2024 - Ryan got a ZX Spectrum 48K from the Bill Miller Collection...",
+"why": "A full Spectrum 48K repair, plus a vDrive ZX Microdrive demonstration and notes on the 9V line."
+},
+{
+"num": 614,
+"title": "CZ2000 to TS2000 Prototype Conversion Project",
+"why": "Inside the Argentine CZ2000 (Issue 6A board, PAL-Nc crystal), and Carl's replica TS2000."
+},
+{
+"num": 2056,
+"title": "ZX Spectrum 128K vs TS2068",
+"why": "The compatibility-versus-capability tradeoff between the 128K and an expanded 2068."
+},
+{
+"num": 1967,
+"title": "TS-260 vs ZX Spectrum 128K",
+"why": "Philip Kendall and Fred on LDIR speed, memory contention and the 2068's 60Hz frame budget."
+},
+{
+"num": 712,
+"title": "Investigating the Spectrum's RS232 Interface (ZX Interface 1), for a potential 2068 serial interface spectrum mode compatibility",
+"why": "Jon's research toward a Spectrum-mode-compatible serial board for the TS-Pico."
+},
+{
+"num": 754,
+"title": "Spectrum Next 2.0",
+"why": "Members receiving their Next 2.0 Kickstarter units, with first impressions."
+},
+{
+"num": 493,
+"title": "The Spectrum from Retro Games is now available...just not in North America - But I had already pre-ordered one months ago and it's on the way to me!",
+"why": "The Retro Games recreation, including its North American availability and the keyboard membrane that does not fit an original."
+},
+{
+"num": 2035,
+"title": "Other Sinclairs",
+"why": "Which Sinclair machines ever had NTSC output, and how to run imported machines in the US."
+}
+]
 }

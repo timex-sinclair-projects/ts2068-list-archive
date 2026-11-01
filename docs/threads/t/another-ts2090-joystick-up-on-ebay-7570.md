@@ -18,8 +18,3 @@
 ## Indexed under
 
 [Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[Joysticks & controllers](../../topics/joysticks.md) · [For sale, wanted & collections](../../topics/marketplace.md)

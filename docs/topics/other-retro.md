@@ -57,9 +57,9 @@ Many entries are pure drift: the Bill Miller Collection sale, the RGB monitor ad
 | [CoCoFEST!](../threads/t/cocofest-3091.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/3091) | 2023-05-16 | John Mobley |
 | [The Sinclair QL and HiSoft BASIC for the Atari ST and Amiga](../threads/t/the-sinclair-ql-and-hisoft-basic-for-the-atari-st-and-amiga-8912.md) | [8 💬](https://ts2068.groups.io/g/main/message/8912) | 2026-01-07 | David Anderson |
 | [Those Russian Sinclair Computers](../threads/t/those-russian-sinclair-computers-838.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/838) | 2022-02-23 | Adam Trionfo |
+| [Sat. May 13, 2023: ABQ User Group Meeting](../threads/t/sat-may-13-2023-abq-user-group-meeting-3563.md) [↳ #3613](https://ts2068.groups.io/g/main/message/3613) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/3563) | 2023-05-23 | Adam Trionfo |
 | [VCF East](../threads/t/vcf-east-9286.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/9286) | 2026-04-21 | SuperMikeNJ |
 | [retro TV/Monitor](../threads/t/retro-tv-monitor-6108.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/6108) | 2024-02-22 | Paul Holmgren |
-| [Sat. May 13, 2023: ABQ User Group Meeting](../threads/t/sat-may-13-2023-abq-user-group-meeting-3563.md) [↳ #3613](https://ts2068.groups.io/g/main/message/3613) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/3563) | 2023-05-23 | Adam Trionfo |
 | [Looks like Retro Games is coming out with a new "The Spectrum" computer later th](../threads/t/looks-like-retro-games-is-coming-out-with-a-new-the-spectrum-6977.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/6977) | 2024-08-27 | Carl Miles |
 | [Timex and States and Capitals](../threads/t/timex-and-states-and-capitals-9180.md) | [6 💬](https://ts2068.groups.io/g/main/message/9180) | 2026-04-03 | David Anderson |
 | [Neat YouTube Video about early computer Emulation including the ZX81 / TS1000 an](../threads/t/neat-youtube-video-about-early-computer-emulation-including--2595.md) | [6 💬](https://ts2068.groups.io/g/main/message/2595) | 2023-01-04 | Carl Miles |

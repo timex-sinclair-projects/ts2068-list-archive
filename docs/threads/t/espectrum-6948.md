@@ -23,8 +23,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

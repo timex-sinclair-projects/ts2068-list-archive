@@ -174,6 +174,7 @@ Some threads only touch repair in passing. These include the TS2068 sound issue 
 | [TS2068 power supply](../threads/t/ts2068-power-supply-4255.md) | [3 💬](https://ts2068.groups.io/g/main/message/4255) | 2023-09-10 | Floppy Days Podcast - Ra |
 | [2068 Key Board](../threads/t/2068-key-board-3916.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/3916) | 2023-06-28 | Willie Jones |
 | [ROM replacement on the 2068](../threads/t/rom-replacement-on-the-2068-1001275.md) | [3 💬](https://archive.org/details/ts2068messages) | 2007-05-29 | Rod H |
+| [Restoration of a TC-2048](../threads/t/restoration-of-a-tc-2048-240.md) | [2 💬](https://ts2068.groups.io/g/main/message/240) | 2021-07-13 | David Anderson |
 | [TS 2068 SPEAKER HELP](../threads/t/ts-2068-speaker-help-1003978.md) | [2 💬](https://archive.org/details/ts2068messages) | 2017-11-13 | beanz991 |
 | [Replacement for L2](../threads/t/replacement-for-l2-9482.md) | [2 💬](https://ts2068.groups.io/g/main/message/9482) | 2026-06-08 | David Laffineuse |
 | [Wow](../threads/t/wow-9460.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9460) | 2026-06-02 | RichJ |
@@ -193,7 +194,6 @@ Some threads only touch repair in passing. These include the TS2068 sound issue 
 | [Strange Colors with my TS 2068](../threads/t/strange-colors-with-my-ts-2068-1001418.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-03 | Adam Trionfo |
 | [TS 2068 - Sound/Hissing Problem](../threads/t/ts-2068-sound-hissing-problem-1001403.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-02 | Adam Trionfo |
 | [2068 Power supply mod - Dave's U-Tube video](../threads/t/2068-power-supply-mod-dave-s-u-tube-video-3842.md) | [2 💬](https://ts2068.groups.io/g/main/message/3842) | 2023-06-20 | Willie Jones |
-| [Restoration of a TC-2048](../threads/t/restoration-of-a-tc-2048-240.md) | [2 💬](https://ts2068.groups.io/g/main/message/240) | 2021-07-13 | David Anderson |
 | TS2068 pico and video cards | [1 💬](https://ts2068.groups.io/g/main/message/9985) | 2026-10-14 | RichJ |
 | [Extra powersupply](../threads/t/extra-powersupply-1001144.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-11-27 | Tony |
 | [TS2068 in Need of Repair](../threads/t/ts2068-in-need-of-repair-1000779.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-09-14 | Paulo Leite |

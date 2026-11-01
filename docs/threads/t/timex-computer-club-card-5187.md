@@ -31,8 +31,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5188](https://ts2068.groups.io/g/main/message/5188)) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[Newsletters & documentation](../../topics/newsletters.md) ([↳ #5188](https://ts2068.groups.io/g/main/message/5188)) · [For sale, wanted & collections](../../topics/marketplace.md)

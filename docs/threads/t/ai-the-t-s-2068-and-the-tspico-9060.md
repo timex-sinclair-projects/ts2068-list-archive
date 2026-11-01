@@ -16,8 +16,3 @@
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [User group meetings & events](../../topics/meetings.md)

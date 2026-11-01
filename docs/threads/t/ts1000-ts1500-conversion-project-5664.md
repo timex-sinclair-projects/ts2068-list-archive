@@ -86,8 +86,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [ZX Spectrum](../../topics/zx-spectrum.md) ([↳ #5678](https://ts2068.groups.io/g/main/message/5678)) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #6145](https://ts2068.groups.io/g/main/message/6145)) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [ZX Spectrum](../../topics/zx-spectrum.md) ([↳ #5678](https://ts2068.groups.io/g/main/message/5678)) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #6145](https://ts2068.groups.io/g/main/message/6145)) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

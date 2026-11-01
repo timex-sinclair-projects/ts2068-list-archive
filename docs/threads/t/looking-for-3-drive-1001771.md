@@ -153,8 +153,3 @@ On Mar 21, 2008, at 2:43 AM, Jarek Adamski wrote:
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [For sale, wanted & collections](../../topics/marketplace.md)

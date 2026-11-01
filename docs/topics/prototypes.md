@@ -38,8 +38,8 @@ The unreleased follow-ons rest mostly on documents. Lon Hildreth, a Timex progra
 | ⭐ [CZ2000 to TS2000 Prototype Conversion Project](../threads/t/cz2000-to-ts2000-prototype-conversion-project-6840.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/6840) | 2024-07-27 | Carl Miles |
 | ⭐ [Ferranti jackpot](../threads/t/ferranti-jackpot-9987.md) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/9987) | 2026-10-16 | Adam Trionfo |
 | ⭐ [PROTOTYPE TIMEX SINCLAIR 2000](../threads/t/prototype-timex-sinclair-2000-1003982.md) 📎 | [10 💬](https://archive.org/details/ts2068messages) | 2018-10-11 | Don Dindang |
-| ⭐ [Timex Connection video](../threads/t/timex-connection-video-3880.md) | [8 💬](https://ts2068.groups.io/g/main/message/3880) | 2023-06-23 | David Anderson |
 | ⭐ [Timex goodies](../threads/t/timex-goodies-223.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/223) | 2021-07-08 | David Anderson |
+| ⭐ [Timex Connection video](../threads/t/timex-connection-video-3880.md) | [8 💬](https://ts2068.groups.io/g/main/message/3880) | 2023-06-23 | David Anderson |
 | ⭐ [Billy Skyrme (from Timex) on the TS2068 and TS3068](../threads/t/billy-skyrme-from-timex-on-the-ts2068-and-ts3068-6200.md) | [4 💬](https://ts2068.groups.io/g/main/message/6200) | 2024-02-27 | David Anderson |
 | ⭐ [Timex design patents](../threads/t/timex-design-patents-224.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/224) | 2021-07-07 | David Anderson |
 | ⭐ [Timex Sinclair 2000 Picture and News from "Creative Computing" (April  1983)](../threads/t/timex-sinclair-2000-picture-and-news-from-creative-computing-1004059.md) 📎 | [3 💬](https://archive.org/details/ts2068messages) | 2019-10-17 | Adam Trionfo |

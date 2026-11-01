@@ -23,8 +23,3 @@ The paper (Automatic semantic priming: Effect of category exemplar level and wor
 ## Indexed under
 
 [Prototypes & rarities](../../topics/prototypes.md)
-
-
-## Indexed under
-
-[Prototypes & rarities](../../topics/prototypes.md)

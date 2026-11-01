@@ -606,8 +606,3 @@ Another meeting would be in order. I still have hardware, boxed up though.
 ## Indexed under
 
 [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[User group meetings & events](../../topics/meetings.md)

@@ -779,8 +779,3 @@ Send instant messages to your online friends http://uk.messenger.yahoo.com
 ## Indexed under
 
 [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[User group meetings & events](../../topics/meetings.md)

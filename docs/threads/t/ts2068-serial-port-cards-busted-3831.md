@@ -53,8 +53,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Modems, serial & RS-232](../../topics/modems-serial.md) · [Joysticks & controllers](../../topics/joysticks.md) ([↳ #3835](https://ts2068.groups.io/g/main/message/3835)) · [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Joysticks & controllers](../../topics/joysticks.md) ([↳ #3835](https://ts2068.groups.io/g/main/message/3835)) · [Hardware projects & new boards](../../topics/hardware-projects.md)

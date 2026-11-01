@@ -38,8 +38,3 @@ the smaller configurators.
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[Hardware projects & new boards](../../topics/hardware-projects.md)

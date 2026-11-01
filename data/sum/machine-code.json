@@ -1,55 +1,14 @@
-{
- "summary_md": "Machine code on the list mostly shows up inside other projects: archiving a game, building a cartridge, or chasing a hardware quirk. The longest strictly Z80 work is disassembly. David Anderson finished a commented disassembly of the TS 2068 ROMs in January 2023 and published it as a book, with PDFs promised for archive.org. Adam Trionfo disassembled the Q*Bert cartridge ROM and posted commented Z80 source, including notes on how the four-UDG Q*Bert sprite is laid out. He then took apart Dan Tandberg's \"Timeblasters\" for the TS1000 using dz80 2.0 with Lua scripts. Larry Lorenson found about 3,790 bytes of machine code there (079h-E56h), so most of the game is Z80 rather than BASIC. Both David and Adam said they disassemble mainly to learn how the hardware works. For ROM calls, Jeff K. (qwertyfan2000) was pointed to a SyncWare News article, the function-dispatcher article and the TS 2068 tech docs.\n\nOn period tools, the group named Hot Z 2068 (Ray Kingsley) and Softsync's port of the Zeus assembler for the 2068. Lewis B. asked whether Crystal's Monitor was ever ported, and no 2068 version turned up. Syd Wyncoop's Z80 article series, with its \"Hex Loader 2068\", came up as a learning resource. Calliope's Rampager monitor/editor (sold through Robotec) is known only from a SYNC ad. Late in 2025, Tim Swenson and Carl Miles tried Hi-Z/Hot-Z breakpoints. Breakpoints only seem to work inside single-step mode, and Tim saw wrong addresses (EFFE instead of 4093). That question is still open. Modern tools mentioned include z88dk (C cross-compiler, from Eduardo Fuentes), Pasmo, zmakebas with Tim's tsmake pre-processor, and Ryan Gray's zx81-utils. On a ZX81 routine of Tim's, Ryan found that BASIC-callable code needed \"org $4082\". Michael Druckenmiller planned a tool that turns Z80 code into POKE lines for BASIC users.\n\nGetting machine code to live alongside BASIC was a recurring practical topic. Ryan Gray explained that code loaded with LOAD \"\" CODE has to go above a lowered RAMTOP, or into a large string whose address you look up, as Quickfont does. Joao Encarnado showed how to inject a binary into ZEsarUX through the debug menu and save it as a TAP. David's retype of Bob Mitchell's FRAMES-driven digital clock needed CLEAR 65019 so the ML routine (RANDOMIZE USR 65020) survives NEW. In the BASIC-to-cartridge thread, Jeff Burrell's Python tapToCart was asked to carry relocatable Z80 helpers. Ryan found that QuickFont's line-1 machine code isn't in RAM when it runs as a DCK, so he made v2.3 detect cartridge mode and POKE the code into high memory. Michael Druckenmiller's bit-test question (for a 6850 serial port) drew a machine-code offer from Eduardo. Ryan and Kevin answered in pure BASIC with DEF FN bit tests instead.\n\nOther threads drifted in from elsewhere. Eduardo dug through the Oliger DOS code to work out the directory format, and found that the side byte FF means the same as 01 (probably a bug). Ryan mapped where OS-64 puts its COPY and RS232 drivers in unused attribute memory. Eduardo wrote a Core War/Redcode-94 implementation. Jon built AI-assisted Z80 video players: first TSAnim, a double-buffered four-frame player running at about 8.3 fps, then TSVideoCodec, an SCLD-aware delta codec for extended color mode that outputs TAP or DCK files and has AY sound through audio2ay.",
- "key_threads": [
-  {
-   "num": 1150,
-   "title": "Grimm's Fairy Trails",
-   "why": "Starts with David Anderson's announcement of the finished, commented TS 2068 ROM disassembly book."
-  },
-  {
-   "num": 1233,
-   "title": "Q*Bert on tape?",
-   "why": "Adam Trionfo's disassembly of the Q*Bert cartridge, with commented Z80 source and UDG layout notes."
-  },
-  {
-   "num": 1063,
-   "title": "Archiving \"Timeblasters\" by Calliope Software",
-   "why": "A worked disassembly of a mostly-Z80 TS1000 game using dz80 with Lua scripts."
-  },
-  {
-   "num": 1124,
-   "title": "Tetris for TS2068; was: Monitor And Dissembler TS2068?",
-   "why": "Lists the period assemblers and monitors for the 2068 (Zeus, Hot Z) and covers saving ML along with BASIC."
-  },
-  {
-   "num": 1072,
-   "title": "Timex Programming Tools; was: Archiving 1983 'Timeblasters' (3-20-83 Version) by Calliope Software",
-   "why": "Covers machine-code tool ideas and the hunt for Calliope's Rampager monitor."
-  },
-  {
-   "num": 797,
-   "title": "LOAD \"\" CODE with Zesarux",
-   "why": "Practical rules for where loaded code can safely go (RAMTOP, string buffers) and how to build CODE TAPs."
-  },
-  {
-   "num": 1227,
-   "title": "BASIC to cartidge",
-   "why": "Jeff Burrell's tapToCart, and Ryan Gray's fix for running machine code from a DCK program."
-  },
-  {
-   "num": 196,
-   "title": "Tape Programs on the TS Pico",
-   "why": "Ends with the unresolved Hot-Z/Hi-Z breakpoint behavior tested by Tim Swenson and Carl Miles."
-  },
-  {
-   "num": 1034,
-   "title": "New Mexico Timex Companies; was: ROM code calls in the 2068",
-   "why": "Starts with references for calling 2068 ROM routines from your own code."
-  },
-  {
-   "num": 35,
-   "title": "TS2068 SCLD-aware video codec",
-   "why": "Jon's Z80 video decoder for extended color mode, with AY sound and cartridge output."
-  }
- ]
-}
+{"summary_md":"Most of the group's machine-code work since 2022 has been disassembly done as a way to learn the hardware. Adam Trionfo disassembled the Q*Bert cartridge ROM in 2022 and posted commented Z80 source, including 12 pages of notes on the four-UDG Q*Bert sprite. In 2023 he moved on to Dan Tandberg's Calliope Software titles. Larry Lorenson found about 3,790 bytes of machine code in Timeblasters (079h to E56h), far more than the advertised \"almost 2K\", and Adam disassembled most of it with Mark Incley's dz80 2.0 and LUA scripts before tracing it in EightyOne's debugger. Dan's Z80 monitor Rampager (distributed by Robotec, advertised in SYNC in 1984) is still missing. David Anderson spent more than two years commenting the 2068 ROMs and published the result as a printed TS 2068 ROM disassembly in January 2023, which members bought and photographed on their shelves.\n\nThe group's discussions of tools draw on both period software and modern cross-development. Lewis B. returned to Crystal Computing's Zeus assembler (Softsync released it for the 2068). David pointed people to Ray Kingsley's Hot Z, and in 2025 Carl Miles and Tim Swenson worked out that Hi-Z breakpoints only persist inside single-step mode, though Tim's breakpoint addresses still showed up wrong. Syd Wyncoop's machine-language article series was recommended for beginners. On the modern side, Tim used Pasmo to debug a ZX81 cursor routine, and Ryan Gray found that it needed org $4082 to sit in the REM line. Eduardo Fuentes and others recommended z88dk for C. Michael Druckenmiller wanted bitwise AND for a 6850 serial port in BASIC. Eduardo offered machine-code helpers, but Ryan's pure-BASIC DEF FN bit test solved it. Ryan also explained where to load CODE safely (above a lowered RAMTOP, or inside a large string), and Joao Encarnado showed how to turn a raw file into a TAP with ZEsarUX's binary loader.\n\nSeveral threads looked at how machine code sits alongside BASIC and the 2068's memory map. Jeff Burrell's tapToCart tool turned BASIC programs into AROS DCK cartridges, and Ryan adapted QuickFont v2.3 so that when it detects it is running from a cartridge it pokes its code into high RAM. David's Digital Clock fix added CLEAR 65019 so the FRAMES-driven clock routine survives NEW. Ryan mapped how OS-64 tucks its print and RS232 drivers and fonts into the unused attribute areas of the dual display files. Gustavo Pane noted that version 2 of Carol Corcoran's 64-column code is in Appendix C of the technical manual. David reverse-engineered the directory format of John Oliger's DOS, and Eduardo traced its FF/01 side flag to what looks like a bug.\n\nThe most recent work is demo-style code, much of it written with AI help. In 2025 Jon's TSAnim double-buffered four frames using the dual display files at about 8.3 fps. In 2026 his TSVideoCodec (SCLD Video Delta) encoded extended-colour-mode video into TAP or 64K cartridge images, with AY sound added through audio2ay. Eduardo ported a Redcode-94 Core War to the 2068. Some threads drifted into this topic from elsewhere: the Monitor/Disassembler question turned into saving Tetris's machine code with BASIC, and the relay-board thread turned into bitwise-operator tips."
+,"key_threads":[
+{"num":1241,"title":"Q*Bert on tape?","why":"This thread became Adam's Q*Bert ROM disassembly, with commented Z80 source and a discussion of disassembling as a way to learn the hardware."},
+{"num":1071,"title":"Archiving \"Timeblasters\" by Calliope Software","why":"Larry found about 3.8KB of machine code in the game, and Adam documented his dz80 disassembly process step by step."},
+{"num":1080,"title":"Timex Programming Tools; was: Archiving 1983 'Timeblasters'","why":"Discussion of assembler and disassembler tools, plus the hunt for Dan Tandberg's lost Rampager monitor."},
+{"num":1158,"title":"Grimm's Fairy Trails","why":"Starts with the launch of David's printed TS 2068 ROM disassembly, then moves to P-file listing tools (zx81-utils, zx81list.c)."},
+{"num":1132,"title":"Tetris for TS2068; was: Monitor And Dissembler TS2068?","why":"Covers Zeus and Hot Z, Syd Wyncoop's ML series, and how to save machine code along with a BASIC program."},
+{"num":1235,"title":"BASIC to cartidge","why":"Jeff's tapToCart for building AROS DCK files, and Ryan's change to QuickFont so its machine code works when run from a cartridge."},
+{"num":847,"title":"\"64 Column Mode Support\" from T/S BASIC; was: New Timex documents uploaded","why":"Covers Carol Corcoran's 64-column code and Ryan's memory map of OS-64 inside the dual display file."},
+{"num":958,"title":"How to do Binary Comparison (BIT Test) in Timex Basic","why":"Bit testing for serial-port status, with machine-code options compared against Ryan's DEF FN approach."},
+{"num":926,"title":"Math help, please :)","why":"Reverse-engineering the Oliger DOS directory format, plus ZX81 Z80 debugging with Pasmo and org $4082."},
+{"num":43,"title":"TS2068 SCLD-aware video codec","why":"Jon's TSVideoCodec, which plays extended-colour-mode video with AY sound from cartridge images."},
+{"num":204,"title":"Tape Programs on the TS Pico","why":"Drifted into Hi-Z/Hot-Z breakpoint behaviour in single-step mode."}
+]}

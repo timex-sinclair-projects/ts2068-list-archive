@@ -4,38 +4,38 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 
 ## Machines
 
-- [TS2068 / TC2068](ts2068.md) — 523 threads
+- [TS2068 / TC2068](ts2068.md) — 527 threads
 - [TS1000 / ZX81 / TS1500](ts1000-zx81.md) — 263 threads
-- [ZX Spectrum](zx-spectrum.md) — 155 threads
+- [ZX Spectrum](zx-spectrum.md) — 157 threads
 - [Timex Computer (European: TC2048/3256)](timex-computer-euro.md) — 59 threads
 - [Prototypes & rarities](prototypes.md) — 31 threads
 
 ## Storage & Peripherals
 
-- [Cartridges, EPROM & dumping](cartridges.md) — 200 threads
+- [Cartridges, EPROM & dumping](cartridges.md) — 202 threads
 - [Disk & floppy systems (Larken, AERCO, Oliger)](disk-systems.md) — 142 threads
 - [TS1510 cartridge interface](ts1510.md) — 33 threads
 - [Tape, cassette & loading](tape-loading.md) — 94 threads
-- [RAM expansion & RAMdisk](ram.md) — 39 threads
+- [RAM expansion & RAMdisk](ram.md) — 41 threads
 - [Modems, serial & RS-232](modems-serial.md) — 61 threads
 - [Printers & plotters](printers.md) — 42 threads
 - [Joysticks & controllers](joysticks.md) — 25 threads
-- [Pico / modern interfaces (UnoDos, etc.)](modern-interfaces.md) — 151 threads
+- [Pico / modern interfaces (UnoDos, etc.)](modern-interfaces.md) — 155 threads
 
 ## Video & Hardware Mods
 
-- [Video upgrades (composite, RGB, HDMI)](video-upgrades.md) — 150 threads
+- [Video upgrades (composite, RGB, HDMI)](video-upgrades.md) — 152 threads
 - [Repair & restoration](repair.md) — 190 threads
-- [Hardware projects & new boards](hardware-projects.md) — 270 threads
+- [Hardware projects & new boards](hardware-projects.md) — 271 threads
 
 ## Software
 
 - [BASIC programming](basic.md) — 215 threads
-- [Machine code, Z80 & assemblers](machine-code.md) — 140 threads
-- [CP/M](cpm.md) — 16 threads
+- [Machine code, Z80 & assemblers](machine-code.md) — 142 threads
+- [CP/M](cpm.md) — 17 threads
 - [Games](games.md) — 177 threads
-- [Utilities & applications](utilities.md) — 140 threads
-- [Spectrum emulation & software](spectrum-emulation.md) — 157 threads
+- [Utilities & applications](utilities.md) — 142 threads
+- [Spectrum emulation & software](spectrum-emulation.md) — 158 threads
 
 ## Archiving & Media
 
@@ -45,6 +45,6 @@ Curated entry points into the archive. Each page synthesizes what the group has 
 
 ## Community
 
-- [User group meetings & events](meetings.md) — 363 threads
+- [User group meetings & events](meetings.md) — 364 threads
 - [For sale, wanted & collections](marketplace.md) — 299 threads
 - [Other retro computers](other-retro.md) — 112 threads

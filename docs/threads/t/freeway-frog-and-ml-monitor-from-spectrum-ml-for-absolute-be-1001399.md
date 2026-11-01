@@ -32,8 +32,3 @@ http://im.live.com/messenger/im/home/?source=TAGLM
 ## Indexed under
 
 [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Books & manuals](../../topics/books.md)

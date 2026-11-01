@@ -35,8 +35,3 @@ http://www.microsoft.com/windows/digitallife/keepintouch.mspx?ocid=TXT_TAGLM_CPC
 ## Indexed under
 
 [Repair & restoration](../../topics/repair.md)
-
-
-## Indexed under
-
-[Repair & restoration](../../topics/repair.md)

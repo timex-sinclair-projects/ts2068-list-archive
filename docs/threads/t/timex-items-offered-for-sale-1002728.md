@@ -95,8 +95,3 @@ Definitive ZX81 collection and set-up as I am sure many of these titles are unav
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[For sale, wanted & collections](../../topics/marketplace.md)

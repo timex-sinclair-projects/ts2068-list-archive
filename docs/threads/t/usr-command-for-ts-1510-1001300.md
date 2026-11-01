@@ -47,8 +47,3 @@ the TS 1000?
 ## Indexed under
 
 [TS1510 cartridge interface](../../topics/ts1510.md) · [BASIC programming](../../topics/basic.md)
-
-
-## Indexed under
-
-[TS1510 cartridge interface](../../topics/ts1510.md) · [BASIC programming](../../topics/basic.md)

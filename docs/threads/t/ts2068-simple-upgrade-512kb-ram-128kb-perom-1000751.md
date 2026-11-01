@@ -407,8 +407,3 @@ http://mail.yahoo.com
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [RAM expansion & RAMdisk](../../topics/ram.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

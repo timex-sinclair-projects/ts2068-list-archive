@@ -54,8 +54,3 @@ http://join.msn.com/?pgmarket=en-ca&page=byoa/prem&xAPID=1994&DI=1034&SU=http://
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

@@ -33,8 +33,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #7871](https://ts2068.groups.io/g/main/message/7871)) · [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #7871](https://ts2068.groups.io/g/main/message/7871)) · [User group meetings & events](../../topics/meetings.md)

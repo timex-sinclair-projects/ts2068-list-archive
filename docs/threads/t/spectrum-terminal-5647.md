@@ -35,8 +35,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Modems, serial & RS-232](../../topics/modems-serial.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

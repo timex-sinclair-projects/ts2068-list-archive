@@ -29,8 +29,3 @@ Hey guys, I have a couple of new cartridges for sale for the TS2068 called the Z
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Joysticks & controllers](../../topics/joysticks.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Joysticks & controllers](../../topics/joysticks.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

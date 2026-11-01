@@ -52,8 +52,3 @@ http://www.youtube.com/watch?v=3m59FbmIgNk&feature=related
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
-
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

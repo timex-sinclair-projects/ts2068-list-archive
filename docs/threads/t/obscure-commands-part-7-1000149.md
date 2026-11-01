@@ -33,8 +33,3 @@ have been on line 0 in this example.
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md)
-
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md)

@@ -22,8 +22,3 @@
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md) · [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [BASIC programming](../../topics/basic.md) · [Other retro computers](../../topics/other-retro.md)

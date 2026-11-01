@@ -21,8 +21,3 @@
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Books & manuals](../../topics/books.md)
