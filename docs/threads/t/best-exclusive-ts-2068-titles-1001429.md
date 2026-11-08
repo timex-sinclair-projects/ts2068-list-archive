@@ -2163,3 +2163,8 @@ Paulo Leite
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Games](../../topics/games.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Games](../../topics/games.md)

@@ -34,3 +34,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #6326](https://ts2068.groups.io/g/main/message/6326))
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Modems, serial & RS-232](../../topics/modems-serial.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #6326](https://ts2068.groups.io/g/main/message/6326))

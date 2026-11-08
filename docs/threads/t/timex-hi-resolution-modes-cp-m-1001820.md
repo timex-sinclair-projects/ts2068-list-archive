@@ -1200,3 +1200,8 @@ Fred
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [CP/M](../../topics/cpm.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [CP/M](../../topics/cpm.md) · [For sale, wanted & collections](../../topics/marketplace.md)

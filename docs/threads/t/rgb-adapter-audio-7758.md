@@ -17,3 +17,8 @@
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

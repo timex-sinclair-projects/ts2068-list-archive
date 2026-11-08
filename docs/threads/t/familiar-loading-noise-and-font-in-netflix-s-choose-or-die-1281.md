@@ -17,3 +17,8 @@
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Other retro computers](../../topics/other-retro.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Other retro computers](../../topics/other-retro.md)

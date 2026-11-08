@@ -19,3 +19,8 @@
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
+
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

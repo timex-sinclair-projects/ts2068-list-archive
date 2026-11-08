@@ -409,3 +409,8 @@ Fascinating. Do you happen to have that same picture but with a higher resolutio
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [User group meetings & events](../../topics/meetings.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [User group meetings & events](../../topics/meetings.md)

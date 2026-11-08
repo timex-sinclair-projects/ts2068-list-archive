@@ -17,3 +17,8 @@
 ## Indexed under
 
 [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)
+
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

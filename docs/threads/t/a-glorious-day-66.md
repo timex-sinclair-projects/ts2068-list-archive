@@ -45,3 +45,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #79](https://ts2068.groups.io/g/main/message/79))
+
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #79](https://ts2068.groups.io/g/main/message/79))

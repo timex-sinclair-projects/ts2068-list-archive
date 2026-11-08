@@ -170,3 +170,8 @@ MB
 ## Indexed under
 
 [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)
+
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

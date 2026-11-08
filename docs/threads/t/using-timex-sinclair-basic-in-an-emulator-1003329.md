@@ -20,3 +20,8 @@ Does anyone know the history of the making of the 2068? I know on the Atari St s
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [BASIC programming](../../topics/basic.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

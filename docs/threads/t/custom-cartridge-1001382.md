@@ -25,3 +25,8 @@ http://hardware.speccy.org/hardware/Cartucho-TS2068.html
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md)
+
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md)

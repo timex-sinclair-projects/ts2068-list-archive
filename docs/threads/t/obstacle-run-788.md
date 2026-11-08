@@ -45,3 +45,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #795](https://ts2068.groups.io/g/main/message/795))
+
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #795](https://ts2068.groups.io/g/main/message/795))

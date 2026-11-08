@@ -637,3 +637,8 @@ It feels weird to see two
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

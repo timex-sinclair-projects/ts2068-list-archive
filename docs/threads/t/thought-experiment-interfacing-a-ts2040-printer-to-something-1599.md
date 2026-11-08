@@ -20,3 +20,8 @@
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

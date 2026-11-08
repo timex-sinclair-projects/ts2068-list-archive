@@ -47,3 +47,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #3634](https://ts2068.groups.io/g/main/message/3634)) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)
+
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) ([↳ #3634](https://ts2068.groups.io/g/main/message/3634)) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

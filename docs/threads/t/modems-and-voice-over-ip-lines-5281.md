@@ -122,3 +122,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Modems, serial & RS-232](../../topics/modems-serial.md) · [Games](../../topics/games.md) ([↳ #6320](https://ts2068.groups.io/g/main/message/6320)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Games](../../topics/games.md) ([↳ #6320](https://ts2068.groups.io/g/main/message/6320)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

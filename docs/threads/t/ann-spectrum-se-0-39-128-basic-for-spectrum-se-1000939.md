@@ -56,3 +56,8 @@ would like a copy of the Spectrum SE pack (which includes all the above) drop me
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
