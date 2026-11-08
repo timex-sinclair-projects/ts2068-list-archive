@@ -1349,7 +1349,7 @@
 
 <h1 id="pico-modern-interfaces-unodos-etc">Pico / modern interfaces (UnoDos, etc.)</h1>
 <p><em>Modern interfaces and storage — UnoDos, Pico/RP2040 devices, divMMC/ZXMMC, SD-card solutions, USB adapters.</em></p>
-<p><strong>155 threads · 1114 messages · 2002-08-04 → 2026-10-31</strong></p>
+<p><strong>155 threads · 1115 messages · 2002-08-04 → 2026-11-01</strong></p>
 <p>The main modern interface for the 2068 is the TS-Pico. Ricardo Calcagno of Argentina introduced it in November 2022 as a Raspberry Pi Pico-based board that loads and saves BASIC and code from SD, switches ROMs and emulates cartridges. He built it because the 2068 had no equivalent of the Spectrum's DivIDE or Dandanator. Gustavo Pane helped rework the schematics, and units reached members in late 2023. Commands are put inside LOAD/SAVE strings with a "tpi:" prefix (for example LOAD "tpi:dir"), which Kevin noted lets them coexist with the Timex FDD and other DOSes. Kevin and Ryan Gray suggested shorter forms, such as using the PI token. Gustavo said the interface came from his own 1985 link to a CP/M machine and described plans for a multifunction interface (serial, Centronics, Wi-Fi) built on the standard OPEN#/PRINT# channels. David Anderson confirmed the Pico boots a customised Spectrum ROM and could map a cartridge ROM such as OS-64 into the DOCK bank. Firmware is updated by holding BOOTSEL and dragging a UF2 file onto the Pico. Jon designed a resin-printed enclosure, and Jeff Burrell designed a shorter two-slot expansion board.</p>
 <p>Support threads turned up the same few problems again and again. An "Invalid I/O device" error usually needed SAVE "tpi:close", a re-copied file or a better SD card; Ricardo recommends V30-class SanDisk cards. The TS-Pico expects programs in a /TAP folder on the card. Ricardo had told RichJ to use SAVE for the directory listing and corrected it to LOAD "tpi:dir". François Lanciault found an early ROM bug that broke the high-resolution mode. Gustavo fixed it, the fix explains why Hi Color Hero failed on some Picos and worked on others, and David arranged replacement EEPROMs. Games with custom loaders, such as Tomahawk, The Crown and Chess, needed reworked TAP files. In 2024-25 Ricardo said the Pico could in principle stream video frames, though a design limitation stops it fetching from SD while it streams, and Jon's TSAnim ran on real hardware with the Pico and PicoVideo.</p>
 <p>Before the TS-Pico, members used Spectrum interfaces. Adam Trionfo plugged a divMMC into a Twister board running the Spectrum ROM in January 2022 and it worked straight away, though it sometimes needed several resets to boot. Neil C. and David warned about the load on the 2068's 5V 1A regulator. In 2025 David Laffineuse plugged a divMMC Future straight into a 2068 without a Twister and killed the Z80, RAM and several traces, and the board ended up with Carl Miles for repair. Jeff Burrell's 2022 FPGA work booted the 2068 with UnoDos or esxDOS, and François urged him to reuse Interface 1 syntax, as Interface1bis did. Jeff's FPGA VGA video-upgrade board was a related idea, and Andrew Owen pointed to the ZX-Uno's 2068 configuration.</p>
@@ -1916,6 +1916,12 @@
 <td>Floppy Days Podcast - Ra</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/ts1000-composite-mod-279/">TS1000 Composite mod</a> <a href="https://ts2068.groups.io/g/main/message/286">↳ #286</a> 📎</td>
+<td><a href="https://ts2068.groups.io/g/main/message/279">6 💬</a></td>
+<td>2021-08-04</td>
+<td>Jonathan Toy</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/pico-sd-card-6436/">Pico SD card</a></td>
 <td><a href="https://ts2068.groups.io/g/main/message/6436">6 💬</a></td>
 <td>2024-04-05</td>
@@ -1938,12 +1944,6 @@
 <td><a href="https://archive.org/details/ts2068messages">6 💬</a></td>
 <td>2008-01-09</td>
 <td>Timex</td>
-</tr>
-<tr>
-<td><a href="../../threads/t/ts1000-composite-mod-279/">TS1000 Composite mod</a> <a href="https://ts2068.groups.io/g/main/message/286">↳ #286</a> 📎</td>
-<td><a href="https://ts2068.groups.io/g/main/message/279">6 💬</a></td>
-<td>2021-08-04</td>
-<td>Jonathan Toy</td>
 </tr>
 <tr>
 <td><a href="../../threads/t/ts2068-video-9946/">TS2068 Video</a></td>
@@ -2084,6 +2084,12 @@
 <td>Ricardo Calcagno</td>
 </tr>
 <tr>
+<td><a href="../../threads/t/512k-video-playback-test-on-tspico-10093/">512K video playback test on TSPico</a></td>
+<td><a href="https://ts2068.groups.io/g/main/message/10093">2 💬</a></td>
+<td>2026-11-01</td>
+<td>Jon</td>
+</tr>
+<tr>
 <td><a href="../../threads/t/pico-hardware-mods-for-enhanced-functionality-10080/">Pico hardware mods for enhanced functionality</a> 📎</td>
 <td><a href="https://ts2068.groups.io/g/main/message/10080">2 💬</a></td>
 <td>2026-10-31</td>
@@ -2160,12 +2166,6 @@
 <td><a href="https://ts2068.groups.io/g/main/message/956">2 💬</a></td>
 <td>2022-03-11</td>
 <td>David Anderson</td>
-</tr>
-<tr>
-<td>512K video playback test on TSPico</td>
-<td><a href="https://ts2068.groups.io/g/main/message/10093">1 💬</a></td>
-<td>2026-10-31</td>
-<td>Jon</td>
 </tr>
 <tr>
 <td>TS2068 pico and video cards</td>
