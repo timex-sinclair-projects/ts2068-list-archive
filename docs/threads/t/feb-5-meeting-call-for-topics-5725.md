@@ -20,8 +20,3 @@
 ## Indexed under
 
 [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md) ([↳ #5744](https://ts2068.groups.io/g/main/message/5744)) · [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md) ([↳ #5744](https://ts2068.groups.io/g/main/message/5744)) · [User group meetings & events](../../topics/meetings.md)

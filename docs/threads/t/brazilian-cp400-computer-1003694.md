@@ -116,8 +116,3 @@ I have the model ii. It was my first color computer back in the 80's
 ## Indexed under
 
 [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[Other retro computers](../../topics/other-retro.md)

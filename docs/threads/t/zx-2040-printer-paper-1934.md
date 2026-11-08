@@ -32,8 +32,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #1941](https://ts2068.groups.io/g/main/message/1941)) · [Printers & plotters](../../topics/printers.md)
-
-
-## Indexed under
-
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #1941](https://ts2068.groups.io/g/main/message/1941)) · [Printers & plotters](../../topics/printers.md)

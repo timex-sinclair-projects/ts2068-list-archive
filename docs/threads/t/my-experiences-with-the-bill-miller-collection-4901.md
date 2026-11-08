@@ -19,8 +19,3 @@
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)

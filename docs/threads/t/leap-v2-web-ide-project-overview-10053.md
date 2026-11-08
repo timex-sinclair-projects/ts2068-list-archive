@@ -19,8 +19,3 @@
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Utilities & applications](../../topics/utilities.md)

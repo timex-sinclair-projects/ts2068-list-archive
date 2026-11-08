@@ -631,8 +631,3 @@ with the BROKEN PLASTIC FORKS in it!!
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [For sale, wanted & collections](../../topics/marketplace.md)

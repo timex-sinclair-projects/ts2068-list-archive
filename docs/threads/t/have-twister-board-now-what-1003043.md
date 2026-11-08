@@ -404,8 +404,3 @@ The next project I hope to be able to present is a flash cart that will be a lif
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[Hardware projects & new boards](../../topics/hardware-projects.md)

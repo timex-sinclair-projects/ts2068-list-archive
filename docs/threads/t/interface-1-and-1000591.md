@@ -106,8 +106,3 @@ Service.
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

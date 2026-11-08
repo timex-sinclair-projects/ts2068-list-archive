@@ -20,8 +20,3 @@
 ## Indexed under
 
 [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Other retro computers](../../topics/other-retro.md)

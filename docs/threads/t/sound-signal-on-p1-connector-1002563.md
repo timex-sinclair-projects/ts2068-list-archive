@@ -58,8 +58,3 @@ Well, you learn something new every day! I wonder why they didn't include AY out
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

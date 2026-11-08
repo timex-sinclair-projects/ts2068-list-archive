@@ -50,8 +50,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #9262](https://ts2068.groups.io/g/main/message/9262)) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #9262](https://ts2068.groups.io/g/main/message/9262)) · [Books & manuals](../../topics/books.md)

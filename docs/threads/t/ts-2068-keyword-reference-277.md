@@ -26,8 +26,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)
-
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

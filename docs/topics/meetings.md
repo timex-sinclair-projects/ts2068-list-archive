@@ -288,6 +288,7 @@ The group has also discussed how it is organised. In 2008 zxbruno proposed movin
 | [~~P_A_L_T_A_L_K~~CHATROOM OPENt](../threads/t/p-a-l-t-a-l-k-chatroom-opent-1002876.md) | [2 💬](https://archive.org/details/ts2068messages) | 2011-05-22 | Mark Martin |
 | [VIDEO SWAPMEET of SORTS?](../threads/t/video-swapmeet-of-sorts-1002836.md) | [2 💬](https://archive.org/details/ts2068messages) | 2011-04-04 | pxx1_2000_32724 |
 | [OT: My list of Yahoo Groups](../threads/t/ot-my-list-of-yahoo-groups-1001961.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-10-14 | Jeff Wood |
+| ["YOOGOR" and the ZX-MICROFAIR](../threads/t/yoogor-and-the-zx-microfair-1001246.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-03-05 | zx81ab |
 | Event: Timex Sinclair User Group Meeting (First Monday) - Monday, November 2, 20 | [1 💬](https://ts2068.groups.io/g/main/message/10088) | 2026-10-30 | Adam Trionfo |
 | [Good Bye to a great pal](../threads/t/good-bye-to-a-great-pal-1000883.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-01-12 | john hammer |
 | TS Online User Group Meeting Monday June 1 | [1 💬](https://ts2068.groups.io/g/main/message/9440) | 2026-05-30 | David Anderson |
@@ -396,4 +397,3 @@ The group has also discussed how it is organised. In 2008 zxbruno proposed movin
 | [New Portuguese hi5 group for Timex/Spectrum users](../threads/t/new-portuguese-hi5-group-for-timex-spectrum-users-1002050.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-12-20 | zxbruno |
 | [New poll for ts2068](../threads/t/new-poll-for-ts2068-1001910.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-06-22 | ts2068 |
 | [ZX81 GFX-COMPO 2007 - vote!! :)](../threads/t/zx81-gfx-compo-2007-vote-1001367.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-09-05 | Jarek Adamski |
-| ["YOOGOR" and the ZX-MICROFAIR](../threads/t/yoogor-and-the-zx-microfair-1001246.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-03-05 | zx81ab |

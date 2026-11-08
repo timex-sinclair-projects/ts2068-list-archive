@@ -270,8 +270,3 @@ There is a batch feature in PhotoShop, where if all of the scans are in one fold
 ## Indexed under
 
 [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
-
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

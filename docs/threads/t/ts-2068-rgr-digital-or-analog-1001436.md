@@ -58,8 +58,3 @@ know-it-all with Yahoo! Mobile.  Try it now.  http://mobile.yahoo.com/;_ylt=Ahu0
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
-
-
-## Indexed under
-
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

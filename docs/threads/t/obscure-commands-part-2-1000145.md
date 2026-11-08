@@ -44,8 +44,3 @@ these commands.  Example: INPUT "How much money do you wish to bet?";m
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md)
-
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md)

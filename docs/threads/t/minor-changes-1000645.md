@@ -33,8 +33,3 @@ PS: We're almost up to 100 subscribers!  I'll probably announce the
 ## Indexed under
 
 [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[User group meetings & events](../../topics/meetings.md)

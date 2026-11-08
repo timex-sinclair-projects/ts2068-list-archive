@@ -148,7 +148,7 @@ Several threads in this cluster only drifted into disk talk: Yahoo file-upload n
 | [Timex Abandons TS2000 Disk Drive; was: New Timex documents uploaded](../threads/t/timex-abandons-ts2000-disk-drive-was-new-timex-documents-upl-5011.md) | [2 💬](https://ts2068.groups.io/g/main/message/5011) | 2023-11-27 | Adam Trionfo |
 | [Disk Drive Speed; was: RE: One big mistake timex made...](../threads/t/disk-drive-speed-was-re-one-big-mistake-timex-made-1001518.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-08 | Adam Trionfo |
 | [JLO Hard drive interface (Oliger Disk Interface)](../threads/t/jlo-hard-drive-interface-oliger-disk-interface-308.md) | [2 💬](https://ts2068.groups.io/g/main/message/308) | 2021-08-16 | Willie Jones |
-| [Disk Drive](../threads/t/disk-drive-1001281.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-06-04 | George Orr |
+| [Timex FDD3 documentation](../threads/t/timex-fdd3-documentation-1001297.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-06-14 | Jarek Adamski |
 | [OS64?](../threads/t/os64-1001120.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-11-27 | Al Hartman |
 | JLO disk system review addendum | [1 💬](https://ts2068.groups.io/g/main/message/7243) | 2024-10-24 | RichJ |
 | [ZX1541 - new schematics and description, etc...](../threads/t/zx1541-new-schematics-and-description-etc-1000937.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-24 | Jarek Adamski |
@@ -166,7 +166,7 @@ Several threads in this cluster only drifted into disk talk: Yahoo file-upload n
 | Larkin 256K RamDisk | [1 💬](https://ts2068.groups.io/g/main/message/668) | 2022-01-18 | Willie Jones |
 | [Oliger disk drive i/f‏](../threads/t/oliger-disk-drive-i-f-1001523.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-01-08 | Adam Trionfo |
 | Disk Drive Settings | [1 💬](https://ts2068.groups.io/g/main/message/492) | 2021-11-30 | Neil C. |
-| [Timex FDD3 documentation](../threads/t/timex-fdd3-documentation-1001297.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-06-14 | Jarek Adamski |
+| [Disk Drive](../threads/t/disk-drive-1001281.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-06-04 | George Orr |
 | [Oy, anutter strange Old piece](../threads/t/oy-anutter-strange-old-piece-6169.md) | [4 💬](https://ts2068.groups.io/g/main/message/6169) | 2024-02-23 | Paul Holmgren |
 | [Larken Disk drive on Ebay](../threads/t/larken-disk-drive-on-ebay-1000121.md) | [3 💬](https://archive.org/details/ts2068messages) | 2002-11-01 | doidy34 |
 | [HOLY FRIPX](../threads/t/holy-fripx-7048.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7048) | 2024-09-21 | Paul Holmgren |

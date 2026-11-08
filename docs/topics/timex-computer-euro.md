@@ -38,8 +38,8 @@ Software compatibility is a recurring stumbling block. TC2068 Spectrum emulator 
 | ⭐ [Picked these up recently from Argentina...](../threads/t/picked-these-up-recently-from-argentina-6736.md) 📎 | [16 💬](https://ts2068.groups.io/g/main/message/6736) | 2024-07-09 | Carl Miles |
 | ⭐ [CZ2000 to TS2000 Prototype Conversion Project](../threads/t/cz2000-to-ts2000-prototype-conversion-project-6840.md) 📎 | [13 💬](https://ts2068.groups.io/g/main/message/6840) | 2024-07-27 | Carl Miles |
 | ⭐ [Timex Portugal in 1986 (pictures)](../threads/t/timex-portugal-in-1986-pictures-1003941.md) 📎 | [11 💬](https://archive.org/details/ts2068messages) | 2017-04-24 | Bruno Florindo |
-| ⭐ [Ferranti jackpot](../threads/t/ferranti-jackpot-9987.md) [↳ #10011](https://ts2068.groups.io/g/main/message/10011) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/9987) | 2026-10-16 | Adam Trionfo |
 | ⭐ [Introducing Super2068](../threads/t/introducing-super2068-9656.md) [↳ #9658](https://ts2068.groups.io/g/main/message/9658) | [10 💬](https://ts2068.groups.io/g/main/message/9656) | 2026-08-15 | Charlie Day |
+| ⭐ [Ferranti jackpot](../threads/t/ferranti-jackpot-9987.md) [↳ #10011](https://ts2068.groups.io/g/main/message/10011) 📎 | [10 💬](https://ts2068.groups.io/g/main/message/9987) | 2026-10-16 | Adam Trionfo |
 | ⭐ [Timex Connection video](../threads/t/timex-connection-video-3880.md) | [8 💬](https://ts2068.groups.io/g/main/message/3880) | 2023-06-23 | David Anderson |
 | ⭐ [new CPLD working (only with z80 nmos cpu)](../threads/t/new-cpld-working-only-with-z80-nmos-cpu-9251.md) | [4 💬](https://ts2068.groups.io/g/main/message/9251) | 2026-04-29 | antonio vitor |
 | ⭐ [Kio's Sinclair ZX Computers Archive](../threads/t/kio-s-sinclair-zx-computers-archive-4620.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/4620) | 2023-11-01 | Ryan Gray |
@@ -60,20 +60,20 @@ Software compatibility is a recurring stumbling block. TC2068 Spectrum emulator 
 | [Timex/Sinclair Online User Group Meeting: Sunday, March 19](../threads/t/timex-sinclair-online-user-group-meeting-sunday-march-19-2996.md) | [6 💬](https://ts2068.groups.io/g/main/message/2996) | 2023-03-20 | David Anderson |
 | [TS2068 Description](../threads/t/ts2068-description-1000036.md) | [5 💬](https://archive.org/details/ts2068messages) | 2002-05-23 | Jack Boatwright |
 | [Timex of Portugal ex-employees VI Meeting](../threads/t/timex-of-portugal-ex-employees-vi-meeting-8188.md) | [5 💬](https://ts2068.groups.io/g/main/message/8188) | 2025-06-05 | Joao Encarnado |
+| [A couple new links (the actual email)](../threads/t/a-couple-new-links-the-actual-email-2004.md) | [4 💬](https://ts2068.groups.io/g/main/message/2004) | 2022-09-14 | David Anderson |
 | [Looking for Johnny Red's TC2048 page...](../threads/t/looking-for-johnny-red-s-tc2048-page-1001229.md) | [4 💬](https://archive.org/details/ts2068messages) | 2007-02-18 | jboatno4 |
 | [Timex Computer 2068 Spectrum emulator](../threads/t/timex-computer-2068-spectrum-emulator-1001181.md) | [4 💬](https://archive.org/details/ts2068messages) | 2007-01-19 | Richard Atkinson |
-| [Unipolbrit 2086...](../threads/t/unipolbrit-2086-1000204.md) | [4 💬](https://archive.org/details/ts2068messages) | 2003-03-24 | João Encarnado |
 | [My visit to Portugal](../threads/t/my-visit-to-portugal-9097.md) | [4 💬](https://ts2068.groups.io/g/main/message/9097) | 2026-03-20 | Gus Lahoski |
+| [Unipolbrit 2086...](../threads/t/unipolbrit-2086-1000204.md) | [4 💬](https://archive.org/details/ts2068messages) | 2003-03-24 | João Encarnado |
 | [The TS2068 In Britain](../threads/t/the-ts2068-in-britain-1002511.md) | [4 💬](https://archive.org/details/ts2068messages) | 2010-01-10 | Bill Loguidice |
 | [Hi group](../threads/t/hi-group-8326.md) | [4 💬](https://ts2068.groups.io/g/main/message/8326) | 2025-07-20 | Daniel Santos |
 | [Call for topics and questions: Sunday, Mar 19 meeting](../threads/t/call-for-topics-and-questions-sunday-mar-19-meeting-2989.md) | [4 💬](https://ts2068.groups.io/g/main/message/2989) | 2023-03-16 | David Anderson |
 | [Portuguese Sinclair User](../threads/t/portuguese-sinclair-user-1000335.md) | [4 💬](https://archive.org/details/ts2068messages) | 2004-03-03 | Bruno Florindo |
-| [A couple new links (the actual email)](../threads/t/a-couple-new-links-the-actual-email-2004.md) | [4 💬](https://ts2068.groups.io/g/main/message/2004) | 2022-09-14 | David Anderson |
+| [A history of Timex in Portugal](../threads/t/a-history-of-timex-in-portugal-2804.md) | [3 💬](https://ts2068.groups.io/g/main/message/2804) | 2023-02-07 | Ryan Gray |
 | [Timex 1500 for Sale in Portugal?](../threads/t/timex-1500-for-sale-in-portugal-3501.md) | [3 💬](https://ts2068.groups.io/g/main/message/3501) | 2023-05-22 | Adam Trionfo |
 | [TIMEX COMPUTER WORLD WEBSITE AVAILABLE](../threads/t/timex-computer-world-website-available-5507.md) | [3 💬](https://ts2068.groups.io/g/main/message/5507) | 2024-01-07 | Joao Diogo Ramos |
 | [found if anyone is collecting units - CZERWENY CZ2000](../threads/t/found-if-anyone-is-collecting-units-czerweny-cz2000-7124.md) | [3 💬](https://ts2068.groups.io/g/main/message/7124) | 2024-10-04 | Thomas Hynes |
 | [TC2048 rescued from old storage place](../threads/t/tc2048-rescued-from-old-storage-place-1002119.md) | [3 💬](https://archive.org/details/ts2068messages) | 2009-03-31 | zxbruno |
-| [A history of Timex in Portugal](../threads/t/a-history-of-timex-in-portugal-2804.md) | [3 💬](https://ts2068.groups.io/g/main/message/2804) | 2023-02-07 | Ryan Gray |
 | [Restoration of a TC-2048](../threads/t/restoration-of-a-tc-2048-240.md) | [2 💬](https://ts2068.groups.io/g/main/message/240) | 2021-07-13 | David Anderson |
 | [Nice article about the Load ZX Spectrum Museum](../threads/t/nice-article-about-the-load-zx-spectrum-museum-987.md) | [2 💬](https://ts2068.groups.io/g/main/message/987) | 2022-03-11 | David Anderson |
 | [The TENET network](../threads/t/the-tenet-network-7269.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/7269) | 2024-10-29 | David Anderson |

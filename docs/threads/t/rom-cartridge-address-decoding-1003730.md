@@ -150,8 +150,3 @@ that's not fulfilled by Paul's neat ROM + Kempston card, after all?
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

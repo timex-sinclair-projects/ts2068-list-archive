@@ -2,7 +2,7 @@
 
 *RAM expansion, memory packs, and RAMdisk solutions.*
 
-**41 threads · 346 messages · 2004-07-06 → 2026-10-31**
+**41 threads · 347 messages · 2004-07-06 → 2026-11-01**
 
 The Larken 256K RAMdisk is the expansion the group has spent the most time on. In 2011-2012 Neil C. (posting as pxx1_2000_32724) was building a bare Larken board found among Eric Johnson's parts. Rod H answered the practical questions: components go on the smooth face, the 10-pin resistor pack has one leg bent out, part numbers for the 32K x 8 static RAMs vary by maker, and sockets are a good idea. Jack Boatwright listed the Larken DOS cartridge versions (L3, R3, O3 and A3 for the Larken, Ramex, Oliger and Aerco interfaces). From 2021 Neil restarted the subject on groups.io with screenshots of RAMdisk files from Eric's disks, and David Anderson posted PCB scans and a product page on timexsinclair.com. The open problem has been the schematic and edge-connector diagram. In 2022 ChazzMan began redrawing the board. David noted that address lines A0-A14 marked "no order" on the schematic are legitimate but advised wiring them straight through, and ChazzMan found the pin numbers in the decode logic did not match the chip datasheets.
 
@@ -56,16 +56,16 @@ Many of the threads are about TS1000/ZX81 memory. Carl Miles explained that the 
 | [TIMEX SINCLAIR 1000 INTERFACES AT EBAY?](../threads/t/timex-sinclair-1000-interfaces-at-ebay-2107.md) 📎 | [8 💬](https://ts2068.groups.io/g/main/message/2107) | 2022-10-18 | Luis Alberto D'Ardis |
 | [RAM expansion for the 2068](../threads/t/ram-expansion-for-the-2068-10021.md) | [7 💬](https://ts2068.groups.io/g/main/message/10021) | 2026-10-23 | David Anderson |
 | [How's your memory?](../threads/t/how-s-your-memory-1000892.md) | [7 💬](https://archive.org/details/ts2068messages) | 2006-02-23 | James the Animal Tamer |
-| [16k ROM on a Zeddy](../threads/t/16k-rom-on-a-zeddy-6677.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/6677) | 2024-06-24 | Ryan Gray |
 | [Yahoo Groups Still Lurking About](../threads/t/yahoo-groups-still-lurking-about-1105.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1105) | 2022-03-27 | Adam Trionfo |
+| [16k ROM on a Zeddy](../threads/t/16k-rom-on-a-zeddy-6677.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/6677) | 2024-06-24 | Ryan Gray |
 | [Mystery zx81/TS1000 memory expansion](../threads/t/mystery-zx81-ts1000-memory-expansion-5380.md) 📎 | [5 💬](https://ts2068.groups.io/g/main/message/5380) | 2023-12-31 | François Lanciault |
 | [Memory chips](../threads/t/memory-chips-1000903.md) | [5 💬](https://archive.org/details/ts2068messages) | 2006-02-28 | Senen Racki |
 | [Repurposing a ZX81 RAM pack](../threads/t/repurposing-a-zx81-ram-pack-6606.md) | [4 💬](https://ts2068.groups.io/g/main/message/6606) | 2024-06-24 | Ryan Gray |
 | [Memory Upgrade and Disk or mass storage for 2068?](../threads/t/memory-upgrade-and-disk-or-mass-storage-for-2068-1001216.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-01-25 | John Von Draugr |
+| [512K video playback test on TSPico](../threads/t/512k-video-playback-test-on-tspico-10093.md) | [2 💬](https://ts2068.groups.io/g/main/message/10093) | 2026-11-01 | Jon |
 | [256K Memory Expansion](../threads/t/256k-memory-expansion-9564.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9564) | 2026-07-14 | Gus Lahoski |
 | [ZX80 RAM pack](../threads/t/zx80-ram-pack-2971.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/2971) | 2023-03-06 | Ryan Gray |
 | [Memory calculator](../threads/t/memory-calculator-1991.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/1991) | 2022-09-11 | David Anderson |
-| 512K video playback test on TSPico | [1 💬](https://ts2068.groups.io/g/main/message/10093) | 2026-10-31 | Jon |
 | Larkin 256K RamDisk | [1 💬](https://ts2068.groups.io/g/main/message/668) | 2022-01-18 | Willie Jones |
 | [My idea for memory upgrade](../threads/t/my-idea-for-memory-upgrade-1000407.md) | [1 💬](https://archive.org/details/ts2068messages) | 2004-07-06 | Jarek Adamski |
 | [Timex 16k Ram modules on ShopGoodWill](../threads/t/timex-16k-ram-modules-on-shopgoodwill-1004065.md) | [1 💬](https://archive.org/details/ts2068messages) | 2019-09-24 | bob099 |

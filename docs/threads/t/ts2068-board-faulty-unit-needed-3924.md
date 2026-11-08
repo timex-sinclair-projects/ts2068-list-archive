@@ -27,8 +27,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[Repair & restoration](../../topics/repair.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -25,8 +25,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

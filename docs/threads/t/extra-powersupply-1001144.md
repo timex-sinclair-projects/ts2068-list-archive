@@ -25,8 +25,3 @@ bad..
 ## Indexed under
 
 [Repair & restoration](../../topics/repair.md)
-
-
-## Indexed under
-
-[Repair & restoration](../../topics/repair.md)

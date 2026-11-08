@@ -2,7 +2,7 @@
 
 *Video output and upgrades — composite, RGB, S-video, VGA, HDMI mods, monitors, PAL/NTSC issues.*
 
-**152 threads · 1385 messages · 2002-08-05 → 2026-10-31**
+**152 threads · 1386 messages · 2002-08-05 → 2026-11-01**
 
 The group's main finding about the 2068's video is that its poor picture comes mostly from the power supply, not the video circuit. In 2008 Adam Trionfo asked for help with a blurry composite picture. In 2009 Vsevolod (vbtinfo) found switching pulses from the internal 5V switching supply on the +5V line, and saw that the SCLD (U3) was very sensitive to them. His fix was a separate 7805 regulator feeding the SCLD at the pad near pin 43, and he uploaded it to the files area as the 2068 video mod. A related 5V supply mod followed later. That work became the guide on David Anderson's site and his YouTube video. In 2022 Frederic Freakazoid worked through the guide on four machines and asked which 7812 to use, where the R-78E5 switching regulator goes, and whether 4.82V on the 5V rail was in spec. David pointed out along the way that the hiss in the 2068 audio comes from the op amp sitting on the same power-supply chip. Eduardo Fuentes showed Adam how to adjust the color pots (a small turn changes the colors a lot). He also explained that BRIGHT darkens black on Timex machines but not on Spectrums, which is why Manic Miner sprites look boxed.
 
@@ -61,8 +61,8 @@ Several replacement approaches came up. In 2021 Jeff Burrell proposed an FPGA bo
 | ⭐ [Terminator 1000 - batery powered Timex 1000](../threads/t/terminator-1000-batery-powered-timex-1000-6703.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/6703) | 2024-07-01 | Greg Skuza |
 | ⭐ [Composite TVs and Monitors](../threads/t/composite-tvs-and-monitors-5508.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/5508) | 2024-01-17 | andy |
 | ⭐ [TS-Pico Expansion Board](../threads/t/ts-pico-expansion-board-4956.md) 📎 | [12 💬](https://ts2068.groups.io/g/main/message/4956) | 2023-11-22 | Carl Miles |
-| ⭐ [TS1500 refirb](../threads/t/ts1500-refirb-9883.md) | [11 💬](https://ts2068.groups.io/g/main/message/9883) | 2026-09-29 | Joe VandeZande |
 | ⭐ [TS 2068 on a modern cable ready TV](../threads/t/ts-2068-on-a-modern-cable-ready-tv-1001252.md) | [11 💬](https://archive.org/details/ts2068messages) | 2007-03-29 | Ronald H. Provost |
+| ⭐ [TS1500 refirb](../threads/t/ts1500-refirb-9883.md) | [11 💬](https://ts2068.groups.io/g/main/message/9883) | 2026-09-29 | Joe VandeZande |
 | ⭐ [RGB Adapter for T/S 2068](../threads/t/rgb-adapter-for-t-s-2068-1003205.md) 📎 | [11 💬](https://archive.org/details/ts2068messages) | 2012-03-10 | Rod H |
 | ⭐ [TS 2068 Extended Video Display Option: I will only ask ONCE but I think I know t](../threads/t/ts-2068-extended-video-display-option-i-will-only-ask-once-b-8918.md) | [11 💬](https://ts2068.groups.io/g/main/message/8918) | 2026-01-08 | Thomas Hynes |
 | ⭐ [T/S Video Board/Monitor Questions](../threads/t/t-s-video-board-monitor-questions-8706.md) | [11 💬](https://ts2068.groups.io/g/main/message/8706) | 2025-10-31 | Adam Trionfo |
@@ -122,10 +122,10 @@ Several replacement approaches came up. In 2021 Jeff Burrell proposed an FPGA bo
 | [To: Daniel Santos.](../threads/t/to-daniel-santos-8372.md) | [7 💬](https://ts2068.groups.io/g/main/message/8372) | 2025-08-03 | RichJ |
 | [TS-1500 unknown port](../threads/t/ts-1500-unknown-port-4861.md) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/4861) | 2023-11-18 | François Lanciault |
 | [new T/S 2068 owner](../threads/t/new-t-s-2068-owner-3934.md) | [7 💬](https://ts2068.groups.io/g/main/message/3934) | 2023-06-30 | Floppy Days Podcast - Ra |
+| [TS1000 Composite mod](../threads/t/ts1000-composite-mod-279.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/279) | 2021-08-04 | Jonathan Toy |
 | [Video inverter for TS1000](../threads/t/video-inverter-for-ts1000-6640.md) | [6 💬](https://ts2068.groups.io/g/main/message/6640) | 2024-06-14 | Greg Skuza |
 | ["Z-Term 64" Terminal Program](../threads/t/z-term-64-terminal-program-5902.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/5902) | 2024-02-06 | Adam Trionfo |
 | [RGB / HDMI for 1000 / 1500](../threads/t/rgb-hdmi-for-1000-1500-1944.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/1944) | 2022-09-05 | Carl Miles |
-| [TS1000 Composite mod](../threads/t/ts1000-composite-mod-279.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/279) | 2021-08-04 | Jonathan Toy |
 | [TS2068 Video](../threads/t/ts2068-video-9946.md) | [5 💬](https://ts2068.groups.io/g/main/message/9946) | 2026-10-10 | David Green |
 | [VGA slot in Timex?](../threads/t/vga-slot-in-timex-1001004.md) | [5 💬](https://archive.org/details/ts2068messages) | 2006-07-29 | Jarek Adamski |
 | [presentation and other stuff](../threads/t/presentation-and-other-stuff-1000549.md) [↳](../threads/t/presentation-and-other-stuff-1000549.md) | [5 💬](https://archive.org/details/ts2068messages) | 2004-12-06 | Paolo Ferraris |
@@ -150,6 +150,8 @@ Several replacement approaches came up. In 2021 Jeff Burrell proposed an FPGA bo
 | [Timex sinclair RF switch](../threads/t/timex-sinclair-rf-switch-1000071.md) | [3 💬](https://archive.org/details/ts2068messages) | 2002-08-05 | James Coles |
 | [zx wespi board](../threads/t/zx-wespi-board-7791.md) | [3 💬](https://ts2068.groups.io/g/main/message/7791) | 2025-03-11 | larry lorenson |
 | [T/S 2068 Color Palette Comparison](../threads/t/t-s-2068-color-palette-comparison-617.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/617) | 2022-01-05 | Adam Trionfo |
+| [ZX-VGA-JOY Compatibility with TS2068](../threads/t/zx-vga-joy-compatibility-with-ts2068-7351.md) | [2 💬](https://ts2068.groups.io/g/main/message/7351) | 2024-11-28 | Patrick Leclerc |
+| [512K video playback test on TSPico](../threads/t/512k-video-playback-test-on-tspico-10093.md) | [2 💬](https://ts2068.groups.io/g/main/message/10093) | 2026-11-01 | Jon |
 | [SPECTRUM NTSC?](../threads/t/spectrum-ntsc-1001242.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-02-24 | John Von Draugr |
 | [Hello and S-video mod for the TS2068](../threads/t/hello-and-s-video-mod-for-the-ts2068-1004006.md) | [2 💬](https://archive.org/details/ts2068messages) | 2018-09-17 | Rob Kim |
 | [Sound Via TV Output for 2068?](../threads/t/sound-via-tv-output-for-2068-1003921.md) | [2 💬](https://archive.org/details/ts2068messages) | 2017-04-06 | Adam Trionfo |
@@ -160,8 +162,6 @@ Several replacement approaches came up. In 2021 Jeff Burrell proposed an FPGA bo
 | [Strange Colors with my TS 2068](../threads/t/strange-colors-with-my-ts-2068-1001418.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-03 | Adam Trionfo |
 | [2068 Power supply mod - Dave's U-Tube video](../threads/t/2068-power-supply-mod-dave-s-u-tube-video-3842.md) | [2 💬](https://ts2068.groups.io/g/main/message/3842) | 2023-06-20 | Willie Jones |
 | [Reminder: Zoom TS User Group Meeting 9pm EST](../threads/t/reminder-zoom-ts-user-group-meeting-9pm-est-431.md) | [2 💬](https://ts2068.groups.io/g/main/message/431) | 2021-11-01 | David Anderson |
-| [ZX-VGA-JOY Compatibility with TS2068](../threads/t/zx-vga-joy-compatibility-with-ts2068-7351.md) | [2 💬](https://ts2068.groups.io/g/main/message/7351) | 2024-11-28 | Patrick Leclerc |
-| 512K video playback test on TSPico | [1 💬](https://ts2068.groups.io/g/main/message/10093) | 2026-10-31 | Jon |
 | A tape/video solution for the ZX81 that may apply to the 2068 | [1 💬](https://ts2068.groups.io/g/main/message/258) | 2021-07-19 | David Anderson |
 | [NTSC. sinclair](../threads/t/ntsc-sinclair-1001225.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-01-26 | Demetrius |
 | Timex Monitor Model number? | [1 💬](https://ts2068.groups.io/g/main/message/10071) | 2026-10-27 | Michael Hart |

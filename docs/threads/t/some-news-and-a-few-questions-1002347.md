@@ -522,8 +522,3 @@ http://clk.atdmt.com/UKM/go/157562755/direct/01/
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md)

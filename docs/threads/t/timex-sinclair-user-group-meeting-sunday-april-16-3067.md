@@ -19,8 +19,3 @@
 ## Indexed under
 
 [Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[Books & manuals](../../topics/books.md) · [User group meetings & events](../../topics/meetings.md)

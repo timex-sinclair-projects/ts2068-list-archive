@@ -17,8 +17,3 @@
 ## Indexed under
 
 [Games](../../topics/games.md) · [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[Games](../../topics/games.md) · [Other retro computers](../../topics/other-retro.md)

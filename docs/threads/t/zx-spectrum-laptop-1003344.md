@@ -20,8 +20,3 @@ Anyone see the video up on "youtube" of the Spectrum attached to a 7inch TFT col
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

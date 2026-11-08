@@ -1,0 +1,1230 @@
+ all right uh it is the uh day of the dead and apparently this is what we do some of us
+ instead of i don't know running loose on the streets
+ um i mean at least i can see that that's what charlie does uh
+ anyway um today is what monday november 2nd and um as as
+ Per usual, lately, all manner of things have been happening.
+ And I see we have Evan with us tonight.
+ So Evan, I'm going to check in with you and say hi.
+ Actually, let me do that.
+ We'll start with that.
+ Hello.
+ Great to see you again.
+ How's it going, Evan?
+ How are things in the Chicagoland?
+ Things are going well.
+ I was on a tear with the Z Machine stuff after VCF, and I got it about 95% done, and then the teaching world came crashing down on me again.
+ And now it's all going to go on the back burner, and then eventually I'll finish it, and then I'll be bugging you about all the ROM addresses for the 2068.
+ Yeah, yeah, yeah.
+ Okay, cool.
+ Yeah, yeah, teaching is a very fulfilling and time-filling occupation.
+ Yeah, it really does suck up every last minute of your life.
+ So they've got me teaching this AI class next semester, and nobody seems to know what should be in an AI class.
+ So I took a class at the local community college.
+ It was obvious they had no idea what was supposed to be in an AI class.
+ So I've looked at some code.org resources, and, you know, you go and it looks at it.
+ Oh, this unit has no lesson plans yet.
+ Well, that's wonderful.
+ So, you know, now I get to do things like hang out with large, you know, textbooks and try to find the useful things that kids could do.
+ So that's where all my time went.
+ But I'll get back to the retrocomputing, you know, at some point.
+ It just goes in waves.
+ Well, you know, uh, several of us have been using AI to do things with, uh, you know, retro computers, even, um, Charlie, John, uh, me, um, we've all, all done, you know, wackiness, uh, uh, you know what, and actually, so I just want to make, you'll, you'll know this, uh,
+ this evan the what are the three best things about teaching uh i i don't i don't know i can't even
+ think of one good thing june july and august oh there you go yes how did i miss that how did i
+ miss that well yeah it's like actually it's just june july now i don't even get august
+ oh no yeah yeah well it was in higher eds that i worked so yeah yeah um yeah anyway um welcome
+ back and uh you know glad you're here yeah yeah um hey charlie i'm gonna kick it over to you
+ because i played with um the leap today and the ide um and uh you know i thought oh i'll have it
+ do my favorite thing which is you know a database uh if adam were here he would he would you know
+ mock me for my love of databases but i love databases um so there was this program that
+ this guy tom uh woods wrote called profile um wrote it originally for the the you know 81
+ slash 1000 and then he ported it to the 2068 and um it was the uh you know what eventually
+ became a flat what was called a flat file database so it's just a big old array right yep um and uh
+ but you could do things with it you know run off mailing labels and all the database re-things
+ right um and so i thought oh i'll ask uh claude to rewrite this using um the leap basic and see
+ see what happens um and so it did if it squeezed much of the functionality into the window that uh
+ leap basic allows and so doing uh pointed out that leap basic has some um documented uh you know
+ documented features like you know arrays of a certain size and that sort of jazz and you can't
+ save you know the entire program which is how you know the profile originally worked it would just
+ save itself and it would save its array right at the same time um so anyway i i left you an issue
+ today so you so you can save the array out as a file like you can with the with the timex
+ sinclair 2068 so you can save just a data file yep yep and then you can save an image of the
+ whole machine how it is at that point so that would be the program and the data it does have
+ the option to be able to do that the only thing that is restrictive on that is it has to match
+ the rom when it comes back in makes sense so if the rom version has changed yep things aren't
+ going to line up again yeah yeah okay um but let's talk about your crazy ide thing which was holy cow
+ so so part of this came about because of john so i blame john because john was asking about
+ doing a byte code in a cartridge and so that the whole idea then grew out of that was first
+ just to take the structured basic environment and put it into a programming environment where you
+ could do everything that you would normally want to be able to do and then one of the things that
+ it could do was create a cartridge image and then while i was doing that i just went ahead and built
+ the part for C and the part for
+ fourth for that. So you can pick
+ any language that you want to.
+ You have a full screen editor that does
+ all your nice formatting and makes everything.
+ It feeds that over to
+ the emulator ROM for you to see everything
+ running. And then
+ you have the ability to build a cartridge
+ and test that cartridge on a stock
+ ROM to see how that runs.
+ I'm going to share
+ that IDE
+ up on the screen.
+ I just want to share this because it's so
+ i don't know i mean i just i don't i haven't used uh an ide in a really long time um and it's kind
+ of just struck me as pretty nifty i wonder can i resize these no i'm not there's no handle okay
+ you can do you can zoom in and out so if you look up there in the corner you can see like
+ right above the emulator see where that i think it says 2x right there it's kind of small for me
+ to see. I mean, I'm sorry. Yes, there it is.
+ Ah, got it.
+ There it is.
+ Oh, perfect.
+ So yeah.
+ Okay.
+ So you can use that to make things bigger and smaller.
+ So it's not a drag, but there's ways to do that.
+ And so if you look what you have over there,
+ like if you go and run a program,
+ so if you just want to hit run on it.
+ And so it takes just a second for it to do.
+ It's compile.
+ Whoops. There we go.
+ Here we go.
+ And so you can pause it at any point.
+ And you can see, though, as it's running, it's showing you over to the side.
+ It's showing your debugging information as far as what your variables are.
+ Yeah.
+ In the variables, it shows you what line they're in and what their value there are.
+ And then there's some additional tools that are over there for you to be able to see information as far as what's going on with the program.
+ Yep.
+ Yeah, the cool, I mean, you get the whole stack, the registers here, the symbols that, and then, like you said, the memory part, which really fascinated me.
+ You can set breakpoints.
+ Yeah, this is just, this is fascinating, you know, in terms of advances and what you can do these days.
+ I just love this.
+ And it, you know, I mean, correct me if I'm wrong, but this does seem a little faster.
+ Oops.
+ Okay, there we go.
+ This does seem a little faster than native 2068 BASIC.
+ It is.
+ It's a lot faster because we're converting.
+ So we're compiling everything over to a bytecode engine.
+ And so that bytecode engine is what's running everything.
+ So you've got a virtual machine that's running bytecode.
+ Everything gets translated over to the bytecode, and then the bytecode's what's actually running.
+ So if you put that out to a cartridge, what it takes over with it is it takes over the Leap ROM that I have.
+ It doesn't bring over the editor or anything like that because you don't need those pieces.
+ And because all of my Leap pieces are built in modules so I can pull out things and add things in pretty easily,
+ what it does is when it takes over the cartridge, it throws away the editor.
+ It throws away a couple of things that it doesn't need.
+ so that it'll fit into the image for an editor,
+ and it just brings over the compiled byte code,
+ and then that's what actually runs.
+ Wow.
+ So if you go over there and do test doc.
+ Oh, yeah.
+ Okay, that's going over to stock,
+ and that's it running on a stock ROM.
+ Wow.
+ That's crazy.
+ oh yeah there we go it's going to stop at this the frames yeah okay so that program is a program
+ that i have in all three roms so you can kind of do a comparison so thank you the same thing
+ running under c you can switch over to c or you can switch over to four oh that's quite sorry okay
+ that's all right so i wanted the uh spinning squares okay interesting how do you even go about
+ making a web ide like this like i've saw i said i want to say steven hug's uh site where he's got
+ some tools for doing like like nes coleco vision all sorts of stuff um what like i don't know
+ anything about this i look at it it's kind of like like what like it's next level like magic
+ What's the process for it? What's the framework that people are using to make these amazing things?
+ So there's a couple of pieces that are glued together here.
+ The editor that you see over to the left, that's an open source editor that's freely available.
+ So it has just, it's very nice in that it's able, you're able to explain to it what your syntax looks like for your language and put all the pieces in for your language.
+ So the editor understands the language that you're in.
+ So it understands how to format everything and makes it look pretty.
+ I built all of my help files, came out of my documentation for my ROMs.
+ So all the built-in help that's available where you can go and select a keyword and you can hit F1 or you can go up and do whatever you want to to look for the keyword.
+ And it'll give you information about the syntax of the keyword.
+ It'll do autocomplete for you when you're typing it.
+ And it gives you examples of them.
+ um but basically so it's just pieces glued together there's the editor there's this there
+ there's our beloved ts run is what i'm using for the emulator part of it uh the roms are the ones
+ that i wrote and because i knew how i'd written the roms i kind of had because everything's based
+ upon my leap core that i build um i was able to basically have the same entry point so i knew where
+ I could get in to see the variables and see information for the debugger and things like that.
+ Okay.
+ All right, cool.
+ Thank you.
+ You're welcome.
+ So it's just my level of insanity of my brain, but if you go back to, like I said, you can
+ see here it is running in C, runs slightly faster in C, and then you can see, but basically
+ you'll see that even though the other one's in basic, it's almost as fast as the assembled
+ C code.
+ Yeah.
+ That's crazy.
+ So there are examples for you to take through and look at things.
+ All the examples came out of the documentation.
+ Very cool.
+ Very cool.
+ And then also, if you go back to the Leap V2, which is the basic.
+ Yep.
+ And then if you look over there where we have the debug and all that,
+ you're going to see there's a UDG down below there.
+ So there's your UDG editor.
+ I'll be darned.
+ And then there's also a draw editor where you can draw stuff.
+ And it'll convert that over to your line program for you.
+ Oh, my Lord.
+ Oh, and it even closes your line?
+ Yeah.
+ But you need a color picker, Charlie.
+ I need a what?
+ A color picker.
+ Make a full paint program right here, just in this.
+ Just right there.
+ You want me to make a full paint program?
+ I mean, I could.
+ All the pieces are there.
+ Be careful what you suggest, David.
+ that's exactly right be careful what i ask for yeah
+ oh my lord yeah this is um and evan one of the things that um um that that charlie just mentioned
+ was this ts run which is a emulator that joseph joseph's not here tonight i don't think um that
+ joseph wrote and it is there we go i thought he had put it okay so it's a um an emulator in the
+ browser and he started out with uh with just the emulator and one of the very first things that
+ that i asked for was well can we just point it at archive.org where i've put all of this
+ um all this software and uh so he did that he figured that out
+ um so let me see here i'm gonna pick uh this one here we go
+ and it's gonna open this is the database that i was i was talking about earlier
+ um i think i have to do a focus don't i yes i do
+ um and you know then you can turn off i'm trying to remember where the the setting is but you can
+ turn off the um the lines oh right the crt button you can just click that and you know get that right
+ um so charlie embedded this within his ide yep um but this is full of you know
+ craziness like this this funky little tape player you can load uh cartridge images um
+ it apparently will do game pads as joysticks uh if you don't remember what the keys are
+ you get a little keyboard i don't think oh it does okay yeah whoops um
+ all of this you know all this is done with with uh ai evan so if you're looking for examples uh
+ okay yeah yeah just just you know pick any idea and you know boom it so
+ one of the things because i work with some folks who are um not um they're not you know power users
+ by any stretch of the imagination.
+ They're also not programmers.
+ I'm going to stop sharing for a second.
+ And one of the things that I have noticed
+ is that the more you know about the subject,
+ the better you will be at getting decent results.
+ If you know very little
+ and you don't actually know you know are not particularly good at uh you know instructing
+ the ai to do what you want it to do um it'll generate stuff that people will scream ai slop
+ to and yeah i mean but by the same token we accept that people have varying levels of skill
+ with you know watercolors give me some watercolors and i will give you something
+ that competes with a kindergartner uh you know give my mom some watercolors and it will be uh you
+ know um professional artist work because she's a painter um and has been her entire life and you
+ know so um like that that's a that's a big difference here you know charlie
+ has a very good idea about what it is that he wants to do and is able to give really really
+ good instruction to you know they are using claude uh charlie you know uh same thing for john same
+ thing for uh joseph they they all you know have deep knowledge uh that helps you know helps them
+ do that work um i mean for your for your kids
+ you ask them to think of something that they know well and then you know how they might want
+ to turn that into a thing yeah well we might i mean they've already had html from me so we'll
+ just you know okay let's try to make a website using what you already know yeah um yes that's
+ you have to have some some background knowledge um yeah we'll see how it goes the the problem is
+ that it may be it may be too good um i mean i've had students say oh yeah you know just make me a
+ a game in game lab that uses javascript that does this and like it'll actually do a really good job
+ of it um except that the students don't understand that i can look at code and tell like what was
+ written by a 10th grader um a struggling 10th grader and what was written by ai so um it's
+ going to be uh it's going to be a learning experience that's for sure yeah yeah yeah for
+ sure uh so charlie what's on your um future what's what's on your your you know next up list
+ what's on my next up list so the the two things that are still sitting on my next up list is now
+ that i've got c going and i'm happy with c i'll probably look at a pascal and that'll kind of
+ give me all the languages that i can think about the other idea i've had is using the rom and using
+ an engine with it to make a game builder oh just because i've gotten the speed of accessing the
+ screen really fast um so there's some pieces in there that i've that i've got because all of the
+ roms have loadable to them like a sprite engine a simple sprite engine that you can use
+ um and so it would be building upon the work that came out of that and then you know i want to add
+ tsp code support yeah yeah wow cool cool yeah pascal the language of the 80s the language i mean
+ big fourth language of the 80s basic language there that they all fit the only the only thing
+ that's quasi not even newer but just new for the time would have been the c yeah yeah well i don't
+ know if you um there were uh you know eight bits let's see for the then yeah yeah yeah there was
+ like there was like a c it was like uh i think it was called cc cc 65 and deep blue sea for both
+ both of those were for the Atari.
+ But those were, you know, full-on compiler
+ traditional C methods.
+ Well, and that's so
+ the C that's in the ROM
+ is a full-on compiler.
+ You get assembly at the end.
+ The only thing that uses the byte engine
+ is the BASIC.
+ Oh, okay.
+ So everything else is going to assembly.
+ Okay, okay.
+ So the BASIC's like Java.
+ The BASIC is like Java.
+ That's kind of like was the idea because I didn't want to do it.
+ And I'd already did for version one.
+ I did an interpreter and it was slow.
+ I mean, it was faster than stock ROM, but not by much.
+ And so I wanted to look at a way to take what was there and speed it up.
+ Yeah.
+ Yeah.
+ Very cool.
+ Very cool.
+ Nice.
+ Nice work.
+ Yeah.
+ When you sent that, you know, that AD thing, I was like, I opened it.
+ I was like, oh, my God.
+ Well, and so, you know, you can also save from the browser what you're doing.
+ Yeah.
+ So that was one of the things that I did send upstream for TS Run because the TS Run emulator does not have a save function.
+ So I wrote the code that would work with TS Run to do a save and sent that upstream.
+ Nice.
+ So hopefully he'll be able to incorporate that.
+ Nice.
+ Cool.
+ John?
+ Hey, David.
+ Wow, Evan, for us.
+ All right.
+ Well, I'm trying to think of the things that were on this list,
+ but I guess the first one was a CPM port.
+ Oh, my God.
+ That's right.
+ It runs under a cartridge for the 2068.
+ So with using the resources of the TSP code,
+ tsp goes ram and storage so that's and that's uh that runs in the browser as well
+ uh on the on my site can you drop your um link in the chat for me because
+ i don't remember it off the top of my head and i do want to bring that up because that was
+ um you know and that brought up a really interesting um point that ryan had made
+ about okay let me just share my screen again um about you know how we experienced these computers
+ computers and uh you know how much of what we sort of uh you know experience as the computer
+ is like it's font right on the physical interface too you know the the the keyboard and that sort
+ of jazz um but um in particular when you get into cpm right so this font looks reasonably inspired by
+ the um original font but there's some slight differences this is a different type a different
+ font or yeah this is this is actually a different font yeah this is the eight by eight font which
+ is basically the same as the the original pc font okay so yeah it's uh it's exactly it's not
+ the 2068 a vintage i'm gonna go back to yes but yeah that was kind of my my comment was
+ it feels like a different machine if it's not the right font so yeah yeah it's a strange thing
+ and is this this is all uppercase right yes okay okay um all right just because i'm terrible at
+ this yes i don't know about y'all but i never got anywhere in both zork and
+ um the original version the colossal cave
+ um uh game but you know now i've managed to score two points because i did the the very
+ simplest of things that you can do in zork all right so we are west of the white house
+ so if i go so yeah go ahead so here's a question which is uh erico had rpm which was their version
+ of cpm yep so uh if you're gonna do a version of cpm for the 2068 uh will it also be able to read
+ rpm disks and or acquire things from there so right now it will read oligar format disks
+ and in fact it uses that as its primary format
+ and so it actually works in a couple different ways
+ but basically you can read a .dsk file
+ that is encoded in that format
+ which is the exact same format that Fuse uses
+ with Eduardo's additions for oligarch emulation under Fuse
+ which is what is actually running here
+ on the tspco it will actually read that same file though on the on the tspco 1.0 it has to be
+ encoded in a tap file so which i think is hilarious because it's a disk file it's a disk
+ image that's stored as a tape image so anyway that's pretty hilarious but uh so anyhow so that
+ that that kind of becomes the primary emulation file format but you know there's no reason in
+ principle that you couldn't expand it to support any of those other formats i mean that's you know
+ at the end of the day it's uh i mean i'm uh what i'm effectively doing is encouraging you to
+ consider uh making it so that it can also read uh rpm disks and you know the actual cpms that
+ were out there for the 2068.
+ I think Oligar, were Oligar and Erko the only ones?
+ Or did anybody else do?
+ No, just Erko did.
+ Or just Erko.
+ Yeah.
+ Okay.
+ And I do have an RPM disk or two that I've archived.
+ I was just going to say, as part of this package, there are utilities included to
+ allow you to put files into these disk images and manipulate them and so on and so i downloaded you
+ know zork and planetfall from the online cpm archives and just you know just added them to
+ a disk image so effectively i'm making my own uh you know so really uh that's kind of what's
+ missing is just an exchange format uh for this other format at this point yeah and certainly you
+ could build it right into this format if you wanted right into this image if you wanted to
+ and the uh the other thing here is the so the difference between the tsp code 1.0 and 2.x
+ uh the 2.x protocol is more sophisticated and you can kind of transcend go beyond the dot tap file
+ formats. And so at that point, so the code is already in there to support it. I haven't tried
+ it. And I need to get the 2.3, 2.x Pico running on my machine. But in principle, it will support
+ using the Pico's file system as, you know, essentially just take a subdirectory on the
+ Pico and use that as your CPM root file system. And so then you can just drag and drop files into
+ that uh and and when you run it you'll see them under cpm yeah yeah i wonder if there's more that
+ we can do to make that better well we can explore that without a doubt um i mean the the crazy thing
+ about the pico especially in the newest version is that you know extending it to do things
+ is is really easy um and i've done i've done a ton of things where literally i have my i have my um
+ my mac connected to to the pico itself you know with a usb cable and um you know i'll work through
+ uh testing a uh an idea out and the um uh the code the you know like the uf2 or whatever will
+ will uh build on my mac and then claude will reset the pico download the uf2 i mean all these things
+ that y'all never got exposed to but i was doing by hand um you know it just it can it can do all
+ the driving and then it says to me okay now i need you to type on the keyboard
+ and i suppose you know the next step is to make a robot that can type on the keyboard
+ so
+ um john is there is there something else you would like me to show
+ i'm trying to think what else so um we we talked about a bunch of uh ideas for future tspco stuff
+ and you know we don't have to dive into detail but uh yeah but just the just the idea just the
+ concept is there to you know essentially i mean from the user point of view you could drag in
+ new personalities into a folder on the pico's sd card and then when you power up the machine
+ you could start a command or even automatically have it power up present you a menu of different
+ personalities so if you want to run you know cpm or charlie's leap system or uh you know i guess
+ the spectrum 128 was the other one that i that i did so you know again using using claude uh that
+ was that was kind of what what drove that was a new uh version of uh code which runs on the on the
+ pico which essentially ports over the spectrum 128 environment so that runs under the tsp co
+ and so it has very similar memory map due to some hardware limitations it's not 100 percent
+ identical it's not going to be 100 compatible it does run the spectrum basic it runs virtually
+ everything um that you know that that experience uh is identical and you can certainly port
+ spectrum programs 128 programs to it pretty easily i'm sure um so that environment runs
+ And then there's also a version that runs under, which uses the Spectrum 128, but adds the TSPCO file system to it.
+ You can use the TSPCO's file commands under the Spectrum 128 environment running on TSPCO on a 2068.
+ So all of that was made possible by Codex.
+ And so that was all running.
+ John. Yes. On your 128, I don't want to call it emulation, but. Yes. Personality. Yeah. Personality. There we go. We'll go with personality. How are you dividing up the, like, which parts of that are, is the 2068 running and which parts of it is the PECO running?
+ So the so what was necessary to get that running is to make pretty extensive use of the Pico's memory controller.
+ And so so right now, you know, right now it's not possible to just run a program and have it jump into that mode.
+ And so that's that was the impetus for this personalities idea, which requires some code modifications in the in the MicroPython on the Pico.
+ OK. And so so so far I have been having, you know, Codex has come up with essentially a list of commands that right now get sent to the USB port on the command line on the Pico to set up the memory controller so that it will configure the system.
+ So it is as close as possible to the memory map of the Spectrum 128.
+ And so at that point, you know, so those commands can't be sent any other way right now.
+ The proposal under this personality system would be to have support for these modes where it goes to this directory, has all the commands stored in that directory that it needs.
+ If you select one of those personalities, then it will reconfigure appropriately and run that mode.
+ And so, you know, this is one of the more complex cases, definitely,
+ because it requires some cases that you can't support through existing TSP code commands.
+ But, you know, I think we can get that into the mainline code.
+ So you're effectively, you just have to put the files in a directory and then issue a command
+ and it'll jump to that personality or or even just tell it, you know, start this menu and then you can select one of those from from the menu and it'll jump into that.
+ So. Wow. OK. Can I ask one more question?
+ Sure. So so when I was doing development, like I had a very not complete, but it could do a lot of things.
+ I had in Python a Z80 simulator that I would use to debug code with.
+ Yes.
+ But that made me start wondering, like,
+ could the Pico actually be our Z80 processor for us?
+ You know, I think David's essentially been doing something very similar to this.
+ I was doing something pretty similar to that.
+ You know, having basically Codex created a little helper
+ that would drive the USB configuration on the Pico
+ to be able to make changes and debug this.
+ So it had to go through quite a few different cycles
+ before it got everything working.
+ And so as part of that debug process,
+ it would print codes as to where it was
+ if something went wrong and this kind of thing.
+ And so that was, I was definitely in the loop
+ in that in that piece of it but but it was certainly got to a point where it could send
+ all of those commands to the pico i was initially copying and pasting some of those and so it's
+ certainly more you know closer to that at this point um but yeah i i you know i think you could
+ probably do some work to create a, you know, essentially a code run stub that would, you
+ know, start and stop execution, you know, and this is kind of that same kind of thing
+ that we were discussing about a cooperative system that allows you to jump in and out
+ of your external environment.
+ And that was one of the things
+ that was leading that discussion
+ was the idea of creating an accelerator,
+ which would be one of these add-on boards
+ that has a RASPY Pico inside,
+ which you could potentially hand off code execution to
+ and recover the V80 state of the original processor
+ by transferring that back and forth.
+ And so there's lots of potential for all those kinds of things,
+ I think, with a little bit of effort.
+ One of the things that I wondered about a year or so ago
+ was, you know, there's this calculator,
+ this sort of stack-based calculator in the spectrum and the 2068,
+ and it goes through the restart 38 vector, or 28, I remember, one or the other.
+ And it's not particularly speedy, and I wondered, you know,
+ what if we just hijacked that and have the Pico do all the calculation?
+ know would it would it appreciably speed up certain things that depend upon that calculator
+ um i haven't had a chance to explore it yet but you know part of the part of the challenge to me
+ is um uh the data rate you know how quickly data could be sent to the pico and back
+ um and then you have to optimize all of those functions on the on the pico side
+ um i think that i think that it might i think that for some of the calculations that it might
+ be faster some of the more complex calculations the one that just you know the take longer you
+ know simple additions and stuff like that i wouldn't expect it to be um a whole lot quicker
+ i mean it it actually can be sped up quite a bit that's what was one of the things so that the
+ leap roms are all clean room they don't use anything from sinclair and the big thing that
+ i found was the math functions of how they were written they functioned but they didn't function
+ well um so i mean part of it is you know how they were writing things at the time like you didn't
+ have the you didn't you didn't build a system as a modular system that you could put together it was
+ it was all had to be interconnected and you had a you know you had your allotment of how much
+ storage you had and that was it that's all you were shooting for um so you know if you got it
+ down in the bites that you needed to that was good and that's when you moved on yeah yeah
+ Well, are you talking about the Sinclair math routines?
+ Yes.
+ Yeah, so what happened there was they wrote the,
+ well, obviously the CX-80 had integer math,
+ and then the 81, they wanted it at a floating point.
+ But what they did was they wrote a,
+ floating point only and to compensate they used a 40 byte 40 bit floating point to have precise
+ enough integer storage to just need the one data type the downside was is that that then
+ saves space you didn't have two data types but you suffered the slowness of the floating point
+ calculations which also were optimized for the memory size on the cx81
+ and if you want to understand that when they went to the spectrum those were not revisited for
+ feed they just remained as they were largely and so they were not optimized
+ now that you had more memory available so that was one of the things that
+ where the rom kind of suffered was that they didn't revisit those and one of the things that
+ they have said a lot repeatedly was that they had wanted to redo the basics so that
+ to deal with larger amount of memory that they would do it differently
+ than they would if when they only had 16k as a notional maximum but that never happened and so
+ So that's one of the reasons why things are a bit slow, the spectrum and then the 2068.
+ Are those routines used for, so one of the challenges of Sinclair Basic is that
+ um anything that requires going to a line number um
+ the the interpreter has to start at the beginning you know the the lowest line number and just work
+ its way through memory until it finds the one that you want um which is why they tell you you
+ know put your deaf fns uh you know at the beginning of the program um put your your
+ most frequent you know routines at the beginning of the program do your initialization you know
+ super late you know up in up in the high number of registers um because it you know scans through
+ until it finds are those routines used do you know ryan or anybody because i don't remember
+ off the top of my head are those routines used to find line numbers or is that a different method
+ oh i think that's just searching through the bytes in the program
+ bytes yeah it's it's that's again memory heap
+ so yeah i mean so sinclair actually did something it would i mean it was good at the time it was
+ really good at the time and how they basically have just one large memory heap for everything
+ and so you have a pointer
+ that goes in between there
+ and that way it can grow and shrink
+ and you don't have like a set area
+ for like this is where your strings go
+ this is where your integers go
+ anything like that
+ which could speed things up
+ but it's inefficient as far as the memory
+ well a lot
+ the go-to thing is another one of those things
+ that just didn't get revisited
+ um it worked well enough when your programs are never very big um and so that was one of the
+ things amongst many that they wanted to redo now that you had more than 16k programs
+ to be able to have things like the faster go-tos and go subs and other stuff um
+ so there's certainly a lot of stuff that people would say oh why are you doing it this stupid way
+ well it's because you know blame clive basically he's like yeah you know it works it works on this
+ thing let's not revisit that let's not spend time revisiting that and even though they wanted to
+ um but again i i don't know how much of this has been addressed in i think it's is it the se basic
+ oh yeah i don't know because i think they're i think i remember them saying that they were doing
+ they did think they're trying they tried to maintain what is it the compatibility in terms
+ of entry points and things but they had rewritten several things i think try to make it better and
+ more efficient so um i think they were doing some of those things
+ and then as far as the math i mean there's probably some i know that people have some
+ better routines or certainly i know that somebody had improved like the
+ ARC calculation in the draw command.
+ But it was 40-bit math.
+ And so that was, unfortunately, not really probably underutilized.
+ And other basics did have it, depending on the machine.
+ But that gave you notably better precision than the 32-bit loading point.
+ And I had taken advantage of that for some things.
+ That made us...
+ You could do some...
+ Yeah, you could do calculations that a lot of the other minecars just couldn't do
+ because of that precision.
+ But it was not, like I said, people were really utilizing it for that, they're using it for everything else, and so then that was, you know, just observed as being slow.
+ But then I could do, between the on-air handling, the greater precision math, I could write, like, function graphing programs.
+ You had, to me, you had, you know, the higher precision math, you had the, eventually the eval ability of the value function, which was almost completely unique.
+ and so between those i wrote a graphing function that basically everyone just was
+ really amazed like you could even do such a thing like you didn't have to stop and rewrite
+ rewrite line one where your function was or whatever you had done you just type a string in
+ oh just here do this and then oh you want to plot on top of that you know type another function
+ you can just keep going
+ and then the on-air
+ handling when you had
+ divide by zero
+ infinities
+ but those weren't you know
+ nazi game things
+ no one cared
+ based on
+ the software
+ that Joe has
+ archived
+ the most popular application
+ of these math
+ this math functionality
+ appeared to be biorhythms
+ I don't know why we needed 80
+ biorhythm programs but
+ it was a thing
+ remember RadioShack
+ I think my mom
+ bought like the RadioShack biorhythm calculator
+ if they could have done
+ As a kid, I remember there's like the local ground round restaurant, which is where we'd go to play the arcade games.
+ It was like, you know, they would have space invaders, asteroids, and then bio rhythms.
+ And as a kid, you're like, what the hell is this?
+ This game sucks.
+ Well, and next to it would be the machine that sold you the astrology scrolls.
+ Yes, Zoltar.
+ Yes.
+ Yeah.
+ Cool.
+ um well i think that catches us up um before we got started ryan and i were chatting a little bit
+ about some of the um tspco stuff and uh we're getting closer um the differences between
+ uh the original the first tspco rom i guess is what you would call it and what will come out
+ are enough to warrant what is this 83 pages of of documentation and so i had um um
+ claude write up a latex script to do to turn the documentation into um you know pages and stuff
+ and it is loosely based on the style of the 20 2068 um manual so you know little pre-pictures and
+ stuff um and because it is 80 pages ryan pointed out that nobody's going to read that um
+ and now there is something on the order of a 10 page quick start
+ and also a um a little uh trifold uh brochure card thing that is it is kind of like the
+ the cheat sheet card that came with your your 2068 well with bigger type right
+ no uh with no it's bigger how big how big how big does bigger need to be
+ um because i i believe it is not much larger this is difficult oh pshaw
+ get out your magnifying let me spotlight you for a second ryan yeah so let's go ahead
+ you had the uh the quick orphans yeah but the type is like
+ it's adequate for a 13 year old yeah well so was the uh x81 keyboard
+ um no as a as a 13 year old i was or i was frustrated by the zx
+ well ts1000 keyboard i didn't have a zx81
+ i i can i can commiserate with you i distinctly remember developing a
+ uh unique key pressing style that was more of you know rubbing the keyboard thing
+ and pressing anything um anyway um ryan ryan is going through and um reporting bugs and
+ that's really where we're at i think now is we've got what we feel like is a really good set of
+ features um in addition to the tpi commands that um that the pico does which is sort of the native
+ the way gustavo wrote his rom and then it got adapted gustavo and ricardo adapted it for the
+ the pico um there's this syntax you type save quote tpi colon followed by a command and the
+ command can be like dir which gives you a directory or cd which changes directories or um
+ i think it's ren for renaming a file a bunch of things a bunch of a bunch of different commands
+ one of the things that um we uh we added was all of those all of i want to say most of those
+ keywords that are on your 2068 keyboard i'm looking to my keyboard right now uh so cat move
+ erase open close um format all of those were added um in the process this was kind of an interesting
+ uh little discovery the interface one slash microdrive syntax the original uh syntax for that
+ used the move keyword to make file copies uh so you type move quote you know a to b and it would
+ copy file named a to a file named b and then ryan pointed out that that
+ struck him as a really odd syntax and he was not wrong
+ so um we're not we're not trying to hue uh super close to the um the microdrive uh syntax
+ um just because you know some of those things are really wonky instead uh we implemented a um
+ a change to copy so you can do copy quote a to b quote and it'll literally make that copy
+ from you know file a will be you know will instantiate another version called uh file b
+ and move is used to uh uh do change directory and i think rename off the top of my head
+ um and then the other thing uh before we were before we got started ryan was we were talking
+ about is uh one of the really really interesting features of Sinclair Basic with the interface one
+ was that streams thing where you could open a stream to a device right and in the case of
+ interface one you could open a stream to the microdrive to um well the printer was already
+ open. By default on your 2068, you have a stream to the screen, a stream from the keyboard, and a
+ stream to the printer. And so if you want to redirect output that would go from the screen
+ to the printer, you can do that today on your 2068. It's a pretty simple set of commands.
+ And then, you know, all that text stuff would go to your 2040.
+ But the microdrive introduced the ability to send a stream to a microdrive itself, to the network.
+ So if you had other, you know, you and your buddy, you both had an interface one and you plugged in, you set up your gaming LAN in your living room, you could do that.
+ The RS-232 port, which was not the network, the network was this little eighth-inch jack, if I recall correctly.
+ And so that's something that we'll be exploring in the future.
+ But, you know, part of a lot of the things that we've talked about today, the stuff that Charlie's doing, the stuff that John's doing are all get to the heart of what Ricardo had really hoped would happen, which is, you know, release this thing and people will do all kinds of crazy things with it.
+ And that'll be even more possible with this new version of the firmware.
+ That's the word I'm looking for, the firmware for the Pico.
+ Well, I think that part of it is that we had to, what's your metaphor there?
+ Spend a lot of time in the wilderness, is it?
+ Yes.
+ fixing fixing some core issues that ultimately we we couldn't escape i think yeah um but having done
+ so we've created a much stronger foundation yeah yeah um and also made it easier for you know
+ everyday use of the thing right um i think one of the one of the best ideas that came out of all
+ of this work was you turn your computer on and um you know the pico boots up and if you type load
+ quote quote it will just bring up this little um this little menu system that uh will give you
+ you some options like uh you know to go to a uh file a thing that's kind of like a norton commander
+ except it's called tc commander um lets you go through the directories and pick a thing and load
+ that file um so you you know you don't actually have to actually learn any commands the only
+ command you have to know is load quote quote and you could just live entirely within that if that's
+ what you wanted to do you know just load load some games and stuff like that um it'll it'll
+ facilitate that um but you know to to ryan's point a lot of the work that we did was just sort
+ of foundational to making it a really nice uh platform for doing craziness with your with your
+ 2068 and i know um ricardo now wants to make it for the spectrum i'm like okay more power to you
+ um anyway uh the other thing that i mentioned is um um stewart
+ Stuart Neufeld has been working on making open-spand modules.
+ And the open-spand is a new implementation of this thing called the ZX-spand,
+ which I forgot how old it was.
+ The ZX-spand is about 12, 13 years old.
+ It's this little device that you would plug into the back of your 81-1000.
+ and it would give you the original z-expand was 32k i think it had a joystick port it had an ay
+ sound module um sd card i don't remember what other features it had and then there's a z-expand
+ plus that does some other stuff i don't remember what it does uh but the problem the challenge
+ with the z-expand it was still what it was built by one person and so it was a little rare hard to
+ come by uh you know when when i think it was charlie who was this guy named charlie was building
+ them uh so he'd build you know a few and they'd show up on this website called uh sell my retro
+ and get snapped up in a hot minute um some guys uh on the sinclair zx world forum um approached
+ him about making an open source version of it and that open span where charlie used a cpld
+ and some other glue logic which also made it kind of challenging to manufacture
+ the open span uses a raspberry pi pico 2 it uses an off-the-shelf
+ stereo digital to audio converter it uses an off-the-shelf real-time clock battery module
+ it has an sd card module it also has a composite out video so it expands it does more than just
+ the zx band used to do um the the downside for stewart is you have a circuit board you have the
+ raspberry pi module which has like 48 pins to solder you have the um sd module which has like
+ 16 pins to solder the clock module which is another eight or ten pins plus the edge connector plus you
+ know all these other tiny parts a couple surface mount parts which are in my opinion a pain in the
+ ass um so it's pretty slow to assemble and uh stuart and i talked today is what monday stuart
+ and i talked yesterday yeah yeah yesterday and um he was he had talked to the guys who designed
+ the open span and was talking to them about doing a surface mount version and i said well you know
+ give me a chance give me a moment and so i started yesterday afternoon asking claude to design a
+ surface mount version um and then today let me just find my window is that it nope that's not
+ yeah there it is okay i'll share my screen um so this is okay so this is a surface mount
+ version of the open span the open span is a um let me go to the license here cc
+ by sa 4.0 which which is a creative commons license which means that you need to you know
+ be uh you have to reshare it in a certain uh in a certain way um
+ and the original open span has this very square um uh circuit board that stands taller than the
+ uh than the the computer itself and i thought oh we'll make we'll make it in a format that is
+ similar to the memo tech modules um and they're also so with an expansion bus like like we've done
+ for the 2068 so you plug a little expansion bus in the back of your your 81 1000 and it's got two
+ or three slots and this goes into one of those slots um over here on the left is the that's a
+ what do they call these what's the official i know it's called a tf card but that's also called
+ a micro sd card so that's how small this board is that's a that's not a full-size sd card slot
+ um this thing beneath it is the audio out jack um this is going to get bigger for me oh yeah cool
+ there we go uh there's a reset and a boot select button these two buttons on top have to do with
+ with the pico chip itself and then the open span config and
+ or is the reset button for the open span i think the reset buttons for the open span
+ this thing on the top here this is a usb connector over on the right is a nine pin
+ joystick connector and then the composite video so where the um where the open span differs in a
+ big way from the ZX Band is two things. It doesn't use a CPLD, so everything happens. This little
+ square over here to the right is where that Raspberry Pi chip goes. And everything, almost
+ everything happens there. It does the RAM, it does the ROM replacement, it does the joystick stuff,
+ It does the AY sound chip stuff, and it generates video.
+ So you don't need a composite mod on your 81.
+ You don't even have to open your 81.
+ If your 81-1000 keyboard works, which is, you know, kind of rare these days,
+ but if that works, you can just plug this thing in and go.
+ Hook it up to a monitor.
+ You'll get a really nice quality video signal out of it.
+ so um stewart and i are going to explore that um and then hopefully those will be available from him
+ in the not too distant future for folks you know who like playing with flat membrane keyboards with
+ no touch response would that work with the 1500 yeah and that's part of the reason for the um
+ using an expander uh uh board to give that clearance that space between the the because
+ the 1500 has its power connector on the the back edge so it made it you know a challenge
+ to use it with a memo tech module right yeah yeah and oh thank you let me spotlight you rye
+ yeah right so the the mic ear tv oh yeah it was the it was the composite oh you know what
+ there is no composite that's right oh that's right it's just the tv out you don't even need
+ that anymore but the nine volt yeah you wouldn't have to worry about blocking this necessarily
+ obviously this is the one
+ that's the one
+ yeah
+ I mean you might want to be able to get a hold
+ of the ear mic if you wanted to
+ transfer something from cassette
+ yeah true
+ true
+ I used
+ on a 1500 I used
+ an extended board and I
+ hooked the
+ the ZX band
+ yeah exactly
+ yeah david could you add a nine volt jack to the z expand and just power the whole computer through
+ the box i was just thinking about that joe it just occurred to me um and that we we'd add the
+ 9 volt to the expander uh doodad well you yeah you could basically make a 2060 module for the 1500
+ Yep, yep.
+ That'd be pretty.
+ Also, wouldn't that
+ alleviate having to do a
+ expansion bus?
+ The power
+ I'm forgetting the term.
+ The power supply mod.
+ Chip, the 7805.
+ you have to do a power supply mod for the for the 1500 if you want
+ i i well i don't know about the 1500 but i'm thinking of the 1000 like a common one
+ you replace that with this i think carl replaced like with a switching thing or something yeah
+ yeah well like a traco or rayon yes so so you wouldn't heat up as much so would that bypass that
+ if if you powered nine volts if you gave nine volts you know it's still nine volts
+ it's still nine volts but okay uh it would still go it would go through there still okay
+ but five volts is on the on the external slot you could put five volts in right joe yeah then
+ you'd have to pull the uh pull the regulator out because it would be trying to supply five
+ volts too so they could fight if it wasn't exactly five volts on each okay i thought
+ maybe it would obviate an extra mod that you might do oh
+ would it would it be a spectacular fight i mean would it be worth making a video yeah
+ yeah i mean if you had a regulated five volts and and nine volts in the module then you could
+ just open up your TS-1000
+ or
+ your 1500
+ and just clip out the
+ regulator
+ and heatsink, get rid of it, and
+ power everything from the
+ Z-Expand.
+ Joe,
+ if we provide
+ just the 5 volts through the expansion
+ connector,
+ the
+ regulator wouldn't have the 9-volt
+ portion
+ and so it really wouldn't do anything right
+ yeah i the computer itself doesn't need the nine volts so if you don't supply the nine volts on
+ that side then the regulator wouldn't do anything but you could put nine volts out the back
+ for whatever add-on you wanted to add on yeah it needs it like a you know there's lots of things
+ oh yeah yeah don't connect it to the computer but connect it going out yeah yeah exactly
+ okay yeah so it's not yeah it's not like a spectrum i guess where you needed those voltages
+ what give me an example of something that wants nine volts versus five volts well the 1500
+ needs the 9 volts to
+ do the
+ memory.
+ Oh, it's the memory.
+ That's what I thought.
+ So yeah,
+ that wouldn't work for that.
+ Okay.
+ Okay.
+ Okay.
+ Well, then we can
+ at least put a 9 volt.
+ Oh.
+ I think I...
+ could you uh just have like a pigtail it's like a little right angle connector to make it
+ go in there and then have a barrel on you know just a pigtail with a barrel on the other end
+ right angle hour just so you have something that didn't stick out so far well just make a notch
+ in the board make a notch right there in the board yeah that's true well the thing i was
+ thinking was put a um a barrel connector on there with the modern um pinout used by um
+ you know those little power supplies now because back in the 80s it was tip
+ it's backwards it yeah it was yeah whatever it was it was tip negative right yeah it was tip
+ negative and now it's all tip positive except if you're you know playing guitar um and you got
+ guitar pedals yeah well it's amazing it took that long for someone to figure out that hey you know
+ if i touch this barrel it's just something wire on my on my desk here you know that would be a
+ problem well the musicians they didn't complain too much about getting electrocuted
+ but I guess they weren't smart enough or something.
+ Well, they don't have their stuff outside of a case
+ sitting on a workbench, typically, probably.
+ No.
+ Never came up.
+ Yeah.
+ But, yeah, I guess, yeah, there's that.
+ Yeah, okay.
+ But at least you got the external deposit mod
+ just by plugging in.
+ And that, to me, is an amazing thing,
+ that it is effectively doing the video portion of the ULA,
+ the Raspberry Pi, the Raspberry Pico chip,
+ is effectively doing that ULA portion.
+ And it handles all of the craziness.
+ I mean, it does all of the high-res stuff.
+ That was part of the reason for putting the ZXpand on your computer
+ was it enabled certain high-res modes,
+ that WRX mode in particular.
+ and um the pico you know does that and then generates out a composite video one of the
+ things that steward asked about was could we just could we just generate a vga uh out instead of
+ composite which um i don't know it strikes me as a that strikes me as a good idea too
+ but you know not as authentic because you know what would we do with our composite monitors then
+ make some like my
+ um well i think that would take like another eco chip probably right don't know don't know
+ but to see how overloaded it is how many cores my suspicion is that um i haven't looked at it yet
+ but my suspicion is that the ula stuff runs on one of the cores and then literally everything
+ else just runs on the on the second core is it yeah it's like the thing i kept wanting
+ hoping jeff could add to his video board was some crt i mean filtering emulation of
+ oh with the with the basically the scan lines yeah well or whatever maybe a couple of things
+ but at least maybe a little bit, just something to soften, you know,
+ the crispy pixels, right?
+ Actually, you take some pantyhose and you stretch it over your glasses.
+ Maybe that can be done with an improved version of the Pico video board
+ with the, you know, the more powerful processor.
+ it certainly seems reasonable first then you i don't know i guess it still doesn't entertain
+ like the hdmi although no hdmi requires a license um that's the challenge
+ dvi does not deviate right right so you can fake it with dvi um but it's a different connector
+ i don't know can you do dvi on an hdmi connector well you can you can adapt it just the dvi connector
+ is enormous and so like i have a i have a monitor i'm using with a dvi hdmi hdmi out the
+ this case out the laptop into the dvi connector of the monitor but yeah you can do that with
+ audio only so that's why i use a lot of the monitors a dbi and vga would have a analog audio
+ input for the that input if they had speakers you know for television
+ here's a weird thing that i um i discovered the on on this i don't know if i've shown
+ shown you guys before this is my design for a new pico board it has a esp32 module on it
+ so and then by default it runs um this z modem software so you can use it to connect to bulletin
+ board systems um and it's got a little audio jack and when i was initially thinking about the design
+ the spec for this i was like oh i'll just do another ay chip in the pico so like on the
+ spectrum port a spectrum ay chip right and uh it's connected to wherever the sound line is i
+ don't know somewhere over here is the sound line coming out of the the 2068 so the the sound line
+ goes through here and there's a uh there's an op amp somewhere on here that mixes it with the output
+ of the the pico and then sends it out to the um to the to the headphone jack um so i thought you know
+ another ay um but then uh when i got to that point i was like you know what that doesn't interest me
+ so i i had um i built an uh general instruments sp0256 speech synthesizer emulator into uh into
+ this and um and there's a couple commands uh for for this particular version of the board that will
+ will let you send words, phonemes, whatever, to the Pico.
+ And it also has this, it has the Navy rules for turning words into phonemes.
+ So you can, you know, just send the words.
+ You don't have to forget the phonemes yourself.
+ So it does that.
+ And it sends out, you know, the audio.
+ And then because I'm a ridiculous kind of person, I was like, oh, it would be fun to have the computer say something,
+ you know configure the computer to say something when you turn it on right so the pico comes up
+ and it says whatever you can have it say whatever phrase so i have mine say uh hello david when i
+ turn on the computer so the other day does it say does it say i'm sorry i can't do that right after
+ that i i'm tempted yes yes it should it's exactly um uh so but i and i had my my headphones plugged
+ into the jack while i was testing this right so i could hear it and um uh the other day i had it
+ i had it plugged into my computer and i was testing something and i turned on the computer
+ and i hear this faint hello david i'm like what the fuck is that and i realized that it was
+ because of the because there's no uh there's no diode to prevent back feeding
+ it was driving the internal speaker
+ so yeah you know i don't know if you remember one of the suggestions
+ about one of the many projects was you have an ay on the you know the external
+ expansion
+ that was on the same port
+ and it just duplicated
+ the sounds that were
+ that the internal one was
+ instructed to do
+ so that you could then do the
+ you know the stereo wiring
+ that you wanted
+ yeah I mean that would be
+ to mix it
+ in addition to the one that's on the
+ spectrum board
+ yeah
+ yeah and that way yeah so then you had the flexibility of that and you wouldn't have to
+ tap the sound coming off the bus because you would get it off of there and then you could
+ do the stereo channels oh not mix it okay yeah you don't well you'd mix it with whatever other
+ sound you had but you wouldn't mix it with coming off the board other than you'd mix it with the
+ beep but you would mix it with the sound the sound chip sound so you could then have your
+ on board ones be stereo and mixing stereo mixing going out your internal speaker would still play
+ the internal ay unless you went in and disconnected it disconnected that yeah which i guess carl said
+ the easiest was like you take the power off of one of the pins or something yeah yeah but uh
+ but that was that was one we i know he and i came up with when we were noodling on some things
+ was you put two ay's on your expansion one on the spectrum port and the other
+ just duplicate much in the way this video is duplicating the screen right you just
+ duplicate that just duplicate the audio and then you didn't have to go in there and snip wires to
+ get the separate sound channels what are the uh oh okay and you would talk to both of those ays at
+ the same time right yeah they'd be on the bus and so they both get the command got it right
+ so the internal one would still do its thing unless you turn it off or
+ then but you would pick up i think the beep's on the separate
+ in right beep is on the freaking mic yeah so you mix that you would mix that in yeah
+ get the beep coming out yeah actually that's another thing is that this board is wired
+ to the ear i don't remember whichever one it is it's been so long since i've actually
+ physically loaded a tape um i think it's wired to the airport so in theory you could
+ load um you can load a program from this pico board via the cassette interface
+ if that's your jam of course your cassette interface has to work and one of the things
+ that i've noticed about 2068s is that um they are increasingly deaf the older they get not unlike me
+ well i think part of that was the line level shifts yeah in the intervening decades
+ then seemed like mine like it would kind of work and it seemed like maybe it was just
+ bunch of oxidization on the jack yeah yeah well when ingo and i were talking about this a long
+ time ago yeah basically what you were saying um the line level and um i told him you know build
+ an op amp there's this there's this one um uh op amp that's good for driving speakers or headphones
+ uh and i was like you know build a an op amp with this and put it between your cassette player
+ and the 2068 and that boosted the signal so enough that the 2068 picked it up just fine
+ um yeah
+ john i know scart is is not terribly prevalent in the u.s
+ the coco has um has some kind of rgb output the coco has a lot of problems with its output
+ yeah it's got an rgb output and somehow we can convert that to a scart and then we have a start
+ to hdmi converter is this the the coco three yeah the three yeah okay exactly one and two are
+ super difficult to take their to take its video output and turn it into anything you can use
+ you know david you can always take it as a challenge to you know change the fact that
+ skart is not well known in the u.s
+ and and the irony is that you i mean well it's cool it's cool it's a really nice it's a really
+ nice design yep honestly yep i had a i had a sony trinitron monitor that had like every connector
+ including skart you know and i remember looking at it back in the day and thinking what on earth
+ is this well i mean scart scart is the ginsu knife of connectors basically it's just a matter
+ of like what outputs and things like that you want to tie to what things but basically you just get
+ an adapter for it it was designed to be an adapter thing yeah and so you just get an adapter that
+ adapts the SCART thing
+ to whatever you're connecting it
+ to.
+ I'll see, David. Now you've got to look up
+ that IBM commercial from
+ the early 2000s about the
+ adapter. Is that what it was?
+ Anybody remember that?
+ I think that's what it was.
+ It's hilarious.
+ It adapts anything to anything.
+ I think I remember it was this ball with all these
+ connectors on it.
+ and he says can it do this to this yep this yep this yep this this yep does it work in europe no
+ because it doesn't have scart
+ yeah cool
+ uh anything else you guys want to chat about we talk about eight inch floppies again
+ I went to the TI-99 for a fair.
+ It's called like the Chicago International World Fair for the TI-99-4A.
+ Oh, that's crazy.
+ Yeah.
+ And I can put a link of the five-hour-long video into the chat window.
+ Oh, yeah.
+ Share that.
+ You can see how they're using AI to do all kinds of ports of software and stuff.
+ I can give you two links, actually, because the second link is to my presentation.
+ It's only 15 minutes long, but it's just setting the timer.
+ There's a T equals one, four, two, four, five on the second link.
+ Yeah, yeah, jump ahead.
+ A T equals three on the first link, so that's near the beginning, the first link.
+ They're both the same link, just that T equals is different.
+ Jump ahead, yes.
+ Yeah, I showed off something called the Luma99, which Kip Kuhn, it's an emulator that he wrote.
+ And this emulator has lots of blinky lights
+ for all the different registers inside of the TI-99-4A.
+ Interesting.
+ Yeah.
+ And you can single-step the code,
+ and you can see what's going on in the video section
+ and what's going on in the floppy and the GROM code
+ and different things you can see as the code is running.
+ these i think there's like over a thousand blinky leds oh really yeah that's what we need david is
+ we never had like an altair front panel uh i know and with with surface mount leds we could
+ certainly have you know a thousand leds without without any difficulty at all well the the web
+ page has the leds it's not actual leds if you're going to do it remember that your machine also has
+ to go pinged yeah this is the most expensive machine uh oh look at that deuce castle nice
+ yeah that that's a recent port due to ai i think there's yeah there's just been um a lot of
+ things that that ai has facilitated in terms of of life i'm trying to
+ uh find your spot by seeking but um oh what was that that that is um an early prototype of the
+ ti-994a this thing we're looking at now um well i don't know what that is but okay
+ later on in that video oh this yeah yeah yeah oops where'd you i want to try to land on it yes
+ the professional four it was called i don't know why or dimension four i don't know why i just
+ learned this recently but uh yeah oh this this is jumping much there we go and it looks like uh you
+ You know, you can see the terrible keyboard of that original 99.4a.
+ There's my presentation.
+ Is this yours right about?
+ No, no, no, that's not mine.
+ It's coming up next.
+ I'm just trying to...
+ But yours comes up soon after this?
+ Yeah, yeah.
+ Okay, here's a power supply presentation, which I'm assuming is not you.
+ Yeah.
+ Yeah, I see lots of internals.
+ How many people came to this thing?
+ That's me.
+ Right here?
+ Yeah.
+ Oh, there you go.
+ It doesn't need it, basic code.
+ Okay.
+ If you scroll in a little bit more, you'll see the bleaky LEDs.
+ Okay.
+ there they are ah so it's a web-based emulator yeah okay interesting i didn't write it my friend
+ kip did but okay but there's all kinds of bleaky leds for the different registers and the bits of
+ the registers interesting yeah oh that's really cool we're still working on it my friend kip and
+ that okay and that reminds me um and he started today writing it for the uh ts 2068
+ oh did he really yeah but he didn't finish it in time for tonight oh my gosh okay well
+ then we have something to look forward to um that reminds me let me just get it out i don't have it
+ oh maybe i can power it up i have this um i saw okay so the genesis of this is that
+ um somebody had posted maybe on reddit or something i had seen
+ uh okay yes here we go okay so i had seen on reddit that somebody posted a um
+ uh a pdp 1173 emulator that runs on what they call a
+ cheap yellow device i think which is named for the yellow circuit board um that originally
+ these things come on so this is a 2.8 inch touch panel and on the back is um
+ on the back is um is an esp uh esp 32 chip and an sd card or tf card rather and a bunch of other
+ interface-y things anyway the the the thing that i found on reddit was a pdp 1173 emulator that
+ runs on this and it puts like you know kind of what john was saying blinky lights on the panel
+ right i thought oh that's really cool i wonder if it would be possible to do something similar with
+ fuse um but run it on a larger screen and um did i plug it into the wrong one
+ oh here we go it worked oh whoops it's running the last test i was running on it was getting it to run
+ um a cartridge oh a 64 cartridge in this case so it boots up i wonder if i can just get it to
+ uh get rid of the oh yeah eject the wrong there we go and that should come up with the
+ um it's kind of hard to read but there's the the two uh the two copyright messages and and the
+ pico uh so it runs it runs a port of fuse basically and then also the pico uh firmware
+ and if you hook a bluetooth keyboard up to it you can type it it's got this terrible
+ this terrible little um this terrible little keyboard over here to the right
+ but you can load snapshots stay snapshots you can load um
+ uh tap files roms cartridges right so charlie your rom could run on this thing
+ And it's just this panel that this company, Elikro, makes for things like, I don't know, you put it in your house on the wall to display your thermostat stuff.
+ So you use a lot of it for, like, home assistant?
+ I guess that's what I've been doing, programming of them on.
+ Okay.
+ That's for when you want to be absolutely insane
+ and control everything in your house.
+ Okay, all right.
+ And this is the kind of thing that, you know,
+ Steve's here would have had us doing back in the 80s.
+ Only with a C80 computer.
+ There you go.
+ But yeah, my son has one of those with a scheduling program
+ so it just automatically goes and scrapes
+ the whole family's Outlook calendars.
+ And then just puts a calendar up.
+ So everybody knows what everybody's doing every day.
+ Oh, yeah.
+ And see, I just wanted to make a portable 2068.
+ So now, you know, I'm like a couple steps away.
+ I've got to do the little 3D case and then figure out how I want to do the keyboard.
+ but it just does bluetooth uh a b l e um bluetooth uh keyboard um i suppose if you wanted a wired
+ keyboard so it does have on the back it does have enough oh yeah it's got plenty of data lines it's
+ got it's got yeah that's at least five by eight worth of data lines on this connector back here
+ so you could make a physical real keyboard um and connect it up um certainly when i told claude
+ that i wanted a keyboard that was one of the options it gave me was you know do you want
+ to wire a real keyboard like no not today just bluetooth but uh yeah yeah my goal here is just
+ you know um i want something that i can take with me down to the living room
+ and not have to drag monitor
+ power supplies
+ all that kind of jazz
+ and that
+ that's available on the
+ GitHub as well
+ and actually
+ I think Mike
+ one of the Mikes
+ has purchased one of these boards
+ and he's going to give it a go
+ himself i've got one also oh okay okay do you do you have the github address i do but i just got
+ my board in today so i've done nothing okay okay and i think i think that there's like an installer
+ if i recall correctly i was i wanted to it to do to have an installer let me go look at the github
+ for that. Um, that is the P4. Okay. Yeah. Yeah. If you are on a, oh, you do have to install this
+ weird little serial, um, thing. It uses a funky serial connector. Um, but yeah, once you get there,
+ it'll just like download all the stuff for you um or you can you know uh do it on the command line
+ with the esp tool if you are a brave person i don't like using the esp tool myself
+ so john how many how many folks were at that ti um meeting 25 and were they all local
+ no um one guy said he was from georgia and someone said he came from really far away so i
+ maybe it wasn't atlanta georgia maybe it was um maybe it was the country georgia i don't know
+ he did have an accent so it's possible um we we met at a library in evanston illinois
+ on the third floor. I don't think it was terribly expensive. They charged me $21 for a year
+ membership, but if I didn't want to pay that, I could freely attend. I had a table. One of the
+ guys said he would like to see dancing girls, and so I set up these solar-powered dancing girls
+ with um with led lights shining down on them so that they would be solar powered and they would
+ wiggle back and forth i i had little decorations like palm trees and and uh these little lay petals
+ on and and those little umbrellas that you get in the fancy drinks i had those out and
+ so i decorated a portion of my table that way so he could have his dancing girls that's pretty funny
+ that's pretty funny and chicago is just this weird hub of retro events not just vcf midwest but um
+ the last last last uh you know coco um fair fast has been going on for what 20 plus 33 33 geez
+ it's in the 30s somewhere low 30s i think
+ so yeah well i mean they so the coco fest is run by the glenside computer club i think
+ um and so there's still some actual active old style computer clubs there um but i mean being
+ towards the middle of the country and you know chicago is a hub for united and such so it's easy
+ travel for everybody so it's a it's kind of a natural central place to have things like that
+ yeah um yeah uh kansas fest has actually moved out to illinois too i know it's not chicago but
+ They used to be down at Rockhurst University in Kansas City, Missouri, and now they're down at University of Springfield, or University of Illinois Springfield.
+ Okay.
+ So does that make them Illinois fans?
+ I don't know if that's really Chicago, but they've-
+ So that's the opposite end of Illinois from Chicago, effectively.
+ Yeah, it's not that far.
+ Well, it's not the opposite end, but I guess they've fallen into the Chicago orbit.
+ They're approaching the Chicago event horizon.
+ Well, okay, Springfield is the capital of Illinois, and they like to think of themselves as not related to Chicago.
+ Right, right.
+ Yeah, yeah.
+ um and um the glenside uh community i'm sorry the glenside color color computer club
+ um had bob swoger as one of its um major movers uh he was very heavily involved in that
+ And Bob Solger was also very heavily involved in the Chicago area Timex user group and was was essentially the person who decided one day that it was just time to have there was there was a there was an attempt to have a national Timex user group that was going to be called Snug.
+ And it, you know, it got it got so far and, you know, some various issues, you know, people's lives intervened, which made it kind of challenging.
+ And so at one point, Bob was like, well, we'll just call it the T-Snug and started started that newsletter, the Sir Clive Alive newsletter that lasted for 13 years.
+ um up until like 2003 or something like that um so yeah yeah y'all uh
+ oh yeah the chicago classic computer organization and the ti and the yeah glenn oh wow glenside
+ still has a website that's crazy yeah i'm the vice president of glenside oh are you yes oh wow
+ wow yes so apparently the thing to do is to live in chicago yep yep
+ or near chicago you know schomberg it's it's environs
+ cool so in the last couple minutes do you want me to go over the kilo's head
+ yes i forgot about that because ingo wasn't here to remind me right let me spotlight you
+ well here i'll just share my uh screen okay so uh for those who don't know what the kilo zed is
+ ingo has been ingo and his brother have been doing for several years now trying to uh this
+ project to build a uh slightly larger um 81 slash 1000 case with a real uh key switch keyboard which
+ is what you're seeing right now um ingo went through multiple iterations of how do you get
+ these labels on the key switches at one point he tried water slide um he tried some other
+ technologies. And then he found this guy up in Montreal who runs a company called 3D Keys, I think,
+ that has a machine that will, in essence, inkjet print on keycaps. So that's what you're looking
+ at here is a set of custom keycaps that Ingo and Loic, the guy behind 3D Keys, made. And then
+ And this black case is this enlarged version of the 81 case that Ingo's brother has designed.
+ And Joe, you printed one out.
+ How long did this take to print, Joe?
+ It took a couple of days.
+ It's a huge print.
+ Okay.
+ Yeah.
+ Okay.
+ And I printed it kind of finer quality.
+ Okay.
+ And ignore that there.
+ That was me dropping it.
+ That little mark.
+ so don't don't blame that on ingo no and don't blame it on the my 3d printer that that was me
+ being clumsy anyway so uh so i i modified his badge a little bit so it was red on the back and
+ black on top so that i could light behind it because ingo said he wanted a light up badge
+ so i made him a light up badge that looks really cool yeah that looks really cool oh good you have
+ an open shot okay yep there's an open shot um seeing kind of get an idea of how it all fits
+ in there and then here's another one it's a little bit better but you can see the uh cx westby this
+ is this is my 64k board that's yours okay yeah yeah so that that's not something he he's doing
+ a 32k board but i just shoved this in there just to have it um and then of course you have oh go
+ Oh, I was going to say, you have to take off the ear, mic, and power jacks on the left.
+ You have to desolder them, because there's no holes for those on Ingo's case.
+ Correct.
+ In the modulator, too.
+ In the modulator.
+ Everything on that side goes.
+ Okay.
+ Yeah.
+ And this is just a voltage regulator replacement.
+ Yep.
+ Yep.
+ I recognize that as one of those little switching modules.
+ Yep.
+ um there's a barrel jack connection in the upper right for power input and then a thing
+ that is completely foreign to uh us timex owners a power switch on the 1000 um
+ then that little ribbon cable set of ribbon cables sort of right in the middle of the picture
+ those connect to the keyboard uh and there's a little connector on the bottom of the keyboard
+ that that those go to joe um one of the things uh jay mundy uh posted a like two hour video
+ of him in essence going from opening the box that ingo sent him to exploring every last
+ little bit and going down rabbit holes uh for each individual little part jay's
+ uh jay's motherboard would not fit in because there is on his there's a resistor over here on
+ the right but there's also a resist there's a resistor that's c c1 it's the the line green
+ thing there's a capacitor oh that's a capacitor oh so yeah if you just take that off the board
+ and then solder it right to r1 yeah the very first resistor it i just soldered mine right
+ on top of it to make it fit but ingo's gonna cut this back a little bit yeah in the final design
+ he he's got in the video he had another resistor over here but i think that was a mod i don't know
+ what that resistor was doing there i thought that was odd as well yeah yeah and then this cap you
+ can just push it a little bit and it fits so yeah but i don't know what in his video he goes on and
+ on about a resistor sitting right here and i have no idea what that thing is because it's not on any
+ of my issue three boards okay and you have yeah okay yeah um and we mentioned that westby over
+ there um that for folks who don't know the westby is is it takes the output from the ula and you
+ have to lift a resistor i see the resistors lifted on yours um that one right there you have to lift
+ that resistor right it takes the output of the ula and just like chases the beam basically to
+ generate a video a vga output um it's kind of crazy and the the other connector right here
+ that's not populated yeah you can actually hook that to a small lcd screen yeah so i was thinking
+ about taking his design for the lid and actually incorporating an lcd screen into it oh kind of
+ sitting upright so then you have a i mean there's probably enough room in here i could squeeze a
+ couple of flat uh lithium batteries and make it completely completely a zx81 laptop if i wanted
+ to yeah yeah well you could all you could also go the route of getting the ryobi battery thingies
+ uh and work up like you know that thing and then we could power it for like three days with at least
+ yeah yeah same thing just a different shot oh there's the badge nice you can go one of the
+ light-up badge so i thought i'd make him one that looks and that's all i did it i just printed a
+ layer of red and then the key was that on top of it a layer of black yeah when you do the multi
+ layers how does that do you just like you know do the do the red and then switch out the filament
+ you don't have to do any re-registration or anything no my wife got me a automatic
+ the filament feeder okay this is on top of my 3d printer and you know it just it automatically
+ changes the colors for me oh wow yeah okay okay yeah and here's the rear with the power switch
+ and power connector and vgal and the yeah and the regular expansion connector wow
+ yeah oh that's just another one oh and that's just some ram tests so have you done an actual
+ test with the vga and something connected to the expansion port because it looks like
+ that that distance is like really kind of thin and you
+ might have interference between the vga and the oh yes there are some there are some
+ cartridges you know that would not fit there okay okay definitely there's some things but
+ again i have a little extender board that i plug most stuff into anyway so you used to make a right
+ angle vga car uh plug yeah but then that would interfere with the uh power connector well yeah
+ Well, the other question, though, is on the far side there, the modulator is completely missing.
+ Could you move the VGA so that it's all the way to the other side and thus would not interfere at all?
+ That would be a question for Ingo.
+ So, yeah, the next time Ingo's here, we can talk to him about putting the...
+ It actually kind of would make sense to me to put the WESPY where the modulator used to be.
+ As I say, isn't it connected to the WESPY?
+ you'd need more than just a room for a connector well um if on the side on on this side over here
+ if you put the vga out um and the west be sitting right angle to the uh to the vga the timex board
+ yeah so it will go out the side basically exactly where the video used to go out it would just be a
+ vga port yeah yeah definitely can do that yeah but putting it anywhere over there that way you
+ avoid you know conflicts with anything you want to plug in the expansion port
+ yeah yeah yeah if you use his keyboard uh pcb i did notice that you do have to buy a special
+ kind of low profile gator on uh i think it's kx 33 key switches okay or that style um angle kept
+ saying standard cherry mx but they aren't no they're very different um and that's why i was
+ showing here these pin positions are in a completely different location than like a standard
+ like this is a standard switch
+ standard cherry switch
+ and here's a low profile cherry switch
+ and Ingo's
+ looks like
+ I went the wrong way
+ sorry
+ Ingo's is
+ the one he selected, the flipper he selected is this one
+ yeah
+ so if anybody's planning on building it
+ just be cautious on what switches you buy
+ yeah
+ Interesting.
+ But, yes, I was, as I was doing this, I was thinking,
+ wow, we could take this Westby and actually pop it in over here somewhere.
+ Yeah, just turn the VGA connector 90 degrees.
+ Yeah.
+ Instead of being, yeah.
+ I'll decide.
+ And then your connector, you could actually connect directly into, yeah,
+ where the video connections and your connections are.
+ Yeah.
+ yeah just solder him right you have like some sort of i don't know push connector or something
+ to go right into that yeah just a different carrier board yeah yeah so that was something
+ i was gonna ask him about that looks really good
+ yeah so i have the i have the key switches i have the i don't have the key switches i have
+ keycaps i i need to print my case and i have ordered some switches
+ cool all right um let me just double check our calendar here two weeks hence is the 15th
+ the middle of the month of all times um crazy okay uh so that's our next meeting is sunday november
+ 15th at 2 p.m.
+ Eastern, you have to do the translation
+ to your time, because I don't know
+ any of that stuff anymore.
+ Especially now that we've switched away from
+ whatever we are on now.
+ Who even knows what time it is these days?
+ Who even really cares?
+ Well, you know,
+ my stove says one thing, my car says
+ another thing, and my phone says
+ a third thing.
+ Just call it dark time.
+ It is dark. Right now it's dark time.
+ We've entered the darkness.
+ all right gentlemen uh see you in two weeks enjoy your enjoy yourselves
+ see you guys

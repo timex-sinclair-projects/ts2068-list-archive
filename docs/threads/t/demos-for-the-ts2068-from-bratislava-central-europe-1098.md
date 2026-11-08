@@ -93,8 +93,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Books & manuals](../../topics/books.md) ([↳ #1545](https://ts2068.groups.io/g/main/message/1545))
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Books & manuals](../../topics/books.md) ([↳ #1545](https://ts2068.groups.io/g/main/message/1545))

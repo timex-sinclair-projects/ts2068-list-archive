@@ -62,8 +62,3 @@ El 01/09/13 22:04, David Solly escribió:
 ## Indexed under
 
 [Utilities & applications](../../topics/utilities.md)
-
-
-## Indexed under
-
-[Utilities & applications](../../topics/utilities.md)

@@ -24,8 +24,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Other retro computers](../../topics/other-retro.md)

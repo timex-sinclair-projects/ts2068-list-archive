@@ -483,8 +483,3 @@ slick when painted silver.
 ## Indexed under
 
 [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Spectrum emulation & software](../../topics/spectrum-emulation.md)

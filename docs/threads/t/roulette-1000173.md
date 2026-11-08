@@ -27,8 +27,3 @@ format and ready to post.
 ## Indexed under
 
 [Games](../../topics/games.md)
-
-
-## Indexed under
-
-[Games](../../topics/games.md)

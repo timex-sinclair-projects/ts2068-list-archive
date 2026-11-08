@@ -2,7 +2,7 @@
 
 *Modern interfaces and storage — UnoDos, Pico/RP2040 devices, divMMC/ZXMMC, SD-card solutions, USB adapters.*
 
-**155 threads · 1114 messages · 2002-08-04 → 2026-10-31**
+**155 threads · 1115 messages · 2002-08-04 → 2026-11-01**
 
 The main modern interface for the 2068 is the TS-Pico. Ricardo Calcagno of Argentina introduced it in November 2022 as a Raspberry Pi Pico-based board that loads and saves BASIC and code from SD, switches ROMs and emulates cartridges. He built it because the 2068 had no equivalent of the Spectrum's DivIDE or Dandanator. Gustavo Pane helped rework the schematics, and units reached members in late 2023. Commands are put inside LOAD/SAVE strings with a "tpi:" prefix (for example LOAD "tpi:dir"), which Kevin noted lets them coexist with the Timex FDD and other DOSes. Kevin and Ryan Gray suggested shorter forms, such as using the PI token. Gustavo said the interface came from his own 1985 link to a CP/M machine and described plans for a multifunction interface (serial, Centronics, Wi-Fi) built on the standard OPEN#/PRINT# channels. David Anderson confirmed the Pico boots a customised Spectrum ROM and could map a cartridge ROM such as OS-64 into the DOCK bank. Firmware is updated by holding BOOTSEL and dragging a UF2 file onto the Pico. Jon designed a resin-printed enclosure, and Jeff Burrell designed a shorter two-slot expansion board.
 
@@ -122,11 +122,11 @@ The Yahoo-era list had wished for SD or CF storage on the 2068 since 2006-08, wh
 | [CD ROMS As T/S 2068 Program Mass Storage Device](../threads/t/cd-roms-as-t-s-2068-program-mass-storage-device-1000065.md) | [7 💬](https://archive.org/details/ts2068messages) | 2002-08-04 | William McBrine |
 | [Greetings from a Brit](../threads/t/greetings-from-a-brit-8278.md) [↳ #8293](https://ts2068.groups.io/g/main/message/8293) 📎 | [7 💬](https://ts2068.groups.io/g/main/message/8278) | 2025-07-06 | paul |
 | [new T/S 2068 owner](../threads/t/new-t-s-2068-owner-3934.md) | [7 💬](https://ts2068.groups.io/g/main/message/3934) | 2023-06-30 | Floppy Days Podcast - Ra |
+| [TS1000 Composite mod](../threads/t/ts1000-composite-mod-279.md) [↳ #286](https://ts2068.groups.io/g/main/message/286) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/279) | 2021-08-04 | Jonathan Toy |
 | [Pico SD card](../threads/t/pico-sd-card-6436.md) | [6 💬](https://ts2068.groups.io/g/main/message/6436) | 2024-04-05 | David Anderson |
 | [Using the TS2068 as a terminal to telehack... (through ts-pico?)](../threads/t/using-the-ts2068-as-a-terminal-to-telehack-through-ts-pico-8999.md) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/8999) | 2026-01-26 | David Anderson |
 | [ts2068 Pico saving basic programs from cassette to micro SD card](../threads/t/ts2068-pico-saving-basic-programs-from-cassette-to-micro-sd--6390.md) | [6 💬](https://ts2068.groups.io/g/main/message/6390) | 2024-03-26 | Ricardo Calcagno |
 | [DivIDE interface‏](../threads/t/divide-interface-1001513.md) | [6 💬](https://archive.org/details/ts2068messages) | 2008-01-09 | Timex |
-| [TS1000 Composite mod](../threads/t/ts1000-composite-mod-279.md) [↳ #286](https://ts2068.groups.io/g/main/message/286) 📎 | [6 💬](https://ts2068.groups.io/g/main/message/279) | 2021-08-04 | Jonathan Toy |
 | [TS2068 Video](../threads/t/ts2068-video-9946.md) | [5 💬](https://ts2068.groups.io/g/main/message/9946) | 2026-10-10 | David Green |
 | [Flashing the ESP for ZX Wespi](../threads/t/flashing-the-esp-for-zx-wespi-2813.md) | [5 💬](https://ts2068.groups.io/g/main/message/2813) | 2023-02-09 | larry lorenson |
 | [tsPico vs. ts2068, and my thoughts](../threads/t/tspico-vs-ts2068-and-my-thoughts-6463.md) | [5 💬](https://ts2068.groups.io/g/main/message/6463) | 2024-04-11 | Ricardo Calcagno |
@@ -150,6 +150,7 @@ The Yahoo-era list had wished for SD or CF storage on the 2068 since 2006-08, wh
 | [Did something stupid with TS2068 Extender and Twister/ROM/HDMI card](../threads/t/did-something-stupid-with-ts2068-extender-and-twister-rom-hd-5959.md) | [3 💬](https://ts2068.groups.io/g/main/message/5959) | 2024-02-09 | Dennis.g.brown |
 | [Post TS Pico Overviews and Reviews Here](../threads/t/post-ts-pico-overviews-and-reviews-here-5371.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/5371) | 2023-12-31 | Adam Trionfo |
 | [A reference and a question](../threads/t/a-reference-and-a-question-7528.md) | [3 💬](https://ts2068.groups.io/g/main/message/7528) | 2025-01-09 | Ricardo Calcagno |
+| [512K video playback test on TSPico](../threads/t/512k-video-playback-test-on-tspico-10093.md) | [2 💬](https://ts2068.groups.io/g/main/message/10093) | 2026-11-01 | Jon |
 | [Pico hardware mods for enhanced functionality](../threads/t/pico-hardware-mods-for-enhanced-functionality-10080.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/10080) | 2026-10-31 | Ricardo Calcagno |
 | [wifi modem is getting there](../threads/t/wifi-modem-is-getting-there-9960.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/9960) | 2026-10-12 | ArcadeDanger Danger |
 | [My TS/Pico Arrives and Adam Smiles](../threads/t/my-ts-pico-arrives-and-adam-smiles-6861.md) | [2 💬](https://ts2068.groups.io/g/main/message/6861) | 2024-07-30 | Adam Trionfo |
@@ -163,7 +164,6 @@ The Yahoo-era list had wished for SD or CF storage on the 2068 since 2006-08, wh
 | [Paul DeMelto, TS1000 donations.](../threads/t/paul-demelto-ts1000-donations-4706.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/4706) | 2023-11-03 | *** |
 | [TS_Pico firmware](../threads/t/ts-pico-firmware-8010.md) | [2 💬](https://ts2068.groups.io/g/main/message/8010) | 2025-05-03 | Kurt Hildebrant |
 | [YouTube recording of Monday, March 7 meeting](../threads/t/youtube-recording-of-monday-march-7-meeting-956.md) | [2 💬](https://ts2068.groups.io/g/main/message/956) | 2022-03-11 | David Anderson |
-| 512K video playback test on TSPico | [1 💬](https://ts2068.groups.io/g/main/message/10093) | 2026-10-31 | Jon |
 | TS2068 pico and video cards | [1 💬](https://ts2068.groups.io/g/main/message/9985) | 2026-10-14 | RichJ |
 | JLO disk system review addendum | [1 💬](https://ts2068.groups.io/g/main/message/7243) | 2024-10-24 | RichJ |
 | [ESPectrum](../threads/t/espectrum-6948.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/6948) | 2024-08-20 | David Anderson |

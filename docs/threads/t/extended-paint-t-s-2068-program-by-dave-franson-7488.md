@@ -19,8 +19,3 @@
 ## Indexed under
 
 [Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)

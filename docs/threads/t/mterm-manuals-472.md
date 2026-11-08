@@ -31,8 +31,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Modems, serial & RS-232](../../topics/modems-serial.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Newsletters & documentation](../../topics/newsletters.md) · [Books & manuals](../../topics/books.md)

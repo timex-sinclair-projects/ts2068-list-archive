@@ -37,8 +37,3 @@ were probably meant for use with future peripherals.
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md)
-
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md)

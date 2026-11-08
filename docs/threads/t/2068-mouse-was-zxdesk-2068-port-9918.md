@@ -36,8 +36,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Joysticks & controllers](../../topics/joysticks.md) ([↳ #9919](https://ts2068.groups.io/g/main/message/9919)) · [Utilities & applications](../../topics/utilities.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #9925](https://ts2068.groups.io/g/main/message/9925))
-
-
-## Indexed under
-
-[Joysticks & controllers](../../topics/joysticks.md) ([↳ #9919](https://ts2068.groups.io/g/main/message/9919)) · [Utilities & applications](../../topics/utilities.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #9925](https://ts2068.groups.io/g/main/message/9925))

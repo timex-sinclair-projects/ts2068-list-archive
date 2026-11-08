@@ -41,8 +41,3 @@ I came across a disk titled - LARKEN DOCK/AROS utility with documentation that h
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Repair & restoration](../../topics/repair.md)
-
-
-## Indexed under
-
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Repair & restoration](../../topics/repair.md)

@@ -31,8 +31,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #34](https://ts2068.groups.io/g/main/message/34))
-
-
-## Indexed under
-
-[Games](../../topics/games.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #34](https://ts2068.groups.io/g/main/message/34))

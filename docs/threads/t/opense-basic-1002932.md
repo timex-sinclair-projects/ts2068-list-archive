@@ -26,8 +26,3 @@ Many thanks to everyone who contributed.
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md)
-
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md)

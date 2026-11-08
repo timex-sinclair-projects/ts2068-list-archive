@@ -69,8 +69,3 @@ On Sunday, March 20, 2005, at 07:53 PM, Eric Johnson wrote:
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
-
-
-## Indexed under
-
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
