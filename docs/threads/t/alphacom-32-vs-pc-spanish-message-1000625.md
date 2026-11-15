@@ -214,3 +214,8 @@ On Mon, 14 Mar 2005 15:17:52 -0800 (PST), rafael mnrq
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md)
+
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md)

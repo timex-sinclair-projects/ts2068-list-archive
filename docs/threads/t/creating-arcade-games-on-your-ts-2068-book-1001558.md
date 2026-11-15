@@ -294,3 +294,8 @@ Phil
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Books & manuals](../../topics/books.md)
+
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Games](../../topics/games.md) · [Books & manuals](../../topics/books.md)

@@ -901,3 +901,8 @@ Bring photos to life! New PhotoMail  makes sharing a breeze.
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [BASIC programming](../../topics/basic.md)

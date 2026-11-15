@@ -39,3 +39,8 @@ vertical retrace interrupt or (grin) a VGA interface...)
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md)
+
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md)

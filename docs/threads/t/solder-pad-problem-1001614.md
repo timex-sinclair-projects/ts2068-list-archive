@@ -257,3 +257,8 @@ http://im.live.com/Messenger/IM/MTV/?source=text_watchcause
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)
+
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)

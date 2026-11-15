@@ -379,3 +379,8 @@ Anyway. I am excited to play with it. So, gotta go.. Bye .. :)
 ## Indexed under
 
 [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)

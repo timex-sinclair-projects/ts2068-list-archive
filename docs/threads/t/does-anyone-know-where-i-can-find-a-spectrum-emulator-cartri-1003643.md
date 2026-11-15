@@ -437,3 +437,8 @@ It's on this page: http://www.shadowmagic.org.uk/spectrum/roms.html
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

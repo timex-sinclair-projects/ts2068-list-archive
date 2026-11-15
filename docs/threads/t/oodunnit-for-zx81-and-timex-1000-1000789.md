@@ -30,3 +30,8 @@ TIMEX 1000/1500. More info at "http://www.zx-team.de"
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Games](../../topics/games.md)

@@ -26,3 +26,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Joysticks & controllers](../../topics/joysticks.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
+
+
+## Indexed under
+
+[Joysticks & controllers](../../topics/joysticks.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

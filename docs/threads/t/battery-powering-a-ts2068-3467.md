@@ -21,3 +21,8 @@
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3499](https://ts2068.groups.io/g/main/message/3499)) · [Repair & restoration](../../topics/repair.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #3499](https://ts2068.groups.io/g/main/message/3499)) · [Repair & restoration](../../topics/repair.md)

@@ -29,3 +29,8 @@ I need a Zebra Systems Cartridge Board, working or non-working. Preferably an OS
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

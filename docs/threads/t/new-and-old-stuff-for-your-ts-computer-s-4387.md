@@ -20,3 +20,8 @@
 ## Indexed under
 
 [Prototypes & rarities](../../topics/prototypes.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) · [For sale, wanted & collections](../../topics/marketplace.md)

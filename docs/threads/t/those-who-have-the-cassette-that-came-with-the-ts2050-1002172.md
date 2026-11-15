@@ -502,3 +502,8 @@ Date: Thursday, April 9, 2009, 12:03 PM
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [Modems, serial & RS-232](../../topics/modems-serial.md)
+
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Modems, serial & RS-232](../../topics/modems-serial.md)

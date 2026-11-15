@@ -40,3 +40,8 @@ I guess the word logical is not in the Canada Post dictionary.  And we wonder wh
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

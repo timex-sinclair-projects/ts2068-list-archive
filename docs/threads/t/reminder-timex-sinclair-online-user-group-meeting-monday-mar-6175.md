@@ -21,3 +21,8 @@
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #6278](https://ts2068.groups.io/g/main/message/6278)) · [User group meetings & events](../../topics/meetings.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #6278](https://ts2068.groups.io/g/main/message/6278)) · [User group meetings & events](../../topics/meetings.md)
