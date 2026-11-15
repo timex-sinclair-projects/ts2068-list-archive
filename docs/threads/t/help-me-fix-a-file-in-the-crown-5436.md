@@ -92,8 +92,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
-
-
-## Indexed under
-
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

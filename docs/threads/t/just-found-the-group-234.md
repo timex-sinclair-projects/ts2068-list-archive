@@ -20,8 +20,3 @@
 ## Indexed under
 
 [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #239](https://ts2068.groups.io/g/main/message/239))
-
-
-## Indexed under
-
-[User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md) ([↳ #239](https://ts2068.groups.io/g/main/message/239))

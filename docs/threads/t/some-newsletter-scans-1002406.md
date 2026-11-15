@@ -97,8 +97,3 @@ Is anyone still in contact with John Oliger? I've scanned two of his manuals but
 ## Indexed under
 
 [Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)
-
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md) · [Newsletters & documentation](../../topics/newsletters.md)

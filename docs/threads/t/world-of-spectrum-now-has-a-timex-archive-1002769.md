@@ -22,8 +22,3 @@ Many thanks to Martijn for finding time to add infoseek support for Timex titles
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

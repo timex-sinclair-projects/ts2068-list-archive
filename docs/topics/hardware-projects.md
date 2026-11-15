@@ -152,10 +152,10 @@ Several threads matched only through side remarks: Renumber Programs (a solderin
 | ⭐ [WC2050 Hack to convert to serial port...](../threads/t/wc2050-hack-to-convert-to-serial-port-1000253.md) | [2 💬](https://archive.org/details/ts2068messages) | 2003-08-28 | Louis Florit |
 | ⭐ Old TS1000 and ZX81 digital back porch generator | [1 💬](https://ts2068.groups.io/g/main/message/9942) | 2026-10-09 | RichJ |
 | ⭐ update regarding ZX81+38 problems | [1 💬](https://ts2068.groups.io/g/main/message/7175) | 2024-10-09 | RichJ |
+| ⭐ [PicoCartridge2068](../threads/t/picocartridge2068-9659.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/9659) | 2026-08-13 | Jon |
 | ⭐ Timex 2000 Prototype Reproduction Video: Part 1 | [1 💬](https://ts2068.groups.io/g/main/message/6893) | 2024-08-04 | Adam Trionfo |
 | ⭐ ZXIO V2 Experimenters Kit | [1 💬](https://ts2068.groups.io/g/main/message/6692) | 2024-06-25 | David Anderson |
 | ⭐ New batch of RESDESIGNED TS1510 CLONE External Eprom | [1 💬](https://ts2068.groups.io/g/main/message/9074) | 2026-03-12 | larry lorenson |
-| ⭐ [PicoCartridge2068](../threads/t/picocartridge2068-9659.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/9659) | 2026-08-13 | Jon |
 | ⭐ ZX81 replica PCBs | [1 💬](https://ts2068.groups.io/g/main/message/7837) | 2025-03-17 | Tim H |
 | ⭐ ZX81/TIMEX-SINCLAIR 1000 Custom Mechanical Keyboard Prototype - Part 3 | [1 💬](https://ts2068.groups.io/g/main/message/3956) | 2023-07-03 | Adam Trionfo |
 | ⭐ [Update ZX81NU systems](../threads/t/update-zx81nu-systems-7538.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7538) | 2025-01-18 | RichJ |

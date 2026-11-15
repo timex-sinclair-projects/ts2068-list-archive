@@ -21,8 +21,3 @@
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

@@ -18,8 +18,3 @@
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [BASIC programming](../../topics/basic.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [BASIC programming](../../topics/basic.md)

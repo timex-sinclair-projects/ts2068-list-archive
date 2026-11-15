@@ -51,8 +51,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #243](https://ts2068.groups.io/g/main/message/243)) · [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #243](https://ts2068.groups.io/g/main/message/243)) · [User group meetings & events](../../topics/meetings.md)

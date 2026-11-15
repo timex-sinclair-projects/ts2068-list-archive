@@ -20,8 +20,3 @@
 ## Indexed under
 
 [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)
-
-
-## Indexed under
-
-[Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md)

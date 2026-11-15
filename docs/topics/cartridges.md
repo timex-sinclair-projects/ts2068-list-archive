@@ -181,8 +181,8 @@ Several threads drifted in from other subjects: UnoDos, Spectrum ROM patches, th
 | [LIST user group newsletters?](../threads/t/list-user-group-newsletters-469.md) | [3 💬](https://ts2068.groups.io/g/main/message/469) | 2021-11-11 | David Anderson |
 | [A Spanish website about the TS2068 cartridges](../threads/t/a-spanish-website-about-the-ts2068-cartridges-1001330.md) | [3 💬](https://archive.org/details/ts2068messages) | 2007-08-04 | zxbruno |
 | [TS1510 cartridges.](../threads/t/ts1510-cartridges-7131.md) | [2 💬](https://ts2068.groups.io/g/main/message/7131) | 2024-10-26 | RichJ |
-| [2068-Leap V2 - Cartridge Builder](../threads/t/2068-leap-v2-cartridge-builder-10047.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/10047) | 2026-10-25 | Charlie Day |
 | [Questions about ts2068cart](../threads/t/questions-about-ts2068cart-1003980.md) | [2 💬](https://archive.org/details/ts2068messages) | 2017-12-12 | shanedownes |
+| [2068-Leap V2 - Cartridge Builder](../threads/t/2068-leap-v2-cartridge-builder-10047.md) 📎 | [2 💬](https://ts2068.groups.io/g/main/message/10047) | 2026-10-25 | Charlie Day |
 | [OS-62, Westridge 2050 Mode, TS2068 on ebay Ending around Dec. 18, 2005](../threads/t/os-62-westridge-2050-mode-ts2068-on-ebay-ending-around-dec-1-1000866.md) | [2 💬](https://archive.org/details/ts2068messages) | 2005-12-15 | Stewart Newfeld |
 | [More about States & Caps](../threads/t/more-about-states-caps-9191.md) | [2 💬](https://ts2068.groups.io/g/main/message/9191) | 2026-04-03 | Gus Lahoski |
 | [2068 home brew cartridges](../threads/t/2068-home-brew-cartridges-6679.md) | [2 💬](https://ts2068.groups.io/g/main/message/6679) | 2024-06-24 | Jay M |

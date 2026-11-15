@@ -515,8 +515,3 @@ http://www.msnmobilefix.com/Default.aspx
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Books & manuals](../../topics/books.md)

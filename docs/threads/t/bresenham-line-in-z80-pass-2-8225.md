@@ -18,8 +18,3 @@
 ## Indexed under
 
 [Machine code, Z80 & assemblers](../../topics/machine-code.md)
-
-
-## Indexed under
-
-[Machine code, Z80 & assemblers](../../topics/machine-code.md)

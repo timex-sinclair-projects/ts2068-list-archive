@@ -152,8 +152,3 @@ http://www.windowslive.com?ocid=TXT_TAGHM_Wave2_powerofwindows_012008
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)
-
-
-## Indexed under
-
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Repair & restoration](../../topics/repair.md)

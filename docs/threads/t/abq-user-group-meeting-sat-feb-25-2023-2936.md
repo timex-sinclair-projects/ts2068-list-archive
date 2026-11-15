@@ -116,8 +116,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2992](https://ts2068.groups.io/g/main/message/2992)) · [Repair & restoration](../../topics/repair.md) ([↳ #2965](https://ts2068.groups.io/g/main/message/2965)) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #2992](https://ts2068.groups.io/g/main/message/2992)) · [Repair & restoration](../../topics/repair.md) ([↳ #2965](https://ts2068.groups.io/g/main/message/2965)) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

@@ -614,6 +614,7 @@ Threads flagged as having high long-term reference value — the technical solut
 - [Testing TS2068 Cartridge with PicoROM-28](threads/t/testing-ts2068-cartridge-with-picorom-28-9198.md) ([#9198](https://ts2068.groups.io/g/main/message/9198)) — Testing TS2068 cartridge with PicoROM-28 RP2040-based EPROM emulator.
 - [TS-Pico helper](threads/t/ts-pico-helper-6512.md) ([#6512](https://ts2068.groups.io/g/main/message/6512)) — TS-Pico helper BASIC program simplifying command entry
 - [TS Pico and diagnostics ROM/DCK](threads/t/ts-pico-and-diagnostics-rom-dck-5321.md) ([#5321](https://ts2068.groups.io/g/main/message/5321)) — Videos of TS-Pico diagnostics ROM/DCK running keyboard and memory tests
+- Micropython versions and TS-Pico ([#7354](https://ts2068.groups.io/g/main/message/7354)) — MicroPython version incompatibility breaking TS-Pico script after v1.20
 - Expanded memory usage: 2068 AISkill updates and a look at the Spectrum 128 and C ([#10079](https://ts2068.groups.io/g/main/message/10079)) — Expanded-memory use on the 2068: AISkill updates plus a look at Spectrum 128 and CP/M ports.
 - [PicoCartridge2068](threads/t/picocartridge2068-9659.md) ([#9659](https://ts2068.groups.io/g/main/message/9659)) — PicoCartridge2068: a compact USB-programmable RP2040 cartridge derived from NF6X and PicoROM designs.
 - A new(er) TAP to Cart conversion tool ([#9494](https://ts2068.groups.io/g/main/message/9494)) — Web and Python tool for converting TAP tape images into TS2068 cartridge images.
@@ -622,7 +623,6 @@ Threads flagged as having high long-term reference value — the technical solut
 - [One more TS1000 Hi Res Game](threads/t/one-more-ts1000-hi-res-game-9378.md) ([#9378](https://ts2068.groups.io/g/main/message/9378)) — Released Zoust, a 16K hi-res ZX81/TS1000 Joust homage.
 - zx-wespi ([#2774](https://ts2068.groups.io/g/main/message/2774)) — zx-wespi device for loading/running .P files on real ZX81, design notes
 - Using the divMMC to LOAD/SAVE a BASIC Program ([#675](https://ts2068.groups.io/g/main/message/675)) — How to LOAD/SAVE BASIC programs using divMMC without the menu
-- Micropython versions and TS-Pico ([#7354](https://ts2068.groups.io/g/main/message/7354)) — MicroPython version incompatibility breaking TS-Pico script after v1.20
 
 ## Video & Hardware Mods
 
@@ -904,10 +904,10 @@ Threads flagged as having high long-term reference value — the technical solut
 - [WC2050 Hack to convert to serial port...](threads/t/wc2050-hack-to-convert-to-serial-port-1000253.md) ([#1000253](https://archive.org/details/ts2068messages)) — WC2050 hack to convert it to a serial port.
 - Old TS1000 and ZX81 digital back porch generator ([#9942](https://ts2068.groups.io/g/main/message/9942)) — RichJ shares hand-drawn design notes for a TS1000/ZX81 digital back-porch generator circuit.
 - update regarding ZX81+38 problems ([#7175](https://ts2068.groups.io/g/main/message/7175)) — Fixing ZX81+38 clone build with schematic errors, RP1 resistor pack correction
+- [PicoCartridge2068](threads/t/picocartridge2068-9659.md) ([#9659](https://ts2068.groups.io/g/main/message/9659)) — PicoCartridge2068: a compact USB-programmable RP2040 cartridge derived from NF6X and PicoROM designs.
 - Timex 2000 Prototype Reproduction Video: Part 1 ([#6893](https://ts2068.groups.io/g/main/message/6893)) — Video documenting Timex 2000 prototype reproduction project
 - ZXIO V2 Experimenters Kit ([#6692](https://ts2068.groups.io/g/main/message/6692)) — ZXIO V2 memory-mapped I/O experimenters kit for ZX81/TS1000 announced
 - New batch of RESDESIGNED TS1510 CLONE External Eprom ([#9074](https://ts2068.groups.io/g/main/message/9074)) — Solving ROMCS/ problem on Thomas Heckmann external EPROM/TS1510 clone PCB.
-- [PicoCartridge2068](threads/t/picocartridge2068-9659.md) ([#9659](https://ts2068.groups.io/g/main/message/9659)) — PicoCartridge2068: a compact USB-programmable RP2040 cartridge derived from NF6X and PicoROM designs.
 - ZX81 replica PCBs ([#7837](https://ts2068.groups.io/g/main/message/7837)) — ZX81 reproduction PCB resources on GitHub and Sinclair forums
 - ZX81/TIMEX-SINCLAIR 1000 Custom Mechanical Keyboard Prototype - Part 3 ([#3956](https://ts2068.groups.io/g/main/message/3956)) — Ingo Schmied's ZX81/TS1000 custom mechanical keyboard prototype part 3
 - [Update ZX81NU systems](threads/t/update-zx81nu-systems-7538.md) ([#7538](https://ts2068.groups.io/g/main/message/7538)) — Completion of two ZX81NU clone systems; build and RAM timing notes.

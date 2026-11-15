@@ -66,8 +66,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #3185](https://ts2068.groups.io/g/main/message/3185)) · [Utilities & applications](../../topics/utilities.md) ([↳ #3194](https://ts2068.groups.io/g/main/message/3194)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
-
-
-## Indexed under
-
-[BASIC programming](../../topics/basic.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #3185](https://ts2068.groups.io/g/main/message/3185)) · [Utilities & applications](../../topics/utilities.md) ([↳ #3194](https://ts2068.groups.io/g/main/message/3194)) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

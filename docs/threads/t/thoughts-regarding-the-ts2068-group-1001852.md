@@ -994,8 +994,3 @@ http://im.live.com/Messenger/IM/Join/Default.aspx?source=EML_WL_ MakeCount
 ## Indexed under
 
 [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[User group meetings & events](../../topics/meetings.md)

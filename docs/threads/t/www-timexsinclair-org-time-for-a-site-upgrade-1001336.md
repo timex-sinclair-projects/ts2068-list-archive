@@ -145,8 +145,3 @@ Gathering a troop to find the fantasy
 ## Indexed under
 
 [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
-
-
-## Indexed under
-
-[Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

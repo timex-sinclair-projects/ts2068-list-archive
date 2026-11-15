@@ -23,8 +23,3 @@
 ## Indexed under
 
 [Repair & restoration](../../topics/repair.md) ([↳ #6466](https://ts2068.groups.io/g/main/message/6466)) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[Repair & restoration](../../topics/repair.md) ([↳ #6466](https://ts2068.groups.io/g/main/message/6466)) · [For sale, wanted & collections](../../topics/marketplace.md)

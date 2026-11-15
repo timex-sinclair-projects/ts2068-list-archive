@@ -17,8 +17,3 @@
 ## Indexed under
 
 [Modems, serial & RS-232](../../topics/modems-serial.md) · [Newsletters & documentation](../../topics/newsletters.md)
-
-
-## Indexed under
-
-[Modems, serial & RS-232](../../topics/modems-serial.md) · [Newsletters & documentation](../../topics/newsletters.md)

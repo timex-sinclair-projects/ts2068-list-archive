@@ -171,6 +171,7 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | [gleanings from messing with newsletter archives](../threads/t/gleanings-from-messing-with-newsletter-archives-7682.md) | [2 💬](https://ts2068.groups.io/g/main/message/7682) | 2025-02-03 | Paul Holmgren |
 | [A parts inventory program by Rich Jelen](../threads/t/a-parts-inventory-program-by-rich-jelen-7587.md) | [2 💬](https://ts2068.groups.io/g/main/message/7587) | 2025-01-24 | David Anderson |
 | [there's Gold in them there archives](../threads/t/there-s-gold-in-them-there-archives-7515.md) | [2 💬](https://ts2068.groups.io/g/main/message/7515) | 2025-01-07 | Paul Holmgren |
+| [Data Expansion Forth Worth Newsletter, vol. 3, no. 9 (Audio Comments)](../threads/t/data-expansion-forth-worth-newsletter-vol-3-no-9-audio-comme-3653.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3653) | 2023-05-27 | Adam Trionfo |
 | QZX Magazine | [1 💬](https://ts2068.groups.io/g/main/message/3604) | 2023-05-22 | Paul Anderson |
 | [Byte Power Tape Magazine (Fall 1987)](../threads/t/byte-power-tape-magazine-fall-1987-3440.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3440) | 2023-05-08 | Adam Trionfo |
 | Timex 2068 article | [1 💬](https://ts2068.groups.io/g/main/message/7050) | 2024-09-24 | qwertyfan2000 |
@@ -186,7 +187,6 @@ A fair number of threads only drifted in: the Spectrum Next threads (because of 
 | Zebra Systems on TV in 1988 | [1 💬](https://ts2068.groups.io/g/main/message/724) | 2022-02-08 | Adam Trionfo |
 | My Efforts Page | [1 💬](https://ts2068.groups.io/g/main/message/4035) | 2023-07-19 | Michael A. Druckenmiller |
 | [Doc about Timex Portugal](../threads/t/doc-about-timex-portugal-7661.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/7661) | 2025-01-30 | David Anderson |
-| [Data Expansion Forth Worth Newsletter, vol. 3, no. 9 (Audio Comments)](../threads/t/data-expansion-forth-worth-newsletter-vol-3-no-9-audio-comme-3653.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3653) | 2023-05-27 | Adam Trionfo |
 | [Search in Dave's Website](../threads/t/search-in-dave-s-website-1899.md) | [7 💬](https://ts2068.groups.io/g/main/message/1899) | 2022-09-03 | David Anderson |
 | [Sign up for a monthly(ish) email/newsletter](../threads/t/sign-up-for-a-monthly-ish-email-newsletter-1433.md) | [7 💬](https://ts2068.groups.io/g/main/message/1433) | 2022-05-09 | David Anderson |
 | [8bitnews](../threads/t/8bitnews-3813.md) | [7 💬](https://ts2068.groups.io/g/main/message/3813) | 2023-06-17 | Floppy Days Podcast - Ra |

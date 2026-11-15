@@ -26,8 +26,3 @@ Hello...
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
-
-
-## Indexed under
-
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

@@ -19,8 +19,3 @@
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

@@ -37,8 +37,3 @@ Celebrate Yahoo!'s 10th Birthday!
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[For sale, wanted & collections](../../topics/marketplace.md)

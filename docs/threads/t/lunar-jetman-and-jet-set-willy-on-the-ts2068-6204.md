@@ -18,8 +18,3 @@
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
-
-
-## Indexed under
-
-[Tape, cassette & loading](../../topics/tape-loading.md) · [Games](../../topics/games.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

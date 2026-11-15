@@ -17,8 +17,3 @@
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Newsletters & documentation](../../topics/newsletters.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Newsletters & documentation](../../topics/newsletters.md)

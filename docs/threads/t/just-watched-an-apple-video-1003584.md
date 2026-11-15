@@ -20,8 +20,3 @@ And the presenter was talking about how nice the engineering was for the Apple M
 ## Indexed under
 
 [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[Other retro computers](../../topics/other-retro.md)

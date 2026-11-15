@@ -330,8 +330,3 @@ But what is the best monitor/television to use with a Timex Sinclair 2068. Also 
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md)

@@ -166,9 +166,9 @@ Smaller sales and giveaways include Mark Scheck's QL (claimed by Eduardo Fuentes
 | [Auctioning off Oliger disk drive system](../threads/t/auctioning-off-oliger-disk-drive-system-1000688.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-05-22 | doidy34 |
 | VCF Southwest 2024 | [1 💬](https://ts2068.groups.io/g/main/message/6650) | 2024-06-16 | qwertyfan2000 |
 | [Timex equipment II](../threads/t/timex-equipment-ii-1000624.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-03-09 | donfrancis |
-| [ebay: Byteback module....](../threads/t/ebay-byteback-module-1000059.md) | [1 💬](https://archive.org/details/ts2068messages) | 2002-06-17 | Louis Florit |
 | [Timex equiptment II](../threads/t/timex-equiptment-ii-1000618.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-03-08 | eric johnson |
 | [Timex Equiptmemt](../threads/t/timex-equiptmemt-1000622.md) | [1 💬](https://archive.org/details/ts2068messages) | 2005-03-08 | eric johnson |
+| [ebay: Byteback module....](../threads/t/ebay-byteback-module-1000059.md) | [1 💬](https://archive.org/details/ts2068messages) | 2002-06-17 | Louis Florit |
 | [Timex Computer Store Displays](../threads/t/timex-computer-store-displays-1000196.md) | [1 💬](https://archive.org/details/ts2068messages) | 2003-03-09 | Jack |
 | Question for Carl Miles | [1 💬](https://ts2068.groups.io/g/main/message/8283) | 2025-07-03 | RichJ |
 | [looking for game](../threads/t/looking-for-game-1000012.md) | [1 💬](https://archive.org/details/ts2068messages) | 2002-01-03 | Luke Perry |

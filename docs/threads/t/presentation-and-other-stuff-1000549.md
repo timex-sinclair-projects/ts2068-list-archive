@@ -367,8 +367,3 @@ http://groups.yahoo.com/group/ts2068/
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [User group meetings & events](../../topics/meetings.md)
-
-
-## Indexed under
-
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [User group meetings & events](../../topics/meetings.md)

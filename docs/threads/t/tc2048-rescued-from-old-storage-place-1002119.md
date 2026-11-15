@@ -82,8 +82,3 @@ Not sure yet. I plan to ask for help fixing and creating overlays for the 48K Sp
 ## Indexed under
 
 [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Repair & restoration](../../topics/repair.md)
-
-
-## Indexed under
-
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Repair & restoration](../../topics/repair.md)

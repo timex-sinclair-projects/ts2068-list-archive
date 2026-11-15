@@ -114,6 +114,7 @@ Several threads in this cluster only drifted into disk talk: Yahoo file-upload n
 | [Timex 2068 Peripherals](../threads/t/timex-2068-peripherals-1002068.md) [↳](../threads/t/timex-2068-peripherals-1002068.md) | [4 💬](https://archive.org/details/ts2068messages) | 2009-01-08 | Mauricio Impallari |
 | [John Oliger information‏](../threads/t/john-oliger-information-1001613.md) | [4 💬](https://archive.org/details/ts2068messages) | 2008-03-28 | Adam Trionfo |
 | [TS 2068, Larken disks and 1351 mouse](../threads/t/ts-2068-larken-disks-and-1351-mouse-7801.md) 📎 | [4 💬](https://ts2068.groups.io/g/main/message/7801) | 2025-02-22 | David Anderson |
+| [***SPAM*** [ts2068] AMDEK Amdisk III](../threads/t/spam-ts2068-amdek-amdisk-iii-1001263.md) | [3 💬](https://archive.org/details/ts2068messages) | 2007-04-15 | Neil |
 | [2068 7 Game Cartridge](../threads/t/2068-7-game-cartridge-3527.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/3527) | 2023-05-16 | Willie Jones |
 | [Connector cable for LARKEN drives](../threads/t/connector-cable-for-larken-drives-1000964.md) | [3 💬](https://archive.org/details/ts2068messages) | 2006-06-25 | hatulzabad |
 | [A&J Microwaffer Cartridges](../threads/t/a-j-microwaffer-cartridges-7132.md) 📎 | [3 💬](https://ts2068.groups.io/g/main/message/7132) | 2024-10-04 | Thomas Hynes |
@@ -126,7 +127,6 @@ Several threads in this cluster only drifted into disk talk: Yahoo file-upload n
 | [John Oliger disks](../threads/t/john-oliger-disks-1002183.md) | [3 💬](https://archive.org/details/ts2068messages) | 2009-04-06 | zxbruno |
 | [Is this worth bidding on? Timex FDD3000, no Timex Interface module included...](../threads/t/is-this-worth-bidding-on-timex-fdd3000-no-timex-interface-mo-832.md) | [3 💬](https://ts2068.groups.io/g/main/message/832) | 2022-02-21 | Scott Hardin |
 | [Seeking Quad Density 5 1/4” and 3.5” drives](../threads/t/seeking-quad-density-5-1-4-and-3-5-drives-4020.md) | [3 💬](https://ts2068.groups.io/g/main/message/4020) | 2023-07-17 | joe.vandezande |
-| [***SPAM*** [ts2068] AMDEK Amdisk III](../threads/t/spam-ts2068-amdek-amdisk-iii-1001263.md) | [3 💬](https://archive.org/details/ts2068messages) | 2007-04-15 | Neil |
 | [Memory Upgrade and Disk or mass storage for 2068?](../threads/t/memory-upgrade-and-disk-or-mass-storage-for-2068-1001216.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-01-25 | John Von Draugr |
 | [TS1510 cartridges.](../threads/t/ts1510-cartridges-7131.md) | [2 💬](https://ts2068.groups.io/g/main/message/7131) | 2024-10-26 | RichJ |
 | [OS64?](../threads/t/os64-1001121.md) | [2 💬](https://archive.org/details/ts2068messages) | 2006-11-27 | William McBrine |
@@ -148,8 +148,8 @@ Several threads in this cluster only drifted into disk talk: Yahoo file-upload n
 | [Timex Abandons TS2000 Disk Drive; was: New Timex documents uploaded](../threads/t/timex-abandons-ts2000-disk-drive-was-new-timex-documents-upl-5011.md) | [2 💬](https://ts2068.groups.io/g/main/message/5011) | 2023-11-27 | Adam Trionfo |
 | [Disk Drive Speed; was: RE: One big mistake timex made...](../threads/t/disk-drive-speed-was-re-one-big-mistake-timex-made-1001518.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-01-08 | Adam Trionfo |
 | [JLO Hard drive interface (Oliger Disk Interface)](../threads/t/jlo-hard-drive-interface-oliger-disk-interface-308.md) | [2 💬](https://ts2068.groups.io/g/main/message/308) | 2021-08-16 | Willie Jones |
-| [Timex FDD3 documentation](../threads/t/timex-fdd3-documentation-1001297.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-06-14 | Jarek Adamski |
 | [OS64?](../threads/t/os64-1001120.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-11-27 | Al Hartman |
+| [Timex FDD3 documentation](../threads/t/timex-fdd3-documentation-1001297.md) | [1 💬](https://archive.org/details/ts2068messages) | 2007-06-14 | Jarek Adamski |
 | JLO disk system review addendum | [1 💬](https://ts2068.groups.io/g/main/message/7243) | 2024-10-24 | RichJ |
 | [ZX1541 - new schematics and description, etc...](../threads/t/zx1541-new-schematics-and-description-etc-1000937.md) | [1 💬](https://archive.org/details/ts2068messages) | 2006-03-24 | Jarek Adamski |
 | [Larken Ram-Disk](../threads/t/larken-ram-disk-1003870.md) | [1 💬](https://archive.org/details/ts2068messages) | 2016-05-21 | rjburt56 |

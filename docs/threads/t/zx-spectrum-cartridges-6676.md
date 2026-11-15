@@ -19,8 +19,3 @@
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md)

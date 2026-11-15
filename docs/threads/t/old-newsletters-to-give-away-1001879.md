@@ -1370,8 +1370,3 @@ n Wed, August 13, 2008 3:26 am, David Solly wrote:
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Newsletters & documentation](../../topics/newsletters.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Hardware projects & new boards](../../topics/hardware-projects.md) · [Newsletters & documentation](../../topics/newsletters.md)

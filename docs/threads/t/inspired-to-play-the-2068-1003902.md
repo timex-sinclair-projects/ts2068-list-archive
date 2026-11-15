@@ -769,8 +769,3 @@ Adam>>It is a hardware issue, my guess is that the designers at Timex don't had 
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Games](../../topics/games.md)
-
-
-## Indexed under
-
-[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Games](../../topics/games.md)

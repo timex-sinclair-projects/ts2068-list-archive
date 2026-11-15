@@ -59,8 +59,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Printers & plotters](../../topics/printers.md) ([↳ #3721](https://ts2068.groups.io/g/main/message/3721))
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Printers & plotters](../../topics/printers.md) ([↳ #3721](https://ts2068.groups.io/g/main/message/3721))

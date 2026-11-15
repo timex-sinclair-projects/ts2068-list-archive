@@ -46,8 +46,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #979](https://ts2068.groups.io/g/main/message/979)) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
-
-
-## Indexed under
-
-[Tape, cassette & loading](../../topics/tape-loading.md) ([↳ #979](https://ts2068.groups.io/g/main/message/979)) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

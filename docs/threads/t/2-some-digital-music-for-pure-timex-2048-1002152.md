@@ -70,8 +70,3 @@ The list shows the clock frequency used by the AY chip on each computer and inte
 ## Indexed under
 
 [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)
-
-
-## Indexed under
-
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

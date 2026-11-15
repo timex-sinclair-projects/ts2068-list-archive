@@ -16,8 +16,3 @@
 ## Indexed under
 
 [RAM expansion & RAMdisk](../../topics/ram.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
-
-
-## Indexed under
-
-[RAM expansion & RAMdisk](../../topics/ram.md) · [Pico / modern interfaces (UnoDos, etc.)](../../topics/modern-interfaces.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

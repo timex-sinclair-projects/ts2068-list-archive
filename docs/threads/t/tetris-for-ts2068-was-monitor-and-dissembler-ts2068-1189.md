@@ -95,8 +95,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) ([↳ #1252](https://ts2068.groups.io/g/main/message/1252)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) ([↳ #2915](https://ts2068.groups.io/g/main/message/2915))
-
-
-## Indexed under
-
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md) ([↳ #1252](https://ts2068.groups.io/g/main/message/1252)) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) ([↳ #2915](https://ts2068.groups.io/g/main/message/2915))

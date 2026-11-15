@@ -324,8 +324,3 @@ www.zebrasystems.com
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [Books & manuals](../../topics/books.md)

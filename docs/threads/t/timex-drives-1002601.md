@@ -415,8 +415,3 @@ http://8bit.computer.lublin.pl/files/gallery/unipolbrit_fdd3/20090915IMG_0780.JP
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
-
-
-## Indexed under
-
-[TS2068 / TC2068](../../topics/ts2068.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

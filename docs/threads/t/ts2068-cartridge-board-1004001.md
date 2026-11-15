@@ -29,8 +29,3 @@ https://www.ebay.com/itm/273335638564 https://www.ebay.com/itm/273335638564
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)
-
-
-## Indexed under
-
-[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Hardware projects & new boards](../../topics/hardware-projects.md)

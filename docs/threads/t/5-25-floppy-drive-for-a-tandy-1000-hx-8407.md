@@ -18,8 +18,3 @@
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Other retro computers](../../topics/other-retro.md)
-
-
-## Indexed under
-
-[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Other retro computers](../../topics/other-retro.md)

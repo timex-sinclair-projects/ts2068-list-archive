@@ -175,6 +175,7 @@ Several questions remain open. The group discussed setting up an American Timex 
 | [Scanning Timex Books‏](../threads/t/scanning-timex-books-1001749.md) | [2 💬](https://archive.org/details/ts2068messages) | 2008-03-07 | Adam Trionfo |
 | [I found this old TS2068 tape...](../threads/t/i-found-this-old-ts2068-tape-1001335.md) | [2 💬](https://archive.org/details/ts2068messages) | 2007-08-07 | zxbruno |
 | [New books uploaded to archive.org](../threads/t/new-books-uploaded-to-archive-org-3641.md) | [2 💬](https://ts2068.groups.io/g/main/message/3641) | 2023-05-27 | David Anderson |
+| [Data Expansion Forth Worth Newsletter, vol. 3, no. 9 (Audio Comments)](../threads/t/data-expansion-forth-worth-newsletter-vol-3-no-9-audio-comme-3653.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3653) | 2023-05-27 | Adam Trionfo |
 | QZX Magazine | [1 💬](https://ts2068.groups.io/g/main/message/3604) | 2023-05-22 | Paul Anderson |
 | [Byte Power Tape Magazine (Fall 1987)](../threads/t/byte-power-tape-magazine-fall-1987-3440.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3440) | 2023-05-08 | Adam Trionfo |
 | convert p /tzx file to wav zx81 | [1 💬](https://ts2068.groups.io/g/main/message/3272) | 2023-04-23 | larry lorenson |
@@ -194,7 +195,6 @@ Several questions remain open. The group discussed setting up an American Timex 
 | [Eleven T/S 2068 Book Covers (Front and Back) Scanned and Uploaded](../threads/t/eleven-t-s-2068-book-covers-front-and-back-scanned-and-uploa-1001697.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-02-23 | Adam Trionfo |
 | ["Tantalizing Games" Book Cover Scans Uploaded](../threads/t/tantalizing-games-book-cover-scans-uploaded-1001696.md) | [1 💬](https://archive.org/details/ts2068messages) | 2008-02-22 | Adam Trionfo |
 | Andertone email list | [1 💬](https://ts2068.groups.io/g/main/message/3730) | 2023-06-06 | David Anderson |
-| [Data Expansion Forth Worth Newsletter, vol. 3, no. 9 (Audio Comments)](../threads/t/data-expansion-forth-worth-newsletter-vol-3-no-9-audio-comme-3653.md) 📎 | [1 💬](https://ts2068.groups.io/g/main/message/3653) | 2023-05-27 | Adam Trionfo |
 | [From a parallel universe](../threads/t/from-a-parallel-universe-2054.md) | [6 💬](https://ts2068.groups.io/g/main/message/2054) | 2022-10-02 | David Anderson |
 | [New files uploaded](../threads/t/new-files-uploaded-1002245.md) | [5 💬](https://archive.org/details/ts2068messages) | 2009-04-20 | hernyman2001 |
 | [www.timexsinclair.org: Time for a site upgrade?](../threads/t/www-timexsinclair-org-time-for-a-site-upgrade-1001336.md) | [3 💬](https://archive.org/details/ts2068messages) | 2007-08-07 | Louis Florit |

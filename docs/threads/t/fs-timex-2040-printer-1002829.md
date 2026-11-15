@@ -26,8 +26,3 @@ Al
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md) · [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[Printers & plotters](../../topics/printers.md) · [For sale, wanted & collections](../../topics/marketplace.md)

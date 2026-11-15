@@ -27,8 +27,3 @@
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) · [Utilities & applications](../../topics/utilities.md)
-
-
-## Indexed under
-
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [Utilities & applications](../../topics/utilities.md)

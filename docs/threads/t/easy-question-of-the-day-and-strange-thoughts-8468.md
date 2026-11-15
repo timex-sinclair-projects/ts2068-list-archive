@@ -35,8 +35,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) ([↳ #8480](https://ts2068.groups.io/g/main/message/8480))
-
-
-## Indexed under
-
-[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Repair & restoration](../../topics/repair.md) ([↳ #8480](https://ts2068.groups.io/g/main/message/8480))

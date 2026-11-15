@@ -21,8 +21,3 @@ MB
 ## Indexed under
 
 [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
-
-
-## Indexed under
-
-[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

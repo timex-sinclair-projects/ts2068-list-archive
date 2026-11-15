@@ -23,8 +23,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[ZX Spectrum](../../topics/zx-spectrum.md) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Books & manuals](../../topics/books.md)

@@ -41,8 +41,3 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) · [Books & manuals](../../topics/books.md)
-
-
-## Indexed under
-
-[Hardware projects & new boards](../../topics/hardware-projects.md) · [Books & manuals](../../topics/books.md)

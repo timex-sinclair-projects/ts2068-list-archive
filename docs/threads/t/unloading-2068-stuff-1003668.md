@@ -171,8 +171,3 @@ El 17/07/15 a las 09:53, [email] [ts2068] escibió:
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
-
-
-## Indexed under
-
-[For sale, wanted & collections](../../topics/marketplace.md)
