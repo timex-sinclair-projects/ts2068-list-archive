@@ -42,3 +42,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) ([↳ #5091](https://ts2068.groups.io/g/main/message/5091)) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #5091](https://ts2068.groups.io/g/main/message/5091)) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) ([↳ #5091](https://ts2068.groups.io/g/main/message/5091)) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) ([↳ #5091](https://ts2068.groups.io/g/main/message/5091)) · [User group meetings & events](../../topics/meetings.md) · [For sale, wanted & collections](../../topics/marketplace.md)

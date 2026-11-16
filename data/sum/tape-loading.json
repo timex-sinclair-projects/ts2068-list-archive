@@ -1,55 +1,41 @@
 {
-  "summary_md": "Getting a TS2068 to load from tape, or from a phone or PC standing in for a tape deck, is the most common newcomer question, and the group's answers have settled down. The 2068's EAR input is \"a bit deaf\": Ariel Ranieri advises putting a powered speaker between the audio source and the EAR jack. Jon recommends starting a tape at about 3/4 volume and adjusting in roughly 5% steps, using the border stripes as a level meter (aim for equal white and black bands during data). A mono cable helps, and Greg Skuza explained that plugging a mono plug into a stereo output can starve the signal. Ryan Gray and Carl Miles decoded what the border colours mean: hiss shows no stripes, any sound gives red/cyan stripes, and the leader tone gives thin bars. For decks, Carl recommends a shoebox recorder with a TONE control. The Radio Shack Realistic Minisette-9 and GE 3-5361 are close relatives of the TS2020, and Richard Burt's Simpson-Sears 20543 is another lookalike, though Richard now uses a MAXduino. Normal-position (Type I) tapes such as TDK D are the right blanks. Newcomer threads from 2023–24 (Adventures in .tap and .tzx, New proud TS2068 owner, Found a Timex Sinclair 2068) all follow this pattern, and many of those owners ended up on the TS-Pico, which loads TAPs from an SD card's /TAP folder.\n\nThe other half of the topic is converting tapes into archive files. In the Yahoo era, zxbruno gathered WAV/MP3 captures from members for conversion to TZX, as with the 2009 hunt for the TS1000 Smart Terminal side of the TS2050 cassette. Fred noted that ZX81/TS1000 programs go to .P files rather than TZX, and Oscar Koepke suggested mono, high-bitrate MP3 captures. In the groups.io era the toolchain grew: MakeTZX 2.33 and WinTZX (CATS library tapes 8 and 9), tzxtools tzxwav/tzxmerge, leiradel's tape2wav for TZX files with embedded audio, and FUSE's adaptive loader as the last resort. Ryan's working method in The Crown thread was to massage the audio in Audacity until FUSE loads it, then re-save using a header-reading utility. For ZX81/TS1000 tapes, Martin Vindahl's zx81-dat-tape-reader (which detects the 3.2 kHz frequency rather than amplitude) eventually let Joe VandeZande archive a pile of tapes. ZX81 Tape Converter, EightyOne's WAV loader and tape2wav fill the remaining gaps. In 2026, John Stroebel showed how EightyOne can record a TS2068 SAVE to WAV or play audio straight into a real machine.\n\nLong-running archiving projects include Ryan's 1980s T/S 2068 Library Tape and the Fort Worth TSUG material (2022–26, with Michael Hart posting FW-TSUG-II WAVs), Dan Tandberg's Metagraphics, and David Anderson's Zebra batch (Tech-Draw, Sprites 2068, QED). Jack Boatwright's fire-salvaged boxes in 2024 also produced many unarchived tapes. Several threads only drifted in: a TS1500 LOAD \"\" fault that turned out to be 2000-series audio being fed to a 1000-series machine, ZX81 SAVE levels too low (Larry Lorenson's transistor-buffer fix), the divMMC thread, the VCF Midwest 2025 photo thread, and a Hot-Z breakpoint sidebar inside the TS-Pico tape thread.",
+  "slug": "tape-loading",
+  "summary_md": "The group's tape-loading discussions split into two related practices: getting programs from physical cassettes to load on real hardware, and building a digitization pipeline to convert degraded tapes into the TAP/TZX formats used by emulators and modern SD-card interfaces.\n\nFor loading from real tapes, audio level calibration emerged as the central variable. Jon's advice in thread 715 became the community's condensed loading FAQ: start at three-quarters volume, adjust by watching border colours during data blocks (equal white and black stripes in the border indicate the right level), and use a mono cable to avoid amplitude loss caused by stereo output jacks. Thread 1173 confirmed the same principles apply when loading via a smartphone running PlayZX, and thread 1386 explained the electrical reason — a mono plug inserted into a stereo jack grounds one channel, which some amplifiers detect and use to attenuate output.\n\nThe WAV-to-TZX archiving pipeline was refined across threads 85, 1183, 945, 1082, and 1067. The standard workflow was: record raw WAV at high resolution, attempt decoding with tzxtools `tzxwav`, then fall back to opening the WAV in FUSE (which tolerates marginal signals better than command-line tools) and using its \"Save As\" to extract a clean TAP. For badly degraded recordings, Ryan Gray described opening each block individually in FUSE while running a parallel FUSE instance with a header-reader program to capture load addresses and lengths. Audacity was used for manual waveform repair when signal edges were too soft for automatic detection. When tzxtools `tzxplay` could not regenerate audio from a TZX file, the separate tool `tape2wav` was found to handle those cases. For ZX81/TS1000 tapes the mvindahl `zx81-dat-tape-reader` was identified, since ZX81 format uses frequency detection rather than amplitude thresholding.\n\nHardware choices proved decisive. The Timex TS2020 recorder and its look-alike relatives — Radio Shack Minisette-9, GE Silver Signature 3-5361 — were the preferred decks. Thread 1082 demonstrated directly that switching from a cheap Walmart recorder to the TS2020 resolved a tape that had defeated all frequency-shifting and amplitude tweaks in Audacity. Thread 666 (originally about Jack Boatwright's donated Eric Johnson material) drifted into tape-loading once members began testing recovered files on real hardware. Threads 847 and 208 arrived from the Pico/modern-interface angle but produced tape-loading findings: some .tap files built from old tapes contain custom loader code that the Pico's standard block reader cannot handle, requiring deeper recovery or conversion before the files are truly portable.",
   "key_threads": [
     {
-      "num": 696,
-      "title": "New proud TS2068 owner (and unable to load a program)",
-      "why": "The clearest how-to on volume levels and reading border stripes when loading from tape."
-    },
-    {
-      "num": 1154,
-      "title": "Adventures in .tap and .tzx",
-      "why": "Loading TAP/TZX from a phone, which settled that the 2068 is 'a bit deaf' and needs a powered speaker."
-    },
-    {
-      "num": 1403,
-      "title": "Blank Tape Recommendations?; was: Graphics One Liner - Archiving Interest?",
-      "why": "Advice on cassette types, shoebox decks with TONE controls, and the Minisette-9."
-    },
-    {
-      "num": 778,
-      "title": "Help me fix a file in The Crown?",
-      "why": "A worked example of rescuing a stubborn tape with FUSE, header utilities and tzxtools, and of concatenating TAPs."
-    },
-    {
-      "num": 65,
+      "num": 2347,
       "title": "T/S 2068 Library Tape Archiving Process",
-      "why": "A four-year effort to recover 1980s library and FW-TSUG tapes from raw WAVs."
+      "why": "Anchor thread for end-to-end WAV recording, TZX conversion, and community recovery of an original TS club library tape over 64 messages."
     },
     {
-      "num": 607,
-      "title": "zx81 tape recovery",
-      "why": "Introduces the frequency-based zx81-dat-tape-reader and how members got it running."
+      "num": 5477,
+      "title": "Help me fix a file in The Crown?",
+      "why": "Ryan's description of the FUSE+Audacity per-block recovery pipeline; best account of how experts handle a stubborn tape with custom loaders."
     },
     {
-      "num": 1164,
+      "num": 2668,
+      "title": "Adventures in .tap and .tzx",
+      "why": "Canonical troubleshooting thread for loading via phone/PlayZX: stereo/mono cable issue, volume calibration, and signal feedback technique."
+    },
+    {
+      "num": 6329,
+      "title": "New proud TS2068 owner (and unable to load a program)",
+      "why": "Jon's border-colour calibration advice; the clearest distillation of practical loading technique for newcomers."
+    },
+    {
+      "num": 2636,
       "title": "A couple tapes for you to play around with",
-      "why": "CATS library tapes 8 and 9 converted with MakeTZX/WinTZX and loaded on real hardware."
+      "why": "David's MAKETZX/WinTZX workflow for CATS library tapes, confirming the round-trip from raw WAV to load on real hardware."
     },
     {
-      "num": 706,
+      "num": 3352,
+      "title": "Help with a wav file?",
+      "why": "Demonstrates tape-deck quality as a decisive factor; resolution came only by switching to the TS2020 recorder after Audacity pitch-shifting failed."
+    },
+    {
+      "num": 6247,
       "title": "Timex/Sinclair 2020 Cassette Recorder clones",
-      "why": "Lists the decks that are relatives of the TS2020 (Minisette-9, GE 3-5361, Sears 20543) and MAXduino as a replacement."
-    },
-    {
-      "num": 1048,
-      "title": "A plethora of programs",
-      "why": "The tape2wav → tzxwav round-trip for TZX files with embedded audio, and the Zebra tape batch."
-    },
-    {
-      "num": 24,
-      "title": "Emulators",
-      "why": "Saving from emulators to WAV and feeding EightyOne audio directly into a real machine."
+      "why": "Community inventory of recommended cassette decks — TS2020, Minisette-9, GE Silver Signature — and their modern equivalents."
     }
   ]
 }

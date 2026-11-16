@@ -344,3 +344,8 @@ Thanks, everyone, for all of the help.  For anyone else having this problem here
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [Tape & library archiving (TAP/TZX)](../../topics/archiving.md)

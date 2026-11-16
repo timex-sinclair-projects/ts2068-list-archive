@@ -62,3 +62,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Other retro computers](../../topics/other-retro.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Other retro computers](../../topics/other-retro.md)

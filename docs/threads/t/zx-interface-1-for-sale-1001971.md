@@ -224,3 +224,8 @@ Keith Watson (someone who also used the IF1 with his TS2068).
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)

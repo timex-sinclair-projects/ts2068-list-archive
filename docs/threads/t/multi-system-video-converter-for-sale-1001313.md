@@ -38,3 +38,8 @@ I ship worldwide.
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [For sale, wanted & collections](../../topics/marketplace.md)

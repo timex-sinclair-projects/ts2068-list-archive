@@ -40,3 +40,8 @@ Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp.
 ## Indexed under
 
 [BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)
+
+
+## Indexed under
+
+[BASIC programming](../../topics/basic.md) · [Newsletters & documentation](../../topics/newsletters.md)

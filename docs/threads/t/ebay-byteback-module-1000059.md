@@ -33,3 +33,8 @@ L
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [For sale, wanted & collections](../../topics/marketplace.md)

@@ -1081,3 +1081,8 @@ David
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Games](../../topics/games.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [Games](../../topics/games.md)

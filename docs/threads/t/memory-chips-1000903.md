@@ -205,3 +205,8 @@ Senen.
 ## Indexed under
 
 [RAM expansion & RAMdisk](../../topics/ram.md) · [Repair & restoration](../../topics/repair.md)
+
+
+## Indexed under
+
+[RAM expansion & RAMdisk](../../topics/ram.md) · [Repair & restoration](../../topics/repair.md)

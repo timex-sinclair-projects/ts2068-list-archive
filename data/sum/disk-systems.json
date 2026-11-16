@@ -1,60 +1,46 @@
 {
-  "summary_md": "The list has spent two decades mapping the crowded T/S 2068 disk landscape: Larken, AERCO, John Oliger (JLO), Ramex, and the Timex Portugal FDD3000 family (sold in the US as the Zebra disk system and cloned in Poland as the Unipolbrit FDD/FDD6000). Yahoo-era threads settled the basics. Jack Boatwright listed the four Larken DOS cartridges (L3 for Larken, R3 for Ramex, O3 for Oliger, A3 for AERCO). Al Hartman and zniedzwiedz traced the Timex lineage from the silver three-box system (drive, controller, power supply) to the single-case FDD3000 with a 64K controller, and Don Dindang pointed out that a 2010 eBay \"Larken\" listing was really an AERCO system (Luis Alberto D'Ardis won it). Luke Perry gave away 60+ 5.25\" JLO disks in 2008, which prompted zxbruno to explain imaging FDD3000 disks with cpdread and John Elliot's Timex2Pl3 converter for +3 format. In 2011-12 Neil (pxx1_2000_32724) and Rod H populated a bare Larken 256K RAMdisk board from Eric Johnson's leftover stock. Eduardo Fuentes started redrawing the JLO printer, cartridge and bus-expander PCBs in EagleCAD, but held off publishing until John Oliger could be reached for permission.\n\nThe groups.io era moved from identifying hardware to preserving it. Neil C. got both a Larken and an Oliger system running after replacing a 1770 controller chip, with help from Richard Burt, Paulo Leite and Willie Jones. Claudius and Carl Miles identified the Timex \"TI\" interface variants (black/black for TC2048, black/silver for TC2068, silver for TS2068) and noted that every TS2068 TI ROM dump in circulation is corrupt. In late 2022 David Anderson imaged Joe Vandezande's Zebra 3\" disks with CPCDiskXP and a Greaseweazle and posted them to archive.org; Johnny Red (Joao Encarnado) suggested the TOMATO tool and converted a Q-Bert clone that then ran on real hardware. In 2023 David worked out the JLO DOS directory format, with Eduardo identifying the side-flag quirk and the Oliger Disk Manager. David also confirmed that no Larken emulation exists (only FUSE emulates the FDD3000) and posted the Larken manuals on archive.org. In the CP/M thread, David, Gustavo Pane and Johnny Red explained that FDD3000 CP/M runs on the drive unit itself, which is a full Z80 computer with two RS-232 ports, while the paged ROM lives in the small TI interface.\n\nThe newest arc is reproduction hardware. Willie Jones cloned the JLO A/B disk boards, expansion bus and an improved printer board. RichJ reviewed a complete Willie-built JLO system favorably in 2024, though Goteks still would not work with it. ChazzMan began a PCB re-layout of the Larken RAMdisk. Carl Miles's 2025 \"Interface Zero\" board puts an Interface 1 clone and a Spectrum ROM switcher on the 2068 to bring up Microdrives; Jeff Burrell warned that IF1 system variables conflict with TS2068 ones.\n\nSeveral threads in this cluster only drifted into disk talk: Yahoo file-upload notices (which included a Larken Disk Menu article), the Zeus/monitor/Tetris thread (which ended on Interface 1bis), the 2008 \"average age\" and \"one big mistake Timex made\" threads (DivIDE and CP/M asides), the 2007 Spectrum-128-vs-2068 newcomer questions (which turned up John Oliger's old mailing address), and Lon Hildreth's TS2060/TS2070 Microdrive documents.",
+  "slug": "disk-systems",
+  "summary_md": "The TS2068 supported four distinct third-party floppy interfaces: Larken (US), John Oliger/JLO (US), AERCO (US), and the Timex Portugal FDD/FDD3000 sold in the US by Zebra Systems. All four used the WD1770 controller chip. Larken DOS came on a cartridge in separate variants — L3 (Larken), R3 (Ramex), O3 (Oliger), A3 (AERCO), and the later L3F — which made the DOS effectively interchangeable across hardware. The FDD3000 stood apart: it integrated 64K RAM, two RS232 UARTs, and a full TOS (Timex Operating System) that exposed drives, RS232 channels, and CP/M as file streams, all paged in via a small interface cartridge rather than the drive unit itself.\n\nModern group activity has concentrated on hardware revival and archiving. Willie Jones cloned and improved the JLO boards and continues to sell them to members. Eduardo Fuentes did the foundational JLO reverse-engineering a decade earlier. David Anderson archived Bob Swoger's Larken-formatted 5.25\" disks with a Greaseweazle, while the Zebra FDD 3\" disk images (imaged by Joe Vandezande with CPCDiskXP and Greaseweazle) became a sustained extraction project, with Gustavo Pane cataloguing titles and multiple members writing tools to unpack files. Neil Cohen and ChazzMan tackled Larken RamDisk hardware reconstruction from incomplete schematics. Tim Horner completed Larken LKDOS support in zmakebas-plus after Don Dindang supplied L3 and L3F ROM binaries, noting a known A8/A9 address-line swap in the published Larken cartridge schematic.\n\nReverse-engineering disk directory formats has been a recurring technical thread. David Anderson worked through the Oliger DOS cylinder/offset encoding with community help, and there has been ongoing cross-referencing between Larken DOS disassembly published in Sinc-Link newsletters and actual ROM dumps. The group consistently notes there is no disk system emulation for the 2068 in FUSE except partial FDD3000 support, which motivates the ongoing physical hardware revival. Two threads drifted into this topic from elsewhere: thread 230 (Carl Miles building an Interface Zero / ZX Interface 1 clone to get Microdrives working natively on the TS2068) and thread 1136 (a Tetris/assembler thread that ended with ZX Microdrive emulation discussion).",
   "key_threads": [
     {
-      "num": 1666,
-      "title": "Larken Ramdisk",
-      "why": "Yahoo-era build of a bare Larken 256K RAMdisk board; includes Jack Boatwright's list of the L3/R3/O3/A3 Larken DOS cartridges."
+      "num": 2274,
+      "title": "Zebra FDD 3\" disk images",
+      "why": "Coordinated imaging of Joe Vandezande's Zebra FDD collection with Greaseweazle/CPCDiskXP, with extraction tools, program cataloguing, and community testing on real hardware."
     },
     {
-      "num": 1802,
-      "title": "Timex Drives",
-      "why": "Lays out the Timex Portugal / Zebra / FDD3000 / Unipolbrit lineage and what a 2068 needs to use the drives."
+      "num": 576,
+      "title": "Larken 256K RamDisk",
+      "why": "Deep hardware thread: reverse-engineering the RamDisk schematic from incomplete docs, rebuilding boards, and community debugging of the edge-connector decode logic."
     },
     {
-      "num": 1876,
-      "title": "Oliger Public Domain disks",
-      "why": "Luke Perry's JLO disk giveaway and zxbruno's cpdread + Timex2Pl3 method for preserving FDD3000 disks."
+      "num": 3672,
+      "title": "Using Larken Disks on the T/S 2068",
+      "why": "Practical getting-started thread covering Larken DOS cartridge variants, manual sources, and printer-interface commands, grounded in Willie Jones' hands-on demo."
     },
     {
-      "num": 1665,
-      "title": "JLO Disk System",
-      "why": "Eduardo Fuentes's EagleCAD redraw of the JLO boards, held back until John Oliger could give permission."
+      "num": 3676,
+      "title": "Timex Disk Systems Overview?",
+      "why": "Comparative overview of all TS2068 disk systems; confirms no FUSE emulation except FDD3000 and points to David Anderson's reference pages."
     },
     {
-      "num": 1459,
-      "title": "Larken System Software",
-      "why": "Neil C. and others bring Larken and Oliger systems back to life and look for the Larken system disk."
-    },
-    {
-      "num": 1200,
-      "title": "Zebra FDD 3” sk images",
-      "why": "Greaseweazle/CPCDiskXP imaging of Zebra FDD disks, posted to archive.org, plus extraction tools."
-    },
-    {
-      "num": 1218,
-      "title": "Mystery Interface- Unable to Identify",
-      "why": "Identifies the FDD3000 TI interface variants and finds that the TS2068 TI ROM dumps are corrupt."
-    },
-    {
-      "num": 911,
-      "title": "Math help, please :)",
-      "why": "Reverse-engineering the JLO DOS directory-entry format."
-    },
-    {
-      "num": 965,
-      "title": "CP/M source available for the T/S2068?!",
-      "why": "Explains that FDD3000 CP/M runs on the drive unit, which has its own Z80 and RS-232 ports."
-    },
-    {
-      "num": 565,
-      "title": "JLO Disk Boards & Printer Board",
-      "why": "Willie Jones's cloned JLO disk, expansion and improved printer boards."
-    },
-    {
-      "num": 512,
+      "num": 7242,
       "title": "My review of the Willie Jones 2068 JLO disk system clone",
-      "why": "A user's hands-on review of a complete reproduction JLO system."
+      "why": "First-hand user review of Willie's JLO clone boards, confirming real-world usability and sparking ongoing board orders from group members."
+    },
+    {
+      "num": 4111,
+      "title": "JLO Disk Boards & Printer Board",
+      "why": "Willie Jones announces successful JLO clone with improved layout; community discussion of expansion bus requirements and printer interface options."
+    },
+    {
+      "num": 9848,
+      "title": "Does anyone have the ROM for Larken LKDOS?",
+      "why": "Tim Horner recovers L3 and L3F ROM binaries to complete zmakebas-plus Larken support; also documents the A8/A9 swap in the published cartridge schematic."
+    },
+    {
+      "num": 4222,
+      "title": "Math help (Oliger DOS directory structure)",
+      "why": "David Anderson reverse-engineers the Oliger DOS cylinder/offset encoding with community assistance, a prerequisite for parsing Oliger disk images."
     }
   ]
 }

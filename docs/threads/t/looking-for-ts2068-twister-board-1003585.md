@@ -365,3 +365,8 @@ Thanks you all for the fast response about this!
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [For sale, wanted & collections](../../topics/marketplace.md)

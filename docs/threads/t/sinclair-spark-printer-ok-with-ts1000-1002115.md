@@ -335,3 +335,8 @@ On 24/03/2009, at 14:24, Francois Lanciault wrote:
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Printers & plotters](../../topics/printers.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Printers & plotters](../../topics/printers.md)

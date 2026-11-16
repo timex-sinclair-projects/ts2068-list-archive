@@ -241,3 +241,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5630](https://ts2068.groups.io/g/main/message/5630)) · [For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #4605](https://ts2068.groups.io/g/main/message/4605))
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Newsletters & documentation](../../topics/newsletters.md) ([↳ #5630](https://ts2068.groups.io/g/main/message/5630)) · [For sale, wanted & collections](../../topics/marketplace.md) · [Other retro computers](../../topics/other-retro.md) ([↳ #4605](https://ts2068.groups.io/g/main/message/4605))

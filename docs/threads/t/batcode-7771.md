@@ -42,3 +42,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #7776](https://ts2068.groups.io/g/main/message/7776)) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [User group meetings & events](../../topics/meetings.md)
+
+
+## Indexed under
+
+[Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #7776](https://ts2068.groups.io/g/main/message/7776)) · [Utilities & applications](../../topics/utilities.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [User group meetings & events](../../topics/meetings.md)

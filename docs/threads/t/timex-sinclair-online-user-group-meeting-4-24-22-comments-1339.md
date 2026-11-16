@@ -39,3 +39,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md) · [Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)
+
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Utilities & applications](../../topics/utilities.md) · [User group meetings & events](../../topics/meetings.md)

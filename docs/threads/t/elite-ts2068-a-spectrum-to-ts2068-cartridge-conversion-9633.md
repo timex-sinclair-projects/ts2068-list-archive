@@ -52,3 +52,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #9634](https://ts2068.groups.io/g/main/message/9634)) · [Other retro computers](../../topics/other-retro.md) ([↳ #9635](https://ts2068.groups.io/g/main/message/9635))
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) · [Games](../../topics/games.md) · [Utilities & applications](../../topics/utilities.md) ([↳ #9634](https://ts2068.groups.io/g/main/message/9634)) · [Other retro computers](../../topics/other-retro.md) ([↳ #9635](https://ts2068.groups.io/g/main/message/9635))

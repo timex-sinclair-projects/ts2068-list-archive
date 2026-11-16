@@ -42,3 +42,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #9175](https://ts2068.groups.io/g/main/message/9175)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [Cartridges, EPROM & dumping](../../topics/cartridges.md) ([↳ #9175](https://ts2068.groups.io/g/main/message/9175)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) · [Games](../../topics/games.md)

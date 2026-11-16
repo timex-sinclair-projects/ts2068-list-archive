@@ -1,65 +1,46 @@
 {
-"summary_md": "The group's main finding about the 2068's video is that its poor picture comes mostly from the power supply, not the video circuit. In 2008 Adam Trionfo asked for help with a blurry composite picture. In 2009 Vsevolod (vbtinfo) found switching pulses from the internal 5V switching supply on the +5V line, and saw that the SCLD (U3) was very sensitive to them. His fix was a separate 7805 regulator feeding the SCLD at the pad near pin 43, and he uploaded it to the files area as the 2068 video mod. A related 5V supply mod followed later. That work became the guide on David Anderson's site and his YouTube video. In 2022 Frederic Freakazoid worked through the guide on four machines and asked which 7812 to use, where the R-78E5 switching regulator goes, and whether 4.82V on the 5V rail was in spec. David pointed out along the way that the hiss in the 2068 audio comes from the op amp sitting on the same power-supply chip. Eduardo Fuentes showed Adam how to adjust the color pots (a small turn changes the colors a lot). He also explained that BRIGHT darkens black on Timex machines but not on Spectrums, which is why Manic Miner sprites look boxed.\n\nFor modern displays, most members use RGB. David sells an RGB adapter that feeds a Sega Genesis HDMI cable, and Adam found it crystal clear compared with composite, using Eduardo's colortest program to compare them. Carl Miles confirmed that the RGB path drops BRIGHT, because the TS2068 SCLD exposes only RGB and not the intensity signal. Claudius explained that the Portuguese TC2068 puts out RGBI, and that a PAL TS2068 needs a 14.112MHz crystal to run at 60Hz. Paulo Leite converted a black TC2068 to NTSC by moving two jumpers and changing the crystal. To keep BRIGHT, Eduardo considered sampling the SCLD or decoding the YUV signal, and Richard Atkinson explained how the Spectrum and TS2068 luminance (Y) signals differ. David built a YUV-to-RGB prototype board from Pera Putnik's schematic, which Carl finished in 2024. It preserves BRIGHT, but it means soldering inside the machine at the LM1889.\n\nSeveral replacement approaches came up. In 2021 Jeff Burrell proposed an FPGA board on the expansion bus that mirrors video RAM writes and outputs VGA. Members pointed him to ZX-VGA-JOY, ZX-HD, ULAplus and the RGB2HDMI Pi Zero. Adam later reported that the early FPGA video board shows only eight colors, but that OS-64 works great on it. The later PicoVideo board added audio out. In 2015 Luis Antoniosi built an S-video amplifier and was working on RGB through a GBS8200. In 2023 Álvaro Lopes at the Load ZX Museum recreated the TC2048/2068 SCLD in a CPLD as a drop-in replacement, which led David to ask whether analog video is still needed at all. On the TS1000, Adam's ZX8-CCB composite mod failed with very hot NAND gates, and John Mobley found his ZX80's RF on UHF channel 35 or so. Several threads ended up here by drifting from something else, among them Spectrum ROM swaps, Carl's ZX Spectrum repair (where Greg Skuza wondered about an NTSC crystal), a Christmas chiptune video and Charlie Day's ROM alpha with ULAPlus.",
-"key_threads": [
-{
-"num": 1841,
-"title": "Video Blurry; was: TS 2068 - Sound/Hissing Problem",
-"why": "Vsevolod's diagnosis that 5V switching noise reaches the SCLD, and the fix of giving U3 its own 7805, which most later video mods build on."
-},
-{
-"num": 1178,
-"title": "Regarding Improving Stock Video",
-"why": "A hands-on run through the published video and power mod, including regulator choice, pin 5 voltage, 5V rail tolerance, and why the audio hisses."
-},
-{
-"num": 661,
-"title": "My New 2068 Toys/RGB Monitor Adapter Works - Hooray!",
-"why": "The RGB adapter plus Genesis HDMI cable compared against composite with a color test program, and later notes on monitors."
-},
-{
-"num": 1513,
-"title": "A sad day...",
-"why": "Carl confirms the HDMI/RGB converter gives a rock-steady picture but loses BRIGHT colors."
-},
-{
-"num": 786,
-"title": "YUV to RGB conversion PCB from David...",
-"why": "A prototype that keeps BRIGHT by deriving RGB from the YUV signals, with notes on its source schematic and the soldering it requires."
-},
-{
-"num": 1539,
-"title": "Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)",
-"why": "Eduardo's options for adding BRIGHT to RGB, and Richard Atkinson's explanation of how the Spectrum and TS2068 Y signals differ."
-},
-{
-"num": 884,
-"title": "Interesting announcements from last night’s Load ZX Museum livestream",
-"why": "Álvaro Lopes' drop-in CPLD replacement for the SCLD, and Claudius on TC2068 RGBI versus TS2068 RGB."
-},
-{
-"num": 1355,
-"title": "Video Upgrade Board for TS2068",
-"why": "Jeff Burrell's FPGA VGA board proposal, with pointers to ZX-VGA-JOY, ZX-HD and ULAplus."
-},
-{
-"num": 1595,
-"title": "Inspired to Play the 2068",
-"why": "Adjusting the color pots, and why BRIGHT black differs between Timex and Spectrum machines."
-},
-{
-"num": 1859,
-"title": "NTSC Spectrum",
-"why": "The search for NTSC Spectrums, and how to convert a TC2068 to 60Hz with jumpers and a new crystal."
-},
-{
-"num": 1640,
-"title": "Twister w/ ROM",
-"why": "Luis Antoniosi's S-video amplifier and his RGB/GBS8200 experiments."
-},
-{
-"num": 1053,
-"title": "ABQ User Group \"Meeting\" - Sat. Feb. 25, 2023",
-"why": "Drifts into the failure of a ZX8-CCB composite mod in a TS1000."
-}
-]
+  "slug": "video-upgrades",
+  "summary_md": "The TS2068 community has long grappled with the machine's stock video output, which ranges from noisy RF to composite that blurs colors and loses sync, and a large portion of list discussion has been devoted to progressively cleaner upgrade paths. The most practical near-term fix — applying David Anderson's power-supply mod (replacing the 7812 and 7805 regulators) and then feeding the existing composite or SCLD RGB signals through a Sega Genesis–style HDMI adapter — became the community's default recommendation for newcomers, and first-hand comparisons posted by Adam Trionfo and others confirmed that the HDMI path produces image quality that looks \"like an emulator screen rather than real life.\"\n\nA persistent technical puzzle was the loss of the BRIGHT attribute bit when tapping the SCLD's RGBI output directly: standard RGB-to-HDMI boards see only three color bits and collapse the palette from sixteen colors to eight. Eduardo Fuentes and others explored recovering the BRIGHT signal from the YUV/composite path instead; David Anderson built a prototype YUV-to-RGB PCB (based on a Pera Putnik schematic also used in MSX mods) specifically to route the full color information, including BRIGHT, through to HDMI via the Sega adapter, though the board still required internal soldering to the LM1889. The TC2068 versus TS2068 distinction also matters here: the Portuguese TC2068 exposes all four RGBI lines on its edge connector and wires them to a PAL encoder, while the American TS2068 PAL SCLD does not output a component YUV signal and handles the BRIGHT intensity differently.\n\nOn the hardware-project side, Jeff Burrell proposed an FPGA-based expansion-bus board that would mirror video-RAM writes to its own FPGA memory and output clean VGA, with the bonus of running ULA+ extended palette support; the thread attracted references to ZX-VGA-JOY and ZX-HD as prior art. Separately, Alvaro Lopes of the Load ZX Museum reverse-engineered the SCLD chip and recreated it on a Xilinx CPLD as a drop-in replacement, which the group discussed as a foundation for fixing video-output differences between TC and TS variants. David Anderson's PicoVideo board (the successor FPGA design) became the most commonly referenced modern solution, adding a VGA connector and later audio-out via 3.5 mm; a thread that drifted in from a ZX Spectrum repair discussion noted that swapping the crystal to 14.3181 MHz could yield NTSC-compliant colors on a PAL ULA.\n\nTroubleshooting threads recur around the same handful of components: a failed UA78L12 regulator near the video modulator, the LM1889 composite encoder chip inside the modulator box, and upper-bank RAM faults (4416 chips at U12/U13/U17/U18) that can silently kill video while BEEP still works. The community settled on a layered diagnostic: check rails first, then RAM, then the LM1889.",
+  "key_threads": [
+    {
+      "num": 665,
+      "title": "My New 2068 Toys/RGB Monitor Adapter Works - Hooray!",
+      "why": "First-hand side-by-side comparison of RF, composite, and RGB-via-HDMI outputs; established the Sega Genesis adapter path as the community standard and documented the color accuracy advantage of the RGB route."
+    },
+    {
+      "num": 790,
+      "title": "YUV to RGB conversion PCB from David...",
+      "why": "Detailed discussion of the prototype YUV-to-RGB board that preserves the BRIGHT bit through HDMI conversion — the key technical distinction versus direct SCLD RGB taps."
+    },
+    {
+      "num": 1182,
+      "title": "Regarding Improving Stock Video",
+      "why": "Practical step-by-step community guide for the power-supply mod (7812/R-78E5 replacement) that also improves composite video quality; covers common pitfalls and voltage rail checks."
+    },
+    {
+      "num": 1359,
+      "title": "Video Upgrade Board for TS2068",
+      "why": "Jeff Burrell's proposal for an FPGA expansion-bus board mirroring video RAM to output VGA with ULA+ support; surfaced ZX-VGA-JOY and ZX-HD as reference projects."
+    },
+    {
+      "num": 1543,
+      "title": "Topics for Next Timex Sinclair Zoom Meeting (End-of-July?)",
+      "why": "Eduardo Fuentes lays out the engineering challenge of recovering the BRIGHT signal from the YUV path using a comparator, sparking the technical thread that led to the YUV-to-RGB prototype."
+    },
+    {
+      "num": 888,
+      "title": "Interesting announcements from last night's Load ZX Museum livestream",
+      "why": "Alvaro Lopes's CPLD drop-in replacement for the SCLD is announced; thread clarifies RGBI differences between TC2068 and TS2068 and discusses whether analog video remains necessary."
+    },
+    {
+      "num": 1674,
+      "title": "TS 2068 Video Problem",
+      "why": "Canonical diagnostic thread: maps failed-video symptoms to UA78L12, LM1889, and 4416 RAM chips, with piggyback-testing technique."
+    },
+    {
+      "num": 1402,
+      "title": "A glorious day!",
+      "why": "Side-by-side RF / composite / RGB-to-S-Video comparison photos posted by a returning user after Carl Miles's repair and RGB mod; thread drifted in from a repair topic."
+    }
+  ]
 }

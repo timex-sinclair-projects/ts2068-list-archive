@@ -44,3 +44,8 @@ is the TS line of puters similiar more to the Tandy CoCo or to the MSX?
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md)

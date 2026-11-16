@@ -49,3 +49,8 @@
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md) · [For sale, wanted & collections](../../topics/marketplace.md)

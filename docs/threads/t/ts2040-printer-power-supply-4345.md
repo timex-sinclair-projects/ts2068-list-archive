@@ -24,3 +24,8 @@
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)
+
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)

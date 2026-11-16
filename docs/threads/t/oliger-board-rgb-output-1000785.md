@@ -63,3 +63,8 @@ See http://8bit.yarek.pl and contact me.
 ## Indexed under
 
 [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+
+
+## Indexed under
+
+[Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

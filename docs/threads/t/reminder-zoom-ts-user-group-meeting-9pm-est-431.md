@@ -21,3 +21,8 @@
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [User group meetings & events](../../topics/meetings.md)
+
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [User group meetings & events](../../topics/meetings.md)

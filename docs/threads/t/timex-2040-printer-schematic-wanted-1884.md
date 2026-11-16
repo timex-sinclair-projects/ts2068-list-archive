@@ -33,3 +33,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)
+
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [Repair & restoration](../../topics/repair.md)

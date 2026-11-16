@@ -37,3 +37,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Joysticks & controllers](../../topics/joysticks.md) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)
+
+
+## Indexed under
+
+[Joysticks & controllers](../../topics/joysticks.md) · [BASIC programming](../../topics/basic.md) · [User group meetings & events](../../topics/meetings.md)

@@ -42,3 +42,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Hardware projects & new boards](../../topics/hardware-projects.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Hardware projects & new boards](../../topics/hardware-projects.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md) · [For sale, wanted & collections](../../topics/marketplace.md)

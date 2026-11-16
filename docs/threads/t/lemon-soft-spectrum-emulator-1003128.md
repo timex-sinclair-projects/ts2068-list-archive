@@ -314,3 +314,8 @@ Rene
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [Spectrum emulation & software](../../topics/spectrum-emulation.md)

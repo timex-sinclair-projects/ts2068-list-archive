@@ -1,55 +1,46 @@
 {
-  "summary_md": "TS1000, ZX81 and TS1500 threads are mostly about getting old machines running again. When Carlos Nunez's TS1000 went from static to a solid black screen with no K cursor, Patrick Leclerc suggested an RCA-to-F-type coax adapter instead of the original TV/Computer switch box and pointed to the VLA81 ULA replacement from vRetroDesign. Claudius warned that taking a ZX81 past 48K is impractical and that the Memotech 64K Mempack could damage the machine. Kevin Dorff, Tim H and others covered keyboard repair: replacement ZX81 membranes from RWAP Software and ZX Renew, a tactile drop-in keyboard, and a five-line BASIC memory test for internal 16K upgrades. John Mobley's ZX80 turned out to be a NTSC UHF unit that only needed the TV tuned near channel 35. Chapas's \"broken\" TS1500 was fine. The test files were Spectrum audio, and David Anderson pointed out that a 2000-series tape will almost never load on a 1000-series machine.\n\nCarl Miles did most of the hardware work. His TS1000-to-TS1500 conversion fits a 16K RAM upgrade, a composite mod, a switching regulator in place of the 7805, an original TS1500 ROM (so TS1510 cartridges auto-run) and a silver-and-gray paint job. He documented Argentine Czerweny machines: the CZ2000, built on an Issue 6A Spectrum board with a PAL-Nc crystal, and a cost-reduced CZ1500 with two 16Kx4 RAM chips. He built a Wilco2009 ZX80 clone alongside Paul Farrow's Chroma80, and measured capacitors in Mowgli's TS1500s. Ryan Gray and Joao Diogo Ramos sorted out where the machines were made: Sinclair units in Dundee, Scotland, and Timex Sinclair units in Portugal. Jimmy Ipock identified a Timex EPROM store demonstrator for the TS1000 and recorded it running a bar graph and a recipe scaler on real hardware.\n\nOn software, Adam Trionfo's Calliope Software work started with Dan Tandberg's Starblasters, typed in from SYNC on a real TS1000 and saved through EightyOne. Metagraphics followed: the ZX81 Tape Converter threw errors, and Ryan later traced the TZX to Martin Vindahl's zx81-dat-tape-reader, which Larry Lorenson had introduced and Joe VandeZande got running. John Stroebel described EightyOne's Wav Loader and Tape Manager for saving to and feeding real machines. The Yahoo-era threads are the 2007 question of which Sinclairs reached the US (a ZX81 before the TS1000, with the TS1000 board switchable between PAL and NTSC) and the 2009 Zebra thread, where Al Hartman offered TS1000 tape bundles. Several threads only drifted into this topic: the TS Pico tape thread (which became a Hi-Z breakpoint discussion for TS1000 code), Paul DeMelto's \"Hello!\" introduction, the Z80 cross-assembler thread, the 2068 recapping thread, \"The Timex 1000 isn't a 2068\", and Michael Hart's reel-to-reel project.",
+  "slug": "ts1000-zx81",
+  "summary_md": "The TS1000 and ZX81 sit at the heart of a persistent archiving and repair effort on the list. The group treats them as essentially the same machine — sharing keyboard membranes (available from RWAP Software and ZX Renew), the same ASTEC RF modulator found in Argentine clones (CZ1500/CZ2000), and Z80 assembly instructions compatible with the TS2068 up to ROM-call addresses — while also carefully tracking where the TS1500 diverges (SCLD chip, auto-run cartridge ROM, 16K internal RAM). Adam Trionfo's work typing in and saving SYNC magazine listings on a real TS1000 led directly to recovering Dan Tandberg's Calliope Software titles (Starblasters, Metagraphics, Mazeball) from a garage-sale box of tapes; the community developed a standard workflow around EightyOne, ZX81 Tape Converter, and the Node.js zx81-dat-tape-reader (frequency-based, not amplitude) to convert raw WAV recordings to .p and .tzx archives.\n\nHardware repair threads reveal a consistent failure profile: the ULA is the most common kill (the vretrodesign VLA81 drop-in is now the recommended replacement), keyboard membrane delamination is routine (ZX81-spec replacements fit directly), and internal RAM upgrades to 16K using a half-used 32K chip were a standard service performed by members for newcomers. Carl Miles ran a multi-month TS1000-to-TS1500 conversion project — repainting a donor case, installing original TS1500 ROM chips, and documenting how the missing SCLD means a RAM pack will disable internal memory as on the TS1000 — capturing hardware-genealogy detail that also fed the Argentine-clone identification thread.\n\nA notable copyright dispute coloured the early archive: Al Hartman of Zebra Systems objected to posting Zebra Graphics Designer for the TS1000, asserting copyright and offering to sell original tape-and-manual sets instead. The thread settled into an agreement that permission from co-author Stewart Newfeld was required, establishing a precedent the group has referenced when discussing other commercial TS1000 software. Separately, a Timex in-store advertising EPROM demo board surfaced in a member's collection and was identified against David Anderson's reference guide; the community then worked out how to load the ROM image in EightyOne for display.\n\nThread 411 (\"ZX81 / TS1000 Motherboard\") drifted into this topic from a TS2068 typeface discussion: participants began comparing UK ZX81 PCB issue markings, manufacture locations (Dundee vs. England stamp), and NTSC modulator differences, producing a useful identification reference for US-market boards. Thread 189 (\"My Alternate T/S 2068 Computer — Recapping?\") drifted here near the end when Carl Miles reported capacitor measurements on Mowgli's TS1500 units, extending the capacitor-health dataset to that model.",
   "key_threads": [
     {
-      "num": 727,
+      "num": 5664,
       "title": "TS1000 -> TS1500 Conversion Project",
-      "why": "Carl Miles's recipe for turning a TS1000 into a TS1500 work-alike: original TS1500 ROM, 16K internal RAM, composite mod, switching regulator and paint."
+      "why": "Carl Miles documents a full hardware conversion using original TS1500 ROMs, covering ROM pinout, ULA differences, case painting, and cartridge auto-run behaviour."
     },
     {
-      "num": 633,
-      "title": "Slightly off topic… TS1000 Help",
-      "why": "Diagnosing a black-screen TS1000: RF adapter advice, the VLA81 ULA replacement, and warnings about 64K RAM packs."
-    },
-    {
-      "num": 1272,
-      "title": "TS1000 keyboard repair options?",
-      "why": "Sources for replacement ZX81 membranes and tactile keyboards, plus an internal 16K RAM upgrade and memory test."
-    },
-    {
-      "num": 619,
-      "title": "Picked these up recently from Argentina...",
-      "why": "Teardown of the Czerweny CZ2000 and CZ1500, covering RF modulators, PAL-Nc video and the cost-reduced TS1500-style board."
-    },
-    {
-      "num": 930,
-      "title": "Timex 1500 LOAD\"\" issue",
-      "why": "A suspected TS1500 fault turned out to be Spectrum-format test files. Explains which tape formats the 1000-series machines can load."
-    },
-    {
-      "num": 612,
-      "title": "zx81 tape recovery",
-      "why": "Introduces Martin Vindahl's frequency-based zx81-dat-tape-reader and documents getting it running under Node.js."
-    },
-    {
-      "num": 1038,
+      "num": 3125,
       "title": "Archived \"Starblasters\" by Dan Tandberg",
-      "why": "Adam Trionfo's first TS1000 type-in from SYNC, saved through EightyOne. It led to Dan Tandberg handing over his Calliope Software tapes."
+      "why": "Adam Trionfo's first TS1000 tape archive; thread drifted into the Calliope Software discovery when Dan Tandberg found five original tapes at a garage sale, spawning the Metagraphics effort."
     },
     {
-      "num": 931,
+      "num": 3128,
       "title": "Archiving \"Metagraphics\" by Calliope Software",
-      "why": "ZX81 WAV archiving on archive.org and which tools make ZX81 TZX files (ZX81 Tape Converter, zx81-dat-tape-reader)."
+      "why": "Detailed walkthrough of ZX81/TS1000 tape-recovery tools (zx81-dat-tape-reader, ZX81 Tape Converter, tzxcat) applied to a commercially distributed 1983 Calliope title."
     },
     {
-      "num": 685,
-      "title": "Sinclair ZX80 and the Chroma80",
-      "why": "Paul Farrow's Chroma80/Chroma81 interfaces and Carl Miles's Wilco2009 ZX80 clone build, including fixing its pixel clock."
+      "num": 1960,
+      "title": "TS1000 keyboard repair options?",
+      "why": "Tim H lists current suppliers for ZX81-spec replacement membranes and tactile keyboards; thread also covers internal 16K RAM upgrade procedure."
     },
     {
-      "num": 1431,
+      "num": 2784,
+      "title": "zx81 tape recovery",
+      "why": "Introduces the frequency-based zx81-dat-tape-reader Node.js tool and resolves practical build/dependency issues, becoming the community's primary reference for recovering degraded ZX81/TS1000 tapes."
+    },
+    {
+      "num": 6659,
+      "title": "Slightly off topic... TS1000 Help",
+      "why": "Community diagnoses a dead TS1000 step-by-step (solid-black screen = ULA failure) and points to the vretrodesign VLA81 drop-in replacement, now the standard recommendation."
+    },
+    {
+      "num": 1002354,
+      "title": "Some news. Also looking for Zebra Systems Graphics designer",
+      "why": "Al Hartman of Zebra Systems asserts copyright over TS1000 software in the archive, establishing the permission precedent the group follows for commercial titles."
+    },
+    {
+      "num": 854,
       "title": "Timex Store Demonstrator for TS1000",
-      "why": "Identifies a rare in-store EPROM demonstrator board and records it running on a real TS1000."
+      "why": "A rare in-store advertising EPROM board is identified from David Anderson's reference guide and successfully loaded in EightyOne, with video evidence of the demo program."
     }
   ]
 }

@@ -1,55 +1,46 @@
 {
-  "summary_md": "In the groups.io era, BASIC work centred on a text-first toolchain. In 2022 David Anderson took up zmakebas, the C tool that turns ASCII BASIC into a TAP, along with Tim Swenson's tsmake pre-processor, which maps the 2068-only tokens (SOUND, ON ERR, RESET, STICK, FREE) onto Spectrum characters. He used them to type in magazine listings: Obstacle Run from Time Designs (working out embedded inverse characters and PAPER/INK escapes, then fixing his own typos in the key-decode line), Bob Mitchell's Digital Clock (driven by the FRAMES variable; adding CLEAR 65019 lets the machine-code clock survive NEW and toggle with RANDOMIZE USR), and his own AdamPhone. Ryan Gray revived his 1985 QuickFont font editor, moved its master source to a zmakebas text file under version control with a Makefile, and fixed zmakebas bugs along the way. Jeffrey Burrell entered the main program from Richard Booth's Applied Sinclair math-subroutines book via zmakebas.\n\nTechnique threads produced concrete answers. With no bitwise operators in Timex BASIC, Ryan's DEF FN b(n,x)=INT (x/n)<>2*INT (x/(2*n)) tests a bit, and composite FNs build bit-AND/OR; Kevin and others added string-building binary converters that also work on the TS1000. Jay Carlson posted a selective renumber utility that leaves fast early GOSUBs alone, and Ryan explained Sinclair's line and number storage (text plus a CHR$ 14 marker plus a 5-byte float). Ryan also explained where LOAD \"\" CODE can safely land: above a lowered RAMTOP, or inside a large pre-allocated string. Jeffrey Burrell's tapToCart (BASIC to cartridge) thread showed that BASIC AROS programs PEEK into RAM rather than the dock, so QuickFont needed a cartridge-detect mode. The single Yahoo-era thread (2006) documents the 2068 DELETE-key bug in long edit lines and Jack Dohany's fixed dual-ROM EPROM.\n\nMuch of this topic is drift. The Library Tape archiving thread turned up club BASIC listings such as Frank's W5GAA. The \"64 Column Mode Support\" thread covers Carol Corcoran's 64-column code and Ryan's OS-64 memory map. The TS2060 interface thread discusses channels and streams for parallel and serial from BASIC. The Calliope, Starblasters, Clock, Core War (Eduardo Fuentes' Redcode-94 version), RPG and emulator-help threads all touch BASIC only in passing. Charlie Day's 2026 alpha replacement ROM with a full-screen BASIC editor is the newest arc.",
+  "slug": "basic",
+  "summary_md": "The group's most sustained BASIC work centred on building cross-platform tooling. David Anderson and Tim Swenson established the zmakebas/tsmake pipeline early on: tsmake translates TS2068-specific tokens (SOUND, STICK, FREE, ON ERR, RESET) to Spectrum equivalents before zmakebas compiles the ASCII source to a TAP file. Jeff Burrell later developed tapToCart/BASIC-to-cartridge, a Python utility that packs a BASIC AROS program into a DCK image; Ryan Gray extended it to handle programs that PEEK RAM and need to detect whether they are running from cartridge versus tape, shipping fixes and a beta v2.3 within the same two-week thread.\n\nProgramming techniques produced several useful findings. Because Sinclair BASIC's AND and OR are purely boolean operators, the group worked out pure-BASIC bitwise testing using DEF FN and floating-point division (INT(x/n)<>2*INT(x/(2*n))), then built 8-bit AND/OR functions from eight such calls. The FRAMES system variable (incremented at mains frequency) was used to build on-screen clocks; David Anderson demonstrated that combining CLEAR with RANDOMIZE USR lets a machine-code clock subroutine survive a NEW command so BASIC and the clock can coexist. Jay Carlson wrote a full BASIC renumber utility that works in both 32- and 64-column modes; Ryan Gray's explanation of Sinclair's dual text+binary number storage (chr$14 as the number token, all values as five-byte floats) made clear why a renumberer needs to rewrite embedded line-number literals rather than just the line headers.\n\nType-in programs from newsletters were a steady activity: Obstacle Run, a graphics one-liner from the Boston Computer Society newsletter, the Math Subroutines book by Richard Booth (typed in by Jeff Burrell using zmakebas), and Core War (implemented in BASIC by Eduardo Fuentes and brought to Redcode-94 compliance). Thread 851 (\"64 Column Mode Support\") drifted into this topic from a hardware-document upload thread when members traced Carol Corcoran's original 64-column BASIC management programs through OS-64 to the Portuguese \"basic 64\" release.\n\nIn mid-2026 Charlie Day released an alpha replacement ROM with a full-screen BASIC editor, new built-in keywords, ExROM storage support, and ULAPlus colour extensions. The thread quickly surfaced an ExROM bank-mapping discrepancy between FUSE and EightyOne and gathered early stability reports, with Charlie committing to a stabilisation update within the week.",
   "key_threads": [
     {
-      "num": 1415,
+      "num": 736,
       "title": "TS2068 Music Maker; was: Thank you, Tim Swenson!",
-      "why": "Introduces zmakebas plus Tim's tsmake token pre-processor as the group's type-in workflow."
+      "why": "Establishes the zmakebas/tsmake toolchain for compiling ASCII BASIC with TS2068-specific tokens to TAP files."
     },
     {
-      "num": 943,
-      "title": "How to do Binary Comparison (BIT Test) in Timex Basic",
-      "why": "DEF FN bit-test and bit-AND/OR techniques, plus binary-string converters, for a BASIC with no bitwise operators."
-    },
-    {
-      "num": 854,
-      "title": "Renumber Programs",
-      "why": "Jay Carlson's selective BASIC renumber utility and Ryan's explanation of how line numbers and floats are stored."
-    },
-    {
-      "num": 1111,
-      "title": "Clock program",
-      "why": "A FRAMES-based clock type-in, plus the CLEAR and RAMTOP trick that keeps machine code alive across NEW."
-    },
-    {
-      "num": 1435,
-      "title": "Obstacle Run",
-      "why": "Typing in a Time Designs listing with zmakebas, including embedded inverse and colour codes and debugging typos."
-    },
-    {
-      "num": 737,
-      "title": "QuickFont",
-      "why": "Ryan's 1985 font editor revived, with zmakebas text source, version control and zmakebas fixes."
-    },
-    {
-      "num": 1220,
+      "num": 2138,
       "title": "BASIC to cartidge",
-      "why": "tapToCart: converting BASIC programs into AROS dock cartridges, and the PEEK/RAM caveats that came with it."
+      "why": "Jeff Burrell reverse-engineers AROS DCK layout and builds tapToCart; Ryan Gray extends it to handle cartridge-vs-tape self-detection in BASIC programs."
     },
     {
-      "num": 790,
-      "title": "LOAD \"\" CODE with Zesarux",
-      "why": "Where LOAD CODE data can safely go relative to RAMTOP and STKEND."
+      "num": 4663,
+      "title": "Renumber Programs",
+      "why": "Jay Carlson writes a BASIC renumber utility; Ryan Gray explains Sinclair's dual text+binary floating-point number storage and chr$14 number token."
     },
     {
-      "num": 2090,
-      "title": "Silly question",
-      "why": "Yahoo-era record of the 2068 DELETE bug and Jack Dohany's fixed ROM EPROM."
+      "num": 3958,
+      "title": "How to do Binary Comparison (BIT Test) in Timex Basic",
+      "why": "Group derives pure-BASIC bitwise test and 8-bit AND/OR functions using DEF FN and floating-point division, since BASIC AND/OR are boolean only."
     },
     {
-      "num": 974,
-      "title": "Math Subroutines Book by Richard Booth",
-      "why": "Recreating Applied Sinclair's lost tape by entering the BASIC via zmakebas, which drifted into testing the Time Machine compiler."
+      "num": 2877,
+      "title": "Clock program",
+      "why": "David Anderson demonstrates using FRAMES for real-time clocks and shows how CLEAR + RANDOMIZE USR lets machine-code subroutines survive a NEW."
+    },
+    {
+      "num": 4481,
+      "title": "\"64 Column Mode Support\" from T/S BASIC; was: New Timex documents uploaded",
+      "why": "Drifted from a document-upload thread into tracing Carol Corcoran's 64-column BASIC management programs through to OS-64 and the Portuguese \"basic 64\"."
+    },
+    {
+      "num": 9721,
+      "title": "New TimexSinclair ROM - Alpha test",
+      "why": "Charlie Day's 2026 alpha ROM adds a full-screen BASIC editor, new keywords, ExROM storage, and ULAPlus support; thread surfaces emulator bank-mapping discrepancies."
+    },
+    {
+      "num": 3900,
+      "title": "Core War",
+      "why": "Eduardo Fuentes implements Core War in BASIC and brings it to Redcode-94 compliance, the most ambitious pure-BASIC program written in the list era."
     }
   ]
 }

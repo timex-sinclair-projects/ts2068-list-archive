@@ -57,3 +57,8 @@ http://zx81.ordi5.free.fr/stafford/stafford.htm
 ## Indexed under
 
 [TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md)
+
+
+## Indexed under
+
+[TS1000 / ZX81 / TS1500](../../topics/ts1000-zx81.md)

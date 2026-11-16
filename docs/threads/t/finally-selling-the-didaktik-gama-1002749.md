@@ -493,3 +493,8 @@ If it's the original one I would then assume someone made a different case for i
 ## Indexed under
 
 [ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[ZX Spectrum](../../topics/zx-spectrum.md) · [For sale, wanted & collections](../../topics/marketplace.md)

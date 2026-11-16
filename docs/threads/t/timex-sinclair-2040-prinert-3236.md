@@ -31,3 +31,8 @@
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md)
+
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [Printers & plotters](../../topics/printers.md)

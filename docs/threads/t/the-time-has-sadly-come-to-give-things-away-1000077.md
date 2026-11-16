@@ -214,3 +214,8 @@ Your use of Yahoo! Groups is subject to http://docs.yahoo.com/info/terms/
 ## Indexed under
 
 [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[For sale, wanted & collections](../../topics/marketplace.md)

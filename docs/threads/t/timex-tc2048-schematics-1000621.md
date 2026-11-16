@@ -61,3 +61,8 @@ Jarek Adamski
 ## Indexed under
 
 [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Repair & restoration](../../topics/repair.md)
+
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [Repair & restoration](../../topics/repair.md)

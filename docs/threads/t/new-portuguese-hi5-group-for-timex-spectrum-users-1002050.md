@@ -45,3 +45,8 @@ too. Without him we would still be in the dark regarding many things.
 ## Indexed under
 
 [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [User group meetings & events](../../topics/meetings.md)
+
+
+## Indexed under
+
+[Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md) · [User group meetings & events](../../topics/meetings.md)

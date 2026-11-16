@@ -87,3 +87,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Prototypes & rarities](../../topics/prototypes.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #5048](https://ts2068.groups.io/g/main/message/5048)) · [BASIC programming](../../topics/basic.md) ([↳ #5016](https://ts2068.groups.io/g/main/message/5016)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #5033](https://ts2068.groups.io/g/main/message/5033)) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)
+
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) · [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) ([↳ #5048](https://ts2068.groups.io/g/main/message/5048)) · [BASIC programming](../../topics/basic.md) ([↳ #5016](https://ts2068.groups.io/g/main/message/5016)) · [Machine code, Z80 & assemblers](../../topics/machine-code.md) ([↳ #5033](https://ts2068.groups.io/g/main/message/5033)) · [Utilities & applications](../../topics/utilities.md) · [Newsletters & documentation](../../topics/newsletters.md)

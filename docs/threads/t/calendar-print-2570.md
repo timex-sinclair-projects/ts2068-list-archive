@@ -39,3 +39,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)
+
+
+## Indexed under
+
+[Printers & plotters](../../topics/printers.md) · [BASIC programming](../../topics/basic.md) · [Utilities & applications](../../topics/utilities.md)

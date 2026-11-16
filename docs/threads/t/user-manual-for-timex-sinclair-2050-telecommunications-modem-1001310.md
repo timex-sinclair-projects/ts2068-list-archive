@@ -35,3 +35,8 @@ I've added it to my watched items. Thanks!
 ## Indexed under
 
 [Modems, serial & RS-232](../../topics/modems-serial.md) · [Books & manuals](../../topics/books.md)
+
+
+## Indexed under
+
+[Modems, serial & RS-232](../../topics/modems-serial.md) · [Books & manuals](../../topics/books.md)

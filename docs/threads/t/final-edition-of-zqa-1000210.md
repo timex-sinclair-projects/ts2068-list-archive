@@ -420,3 +420,8 @@ Visítanos en http://noticias.espanol.yahoo.com
 ## Indexed under
 
 [Newsletters & documentation](../../topics/newsletters.md)
+
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

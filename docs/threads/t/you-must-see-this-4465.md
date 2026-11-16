@@ -57,3 +57,8 @@ View/download on the original groups.io message (group membership required).
 ## Indexed under
 
 [Prototypes & rarities](../../topics/prototypes.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Newsletters & documentation](../../topics/newsletters.md)
+
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md) · [Newsletters & documentation](../../topics/newsletters.md)

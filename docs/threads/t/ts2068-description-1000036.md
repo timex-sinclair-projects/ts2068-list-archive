@@ -525,3 +525,8 @@ http://members.fortunecity.com/johnnyred/Timex/tc2068pcb.jpg
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Timex Computer (European: TC2048/3256)](../../topics/timex-computer-euro.md)

@@ -21,3 +21,8 @@
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [BASIC programming](../../topics/basic.md)
+
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md) · [BASIC programming](../../topics/basic.md)

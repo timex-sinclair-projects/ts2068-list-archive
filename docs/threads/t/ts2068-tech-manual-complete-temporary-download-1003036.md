@@ -123,3 +123,8 @@ Suma inteligencji na planecie jest sta³a. Populacja ronie.
 ## Indexed under
 
 [Books & manuals](../../topics/books.md)
+
+
+## Indexed under
+
+[Books & manuals](../../topics/books.md)

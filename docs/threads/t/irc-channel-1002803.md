@@ -73,3 +73,8 @@ There's #speccy, the official IRC channel of comp.sys.sinclair on coldfront (www
 ## Indexed under
 
 [User group meetings & events](../../topics/meetings.md)
+
+
+## Indexed under
+
+[User group meetings & events](../../topics/meetings.md)

@@ -388,3 +388,8 @@ Bad decision. They would have been much better off releasing it as is in
 ## Indexed under
 
 [Prototypes & rarities](../../topics/prototypes.md)
+
+
+## Indexed under
+
+[Prototypes & rarities](../../topics/prototypes.md)

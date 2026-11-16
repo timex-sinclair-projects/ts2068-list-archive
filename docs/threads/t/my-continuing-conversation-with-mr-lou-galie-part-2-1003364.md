@@ -606,3 +606,8 @@ Thanks David , Figured the LED is a quick and easy project. I saw the soldering 
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [Prototypes & rarities](../../topics/prototypes.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [Prototypes & rarities](../../topics/prototypes.md)

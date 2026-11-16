@@ -315,3 +315,8 @@ GBS-8220 is a very simple to use converter with many input posibilities. It is u
 ## Indexed under
 
 [Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)
+
+
+## Indexed under
+
+[Video upgrades (composite, RGB, HDMI)](../../topics/video-upgrades.md)

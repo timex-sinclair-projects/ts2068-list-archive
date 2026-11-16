@@ -334,3 +334,8 @@ You will need a Spectrum ROM. The IF1 doesn't work with the standard Timex ROM. 
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md) · [ZX Spectrum](../../topics/zx-spectrum.md) · [Disk & floppy systems (Larken, AERCO, Oliger)](../../topics/disk-systems.md)

@@ -104,3 +104,8 @@ Haven't visited the group in a while, and this was refreshing to see.
 ## Indexed under
 
 [Newsletters & documentation](../../topics/newsletters.md)
+
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md)

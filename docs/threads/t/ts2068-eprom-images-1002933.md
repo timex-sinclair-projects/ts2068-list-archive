@@ -27,3 +27,8 @@ U20- originally a 2364 28-pin exrom chip modified with Kingsley software via a M
 ## Indexed under
 
 [Cartridges, EPROM & dumping](../../topics/cartridges.md)
+
+
+## Indexed under
+
+[Cartridges, EPROM & dumping](../../topics/cartridges.md)

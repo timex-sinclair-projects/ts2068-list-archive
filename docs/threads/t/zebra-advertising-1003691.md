@@ -54,3 +54,8 @@ university, near where Timex Sinclair User was published (49 LaSalle Ave).
 ## Indexed under
 
 [Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)
+
+
+## Indexed under
+
+[Newsletters & documentation](../../topics/newsletters.md) · [For sale, wanted & collections](../../topics/marketplace.md)

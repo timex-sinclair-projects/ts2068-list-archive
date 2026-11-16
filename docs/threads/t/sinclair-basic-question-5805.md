@@ -24,3 +24,8 @@
 ## Indexed under
 
 [Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md)
+
+
+## Indexed under
+
+[Tape, cassette & loading](../../topics/tape-loading.md) · [BASIC programming](../../topics/basic.md)

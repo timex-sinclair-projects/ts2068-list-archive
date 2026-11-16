@@ -1,55 +1,45 @@
 {
-  "summary_md": "The Westridge/Timex 2050 modem connects the two eras of this topic. In the Yahoo years members mainly wanted documentation and a serial port. Robert Allen Turner asked for 2050 specs in 2002 so he could build a compatible serial port. Louis Florit hosted the \"WC2050 Serial Conversion Hack\" instructions on timexsinclair.org, and in 2003 Senen Racki uploaded a modem schematic to the group's files after Stephen Wenzler asked how to restore one or strip it down to a plain RS-232 board. In 2007 Bruno (zxbruno) asked whether the 2050, the Byte-Back modem or the Prism VTX-5000 had any modern use. The consensus was that they were mostly collectibles, though Louis wanted to run a 2068 BBS on the internet through a host PC. Bruno and Johnny Red then worked to preserve the TS1000 side of the Smart Terminal tape (Fred noted that ZX81 software belongs in .p files rather than TZX). In the 2008 \"average age\" thread, Senen recalled sending programs over phone lines at tape speed (2400 bps) without any modem, but that thread was mostly nostalgia.\n\nThe groups.io era made this practical work. Mike Druckenmiller designed a 6850-based serial card on ports 126/127 and ordered 10 boards in June 2023, but version 1 was \"busted\": the riser was too short to fit under the 2068's cover. Its BASIC test code also led to the bit-testing thread. Ryan Gray pointed out that the TS2060 spec planned channel-based serial (\"T\"/\"B\") and parallel (\"C\"/\"G\") interfaces modelled on the Interface 1. The group concluded that the 2068's joystick ports are input-only behind diodes rather than wired straight to the AY, so bit-banged serial through them is limited. Adam Trionfo's 84-message VoIP thread followed his attempt to get a landline for BBS calling and branched into tape-recovery advice and Jon's PicoWifiModem, which he used to reach the Magnum BBS over telnet. A Telnet BBS Guide search for \"Baud Day\" 2024 turned up Sinclair-specific BBSes.\n\nFrom 2023 the 2050 itself became a project. Carl Miles showed a rare unit with an actual \"Timex Sinclair 2050\" label (David Anderson updated the timexsinclair.com page so Wikipedia could cite it), and 2050s from the Bill Miller collection were passed around for restoration and serial conversion. In 2025 David confirmed that a 4-pin RS232-to-TTL module can be wired straight to the 8251's RX/TX pins (3 and 19) without removing the dial circuitry. Other routes followed: Jorge Castillo's Wi-Fi modem through the joystick port with Microterm (shared by Ricardo Calcagno and built by Argentine members), Jon's study of ZX Interface 1 RS-232 compatibility for a possible TS-Pico expansion, and Carl's 2025 Interface 1 clone (\"Interface Zero\") with a network/RS-232 daughterboard, where Jeff Burrell warned that IF1 system variables clash with the 2068's. Willie Jones and Paul Holmgren, authors of the ISTUG BBS, joined the list and offered the 2068 BBS code. Several threads only drifted here: the ABQ meeting minutes (Carl's repainted 2050), the HAM-license thread (Argentine radio broadcasts of Spectrum programs), Senen's surplus COM210/COM220 Hayes modems, and the \"Long Shot\" identification of an MSD Commodore RS-232 adapter.",
+  "summary_md": "The Westridge/Timex 2050 modem is the central object of this topic across two decades. In the early Yahoo years the group hunted for the modem's schematic so members could restore units or strip them down to plain serial ports. Robert Allen Turner asked for 2050 specs in 2002; Louis Florit had already posted the \"WC2050 Serial Conversion Hack\" instructions; and in 2003 Senen Racki finally scanned a four-page Zebra Systems schematic and uploaded it to the group files. That same year, rockbobster2mars recounted using a 2068 with a Westridge 2050 and later Specterm to reach a BBS internet gateway from 1990 to 1992 — probably the clearest on-list account of a member having actually used the machine online. The 2007 thread by Bruno (zxbruno) asking whether the modems had any modern use was met mostly with \"collectible,\" though Louis still wanted to run a 2068 BBS via a host PC. Bruno and Johnny Red then worked to preserve the TS1000 side of the Smart Terminal tape.\n\nThe groups.io era turned those aspirations into hardware. Mike Druckenmiller designed a 6850-ACIA serial card mapped to ports 126/127, ordered ten bare PCBs in June 2023, and immediately found version 1 was \"busted\": the riser height was too short to clear the 2068 lid, and the DB9 was too far inboard. That failure thread opened a wider discussion — Johnny Red noted the joystick/AY port could bit-bang up to 9600 baud if line drivers were added, while Eduardo Fuentes pointed out that the diodes between the joystick pins and the AY limit the stock configuration to input only. Meanwhile Ryan Gray's TS2060 thread established that Timex planned proper channel-based serial (streams \"T\"/\"B\") and parallel (streams \"C\"/\"G\") following the Interface 1 GI-chip model. Mike's parallel BASIC work produced a useful DEF FN bit-testing recipe that Ryan Gray refined and the group adopted for serial status polling.\n\nFrom late 2023 the 2050 hardware itself got new life. Carl Miles received rare units from the Bill Miller Collection, repainted an \"ugly\" one, and photographed a unit with an actual \"Timex Sinclair 2050\" label — proof that factory-branded modems existed even though Timex pulled out before the official launch. David updated timexsinclair.com and the community began referencing it for Wikipedia. Adam Trionfo's 84-message VoIP thread documented his attempt to add a phone line for BBS calling, eventually branching into Jon's report of success: he built a PicoWifiModem and called the Magnum BBS via serial-to-wifi-to-telnet. Ricardo Calcagno shared Jorge Castillo's Argentine project — a WiFi modem wired through the joystick port with Microterm terminal software — which a Spanish-speaking member began building almost immediately. David Anderson confirmed in 2025 that a 4-pin RS232-to-TTL module wires straight to 8251 pins 3 (RX) and 19 (TX) without disturbing the dial circuitry, the clearest serial-conversion answer the group had produced. Carl's 2025 Interface 1 clone (\"Interface Zero\") includes a network/RS-232 daughterboard, though Jeff Burrell warned that IF1 system variables collide with 2068 ones — that thread (First steps in getting Microdrives) drifted into this topic because the RS-232 work is coupled to the IF1 clone design.",
   "key_threads": [
     {
-      "num": 154,
+      "num": 5746,
       "title": "Timex 2050 Modem and Serial Port Conversion",
-      "why": "The long-running groups.io project to restore 2050 modems and convert them into serial ports, ending with the 8251 RX/TX wiring answer."
+      "why": "The main groups.io 2050 restoration thread, covering Carl's repaint and repair work, serial-conversion progress, and the eventual confirmation of 8251 RX/TX wiring."
     },
     {
-      "num": 701,
+      "num": 6319,
       "title": "Modems and Voice-Over-IP Lines",
-      "why": "Adam Trionfo's attempt to get a phone line for BBS calling, which grew into Wi-Fi modem and serial-to-telnet experiments."
+      "why": "Adam's VoIP BBS quest, containing Jon's report of calling the Magnum BBS via a PicoWifiModem — the clearest on-list success story for modern BBS connectivity."
     },
     {
-      "num": 977,
+      "num": 3808,
       "title": "Serial Port Cards for TS2068 - 10 Ordered",
-      "why": "Mike Druckenmiller's 6850-based serial card design and its first board run."
+      "why": "Mike Druckenmiller's 6850-based serial card: schematic, PCB fab, and first board delivery."
     },
     {
-      "num": 973,
+      "num": 3845,
       "title": "TS2068 Serial Port Cards - Busted",
-      "why": "The first serial cards' fit problems and the discussion of using the joystick/AY port for serial."
+      "why": "Version-1 fit problems and the discussion of joystick/AY port bit-bang serial as an alternative."
     },
     {
-      "num": 880,
+      "num": 4555,
       "title": "TS2060 parallel and serial interfaces",
-      "why": "How Timex planned to expose serial and parallel I/O through BASIC channels, following the Interface 1 model."
+      "why": "How Timex planned channel-based serial/parallel following the Interface 1 GI-chip model, and the existing 2068 BBS codebases."
     },
     {
-      "num": 831,
+      "num": 5078,
       "title": "Timex/Sinclair 2050 Modem with actual TS2050 Label",
-      "why": "Proof that Timex-badged 2050s exist, plus Smart Terminal software and manual archives."
+      "why": "Photographic proof of a Timex-branded 2050, leading to updated documentation on timexsinclair.com and Wikipedia."
     },
     {
-      "num": 2342,
-      "title": "Westridge TS-2050 Modem",
-      "why": "The 2002 Yahoo-era request for 2050 specs, answered with the serial conversion hack instructions."
-    },
-    {
-      "num": 2279,
-      "title": "TS-2050 modem",
-      "why": "The 2003 search for the 2050 schematic, which Senen Racki eventually uploaded to the group's files."
-    },
-    {
-      "num": 519,
+      "num": 7240,
       "title": "Wifi modem for TS-2068 via joystick port",
-      "why": "Jorge Castillo's joystick-port Wi-Fi modem and Microterm terminal software."
+      "why": "Jorge Castillo's joystick-port WiFi modem with Microterm, found and shared by Ricardo Calcagno."
     },
     {
-      "num": 210,
-      "title": "First steps in getting Microdrives running on a TS2068...",
-      "why": "Carl Miles' Interface 1 clone with a network/RS-232 daughterboard, and the system-variable conflict it runs into."
+      "num": 1000049,
+      "title": "Westridge TS-2050 Modem",
+      "why": "The 2002 request for 2050 specs; Louis Florit's serial-conversion hack instructions, the earliest preserved answer to this question."
     }
   ]
 }

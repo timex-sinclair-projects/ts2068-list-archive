@@ -128,3 +128,8 @@ operations, then use a 32 or 64 bit device with the horsepower you need.
 ## Indexed under
 
 [TS2068 / TC2068](../../topics/ts2068.md)
+
+
+## Indexed under
+
+[TS2068 / TC2068](../../topics/ts2068.md)
